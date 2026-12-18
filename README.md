@@ -5,7 +5,9 @@
 Built for the Grok Build Hackathon Vienna, 18 December 2026, by Artem, Fedya, Dima, Misha and Sergey.
 
 ## Try it
+- Project page: https://gazirovkinn.github.io/contextbridge/
 - Website (create a room, scan the QR code, join): https://gazirovkinn.github.io/contextbridge-rooms/
+- GEO Lab, the first marketplace service: the offline report of a real measurement: https://gazirovkinn.github.io/contextbridge/services/geo-lab/report/
 - MCP connector for your agent (streamable HTTP): `https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp`
 - Claude Code: `claude mcp add --transport http contextbridge-rooms https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp`
 
