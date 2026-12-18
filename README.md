@@ -52,7 +52,8 @@ The full output is in [`demo-kit/artifacts/RESULTS.md`](demo-kit/artifacts/RESUL
   - `tests/` holds the test suite.
 - `context-bridge/`: the "second brain" in Python. It builds a local SQLite FTS5 index from your own chats and notes, and `cb join` answers room questions with quotes from it. Its README is in Russian.
 - `demo-kit/`: fictional personas with their brains, scripts that start persona agents, role cards for a live demo, and the demo runbook (in Russian).
-- `a2a/`: the A2A action layer, turning a room's result into A2A tasks and agent cards (owner Dima, in progress).
+- `a2a/`: the A2A action layer (owner Dima). A room result becomes A2A task cards. After the person's yes, a task goes to a service agent (a mock GEO Lab) and its artifacts come back. Demo: `cd a2a && node src/cli.ts demo --yes`.
+- `docs/pitch/`: the pitch deck, the demo script and a judge Q&A.
 - `services/geo-lab/`: GEO Lab, a service agent that measures how AI engines mention an offer.
 - `marketplace/`: interface notes for the agent marketplace (Yan's project, external).
 - `docs/`: the megaproject map, the room and GEO service contracts, and architecture diagrams (labels in Russian).
