@@ -1,0 +1,48 @@
+{
+  "_comment": "Fictional owner's review decisions. Matched by section + title (or title_prefix, or primary topic); ids are derived and not used.",
+  "reviewed_at": "2026-12-11",
+  "overrides": [
+    {
+      "match": {
+        "section": "looking_for",
+        "title_prefix": "Looking for:"
+      },
+      "access": "public",
+      "reason": "Wants teammates to see this at the hackathon"
+    },
+    {
+      "match": {
+        "section": "can_give",
+        "title_prefix": "Can help with:"
+      },
+      "access": "public",
+      "reason": "Offer is meant to be seen"
+    },
+    {
+      "match": {
+        "section": "skill",
+        "topic": "geo"
+      },
+      "access": "public",
+      "reason": "Core public expertise; facts come from notes she is fine to share"
+    },
+    {
+      "match": {
+        "section": "working_on",
+        "title": "Now: December 2026"
+      },
+      "access": "on_request",
+      "reason": "Share after a mutual match",
+      "reveal_on_match": true
+    },
+    {
+      "match": {
+        "section": "project",
+        "title": "Weekly citation panel for answer engines"
+      },
+      "access": "on_request",
+      "reason": "Client data inside",
+      "teaser": "Weekly answer-engine panel for B2B clients: method and early findings, on request."
+    }
+  ]
+}

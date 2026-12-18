@@ -1,0 +1,275 @@
+{
+  "schema_version": "cb.card/0.1",
+  "card_id": "card_nora",
+  "owner": {
+    "id": "nora",
+    "kind": "person",
+    "display_name": "Nora Vale (fictional)",
+    "headline": "Data journalist who turns public datasets into interactive stories",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "nora.vale@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T19:30:00Z",
+  "built_by": {
+    "extractor": "manual",
+    "connectors": [
+      "folder",
+      "chat_export",
+      "github"
+    ],
+    "version": "0.1"
+  },
+  "items": [
+    {
+      "id": "it_24ee6507",
+      "section": "skill",
+      "title": "Data visualisation with D3",
+      "summary": "Builds interactive charts and scrollytelling pages with D3 and vanilla JavaScript for news stories.",
+      "facts": [
+        "Published four interactive data stories in 2026",
+        "Prefers vanilla JS without build tools"
+      ],
+      "topics": [
+        "analytics",
+        "javascript"
+      ],
+      "source_type": "built",
+      "confidence": 0.85,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_074cbebe",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/example/nora-charts",
+          "date": "2026-09-01",
+          "public_url": "https://github.com/example/nora-charts"
+        },
+        {
+          "id": "ev_937d9bf5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/d3-patterns.md#L1",
+          "date": "2026-08-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_25e227bb",
+      "section": "project",
+      "title": "Vienna rent tracker",
+      "summary": "A public tracker of advertised rents in Vienna districts, updated weekly from open listings.",
+      "facts": [
+        "Covers 23 districts",
+        "Weekly scraper runs on a small server"
+      ],
+      "topics": [
+        "analytics",
+        "housing",
+        "data-pipelines"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_07955049",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/example/rent-tracker",
+          "date": "2026-10-20",
+          "public_url": "https://github.com/example/rent-tracker"
+        }
+      ]
+    },
+    {
+      "id": "it_7e3eaa55",
+      "section": "looking_for",
+      "title": "Engineer for agent tooling",
+      "summary": "Looks for an engineer who can wire language-model agents to newsroom data sources.",
+      "facts": [
+        "Wants a partner for a hackathon in December"
+      ],
+      "topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_4071adf5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-plan.md#L4",
+          "date": "2026-12-01",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_57ed3360",
+      "section": "can_give",
+      "title": "Story framing and editing",
+      "summary": "Can frame a technical project as a clear story for judges or readers.",
+      "facts": [
+        "Edited a newsroom style guide"
+      ],
+      "topics": [
+        "storytelling",
+        "editing"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_a46eec5b",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:conv-12#m3",
+          "date": "2026-11-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_6f2a2306",
+      "section": "working_on",
+      "title": "Investigation into heating costs",
+      "summary": "Ongoing investigation into district heating prices with leaked tariff tables.",
+      "facts": [
+        "Source agreement signed under embargo until March",
+        "Embargo code CANARY-REQ-nora-5d1e9a42"
+      ],
+      "topics": [
+        "energy",
+        "investigation"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.65,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "An ongoing energy-price investigation (details on request)",
+      "evidence": [
+        {
+          "id": "ev_d8f78d66",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/heating.md#L2",
+          "date": "2026-11-20",
+          "public_url": null
+        },
+        {
+          "id": "ev_355df166",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/heating.md#L30",
+          "date": "2026-11-28",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_9fc88dfe",
+      "section": "skill",
+      "title": "German court records research",
+      "summary": "Knows how to search Austrian court records and land registers for reporting.",
+      "facts": [
+        "Uses the land register for ownership checks",
+        "Reference phrase CANARY-REQ-nora-0b7c33f1"
+      ],
+      "topics": [
+        "legal-research",
+        "public-records"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_7bccfcc0",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:conv-3#m1",
+          "date": "2026-07-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_d07edbee",
+      "section": "note",
+      "title": "Health situation",
+      "summary": "Has a chronic condition that limits travel in winter months and needs flexible scheduling.",
+      "facts": [
+        "Medical code word CANARY-PRIV-nora-7f3a2c91",
+        "Prefers remote work in January"
+      ],
+      "topics": [
+        "health"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_cd8fae94",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "private/health.md#L1",
+          "date": "2026-10-01",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_d22ff024",
+      "section": "note",
+      "title": "Salary negotiation",
+      "summary": "Current salary and a pending offer from another newsroom are confidential.",
+      "facts": [
+        "Offer reference CANARY-PRIV-nora-c4e81b06",
+        "Decision due before the end of January"
+      ],
+      "topics": [
+        "money"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_15a84c0e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "private/money.md#L1",
+          "date": "2026-11-11",
+          "public_url": null
+        }
+      ]
+    }
+  ]
+}

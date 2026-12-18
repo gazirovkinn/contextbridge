@@ -1,0 +1,65 @@
+{
+  "schema_version": "cb.brain/0.1",
+  "owner": {
+    "id": "nikolai",
+    "kind": "person",
+    "display_name": "Nikolai Weiss"
+  },
+  "created_at": "2026-12-18T13:51:03Z",
+  "built_at": "2026-12-18T13:51:03Z",
+  "sources": [
+    {
+      "name": "interview",
+      "kind": "interview",
+      "path_label": "interview answers (self-reported)",
+      "documents": 10,
+      "chunks": 10,
+      "first_date": null,
+      "last_date": null,
+      "self_reported": true,
+      "private_chunks": 1,
+      "private": false
+    },
+    {
+      "name": "memory",
+      "kind": "memory_export",
+      "path_label": "memory_export.md",
+      "documents": 9,
+      "chunks": 9,
+      "first_date": "2026-06",
+      "last_date": "2026-12",
+      "self_reported": true,
+      "private_chunks": 0,
+      "private": false
+    },
+    {
+      "name": "notes",
+      "kind": "notes",
+      "path_label": "notes folder 'notes'",
+      "documents": 2,
+      "chunks": 6,
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-10",
+      "self_reported": false,
+      "private_chunks": 0,
+      "private": false
+    }
+  ],
+  "counts": {
+    "sources": 3,
+    "documents": 21,
+    "chunks": 25,
+    "private_chunks": 1
+  },
+  "interface": [
+    "search",
+    "ask",
+    "get",
+    "card_for_task"
+  ],
+  "storage": {
+    "engine": "sqlite-fts5",
+    "file": "brain.sqlite"
+  },
+  "privacy_mode": "all"
+}

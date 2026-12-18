@@ -1,0 +1,58 @@
+{
+  "_comment": "ASSUMED SHAPE, NOT VERIFIED: a recorded response of a Grok model call with the xAI x_search tool, asked to return the handle's recent posts as JSON. Fields of the real xAI response (citations, tool-call records) may differ. Fictional data.",
+  "request": {
+    "task": "x_search",
+    "handle": "mira_cites",
+    "max_posts": 20,
+    "tools": [
+      {
+        "type": "x_search"
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "engine": "xai-api",
+    "model": "grok-recorded-fixture",
+    "text": "{\"handle\": \"mira_cites\", \"posts\": [{\"id\": \"198944294838990335\", \"url\": \"https://x.com/mira_cites/status/198944294838990335\", \"author_handle\": \"mira_cites\", \"created_at\": \"2026-11-26T08:02:00Z\", \"text\": \"Week 12 of my answer-engine citation panel: third-party comparison pages are cited 3x more often than vendor pages on 'best tool for X' prompts. Your own site answers facts; other sites decide recommendations.\"}, {\"id\": \"883723221399106333\", \"url\": \"https://x.com/mira_cites/status/883723221399106333\", \"author_handle\": \"mira_cites\", \"created_at\": \"2026-11-12T17:45:00Z\", \"text\": \"Ran the same 40 prompts five times each. Single runs disagree with each other a lot. If you report GEO results from one run per prompt, you are reporting noise.\"}, {\"id\": \"99550717959013507\", \"url\": \"https://x.com/mira_cites/status/99550717959013507\", \"author_handle\": \"mira_cites\", \"created_at\": \"2026-10-18T10:10:00Z\", \"text\": \"Small FAQ experiment on 12 paired blog posts: FAQ blocks got cited a bit more often, 9 vs 5 out of 60 answers. Not enough data for a claim yet. Repeating it with 30 pairs.\"}, {\"id\": \"557321972827662381\", \"url\": \"https://x.com/mira_cites/status/557321972827662381\", \"author_handle\": \"mira_cites\", \"created_at\": \"2026-12-09T19:30:00Z\", \"text\": \"Going to the Grok hackathon in Vienna on the 18th. Looking for someone who builds agents and wants a real GEO measurement problem.\"}]}",
+    "data": {
+      "handle": "mira_cites",
+      "posts": [
+        {
+          "id": "198944294838990335",
+          "url": "https://x.com/mira_cites/status/198944294838990335",
+          "author_handle": "mira_cites",
+          "created_at": "2026-11-26T08:02:00Z",
+          "text": "Week 12 of my answer-engine citation panel: third-party comparison pages are cited 3x more often than vendor pages on 'best tool for X' prompts. Your own site answers facts; other sites decide recommendations."
+        },
+        {
+          "id": "883723221399106333",
+          "url": "https://x.com/mira_cites/status/883723221399106333",
+          "author_handle": "mira_cites",
+          "created_at": "2026-11-12T17:45:00Z",
+          "text": "Ran the same 40 prompts five times each. Single runs disagree with each other a lot. If you report GEO results from one run per prompt, you are reporting noise."
+        },
+        {
+          "id": "99550717959013507",
+          "url": "https://x.com/mira_cites/status/99550717959013507",
+          "author_handle": "mira_cites",
+          "created_at": "2026-10-18T10:10:00Z",
+          "text": "Small FAQ experiment on 12 paired blog posts: FAQ blocks got cited a bit more often, 9 vs 5 out of 60 answers. Not enough data for a claim yet. Repeating it with 30 pairs."
+        },
+        {
+          "id": "557321972827662381",
+          "url": "https://x.com/mira_cites/status/557321972827662381",
+          "author_handle": "mira_cites",
+          "created_at": "2026-12-09T19:30:00Z",
+          "text": "Going to the Grok hackathon in Vienna on the 18th. Looking for someone who builds agents and wants a real GEO measurement problem."
+        }
+      ]
+    },
+    "citations": [
+      "https://x.com/mira_cites/status/198944294838990335",
+      "https://x.com/mira_cites/status/883723221399106333",
+      "https://x.com/mira_cites/status/99550717959013507",
+      "https://x.com/mira_cites/status/557321972827662381"
+    ]
+  }
+}

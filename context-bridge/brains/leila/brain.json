@@ -1,0 +1,113 @@
+{
+  "schema_version": "cb.brain/0.1",
+  "owner": {
+    "id": "leila",
+    "kind": "person",
+    "display_name": "Leila Haddad"
+  },
+  "created_at": "2026-12-13T13:06:39Z",
+  "built_at": "2026-12-14T03:12:32Z",
+  "sources": [
+    {
+      "name": "chatgpt",
+      "kind": "chat_export",
+      "path_label": "persona leila: chats/chatgpt_export.json",
+      "documents": 3,
+      "chunks": 3,
+      "first_date": "2026-09-02",
+      "last_date": "2026-11-30",
+      "self_reported": false,
+      "private_chunks": 0,
+      "private": false
+    },
+    {
+      "name": "claude",
+      "kind": "chat_export",
+      "path_label": "persona leila: chats/claude_export.json",
+      "documents": 3,
+      "chunks": 3,
+      "first_date": "2026-11-08",
+      "last_date": "2026-12-04",
+      "self_reported": false,
+      "private_chunks": 0,
+      "private": false
+    },
+    {
+      "name": "expertise-map",
+      "kind": "expertise_map",
+      "path_label": "persona leila: expertise_map/",
+      "documents": 7,
+      "chunks": 7,
+      "first_date": "2026-11-30",
+      "last_date": "2026-11-30",
+      "self_reported": false,
+      "private_chunks": 0,
+      "private": false
+    },
+    {
+      "name": "github",
+      "kind": "github",
+      "path_label": "persona leila: github.json (fixture)",
+      "documents": 4,
+      "chunks": 4,
+      "first_date": "2026-10-30",
+      "last_date": "2026-12-10",
+      "self_reported": false,
+      "private_chunks": 0,
+      "private": false
+    },
+    {
+      "name": "interview",
+      "kind": "interview",
+      "path_label": "interview answers (self-reported)",
+      "documents": 10,
+      "chunks": 10,
+      "first_date": null,
+      "last_date": null,
+      "self_reported": true,
+      "private_chunks": 1,
+      "private": false
+    },
+    {
+      "name": "notes",
+      "kind": "notes",
+      "path_label": "persona leila: notes/",
+      "documents": 8,
+      "chunks": 23,
+      "first_date": "2026-07-15",
+      "last_date": "2026-12-12",
+      "self_reported": false,
+      "private_chunks": 2,
+      "private": false
+    },
+    {
+      "name": "x",
+      "kind": "x",
+      "path_label": "persona leila: x_search.json (fixture)",
+      "documents": 4,
+      "chunks": 4,
+      "first_date": "2026-10-27",
+      "last_date": "2026-12-06",
+      "self_reported": false,
+      "private_chunks": 0,
+      "private": false
+    }
+  ],
+  "counts": {
+    "sources": 7,
+    "documents": 39,
+    "chunks": 54,
+    "private_chunks": 3
+  },
+  "interface": [
+    "search",
+    "ask",
+    "get",
+    "card_for_task"
+  ],
+  "storage": {
+    "engine": "sqlite-fts5",
+    "file": "brain.sqlite"
+  },
+  "privacy_mode": "all"
+}

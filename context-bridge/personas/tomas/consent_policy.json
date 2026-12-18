@@ -1,0 +1,14 @@
+{
+  "_comment": "Denies by default; only robotics-related requests from agents are asked.",
+  "rules": [
+    {
+      "audience_prefix": "agent:",
+      "topics_any": [
+        "robotics",
+        "computer-vision"
+      ],
+      "decision": "ask"
+    }
+  ],
+  "default": "deny"
+}

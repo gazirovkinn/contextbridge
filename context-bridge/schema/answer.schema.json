@@ -1,0 +1,250 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/answer.schema.json",
+  "title": "ContextBridge Answer of a fingerprint agent",
+  "type": "object",
+  "required": [
+    "answer",
+    "claims",
+    "not_confirmed",
+    "teasers",
+    "basis"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "type": "string",
+      "maxLength": 1050000,
+      "description": "consistent with the other bounds: the agent joins its claims, so answer <= 50 claims x (20000 = agent.MAX_CLAIM_CHARS + ' (not confirmed)') ~ 1.0 MB; mock-leaky echoes reach ~450 KB over MCP"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "item_ids",
+          "confirmed"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "item_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^it_[0-9a-f]{8}$"
+            },
+            "maxItems": 20
+          },
+          "confirmed": {
+            "type": "boolean"
+          }
+        }
+      },
+      "maxItems": 50
+    },
+    "not_confirmed": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "string",
+        "maxLength": 20100
+      }
+    },
+    "teasers": {
+      "type": "array",
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "section",
+          "topics",
+          "teaser"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^it_[0-9a-f]{8}$"
+          },
+          "section": {
+            "enum": [
+              "skill",
+              "project",
+              "working_on",
+              "looking_for",
+              "can_give",
+              "note"
+            ]
+          },
+          "topics": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "enum": [
+                "ai-agents",
+                "analytics",
+                "backend-api",
+                "brand-positioning",
+                "c-cpp",
+                "community-building",
+                "computer-vision",
+                "content-marketing",
+                "control-systems",
+                "data-pipelines",
+                "databases",
+                "devops",
+                "drones",
+                "embedded",
+                "experiment-design",
+                "firmware",
+                "geo",
+                "hardware",
+                "jtbd",
+                "llm-evaluation",
+                "mcp",
+                "prompt-engineering",
+                "python",
+                "r-language",
+                "rag",
+                "robotics",
+                "rtos",
+                "rust",
+                "seo",
+                "social-media",
+                "statistics",
+                "survey-design",
+                "teaching",
+                "user-research"
+              ]
+            }
+          },
+          "teaser": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      },
+      "description": "same shape as view.schema.json#/$defs/teaser, closed and bounded at the receiving side"
+    },
+    "basis": {
+      "type": "object",
+      "required": [
+        "audience",
+        "granted_item_ids",
+        "enforcement",
+        "engine",
+        "model"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "audience": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "granted_item_ids": {
+          "type": "array",
+          "maxItems": 200,
+          "items": {
+            "type": "string",
+            "pattern": "^it_[0-9a-f]{8}$"
+          }
+        },
+        "enforcement": {
+          "enum": [
+            "view",
+            "prompt_only"
+          ]
+        },
+        "engine": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ok": {
+          "type": "boolean"
+        },
+        "error": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 2000
+        },
+        "flags": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "required": [
+              "kind"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "match": {
+                "type": "string",
+                "maxLength": 80
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "description": "injection flags of the inbound question; never unlock, never block"
+        },
+        "claimed_requester": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "requester_id claimed in the message when it differs from the connection's audience (ignored)"
+        },
+        "guard_applied": {
+          "type": "boolean"
+        },
+        "conversation_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 200
+        },
+        "usage": {
+          "type": "object",
+          "maxProperties": 20,
+          "propertyNames": {
+            "pattern": "^[a-z][a-z0-9_]{0,39}$"
+          },
+          "additionalProperties": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "description": "token and cost counters only: numbers and null"
+        }
+      },
+      "description": "The sender's own bookkeeping. Guard counters (guard_violations, dropped_claims) are owner-local and never cross the boundary (S-A3): an answer that carries them is rejected."
+    }
+  }
+}

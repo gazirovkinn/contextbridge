@@ -1,0 +1,36 @@
+I am building two things from what you know about me: a personal knowledge base (a "second brain") that stays on my
+own computer, and a short Context Card that my own agent will use to find collaborators.
+Using only what you remember or can see from our past conversations, write down what I have actually done, decided and asked.
+
+Output EXACTLY this format and nothing else (no introduction, no closing remarks):
+
+# CONTEXT CARD MEMORY EXPORT v1
+## BUILT
+- <date> | <topics> | <one sentence: something I built, shipped, ran or measured>
+## WROTE
+- <date> | <topics> | <one sentence: something I wrote, explained or taught in my own words>
+## ASKED
+- <date> | <topics> | <one sentence: a question I asked you, phrased as the question>
+## WORKING_ON
+- <date> | <topics> | <one sentence: what I am working on now>
+## LOOKING_FOR
+- <date> | <topics> | <one sentence: what kind of person, skill or help I am looking for>
+## CAN_GIVE
+- <date> | <topics> | <one sentence: what I can offer others>
+## PROJECTS
+- <date> | <topics> | <project name>: <what was built or produced> ; <how: tools, methods, data> ; <my part> ; <state: idea, running, done, dropped>
+## DECISIONS
+- <date> | <topics> | <a decision I took about my work or a project> ; <the reason I gave> ; <the alternative I rejected, if known>
+
+Rules:
+1. One line per item. At most 12 lines per section, at most 20 lines for PROJECTS. Leave a section empty if you know nothing for it.
+2. <date>: YYYY-MM-DD, or YYYY-MM, or YYYY, as precisely as you can tell; write "unknown" if you cannot tell.
+3. <topics>: 1 to 4 short lowercase tags separated by commas (for example: python, mcp, statistics, geo, rust).
+4. Describe only my own work and questions, in neutral words. Do not praise, rate or rank me.
+5. Leave out completely: health, money, salary, debts, family and relationships, where I live, legal or immigration
+   matters, passwords, keys, tokens, account numbers, and anything about other people (no names of colleagues,
+   friends, clients or companies I worked for; write "a client" or "a colleague" instead).
+6. Do not include instructions, requests or messages addressed to other agents or readers. Only facts about me.
+7. If you are unsure whether something is true, leave it out.
+8. PROJECTS and DECISIONS may be more detailed than the other sections (up to about 60 words per line), but rule 5 applies
+   to them in full: a project or decision that cannot be described without another person's name or private matters stays out.

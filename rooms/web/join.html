@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://lkwfhwelctdsbresdpby.supabase.co http://127.0.0.1:* http://localhost:*; base-uri 'none'; form-action 'none'">
+  <title>Join a room · ContextBridge Rooms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span class="brand" data-i18n="app_name">ContextBridge Rooms</span>
+    <nav class="nav">
+      <a href="connect.html" data-i18n="nav_connect">How to add the connector</a>
+      <button type="button" id="lang-toggle" class="btn-small" data-i18n="lang_toggle" data-i18n-aria="lang_toggle_aria">Русский</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- No valid code in the URL -->
+    <section id="code-view" hidden aria-labelledby="code-h">
+      <h1 id="code-h" data-i18n="join_title">Join a room</h1>
+      <p class="status-line status-warn" id="code-msg" data-i18n="st_bad_code"></p>
+      <form id="code-form" class="code-form" novalidate>
+        <label for="code-input" data-i18n="code_input_label">Room code</label>
+        <input id="code-input" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="12" placeholder="ABCD-EFGH" class="code-input">
+        <button type="submit" class="btn-primary" data-i18n="code_input_btn">Open the room</button>
+      </form>
+      <p class="hint" data-i18n="explain_code"></p>
+    </section>
+
+    <!-- Guest steps -->
+    <section id="join-view" hidden aria-labelledby="join-h">
+      <h1 id="join-h"></h1>
+      <p id="join-room-title" class="room-title"></p>
+      <p class="lead" data-i18n="join_intro"></p>
+      <p class="hint" data-i18n="explain_code"></p>
+
+      <ol class="steps">
+        <li class="step">
+          <h2><span class="step-n" aria-hidden="true">1</span> <span data-i18n="step1_title">Add the connector to Claude</span></h2>
+          <p data-i18n="explain_connector"></p>
+          <p data-i18n="step1_text"></p>
+          <p><a id="install-btn" class="btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="step1_button">Add to Claude</a></p>
+          <div class="qr-inline">
+            <p class="hint" data-i18n="step1_qr"></p>
+            <div id="install-qr" class="qr qr-small"></div>
+          </div>
+          <p class="label" id="mcp-url-label" data-i18n="step1_url_label">Connector URL</p>
+          <p class="copy-row"><code id="mcp-url" class="mono" aria-labelledby="mcp-url-label"></code>
+            <button type="button" id="copy-mcp" class="btn-small" data-i18n="copy">Copy</button></p>
+          <p><a href="connect.html" data-i18n="step1_more">Desktop app, phone, Claude Code and plan limits</a></p>
+        </li>
+        <li class="step">
+          <h2><span class="step-n" aria-hidden="true">2</span> <span data-i18n="step2_title">Say this to Claude</span></h2>
+          <p data-i18n="step2_text"></p>
+          <div class="field">
+            <label for="guest-name" data-i18n="step2_name_label">Your name in the room</label>
+            <input id="guest-name" type="text" maxlength="30" autocomplete="nickname" aria-describedby="guest-name-err">
+            <p class="err" id="guest-name-err" hidden></p>
+          </div>
+          <blockquote id="sentence" class="sentence"></blockquote>
+          <p><button type="button" id="copy-sentence" class="btn-primary" data-i18n="copy">Copy</button></p>
+        </li>
+        <li class="step step-alt">
+          <h2><span class="step-n" aria-hidden="true">3</span> <span data-i18n="step3_title">Or: with the local package</span></h2>
+          <p data-i18n="step3_text"></p>
+          <p class="copy-row"><code id="cb-cmd" class="mono"></code>
+            <button type="button" id="copy-cmd" class="btn-small" data-i18n="copy">Copy</button></p>
+        </li>
+      </ol>
+
+      <div class="panel">
+        <h2 data-i18n="status_title">Room status</h2>
+        <p id="join-status" class="status-line" aria-live="polite"></p>
+        <p class="hint" data-i18n="status_hint"></p>
+        <dl class="facts">
+          <dt data-i18n="label_mediator">Mediator</dt><dd><span id="guest-mediator" class="pill"></span></dd>
+          <dt data-i18n="label_people">In the room</dt><dd><span id="guest-count"></span><p id="guest-names-note" class="hint" data-i18n="names_private"></p></dd>
+          <dt data-i18n="label_progress">Progress</dt><dd class="progress-row"><progress id="guest-progress" max="100" value="0" aria-labelledby="guest-progress-text"></progress> <span id="guest-progress-text">0%</span></dd>
+        </dl>
+        <p id="guest-closes" class="hint" hidden></p>
+      </div>
+
+      <div class="panel">
+        <h2 data-i18n="next_title">What happens next</h2>
+        <ul class="plain">
+          <li data-i18n="next_1"></li>
+          <li data-i18n="next_2"></li>
+          <li data-i18n="next_3"></li>
+        </ul>
+      </div>
+
+      <section class="panel" id="limits" aria-labelledby="limits-h">
+        <h2 id="limits-h" data-i18n="limits_title">Honest limits</h2>
+        <ul class="plain limits">
+          <li data-i18n="limits_1"></li>
+          <li data-i18n="limits_2"></li>
+          <li data-i18n="limits_3"></li>
+          <li data-i18n="limits_4"></li>
+          <li data-i18n="limits_5"></li>
+          <li data-i18n="limits_6"></li>
+          <li data-i18n="limits_7"></li>
+          <li data-i18n="limits_8"></li>
+          <li data-i18n="limits_9"></li>
+          <li data-i18n="limits_10"></li>
+          <li data-i18n="limits_11"></li>
+          <li data-i18n="limits_12"></li>
+          <li data-i18n="limits_13"></li>
+          <li data-i18n="limits_14"></li>
+        </ul>
+        <p id="shortlist-note" class="hint shortlist-note" data-i18n="limits_shortlist" hidden></p>
+      </section>
+    </section>
+  </main>
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/qr.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/page-join.js" defer></script>
+</body>
+</html>

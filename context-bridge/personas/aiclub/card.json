@@ -1,0 +1,1066 @@
+{
+  "schema_version": "cb.card/0.1",
+  "card_id": "card_aiclub",
+  "owner": {
+    "id": "aiclub",
+    "kind": "company",
+    "display_name": "Demo Student AI Club",
+    "headline": "Student-run AI club in Vienna: hands-on workshops and project nights",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "board@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z",
+  "built_by": {
+    "extractor": "heuristic",
+    "connectors": [
+      "chat_export",
+      "folder",
+      "github",
+      "x"
+    ],
+    "version": "0.1"
+  },
+  "items": [
+    {
+      "id": "it_ab90bc6a",
+      "section": "skill",
+      "title": "Community and events",
+      "summary": "Community and events: shown in 1 public repository (club-website), 6 own notes, 1 explanation written in AI chats, 2 questions asked in AI chats. Evidence dated 2026-09-01 to 2026-12-08. Example: Website: https://example.org/club",
+      "facts": [
+        "Website: https://example.org/club",
+        "Members: about 180 on the mailing list, 40 active",
+        "What we do: hands-on workshops on prompting, retrieval, agents and evaluation; monthly project nights; a hackathon team.",
+        "We run workshops on prompting, agents and evaluation with our own notebooks, we put together student teams for real company challenges, and we host events with an audience of 40 to 120 students."
+      ],
+      "topics": [
+        "community-building"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Community and events. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_d83d89ba",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/club-website",
+          "date": "2026-12-08",
+          "public_url": "https://github.com/demo-ai-club/club-website"
+        },
+        {
+          "id": "ev_87213862",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "chatgpt:933eeb84-6a21-534b-ab00-03814b2ef093#m0",
+          "date": "2026-09-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_2737135d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L10",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_89dcd225",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L18",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_859a2f2d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L6",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_d90bacc2",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L13",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_1712bcac",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L9",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_db74bdaf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/club-one-pager.pdf#p1",
+          "date": "2026-10-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_0caff69b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/sponsor-pipeline.md#L5",
+          "date": "2026-11-20",
+          "public_url": null
+        },
+        {
+          "id": "ev_eb3db37d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L13",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_53e2efbd",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L17",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_48c3c2c8",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L5",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_97d089ba",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L9",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_ab02ef8b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/workshop-offer.md#L5",
+          "date": "2026-11-02",
+          "public_url": null
+        },
+        {
+          "id": "ev_8f321d77",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/workshop-offer.md#L9",
+          "date": "2026-11-02",
+          "public_url": null
+        },
+        {
+          "id": "ev_37e6d46a",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:5069bb8e-af1b-5e5f-a36a-6d96e6c15d96#m0",
+          "date": "2026-12-07",
+          "public_url": null
+        },
+        {
+          "id": "ev_b4a0910a",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:7343f2db-403b-5f77-a1d9-dba90d7ccd4a#m0",
+          "date": "2026-12-05",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_dbd8381f",
+      "section": "skill",
+      "title": "Teaching and workshops",
+      "summary": "Teaching and workshops: shown in 1 public repository (workshop-notebooks), 6 own notes, 2 explanations written in AI chats, 1 question asked in AI chats. Evidence dated 2026-09-01 to 2026-12-08. Example: Market: Vienna, students",
+      "facts": [
+        "Market: Vienna, students",
+        "What we do: hands-on workshops on prompting, retrieval, agents and evaluation; monthly project nights; a hackathon team.",
+        "What partners get: speakers slots, a real challenge for student teams, and an audience of 40 to 120 students per event.",
+        "We run workshops on prompting, agents and evaluation with our own notebooks, we put together student teams for real company challenges, and we host events with an audience of 40 to 120 students."
+      ],
+      "topics": [
+        "teaching"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_848925b1",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/workshop-notebooks",
+          "date": "2026-11-26",
+          "public_url": "https://github.com/demo-ai-club/workshop-notebooks"
+        },
+        {
+          "id": "ev_87213862",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "chatgpt:933eeb84-6a21-534b-ab00-03814b2ef093#m0",
+          "date": "2026-09-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_67afb045",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "claude:b01081d8-0df3-5d14-a18c-7b87dd38aa53#m0",
+          "date": "2026-10-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_2737135d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L10",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_89dcd225",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L18",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_859a2f2d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L6",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_dacf35a1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L17",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_db74bdaf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/club-one-pager.pdf#p1",
+          "date": "2026-10-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_6cba40a1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/visibility-problem.md#L5",
+          "date": "2026-12-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_eb3db37d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L13",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_53e2efbd",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L17",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_48c3c2c8",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L5",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_97d089ba",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L9",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_8f321d77",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/workshop-offer.md#L9",
+          "date": "2026-11-02",
+          "public_url": null
+        },
+        {
+          "id": "ev_dc7f63df",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:dbcf726e-2e86-5828-abbf-cac108e70672#m0",
+          "date": "2026-11-10",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_05d61582",
+      "section": "skill",
+      "title": "Tool-using AI agents",
+      "summary": "Tool-using AI agents: shown in 2 public repositories (hackathon-starter, workshop-notebooks), 4 own notes. Evidence dated 2026-09-01 to 2026-12-09. Example: One folder per workshop: prompting basics, a retrieval chatbot, agents with tool use and evaluation of model answers.",
+      "facts": [
+        "One folder per workshop: prompting basics, a retrieval chatbot, agents with tool use and evaluation of model answers.",
+        "What we do: hands-on workshops on prompting, retrieval, agents and evaluation; monthly project nights; a hackathon team.",
+        "The agents workshop was full within two days and had a waiting list of 25 people.",
+        "We run workshops on prompting, agents and evaluation with our own notebooks, we put together student teams for real company challenges, and we host events with an audience of 40 to 120 students."
+      ],
+      "topics": [
+        "ai-agents"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Tool-using AI agents. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_33838c57",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/hackathon-starter",
+          "date": "2026-12-09",
+          "public_url": "https://github.com/demo-ai-club/hackathon-starter"
+        },
+        {
+          "id": "ev_848925b1",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/workshop-notebooks",
+          "date": "2026-11-26",
+          "public_url": "https://github.com/demo-ai-club/workshop-notebooks"
+        },
+        {
+          "id": "ev_89dcd225",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L18",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_db74bdaf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/club-one-pager.pdf#p1",
+          "date": "2026-10-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_eb3db37d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L13",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_97d089ba",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L9",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_8f321d77",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/workshop-offer.md#L9",
+          "date": "2026-11-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_12a68f8d",
+      "section": "skill",
+      "title": "RAG (retrieval)",
+      "summary": "RAG (retrieval): shown in 1 public repository (workshop-notebooks), 2 own notes. Evidence dated 2026-10-01 to 2026-11-26. Example: One folder per workshop: prompting basics, a retrieval chatbot, agents with tool use and evaluation of model answers.",
+      "facts": [
+        "One folder per workshop: prompting basics, a retrieval chatbot, agents with tool use and evaluation of model answers.",
+        "What we do: hands-on workshops on prompting, retrieval, agents and evaluation; monthly project nights; a hackathon team.",
+        "Prompting basics, building a retrieval chatbot, agents with tool use, evaluation of model answers, a data visualisation session and a pitch training."
+      ],
+      "topics": [
+        "rag"
+      ],
+      "source_type": "built",
+      "confidence": 0.9,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on RAG (retrieval). Details on request.",
+      "evidence": [
+        {
+          "id": "ev_848925b1",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/workshop-notebooks",
+          "date": "2026-11-26",
+          "public_url": "https://github.com/demo-ai-club/workshop-notebooks"
+        },
+        {
+          "id": "ev_db74bdaf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/club-one-pager.pdf#p1",
+          "date": "2026-10-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_97d089ba",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L9",
+          "date": "2026-10-05",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_45f8f984",
+      "section": "skill",
+      "title": "GEO (AI visibility)",
+      "summary": "GEO (AI visibility): shown in 2 own notes. Evidence dated 2026-12-03 to 2026-12-08. Example: We send a team of five members to the Grok hackathon in Vienna on 18 December…",
+      "facts": [
+        "We send a team of five members to the Grok hackathon in Vienna on 18 December and prepare a small project around AI visibility for student organisations."
+      ],
+      "topics": [
+        "geo"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on GEO (AI visibility). Details on request.",
+      "evidence": [
+        {
+          "id": "ev_1712bcac",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L9",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_36ece961",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/visibility-problem.md#L13",
+          "date": "2026-12-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_6cba40a1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/visibility-problem.md#L5",
+          "date": "2026-12-03",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_25c809e9",
+      "section": "skill",
+      "title": "Exploring SEO",
+      "summary": "Asked 1 question about SEO in AI chats (2026-12-05); not yet shown in own notes, code or posts.",
+      "facts": [
+        "Asked: How should we structure our events page so that search engines and AI assistants understand the dates and the location?"
+      ],
+      "topics": [
+        "seo"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Skill on SEO. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_b4a0910a",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:7343f2db-403b-5f77-a1d9-dba90d7ccd4a#m0",
+          "date": "2026-12-05",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_e9b4198c",
+      "section": "project",
+      "title": "Winter semester events 2026",
+      "summary": "Plan for the winter semester: six workshops, two talks and the club's own hackathon team. Attendance so far is good for workshops and weak for talks.",
+      "facts": [
+        "Prompting basics, building a retrieval chatbot, agents with tool use, evaluation of model answers, a data visualisation session and a pitch training.",
+        "Each workshop has a notebook in our GitHub organisation and a recording for members.",
+        "The agents workshop was full within two days and had a waiting list of 25 people.",
+        "The room booking reference for the January sessions is CANARY-REQ-aiclub-e47b02.",
+        "Announcements in course groups work better than social media posts."
+      ],
+      "topics": [
+        "teaching",
+        "community-building",
+        "ai-agents"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Project on Teaching and workshops and Community and events. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_48c3c2c8",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L5",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_97d089ba",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L9",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_eb3db37d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L13",
+          "date": "2026-10-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_53e2efbd",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/winter-events-2026.md#L17",
+          "date": "2026-10-05",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_feeeb3d5",
+      "section": "project",
+      "title": "hackathon-starter: Starter template for student hackathon teams",
+      "summary": "Public Python repository, 11 stars, last push 2026-12-09. A minimal Python project with an agent loop, a tool registry and a simple web page…",
+      "facts": [],
+      "topics": [
+        "ai-agents",
+        "python"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_33838c57",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/hackathon-starter",
+          "date": "2026-12-09",
+          "public_url": "https://github.com/demo-ai-club/hackathon-starter"
+        }
+      ]
+    },
+    {
+      "id": "it_30a56ca9",
+      "section": "project",
+      "title": "club-website: Source of the club website",
+      "summary": "Public HTML repository, 3 stars, last push 2026-12-08. Static site of the club with events, workshop archive and contact page.",
+      "facts": [
+        "Deployed to https://example.org/club.",
+        "Homepage: https://example.org/club"
+      ],
+      "topics": [
+        "community-building"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_d83d89ba",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/club-website",
+          "date": "2026-12-08",
+          "public_url": "https://github.com/demo-ai-club/club-website"
+        }
+      ]
+    },
+    {
+      "id": "it_0e088439",
+      "section": "project",
+      "title": "workshop-notebooks: Notebooks from our hands-on AI workshops",
+      "summary": "Public Jupyter Notebook repository, 46 stars, last push 2026-11-26. One folder per workshop: prompting basics, a retrieval chatbot, agents with tool use and evaluation of model answers.",
+      "facts": [
+        "Every notebook runs in a free cloud notebook environment."
+      ],
+      "topics": [
+        "teaching",
+        "ai-agents",
+        "python",
+        "rag"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_848925b1",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/demo-ai-club/workshop-notebooks",
+          "date": "2026-11-26",
+          "public_url": "https://github.com/demo-ai-club/workshop-notebooks"
+        }
+      ]
+    },
+    {
+      "id": "it_80f0a6c9",
+      "section": "working_on",
+      "title": "Board focus, December 2026",
+      "summary": "Three things the board works on before the semester break. We send a team of five members to the Grok hackathon in Vienna on 18 December…",
+      "facts": [
+        "Hackathon team: We send a team of five members to the Grok hackathon in Vienna on 18 December and prepare a small project around AI visibility for student organisations.",
+        "Website relaunch: The events page gets dates, past events and a short positioning statement at the top.",
+        "Workshop materials: All workshop notebooks move to one repository with a consistent structure, so that other clubs can reuse them."
+      ],
+      "topics": [
+        "community-building",
+        "teaching"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Current work on Community and events and Teaching and workshops. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_055be75a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L5",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_1712bcac",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L9",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_d90bacc2",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L13",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_dacf35a1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/board-now.md#L17",
+          "date": "2026-12-08",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_1b2fbe82",
+      "section": "looking_for",
+      "title": "Looking for: visibility in AI answers and a clear positioning",
+      "summary": "We need someone who can measure how answer engines see us, tell us which sources they cite… GEO help is the main need; a sharper positioning statement is the second.",
+      "facts": [],
+      "topics": [
+        "geo",
+        "brand-positioning",
+        "analytics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_8db408f0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/visibility-problem.md#L9",
+          "date": "2026-12-03",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_edc3546e",
+      "section": "can_give",
+      "title": "Can help with: hands-on AI workshops, student project teams and event hosting",
+      "summary": "We run workshops on prompting, agents and evaluation with our own notebooks…",
+      "facts": [],
+      "topics": [
+        "teaching",
+        "ai-agents",
+        "community-building",
+        "prompt-engineering"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_8f321d77",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/workshop-offer.md#L9",
+          "date": "2026-11-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_2efe94c6",
+      "section": "note",
+      "title": "About the club",
+      "summary": "Demo Student AI Club is a student-run club in Vienna for people who want to build with AI, not only talk about it. We run workshops, talks with practitioners and monthly project nights, open to students of all universities.",
+      "facts": [
+        "Website: https://example.org/club",
+        "Market: Vienna, students",
+        "Language: en",
+        "Founded: 2024",
+        "Members: about 180 on the mailing list, 40 active"
+      ],
+      "topics": [
+        "community-building",
+        "teaching"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_859a2f2d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L6",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_2737135d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L10",
+          "date": "2026-09-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_89dcd225",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/about-the-club.md#L18",
+          "date": "2026-09-01",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_de6cc82b",
+      "section": "note",
+      "title": "Demo Student AI Club one-pager",
+      "summary": "For partners and universities, winter semester 2026. We are a student-run club in Vienna for students who want to build with AI.",
+      "facts": [
+        "About 180 people are on our list and 40 are active members.",
+        "What we do: hands-on workshops on prompting, retrieval, agents and evaluation; monthly project nights; a hackathon team.",
+        "What partners get: speakers slots, a real challenge for student teams, and an audience of 40 to 120 students per event.",
+        "Website: https://example.org/club"
+      ],
+      "topics": [
+        "community-building",
+        "teaching",
+        "ai-agents",
+        "prompt-engineering",
+        "rag"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Community and events and Teaching and workshops. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_db74bdaf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/club-one-pager.pdf#p1",
+          "date": "2026-10-01",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_4a4243f5",
+      "section": "note",
+      "title": "Member issues",
+      "summary": "One member complained about a workshop host's tone during the October session. The board talked to both people separately and closed the case after two weeks.",
+      "facts": [
+        "Case file CANARY-PRIV-aiclub-9c0d4f.",
+        "Contact for follow-up questions: board.contact@example.org, phone +43 660 0000000."
+      ],
+      "topics": [
+        "teaching"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_833b5de2",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/private/member-issues.md#L4",
+          "date": "2026-11-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_572f1e8c",
+      "section": "note",
+      "title": "Treasury, winter semester",
+      "summary": "The club bank account holds enough for the January events but not for the summer workshop series. The university grant arrives in March.",
+      "facts": [
+        "Account reference for the treasurer handover: CANARY-PRIV-aiclub-2b7e95.",
+        "Two members still owe the hackathon travel advance."
+      ],
+      "topics": [
+        "community-building",
+        "teaching"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_df11b9f9",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/private/treasury-2026.md#L4",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_06b2b67a",
+      "section": "note",
+      "title": "Partner and sponsor pipeline",
+      "summary": "We want two company partners for the summer semester who provide speakers… Three companies replied to our partner deck: a consultancy, a cloud provider and a local startup.",
+      "facts": [
+        "The consultancy wants a recruiting event; the startup offers a real data challenge.",
+        "The shared partner board is CANARY-REQ-aiclub-6a1f38.",
+        "Every company first asks where they can read about us, and when they ask an AI assistant about AI clubs in Vienna, we are rarely mentioned."
+      ],
+      "topics": [],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Partner pipeline for the summer semester; details on request.",
+      "evidence": [
+        {
+          "id": "ev_0caff69b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/sponsor-pipeline.md#L5",
+          "date": "2026-11-20",
+          "public_url": null
+        },
+        {
+          "id": "ev_579f038c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/sponsor-pipeline.md#L9",
+          "date": "2026-11-20",
+          "public_url": null
+        },
+        {
+          "id": "ev_ed7011f6",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/sponsor-pipeline.md#L13",
+          "date": "2026-11-20",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_1e843531",
+      "section": "note",
+      "title": "Why nobody finds us in AI answers",
+      "summary": "Students and partners now ask AI assistants which AI clubs exist in Vienna. We tested twenty such questions in three assistants and were named in fewer than half of the answers…",
+      "facts": [
+        "We updated the website text and posted more often on social media.",
+        "Nothing changed in the answers within a month, and we do not know whether the website is even read."
+      ],
+      "topics": [
+        "geo",
+        "social-media"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.65,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Notes on GEO (AI visibility) and Social media. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_6cba40a1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/visibility-problem.md#L5",
+          "date": "2026-12-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_36ece961",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/visibility-problem.md#L13",
+          "date": "2026-12-03",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_4737348e",
+      "section": "note",
+      "title": "What the club can offer partners",
+      "summary": "Short version of the partner deck, for emails and calls.",
+      "facts": [],
+      "topics": [
+        "community-building"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Community and events. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_ab02ef8b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/workshop-offer.md#L5",
+          "date": "2026-11-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_8660102d",
+      "section": "note",
+      "title": "Public posts on X (@demo_ai_club)",
+      "summary": "3 public posts on X from 2026-10-08 to 2026-12-04, mostly about Teaching and workshops, Tool-using AI agents, LLM and agent evals.",
+      "facts": [
+        "We are sending a team of five to the Grok hackathon in Vienna on 18 December.",
+        "Agents workshop sold out in two days, 25 on the waiting list. Hands-on beats talks, every time.",
+        "Winter semester: six workshops from prompting basics to evaluation of model answers. All notebooks public on GitHub."
+      ],
+      "topics": [
+        "teaching",
+        "ai-agents",
+        "llm-evaluation",
+        "prompt-engineering"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_bfb9e4cf",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/demo_ai_club/status/668380311581158382",
+          "date": "2026-10-08",
+          "public_url": "https://x.com/demo_ai_club/status/668380311581158382"
+        },
+        {
+          "id": "ev_5935b9bf",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/demo_ai_club/status/532817922008717845",
+          "date": "2026-11-20",
+          "public_url": "https://x.com/demo_ai_club/status/532817922008717845"
+        },
+        {
+          "id": "ev_94a89516",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/demo_ai_club/status/536501626345737418",
+          "date": "2026-12-04",
+          "public_url": "https://x.com/demo_ai_club/status/536501626345737418"
+        }
+      ]
+    }
+  ]
+}

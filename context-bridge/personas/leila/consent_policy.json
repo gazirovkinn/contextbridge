@@ -1,0 +1,15 @@
+{
+  "_comment": "Approves agents asking about her methods topics; asks otherwise.",
+  "rules": [
+    {
+      "audience_prefix": "agent:",
+      "topics_any": [
+        "experiment-design",
+        "statistics",
+        "jtbd"
+      ],
+      "decision": "approve"
+    }
+  ],
+  "default": "ask"
+}

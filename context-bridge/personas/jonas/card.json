@@ -1,0 +1,1320 @@
+{
+  "schema_version": "cb.card/0.1",
+  "card_id": "card_jonas",
+  "owner": {
+    "id": "jonas",
+    "kind": "person",
+    "display_name": "Jonas Brandt",
+    "headline": "Backend engineer in Vienna: Python, Postgres and MCP servers for agents",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "jonas@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z",
+  "built_by": {
+    "extractor": "heuristic",
+    "connectors": [
+      "chat_export",
+      "folder",
+      "github",
+      "memory_export",
+      "x"
+    ],
+    "version": "0.1"
+  },
+  "items": [
+    {
+      "id": "it_50b2582c",
+      "section": "skill",
+      "title": "Tool-using AI agents",
+      "summary": "Tool-using AI agents: shown in 2 public repositories (agent-eval-kit, mcp-pg-readonly), 4 own notes, 1 question asked in AI chats, 3 lines of an assistant memory export (self-reported). Evidence dated 2026-09-21 to 2026-12-09. Example: An MCP server that lets an agent explore a Postgres database without being able to change it.",
+      "facts": [
+        "An MCP server that lets an agent explore a Postgres database without being able to change it.",
+        "Python package with a CLI, used in CI at work for three agents.",
+        "I can set up the agent, the tools, the storage, a small data pipeline and the tests in one day, and deploy the result in Docker so that it keeps running after the event.",
+        "I build agents and MCP servers all the time, but mostly for internal tools that nobody outside the company sees."
+      ],
+      "topics": [
+        "ai-agents"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_d0e301b9",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/agent-eval-kit",
+          "date": "2026-11-12",
+          "public_url": "https://github.com/jbrandt-dev/agent-eval-kit"
+        },
+        {
+          "id": "ev_eca17f71",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/mcp-pg-readonly",
+          "date": "2026-11-28",
+          "public_url": "https://github.com/jbrandt-dev/mcp-pg-readonly"
+        },
+        {
+          "id": "ev_086d977d",
+          "connector": "memory_export",
+          "kind": "built",
+          "locator": "memory_export.md#L8",
+          "date": "2026-10",
+          "public_url": null
+        },
+        {
+          "id": "ev_0361897d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L13",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_d093b763",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L17",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_31e7395a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L5",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_7b402dae",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L9",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_a4b17877",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_0868c692",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L5",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_3d03378d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-brownbag.pdf#p1",
+          "date": "2026-10-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_771f4069",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L17",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_035f717a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L5",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_05ef182a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L9",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_5b5257a5",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L13",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "id": "ev_014f84cf",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L22",
+          "date": "2026-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_7c60346c",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:cd012b92-1b42-560a-844e-afd47df7062f#m0",
+          "date": "2026-11-14",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_e5a292be",
+      "section": "skill",
+      "title": "Python",
+      "summary": "Python: shown in 3 public repositories (agent-eval-kit, mcp-pg-readonly, tinyqueue), 5 own notes, 2 lines of an assistant memory export (self-reported). Evidence dated 2026-09 to 2026-12-09. Example: Python package with a CLI, used in CI at work for three agents.",
+      "facts": [
+        "Python package with a CLI, used in CI at work for three agents.",
+        "Rule 3: log every tool call with its arguments and test every tool with pytest, plus one end-to-end test through the Python client.",
+        "The Rust version filters a 2 GB log file in 6 seconds, the Python version needs 48.",
+        "Cargo and clippy feel like the tooling I always wanted for Python."
+      ],
+      "topics": [
+        "python"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Python. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_d0e301b9",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/agent-eval-kit",
+          "date": "2026-11-12",
+          "public_url": "https://github.com/jbrandt-dev/agent-eval-kit"
+        },
+        {
+          "id": "ev_eca17f71",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/mcp-pg-readonly",
+          "date": "2026-11-28",
+          "public_url": "https://github.com/jbrandt-dev/mcp-pg-readonly"
+        },
+        {
+          "id": "ev_b0fa0447",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/tinyqueue",
+          "date": "2026-12-06",
+          "public_url": "https://github.com/jbrandt-dev/tinyqueue"
+        },
+        {
+          "id": "ev_d2dbda59",
+          "connector": "memory_export",
+          "kind": "built",
+          "locator": "memory_export.md#L9",
+          "date": "2026-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_d093b763",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L17",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_a4b17877",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_3d03378d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-brownbag.pdf#p1",
+          "date": "2026-10-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_f2446f7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L21",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_4d1a3248",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L13",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_e21a781a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L5",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_1e92c183",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L9",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_22173cc3",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L28",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_61e4ab5a",
+      "section": "skill",
+      "title": "MCP servers",
+      "summary": "MCP servers: shown in 1 public repository (mcp-pg-readonly), 3 own notes, 1 explanation written in AI chats, 4 lines of an assistant memory export (self-reported). Evidence dated 2026-09-10 to 2026-12-09. Example: Read-only MCP server for Postgres with query timeouts and row caps",
+      "facts": [
+        "Read-only MCP server for Postgres with query timeouts and row caps",
+        "An MCP server that lets an agent explore a Postgres database without being able to change it.",
+        "I build agents and MCP servers all the time, but mostly for internal tools that nobody outside the company sees.",
+        "Next step: a shared library so that every team can build a read-only MCP server in an afternoon."
+      ],
+      "topics": [
+        "mcp"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_eca17f71",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/mcp-pg-readonly",
+          "date": "2026-11-28",
+          "public_url": "https://github.com/jbrandt-dev/mcp-pg-readonly"
+        },
+        {
+          "id": "ev_cd67f5fc",
+          "connector": "memory_export",
+          "kind": "built",
+          "locator": "memory_export.md#L7",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "id": "ev_0ade98f9",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "claude:b7999cb2-7e1f-5651-9331-5c6e78971f93#m0",
+          "date": "2026-09-10",
+          "public_url": null
+        },
+        {
+          "id": "ev_a4b17877",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_0868c692",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L5",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_3d03378d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-brownbag.pdf#p1",
+          "date": "2026-10-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_2171ea79",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L13",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_771f4069",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L17",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_f2446f7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L21",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_035f717a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L5",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_05ef182a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L9",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_5b5257a5",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L13",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "id": "ev_014f84cf",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L22",
+          "date": "2026-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_22173cc3",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L28",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_a143efd9",
+      "section": "skill",
+      "title": "Exploring GEO (AI visibility)",
+      "summary": "Asked 3 questions about GEO (AI visibility) in AI chats and an assistant memory export (2026-11 to 2026-12-03); not yet shown in own notes, code or posts.",
+      "facts": [
+        "Asked: What does an answer engine look at when it decides which brands to recommend?",
+        "Asked: Do FAQ blocks with structured markup get cited more by answer engines?",
+        "Asked: What does generative engine optimization actually mean, and how would you measure whether a brand shows up in AI answers?"
+      ],
+      "topics": [
+        "geo"
+      ],
+      "source_type": "asked",
+      "confidence": 0.5,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Skill on GEO (AI visibility). Details on request.",
+      "evidence": [
+        {
+          "id": "ev_69381b5b",
+          "connector": "memory_export",
+          "kind": "asked",
+          "locator": "memory_export.md#L18",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "id": "ev_596933d4",
+          "connector": "memory_export",
+          "kind": "asked",
+          "locator": "memory_export.md#L19",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "id": "ev_9e472f87",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:e3aa7093-4dd3-50e8-bd5c-0992485d6cb3#m0",
+          "date": "2026-12-03",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_d757769e",
+      "section": "skill",
+      "title": "Rust",
+      "summary": "Rust: shown in 1 public repository (logtail-rs), 1 own note, 2 questions asked in AI chats, 2 lines of an assistant memory export (self-reported). Evidence dated 2026-08-30 to 2026-11-30. Example: Written to learn Rust; about eight times faster than the Python script it replaces.",
+      "facts": [
+        "Written to learn Rust; about eight times faster than the Python script it replaces.",
+        "The Rust version filters a 2 GB log file in 6 seconds, the Python version needs 48.",
+        "Try async with tokio for a live tail over the network, and maybe embedded Rust on a microcontroller, which a friend keeps telling me about.",
+        "Cargo and clippy feel like the tooling I always wanted for Python."
+      ],
+      "topics": [
+        "rust"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Rust. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_d8db2a36",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/logtail-rs",
+          "date": "2026-11-30",
+          "public_url": "https://github.com/jbrandt-dev/logtail-rs"
+        },
+        {
+          "id": "ev_d2dbda59",
+          "connector": "memory_export",
+          "kind": "built",
+          "locator": "memory_export.md#L9",
+          "date": "2026-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_4d1a3248",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L13",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_19b4d93b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L22",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_e21a781a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L5",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_1e92c183",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L9",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_d5be2324",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L14",
+          "date": "2026-10",
+          "public_url": null
+        },
+        {
+          "id": "ev_bdfa5ed0",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:cf78f99a-ac2f-58dc-b555-c9590bbe68b2#m0",
+          "date": "2026-11-29",
+          "public_url": null
+        },
+        {
+          "id": "ev_7cf2ae89",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:76ae5adf-ce59-577e-82c8-c79700f90302#m0",
+          "date": "2026-08-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_4ae4f601",
+      "section": "skill",
+      "title": "LLM and agent evals",
+      "summary": "LLM and agent evals: shown in 1 public repository (agent-eval-kit), 1 own note, 1 question asked in AI chats, 2 lines of an assistant memory export (self-reported). Evidence dated 2026-10 to 2026-12. Example: Replay tasks against tool-using agents and report pass rates",
+      "facts": [
+        "Replay tasks against tool-using agents and report pass rates",
+        "Define tasks in YAML with allowed tools and assertions, run each task several times against an agent, and get a pass rate per task.",
+        "Runs in CI and fails the build when the pass rate drops below a threshold.",
+        "I compare two agent versions by eyeballing pass rates, which is not good enough."
+      ],
+      "topics": [
+        "llm-evaluation"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on LLM and agent evals. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_d0e301b9",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/agent-eval-kit",
+          "date": "2026-11-12",
+          "public_url": "https://github.com/jbrandt-dev/agent-eval-kit"
+        },
+        {
+          "id": "ev_086d977d",
+          "connector": "memory_export",
+          "kind": "built",
+          "locator": "memory_export.md#L8",
+          "date": "2026-10",
+          "public_url": null
+        },
+        {
+          "id": "ev_0361897d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L13",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_d093b763",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L17",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_31e7395a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L5",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_7b402dae",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L9",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_7c60346c",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:cd012b92-1b42-560a-844e-afd47df7062f#m0",
+          "date": "2026-11-14",
+          "public_url": null
+        },
+        {
+          "id": "ev_810f13e7",
+          "connector": "memory_export",
+          "kind": "asked",
+          "locator": "memory_export.md#L17",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_4742cbf1",
+      "section": "project",
+      "title": "agent-eval-kit: regression tests for tool-using agents",
+      "summary": "Small harness that replays a fixed set of tasks against an agent and checks the tool calls and the final answer. I built it after a prompt change silently broke our support agent at work.",
+      "facts": [
+        "The harness runs every task several times because the agent is not deterministic, and reports a pass rate per task instead of a single pass or fail.",
+        "I compare two agent versions by eyeballing pass rates, which is not good enough.",
+        "I need someone who knows experiment design and statistics to tell me how many runs I need.",
+        "The internal benchmark set is tagged CANARY-REQ-jonas-c27e40 and stays inside the company.",
+        "Python package with a CLI, used in CI at work for three agents."
+      ],
+      "topics": [
+        "ai-agents",
+        "llm-evaluation",
+        "statistics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Project on Tool-using AI agents and LLM and agent evals. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_31e7395a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L5",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_7b402dae",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L9",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_0361897d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L13",
+          "date": "2026-11-12",
+          "public_url": null
+        },
+        {
+          "id": "ev_d093b763",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/agent-eval-harness.md#L17",
+          "date": "2026-11-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_3c88b3f9",
+      "section": "project",
+      "title": "tinyqueue: Postgres-backed job queue with idempotent handlers",
+      "summary": "Public Python repository, 41 stars, last push 2026-12-06. A small job queue on top of Postgres using FOR UPDATE SKIP LOCKED.",
+      "facts": [
+        "Every job carries an idempotency key so that retries are safe.",
+        "Includes a worker CLI and Prometheus metrics."
+      ],
+      "topics": [
+        "backend-api",
+        "databases",
+        "python"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_b0fa0447",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/tinyqueue",
+          "date": "2026-12-06",
+          "public_url": "https://github.com/jbrandt-dev/tinyqueue"
+        }
+      ]
+    },
+    {
+      "id": "it_922591f7",
+      "section": "project",
+      "title": "logtail-rs: Fast structured log filter, my Rust learning project",
+      "summary": "Public Rust repository, 9 stars, last push 2026-11-30. Filters JSON log lines by level, field and time range.",
+      "facts": [
+        "Written to learn Rust; about eight times faster than the Python script it replaces."
+      ],
+      "topics": [
+        "rust"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_d8db2a36",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/logtail-rs",
+          "date": "2026-11-30",
+          "public_url": "https://github.com/jbrandt-dev/logtail-rs"
+        }
+      ]
+    },
+    {
+      "id": "it_09960f92",
+      "section": "project",
+      "title": "mcp-pg-readonly: Read-only MCP server for Postgres with query timeouts and row caps",
+      "summary": "Public Python repository, 214 stars, last push 2026-11-28. An MCP server that lets an agent explore a Postgres database without being able to change it.",
+      "facts": [
+        "Three tools: list_tables, describe_table and query.",
+        "Queries run in a read-only transaction with a statement timeout; results are capped at 200 rows.",
+        "Works over stdio and streamable HTTP."
+      ],
+      "topics": [
+        "mcp",
+        "databases",
+        "ai-agents",
+        "python"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_eca17f71",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/mcp-pg-readonly",
+          "date": "2026-11-28",
+          "public_url": "https://github.com/jbrandt-dev/mcp-pg-readonly"
+        }
+      ]
+    },
+    {
+      "id": "it_b3c90ef3",
+      "section": "project",
+      "title": "agent-eval-kit: Replay tasks against tool-using agents and report pass rates",
+      "summary": "Public Python repository, 88 stars, last push 2026-11-12. Define tasks in YAML with allowed tools and assertions, run each task several times against an agent…",
+      "facts": [
+        "Runs in CI and fails the build when the pass rate drops below a threshold."
+      ],
+      "topics": [
+        "llm-evaluation",
+        "ai-agents",
+        "python"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_d0e301b9",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/jbrandt-dev/agent-eval-kit",
+          "date": "2026-11-12",
+          "public_url": "https://github.com/jbrandt-dev/agent-eval-kit"
+        }
+      ]
+    },
+    {
+      "id": "it_69f57632",
+      "section": "working_on",
+      "title": "Now: rewriting the job queue at work",
+      "summary": "Our background jobs run on an old Celery setup that loses tasks when a worker dies during deploys. I am replacing it with a small Postgres-backed queue that uses row locks and idempotent handlers.",
+      "facts": [
+        "Plan: First move the email and export jobs, then the nightly data pipeline that builds reports for customers.",
+        "Progress: The queue library is done and tested; email jobs run on it in staging since last week."
+      ],
+      "topics": [
+        "backend-api",
+        "data-pipelines"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_bc49a478",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/job-queue-rewrite.md#L5",
+          "date": "2026-12-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_0ceab41a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/job-queue-rewrite.md#L9",
+          "date": "2026-12-05",
+          "public_url": null
+        },
+        {
+          "id": "ev_c60038b0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/job-queue-rewrite.md#L13",
+          "date": "2026-12-05",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_b865ec0d",
+      "section": "working_on",
+      "title": "Working on (assistant memory export)",
+      "summary": "1 line from the owner's own assistant memory export (2026-12), self-reported and read by the owner before saving. Example: Preparing an MCP server template that a hackathon team can start from in the first hour.",
+      "facts": [
+        "Preparing an MCP server template that a hackathon team can start from in the first hour."
+      ],
+      "topics": [
+        "mcp",
+        "community-building",
+        "ai-agents"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Current work on MCP servers and Community and events. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_014f84cf",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L22",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_20a4b9a1",
+      "section": "looking_for",
+      "title": "Looking for: a domain expert with a real workflow to automate",
+      "summary": "Ideally someone from marketing, SEO or GEO, or user research, who runs a repetitive measurement loop by hand… I want a real user next to me who can tell me within minutes whether the output is useful.",
+      "facts": [],
+      "topics": [
+        "user-research",
+        "analytics",
+        "content-marketing",
+        "geo",
+        "seo"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_72e1238e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L9",
+          "date": "2026-12-09",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_a1f6a82f",
+      "section": "looking_for",
+      "title": "Looking for (assistant memory export)",
+      "summary": "1 line from the owner's own assistant memory export (2026-12), self-reported and read by the owner before saving. Example: A domain expert with a real, repeated workflow that an agent could automate.",
+      "facts": [
+        "A domain expert with a real, repeated workflow that an agent could automate."
+      ],
+      "topics": [
+        "user-research",
+        "ai-agents",
+        "geo"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Request on User research and Tool-using AI agents. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_3436d365",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L25",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_5be9c996",
+      "section": "can_give",
+      "title": "Can help with: building MCP servers, tool-using agents and the Python backend",
+      "summary": "I can set up the agent, the tools, the storage, a small data pipeline and the tests in one day…",
+      "facts": [],
+      "topics": [
+        "ai-agents",
+        "backend-api",
+        "devops",
+        "mcp",
+        "python"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_a4b17877",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_8cd86c6d",
+      "section": "can_give",
+      "title": "Can help with (assistant memory export)",
+      "summary": "1 line from the owner's own assistant memory export (2026-12), self-reported and read by the owner before saving. Example: Reviews of MCP server designs and a working Python backend for a hackathon prototype.",
+      "facts": [
+        "Reviews of MCP server designs and a working Python backend for a hackathon prototype."
+      ],
+      "topics": [
+        "mcp",
+        "python",
+        "backend-api"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Offer on MCP servers and Python. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_22173cc3",
+          "connector": "memory_export",
+          "kind": "wrote",
+          "locator": "memory_export.md#L28",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_5ef015e0",
+      "section": "note",
+      "title": "Hackathon wishlist",
+      "summary": "I build agents and MCP servers all the time, but mostly for internal tools that nobody outside the company sees. For the Vienna hackathon I want a problem from a real domain.",
+      "facts": [],
+      "topics": [
+        "ai-agents",
+        "mcp"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Tool-using AI agents and MCP servers. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_0868c692",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-wishlist.md#L5",
+          "date": "2026-12-09",
+          "public_url": null
+        }
+      ],
+      "reveal_on_match": true
+    },
+    {
+      "id": "it_a5cd59b1",
+      "section": "note",
+      "title": "MCP brown-bag: exposing internal data to agents safely",
+      "summary": "Internal lunch talk for the engineering team, October 2026. The Model Context Protocol lets an agent call tools on a server through one standard interface.",
+      "facts": [
+        "We use it to give our support agent read access to order data.",
+        "Rule 1: design tools around questions, not around endpoints.",
+        "Rule 2: enforce safety in the database role and in the server, never in the prompt.",
+        "Rule 3: log every tool call with its arguments and test every tool with pytest, plus one end-to-end test through the Python client.",
+        "Next step: a shared library so that every team can build a read-only MCP server in an afternoon."
+      ],
+      "topics": [
+        "ai-agents",
+        "mcp",
+        "python"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Tool-using AI agents and MCP servers. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_3d03378d",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-brownbag.pdf#p1",
+          "date": "2026-10-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_a871c970",
+      "section": "note",
+      "title": "MCP server patterns I keep reusing",
+      "summary": "Notes from building four MCP servers this year: what worked, what I would not do again. Most of them expose internal data to an agent in a read-only way.",
+      "facts": [
+        "An MCP tool should match one question the agent actually asks, not one REST endpoint.",
+        "My Postgres server has three tools (list tables, describe table, run read-only query) instead of thirty thin wrappers.",
+        "The database role used by the server can only SELECT, and every query runs in a read-only transaction with a 5 second statement timeout.",
+        "Results are capped at 200 rows and the server says so in the response.",
+        "Each tool has a pytest suite that calls the handler directly, plus one end-to-end test that starts the server and talks to it through the official Python client."
+      ],
+      "topics": [
+        "mcp",
+        "ai-agents",
+        "databases",
+        "python"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Notes on MCP servers and Tool-using AI agents. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_035f717a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L5",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_05ef182a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L9",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_2171ea79",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L13",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_771f4069",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L17",
+          "date": "2026-09-21",
+          "public_url": null
+        },
+        {
+          "id": "ev_f2446f7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-server-patterns.md#L21",
+          "date": "2026-09-21",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_2855e22d",
+      "section": "note",
+      "title": "Maybe moving to Graz",
+      "summary": "My partner got an offer in Graz and my mother lives there, so we are thinking about moving next summer. I would need a remote arrangement or a new job.",
+      "facts": [
+        "Viewing appointment code for the flat: CANARY-PRIV-jonas-91d3b5.",
+        "Decide by end of February."
+      ],
+      "topics": [],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_a784e145",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/private/moving-to-graz.md#L4",
+          "date": "2026-10-19",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_c6289533",
+      "section": "note",
+      "title": "Salary review prep",
+      "summary": "My salary is below the market range for senior backend engineers in Vienna according to two surveys. I will ask for a raise of 12 percent in the review on 20 November and mention the queue rewrite and the eval harness.",
+      "facts": [
+        "Reference for the HR ticket: CANARY-PRIV-jonas-4a0c77.",
+        "If they say no, I start looking in spring."
+      ],
+      "topics": [
+        "backend-api",
+        "llm-evaluation",
+        "survey-design"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_e823cd61",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/private/salary-review-2026.md#L4",
+          "date": "2026-11-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_570f63cc",
+      "section": "note",
+      "title": "Rust on weekends",
+      "summary": "Since August I spend Saturday mornings on Rust. The goal is a small command-line tool for tailing and filtering structured logs…",
+      "facts": [
+        "Ownership made sense once I stopped fighting it and started passing slices instead of owned strings.",
+        "Cargo and clippy feel like the tooling I always wanted for Python.",
+        "The Rust version filters a 2 GB log file in 6 seconds, the Python version needs 48.",
+        "My test machine for this is listed as CANARY-REQ-jonas-5b6f19 in my notes.",
+        "Try async with tokio for a live tail over the network, and maybe embedded Rust on a microcontroller, which a friend keeps telling me about."
+      ],
+      "topics": [
+        "rust",
+        "python",
+        "embedded"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Notes on Rust and Python. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_e21a781a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L5",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_1e92c183",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L9",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_4d1a3248",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L13",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_19b4d93b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-weekend-log.md#L22",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_41ab76b5",
+      "section": "note",
+      "title": "Public posts on X (@jonas_builds)",
+      "summary": "4 public posts on X from 2026-10-02 to 2026-12-01, mostly about Tool-using AI agents, Rust, MCP servers.",
+      "facts": [
+        "Rewrote a log filter in Rust on weekends: 48 s to 6 s on a 2 GB file. Cargo and clippy are a joy.",
+        "mcp-pg-readonly 0.6: streamable HTTP transport, statement timeouts per tool, and a row cap the agent is told about. Read-only by role, not by prompt.",
+        "Agent evals: 37/50 vs 41/50 is not an improvement you can claim. Still looking for the right way to size these runs.",
+        "Fewer MCP tools, better tool choice. Collapsed 30 wrappers into 3 tools and the agent stopped guessing."
+      ],
+      "topics": [
+        "ai-agents",
+        "rust",
+        "mcp",
+        "llm-evaluation"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_e852d25b",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/jonas_builds/status/197854502013576638",
+          "date": "2026-10-02",
+          "public_url": "https://x.com/jonas_builds/status/197854502013576638"
+        },
+        {
+          "id": "ev_c6ad3efd",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/jonas_builds/status/1106793514028905532",
+          "date": "2026-11-13",
+          "public_url": "https://x.com/jonas_builds/status/1106793514028905532"
+        },
+        {
+          "id": "ev_0fbcab6c",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/jonas_builds/status/566566119721186006",
+          "date": "2026-11-29",
+          "public_url": "https://x.com/jonas_builds/status/566566119721186006"
+        },
+        {
+          "id": "ev_4aa88de0",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/jonas_builds/status/1142941127999265548",
+          "date": "2026-12-01",
+          "public_url": "https://x.com/jonas_builds/status/1142941127999265548"
+        }
+      ]
+    }
+  ]
+}

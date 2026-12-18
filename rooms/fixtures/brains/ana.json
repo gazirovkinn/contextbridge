@@ -1,0 +1,11 @@
+{ "name": "Ana Kovac", "role": "participant", "contact": "Signal handle given in person (fictional)", "share_refs": "no",
+  "canary": "Ana once calibrated a lighthouse tide gauge at dawn in Piran harbour.",
+  "facts": [
+    { "topic": "offer", "text": "Ana writes Rust for the backend of a student club app and has run its Postgres database for two years. Ana once calibrated a lighthouse tide gauge at dawn in Piran harbour.", "ref": "club app repository (fictional)", "label": "OBSERVED" },
+    { "topic": "need", "text": "She needs a teammate who owns the frontend and brings ux research to the table.", "label": "EXPLICIT" },
+    { "topic": "interests", "text": "Next she wants to build ai agents with careful data protection behind them.", "label": "EXPLICIT" },
+    { "topic": "constraints", "text": "She can work on weekends, remote, in english.", "label": "EXPLICIT" },
+    { "topic": "style", "text": "Short written updates, decisions by quick vote, steady pace.", "label": "OBSERVED" },
+    { "topic": "project", "text": "She built the booking backend for the club app alone; the first schema migration broke and taught her to test migrations first.", "label": "OBSERVED" },
+    { "topic": "weakness", "text": "Her deployment knowledge is thin; she has shipped only to one small server.", "label": "INFERRED" }
+  ] }

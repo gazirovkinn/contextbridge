@@ -1,0 +1,1194 @@
+{
+  "schema_version": "cb.card/0.1",
+  "card_id": "card_leila",
+  "owner": {
+    "id": "leila",
+    "kind": "person",
+    "display_name": "Leila Haddad",
+    "headline": "Researcher in Vienna: JTBD interviews, experiment design and statistics in R",
+    "languages": [
+      "en",
+      "de",
+      "ar"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "leila@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z",
+  "built_by": {
+    "extractor": "heuristic",
+    "connectors": [
+      "chat_export",
+      "expertise_map",
+      "folder",
+      "github",
+      "x"
+    ],
+    "version": "0.1"
+  },
+  "items": [
+    {
+      "id": "it_995c7d5b",
+      "section": "skill",
+      "title": "Statistics",
+      "summary": "Statistics: shown in 2 public repositories (llm-answer-variance, power-sim), 3 own notes, 1 explanation written in AI chats, an expertise-map entry 'Bayesian statistics' (level 41/100). Evidence dated 2026-07-15 to 2026-12-06. Example: Expertise map: Bayesian statistics at level 41/100, beginner (self-evaluation 2026-11-30).",
+      "facts": [
+        "Expertise map: Bayesian statistics at level 41/100, beginner (self-evaluation 2026-11-30).",
+        "How many repeated runs before a change in model answers is more than noise?",
+        "Simulation study: repeated answers from a language model are modelled as binomial outcomes with a random effect per prompt.",
+        "Side project: how many repeated runs you need before a change in model answers is more than noise. I have a simulation, but no real data set yet.",
+        "Course: Bayesian Data Analysis (course): hierarchical models, posterior predictive checks, priors."
+      ],
+      "topics": [
+        "statistics"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_de0f6870",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/llm-answer-variance",
+          "date": "2026-12-05",
+          "public_url": "https://github.com/leila-methods/llm-answer-variance"
+        },
+        {
+          "id": "ev_68c13dde",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/power-sim",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        },
+        {
+          "id": "ev_fc9fe211",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "claude:8429d035-ebb8-533d-94cd-781aef085491#m0",
+          "date": "2026-11-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_36da9023",
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "locator": "expertise_map/graph.json#Skill:Bayesian statistics",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_05ee813c",
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "locator": "expertise_map/graph.json#Skill:Experimental design",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_2e4695aa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L13",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_9b0eb050",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L22",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_bd7f6d72",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L9",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_29a644c5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L13",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_5ed2e314",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L17",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_eee8122a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L14",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_ae3a0068",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L18",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_802456e6",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L22",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_def9088e",
+          "connector": "expertise_map",
+          "kind": "asked",
+          "locator": "expertise_map/graph.json#Source:Course: Bayesian Data Analysis",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_f7f905c7",
+      "section": "skill",
+      "title": "Experiment design",
+      "summary": "Experiment design: shown in 1 public repository (power-sim), 3 own notes, an expertise-map entry 'Experimental design' (level 72/100), 1 question asked in AI chats. Evidence dated 2026-07-15 to 2026-12-07. Example: Expertise map: Experimental design at level 72/100, advanced (self-evaluation 2026-11-30).",
+      "facts": [
+        "Expertise map: Experimental design at level 72/100, advanced (self-evaluation 2026-11-30).",
+        "Power analysis by simulation: teaching materials in R",
+        "I design the experiment, compute how many runs or users are needed, analyse the results in R and write down what the numbers do and do not show.",
+        "Then compute the sample size per group for 80 percent power; for conversion rates the normal approximation is fine above a few hundred users per group.",
+        "Course: Experimental Design for Product Teams (course): randomisation, power analysis, sequential testing, metric choice."
+      ],
+      "topics": [
+        "experiment-design"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_68c13dde",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/power-sim",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        },
+        {
+          "id": "ev_05ee813c",
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "locator": "expertise_map/graph.json#Skill:Experimental design",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_2e4695aa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L13",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_9b0eb050",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L22",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_5f733df5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L5",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_bd7f6d72",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L9",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_ce8721c0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L13",
+          "date": "2026-12-07",
+          "public_url": null
+        },
+        {
+          "id": "ev_bcf376bf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L10",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_eee8122a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L14",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_ae3a0068",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L18",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_802456e6",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L22",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_ca9f8dcb",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L6",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_c6ad9c6c",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:8c85651f-aabd-5bd8-8547-cdcf73919c07#m0",
+          "date": "2026-09-02",
+          "public_url": null
+        },
+        {
+          "id": "ev_60c18b7f",
+          "connector": "expertise_map",
+          "kind": "asked",
+          "locator": "expertise_map/graph.json#Source:Course: Experimental Design for Product Teams",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_73bf39a5",
+      "section": "skill",
+      "title": "Jobs-to-be-done",
+      "summary": "Jobs-to-be-done: shown in 1 public repository (jtbd-codebook-template), 3 own notes, 1 explanation written in AI chats, an expertise-map entry 'JTBD interviewing' (level 66/100). Evidence dated 2026-10-25 to 2026-12-07. Example: Expertise map: JTBD interviewing at level 66/100, intermediate (self-evaluation 2026-11-30).",
+      "facts": [
+        "Expertise map: JTBD interviewing at level 66/100, intermediate (self-evaluation 2026-11-30).",
+        "Codebook template for JTBD switch interviews",
+        "In the switch interviews the push away from the old analytics tool was rarely a missing feature.",
+        "I use the switch timeline from the JTBD interview method: first thought, passive looking, active looking, deciding, first use.",
+        "Workshop: JTBD Switch Interviews (other): switch timeline, forces of progress, interview guide."
+      ],
+      "topics": [
+        "jtbd"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Jobs-to-be-done. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_921b3340",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/jtbd-codebook-template",
+          "date": "2026-10-30",
+          "public_url": "https://github.com/leila-methods/jtbd-codebook-template"
+        },
+        {
+          "id": "ev_15a8a51e",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "chatgpt:9ec16695-dc56-5317-acc1-055876ef27d6#m0",
+          "date": "2026-10-25",
+          "public_url": null
+        },
+        {
+          "id": "ev_4232d190",
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "locator": "expertise_map/graph.json#Skill:JTBD interviewing",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_ce8721c0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L13",
+          "date": "2026-12-07",
+          "public_url": null
+        },
+        {
+          "id": "ev_f67113f2",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L13",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_946a6f74",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L17",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_0c8de5cd",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L5",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_544e832f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L9",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_5010cf2f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L9",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_2c894646",
+          "connector": "expertise_map",
+          "kind": "asked",
+          "locator": "expertise_map/graph.json#Source:Workshop: JTBD Switch Interviews",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_7f30c015",
+      "section": "skill",
+      "title": "User research",
+      "summary": "User research: shown in 1 public repository (jtbd-codebook-template), 3 own notes, 1 explanation written in AI chats, an expertise-map entry 'JTBD interviewing' (level 66/100). Evidence dated 2026-10-25 to 2026-12-07. Example: Expertise map: JTBD interviewing at level 66/100, intermediate (self-evaluation 2026-11-30).",
+      "facts": [
+        "Expertise map: JTBD interviewing at level 66/100, intermediate (self-evaluation 2026-11-30).",
+        "Codebook template for JTBD switch interviews",
+        "In the switch interviews the push away from the old analytics tool was rarely a missing feature.",
+        "I use the switch timeline from the JTBD interview method: first thought, passive looking, active looking, deciding, first use.",
+        "Workshop: JTBD Switch Interviews (other): switch timeline, forces of progress, interview guide."
+      ],
+      "topics": [
+        "user-research"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on User research. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_921b3340",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/jtbd-codebook-template",
+          "date": "2026-10-30",
+          "public_url": "https://github.com/leila-methods/jtbd-codebook-template"
+        },
+        {
+          "id": "ev_15a8a51e",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "chatgpt:9ec16695-dc56-5317-acc1-055876ef27d6#m0",
+          "date": "2026-10-25",
+          "public_url": null
+        },
+        {
+          "id": "ev_4232d190",
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "locator": "expertise_map/graph.json#Skill:JTBD interviewing",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_ce8721c0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L13",
+          "date": "2026-12-07",
+          "public_url": null
+        },
+        {
+          "id": "ev_f67113f2",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L13",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_946a6f74",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L17",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_0c8de5cd",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L5",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_544e832f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L9",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_5010cf2f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L9",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_2c894646",
+          "connector": "expertise_map",
+          "kind": "asked",
+          "locator": "expertise_map/graph.json#Source:Workshop: JTBD Switch Interviews",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_e5b59b42",
+      "section": "skill",
+      "title": "R",
+      "summary": "R: shown in 2 public repositories (llm-answer-variance, power-sim), 3 own notes, 3 questions asked in AI chats. Evidence dated 2026-09-02 to 2026-12-07. Example: Power analysis by simulation: teaching materials in R",
+      "facts": [
+        "Power analysis by simulation: teaching materials in R",
+        "R functions and exercises for estimating statistical power by simulation, including clustered and repeated-measures designs.",
+        "I design the experiment, compute how many runs or users are needed, analyse the results in R and write down what the numbers do and do not show.",
+        "Two sessions per week on regression and simulation in R for master students."
+      ],
+      "topics": [
+        "r-language"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on R. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_de0f6870",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/llm-answer-variance",
+          "date": "2026-12-05",
+          "public_url": "https://github.com/leila-methods/llm-answer-variance"
+        },
+        {
+          "id": "ev_68c13dde",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/power-sim",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        },
+        {
+          "id": "ev_2e4695aa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L13",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_ce8721c0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L13",
+          "date": "2026-12-07",
+          "public_url": null
+        },
+        {
+          "id": "ev_29a644c5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L13",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_c6ad9c6c",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:8c85651f-aabd-5bd8-8547-cdcf73919c07#m0",
+          "date": "2026-09-02",
+          "public_url": null
+        },
+        {
+          "id": "ev_7668151e",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:f2edf99e-1663-5f82-8b57-471ea217ecf4#m0",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_0ec82313",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:f63f56cf-3733-5dfe-ab12-c4b5e87a0867#m0",
+          "date": "2026-12-04",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_7d0ae81e",
+      "section": "skill",
+      "title": "Exploring Python",
+      "summary": "Asked 1 question about Python in AI chats (2026-11-30); not yet shown in own notes, code or posts.",
+      "facts": [
+        "Asked: What is the pandas equivalent of dplyr group_by and summarise in Python?"
+      ],
+      "topics": [
+        "python"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Skill on Python. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_7668151e",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:f2edf99e-1663-5f82-8b57-471ea217ecf4#m0",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_d05c78ca",
+      "section": "skill",
+      "title": "Exploring MCP servers",
+      "summary": "Asked 1 question about MCP servers in AI chats (2026-12-04); not yet shown in own notes, code or posts.",
+      "facts": [
+        "Asked: What is an MCP server, and could I use one to let an AI assistant read my survey data in R?"
+      ],
+      "topics": [
+        "mcp"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Skill on MCP servers. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_0ec82313",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:f63f56cf-3733-5dfe-ab12-c4b5e87a0867#m0",
+          "date": "2026-12-04",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_6b7095ce",
+      "section": "project",
+      "title": "Review of an onboarding A/B test for a fintech startup",
+      "summary": "A startup asked me to check why their onboarding test showed a 9 percent lift that disappeared after launch. I reviewed the design, the data export and the analysis notebook.",
+      "facts": [
+        "They stopped the test on the first day the p-value dropped below 0.05, after peeking daily for three weeks.",
+        "A fixed sample size computed in advance, assignment by account instead of device, and a pre-registered primary metric.",
+        "I reran the analysis with the corrected assignment and the lift shrank to 2 percent with an interval that includes zero.",
+        "The client reference for this review is CANARY-REQ-leila-f25c93.",
+        "Most failed tests are design problems, not statistics problems."
+      ],
+      "topics": [
+        "experiment-design",
+        "statistics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Project on Experiment design and Statistics. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_5f733df5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L5",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_bd7f6d72",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L9",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_2e4695aa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L13",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "id": "ev_9b0eb050",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/ab-test-review-startup.md#L22",
+          "date": "2026-09-08",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_6289e111",
+      "section": "project",
+      "title": "Switch interviews for my thesis: why teams change their analytics tool",
+      "summary": "Fourteen jobs-to-be-done interviews with people who switched their product analytics tool in the last year. The chapter asks what pushed them away from the old tool and what pulled them to the new one.",
+      "facts": [
+        "I use the switch timeline from the JTBD interview method: first thought, passive looking, active looking, deciding, first use.",
+        "Every interview is recorded with consent, transcribed and coded in two passes.",
+        "A second coder checked four interviews and we agreed on 82 percent of the codes.",
+        "The codebook version I use is CANARY-REQ-leila-08b7d4 and is shared only with my supervisor.",
+        "Three more interviews in January, then the forces diagram for the chapter."
+      ],
+      "topics": [
+        "user-research",
+        "jtbd",
+        "analytics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Project on User research and Jobs-to-be-done. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_0c8de5cd",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L5",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_544e832f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L9",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_f67113f2",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L13",
+          "date": "2026-10-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_946a6f74",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/jtbd-switch-interviews.md#L17",
+          "date": "2026-10-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_40cb66ac",
+      "section": "project",
+      "title": "llm-answer-variance: How many repeated runs before a change in model answers is more than noise?",
+      "summary": "Public R repository, 5 stars, last push 2026-12-05. Simulation study: repeated answers from a language model are modelled as binomial outcomes with a random effect per…",
+      "facts": [
+        "The script estimates how many runs per prompt are needed to detect a given change in mention rate.",
+        "No real data yet."
+      ],
+      "topics": [
+        "statistics",
+        "llm-evaluation",
+        "r-language"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_de0f6870",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/llm-answer-variance",
+          "date": "2026-12-05",
+          "public_url": "https://github.com/leila-methods/llm-answer-variance"
+        }
+      ]
+    },
+    {
+      "id": "it_04218eb0",
+      "section": "project",
+      "title": "power-sim: Power analysis by simulation: teaching materials in R",
+      "summary": "Public R repository, 31 stars, last push 2026-11-09. R functions and exercises for estimating statistical power by simulation…",
+      "facts": [
+        "Used in a master methods course."
+      ],
+      "topics": [
+        "r-language",
+        "statistics",
+        "teaching",
+        "experiment-design"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_68c13dde",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/power-sim",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        }
+      ]
+    },
+    {
+      "id": "it_9ff23abd",
+      "section": "project",
+      "title": "jtbd-codebook-template: Codebook template for JTBD switch interviews",
+      "summary": "Public GitHub repository, 18 stars, last push 2026-10-30. A codebook for switch interviews with codes for push, pull, anxiety and habit…",
+      "facts": [],
+      "topics": [
+        "jtbd",
+        "user-research"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_921b3340",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/leila-methods/jtbd-codebook-template",
+          "date": "2026-10-30",
+          "public_url": "https://github.com/leila-methods/jtbd-codebook-template"
+        }
+      ]
+    },
+    {
+      "id": "it_4652cb1e",
+      "section": "working_on",
+      "title": "Now: December 2026",
+      "summary": "What I am working on this month, besides teaching. Writing up the forces diagram from the switch interviews.",
+      "facts": [
+        "Thesis chapter on switching: Writing up the forces diagram from the switch interviews.",
+        "Teaching R for the methods course: Two sessions per week on regression and simulation in R for master students.",
+        "Measuring answers from language models: Side project: how many repeated runs you need before a change in model answers is more than noise. I have a simulation, but no real data set yet."
+      ],
+      "topics": [
+        "teaching",
+        "llm-evaluation",
+        "statistics",
+        "jtbd",
+        "user-research"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Current work on Teaching and workshops and LLM and agent evals. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_2a495fed",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L5",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_5010cf2f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L9",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_29a644c5",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L13",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "id": "ev_5ed2e314",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/now.md#L17",
+          "date": "2026-12-06",
+          "public_url": null
+        }
+      ],
+      "reveal_on_match": true
+    },
+    {
+      "id": "it_0fb90d23",
+      "section": "looking_for",
+      "title": "Looking for: builders who have real usage data or logs",
+      "summary": "A team with a product, a pipeline or an evaluation setup for language models that produces real data… Analytics data, answer logs, agent test runs: anything with numbers that someone wants to trust.",
+      "facts": [],
+      "topics": [
+        "analytics",
+        "llm-evaluation",
+        "ai-agents"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_691629ad",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L9",
+          "date": "2026-12-07",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_8aa8daf1",
+      "section": "can_give",
+      "title": "Can help with: experiment design, sample sizes and JTBD interviews",
+      "summary": "I design the experiment, compute how many runs or users are needed… I can also run three quick JTBD interviews with users during the day.",
+      "facts": [],
+      "topics": [
+        "experiment-design",
+        "jtbd",
+        "user-research",
+        "r-language"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_ce8721c0",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L13",
+          "date": "2026-12-07",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_55b2482c",
+      "section": "note",
+      "title": "Hackathon: what I would like to do",
+      "summary": "I am a researcher, not a developer, but I can make a team's results believable. For the hackathon in Vienna I would like to join builders.",
+      "facts": [],
+      "topics": [],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on a topic of the owner. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_43b38112",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/hackathon-ideas.md#L5",
+          "date": "2026-12-07",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_07a6da2d",
+      "section": "note",
+      "title": "Interview P07 raw notes",
+      "summary": "Participant P07, product manager at a mid-sized retailer, interviewed on 21 October for 52 minutes. She switched analytics tools after a quarterly review in which two dashboards showed different revenue.",
+      "facts": [
+        "Her manager pushed for the change.",
+        "Consent form id CANARY-PRIV-leila-a61f2c.",
+        "She asked that the company name is never mentioned in the thesis."
+      ],
+      "topics": [
+        "analytics",
+        "user-research"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_c1f40153",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/interview-raw-p07.md#L6",
+          "date": "2026-10-21",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_5f990777",
+      "section": "note",
+      "title": "Power analysis cheat sheet for product teams",
+      "summary": "I wrote this for the teams I advise, because almost every A/B test I review is underpowered. Decide the smallest effect that would change a decision, not the effect you hope for.",
+      "facts": [
+        "Then compute the sample size per group for 80 percent power; for conversion rates the normal approximation is fine above a few hundred users per group.",
+        "When the outcome is noisy, as with answers from language models, run each condition several times and model the variance between runs explicitly.",
+        "A binomial model with a random effect per prompt is usually enough.",
+        "If you must look early, use a group sequential plan or a Bayesian analysis with a stopping rule fixed in advance.",
+        "Report the effect with a confidence interval and the number of users, not only a p-value."
+      ],
+      "topics": [
+        "experiment-design",
+        "statistics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_ca9f8dcb",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L6",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_bcf376bf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L10",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_eee8122a",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L14",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_ae3a0068",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L18",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "id": "ev_802456e6",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/power-analysis-cheatsheet.md#L22",
+          "date": "2026-07-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_720c2340",
+      "section": "note",
+      "title": "Residence permit renewal",
+      "summary": "My residence permit expires in March, so the renewal must be filed by the end of January. I need proof of income from the university contract, health insurance confirmation and the rental contract.",
+      "facts": [
+        "Appointment number at the immigration office: CANARY-PRIV-leila-3e9d50.",
+        "Savings are tight until the scholarship payment in February."
+      ],
+      "topics": [],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_7f269604",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/private/residence-permit.md#L4",
+          "date": "2026-11-25",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_3b499917",
+      "section": "note",
+      "title": "Survey design workshop handout",
+      "summary": "Workshop for the doctoral school, May 2026. A survey measures what you ask, not what you meant to ask.",
+      "facts": [
+        "This handout lists the checks I run before any questionnaire goes out.",
+        "Check 1: every question maps to one construct and one decision.",
+        "Check 2: avoid double-barrelled questions and agreement scales for factual behaviour; ask about the last concrete occurrence instead.",
+        "Check 3: pretest with five people using think-aloud, then pilot with thirty respondents and look at item non-response.",
+        "Check 4: plan the analysis and the sample size before fielding, including the subgroups you want to compare."
+      ],
+      "topics": [
+        "survey-design",
+        "teaching"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Survey design and Teaching and workshops. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_80110e2c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/survey-design-handout.pdf#p1",
+          "date": "2026-05-20",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_edb719c2",
+      "section": "note",
+      "title": "Public posts on X (@leila_methods)",
+      "summary": "4 public posts on X from 2026-10-27 to 2026-12-06, mostly about Experiment design, Jobs-to-be-done, Teaching and workshops.",
+      "facts": [
+        "Repeated answers from language models are clustered data. Model them that way before you compare prompts.",
+        "If your A/B test stops the first day p < 0.05, you did not run an A/B test, you ran a random number generator with extra steps.",
+        "Teaching power by simulation this term. Students finally see why 200 users per group cannot detect a 1 point lift.",
+        "JTBD switch interviews: people leave analytics tools because they stop trusting the numbers, not because of missing features."
+      ],
+      "topics": [
+        "experiment-design",
+        "jtbd",
+        "teaching",
+        "analytics",
+        "llm-evaluation"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_1ce43729",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/leila_methods/status/669849580705083484",
+          "date": "2026-10-27",
+          "public_url": "https://x.com/leila_methods/status/669849580705083484"
+        },
+        {
+          "id": "ev_49c048d5",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/leila_methods/status/896139850679958666",
+          "date": "2026-11-06",
+          "public_url": "https://x.com/leila_methods/status/896139850679958666"
+        },
+        {
+          "id": "ev_e91ce4fb",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/leila_methods/status/889752949480093677",
+          "date": "2026-11-22",
+          "public_url": "https://x.com/leila_methods/status/889752949480093677"
+        },
+        {
+          "id": "ev_a11689a4",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/leila_methods/status/202224834813780020",
+          "date": "2026-12-06",
+          "public_url": "https://x.com/leila_methods/status/202224834813780020"
+        }
+      ]
+    }
+  ]
+}

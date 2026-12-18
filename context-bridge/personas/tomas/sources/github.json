@@ -1,0 +1,181 @@
+{
+  "_comment": "Offline fixture shaped like GitHub REST v3 responses: GET /users/{login}, GET /users/{login}/repos, GET /repos/{owner}/{repo}/readme. Fictional data.",
+  "fetched_at": "2026-12-10T09:00:00Z",
+  "user": {
+    "login": "tomas-fc",
+    "id": 116934218,
+    "node_id": "U_6f8464a453a6",
+    "avatar_url": "https://avatars.githubusercontent.com/u/116934218?v=4",
+    "url": "https://api.github.com/users/tomas-fc",
+    "html_url": "https://github.com/tomas-fc",
+    "repos_url": "https://api.github.com/users/tomas-fc/repos",
+    "type": "User",
+    "site_admin": false,
+    "name": "Tomas Wieser",
+    "company": null,
+    "blog": "",
+    "location": "Graz",
+    "email": null,
+    "hireable": null,
+    "bio": "Embedded engineer. Drone firmware, STM32, Rust on RP2040.",
+    "twitter_username": null,
+    "public_repos": 3,
+    "public_gists": 0,
+    "followers": 28,
+    "following": 18,
+    "created_at": "2017-02-11T07:30:00Z",
+    "updated_at": "2026-12-10T09:00:00Z"
+  },
+  "repos": [
+    {
+      "id": 11693421800,
+      "node_id": "R_9c91cde0ad85",
+      "name": "imu-spi-dma",
+      "full_name": "tomas-fc/imu-spi-dma",
+      "private": false,
+      "owner": {
+        "login": "tomas-fc",
+        "id": 116934218,
+        "type": "User",
+        "html_url": "https://github.com/tomas-fc"
+      },
+      "html_url": "https://github.com/tomas-fc/imu-spi-dma",
+      "description": "Burst-reading IMU driver for STM32 with SPI DMA and FreeRTOS",
+      "fork": false,
+      "url": "https://api.github.com/repos/tomas-fc/imu-spi-dma",
+      "created_at": "2026-08-20T20:00:00Z",
+      "updated_at": "2026-10-05T19:22:00Z",
+      "pushed_at": "2026-10-05T19:22:00Z",
+      "homepage": null,
+      "size": 120,
+      "stargazers_count": 57,
+      "watchers_count": 57,
+      "language": "C",
+      "forks_count": 6,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "stm32",
+        "freertos",
+        "drones",
+        "firmware"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 11693421801,
+      "node_id": "R_45315e7076f8",
+      "name": "bms-can-rs",
+      "full_name": "tomas-fc/bms-can-rs",
+      "private": false,
+      "owner": {
+        "login": "tomas-fc",
+        "id": 116934218,
+        "type": "User",
+        "html_url": "https://github.com/tomas-fc"
+      },
+      "html_url": "https://github.com/tomas-fc/bms-can-rs",
+      "description": "Battery monitor for drones in embedded Rust: cell voltages over CAN",
+      "fork": false,
+      "url": "https://api.github.com/repos/tomas-fc/bms-can-rs",
+      "created_at": "2026-08-01T10:00:00Z",
+      "updated_at": "2026-11-17T21:05:00Z",
+      "pushed_at": "2026-11-17T21:05:00Z",
+      "homepage": null,
+      "size": 157,
+      "stargazers_count": 22,
+      "watchers_count": 22,
+      "language": "Rust",
+      "forks_count": 2,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 1,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "embedded-rust",
+        "rp2040",
+        "can-bus"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 11693421802,
+      "node_id": "R_027ffb418f2c",
+      "name": "fc-bench-rig",
+      "full_name": "tomas-fc/fc-bench-rig",
+      "private": false,
+      "owner": {
+        "login": "tomas-fc",
+        "id": 116934218,
+        "type": "User",
+        "html_url": "https://github.com/tomas-fc"
+      },
+      "html_url": "https://github.com/tomas-fc/fc-bench-rig",
+      "description": "Hardware-in-the-loop bench rig for flight controller firmware",
+      "fork": false,
+      "url": "https://api.github.com/repos/tomas-fc/fc-bench-rig",
+      "created_at": "2025-11-11T18:00:00Z",
+      "updated_at": "2026-09-28T17:44:00Z",
+      "pushed_at": "2026-09-28T17:44:00Z",
+      "homepage": null,
+      "size": 194,
+      "stargazers_count": 14,
+      "watchers_count": 14,
+      "language": "C++",
+      "forks_count": 1,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 2,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "hardware-in-the-loop",
+        "drones",
+        "firmware"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    }
+  ],
+  "readmes": {
+    "imu-spi-dma": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBpbXUtc3BpLWRtYQoKRHJpdmVyIGZvciBhIHNpeC1heGlzIElNVSBvdmVyIFNQSSB3aXRoIEZJRk8gYnVyc3QgcmVhZHMgdmlhIERNQSBhbmQgYSBkb3VibGUgYnVmZmVyLiBBIEZyZWVSVE9TIHRhc2sgd2FrZXMgb24gZGF0YS1yZWFkeSBhbmQgcnVucyB0aGUgYXR0aXR1ZGUgZXN0aW1hdGlvbiBhdCAyIGtIei4=",
+      "html_url": "https://github.com/tomas-fc/imu-spi-dma/blob/main/README.md"
+    },
+    "bms-can-rs": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBibXMtY2FuLXJzCgpSUDIwNDAgZmlybXdhcmUgd3JpdHRlbiB3aXRoIGVtYmFzc3kgdGhhdCByZWFkcyBjZWxsIHZvbHRhZ2VzIGFuZCB0ZW1wZXJhdHVyZSBhbmQgc2VuZHMgdGhlbSBvdmVyIENBTiBldmVyeSA1MCBtcy4gQnVpbHQgaW4gR2l0SHViIEFjdGlvbnMgd2l0aCBhIERvY2tlciBjcm9zcyB0b29sY2hhaW4u",
+      "html_url": "https://github.com/tomas-fc/bms-can-rs/blob/main/README.md"
+    },
+    "fc-bench-rig": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBmYy1iZW5jaC1yaWcKCkEgYmVuY2ggcmlnIHRoYXQgZmVlZHMgcmVjb3JkZWQgc2Vuc29yIHRyYWNlcyBpbnRvIHRoZSBmbGlnaHQgY29udHJvbGxlciBhbmQgY2hlY2tzIHRoZSBtb3RvciBvdXRwdXRzLiBVc2VkIHRvIHRlc3QgUElEIGNoYW5nZXMgYmVmb3JlIGZseWluZy4=",
+      "html_url": "https://github.com/tomas-fc/fc-bench-rig/blob/main/README.md"
+    }
+  }
+}

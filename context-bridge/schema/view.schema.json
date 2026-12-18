@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/view.schema.json",
+  "title": "ContextBridge View (cb.view/0.1): the slice of a card one audience may see",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "owner",
+    "audience",
+    "items",
+    "teasers"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "cb.view/0.1"
+    },
+    "owner": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "display_name",
+        "headline",
+        "languages"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "person",
+            "team",
+            "company",
+            "service",
+            "application"
+          ]
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "headline": {
+          "type": "string"
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contact": {
+          "type": "string"
+        }
+      }
+    },
+    "audience": {
+      "type": "string",
+      "pattern": "^(public|owner|agent:.+|service:.+|matchmaker.*)$"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/view_item"
+      }
+    },
+    "teasers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/teaser"
+      }
+    }
+  },
+  "$defs": {
+    "view_evidence": {
+      "type": "object",
+      "required": [
+        "connector",
+        "kind",
+        "date",
+        "public_url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "connector": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "wrote",
+            "asked",
+            "built"
+          ]
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "public_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "view_item": {
+      "type": "object",
+      "required": [
+        "id",
+        "section",
+        "title",
+        "summary",
+        "facts",
+        "topics",
+        "source_type",
+        "confidence",
+        "status",
+        "access",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^it_[0-9a-f]{8}$"
+        },
+        "section": {
+          "enum": [
+            "skill",
+            "project",
+            "working_on",
+            "looking_for",
+            "can_give",
+            "note"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "topics": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "$ref": "#/$defs/topic"
+          }
+        },
+        "source_type": {
+          "enum": [
+            "wrote",
+            "asked",
+            "built"
+          ]
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "unconfirmed"
+          ]
+        },
+        "access": {
+          "enum": [
+            "public",
+            "on_request"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/view_evidence"
+          }
+        }
+      }
+    },
+    "teaser": {
+      "type": "object",
+      "required": [
+        "id",
+        "section",
+        "topics",
+        "teaser"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^it_[0-9a-f]{8}$"
+        },
+        "section": {
+          "enum": [
+            "skill",
+            "project",
+            "working_on",
+            "looking_for",
+            "can_give",
+            "note"
+          ]
+        },
+        "topics": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "$ref": "#/$defs/topic"
+          }
+        },
+        "teaser": {
+          "type": "string"
+        }
+      }
+    },
+    "topic": {
+      "enum": [
+        "ai-agents",
+        "analytics",
+        "backend-api",
+        "brand-positioning",
+        "c-cpp",
+        "community-building",
+        "computer-vision",
+        "content-marketing",
+        "control-systems",
+        "data-pipelines",
+        "databases",
+        "devops",
+        "drones",
+        "embedded",
+        "experiment-design",
+        "firmware",
+        "geo",
+        "hardware",
+        "jtbd",
+        "llm-evaluation",
+        "mcp",
+        "prompt-engineering",
+        "python",
+        "r-language",
+        "rag",
+        "robotics",
+        "rtos",
+        "rust",
+        "seo",
+        "social-media",
+        "statistics",
+        "survey-design",
+        "teaching",
+        "user-research"
+      ],
+      "description": "taxonomy slug (contextbridge/taxonomy.json); anything else is rejected (S-A2)"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://lkwfhwelctdsbresdpby.supabase.co http://127.0.0.1:* http://localhost:*; base-uri 'none'; form-action 'none'">
+  <title>My view · ContextBridge Rooms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="my_page_title">What my agent said</a>
+  <header class="top">
+    <span class="brand" data-i18n="app_name">ContextBridge Rooms</span>
+    <nav class="nav">
+      <a href="index.html" data-i18n="nav_create">Create a room</a>
+      <button type="button" id="lang-toggle" class="btn-small" data-i18n="lang_toggle" data-i18n-aria="lang_toggle_aria">Русский</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- v5: a seat's own view. The link is my.html#code=XXXXXXXX&v=<view token>: read-only, never in a query string. -->
+    <section id="my-view" aria-labelledby="my-h">
+      <h1 id="my-h" data-i18n="my_page_title">What my agent said</h1>
+      <p id="my-room-title" class="room-title" hidden></p>
+      <p class="lead" data-i18n="my_lead"></p>
+      <p id="my-status" class="status-line" aria-live="polite"></p>
+      <dl class="facts" id="my-facts" hidden>
+        <dt data-i18n="my_seat">Your seat</dt><dd id="my-seat"></dd>
+        <dt data-i18n="label_room">Room</dt><dd id="my-code"></dd>
+      </dl>
+      <p id="my-mode" class="hint" hidden></p>
+      <p id="my-result" class="status-line" hidden></p>
+      <div id="my-rounds"></div>
+      <p class="actions"><button type="button" id="my-refresh" class="btn-secondary" data-i18n="my_refresh">Refresh</button></p>
+    </section>
+
+    <section class="panel" id="limits" aria-labelledby="limits-h">
+      <h2 id="limits-h" data-i18n="limits_title">Honest limits</h2>
+      <ul class="plain limits">
+        <li data-i18n="limits_1"></li>
+        <li data-i18n="limits_2"></li>
+        <li data-i18n="limits_3"></li>
+        <li data-i18n="limits_4"></li>
+        <li data-i18n="limits_5"></li>
+        <li data-i18n="limits_6"></li>
+        <li data-i18n="limits_7"></li>
+        <li data-i18n="limits_8"></li>
+        <li data-i18n="limits_9"></li>
+        <li data-i18n="limits_10"></li>
+        <li data-i18n="limits_11"></li>
+        <li data-i18n="limits_12"></li>
+        <li data-i18n="limits_13"></li>
+        <li data-i18n="limits_14"></li>
+
+      </ul>
+      <p id="shortlist-note" class="hint shortlist-note" data-i18n="limits_shortlist" hidden></p>
+    </section>
+  </main>
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/page-my.js" defer></script>
+</body>
+</html>

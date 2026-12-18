@@ -1,0 +1,335 @@
+[
+  {
+    "title": "Forces of progress for chapter 4",
+    "create_time": 1792958737.0,
+    "update_time": 1792958817.0,
+    "mapping": {
+      "14b01ee7-8aeb-5e6c-b298-a5ce9590c32c": {
+        "id": "14b01ee7-8aeb-5e6c-b298-a5ce9590c32c",
+        "message": null,
+        "parent": null,
+        "children": [
+          "e741293a-74dd-53d6-bc5f-df22beba9b23"
+        ]
+      },
+      "e741293a-74dd-53d6-bc5f-df22beba9b23": {
+        "id": "e741293a-74dd-53d6-bc5f-df22beba9b23",
+        "message": {
+          "id": "e741293a-74dd-53d6-bc5f-df22beba9b23",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "14b01ee7-8aeb-5e6c-b298-a5ce9590c32c",
+        "children": [
+          "883d8c0f-bccd-5c45-8fae-e5df6702fdea"
+        ]
+      },
+      "883d8c0f-bccd-5c45-8fae-e5df6702fdea": {
+        "id": "883d8c0f-bccd-5c45-8fae-e5df6702fdea",
+        "message": {
+          "id": "883d8c0f-bccd-5c45-8fae-e5df6702fdea",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1792958737.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Please tighten this paragraph from my thesis chapter. In the switch interviews the push away from the old analytics tool was rarely a missing feature. Participants described a slow loss of trust in the numbers: dashboards that disagreed with finance, definitions nobody could explain, and a quarterly review where two reports showed different revenue. The pull towards the new tool came from a colleague who already used it and could show a working dashboard within a day. Anxiety about migration was high but was reduced by that colleague, and habit kept teams on the old tool until a visible failure happened."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "e741293a-74dd-53d6-bc5f-df22beba9b23",
+        "children": [
+          "2dfd7b5e-647c-57d2-882c-bc1b24f4d2e7"
+        ]
+      },
+      "2dfd7b5e-647c-57d2-882c-bc1b24f4d2e7": {
+        "id": "2dfd7b5e-647c-57d2-882c-bc1b24f4d2e7",
+        "message": {
+          "id": "2dfd7b5e-647c-57d2-882c-bc1b24f4d2e7",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1792958777.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Tightened: 'Teams left their analytics tool because they stopped trusting its numbers, not because of missing features. A colleague who already used the new tool supplied the pull and reduced migration anxiety; habit held teams back until a visible failure.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "883d8c0f-bccd-5c45-8fae-e5df6702fdea",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "2dfd7b5e-647c-57d2-882c-bc1b24f4d2e7",
+    "plugin_ids": null,
+    "conversation_id": "9ec16695-dc56-5317-acc1-055876ef27d6",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "9ec16695-dc56-5317-acc1-055876ef27d6"
+  },
+  {
+    "title": "Group sequential boundary",
+    "create_time": 1788337800.0,
+    "update_time": 1788337880.0,
+    "mapping": {
+      "9f0382a0-d4d2-5e85-971f-cfccc748deaf": {
+        "id": "9f0382a0-d4d2-5e85-971f-cfccc748deaf",
+        "message": null,
+        "parent": null,
+        "children": [
+          "8020c7f5-006f-5995-b838-578ff0ac219b"
+        ]
+      },
+      "8020c7f5-006f-5995-b838-578ff0ac219b": {
+        "id": "8020c7f5-006f-5995-b838-578ff0ac219b",
+        "message": {
+          "id": "8020c7f5-006f-5995-b838-578ff0ac219b",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "9f0382a0-d4d2-5e85-971f-cfccc748deaf",
+        "children": [
+          "3e62951a-69fa-56dc-b0c2-007e40cfd221"
+        ]
+      },
+      "3e62951a-69fa-56dc-b0c2-007e40cfd221": {
+        "id": "3e62951a-69fa-56dc-b0c2-007e40cfd221",
+        "message": {
+          "id": "3e62951a-69fa-56dc-b0c2-007e40cfd221",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1788337800.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "How do I set up an O'Brien-Fleming boundary for an A/B test with three interim looks in R?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "8020c7f5-006f-5995-b838-578ff0ac219b",
+        "children": [
+          "f5f42f38-54e1-5cde-9eb4-03b059b55eec"
+        ]
+      },
+      "f5f42f38-54e1-5cde-9eb4-03b059b55eec": {
+        "id": "f5f42f38-54e1-5cde-9eb4-03b059b55eec",
+        "message": {
+          "id": "f5f42f38-54e1-5cde-9eb4-03b059b55eec",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1788337840.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Use the gsDesign package: gsDesign(k = 4, test.type = 2, sfu = 'OF') gives the boundaries for three interim looks plus the final analysis."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "3e62951a-69fa-56dc-b0c2-007e40cfd221",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "f5f42f38-54e1-5cde-9eb4-03b059b55eec",
+    "plugin_ids": null,
+    "conversation_id": "8c85651f-aabd-5bd8-8547-cdcf73919c07",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "8c85651f-aabd-5bd8-8547-cdcf73919c07"
+  },
+  {
+    "title": "pandas for R users",
+    "create_time": 1796062634.0,
+    "update_time": 1796062714.0,
+    "mapping": {
+      "e489066c-8e6d-5c1d-9380-957bcb76b5c6": {
+        "id": "e489066c-8e6d-5c1d-9380-957bcb76b5c6",
+        "message": null,
+        "parent": null,
+        "children": [
+          "8bdd964b-3066-5e1c-a6ac-2084286dc07e"
+        ]
+      },
+      "8bdd964b-3066-5e1c-a6ac-2084286dc07e": {
+        "id": "8bdd964b-3066-5e1c-a6ac-2084286dc07e",
+        "message": {
+          "id": "8bdd964b-3066-5e1c-a6ac-2084286dc07e",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "e489066c-8e6d-5c1d-9380-957bcb76b5c6",
+        "children": [
+          "5210394d-5009-5737-885d-0cc70dcce8e8"
+        ]
+      },
+      "5210394d-5009-5737-885d-0cc70dcce8e8": {
+        "id": "5210394d-5009-5737-885d-0cc70dcce8e8",
+        "message": {
+          "id": "5210394d-5009-5737-885d-0cc70dcce8e8",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796062634.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "What is the pandas equivalent of dplyr group_by and summarise in Python?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "8bdd964b-3066-5e1c-a6ac-2084286dc07e",
+        "children": [
+          "c2d97094-a4da-50c9-94ec-0726bbde2482"
+        ]
+      },
+      "c2d97094-a4da-50c9-94ec-0726bbde2482": {
+        "id": "c2d97094-a4da-50c9-94ec-0726bbde2482",
+        "message": {
+          "id": "c2d97094-a4da-50c9-94ec-0726bbde2482",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796062674.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "df.groupby('group').agg(mean_x=('x', 'mean'), n=('x', 'size')) gives you the same result as group_by(group) |> summarise(mean_x = mean(x), n = n())."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "5210394d-5009-5737-885d-0cc70dcce8e8",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "c2d97094-a4da-50c9-94ec-0726bbde2482",
+    "plugin_ids": null,
+    "conversation_id": "f2edf99e-1663-5f82-8b57-471ea217ecf4",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "f2edf99e-1663-5f82-8b57-471ea217ecf4"
+  }
+]

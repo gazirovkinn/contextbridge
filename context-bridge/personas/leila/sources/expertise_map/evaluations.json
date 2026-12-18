@@ -1,0 +1,155 @@
+{
+  "Experimental design": {
+    "state_hash": "53f3934baf36c942",
+    "evaluated_at": "2026-11-30T21:05:00",
+    "model": "demo-model",
+    "web_used": false,
+    "result": {
+      "level_percent": 72,
+      "band": "advanced",
+      "rationale": "Power by simulation and sequential testing are documented with sources and an applied review.",
+      "covered_strengths": [
+        "power analysis",
+        "sequential testing"
+      ],
+      "gaps": [
+        "multi-armed bandits"
+      ],
+      "level_rubric": {
+        "beginner_25": [
+          "knows what randomisation is"
+        ],
+        "intermediate_50": [
+          "sizes a simple test"
+        ],
+        "advanced_80": [
+          "designs sequential and clustered tests"
+        ],
+        "professional_100": [
+          "sets experimentation standards for an organisation"
+        ]
+      },
+      "next_learning_block": {
+        "title": "Bandit experiments",
+        "items": [
+          "Bandit experiments"
+        ],
+        "estimated_boost_percent": 6
+      }
+    }
+  },
+  "JTBD interviewing": {
+    "state_hash": "aac0544c762010b2",
+    "evaluated_at": "2026-11-30T21:05:00",
+    "model": "demo-model",
+    "web_used": false,
+    "result": {
+      "level_percent": 66,
+      "band": "intermediate",
+      "rationale": "Switch timeline and forces documented from a workshop and applied in thesis interviews.",
+      "covered_strengths": [
+        "switch timeline",
+        "forces of progress"
+      ],
+      "gaps": [
+        "quantitative validation of jobs"
+      ],
+      "level_rubric": {
+        "beginner_25": [
+          "knows what randomisation is"
+        ],
+        "intermediate_50": [
+          "sizes a simple test"
+        ],
+        "advanced_80": [
+          "designs sequential and clustered tests"
+        ],
+        "professional_100": [
+          "sets experimentation standards for an organisation"
+        ]
+      },
+      "next_learning_block": {
+        "title": "Job surveys",
+        "items": [
+          "Job surveys"
+        ],
+        "estimated_boost_percent": 6
+      }
+    }
+  },
+  "Bayesian statistics": {
+    "state_hash": "cff68a5a4f795d23",
+    "evaluated_at": "2026-11-30T21:05:00",
+    "model": "demo-model",
+    "web_used": false,
+    "result": {
+      "level_percent": 41,
+      "band": "beginner",
+      "rationale": "Hierarchical models covered in one course; no applied project recorded.",
+      "covered_strengths": [
+        "mixed models"
+      ],
+      "gaps": [
+        "prior elicitation",
+        "model comparison"
+      ],
+      "level_rubric": {
+        "beginner_25": [
+          "knows what randomisation is"
+        ],
+        "intermediate_50": [
+          "sizes a simple test"
+        ],
+        "advanced_80": [
+          "designs sequential and clustered tests"
+        ],
+        "professional_100": [
+          "sets experimentation standards for an organisation"
+        ]
+      },
+      "next_learning_block": {
+        "title": "Applied Bayesian project",
+        "items": [
+          "Applied Bayesian project"
+        ],
+        "estimated_boost_percent": 6
+      }
+    }
+  },
+  "Causal inference": {
+    "state_hash": "eb4c282f9205dab5",
+    "evaluated_at": "2026-11-30T21:05:00",
+    "model": "demo-model",
+    "web_used": false,
+    "result": {
+      "level_percent": 30,
+      "band": "beginner",
+      "rationale": "Only a course with unknown contents is recorded, which is not usable as evidence.",
+      "covered_strengths": [],
+      "gaps": [
+        "causal diagrams in practice"
+      ],
+      "level_rubric": {
+        "beginner_25": [
+          "knows what randomisation is"
+        ],
+        "intermediate_50": [
+          "sizes a simple test"
+        ],
+        "advanced_80": [
+          "designs sequential and clustered tests"
+        ],
+        "professional_100": [
+          "sets experimentation standards for an organisation"
+        ]
+      },
+      "next_learning_block": {
+        "title": "Causal diagrams workshop",
+        "items": [
+          "Causal diagrams workshop"
+        ],
+        "estimated_boost_percent": 6
+      }
+    }
+  }
+}

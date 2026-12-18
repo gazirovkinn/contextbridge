@@ -1,0 +1,21 @@
+{
+  "run_id": "sample-service-0001",
+  "scenario": "service_request",
+  "created_at": "2026-12-12T20:05:00Z",
+  "finished_at": "2026-12-12T20:05:17Z",
+  "parties": {
+    "a": "aiclub",
+    "b": "geo-lab"
+  },
+  "backend": {
+    "engine": "mock",
+    "model": "mock-1"
+  },
+  "rounds": 3,
+  "status": "done",
+  "events": 18,
+  "model_calls": 4,
+  "seconds": 0.05,
+  "kept": true,
+  "source": "hand-made sample by B1; aiclub item ids are illustrative, report from integration/stub_geo_report.json"
+}

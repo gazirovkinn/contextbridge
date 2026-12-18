@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/question.schema.json",
+  "title": "ContextBridge question from one agent to another (DESIGN 16.3, 18.4)",
+  "description": "Closed: unknown keys are rejected, never stripped. Sender-side bookkeeping (basis) is not part of the message.",
+  "type": "object",
+  "required": ["question"],
+  "additionalProperties": false,
+  "properties": {
+    "question": {"type": "string", "minLength": 1, "maxLength": 2000, "pattern": "\\S"},
+    "refs": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {"type": "string", "pattern": "^it_[0-9a-f]{8}$"}
+    }
+  }
+}

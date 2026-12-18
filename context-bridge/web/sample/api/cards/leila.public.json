@@ -1,0 +1,545 @@
+{
+  "schema_version": "cb.view/0.1",
+  "owner": {
+    "id": "leila",
+    "kind": "person",
+    "display_name": "Leila Haddad",
+    "headline": "Researcher in Vienna: JTBD interviews, experiment design and statistics in R",
+    "languages": [
+      "en",
+      "de",
+      "ar"
+    ]
+  },
+  "audience": "public",
+  "items": [
+    {
+      "id": "it_995c7d5b",
+      "section": "skill",
+      "title": "Statistics",
+      "summary": "Statistics: shown in 2 public repositories (llm-answer-variance, power-sim), 3 own notes, 1 explanation written in AI chats, an expertise-map entry 'Bayesian statistics' (level 41/100). Evidence dated 2026-07-15 to 2026-12-06. Example: Expertise map: Bayesian statistics at level 41/100, beginner (self-evaluation 2026-11-30).",
+      "facts": [
+        "Expertise map: Bayesian statistics at level 41/100, beginner (self-evaluation 2026-11-30).",
+        "How many repeated runs before a change in model answers is more than noise?",
+        "Simulation study: repeated answers from a language model are modelled as binomial outcomes with a random effect per prompt.",
+        "Side project: how many repeated runs you need before a change in model answers is more than noise. I have a simulation, but no real data set yet.",
+        "Course: Bayesian Data Analysis (course): hierarchical models, posterior predictive checks, priors."
+      ],
+      "topics": [
+        "statistics"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-12-05",
+          "public_url": "https://github.com/leila-methods/llm-answer-variance"
+        },
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        },
+        {
+          "connector": "chat_export",
+          "kind": "wrote",
+          "date": "2026-11-08",
+          "public_url": null
+        },
+        {
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-06",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "expertise_map",
+          "kind": "asked",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_f7f905c7",
+      "section": "skill",
+      "title": "Experiment design",
+      "summary": "Experiment design: shown in 1 public repository (power-sim), 3 own notes, an expertise-map entry 'Experimental design' (level 72/100), 1 question asked in AI chats. Evidence dated 2026-07-15 to 2026-12-07. Example: Expertise map: Experimental design at level 72/100, advanced (self-evaluation 2026-11-30).",
+      "facts": [
+        "Expertise map: Experimental design at level 72/100, advanced (self-evaluation 2026-11-30).",
+        "Power analysis by simulation: teaching materials in R",
+        "I design the experiment, compute how many runs or users are needed, analyse the results in R and write down what the numbers do and do not show.",
+        "Then compute the sample size per group for 80 percent power; for conversion rates the normal approximation is fine above a few hundred users per group.",
+        "Course: Experimental Design for Product Teams (course): randomisation, power analysis, sequential testing, metric choice."
+      ],
+      "topics": [
+        "experiment-design"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        },
+        {
+          "connector": "expertise_map",
+          "kind": "wrote",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-09-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-07",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "chat_export",
+          "kind": "asked",
+          "date": "2026-09-02",
+          "public_url": null
+        },
+        {
+          "connector": "expertise_map",
+          "kind": "asked",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_40cb66ac",
+      "section": "project",
+      "title": "llm-answer-variance: How many repeated runs before a change in model answers is more than noise?",
+      "summary": "Public R repository, 5 stars, last push 2026-12-05. Simulation study: repeated answers from a language model are modelled as binomial outcomes with a random effect per…",
+      "facts": [
+        "The script estimates how many runs per prompt are needed to detect a given change in mention rate.",
+        "No real data yet."
+      ],
+      "topics": [
+        "statistics",
+        "llm-evaluation",
+        "r-language"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-12-05",
+          "public_url": "https://github.com/leila-methods/llm-answer-variance"
+        }
+      ]
+    },
+    {
+      "id": "it_04218eb0",
+      "section": "project",
+      "title": "power-sim: Power analysis by simulation: teaching materials in R",
+      "summary": "Public R repository, 31 stars, last push 2026-11-09. R functions and exercises for estimating statistical power by simulation…",
+      "facts": [
+        "Used in a master methods course."
+      ],
+      "topics": [
+        "r-language",
+        "statistics",
+        "teaching",
+        "experiment-design"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-11-09",
+          "public_url": "https://github.com/leila-methods/power-sim"
+        }
+      ]
+    },
+    {
+      "id": "it_9ff23abd",
+      "section": "project",
+      "title": "jtbd-codebook-template: Codebook template for JTBD switch interviews",
+      "summary": "Public GitHub repository, 18 stars, last push 2026-10-30. A codebook for switch interviews with codes for push, pull, anxiety and habit…",
+      "facts": [],
+      "topics": [
+        "jtbd",
+        "user-research"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-10-30",
+          "public_url": "https://github.com/leila-methods/jtbd-codebook-template"
+        }
+      ]
+    },
+    {
+      "id": "it_0fb90d23",
+      "section": "looking_for",
+      "title": "Looking for: builders who have real usage data or logs",
+      "summary": "A team with a product, a pipeline or an evaluation setup for language models that produces real data… Analytics data, answer logs, agent test runs: anything with numbers that someone wants to trust.",
+      "facts": [],
+      "topics": [
+        "analytics",
+        "llm-evaluation",
+        "ai-agents"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-07",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_8aa8daf1",
+      "section": "can_give",
+      "title": "Can help with: experiment design, sample sizes and JTBD interviews",
+      "summary": "I design the experiment, compute how many runs or users are needed… I can also run three quick JTBD interviews with users during the day.",
+      "facts": [],
+      "topics": [
+        "experiment-design",
+        "jtbd",
+        "user-research",
+        "r-language"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-07",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_5f990777",
+      "section": "note",
+      "title": "Power analysis cheat sheet for product teams",
+      "summary": "I wrote this for the teams I advise, because almost every A/B test I review is underpowered. Decide the smallest effect that would change a decision, not the effect you hope for.",
+      "facts": [
+        "Then compute the sample size per group for 80 percent power; for conversion rates the normal approximation is fine above a few hundred users per group.",
+        "When the outcome is noisy, as with answers from language models, run each condition several times and model the variance between runs explicitly.",
+        "A binomial model with a random effect per prompt is usually enough.",
+        "If you must look early, use a group sequential plan or a Bayesian analysis with a stopping rule fixed in advance.",
+        "Report the effect with a confidence interval and the number of users, not only a p-value."
+      ],
+      "topics": [
+        "experiment-design",
+        "statistics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-07-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_edb719c2",
+      "section": "note",
+      "title": "Public posts on X (@leila_methods)",
+      "summary": "4 public posts on X from 2026-10-27 to 2026-12-06, mostly about Experiment design, Jobs-to-be-done, Teaching and workshops.",
+      "facts": [
+        "Repeated answers from language models are clustered data. Model them that way before you compare prompts.",
+        "If your A/B test stops the first day p < 0.05, you did not run an A/B test, you ran a random number generator with extra steps.",
+        "Teaching power by simulation this term. Students finally see why 200 users per group cannot detect a 1 point lift.",
+        "JTBD switch interviews: people leave analytics tools because they stop trusting the numbers, not because of missing features."
+      ],
+      "topics": [
+        "experiment-design",
+        "jtbd",
+        "teaching",
+        "analytics",
+        "llm-evaluation"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-10-27",
+          "public_url": "https://x.com/leila_methods/status/669849580705083484"
+        },
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-11-06",
+          "public_url": "https://x.com/leila_methods/status/896139850679958666"
+        },
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-11-22",
+          "public_url": "https://x.com/leila_methods/status/889752949480093677"
+        },
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-12-06",
+          "public_url": "https://x.com/leila_methods/status/202224834813780020"
+        }
+      ]
+    }
+  ],
+  "teasers": [
+    {
+      "id": "it_73bf39a5",
+      "section": "skill",
+      "topics": [
+        "jtbd"
+      ],
+      "teaser": "Skill on Jobs-to-be-done. Details on request."
+    },
+    {
+      "id": "it_7f30c015",
+      "section": "skill",
+      "topics": [
+        "user-research"
+      ],
+      "teaser": "Skill on User research. Details on request."
+    },
+    {
+      "id": "it_e5b59b42",
+      "section": "skill",
+      "topics": [
+        "r-language"
+      ],
+      "teaser": "Skill on R. Details on request."
+    },
+    {
+      "id": "it_7d0ae81e",
+      "section": "skill",
+      "topics": [
+        "python"
+      ],
+      "teaser": "Skill on Python. Details on request."
+    },
+    {
+      "id": "it_d05c78ca",
+      "section": "skill",
+      "topics": [
+        "mcp"
+      ],
+      "teaser": "Skill on MCP servers. Details on request."
+    },
+    {
+      "id": "it_6b7095ce",
+      "section": "project",
+      "topics": [
+        "experiment-design",
+        "statistics"
+      ],
+      "teaser": "Project on Experiment design and Statistics. Details on request."
+    },
+    {
+      "id": "it_6289e111",
+      "section": "project",
+      "topics": [
+        "user-research",
+        "jtbd",
+        "analytics"
+      ],
+      "teaser": "Project on User research and Jobs-to-be-done. Details on request."
+    },
+    {
+      "id": "it_4652cb1e",
+      "section": "working_on",
+      "topics": [
+        "teaching",
+        "llm-evaluation",
+        "statistics",
+        "jtbd",
+        "user-research"
+      ],
+      "teaser": "Current work on Teaching and workshops and LLM and agent evals. Details on request."
+    },
+    {
+      "id": "it_55b2482c",
+      "section": "note",
+      "topics": [],
+      "teaser": "Notes on a topic of the owner. Details on request."
+    },
+    {
+      "id": "it_3b499917",
+      "section": "note",
+      "topics": [
+        "survey-design",
+        "teaching"
+      ],
+      "teaser": "Notes on Survey design and Teaching and workshops. Details on request."
+    }
+  ]
+}

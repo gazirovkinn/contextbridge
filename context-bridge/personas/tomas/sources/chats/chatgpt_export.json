@@ -1,0 +1,335 @@
+[
+  {
+    "title": "embedded-hal driver portability",
+    "create_time": 1786795209.0,
+    "update_time": 1786795289.0,
+    "mapping": {
+      "a097c1c5-480a-5281-adac-711b3a5f9a92": {
+        "id": "a097c1c5-480a-5281-adac-711b3a5f9a92",
+        "message": null,
+        "parent": null,
+        "children": [
+          "db2d717b-2bbe-58a0-83e5-81af5902f28a"
+        ]
+      },
+      "db2d717b-2bbe-58a0-83e5-81af5902f28a": {
+        "id": "db2d717b-2bbe-58a0-83e5-81af5902f28a",
+        "message": {
+          "id": "db2d717b-2bbe-58a0-83e5-81af5902f28a",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "a097c1c5-480a-5281-adac-711b3a5f9a92",
+        "children": [
+          "8381005f-3afa-5f88-9c92-a35ca4bcbeb1"
+        ]
+      },
+      "8381005f-3afa-5f88-9c92-a35ca4bcbeb1": {
+        "id": "8381005f-3afa-5f88-9c92-a35ca4bcbeb1",
+        "message": {
+          "id": "8381005f-3afa-5f88-9c92-a35ca4bcbeb1",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1786795209.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "How do embedded-hal traits let me write one sensor driver that works on both the RP2040 and an STM32?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "db2d717b-2bbe-58a0-83e5-81af5902f28a",
+        "children": [
+          "6c3f9927-c322-5929-a95f-343264576f74"
+        ]
+      },
+      "6c3f9927-c322-5929-a95f-343264576f74": {
+        "id": "6c3f9927-c322-5929-a95f-343264576f74",
+        "message": {
+          "id": "6c3f9927-c322-5929-a95f-343264576f74",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1786795249.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Write the driver against the SPI or I2C traits from embedded-hal instead of a concrete HAL type. Each chip's HAL implements those traits, so the same driver compiles for both targets."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "8381005f-3afa-5f88-9c92-a35ca4bcbeb1",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "6c3f9927-c322-5929-a95f-343264576f74",
+    "plugin_ids": null,
+    "conversation_id": "1b49c324-5b33-5923-b473-16a2d8270725",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "1b49c324-5b33-5923-b473-16a2d8270725"
+  },
+  {
+    "title": "DMA mit Doppelpuffer",
+    "create_time": 1790847460.0,
+    "update_time": 1790847540.0,
+    "mapping": {
+      "2a4707b4-9f04-56ac-bfce-824ccbe05452": {
+        "id": "2a4707b4-9f04-56ac-bfce-824ccbe05452",
+        "message": null,
+        "parent": null,
+        "children": [
+          "2a8aeced-d8bb-538d-84d8-07f259d3a5cc"
+        ]
+      },
+      "2a8aeced-d8bb-538d-84d8-07f259d3a5cc": {
+        "id": "2a8aeced-d8bb-538d-84d8-07f259d3a5cc",
+        "message": {
+          "id": "2a8aeced-d8bb-538d-84d8-07f259d3a5cc",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "2a4707b4-9f04-56ac-bfce-824ccbe05452",
+        "children": [
+          "7e37a13f-eed8-5f46-9f60-729267a0f566"
+        ]
+      },
+      "7e37a13f-eed8-5f46-9f60-729267a0f566": {
+        "id": "7e37a13f-eed8-5f46-9f60-729267a0f566",
+        "message": {
+          "id": "7e37a13f-eed8-5f46-9f60-729267a0f566",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1790847460.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Bitte sprachlich glätten, Inhalt bleibt. Beim neuen IMU-Treiber läuft der SPI-Transfer per DMA in zwei Puffer abwechselnd. Während die DMA den einen Puffer füllt, wertet der Lage-Task den anderen aus. Der Interrupt am Ende des Transfers tauscht nur die Zeiger und weckt den Task, deshalb ist die Interrupt-Routine sehr kurz. So verlieren wir auch bei 2 kHz keine Samples, und die CPU-Last ist um ein Drittel gesunken."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "2a8aeced-d8bb-538d-84d8-07f259d3a5cc",
+        "children": [
+          "fd125a69-8a63-5a37-9168-4a52ebf55f0c"
+        ]
+      },
+      "fd125a69-8a63-5a37-9168-4a52ebf55f0c": {
+        "id": "fd125a69-8a63-5a37-9168-4a52ebf55f0c",
+        "message": {
+          "id": "fd125a69-8a63-5a37-9168-4a52ebf55f0c",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1790847500.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Geglättet: 'Der IMU-Treiber füllt per DMA abwechselnd zwei Puffer. Während einer gefüllt wird, verarbeitet der Lage-Task den anderen; der Transfer-Interrupt tauscht nur die Zeiger und weckt den Task. So gehen bei 2 kHz keine Samples verloren, und die CPU-Last sinkt um ein Drittel.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "7e37a13f-eed8-5f46-9f60-729267a0f566",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "fd125a69-8a63-5a37-9168-4a52ebf55f0c",
+    "plugin_ids": null,
+    "conversation_id": "039cc820-3e71-57e9-b9fa-75de1285ae12",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "039cc820-3e71-57e9-b9fa-75de1285ae12"
+  },
+  {
+    "title": "LiPo-Lagerung",
+    "create_time": 1793640363.0,
+    "update_time": 1793640443.0,
+    "mapping": {
+      "e45115c6-ab2c-585e-9708-e3582a190392": {
+        "id": "e45115c6-ab2c-585e-9708-e3582a190392",
+        "message": null,
+        "parent": null,
+        "children": [
+          "4f637ee2-971e-5f39-8af3-7ad2869b5280"
+        ]
+      },
+      "4f637ee2-971e-5f39-8af3-7ad2869b5280": {
+        "id": "4f637ee2-971e-5f39-8af3-7ad2869b5280",
+        "message": {
+          "id": "4f637ee2-971e-5f39-8af3-7ad2869b5280",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "e45115c6-ab2c-585e-9708-e3582a190392",
+        "children": [
+          "10e40960-6ff2-5d6a-9f85-42f4d7a0566f"
+        ]
+      },
+      "10e40960-6ff2-5d6a-9f85-42f4d7a0566f": {
+        "id": "10e40960-6ff2-5d6a-9f85-42f4d7a0566f",
+        "message": {
+          "id": "10e40960-6ff2-5d6a-9f85-42f4d7a0566f",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1793640363.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Bei welcher Zellspannung lagere ich LiPo-Akkus über den Winter?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "4f637ee2-971e-5f39-8af3-7ad2869b5280",
+        "children": [
+          "2a3efa0e-26c0-59ce-9678-e2d6dff6a43d"
+        ]
+      },
+      "2a3efa0e-26c0-59ce-9678-e2d6dff6a43d": {
+        "id": "2a3efa0e-26c0-59ce-9678-e2d6dff6a43d",
+        "message": {
+          "id": "2a3efa0e-26c0-59ce-9678-e2d6dff6a43d",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1793640403.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Etwa 3,8 Volt pro Zelle, kühl und in einem feuerfesten Behälter. Vor dem ersten Flug im Frühjahr die Zellen auf gleichmäßige Spannung prüfen."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "10e40960-6ff2-5d6a-9f85-42f4d7a0566f",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "2a3efa0e-26c0-59ce-9678-e2d6dff6a43d",
+    "plugin_ids": null,
+    "conversation_id": "7f9952b6-23ad-5223-91ba-17ced6b2e5a4",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "7f9952b6-23ad-5223-91ba-17ced6b2e5a4"
+  }
+]

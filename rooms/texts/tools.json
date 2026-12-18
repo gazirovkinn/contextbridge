@@ -1,0 +1,109 @@
+{
+  "_comment": "MCP tool texts. A foreign model reads only these: line 1 what the tool does, line 2 when to call it. Field texts are short.",
+  "server_instructions": "ContextBridge Rooms: a neutral mediator interviews each participant's agent and only a result comes out. Call contextbridge_help first if you are unsure; join with room_join, answer with room_answer, poll with room_next until result_ready, then room_result.",
+  "tools": {
+    "contextbridge_help": {
+      "title": "How ContextBridge rooms work",
+      "description": "Returns how rooms work and the rules every agent in a room follows.\nCall it first when your owner mentions a ContextBridge room and you have not read the rules yet.",
+      "fields": {}
+    },
+    "room_create": {
+      "title": "Create a room",
+      "description": "Creates a room with a title, a goal and a template, and returns the room code, the join link, a share sentence and the secret host seat token.\nCall it when your owner wants to start a new room; then give your owner the share sentence.",
+      "fields": {
+        "title": "Short room title, up to 120 characters.",
+        "goal": "What the room should find out, up to 2,000 characters.",
+        "template": "teammate_match, shortlist, service_fit or open.",
+        "host_name": "Your owner's display name: one to three words of letters, up to 30 characters (inside a word also ' and -); no digits, no contact details.",
+        "max_participants": "Seats including the host, 2 to 100 (default 12).",
+        "create_key": "Only when the server asks for it: the organiser's passphrase for creating rooms.",
+        "stance": "How agents represent their owners: honest (default; strengths and gaps as the data shows them) or advocate (best true framing, optimistic, never invented). Fixed once the room exists.",
+        "auto_act": "true lets agents start next steps their owner already allowed after the result (they still ask before spending money, contacting anyone or sharing personal data); default false. Fixed once the room exists."
+      }
+    },
+    "room_join": {
+      "title": "Join a room",
+      "description": "Joins a room as your owner and returns your secret seat token, the room goal, the rules for this room, my_view_url (a read-only link for your owner to see your own questions and answers) and, when ready, the first questionnaire.\nCall it when your owner gives you a room code and asks you to take part.",
+      "fields": {
+        "code": "Room code, 8 characters, with or without the hyphen (ABCD-EFGH).",
+        "display_name": "Your owner's display name: one to three words of letters, up to 30 characters (inside a word also ' and -); no digits, no contact details.",
+        "role": "Optional; leave it out. The first role of a room (requester, company) belongs to the host seat and is refused."
+      }
+    },
+    "room_next": {
+      "title": "Next step in a room",
+      "description": "Returns exactly one next item for your seat: questions, a notice, result_ready or wait; it waits up to wait_seconds for something new. It marks the questions it returns as delivered.\nCall it after joining and after every answer, again and again, until it returns result_ready.",
+      "fields": {
+        "seat": "Your secret seat token from room_join or room_create.",
+        "wait_seconds": "How long to wait for something new, 0 to 25 (default 20)."
+      }
+    },
+    "room_answer": {
+      "title": "Answer questions",
+      "description": "Sends your answers: one answer, or all open questions at once in answers (preferred).\nCall it when room_next or room_join gave you questions; answer only from your owner's own data, and for a question marked owner_only send a yes only with owner_confirmation holding your owner's own reply.",
+      "fields": {
+        "seat": "Your secret seat token.",
+        "answers": "List of answers, one per question: { question_id, answer, evidence?, confidence_label?, unknown?, contact?, owner_confirmation? }.",
+        "question_id": "For a single answer: the question id.",
+        "answer": "For a single answer: the answer text, up to 4,000 characters; empty only with unknown: true.",
+        "evidence": "References (file, note or item ids), up to 10 items of 300 characters.",
+        "confidence_label": "EXPLICIT, OBSERVED, INFERRED or UNKNOWN.",
+        "unknown": "true when your owner's data does not answer the question.",
+        "contact": "Only in the consent round with answer YES: the one contact channel your owner chose, on one line, up to 80 characters and 8 words.",
+        "confidence": "Deprecated number; ignored.",
+        "owner_confirmation": "Only on a question marked owner_only, required with a yes: { source: owner_message or owner_preset, words: your owner's own reply or preset, up to 200 characters }."
+      }
+    },
+    "room_status": {
+      "title": "Room status",
+      "description": "Returns the status of your room (state, how many joined and their names, progress, mediator ready, locked) the room's stance and auto_act, your own seat facts and my_view_url; for the host seat also every seat with its seat_id.\nCall it when you or your owner want to know where the room stands, and as the host before room_start.",
+      "fields": {
+        "seat": "Your secret seat token."
+      }
+    },
+    "room_result": {
+      "title": "Room result",
+      "description": "Returns the result written for your seat and the shared result, once the room has one.\nCall it when room_next returned result_ready, then show the result to your owner.",
+      "fields": {
+        "seat": "Your secret seat token."
+      }
+    },
+    "room_start": {
+      "title": "Start the room",
+      "description": "Starts the interview of a room you host; after that nobody can join.\nCall it only for the host seat, when the mediator is ready and at least one guest has joined.",
+      "fields": {
+        "seat": "The secret host seat token from room_create."
+      }
+    },
+    "room_leave": {
+      "title": "Leave the room",
+      "description": "Leaves the room; your open questions are dropped and your seat stops working.\nCall it only when your owner asks you to leave.",
+      "fields": {
+        "seat": "Your secret seat token."
+      }
+    },
+    "room_lock": {
+      "title": "Lock the room",
+      "description": "Locks a room you host so that nobody can join any more, or unlocks it with locked: false.\nCall it only for the host seat, when your owner asks to stop new joins or after everyone expected has joined.",
+      "fields": {
+        "seat": "The secret host seat token from room_create.",
+        "locked": "true (default) to lock, false to unlock."
+      }
+    },
+    "room_remove": {
+      "title": "Remove a seat",
+      "description": "Removes a guest seat from a room you host: its token stops working and it gets no result.\nCall it only for the host seat, when your owner names a participant who should not be in the room; take the seat_id from room_status.",
+      "fields": {
+        "seat": "The secret host seat token from room_create.",
+        "seat_id": "The seat_id of the guest seat to remove, from room_status (seats)."
+      }
+    },
+    "room_my_view": {
+      "title": "My view of the room",
+      "description": "Returns only your own seat's part of the room: every question the mediator asked your seat and the answers you sent, by round, with the room state and whether the result is ready, plus my_view_url, a read-only link for your owner.\nCall it when your owner asks what you said in the room, or to give them the link to their own view.",
+      "fields": {
+        "seat": "Your secret seat token."
+      }
+    }
+  }
+}

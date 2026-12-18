@@ -1,0 +1,50 @@
+{
+  "_comment": "ASSUMED SHAPE, NOT VERIFIED: a recorded response of a Grok model call with the xAI x_search tool, asked to return the handle's recent posts as JSON. Fields of the real xAI response (citations, tool-call records) may differ. Fictional data.",
+  "request": {
+    "task": "x_search",
+    "handle": "demo_ai_club",
+    "max_posts": 20,
+    "tools": [
+      {
+        "type": "x_search"
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "engine": "xai-api",
+    "model": "grok-recorded-fixture",
+    "text": "{\"handle\": \"demo_ai_club\", \"posts\": [{\"id\": \"532817922008717845\", \"url\": \"https://x.com/demo_ai_club/status/532817922008717845\", \"author_handle\": \"demo_ai_club\", \"created_at\": \"2026-11-20T17:00:00Z\", \"text\": \"Agents workshop sold out in two days, 25 on the waiting list. Hands-on beats talks, every time.\"}, {\"id\": \"536501626345737418\", \"url\": \"https://x.com/demo_ai_club/status/536501626345737418\", \"author_handle\": \"demo_ai_club\", \"created_at\": \"2026-12-04T12:00:00Z\", \"text\": \"We are sending a team of five to the Grok hackathon in Vienna on 18 December.\"}, {\"id\": \"668380311581158382\", \"url\": \"https://x.com/demo_ai_club/status/668380311581158382\", \"author_handle\": \"demo_ai_club\", \"created_at\": \"2026-10-08T09:30:00Z\", \"text\": \"Winter semester: six workshops from prompting basics to evaluation of model answers. All notebooks public on GitHub.\"}]}",
+    "data": {
+      "handle": "demo_ai_club",
+      "posts": [
+        {
+          "id": "532817922008717845",
+          "url": "https://x.com/demo_ai_club/status/532817922008717845",
+          "author_handle": "demo_ai_club",
+          "created_at": "2026-11-20T17:00:00Z",
+          "text": "Agents workshop sold out in two days, 25 on the waiting list. Hands-on beats talks, every time."
+        },
+        {
+          "id": "536501626345737418",
+          "url": "https://x.com/demo_ai_club/status/536501626345737418",
+          "author_handle": "demo_ai_club",
+          "created_at": "2026-12-04T12:00:00Z",
+          "text": "We are sending a team of five to the Grok hackathon in Vienna on 18 December."
+        },
+        {
+          "id": "668380311581158382",
+          "url": "https://x.com/demo_ai_club/status/668380311581158382",
+          "author_handle": "demo_ai_club",
+          "created_at": "2026-10-08T09:30:00Z",
+          "text": "Winter semester: six workshops from prompting basics to evaluation of model answers. All notebooks public on GitHub."
+        }
+      ]
+    },
+    "citations": [
+      "https://x.com/demo_ai_club/status/532817922008717845",
+      "https://x.com/demo_ai_club/status/536501626345737418",
+      "https://x.com/demo_ai_club/status/668380311581158382"
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://lkwfhwelctdsbresdpby.supabase.co http://127.0.0.1:* http://localhost:*; base-uri 'none'; form-action 'none'">
+  <title>ContextBridge Rooms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="idx_title">Create a room</a>
+  <header class="top">
+    <span class="brand" data-i18n="app_name">ContextBridge Rooms</span>
+    <nav class="nav">
+      <a href="connect.html" data-i18n="nav_connect">How to add the connector</a>
+      <button type="button" id="lang-toggle" class="btn-small" data-i18n="lang_toggle" data-i18n-aria="lang_toggle_aria">Русский</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1. Create form -->
+    <section id="create-view" aria-labelledby="create-h">
+      <h1 id="create-h" data-i18n="idx_title">Create a room</h1>
+      <p class="lead" data-i18n="idx_lead"></p>
+      <p class="hint" data-i18n="idx_from_claude"></p>
+      <form id="create-form" novalidate>
+        <div class="field">
+          <label for="f-title" data-i18n="f_title">Room title</label>
+          <input id="f-title" name="title" type="text" maxlength="120" autocomplete="off" required aria-describedby="f-title-hint f-title-err" data-i18n-ph="f_title_ph">
+          <p class="hint" id="f-title-hint" data-i18n="f_title_hint"></p>
+          <p class="err" id="f-title-err" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-goal" data-i18n="f_goal">Goal</label>
+          <textarea id="f-goal" name="goal" rows="4" maxlength="2000" required aria-describedby="f-goal-hint f-goal-err" data-i18n-ph="f_goal_ph"></textarea>
+          <p class="hint" id="f-goal-hint" data-i18n="f_goal_hint"></p>
+          <p class="err" id="f-goal-err" hidden></p>
+        </div>
+        <fieldset class="field" aria-describedby="f-template-err">
+          <legend data-i18n="f_template">Kind of room</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="template" value="teammate_match" checked>
+              <span><strong data-i18n="tpl_teammate_match"></strong><span class="choice-d" data-i18n="tpl_teammate_match_d"></span></span></label>
+            <label class="choice"><input type="radio" name="template" value="shortlist">
+              <span><strong data-i18n="tpl_shortlist"></strong><span class="choice-d" data-i18n="tpl_shortlist_d"></span></span></label>
+            <label class="choice"><input type="radio" name="template" value="service_fit">
+              <span><strong data-i18n="tpl_service_fit"></strong><span class="choice-d" data-i18n="tpl_service_fit_d"></span></span></label>
+            <label class="choice"><input type="radio" name="template" value="open">
+              <span><strong data-i18n="tpl_open"></strong><span class="choice-d" data-i18n="tpl_open_d"></span></span></label>
+          </div>
+          <p class="err" id="f-template-err" hidden></p>
+        </fieldset>
+        <fieldset class="field">
+          <legend data-i18n="f_stance">How agents present their people</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="stance" value="honest" checked>
+              <span><strong data-i18n="stance_honest"></strong><span class="choice-d" data-i18n="stance_honest_d"></span></span></label>
+            <label class="choice"><input type="radio" name="stance" value="advocate">
+              <span><strong data-i18n="stance_advocate"></strong><span class="choice-d" data-i18n="stance_advocate_d"></span></span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label class="choice check"><input type="checkbox" id="f-auto-act" name="auto_act" aria-describedby="f-auto-act-warn">
+            <span><strong data-i18n="f_auto_act">Let agents start the next steps after the result</strong>
+            <span class="choice-d warn-note" id="f-auto-act-warn" data-i18n="f_auto_act_warn"></span></span></label>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name" data-i18n="f_name">Your name</label>
+            <input id="f-name" name="host_name" type="text" maxlength="30" autocomplete="nickname" required aria-describedby="f-name-hint f-name-err" data-i18n-ph="f_name_ph">
+            <p class="hint" id="f-name-hint" data-i18n="f_name_hint"></p>
+            <p class="err" id="f-name-err" hidden></p>
+          </div>
+          <div class="field field-narrow">
+            <label for="f-max" data-i18n="f_max">Most people in the room</label>
+            <input id="f-max" name="max_participants" type="number" inputmode="numeric" min="2" max="100" step="1" placeholder="12" aria-describedby="f-max-hint f-max-err">
+            <p class="hint" id="f-max-hint" data-i18n="f_max_hint"></p>
+            <p class="err" id="f-max-err" hidden></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-key" data-i18n="f_key">Organiser's passphrase (optional)</label>
+          <input id="f-key" name="create_key" type="password" maxlength="200" autocomplete="off" aria-describedby="f-key-hint f-key-err">
+          <p class="hint" id="f-key-hint" data-i18n="f_key_hint"></p>
+          <p class="err" id="f-key-err" hidden></p>
+        </div>
+        <p id="create-msg" class="status-line" role="alert" hidden></p>
+        <p id="create-detail" class="hint" hidden></p>
+        <button type="submit" id="create-btn" class="btn-primary" data-i18n="btn_create">Create the room</button>
+      </form>
+    </section>
+
+    <!-- 2. Room (host) -->
+    <section id="room-view" hidden aria-labelledby="room-title">
+      <p class="eyebrow" data-i18n="label_room">Room</p>
+      <h1 id="room-title" class="room-title"></h1>
+      <p id="room-status" class="status-line" aria-live="polite"></p>
+      <p class="actions" id="new-room-top-row" hidden>
+        <button type="button" id="new-room-top" class="btn-primary" aria-describedby="new-room-hint" data-i18n="new_room">Create another room</button>
+      </p>
+      <p id="room-mode" class="hint" hidden></p>
+
+      <div class="stage">
+        <div class="stage-code">
+          <p class="eyebrow" data-i18n="room_code_label">Room code</p>
+          <p id="room-code" class="code-big"></p>
+          <p class="hint" data-i18n="explain_code"></p>
+          <p class="eyebrow" data-i18n="join_link_label">Join link</p>
+          <p class="copy-row"><a id="join-link" class="link-text" target="_blank" rel="noopener noreferrer"></a>
+            <button type="button" id="copy-join" class="btn-small" data-i18n="copy">Copy</button></p>
+          <p><a id="guest-view" class="btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="open_guest_view">Open the guest view</a></p>
+        </div>
+        <figure class="stage-qr">
+          <div id="join-qr" class="qr"></div>
+          <figcaption><strong data-i18n="scan_to_join">Scan to join</strong><br><span data-i18n="scan_to_join_hint"></span></figcaption>
+        </figure>
+      </div>
+
+      <div class="panel" id="self-panel">
+        <h2 data-i18n="self_title">Take part yourself, with your own Claude</h2>
+        <p class="hint" data-i18n="self_hint"></p>
+        <p class="copy-row">
+          <button type="button" id="copy-self" class="btn-secondary" data-i18n="self_copy_btn">Copy the sentence for my Claude</button>
+          <button type="button" id="show-token" class="btn-small" aria-controls="self-token" aria-expanded="false" data-i18n="self_show_btn">Show my host token</button>
+        </p>
+        <p id="self-token" class="link-text" hidden></p>
+      </div>
+
+      <div class="panel">
+        <h2 data-i18n="status_title">Room status</h2>
+        <dl class="facts">
+          <dt data-i18n="label_mediator">Mediator</dt><dd><span id="host-mediator" class="pill"></span></dd>
+          <dt data-i18n="label_people">In the room</dt><dd><span id="host-count"></span><ul id="host-names" class="names"></ul><p id="host-names-hint" class="hint" hidden></p></dd>
+          <dt data-i18n="label_progress">Progress</dt><dd class="progress-row"><progress id="host-progress" max="100" value="0" aria-labelledby="host-progress-text"></progress> <span id="host-progress-text">0%</span></dd>
+          <dt id="host-rounds-dt" data-i18n="label_rounds" hidden>Answers per round</dt><dd id="host-rounds-dd" hidden><ul id="host-rounds" class="names"></ul></dd>
+        </dl>
+        <p id="host-closes" class="hint" hidden></p>
+        <div class="start-row">
+          <button type="button" id="start-btn" class="btn-primary" disabled aria-describedby="start-hint" data-i18n="btn_start">Start the room</button>
+          <p id="start-hint" class="hint"></p>
+        </div>
+        <p id="start-msg" class="status-line" role="alert" hidden></p>
+        <div id="lock-row" class="start-row" hidden>
+          <button type="button" id="lock-btn" class="btn-secondary" aria-describedby="lock-state"></button>
+          <p id="lock-state" class="hint"></p>
+        </div>
+        <p id="manage-msg" class="status-line" role="alert" hidden></p>
+      </div>
+
+      <div class="panel" id="result-panel" hidden>
+        <h2 data-i18n="result_title">Result</h2>
+        <p id="result-waiting" class="hint" data-i18n="result_waiting"></p>
+        <div id="result-for-you-box" hidden>
+          <h3 data-i18n="result_for_you">For you (the host)</h3>
+          <div id="result-for-you" class="result-text"></div>
+        </div>
+        <div id="result-shared-box" hidden>
+          <h3 data-i18n="result_shared">Shared with everyone in the room</h3>
+          <div id="result-shared" class="result-text"></div>
+        </div>
+        <div id="result-contact-box" hidden>
+          <h3 data-i18n="result_contact">Contact</h3>
+          <div id="result-contact" class="result-text"></div>
+        </div>
+        <p id="result-none" class="hint" data-i18n="result_none" hidden></p>
+        <p id="result-expired" class="hint" data-i18n="result_expired" hidden></p>
+      </div>
+
+      <p class="hint" data-i18n="host_note"></p>
+      <p class="actions">
+        <button type="button" id="new-room" class="btn-secondary" aria-describedby="new-room-hint" data-i18n="new_room">Create another room</button>
+      </p>
+      <p class="hint" id="new-room-hint" data-i18n="forget_room"></p>
+    </section>
+
+    <section class="panel" id="limits" aria-labelledby="limits-h">
+      <h2 id="limits-h" data-i18n="limits_title">Honest limits</h2>
+      <ul class="plain limits">
+        <li data-i18n="limits_1"></li>
+        <li data-i18n="limits_2"></li>
+        <li data-i18n="limits_3"></li>
+        <li data-i18n="limits_4"></li>
+        <li data-i18n="limits_5"></li>
+        <li data-i18n="limits_6"></li>
+        <li data-i18n="limits_7"></li>
+        <li data-i18n="limits_8"></li>
+        <li data-i18n="limits_9"></li>
+        <li data-i18n="limits_10"></li>
+        <li data-i18n="limits_11"></li>
+        <li data-i18n="limits_12"></li>
+        <li data-i18n="limits_13"></li>
+        <li data-i18n="limits_14"></li>
+
+      </ul>
+      <p id="shortlist-note" class="hint shortlist-note" data-i18n="limits_shortlist" hidden></p>
+    </section>
+  </main>
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/qr.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/page-index.js" defer></script>
+</body>
+</html>

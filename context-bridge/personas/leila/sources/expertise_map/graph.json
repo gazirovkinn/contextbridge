@@ -1,0 +1,466 @@
+{
+  "generated_at": "2026-11-30 21:00",
+  "nodes": [
+    {
+      "id": "Research_Methods",
+      "type": "Field",
+      "label": "Research Methods",
+      "level": 61,
+      "level_source": "computed"
+    },
+    {
+      "id": "Statistics",
+      "type": "Field",
+      "label": "Statistics",
+      "level": 58,
+      "level_source": "computed"
+    },
+    {
+      "id": "Experimental design",
+      "type": "Skill",
+      "label": "Experimental design",
+      "level": 72,
+      "level_source": "ai_evaluated",
+      "description": "Designing A/B tests and field experiments: randomisation unit, primary metric, sample size."
+    },
+    {
+      "id": "JTBD interviewing",
+      "type": "Skill",
+      "label": "JTBD interviewing",
+      "level": 66,
+      "level_source": "ai_evaluated",
+      "description": "Switch interviews with timeline and forces of progress."
+    },
+    {
+      "id": "Survey design",
+      "type": "Skill",
+      "label": "Survey design",
+      "level": 55,
+      "level_source": "ai_evaluated",
+      "description": "Questionnaire construction, pretesting, pilot studies."
+    },
+    {
+      "id": "Bayesian statistics",
+      "type": "Skill",
+      "label": "Bayesian statistics",
+      "level": 41,
+      "level_source": "ai_evaluated",
+      "description": null
+    },
+    {
+      "id": "R",
+      "type": "Skill",
+      "label": "R",
+      "level": 70,
+      "level_source": "computed",
+      "description": "tidyverse, mixed models, simulation."
+    },
+    {
+      "id": "Causal inference",
+      "type": "Skill",
+      "label": "Causal inference",
+      "level": 30,
+      "level_source": "ai_evaluated",
+      "description": null
+    },
+    {
+      "id": "kp_power_sim",
+      "type": "KnowledgePoint",
+      "label": "Power by simulation",
+      "data": {
+        "applications": [
+          "sample size for A/B tests"
+        ],
+        "insight": [],
+        "comments": [],
+        "contents": [
+          "simulate data under the effect",
+          "share of significant results"
+        ],
+        "learnedFrom": [
+          "Course: Experimental Design for Product Teams"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_peeking",
+      "type": "KnowledgePoint",
+      "label": "Peeking and sequential tests",
+      "data": {
+        "applications": [
+          "reviewing stopped tests"
+        ],
+        "insight": [
+          "most failed tests are design problems"
+        ],
+        "comments": [],
+        "contents": [
+          "O'Brien-Fleming boundary",
+          "alpha spending"
+        ],
+        "learnedFrom": [
+          "Course: Experimental Design for Product Teams"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_unit",
+      "type": "KnowledgePoint",
+      "label": "Randomisation unit",
+      "data": {
+        "applications": [
+          "fixing double counting"
+        ],
+        "insight": [],
+        "comments": [],
+        "contents": [
+          "user vs device vs account"
+        ],
+        "learnedFrom": [],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_switch",
+      "type": "KnowledgePoint",
+      "label": "Switch timeline",
+      "data": {
+        "applications": [
+          "thesis interviews"
+        ],
+        "insight": [],
+        "comments": [],
+        "contents": [
+          "first thought",
+          "passive looking",
+          "active looking",
+          "deciding",
+          "first use"
+        ],
+        "learnedFrom": [
+          "Workshop: JTBD Switch Interviews"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_forces",
+      "type": "KnowledgePoint",
+      "label": "Forces of progress",
+      "data": {
+        "applications": [],
+        "insight": [],
+        "comments": [],
+        "contents": [
+          "push",
+          "pull",
+          "anxiety",
+          "habit"
+        ],
+        "learnedFrom": [
+          "Workshop: JTBD Switch Interviews"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_pretest",
+      "type": "KnowledgePoint",
+      "label": "Cognitive pretesting",
+      "data": {
+        "applications": [],
+        "insight": [],
+        "comments": [],
+        "contents": [
+          "think-aloud",
+          "pilot with 30 respondents"
+        ],
+        "learnedFrom": [
+          "Book: Survey Methodology"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_mixed",
+      "type": "KnowledgePoint",
+      "label": "Mixed models for repeated runs",
+      "data": {
+        "applications": [
+          "variance of language model answers"
+        ],
+        "insight": [],
+        "comments": [],
+        "contents": [
+          "random effect per prompt",
+          "binomial GLMM"
+        ],
+        "learnedFrom": [
+          "Course: Bayesian Data Analysis"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_priors",
+      "type": "KnowledgePoint",
+      "label": "Weakly informative priors",
+      "data": {
+        "applications": [],
+        "insight": [],
+        "comments": [],
+        "contents": [],
+        "learnedFrom": [
+          "Course: Bayesian Data Analysis"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "kp_dag",
+      "type": "KnowledgePoint",
+      "label": "Causal diagrams",
+      "data": {
+        "applications": [],
+        "insight": [],
+        "comments": [],
+        "contents": [],
+        "learnedFrom": [
+          "Course: Causal Inference Basics"
+        ],
+        "summary": null
+      }
+    },
+    {
+      "id": "Course: Experimental Design for Product Teams",
+      "type": "Source",
+      "label": "Course: Experimental Design for Product Teams",
+      "kind": "course",
+      "contents": [
+        "randomisation",
+        "power analysis",
+        "sequential testing",
+        "metric choice"
+      ]
+    },
+    {
+      "id": "Workshop: JTBD Switch Interviews",
+      "type": "Source",
+      "label": "Workshop: JTBD Switch Interviews",
+      "kind": "other",
+      "contents": [
+        "switch timeline",
+        "forces of progress",
+        "interview guide"
+      ]
+    },
+    {
+      "id": "Course: Bayesian Data Analysis",
+      "type": "Source",
+      "label": "Course: Bayesian Data Analysis",
+      "kind": "course",
+      "contents": [
+        "hierarchical models",
+        "posterior predictive checks",
+        "priors"
+      ]
+    },
+    {
+      "id": "Book: Survey Methodology",
+      "type": "Source",
+      "label": "Book: Survey Methodology",
+      "kind": "book",
+      "contents": []
+    },
+    {
+      "id": "Course: Causal Inference Basics",
+      "type": "Source",
+      "label": "Course: Causal Inference Basics",
+      "kind": "course",
+      "contents": []
+    },
+    {
+      "id": "f_review_tests",
+      "type": "Function",
+      "label": "Reviewing A/B tests for startups"
+    }
+  ],
+  "edges": [
+    {
+      "s": "Research_Methods",
+      "p": "hasSkill",
+      "o": "Experimental design"
+    },
+    {
+      "s": "Research_Methods",
+      "p": "hasSkill",
+      "o": "JTBD interviewing"
+    },
+    {
+      "s": "Research_Methods",
+      "p": "hasSkill",
+      "o": "Survey design"
+    },
+    {
+      "s": "Statistics",
+      "p": "hasSkill",
+      "o": "Bayesian statistics"
+    },
+    {
+      "s": "Statistics",
+      "p": "hasSkill",
+      "o": "R"
+    },
+    {
+      "s": "Statistics",
+      "p": "hasSkill",
+      "o": "Causal inference"
+    },
+    {
+      "s": "Experimental design",
+      "p": "source",
+      "o": "Course: Experimental Design for Product Teams"
+    },
+    {
+      "s": "JTBD interviewing",
+      "p": "source",
+      "o": "Workshop: JTBD Switch Interviews"
+    },
+    {
+      "s": "Survey design",
+      "p": "source",
+      "o": "Book: Survey Methodology"
+    },
+    {
+      "s": "Bayesian statistics",
+      "p": "source",
+      "o": "Course: Bayesian Data Analysis"
+    },
+    {
+      "s": "Causal inference",
+      "p": "source",
+      "o": "Course: Causal Inference Basics"
+    },
+    {
+      "s": "Experimental design",
+      "p": "hasKP",
+      "o": "kp_power_sim"
+    },
+    {
+      "s": "Experimental design",
+      "p": "hasKP",
+      "o": "kp_peeking"
+    },
+    {
+      "s": "Experimental design",
+      "p": "hasKP",
+      "o": "kp_unit"
+    },
+    {
+      "s": "JTBD interviewing",
+      "p": "hasKP",
+      "o": "kp_switch"
+    },
+    {
+      "s": "JTBD interviewing",
+      "p": "hasKP",
+      "o": "kp_forces"
+    },
+    {
+      "s": "Survey design",
+      "p": "hasKP",
+      "o": "kp_pretest"
+    },
+    {
+      "s": "Bayesian statistics",
+      "p": "hasKP",
+      "o": "kp_mixed"
+    },
+    {
+      "s": "Bayesian statistics",
+      "p": "hasKP",
+      "o": "kp_priors"
+    },
+    {
+      "s": "Causal inference",
+      "p": "hasKP",
+      "o": "kp_dag"
+    },
+    {
+      "s": "R",
+      "p": "hasTool",
+      "o": "tidyverse"
+    },
+    {
+      "s": "R",
+      "p": "hasTool",
+      "o": "lme4"
+    },
+    {
+      "s": "kp_power_sim",
+      "p": "learnedFrom",
+      "o": "Course: Experimental Design for Product Teams"
+    },
+    {
+      "s": "kp_peeking",
+      "p": "learnedFrom",
+      "o": "Course: Experimental Design for Product Teams"
+    },
+    {
+      "s": "kp_switch",
+      "p": "learnedFrom",
+      "o": "Workshop: JTBD Switch Interviews"
+    },
+    {
+      "s": "kp_forces",
+      "p": "learnedFrom",
+      "o": "Workshop: JTBD Switch Interviews"
+    },
+    {
+      "s": "kp_pretest",
+      "p": "learnedFrom",
+      "o": "Book: Survey Methodology"
+    },
+    {
+      "s": "kp_mixed",
+      "p": "learnedFrom",
+      "o": "Course: Bayesian Data Analysis"
+    },
+    {
+      "s": "kp_priors",
+      "p": "learnedFrom",
+      "o": "Course: Bayesian Data Analysis"
+    },
+    {
+      "s": "kp_dag",
+      "p": "learnedFrom",
+      "o": "Course: Causal Inference Basics"
+    },
+    {
+      "s": "f_review_tests",
+      "p": "usesSkill",
+      "o": "Experimental design"
+    },
+    {
+      "s": "f_review_tests",
+      "p": "usesTool",
+      "o": "R"
+    },
+    {
+      "s": "kp_power_sim",
+      "p": "relatedTo",
+      "o": "kp_mixed",
+      "score": 0.71,
+      "status": "embedding"
+    },
+    {
+      "s": "kp_peeking",
+      "p": "relatedTo",
+      "o": "kp_power_sim",
+      "score": 0.66,
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema_version": "cb.result/0.1",
+  "run_id": "sample-teammate-0001",
+  "scenario": "teammate_match",
+  "created_at": "2026-12-12T19:40:00Z",
+  "parties": [
+    {
+      "id": "nora",
+      "role": "a",
+      "kind": "person",
+      "display_name": "Nora Vale (fictional)"
+    },
+    {
+      "id": "felix",
+      "role": "b",
+      "kind": "person",
+      "display_name": "Felix Brandt (fictional)"
+    }
+  ],
+  "backend": {
+    "engine": "mock",
+    "model": "mock-1"
+  },
+  "match": {
+    "score": 64,
+    "verdict": "possible",
+    "score_parts": {
+      "overlap": 0.18,
+      "complementarity": 0.95,
+      "model_adjustment": 0,
+      "model_adjustment_reason": null
+    },
+    "reasons": [
+      {
+        "text": "Nora looks for an agent engineer; Felix builds MCP servers in Python.",
+        "evidence": {
+          "a": [
+            "it_7e3eaa55"
+          ],
+          "b": [
+            "it_4edd9e3f"
+          ]
+        }
+      },
+      {
+        "text": "Felix looks for a partner with real data; Nora runs a weekly public rent dataset.",
+        "evidence": {
+          "a": [
+            "it_25e227bb"
+          ],
+          "b": [
+            "it_44e191da"
+          ]
+        }
+      }
+    ],
+    "overlap_topics": [
+      "analytics",
+      "ai-agents"
+    ],
+    "complementary_gaps": [
+      {
+        "need": "agents, mcp",
+        "needed_by": "a",
+        "covered_by": "b",
+        "evidence": {
+          "a": [
+            "it_7e3eaa55"
+          ],
+          "b": [
+            "it_4edd9e3f"
+          ]
+        }
+      },
+      {
+        "need": "open-data, storytelling",
+        "needed_by": "b",
+        "covered_by": "a",
+        "evidence": {
+          "a": [
+            "it_25e227bb",
+            "it_57ed3360"
+          ],
+          "b": [
+            "it_44e191da"
+          ]
+        }
+      }
+    ],
+    "not_confirmed": [
+      "Engineer for agent tooling (not confirmed)",
+      "Domain partner with real data (not confirmed)"
+    ]
+  },
+  "project_ideas": [
+    {
+      "title": "Ask the rent tracker",
+      "pitch": "An MCP server over the Vienna rent dataset so any agent can answer district rent questions with cited weeks.",
+      "why_this_pair": "Nora owns a weekly public dataset; Felix builds MCP servers.",
+      "roles": {
+        "a": "dataset, questions, story",
+        "b": "MCP server, tests"
+      },
+      "first_step": "Export one month of rent data to SQLite and expose two tools.",
+      "evidence": {
+        "a": [
+          "it_25e227bb"
+        ],
+        "b": [
+          "it_4edd9e3f"
+        ]
+      },
+      "uses_unconfirmed": false
+    },
+    {
+      "title": "Grounded data-story checker",
+      "pitch": "A harness that scores a draft data story: every number must trace back to a cited row.",
+      "why_this_pair": "Felix has an eval harness; Nora writes data stories with D3.",
+      "roles": {
+        "a": "story corpus and judgement rules",
+        "b": "harness and metrics"
+      },
+      "first_step": "Pick three published stories and mark their claims by hand.",
+      "evidence": {
+        "a": [
+          "it_24ee6507"
+        ],
+        "b": [
+          "it_59e7b2f2"
+        ]
+      },
+      "uses_unconfirmed": true
+    },
+    {
+      "title": "Live drone-data newsroom demo",
+      "pitch": "A scrolling D3 page fed by live telemetry, narrated by an agent that cites each sensor reading.",
+      "why_this_pair": "Felix disclosed a telemetry dashboard; Nora builds scrollytelling pages.",
+      "roles": {
+        "a": "D3 page and narrative",
+        "b": "MQTT feed and agent tools"
+      },
+      "first_step": "Record ten minutes of telemetry as a replayable file.",
+      "evidence": {
+        "a": [
+          "it_24ee6507"
+        ],
+        "b": [
+          "it_feb47068"
+        ]
+      },
+      "uses_unconfirmed": true
+    }
+  ],
+  "service": null,
+  "consent": {
+    "a": {
+      "status": "confirmed",
+      "at": "2026-12-12T19:40:18Z"
+    },
+    "b": {
+      "status": "pending",
+      "at": null
+    },
+    "state": "awaiting"
+  },
+  "stats": {
+    "rounds": 3,
+    "model_calls": 8,
+    "seconds": 0.08,
+    "tokens_in": null,
+    "tokens_out": null,
+    "disclosure_requests": 1,
+    "guard_violations": 0
+  }
+}

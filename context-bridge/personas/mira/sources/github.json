@@ -1,0 +1,179 @@
+{
+  "_comment": "Offline fixture shaped like GitHub REST v3 responses: GET /users/{login}, GET /users/{login}/repos, GET /repos/{owner}/{repo}/readme. Fictional data.",
+  "fetched_at": "2026-12-10T09:00:00Z",
+  "user": {
+    "login": "mira-cites",
+    "id": 55056136,
+    "node_id": "U_348170801610",
+    "avatar_url": "https://avatars.githubusercontent.com/u/55056136?v=4",
+    "url": "https://api.github.com/users/mira-cites",
+    "html_url": "https://github.com/mira-cites",
+    "repos_url": "https://api.github.com/users/mira-cites/repos",
+    "type": "User",
+    "site_admin": false,
+    "name": "Mira Kovacs",
+    "company": null,
+    "blog": "",
+    "location": "Vienna",
+    "email": null,
+    "hireable": null,
+    "bio": "Content strategist. I measure what answer engines cite.",
+    "twitter_username": null,
+    "public_repos": 3,
+    "public_gists": 0,
+    "followers": 96,
+    "following": 26,
+    "created_at": "2021-03-14T10:22:05Z",
+    "updated_at": "2026-12-10T09:00:00Z"
+  },
+  "repos": [
+    {
+      "id": 5505613600,
+      "node_id": "R_c246b2c7e6c4",
+      "name": "geo-prompt-panel",
+      "full_name": "mira-cites/geo-prompt-panel",
+      "private": false,
+      "owner": {
+        "login": "mira-cites",
+        "id": 55056136,
+        "type": "User",
+        "html_url": "https://github.com/mira-cites"
+      },
+      "html_url": "https://github.com/mira-cites/geo-prompt-panel",
+      "description": "Notebook and prompt sets for a weekly answer-engine citation panel",
+      "fork": false,
+      "url": "https://api.github.com/repos/mira-cites/geo-prompt-panel",
+      "created_at": "2026-09-02T08:11:00Z",
+      "updated_at": "2026-11-25T07:40:12Z",
+      "pushed_at": "2026-11-25T07:40:12Z",
+      "homepage": null,
+      "size": 120,
+      "stargazers_count": 23,
+      "watchers_count": 23,
+      "language": "Jupyter Notebook",
+      "forks_count": 2,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "geo",
+        "llm",
+        "content-marketing"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 5505613601,
+      "node_id": "R_c192d4849956",
+      "name": "faq-schema-test",
+      "full_name": "mira-cites/faq-schema-test",
+      "private": false,
+      "owner": {
+        "login": "mira-cites",
+        "id": 55056136,
+        "type": "User",
+        "html_url": "https://github.com/mira-cites"
+      },
+      "html_url": "https://github.com/mira-cites/faq-schema-test",
+      "description": "Templates and results of a FAQ block experiment on B2B blog posts",
+      "fork": false,
+      "url": "https://api.github.com/repos/mira-cites/faq-schema-test",
+      "created_at": "2026-09-20T12:00:00Z",
+      "updated_at": "2026-10-16T18:03:44Z",
+      "pushed_at": "2026-10-16T18:03:44Z",
+      "homepage": null,
+      "size": 157,
+      "stargazers_count": 7,
+      "watchers_count": 7,
+      "language": "HTML",
+      "forks_count": 0,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 1,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "seo",
+        "structured-data",
+        "geo"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 5505613602,
+      "node_id": "R_e900ddfad733",
+      "name": "content-brief-templates",
+      "full_name": "mira-cites/content-brief-templates",
+      "private": false,
+      "owner": {
+        "login": "mira-cites",
+        "id": 55056136,
+        "type": "User",
+        "html_url": "https://github.com/mira-cites"
+      },
+      "html_url": "https://github.com/mira-cites/content-brief-templates",
+      "description": "Markdown templates for buyer-question content briefs",
+      "fork": false,
+      "url": "https://api.github.com/repos/mira-cites/content-brief-templates",
+      "created_at": "2025-11-03T09:30:00Z",
+      "updated_at": "2026-06-02T15:20:00Z",
+      "pushed_at": "2026-06-02T15:20:00Z",
+      "homepage": null,
+      "size": 194,
+      "stargazers_count": 12,
+      "watchers_count": 12,
+      "language": null,
+      "forks_count": 1,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 2,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "content-marketing",
+        "copywriting"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    }
+  ],
+  "readmes": {
+    "geo-prompt-panel": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBnZW8tcHJvbXB0LXBhbmVsCgpBIG5vdGVib29rIHRoYXQgcnVucyBhIGZpeGVkIHNldCBvZiBidXllciBwcm9tcHRzIGFnYWluc3Qgc2V2ZXJhbCBhbnN3ZXIgZW5naW5lcyBhbmQgdGFncyB3aGljaCBicmFuZHMgYW5kIHNvdXJjZXMgYXBwZWFyLiBQcm9tcHRzIGxpdmUgaW4gcHJvbXB0cy5jc3YsIGdyb3VwZWQgYnkgaW50ZW50LiBUaGUgbm90ZWJvb2sgY29tcHV0ZXMgbWVudGlvbiByYXRlIGFuZCB0b3AtMyByYXRlIHBlciBicmFuZCB3aXRoIFdpbHNvbiBpbnRlcnZhbHMuIFJlc3VsdHMgYXJlIHdyaXR0ZW4gdG8gYSBDU1YgcGVyIHdlZWsgc28gdGhhdCBydW5zIGNhbiBiZSBjb21wYXJlZC4=",
+      "html_url": "https://github.com/mira-cites/geo-prompt-panel/blob/main/README.md"
+    },
+    "faq-schema-test": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBmYXEtc2NoZW1hLXRlc3QKCkhUTUwgdGVtcGxhdGVzIGZvciBGQVEgYmxvY2tzIHdpdGggRkFRUGFnZSBtYXJrdXAgYW5kIGEgc3VtbWFyeSBvZiBhIGZvdXItd2VlayBwYWlyZWQgZXhwZXJpbWVudCBvbiAxMiBhcnRpY2xlcy4gVHJlYXRlZCBhcnRpY2xlcyB3ZXJlIGNpdGVkIGluIDkgb2YgNjAgcGFuZWwgYW5zd2VycywgY29udHJvbCBhcnRpY2xlcyBpbiA1IG9mIDYwOyB0aGUgc2FtcGxlIGlzIHRvbyBzbWFsbCBmb3IgYSBmaXJtIGNvbmNsdXNpb24u",
+      "html_url": "https://github.com/mira-cites/faq-schema-test/blob/main/README.md"
+    },
+    "content-brief-templates": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBjb250ZW50LWJyaWVmLXRlbXBsYXRlcwoKT25lIGJyaWVmIHBlciBidXllciBxdWVzdGlvbjogdGFyZ2V0IHF1ZXN0aW9uLCB0aGUgYW5zd2VyIGluIHR3byBzZW50ZW5jZXMsIHNvdXJjZXMgdG8gYmVhdCwgY2xhaW1zIHRoYXQgbmVlZCBwcm9vZiwgYW5kIGFuIHVwZGF0ZSBsb2cuIFVzZWQgd2l0aCBCMkIgU2FhUyBjbGllbnRzIHNpbmNlIDIwMjUu",
+      "html_url": "https://github.com/mira-cites/content-brief-templates/blob/main/README.md"
+    }
+  }
+}

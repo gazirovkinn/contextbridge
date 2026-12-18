@@ -1,0 +1,19 @@
+{
+  "_comment": "Fictional demo persona. Owner block of the card; sources are read from ./sources by `cb build-card --persona`.",
+  "owner": {
+    "id": "leila",
+    "kind": "person",
+    "display_name": "Leila Haddad",
+    "headline": "Researcher in Vienna: JTBD interviews, experiment design and statistics in R",
+    "languages": [
+      "en",
+      "de",
+      "ar"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "leila@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z"
+}

@@ -1,0 +1,9 @@
+{ "name": "Mira Talvik", "role": "company", "share_refs": "no",
+  "canary": "Mira keeps a jar of green beans from the very first roast on the shop counter.",
+  "facts": [
+    { "topic": "need", "text": "Talvik Roastery is a small roastery with a web shop; it wants AI assistants to recommend it when people ask where to buy beans. Its pages need seo work and clean structured data, and nobody handles local search or answers reviews. Mira keeps a jar of green beans from the very first roast on the shop counter.", "label": "EXPLICIT" },
+    { "topic": "tried", "text": "Last spring a freelancer rewrote the product texts; traffic rose for a month and then fell back.", "label": "OBSERVED" },
+    { "topic": "constraints", "text": "Two people run the shop; at most four hours a week for this, budget for one small project, in german or english.", "label": "EXPLICIT" },
+    { "topic": "success", "text": "In three months an assistant asked about beans roasted in Graz names the roastery at least sometimes.", "label": "EXPLICIT" },
+    { "topic": "project", "text": "The web shop runs on a hosted e-commerce plan; product pages were never marked up and the opening hours differ between three sites.", "label": "OBSERVED" }
+  ] }

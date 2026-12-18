@@ -1,0 +1,506 @@
+{
+ "version": "0.1",
+ "_comment": "Topic slugs shared by all cards. Synonyms are matched case-insensitively on word boundaries (English and German). github_languages maps repo languages to slugs.",
+ "topics": {
+  "geo": {
+   "label": "GEO (AI visibility)",
+   "synonyms": [
+    "geo",
+    "generative engine optimization",
+    "answer engine",
+    "answer engines",
+    "answer-engine",
+    "ai visibility",
+    "visibility in ai answers",
+    "ai answers",
+    "mention rate",
+    "citation panel",
+    "cited sources",
+    "sichtbarkeit in ki-antworten"
+   ]
+  },
+  "seo": {
+   "label": "SEO",
+   "synonyms": [
+    "seo",
+    "search engine",
+    "search engines",
+    "structured data",
+    "faqpage",
+    "schema markup",
+    "markup",
+    "suchmaschine",
+    "suchmaschinen"
+   ]
+  },
+  "content-marketing": {
+   "label": "Content marketing",
+   "synonyms": [
+    "content marketing",
+    "content strategy",
+    "content strategist",
+    "content-marketing",
+    "marketing",
+    "content briefs",
+    "content brief",
+    "blog posts",
+    "playbook",
+    "copywriting"
+   ]
+  },
+  "brand-positioning": {
+   "label": "Positioning",
+   "synonyms": [
+    "positioning",
+    "positioning statement",
+    "positionierung",
+    "mission statement"
+   ]
+  },
+  "social-media": {
+   "label": "Social media",
+   "synonyms": [
+    "social media",
+    "social-media posts",
+    "linkedin",
+    "posted more often"
+   ]
+  },
+  "analytics": {
+   "label": "Analytics",
+   "synonyms": [
+    "analytics",
+    "product analytics",
+    "dashboard",
+    "dashboards",
+    "measurement",
+    "measure",
+    "metrics",
+    "usage data",
+    "auswertung"
+   ]
+  },
+  "experiment-design": {
+   "label": "Experiment design",
+   "synonyms": [
+    "experiment design",
+    "experimental design",
+    "design the experiment",
+    "a/b test",
+    "a/b tests",
+    "ab test",
+    "randomisation",
+    "randomization",
+    "paired experiment",
+    "experiment",
+    "sample size",
+    "sample sizes",
+    "power analysis",
+    "sequential design",
+    "pre-registered"
+   ]
+  },
+  "statistics": {
+   "label": "Statistics",
+   "synonyms": [
+    "statistics",
+    "statistical",
+    "p-value",
+    "confidence interval",
+    "wilson interval",
+    "significance",
+    "significant",
+    "mixed model",
+    "bayesian",
+    "regression",
+    "binomial",
+    "power by simulation",
+    "two-proportion",
+    "noise",
+    "statistik"
+   ]
+  },
+  "survey-design": {
+   "label": "Survey design",
+   "synonyms": [
+    "survey",
+    "surveys",
+    "questionnaire",
+    "pretest",
+    "think-aloud",
+    "survey design",
+    "umfrage",
+    "fragebogen"
+   ]
+  },
+  "jtbd": {
+   "label": "Jobs-to-be-done",
+   "synonyms": [
+    "jtbd",
+    "jobs-to-be-done",
+    "jobs to be done",
+    "switch interview",
+    "switch interviews",
+    "forces of progress",
+    "forces diagram",
+    "switch timeline"
+   ]
+  },
+  "user-research": {
+   "label": "User research",
+   "synonyms": [
+    "user research",
+    "interviews",
+    "interview",
+    "qualitative",
+    "participants",
+    "domain expert",
+    "real user",
+    "nutzerforschung"
+   ]
+  },
+  "llm-evaluation": {
+   "label": "LLM and agent evals",
+   "synonyms": [
+    "llm evaluation",
+    "evaluation of model answers",
+    "eval set",
+    "evals",
+    "eval harness",
+    "pass rate",
+    "pass rates",
+    "agent-eval",
+    "evaluation setup",
+    "answers from language models",
+    "model answers",
+    "repeated runs",
+    "runs per prompt",
+    "measuring answers",
+    "answer logs",
+    "agent test runs"
+   ]
+  },
+  "prompt-engineering": {
+   "label": "Prompt design",
+   "synonyms": [
+    "prompt engineering",
+    "prompting",
+    "buyer prompts",
+    "prompt sets",
+    "prompt set",
+    "prompts"
+   ]
+  },
+  "ai-agents": {
+   "label": "Tool-using AI agents",
+   "synonyms": [
+    "ai agent",
+    "ai agents",
+    "agent",
+    "agents",
+    "tool use",
+    "tool-using agents",
+    "tool calls",
+    "agent loop",
+    "agent pipeline",
+    "agenten"
+   ]
+  },
+  "mcp": {
+   "label": "MCP servers",
+   "synonyms": [
+    "mcp",
+    "mcp server",
+    "mcp servers",
+    "model context protocol"
+   ]
+  },
+  "python": {
+   "label": "Python",
+   "synonyms": [
+    "python",
+    "pytest",
+    "pandas",
+    "celery",
+    "jupyter"
+   ]
+  },
+  "backend-api": {
+   "label": "Backend and APIs",
+   "synonyms": [
+    "backend",
+    "back end",
+    "reverse proxy",
+    "job queue",
+    "queue",
+    "worker",
+    "workers",
+    "telemetrie-backend",
+    "telemetry backend",
+    "bodenstation",
+    "ground station",
+    "ground-station",
+    "rest api"
+   ]
+  },
+  "data-pipelines": {
+   "label": "Data pipelines",
+   "synonyms": [
+    "data pipeline",
+    "data pipelines",
+    "log pipeline",
+    "log-pipeline",
+    "etl",
+    "nightly run",
+    "datenpipeline"
+   ]
+  },
+  "databases": {
+   "label": "Databases and SQL",
+   "synonyms": [
+    "postgres",
+    "postgresql",
+    "sql",
+    "sqlite",
+    "database",
+    "datenbank"
+   ]
+  },
+  "devops": {
+   "label": "Docker and CI",
+   "synonyms": [
+    "docker",
+    "ci",
+    "github actions",
+    "deploy",
+    "deployment",
+    "deploys",
+    "prometheus",
+    "cross toolchain"
+   ]
+  },
+  "rust": {
+   "label": "Rust",
+   "synonyms": [
+    "rust",
+    "cargo",
+    "clippy",
+    "tokio",
+    "embassy",
+    "embedded-hal",
+    "embedded rust"
+   ]
+  },
+  "c-cpp": {
+   "label": "C and C++",
+   "synonyms": [
+    "c code",
+    "c code base",
+    "in c",
+    "c++",
+    "embedded c"
+   ]
+  },
+  "embedded": {
+   "label": "Embedded systems",
+   "synonyms": [
+    "embedded",
+    "microcontroller",
+    "mikrocontroller",
+    "stm32",
+    "rp2040",
+    "dma",
+    "spi",
+    "i2c",
+    "can bus",
+    "can-bus",
+    "interrupt",
+    "eingebettete",
+    "over can",
+    "über can",
+    "can-telemetrie"
+   ]
+  },
+  "firmware": {
+   "label": "Firmware",
+   "synonyms": [
+    "firmware",
+    "driver",
+    "treiber",
+    "flight controller",
+    "flugcontroller"
+   ]
+  },
+  "rtos": {
+   "label": "Real-time OS",
+   "synonyms": [
+    "freertos",
+    "rtos",
+    "real-time",
+    "echtzeit",
+    "echtzeitsysteme"
+   ]
+  },
+  "drones": {
+   "label": "Drones",
+   "synonyms": [
+    "drone",
+    "drones",
+    "drohne",
+    "drohnen",
+    "frame",
+    "rahmen",
+    "flight",
+    "flug",
+    "flugregelung",
+    "lipo"
+   ]
+  },
+  "robotics": {
+   "label": "Robotics",
+   "synonyms": [
+    "robotics",
+    "robotik",
+    "robot",
+    "ros 2",
+    "ros-2",
+    "autonomous",
+    "autonome"
+   ]
+  },
+  "control-systems": {
+   "label": "Control systems",
+   "synonyms": [
+    "pid",
+    "pid-tuning",
+    "control loop",
+    "rate controller",
+    "anti-windup",
+    "regelung",
+    "notch filter",
+    "complementary filter"
+   ]
+  },
+  "computer-vision": {
+   "label": "Computer vision",
+   "synonyms": [
+    "computer vision",
+    "object detection",
+    "jetson",
+    "yolo",
+    "tensorrt"
+   ]
+  },
+  "hardware": {
+   "label": "Electronics and PCB",
+   "synonyms": [
+    "pcb",
+    "platine",
+    "soldering",
+    "lötstation",
+    "oszilloskop",
+    "bench rig",
+    "prüfstand",
+    "hardware-in-the-loop",
+    "imu",
+    "sensor",
+    "esc"
+   ]
+  },
+  "community-building": {
+   "label": "Community and events",
+   "synonyms": [
+    "community",
+    "members",
+    "club",
+    "events",
+    "project nights",
+    "hackathon team",
+    "mitglieder"
+   ]
+  },
+  "teaching": {
+   "label": "Teaching and workshops",
+   "synonyms": [
+    "teaching",
+    "workshop",
+    "workshops",
+    "students",
+    "course",
+    "mentors",
+    "lehre",
+    "unterricht"
+   ]
+  },
+  "rag": {
+   "label": "RAG (retrieval)",
+   "synonyms": [
+    "rag",
+    "retrieval",
+    "retrieval chatbot"
+   ]
+  },
+  "r-language": {
+   "label": "R",
+   "synonyms": [
+    "in r",
+    "r students",
+    "r functions",
+    "tidyverse",
+    "dplyr",
+    "gsdesign",
+    "glm",
+    "lme4"
+   ]
+  }
+ },
+ "github_languages": {
+  "Python": "python",
+  "Jupyter Notebook": "python",
+  "R": "r-language",
+  "Rust": "rust",
+  "C": "c-cpp",
+  "C++": "c-cpp",
+  "HTML": null,
+  "Shell": "devops",
+  "TypeScript": null,
+  "JavaScript": null
+ },
+ "github_topics": {
+  "geo": "geo",
+  "llm": null,
+  "content-marketing": "content-marketing",
+  "seo": "seo",
+  "structured-data": "seo",
+  "copywriting": "content-marketing",
+  "mcp": "mcp",
+  "postgres": "databases",
+  "ai-agents": "ai-agents",
+  "agents": "ai-agents",
+  "llm-evaluation": "llm-evaluation",
+  "testing": null,
+  "job-queue": "backend-api",
+  "backend": "backend-api",
+  "rust": "rust",
+  "cli": null,
+  "logs": null,
+  "statistics": "statistics",
+  "power-analysis": "experiment-design",
+  "teaching": "teaching",
+  "simulation": "statistics",
+  "jtbd": "jtbd",
+  "qualitative-research": "user-research",
+  "stm32": "embedded",
+  "freertos": "rtos",
+  "drones": "drones",
+  "firmware": "firmware",
+  "embedded-rust": "rust",
+  "rp2040": "embedded",
+  "can-bus": "embedded",
+  "hardware-in-the-loop": "hardware",
+  "website": null,
+  "workshops": "teaching",
+  "rag": "rag",
+  "hackathon": null
+ }
+}

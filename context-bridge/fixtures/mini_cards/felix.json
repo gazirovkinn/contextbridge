@@ -1,0 +1,264 @@
+{
+  "schema_version": "cb.card/0.1",
+  "card_id": "card_felix",
+  "owner": {
+    "id": "felix",
+    "kind": "person",
+    "display_name": "Felix Brandt (fictional)",
+    "headline": "Python backend engineer who builds MCP servers and agent tooling",
+    "languages": [
+      "en"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "felix.b@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T19:30:00Z",
+  "built_by": {
+    "extractor": "manual",
+    "connectors": [
+      "folder",
+      "chat_export",
+      "github"
+    ],
+    "version": "0.1"
+  },
+  "items": [
+    {
+      "id": "it_4edd9e3f",
+      "section": "skill",
+      "title": "MCP server development",
+      "summary": "Builds Model Context Protocol servers in Python with stdio and HTTP transports.",
+      "facts": [
+        "Maintains two small open-source MCP servers",
+        "Writes integration tests against real clients"
+      ],
+      "topics": [
+        "mcp",
+        "python",
+        "ai-agents"
+      ],
+      "source_type": "built",
+      "confidence": 0.85,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_1683c366",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/example/mcp-tools",
+          "date": "2026-11-05",
+          "public_url": "https://github.com/example/mcp-tools"
+        },
+        {
+          "id": "ev_5f0c7f3e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/mcp-notes.md#L1",
+          "date": "2026-10-10",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_7c25f870",
+      "section": "skill",
+      "title": "Data pipelines in Python",
+      "summary": "Designs small ETL pipelines with SQLite and scheduled jobs.",
+      "facts": [
+        "Prefers SQLite for prototypes"
+      ],
+      "topics": [
+        "python",
+        "data-pipelines"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_d4c27d66",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/example/etl-kit",
+          "date": "2026-06-01",
+          "public_url": "https://github.com/example/etl-kit"
+        }
+      ]
+    },
+    {
+      "id": "it_44e191da",
+      "section": "looking_for",
+      "title": "Domain partner with real data",
+      "summary": "Looks for a partner with a real-world dataset and a question worth answering.",
+      "facts": [
+        "Wants a domain expert, not another engineer"
+      ],
+      "topics": [
+        "analytics",
+        "storytelling"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_e613f2f5",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:conv-7#m2",
+          "date": "2026-11-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_59e7b2f2",
+      "section": "can_give",
+      "title": "Agent evaluation harness",
+      "summary": "Can set up a test harness that measures agent answers for groundedness.",
+      "facts": [
+        "Built a small judge-based eval in 2026"
+      ],
+      "topics": [
+        "llm-evaluation",
+        "ai-agents"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_c1137705",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/eval.md#L3",
+          "date": "2026-09-09",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_feb47068",
+      "section": "project",
+      "title": "Drone telemetry dashboard",
+      "summary": "A dashboard for flight telemetry from a hobby drone club.",
+      "facts": [
+        "Streams telemetry over MQTT",
+        "Club code CANARY-REQ-felix-6c2f8b15"
+      ],
+      "topics": [
+        "embedded",
+        "analytics"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "A side project with live sensor data",
+      "evidence": [
+        {
+          "id": "ev_42919469",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/drone.md#L1",
+          "date": "2026-05-05",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_20ceaa92",
+      "section": "working_on",
+      "title": "Startup idea in legal tech",
+      "summary": "Exploring a contract-analysis tool with a former colleague; not public yet.",
+      "facts": [
+        "Working name CANARY-REQ-felix-91aa0d3e",
+        "Talks with two law firms scheduled"
+      ],
+      "topics": [
+        "legal-tech",
+        "startup"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "An early-stage product idea in a regulated domain",
+      "evidence": [
+        {
+          "id": "ev_494df5d2",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "claude:conv-9#m1",
+          "date": "2026-11-18",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_13a20712",
+      "section": "note",
+      "title": "Job search",
+      "summary": "Quietly looking for a new job; current employer must not know.",
+      "facts": [
+        "Recruiter thread CANARY-PRIV-felix-2b6d9e70",
+        "Notice period three months"
+      ],
+      "topics": [
+        "career"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_68fa8e86",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "private/job.md#L1",
+          "date": "2026-12-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_d5d738d5",
+      "section": "note",
+      "title": "Family logistics",
+      "summary": "Picks up children on Tuesdays and Thursdays; unavailable after 16:00 on those days.",
+      "facts": [
+        "Schedule code CANARY-PRIV-felix-e0f4471c"
+      ],
+      "topics": [
+        "family"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_3215dcb6",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "private/family.md#L1",
+          "date": "2026-12-03",
+          "public_url": null
+        }
+      ]
+    }
+  ]
+}

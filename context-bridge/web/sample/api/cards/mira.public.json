@@ -1,0 +1,570 @@
+{
+  "schema_version": "cb.view/0.1",
+  "owner": {
+    "id": "mira",
+    "kind": "person",
+    "display_name": "Mira Kovacs",
+    "headline": "Content strategist in Vienna who measures what AI answer engines cite",
+    "languages": [
+      "en",
+      "de"
+    ]
+  },
+  "audience": "public",
+  "items": [
+    {
+      "id": "it_c6355671",
+      "section": "skill",
+      "title": "GEO (AI visibility)",
+      "summary": "GEO (AI visibility): shown in 2 public repositories (faq-schema-test, geo-prompt-panel), 6 own notes, 3 questions asked in AI chats, 7 lines of an assistant memory export (self-reported). Evidence dated 2026-06-02 to 2026-12-10. Example: Since September I run a fixed panel of 40 buyer prompts against three answer engines every Monday.",
+      "facts": [
+        "Since September I run a fixed panel of 40 buyer prompts against three answer engines every Monday.",
+        "I bring the domain: prompt panels, citation tagging, content fixes that move mention rate, about 2,400 answer logs from twelve weeks of runs, and a real client who agreed to be a test case.",
+        "Over twelve weeks I ran 40 buyer prompts against three answer engines, five times each, for four B2B clients.",
+        "Method note: single runs are noisy. Report mention rate with an interval and keep the prompt set fixed between weeks."
+      ],
+      "topics": [
+        "geo"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-10-16",
+          "public_url": "https://github.com/mira-cites/faq-schema-test"
+        },
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-11-25",
+          "public_url": "https://github.com/mira-cites/geo-prompt-panel"
+        },
+        {
+          "connector": "memory_export",
+          "kind": "built",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-11-28",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-11-28",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-11-28",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-11-28",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-10-14",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-10-14",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-08",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-10",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-10",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-11-04",
+          "public_url": null
+        },
+        {
+          "connector": "memory_export",
+          "kind": "wrote",
+          "date": "2026-12",
+          "public_url": null
+        },
+        {
+          "connector": "memory_export",
+          "kind": "wrote",
+          "date": "2026-12",
+          "public_url": null
+        },
+        {
+          "connector": "memory_export",
+          "kind": "wrote",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "connector": "memory_export",
+          "kind": "wrote",
+          "date": "2026-10",
+          "public_url": null
+        },
+        {
+          "connector": "chat_export",
+          "kind": "asked",
+          "date": "2026-10-20",
+          "public_url": null
+        },
+        {
+          "connector": "chat_export",
+          "kind": "asked",
+          "date": "2026-10-20",
+          "public_url": null
+        },
+        {
+          "connector": "chat_export",
+          "kind": "asked",
+          "date": "2026-11-20",
+          "public_url": null
+        },
+        {
+          "connector": "memory_export",
+          "kind": "asked",
+          "date": "2026-11",
+          "public_url": null
+        },
+        {
+          "connector": "memory_export",
+          "kind": "asked",
+          "date": "2026-12",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_b1c52915",
+      "section": "skill",
+      "title": "Content marketing",
+      "summary": "Content marketing: shown in 2 public repositories (content-brief-templates, geo-prompt-panel), 1 own note. Evidence dated 2026-06-02 to 2026-11-25. Example: Markdown templates for buyer-question content briefs",
+      "facts": [
+        "Markdown templates for buyer-question content briefs",
+        "This is the playbook I hand to new clients: how to plan, write and update content that both people and AI assistants can use."
+      ],
+      "topics": [
+        "content-marketing"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-06-02",
+          "public_url": "https://github.com/mira-cites/content-brief-templates"
+        },
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-11-25",
+          "public_url": "https://github.com/mira-cites/geo-prompt-panel"
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_bae293ec",
+      "section": "project",
+      "title": "geo-prompt-panel: Notebook and prompt sets for a weekly answer-engine citation panel",
+      "summary": "Public Jupyter Notebook repository, 23 stars, last push 2026-11-25. A notebook that runs a fixed set of buyer prompts against several answer engines and tags which brands…",
+      "facts": [
+        "Prompts live in prompts.csv, grouped by intent.",
+        "The notebook computes mention rate and top-3 rate per brand with Wilson intervals.",
+        "Results are written to a CSV per week so that runs can be compared."
+      ],
+      "topics": [
+        "geo",
+        "prompt-engineering",
+        "content-marketing",
+        "python"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-11-25",
+          "public_url": "https://github.com/mira-cites/geo-prompt-panel"
+        }
+      ]
+    },
+    {
+      "id": "it_472a4d4f",
+      "section": "project",
+      "title": "faq-schema-test: Templates and results of a FAQ block experiment on B2B blog posts",
+      "summary": "Public HTML repository, 7 stars, last push 2026-10-16. HTML templates for FAQ blocks with FAQPage markup and a summary of a four-week paired experiment on 12 articles.",
+      "facts": [
+        "Treated articles were cited in 9 of 60 panel answers, control articles in 5 of 60; the sample is too small for a firm conclusion."
+      ],
+      "topics": [
+        "seo",
+        "geo",
+        "experiment-design"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-10-16",
+          "public_url": "https://github.com/mira-cites/faq-schema-test"
+        }
+      ]
+    },
+    {
+      "id": "it_11e84fea",
+      "section": "project",
+      "title": "content-brief-templates: Markdown templates for buyer-question content briefs",
+      "summary": "Public GitHub repository, 12 stars, last push 2026-06-02. One brief per buyer question: target question, the answer in two sentences, sources to beat, claims that need proof…",
+      "facts": [
+        "Used with B2B SaaS clients since 2025."
+      ],
+      "topics": [
+        "content-marketing"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "github",
+          "kind": "built",
+          "date": "2026-06-02",
+          "public_url": "https://github.com/mira-cites/content-brief-templates"
+        }
+      ]
+    },
+    {
+      "id": "it_43becc5b",
+      "section": "looking_for",
+      "title": "Looking for: an engineer who builds AI agents with tool use",
+      "summary": "Someone who has shipped agents that call tools, ideally with MCP servers and Python… I can describe every step of the manual process.",
+      "facts": [],
+      "topics": [
+        "ai-agents",
+        "mcp",
+        "prompt-engineering",
+        "python"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-08",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_2eade9f3",
+      "section": "can_give",
+      "title": "Can help with: GEO measurement, buyer prompt sets and a real client case",
+      "summary": "I bring the domain: prompt panels, citation tagging, content fixes that move mention rate… I also write the pitch and the demo story.",
+      "facts": [],
+      "topics": [
+        "geo",
+        "analytics",
+        "prompt-engineering",
+        "llm-evaluation"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-12-08",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_4925531d",
+      "section": "note",
+      "title": "Content playbook for small B2B SaaS teams",
+      "summary": "This is the playbook I hand to new clients: how to plan, write and update content that both people… Write for one buyer question per page and answer it in the first two sentences.",
+      "facts": [
+        "Put the facts that engines like to quote close to the top: who the product is for, what it costs, what it integrates with.",
+        "Keep a changelog on every evergreen page, because stale dates make engines distrust a page.",
+        "Every quarter we collect the real questions from sales calls, rank them by revenue impact and turn the top ten into briefs.",
+        "Each brief has a target question, three sources we must beat, and a list of claims that need proof.",
+        "We track organic traffic, assisted sign-ups and, since 2026, mention rate in answer engines."
+      ],
+      "topics": [
+        "content-marketing",
+        "geo"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        },
+        {
+          "connector": "folder",
+          "kind": "wrote",
+          "date": "2026-06-02",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_0e754253",
+      "section": "note",
+      "title": "Public posts on X (@mira_cites)",
+      "summary": "4 public posts on X from 2026-10-18 to 2026-12-09, mostly about GEO (AI visibility), Prompt design, Tool-using AI agents.",
+      "facts": [
+        "Going to the Grok hackathon in Vienna on the 18th. Looking for someone who builds agents and wants a real GEO measurement problem.",
+        "Week 12 of my answer-engine citation panel: third-party comparison pages are cited 3x more often than vendor pages on 'best tool for X' prompts. Your own site answers facts…",
+        "Ran the same 40 prompts five times each. Single runs disagree with each other a lot. If you report GEO results from one run per prompt, you are reporting noise.",
+        "Small FAQ experiment on 12 paired blog posts: FAQ blocks got cited a bit more often, 9 vs 5 out of 60 answers. Not enough data for a claim yet. Repeating it with 30 pairs."
+      ],
+      "topics": [
+        "geo",
+        "prompt-engineering",
+        "ai-agents",
+        "analytics",
+        "content-marketing"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "evidence": [
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-10-18",
+          "public_url": "https://x.com/mira_cites/status/99550717959013507"
+        },
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-11-12",
+          "public_url": "https://x.com/mira_cites/status/883723221399106333"
+        },
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-11-26",
+          "public_url": "https://x.com/mira_cites/status/198944294838990335"
+        },
+        {
+          "connector": "x",
+          "kind": "wrote",
+          "date": "2026-12-09",
+          "public_url": "https://x.com/mira_cites/status/557321972827662381"
+        }
+      ]
+    }
+  ],
+  "teasers": [
+    {
+      "id": "it_970f830f",
+      "section": "skill",
+      "topics": [
+        "prompt-engineering"
+      ],
+      "teaser": "Skill on Prompt design. Details on request."
+    },
+    {
+      "id": "it_33775d2e",
+      "section": "skill",
+      "topics": [
+        "experiment-design"
+      ],
+      "teaser": "Skill on Experiment design. Details on request."
+    },
+    {
+      "id": "it_0b0c8a58",
+      "section": "skill",
+      "topics": [
+        "analytics"
+      ],
+      "teaser": "Skill on Analytics. Details on request."
+    },
+    {
+      "id": "it_86c0045e",
+      "section": "skill",
+      "topics": [
+        "mcp"
+      ],
+      "teaser": "Skill on MCP servers. Details on request."
+    },
+    {
+      "id": "it_401bd140",
+      "section": "project",
+      "topics": [
+        "geo",
+        "prompt-engineering"
+      ],
+      "teaser": "Weekly answer-engine panel for B2B clients: method and early findings, on request."
+    },
+    {
+      "id": "it_f9d27262",
+      "section": "project",
+      "topics": [
+        "experiment-design",
+        "geo",
+        "seo",
+        "statistics"
+      ],
+      "teaser": "Project on Experiment design and GEO (AI visibility). Details on request."
+    },
+    {
+      "id": "it_866d7e09",
+      "section": "working_on",
+      "topics": [
+        "geo"
+      ],
+      "teaser": "Current work on GEO (AI visibility). Details on request."
+    },
+    {
+      "id": "it_e1ccd497",
+      "section": "working_on",
+      "topics": [
+        "community-building",
+        "prompt-engineering",
+        "ai-agents",
+        "geo"
+      ],
+      "teaser": "Current work on Community and events and Prompt design. Details on request."
+    },
+    {
+      "id": "it_2e3327f6",
+      "section": "looking_for",
+      "topics": [
+        "ai-agents",
+        "python"
+      ],
+      "teaser": "Request on Tool-using AI agents and Python. Details on request."
+    },
+    {
+      "id": "it_9f6f79ab",
+      "section": "can_give",
+      "topics": [
+        "prompt-engineering",
+        "llm-evaluation",
+        "geo"
+      ],
+      "teaser": "Offer on Prompt design and LLM and agent evals. Details on request."
+    },
+    {
+      "id": "it_c948026e",
+      "section": "note",
+      "topics": [
+        "geo"
+      ],
+      "teaser": "Notes on GEO (AI visibility). Details on request."
+    },
+    {
+      "id": "it_75360659",
+      "section": "note",
+      "topics": [
+        "geo",
+        "prompt-engineering"
+      ],
+      "teaser": "Notes on GEO (AI visibility) and Prompt design. Details on request."
+    }
+  ]
+}

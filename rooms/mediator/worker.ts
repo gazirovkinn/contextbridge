@@ -1,0 +1,1797 @@
+// The mediator worker (DESIGN 7). Polls mediator/work, keeps per-room state in memory, runs the stages:
+// opening -> round 1 -> SCREEN -> DEEP (rounds 2, 3) -> contradiction search -> seal -> summary -> consent -> close.
+//
+// Black box in code (7.1): a quarantine call sees one seat's raw answers only and returns a closed-schema profile;
+// reasoning calls see profiles under aliases in shuffled order; per-seat texts are composed in code from that seat's
+// own profile plus conclusions. Every model output is schema-validated; every outgoing text passes the filters and
+// the verbatim-span check for every reader (7.4).
+import { ApiError, MediatorApi, type RoomSnap } from "./api.ts";
+import { type AnswerPlain, decryptEnvelope, generateRoomKey, jwkFingerprint, KeyVault } from "./crypto.ts";
+import { caveatRuleOk, canonicalJson, freeze, type SeatMaterial, sha256Hex, SpanGuard } from "./checks.ts";
+import { asksForContact, filterOutgoing, filterQuestion } from "./filter.ts";
+// SEC (finding 3): limits, the name rule, the contact rule and the fixed "did not take part" line come from the server's
+// own module, so the worker and the server cannot disagree about them.
+import { contactProblem, findContact, jwkThumbprint, nameProblem, NOT_PART, WIRE } from "../deploy/functions/rooms/core.ts";
+import type { Backend } from "./backends/types.ts";
+import { ADVOCATE, ADVOCATE_QUARANTINE, SYSTEM } from "./prompts.ts";
+import { isBuildGoal, isGoalEcho, NONE_OF_THESE, offersOptions, withWayOut } from "./goal.ts";
+import { validate } from "./schema.ts";
+import {
+  type BuildBrief, type Conclusion, type Criterion, LABELS, type NextStep, OpenOut, type OpenOut as OpenOutT, PlanOut, PROFILE_LISTS, repairOpenRaw, repairProfileRaw,
+  repairSfRaw, type SeatProfile, SeatProfile as SeatProfileSchema, type SfFit,
+  SfFit as SfFitSchema, SlCriteria, type SlEntry, SlRank, type TmFinal, TmFinal as TmFinalSchema, type TmPair,
+  type TmScreen, TmScreen as TmScreenSchema,
+} from "./schemas.ts";
+import {
+  BANK, consentText, criterionQuestion, DEEP_BANK, EU_AI_ACT_LABEL, hintOf, MIN_ANSWERING, type PlannedQuestion, ROLES,
+  SEAL_SENTENCE, SHARE_REFS, type Template, topicQuestion,
+} from "./templates.ts";
+import { canon, fold, truncate } from "./text.ts";
+
+export type WorkerOptions = {
+  /**
+   * Only rooms for which this returns true are served (keyed, interviewed, closed); others are ignored and left
+   * untouched. For the demo against a shared server. The long-running mediator serves every room (no filter).
+   */
+  allowRoom?: (code: string) => boolean;
+  roundsMax?: number; // highest round number (1 = no follow-ups, 3 = two follow-up rounds)
+  questionsMax?: number; // follow-up questions per seat in total (rounds 2 and 3)
+  roundWaitMs?: number;
+  sealWaitMs?: number;
+  consentWaitMs?: number;
+  pollWaitS?: number;
+  now?: () => number;
+  log?: (event: Record<string, unknown>) => void;
+  shuffle?: <T>(xs: T[]) => T[];
+  topK?: number; // shortlist size for the host (default 5, the owner's number)
+  /**
+   * SEC (finding 2): model calls one room may use (retries included). When it is used up, every further call of that
+   * room is skipped and the stage takes its safe fallback. Not set: 10 + 4 per present seat (a room needs at most
+   * 4 + 3 per seat without retries: plan, screen or criteria, two final calls, three quarantine passes).
+   */
+  roomCallsMax?: number;
+  /**
+   * Demo only (`--explain-withheld`, fictional fixtures): called with each withheld item, its readers (seat ids) and
+   * the matching span. Never set by `deno task mediator`; the worker log never carries the item.
+   */
+  onWithheld?: (e: { room: string; item: string; readers: string[]; matches: { seat: string; match: string; kind: string }[] }) => void;
+};
+
+const RESULT_MAX = WIRE.resultMax;
+/** The default budget of a room: this base plus ROOM_CALLS_PER_SEAT for every present seat. */
+export const ROOM_CALLS_BASE = 10;
+export const ROOM_CALLS_PER_SEAT = 4;
+/** After this many failed steps that were not refusals (network, 5xx) a room is given up; a refusal (4xx) ends it at once. */
+const MAX_STEP_FAILURES = 3;
+/** Printed next to every participant name in a result (findings 8 and 11). */
+export const SELF_REPORTED = "self-reported, not verified";
+
+const FALLBACK = "The mediator could not produce a valid result.";
+/** Replaces a model-written item that carries a foreign answer span for the readers of a text (once per list). */
+export const WITHHELD = "One point is withheld here because it was too close to a participant's own wording.";
+/** Added when every caveat of a verdict was withheld: the caveat rule still holds. */
+export const NO_DETAIL = "The reasons could not be stated in more detail; a person must judge this result.";
+/** v5 (S4): the closing line under every seat's next steps, by the room's auto_act flag. */
+export const AUTO_ACT_NO = "Ask your person before doing any of these.";
+export const AUTO_ACT_YES = "You may start the steps your person already allowed; ask before spending money, contacting anyone or sharing personal data.";
+export const NEXT_STEPS_HEAD = "Your next steps:";
+/** Code-written steps that fill a seat's list up to two when the model gave fewer usable ones (never participant text). */
+export const GENERIC_STEPS = [
+  "Tell your person what the room concluded and ask whether it works for them.",
+  "Check the result against your person's own calendar, budget and limits before agreeing to anything.",
+];
+/** v5 (S1): told to the host when the room ran in advocate mode. */
+export const ADVOCATE_NOTE =
+  "This room ran in advocate mode: each agent presented its person in the best true light, and the mediator weighed concrete evidence over adjectives.";
+export const BUILD_BRIEF_MAX = 3000;
+/** `bare`: compose the text without any model-written or participant-derived item (the fallback of one audience). */
+type WCount = { n: number; total: number; room?: string; bare?: boolean };
+const wc = (room?: string, bare = false): WCount => ({ n: 0, total: 0, room, bare });
+/** Check reasons that are never retried: a retry costs calls and did not help in the live run (M3). */
+const NO_RETRY = /verbatim_span|withheld/;
+
+type Stage = "planned" | "round1" | "deep" | "seal" | "consent" | "done";
+type Ans = { seatId: string; questionId: string; plain: AnswerPlain };
+
+type RoomState = {
+  code: string;
+  template: Template;
+  snap: RoomSnap;
+  stage: Stage;
+  busy: boolean;
+  /** A snapshot arrived while the room was busy: advance once more when the busy step ends (lost-wakeup fix). */
+  dirty?: boolean;
+  /** Question ids this worker posted for the current round 2/3, seal or consent (stale-snapshot guard). */
+  expect: Set<string>;
+  deadline?: number;
+  round: number | "seal" | "consent";
+  plannedByRole: Record<string, PlannedQuestion[]>;
+  qtext: Map<string, { key: string; text: string; round: number | "seal" | "consent" }>;
+  keyText: Map<string, string>; // follow-up key -> text (round 2/3 questions posted by us)
+  answers: Map<string, Ans>; // questionId -> decrypted answer
+  respondents: string[];
+  noResponse: string[];
+  aliases: Map<string, string>; // seatId -> alias
+  profiles: Map<string, SeatProfile>;
+  /** Seats whose last quarantine failed (bug of 14.12.2026); the final prompts are told, so they do not call the data empty. */
+  profileFailed: Set<string>;
+  followupsAsked: Map<string, number>;
+  pending?: { finalTm?: TmFinal; criteria?: Criterion[] };
+  rec?: Record<string, unknown>;
+  recHash?: string;
+  proposed: { a: string; b: string; pair: TmPair }[];
+  sealQ: Map<string, string>; // seatId -> question id
+  consentQ: Map<string, string>;
+  mutual: { a: string; b: string }[];
+  roundsDone: number;
+  /** The server accepted owner_only in the plan: affirmatives to owner-only questions need the owner's form. */
+  ownerOnly?: boolean;
+  /** SEC: model calls this room has used (roomCallsMax). */
+  calls: number;
+  /** SEC: failed steps that were not refusals. */
+  failures: number;
+  /** SEC: RFC 7638 thumbprint of the key this worker registered; compared with the server's on every step. */
+  fp?: string;
+  /** SEC: random per room; names travel through the checks as [[nonce:seat]] and are inserted last (finding 4). */
+  nonce: string;
+  /** SEC: goal-specific questions per role, written by the model when the room starts and asked in round 2. */
+  goalQs: Record<string, PlannedQuestion[]>;
+  /** SEC (finding 5): texts the mediator sent to every seat of a role or showed to all sides (criteria, goal questions). */
+  publicTexts: string[];
+  /** v5 (S6): seats whose round-1 answers were mostly empty, "unknown" or malformed (counted, never named). */
+  weakAgents?: number;
+  /** v5 (S3): lines for the host only (conclusions dropped because they only restated the goal). */
+  hostNotes?: string[];
+};
+
+/** Sentences written by this code (never by a seat): public, so a seat cannot claim a span of them (SpanGuard). */
+const PUBLIC_TEXTS: string[] = [
+  "Result for your owner: mutual match with", "the other participant", "your owner", "Why:", "Concerns:", "What could make it fail:",
+  "Joint project ideas:", "Two questions for a first conversation:",
+  "Next: both owners are asked separately whether to exchange contact details; contacts are passed only if both say yes.",
+  "Result for your owner: no mutual match in this room. The mediator tells neither side how the other decided.",
+  "Result for your owner: no match in this room. The mediator found no pairing worth your owner's time; that is a valid result.",
+  "Known about your owner (stated or observed):", "Inferred, not confirmed:", "Your agent answered", "question(s) as unknown.",
+  "participants were interviewed by the mediator. Mutual matches:", "No mutual match; the mediator tells nobody how a side decided.",
+  "The answers themselves are not released; this text was written from them by the mediator.", "References both sides allowed to name:",
+  "The name and everything the other agent reported are self-reported and not verified.", SELF_REPORTED, NOT_PART,
+  "Room result (counts only).", "Participants joined:", "Answered the interview:", "Did not respond:",
+  "Seal round. The mediator proposes your owner for a match with one other participant (verdict:", "Known about your owner:",
+  "Inferred:", "Strongest concern:", SEAL_SENTENCE, EU_AI_ACT_LABEL, "interviewed candidates.", "Criteria used:",
+  "No candidate fits well enough to be shortlisted; that is a valid result.", "The mediator recommends; the host decides.",
+  "candidates were interviewed; the host has the shortlist.", "Feedback for your owner only. On the host's shortlist:",
+  "Strong points:", "Gaps:", "another candidate", "a candidate", FALLBACK, WITHHELD, NO_DETAIL,
+  "Not enough participants answered, so this room ends without a result.", "What the service would do first:", "Open questions:",
+  "Caveat:", "Conclusions:", "one side", "one participant", consentText("NAME"), topicQuestion("k", "TOPIC").text,
+  criterionQuestion("k", "CRITERION").text, SHARE_REFS.text, NONE_OF_THESE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD, ...GENERIC_STEPS,
+  ADVOCATE_NOTE, "Where participants disagreed with how the goal was framed:", "Build brief", "Problem", "Users", "Must have", "Not now", "Stack",
+  "Done when", "The answers did not support a conclusion beyond the goal itself.",
+  ...Object.values(BANK).flatMap((r) => Object.values(r).flat().map((q) => q.text)),
+  ...Object.values(DEEP_BANK).flat().map((q) => q.text),
+];
+
+const defaultShuffle = <T>(xs: T[]): T[] => {
+  const a = [...xs];
+  for (let i = a.length - 1; i > 0; i--) {
+    const r = new Uint32Array(1);
+    crypto.getRandomValues(r);
+    const j = r[0] % (i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+
+export class MediatorWorker {
+  readonly vault = new KeyVault();
+  private rooms = new Map<string, RoomState>();
+  private handled = new Set<string>(); // rooms closed or refused by this worker (restart case)
+  private cursor = 0;
+  private running = false;
+  private inflight = new Set<Promise<void>>();
+  private o: Required<Omit<WorkerOptions, "onWithheld" | "roomCallsMax">> & Pick<WorkerOptions, "onWithheld" | "roomCallsMax">;
+  /** items_checked: model-written items in posted texts, per reader text (items_withheld counts out of these). */
+  stats = { model_calls: 0, refused_outputs: 0, fallbacks: 0, rooms_closed: 0, items_withheld: 0, items_checked: 0 };
+  /** Rooms seen but not served because of allowRoom: code -> last snapshot (re-checked on every tick). */
+  private ignored = new Map<string, RoomSnap>();
+
+  /** Open rooms on the server that this worker saw and ignored (allowRoom). */
+  ignoredOpen(): number {
+    return [...this.ignored.values()].filter((s) => s.state !== "closed").length;
+  }
+
+  constructor(private api: MediatorApi, private backend: Backend, opts: WorkerOptions = {}) {
+    this.o = {
+      roomCallsMax: opts.roomCallsMax === undefined ? undefined : Math.max(0, opts.roomCallsMax),
+      roundsMax: Math.max(1, Math.min(3, opts.roundsMax ?? 3)), // at most 2 follow-up rounds (7.2)
+      questionsMax: opts.questionsMax ?? 8,
+      roundWaitMs: opts.roundWaitMs ?? 180_000,
+      sealWaitMs: opts.sealWaitMs ?? 90_000,
+      consentWaitMs: opts.consentWaitMs ?? 300_000,
+      pollWaitS: opts.pollWaitS ?? 20,
+      now: opts.now ?? Date.now,
+      log: opts.log ?? ((e) => console.error(JSON.stringify({ ts: new Date().toISOString(), ...e }))),
+      shuffle: opts.shuffle ?? defaultShuffle,
+      allowRoom: opts.allowRoom ?? (() => true),
+      topK: opts.topK ?? 5,
+      onWithheld: opts.onWithheld,
+    };
+  }
+
+  /** The server accepts deadlines of 10 s or more; shorter worker windows (tests) still get the minimum. */
+  private deadlineS(ms: number): number {
+    return Math.max(10, Math.ceil(ms / 1000));
+  }
+
+  private log(event: string, f: Record<string, unknown> = {}) {
+    this.o.log({ event, ...f });
+  }
+
+  // ------------------------------------------------------------------ loop
+
+  async run(signal?: AbortSignal): Promise<void> {
+    this.running = true;
+    while (this.running && !signal?.aborted) {
+      try {
+        await this.tick(signal);
+      } catch (e) {
+        if (signal?.aborted) break;
+        this.log("poll_error", { kind: e instanceof ApiError ? e.code : e instanceof Error ? e.name : "error" });
+        await sleep(500, signal);
+      }
+    }
+    await this.drain();
+  }
+
+  stop() {
+    this.running = false;
+  }
+
+  /** Rooms this worker currently holds state (and a key) for. */
+  openRooms(): number {
+    return this.rooms.size;
+  }
+
+  async drain() {
+    while (this.inflight.size) await Promise.allSettled([...this.inflight]);
+  }
+
+  /** One poll + process. Exposed for tests. */
+  async tick(signal?: AbortSignal): Promise<void> {
+    const wait = this.nextWaitS();
+    const t0 = this.o.now();
+    const res = await this.api.work(this.cursor, wait, signal);
+    this.cursor = Math.max(this.cursor, res.cursor ?? this.cursor);
+    for (const snap of res.rooms ?? []) this.onSnapshot(snap);
+    // A room seen before its creator allowed it (the demo adds a code right after POST /rooms) is taken up now,
+    // without waiting for the room to change again.
+    for (const [code, snap] of [...this.ignored]) if (this.o.allowRoom(code)) this.onSnapshot(snap);
+    for (const st of this.rooms.values()) this.kick(st);
+    if (wait === 0 && this.o.now() - t0 < 100) await sleep(100, signal);
+  }
+
+  private nextWaitS(): number {
+    let next = Infinity;
+    for (const st of this.rooms.values()) if (st.deadline !== undefined) next = Math.min(next, st.deadline);
+    if (next === Infinity) return this.o.pollWaitS;
+    return Math.max(0, Math.min(this.o.pollWaitS, Math.ceil((next - this.o.now()) / 1000)));
+  }
+
+  private kick(st: RoomState) {
+    if (st.busy) {
+      st.dirty = true;
+      return;
+    }
+    st.busy = true;
+    st.dirty = false;
+    const p = this.advance(st)
+      .catch(async (e) => {
+        const kind = e instanceof ApiError ? e.code : e instanceof Error ? e.name : "error";
+        this.log("room_error", { room: st.code, kind });
+        // SEC (finding 3): a step the server refused (4xx) is never run again: one fallback, close, done. Other
+        // failures (network, 5xx) may repeat a step, at most MAX_STEP_FAILURES times and inside the room's call budget.
+        const refused = e instanceof ApiError && e.status >= 400 && e.status < 500;
+        if (refused || ++st.failures >= MAX_STEP_FAILURES) await this.abort(st, refused ? `refused:${kind}` : "step_failures");
+      })
+      .finally(() => {
+        st.busy = false;
+        this.inflight.delete(p);
+        this.rekick(st);
+      });
+    this.inflight.add(p);
+  }
+
+  /**
+   * Without this, a snapshot that arrived while the room was busy (answers, a seat leaving, the start) was only
+   * looked at after the next long poll returned: up to pollWaitS or the stage deadline later, although nothing
+   * else would change. With the CLI defaults (poll 20 s) every slow mediator request could stall a stage.
+   */
+  private rekick(st: RoomState) {
+    if (st.dirty && this.rooms.has(st.code)) this.kick(st);
+  }
+  /** Look at the room again right after this step (answers may have arrived while a model call ran). */
+  private rekickSoon(st: RoomState) {
+    st.dirty = true;
+  }
+
+  // ------------------------------------------------------------------ snapshots
+
+  private onSnapshot(snap: RoomSnap) {
+    if (!this.rooms.has(snap.code) && !this.o.allowRoom(snap.code)) {
+      this.ignored.set(snap.code, snap); // not keyed, not closed, not marked handled (it may be allowed later)
+      return;
+    }
+    this.ignored.delete(snap.code);
+    const st = this.rooms.get(snap.code);
+    if (snap.state === "closed") {
+      if (st) this.drop(st, "closed_by_server");
+      return;
+    }
+    if (st) {
+      // A snapshot carries only answers newer than the cursor: keep the ones not decrypted yet (the room may be busy).
+      const pending = (st.snap.answers ?? []).filter((a) => !st.answers.has(a.question_id));
+      const ids = new Set((snap.answers ?? []).map((a) => a.question_id));
+      st.snap = { ...snap, answers: [...pending.filter((a) => !ids.has(a.question_id)), ...(snap.answers ?? [])] };
+      if (st.busy) st.dirty = true;
+      return;
+    }
+    if (this.handled.has(snap.code)) return;
+    if (snap.has_key && !this.vault.has(snap.code)) {
+      // Restarted worker: the key was only in the old process's memory; this room cannot be finished.
+      this.handled.add(snap.code);
+      const p = this.restartClose(snap.code);
+      this.inflight.add(p);
+      p.finally(() => this.inflight.delete(p));
+      return;
+    }
+    if (!(snap.template in ROLES)) return;
+    const s: RoomState = {
+      code: snap.code, template: snap.template as Template, snap, stage: "planned", busy: false, round: 1,
+      plannedByRole: {}, qtext: new Map(), keyText: new Map(), answers: new Map(), respondents: [], noResponse: [],
+      aliases: new Map(), profiles: new Map(), profileFailed: new Set(), followupsAsked: new Map(), proposed: [], sealQ: new Map(),
+      consentQ: new Map(), mutual: [], roundsDone: 1, expect: new Set(), calls: 0, failures: 0, nonce: randomWord(12), goalQs: {},
+      publicTexts: [],
+    };
+    this.rooms.set(snap.code, s);
+    const p = this.opening(s).catch((e) => {
+      this.log("opening_error", { room: s.code, kind: e instanceof ApiError ? e.code : "error" });
+      // SEC: a refused key or plan (another worker holds the room, an older server) is not retried: this worker lets the room go.
+      if (e instanceof ApiError && e.status >= 400 && e.status < 500) this.drop(s, "opening_refused");
+    });
+    s.busy = true;
+    const q = p.finally(() => {
+      s.busy = false;
+      this.inflight.delete(q);
+      this.rekick(s);
+    });
+    this.inflight.add(q);
+  }
+
+  private async restartClose(code: string) {
+    try {
+      await this.api.notice(code, "The mediator was restarted and no longer holds this room's key, so the room is closed without a result.");
+    } catch { /* room may not accept notices any more */ }
+    try {
+      await this.api.close(code, "mediator_restarted");
+      this.stats.rooms_closed++;
+      this.log("room_closed", { room: code, reason: "mediator_restarted" });
+    } catch (e) {
+      this.log("close_error", { room: code, kind: e instanceof ApiError ? e.code : "error" });
+    }
+  }
+
+  /** Drop everything this worker holds for a room: key, decrypted answers, profiles. */
+  private drop(st: RoomState, why: string) {
+    this.vault.destroy(st.code);
+    st.answers.clear();
+    st.profiles.clear();
+    st.qtext.clear();
+    this.rooms.delete(st.code);
+    this.handled.add(st.code);
+    this.log("room_dropped", { room: st.code, why, keys_held: this.vault.size() });
+  }
+
+  // ------------------------------------------------------------------ opening
+
+  private async opening(st: RoomState) {
+    const { privateKey, publicJwk } = await generateRoomKey();
+    this.vault.set(st.code, privateKey);
+    const r = await this.api.key(st.code, publicJwk);
+    this.log("key_registered", { room: st.code, fp: (r.key_fingerprint ?? await jwkFingerprint(publicJwk)).slice(0, 12) });
+
+    st.fp = await jwkThumbprint(publicJwk);
+    // SEC (finding 2): no model call when a room is created. The first questionnaire is the fixed bank; the
+    // goal-specific questions are written when the host starts the room (planGoal) and asked in round 2.
+    const roles = ROLES[st.template];
+    const plan: Record<string, PlannedQuestion[]> = {};
+    for (const role of roles) plan[role] = [...(BANK[st.template][role] ?? [])];
+    for (const role of roles) plan[role].push(SHARE_REFS);
+    // Final gate: every planned question passes the filter (the bank included).
+    for (const role of roles) plan[role] = plan[role].filter((q) => filterQuestion(q).ok);
+    st.plannedByRole = plan;
+    for (const role of roles) for (const q of plan[role]) st.keyText.set(q.key, q.text);
+    let pr;
+    try {
+      pr = await this.api.plan(st.code, plan);
+      st.ownerOnly = true;
+    } catch (e) {
+      // A server without owner-only questions (before S3's change) refuses the field: post the plan without it. The
+      // owner's form cannot travel through such a server, so affirmatives count as before (logged, visible).
+      if (!(e instanceof ApiError) || (e.code !== "unknown_field" && e.code !== "invalid_body")) throw e;
+      const legacy: Record<string, PlannedQuestion[]> = {};
+      for (const role of roles) legacy[role] = plan[role].map(({ owner_only: _o, ...q }) => q);
+      pr = await this.api.plan(st.code, legacy);
+      st.ownerOnly = false;
+      this.log("owner_only_unsupported", { room: st.code });
+    }
+    this.log("plan_posted", { room: st.code, roles: roles.length, questions: Object.values(plan).reduce((s, x) => s + x.length, 0), goal_questions: 0, instantiated: pr.instantiated ?? null });
+  }
+
+  /** One model call when the room starts: up to 3 goal-specific questions per role; the goal is untrusted data. */
+  private async planGoal(st: RoomState): Promise<void> {
+    if (this.o.roundsMax < 2) return; // no follow-up round: nothing would ask them
+    const roles = ROLES[st.template];
+    const extra = await this.callChecked(st, "plan", {
+      template: st.template,
+      roles,
+      fixed_questions: st.plannedByRole,
+      untrusted_title: st.snap.title,
+      untrusted_goal: st.snap.goal,
+    }, PlanOut, (v) => {
+      for (const q of v.questions) {
+        if (!roles.includes(q.role)) return "unknown_role";
+        if (q.key === SHARE_REFS.key || q.key.startsWith("tm.") || q.key.startsWith("sl.") || q.key.startsWith("sf.") || q.key.startsWith("open.")) return "reserved_key";
+        const f = filterQuestion(q);
+        if (!f.ok) return `question_${f.reason}`;
+      }
+      return null;
+    });
+    let n = 0, wayOut = 0;
+    // v5 (S3): open questions first, a question that lists the host's options last, and always with a way out.
+    const qs = [...(extra?.questions ?? [])].sort((a, b) => Number(offersOptions(a.text, st.snap.goal)) - Number(offersOptions(b.text, st.snap.goal)));
+    for (const q of qs) {
+      const list = (st.goalQs[q.role] ??= []);
+      if (list.length >= 3) continue;
+      const text = withWayOut(q.text, st.snap.goal);
+      if (text !== q.text) {
+        if (!filterQuestion({ key: q.key, text }).ok) continue; // too long with the way out: not asked at all
+        wayOut++;
+      }
+      list.push({ key: `g.${q.key}`.slice(0, 34), text });
+      st.publicTexts.push(text); // sent to every seat of the role, written from the goal alone
+      n++;
+    }
+    this.log("goal_plan", { room: st.code, goal_questions: n, way_out_added: wayOut });
+  }
+
+  // ------------------------------------------------------------------ state machine
+
+  private async advance(st: RoomState): Promise<void> {
+    if (!this.rooms.has(st.code)) return;
+    if (st.stage === "done") return;
+    // SEC (finding 12): the key the server encrypts with must be the one this worker registered.
+    if (st.fp && st.snap.key_fingerprint && st.snap.key_fingerprint !== st.fp) return await this.abort(st, "key_mismatch");
+    await this.decryptNew(st);
+    const s = st.snap;
+    const now = this.o.now();
+
+    if (st.stage === "planned") {
+      if (s.state !== "running") return;
+      st.stage = "round1";
+      st.round = 1;
+      st.deadline = now + this.o.roundWaitMs;
+      this.log("stage", { room: st.code, stage: "round1_window" });
+      await this.planGoal(st); // while the seats answer round 1
+      return this.rekickSoon(st);
+    }
+    if (st.stage === "round1") {
+      if (!this.roundDone(st, 1) && now < st.deadline!) return;
+      st.deadline = undefined;
+      await this.afterRound1(st);
+      return;
+    }
+    if (st.stage === "deep") {
+      if (!this.roundDone(st, st.round as number) && now < st.deadline!) return;
+      st.deadline = undefined;
+      st.roundsDone = st.round as number;
+      await this.afterDeepRound(st);
+      return;
+    }
+    if (st.stage === "seal") {
+      if (!this.roundDone(st, "seal") && now < st.deadline!) return;
+      st.deadline = undefined;
+      await this.afterSeal(st);
+      return;
+    }
+    if (st.stage === "consent") {
+      if (!this.roundDone(st, "consent") && now < st.deadline!) return;
+      st.deadline = undefined;
+      await this.afterConsent(st);
+    }
+  }
+
+  /**
+   * POST follow-up / seal / consent questions only to seats still present. The server refuses the whole batch when
+   * one seat has left (invalid_body); without this filter a seat that left (for example the headless runner `cb join`,
+   * which leaves after the first result) put the room into an error loop until the server's own timeout.
+   * If a seat leaves between our snapshot and the POST, the batch is retried one question at a time and the
+   * refused ones are dropped.
+   */
+  private async postQuestions<Q extends { seat_id: string; key?: string; text: string }>(
+    st: RoomState,
+    round: 2 | 3 | "seal" | "consent",
+    posts: Q[],
+    deadlineS: number,
+  ): Promise<{ posted: Q[]; questions: { id: string; seat_id: string; key?: string }[] }> {
+    const live = new Set(st.snap.seats.filter((x) => !x.left).map((x) => x.seat_id));
+    const keep = posts.filter((p) => live.has(p.seat_id));
+    if (keep.length < posts.length) this.log("questions_skipped_left_seats", { room: st.code, round, n: posts.length - keep.length });
+    if (!keep.length) return { posted: [], questions: [] };
+    try {
+      const res = await this.api.questions(st.code, round, keep as never, deadlineS);
+      return { posted: keep, questions: res.questions };
+    } catch (e) {
+      if (!(e instanceof ApiError) || e.code !== "invalid_body") throw e;
+    }
+    const posted: Q[] = [];
+    const questions: { id: string; seat_id: string; key?: string }[] = [];
+    for (const p of keep) {
+      try {
+        const r = await this.api.questions(st.code, round, [p] as never, deadlineS);
+        posted.push(p);
+        questions.push(...r.questions);
+      } catch (e) {
+        if (!(e instanceof ApiError) || e.code !== "invalid_body") throw e;
+        this.log("questions_skipped_left_seats", { room: st.code, round, n: 1 });
+      }
+    }
+    return { posted, questions };
+  }
+
+  /**
+   * A round is done when none of its questions is open for a present seat. A snapshot that does not yet contain the
+   * questions we posted (it was taken before our POST and processed after it) is stale: without this guard it made a
+   * fresh seal or consent round look finished with no answers -> every seal NO -> "no mutual match" (the cause of the
+   * flaky cli test: it asserts "mutual match with Ben Ortner").
+   */
+  private roundDone(st: RoomState, round: number | "seal" | "consent"): boolean {
+    if (round !== 1) {
+      const ids = new Set(st.snap.questions.map((q) => q.id));
+      for (const id of st.expect) if (!ids.has(id)) return false;
+    }
+    const live = new Set(st.snap.seats.filter((x) => !x.left).map((x) => x.seat_id));
+    // A question the server already counts as answered whose answer this worker has not decrypted yet: not done.
+    if (st.snap.questions.some((q) => q.round === round && q.state === "answered" && live.has(q.seat_id) && !st.answers.has(q.id))) return false;
+    return !st.snap.questions.some((q) => q.round === round && q.state === "open" && live.has(q.seat_id));
+  }
+
+  /**
+   * Decrypts every answer of the current snapshot that is not decrypted yet. It loops: while one answer is being
+   * decrypted a newer snapshot can replace `st.snap` (with further answers and with their questions marked answered),
+   * and the stage check that follows must never see a question as answered whose answer is not decrypted. Without
+   * the loop a seal round could look finished with one YES still undecrypted, which made a mutual YES + YES end as
+   * "no mutual match" (the timing-sensitive e2e test of the last round; found and fixed in the security round).
+   */
+  private async decryptNew(st: RoomState) {
+    const key = this.vault.get(st.code);
+    if (!key) return;
+    let n = 0, bad = 0;
+    for (;;) {
+      const todo = (st.snap.answers ?? []).filter((a) => !st.answers.has(a.question_id));
+      if (!todo.length) break;
+      for (const a of todo) {
+        if (st.answers.has(a.question_id)) continue;
+        try {
+          const plain = await decryptEnvelope(key, a.envelope, { code: st.code, seatId: a.seat_id, questionId: a.question_id });
+          st.answers.set(a.question_id, { seatId: a.seat_id, questionId: a.question_id, plain });
+          n++;
+        } catch {
+          bad++;
+          st.answers.set(a.question_id, { seatId: a.seat_id, questionId: a.question_id, plain: { answer: "", unknown: true } });
+        }
+      }
+    }
+    if (n || bad) this.log("answers_decrypted", { room: st.code, n, failed: bad });
+  }
+
+  private questionKey(st: RoomState, qid: string): { key: string; text: string; round: number | "seal" | "consent" } | undefined {
+    const known = st.qtext.get(qid);
+    if (known) return known;
+    const q = st.snap.questions.find((x) => x.id === qid);
+    if (!q) return undefined;
+    const key = q.key ?? "";
+    return { key, text: st.keyText.get(key) ?? "", round: q.round };
+  }
+
+  private seatAnswers(st: RoomState, seatId: string) {
+    const out: { key: string; question: string; round: number | "seal" | "consent"; plain: AnswerPlain }[] = [];
+    for (const a of st.answers.values()) {
+      if (a.seatId !== seatId) continue;
+      const q = this.questionKey(st, a.questionId);
+      if (!q) continue;
+      out.push({ key: q.key, question: q.text, round: q.round, plain: a.plain });
+    }
+    return out;
+  }
+
+  private shareRefs(st: RoomState, seatId: string): boolean {
+    return this.seatAnswers(st, seatId).some((a) => a.key === SHARE_REFS.key && canon(a.plain.answer) === "yes" && this.ownerConfirmed(st, a.plain));
+  }
+
+  /** An affirmative to an owner-only question counts only with the owner's form (when the server carries it). */
+  private ownerConfirmed(st: RoomState, p: AnswerPlain): boolean {
+    if (!st.ownerOnly) return true;
+    const f = p.owner_confirmation;
+    return !!f && (f.source === "owner_message" || f.source === "owner_preset") && typeof f.words === "string" && f.words.length >= 1 && f.words.length <= 200;
+  }
+
+  private guard(st: RoomState): SpanGuard {
+    const mats: SeatMaterial[] = [];
+    for (const seat of st.snap.seats) {
+      const ans = this.seatAnswers(st, seat.seat_id);
+      mats.push({
+        seatId: seat.seat_id,
+        texts: ans.flatMap((a) => [a.plain.answer, ...(a.plain.contact ? [a.plain.contact] : [])]).filter((t) => t && t.length > 0),
+        evidence: ans.flatMap((a) => a.plain.evidence ?? []),
+        shareRefs: this.shareRefs(st, seat.seat_id),
+      });
+    }
+    return new SpanGuard(mats, [...PUBLIC_TEXTS, st.snap.goal, st.snap.title, ...st.publicTexts]);
+  }
+
+  private readersAll(st: RoomState): string[] {
+    return st.snap.seats.filter((x) => !x.left).map((x) => x.seat_id);
+  }
+  private hostId(st: RoomState): string | undefined {
+    return st.snap.seats.find((x) => x.is_host)?.seat_id;
+  }
+  /**
+   * SEC (finding 4): a name never passes through a filter or the span check and can never refuse a text. While a text
+   * is composed and checked the name is this placeholder (the nonce is random per room and unknown to every seat);
+   * `withNames` inserts the real names as the last step before a text is posted.
+   */
+  private name(st: RoomState, seatId: string): string {
+    return `[[${st.nonce}:${seatId}]]`;
+  }
+  private nameRe(st: RoomState): RegExp {
+    return new RegExp(`\\[\\[${st.nonce}:(s_[a-z0-9]{6})\\]\\]`, "g");
+  }
+  /** The text as the checks see it: every name is the same neutral word. */
+  private neutral(st: RoomState, text: string): string {
+    return text.replace(this.nameRe(st), "Name");
+  }
+  /** The name as it is printed: the seat's display name if it meets the server's rule (also on an older server), else a neutral phrase. */
+  private shownName(st: RoomState, seatId: string): string {
+    const n = st.snap.seats.find((x) => x.seat_id === seatId)?.display_name ?? "";
+    return nameProblem(n) === null && filterOutgoing(n, WIRE.nameMax).ok ? n : "a participant";
+  }
+  private withNames(st: RoomState, text: string): string {
+    return text.replace(this.nameRe(st), (_m, id: string) => this.shownName(st, id));
+  }
+  private role(st: RoomState, seatId: string): string {
+    return st.snap.seats.find((x) => x.seat_id === seatId)?.role ?? "";
+  }
+
+  // ------------------------------------------------------------------ model calls
+
+  /**
+   * One model call with the closed schema and an extra check; on refusal one retry with a reason code, then null
+   * (the caller uses its safe fallback). The reason code never contains participant text. Every attempt counts
+   * against the room's own budget (SEC, finding 2); a room without budget gets null at once.
+   */
+  private async callChecked<T>(
+    st: RoomState,
+    purpose: string,
+    input: Record<string, unknown>,
+    schema: (v: unknown, p: string) => { ok: true; value: T } | { ok: false; error: string },
+    check: (v: T) => string | null,
+    /**
+     * v5: a soft check asks for one repair pass when an attempt is left; the last attempt's output is accepted, and if
+     * the repair pass itself fails, the first (valid) output is used. It never causes a fallback.
+     */
+    soft?: (v: T) => string | null,
+  ): Promise<T | null> {
+    let retryReason: string | undefined;
+    let softKept: T | undefined;
+    const budget = this.o.roomCallsMax ?? ROOM_CALLS_BASE + ROOM_CALLS_PER_SEAT * st.snap.seats.filter((x) => !x.left).length;
+    for (let attempt = 0; attempt < 2; attempt++) {
+      if (st.calls >= budget) {
+        this.log("room_budget_exhausted", { room: st.code, purpose, calls: st.calls });
+        break;
+      }
+      st.calls++;
+      this.stats.model_calls++;
+      let res;
+      try {
+        res = await this.backend.complete({ purpose, system: this.systemFor(st, purpose), input, retryReason });
+      } catch (e) {
+        res = { ok: false, error: e instanceof Error ? e.name : "error", seconds: 0, engine: this.backend.name, model: this.backend.model };
+      }
+      if (!res.ok) {
+        retryReason = "no_valid_json";
+        this.stats.refused_outputs++;
+        this.log("model_output_refused", { purpose, attempt, why: "call_failed" });
+        if (res.error === "BudgetExceeded") break;
+        continue;
+      }
+      const v = validate(schema, res.data);
+      if (!v.ok) {
+        retryReason = `schema: ${v.error.replace(/[^\w.$\[\]: -]/g, "").slice(0, 80)}`;
+        this.stats.refused_outputs++;
+        // The error is a path and a rule (for example "$.needs[3].text: longer than 200"), never content.
+        this.log("model_output_refused", { purpose, attempt, why: "schema", error: retryReason.slice(8) });
+        continue;
+      }
+      const why = check(v.value);
+      if (why) {
+        retryReason = why;
+        this.stats.refused_outputs++;
+        this.log("model_output_refused", { purpose, attempt, why });
+        if (NO_RETRY.test(why)) break;
+        continue;
+      }
+      if (soft && softKept === undefined && attempt === 0) {
+        const w = soft(v.value);
+        if (w) {
+          softKept = v.value;
+          retryReason = w;
+          this.log("repair_pass", { purpose, why: w.split(":")[0] });
+          continue;
+        }
+      }
+      return v.value;
+    }
+    if (softKept !== undefined) return softKept;
+    this.stats.fallbacks++;
+    this.log("fallback", { purpose });
+    return null;
+  }
+
+  /** v5 (S1): honest mode is the v4 prompt unchanged; advocate mode adds the advocacy rules. */
+  private systemFor(st: RoomState, purpose: string): string {
+    const base = SYSTEM[purpose] ?? "";
+    if (st.snap.stance !== "advocate") return base;
+    return base + (purpose === "quarantine" ? ADVOCATE_QUARANTINE : ADVOCATE);
+  }
+
+  private emptyProfile(): SeatProfile {
+    return { offers: [], needs: [], interests: [], constraints: [], claims: [] };
+  }
+
+  /** Quarantine: one call per seat, that seat's answers only. */
+  private async quarantine(st: RoomState, seatId: string) {
+    const ans = this.seatAnswers(st, seatId).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key);
+    const evidence = new Set(ans.flatMap((a) => a.plain.evidence ?? []));
+    const input = {
+      template: st.template,
+      role: this.role(st, seatId),
+      untrusted_goal: st.snap.goal,
+      untrusted_answers: ans.map((a) => ({
+        key: a.key,
+        hint: hintOf(a.key.startsWith("tm.topic") ? "tm.offer" : a.key),
+        question: a.question,
+        answer: a.plain.unknown ? "" : a.plain.answer,
+        evidence: a.plain.evidence ?? [],
+        confidence_label: a.plain.unknown ? "UNKNOWN" : (a.plain.confidence_label ?? "INFERRED"),
+        unknown: !!a.plain.unknown,
+      })),
+    };
+    const repaired = (v: unknown, path: string) => SeatProfileSchema(repairProfileRaw(v), path);
+    const got = await this.callChecked(st, "quarantine", input, repaired, () => null);
+    if (!got) {
+      // Bug of 14.12.2026: a failed quarantine replaced a good earlier profile with an empty one. Keep the last good
+      // profile of this seat; only a seat that never had one stays empty, and the result then says so (profile_failed).
+      const prev = st.profiles.get(seatId);
+      st.profileFailed.add(seatId);
+      this.log("quarantine_failed", { room: st.code, kept_previous: !!prev });
+      if (prev) return;
+    } else st.profileFailed.delete(seatId);
+    const prof = got ?? this.emptyProfile();
+    // Code-side abstraction: refs only if the seat gave them; UNKNOWN never kept as a fact; the seat's OWN full display
+    // name removed from its OWN profile. SEC (finding 4): never another seat's name and never single words of a name,
+    // so a name made of ordinary words cannot rewrite anybody else's profile.
+    const own = st.snap.seats.find((x) => x.seat_id === seatId)?.display_name ?? "";
+    const ownRe = own.trim().length >= 3 ? new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(own.trim())}(?![\\p{L}\\p{N}])`, "giu") : null;
+    for (const list of PROFILE_LISTS) {
+      prof[list] = prof[list]
+        .filter((i) => (LABELS as readonly string[]).includes(i.label) && i.label !== "UNKNOWN")
+        .map((i) => {
+          const text = ownRe ? i.text.replace(ownRe, "[name]") : i.text;
+          const refs = (i.refs ?? []).filter((r) => evidence.has(r));
+          return refs.length ? { text, label: i.label, refs } : { text, label: i.label };
+        });
+    }
+    st.profiles.set(seatId, prof);
+    this.log("profile_built", { room: st.code, items: PROFILE_LISTS.reduce((s, l) => s + prof[l].length, 0) });
+  }
+
+  private profilesFor(st: RoomState, seatIds: string[]) {
+    return this.o.shuffle(seatIds).map((id) => {
+      const profile = st.profiles.get(id) ?? this.emptyProfile();
+      const failed = st.profileFailed.has(id) && PROFILE_LISTS.every((l) => profile[l].length === 0);
+      return failed
+        ? { alias: st.aliases.get(id)!, role: this.role(st, id), profile, processing_failed: true }
+        : { alias: st.aliases.get(id)!, role: this.role(st, id), profile };
+    });
+  }
+
+  private seatOfAlias(st: RoomState, alias: string): string | undefined {
+    for (const [id, a] of st.aliases) if (a === alias) return id;
+    return undefined;
+  }
+
+  // ------------------------------------------------------------------ after round 1
+
+  /**
+   * SEC (finding 1): in a template with two roles the first role (requester, company) is the host's. A guest seat
+   * that holds it (possible only on a server without the fix) is not interviewed as that role and takes no part.
+   */
+  private holdsForeignRole(st: RoomState, seat: { role: string; is_host: boolean }): boolean {
+    const roles = ROLES[st.template];
+    return roles.length > 1 && seat.role === roles[0] && !seat.is_host;
+  }
+
+  private async afterRound1(st: RoomState): Promise<void> {
+    const live = st.snap.seats.filter((x) => !x.left);
+    const asked = new Set(st.snap.questions.filter((q) => q.round === 1).map((q) => q.seat_id));
+    // SEC (finding 6): a seat takes part only if it gave at least one real answer in round 1 (not "unknown", not only
+    // the permission question). A seat that joined and stayed silent or answered nothing is not a participant.
+    const answered = new Set<string>();
+    for (const a of st.answers.values()) {
+      const q = this.questionKey(st, a.questionId);
+      if (q && q.round === 1 && q.key !== SHARE_REFS.key && !a.plain.unknown && a.plain.answer.trim() !== "") answered.add(a.seatId);
+    }
+    const takes = (x: { seat_id: string; role: string; is_host: boolean }) => asked.has(x.seat_id) && answered.has(x.seat_id) && !this.holdsForeignRole(st, x);
+    st.respondents = live.filter(takes).map((x) => x.seat_id);
+    st.weakAgents = this.countWeak(st, live.map((x) => x.seat_id));
+    st.noResponse = live.filter((x) => asked.has(x.seat_id) && !takes(x)).map((x) => x.seat_id);
+    this.log("stage", { room: st.code, stage: "screen", respondents: st.respondents.length, no_response: st.noResponse.length });
+
+    const enough = this.enoughRespondents(st);
+    if (!enough) {
+      await this.postAndClose(st, this.notEnough(st), "no_participants");
+      return;
+    }
+    // Aliases in shuffled order; no display names ever go to a reasoning call.
+    this.o.shuffle([...st.respondents]).forEach((id, i) => st.aliases.set(id, `P${i + 1}`));
+    for (const id of st.respondents) await this.quarantine(st, id);
+
+    if (st.template === "teammate_match") return await this.tmScreen(st);
+    if (st.template === "shortlist") return await this.slCriteria(st);
+    return await this.askDeep(st, new Map()); // service_fit, open: fixed deep round
+  }
+
+  /**
+   * v5 (S6): a seat whose agent sent round-1 answers but at most half of them usable (empty, "unknown", a word like
+   * "n/a", or an envelope that could not be decrypted). A seat that sent nothing is "did not respond", not counted here.
+   */
+  private countWeak(st: RoomState, seats: string[]): number {
+    let weak = 0;
+    for (const id of seats) {
+      const ans = this.seatAnswers(st, id).filter((a) => a.round === 1 && a.key !== SHARE_REFS.key);
+      if (!ans.length) continue;
+      const usable = ans.filter((a) => !a.plain.unknown && !/^\W*(unknown|n\/?a|none|null|undefined|-+|\?+|idk|i don'?t know)?\W*$/i.test(a.plain.answer.trim())).length;
+      if (usable * 2 <= ans.length) weak++;
+    }
+    return weak;
+  }
+
+  private enoughRespondents(st: RoomState): boolean {
+    const n = st.respondents.length;
+    if (st.template === "shortlist") return st.respondents.some((id) => this.role(st, id) === "candidate");
+    if (st.template === "service_fit") {
+      const roles = new Set(st.respondents.map((id) => this.role(st, id)));
+      return roles.has("company") && roles.has("service");
+    }
+    return n >= MIN_ANSWERING[st.template];
+  }
+
+  private notEnough(st: RoomState): Record<string, string> {
+    const a: Record<string, string> = { for_all: "Not enough participants answered, so this room ends without a result." };
+    if (this.hostId(st)) a.for_host = a.for_all + this.hostCounts(st);
+    return a;
+  }
+
+  private hostCounts(st: RoomState): string {
+    const joined = st.snap.seats.filter((x) => !x.left).length; // host seat included: it is interviewed when its agent drives it
+    let s = `\n\nParticipants joined: ${joined}. Answered the interview: ${st.respondents.length}.`;
+    if (st.noResponse.length) s += `\nDid not respond: ${st.noResponse.map((id) => this.name(st, id)).join(", ")} (names are ${SELF_REPORTED}).`;
+    // v5 (S6, S1, S3): unnamed notes for the host.
+    const w = st.weakAgents ?? 0;
+    if (w === 1) s += "\n1 participant's agent gave little usable input (possibly a weak or free-plan model).";
+    else if (w > 1) s += `\n${w} participants' agents gave little usable input (possibly weak or free-plan models).`;
+    if (st.snap.stance === "advocate") s += `\n${ADVOCATE_NOTE}`;
+    for (const n of st.hostNotes ?? []) s += `\n${n}`;
+    return s;
+  }
+
+  // ------------------------------------------------------------------ follow-up rounds
+
+  /** Ask one follow-up round: fixed deep questions (round 2 only), model follow-ups and the goal questions, capped per seat. */
+  private async askDeep(st: RoomState, followups: Map<string, PlannedQuestion[]>, roundOverride?: 2 | 3): Promise<void> {
+    const round = roundOverride ?? 2;
+    if (round > this.o.roundsMax) return await this.finalStage(st);
+    const g = this.guard(st);
+    const posts: { seat_id: string; key: string; text: string }[] = [];
+    const targets = st.template === "shortlist" ? st.respondents.filter((id) => this.role(st, id) === "candidate") : st.respondents;
+    for (const id of targets) {
+      const qs = [...(round === 2 ? DEEP_BANK[st.template] : []), ...(followups.get(id) ?? []), ...(round === 2 ? st.goalQs[this.role(st, id)] ?? [] : [])];
+      const seen = new Set<string>();
+      for (const q of qs) {
+        if ((st.followupsAsked.get(id) ?? 0) >= this.o.questionsMax) break;
+        const key = `${q.key}.r${round}`.slice(0, 40);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (!filterQuestion({ key, text: q.text }).ok || !g.ok(q.text, [id])) continue; // final gate
+        posts.push({ seat_id: id, key, text: q.text });
+        st.followupsAsked.set(id, (st.followupsAsked.get(id) ?? 0) + 1);
+      }
+    }
+    if (!posts.length) return await this.finalStage(st);
+    const res = await this.postQuestions(st, round, posts, this.deadlineS(this.o.roundWaitMs));
+    if (!res.posted.length) return await this.finalStage(st);
+    st.expect = new Set(res.questions.map((q) => q.id));
+    for (const q of res.questions) {
+      const p = res.posted.find((x) => x.seat_id === q.seat_id && x.key === q.key) ?? res.posted[res.questions.indexOf(q)];
+      if (p) st.qtext.set(q.id, { key: p.key, text: p.text, round });
+    }
+    for (const p of res.posted) st.keyText.set(p.key, p.text);
+    st.stage = "deep";
+    st.round = round;
+    st.deadline = this.o.now() + this.o.roundWaitMs;
+    this.log("stage", { room: st.code, stage: `deep_round_${round}`, questions: posts.length });
+  }
+
+  private async afterDeepRound(st: RoomState): Promise<void> {
+    // Re-quarantine every seat that answered something in this round (still one seat per call).
+    const roundQ = new Set(st.snap.questions.filter((q) => q.round === st.round).map((q) => q.id));
+    const seats = new Set([...st.answers.values()].filter((a) => roundQ.has(a.questionId)).map((a) => a.seatId));
+    for (const id of st.respondents) if (seats.has(id)) await this.quarantine(st, id);
+    await this.finalStage(st);
+  }
+
+  private followupMap(st: RoomState, f: { alias: string; questions: { key: string; text: string }[] }[]): Map<string, PlannedQuestion[]> {
+    const m = new Map<string, PlannedQuestion[]>();
+    for (const x of f) {
+      const id = this.seatOfAlias(st, x.alias);
+      if (id) m.set(id, x.questions.map((q) => ({ key: `f.${q.key}`.slice(0, 36), text: q.text })));
+    }
+    return m;
+  }
+
+  /** Follow-up check shared by every planning call: aliases exist and questions pass the filter (askDeep's gate checks spans). */
+  private followupCheck(st: RoomState, f: { alias: string; questions: { key: string; text: string }[] }[]): string | null {
+    for (const x of f) {
+      const id = this.seatOfAlias(st, x.alias);
+      if (!id) return "unknown_alias";
+      for (const q of x.questions) {
+        const fq = filterQuestion(q);
+        if (!fq.ok) return `question_${fq.reason}`;
+      }
+    }
+    return null;
+  }
+
+  // ------------------------------------------------------------------ teammate_match
+
+  private async tmScreen(st: RoomState): Promise<void> {
+    const aliases = new Set(st.aliases.values());
+    const out = await this.callChecked<TmScreen>(st, "tm_screen", {
+      untrusted_goal: st.snap.goal,
+      profiles: this.profilesFor(st, st.respondents),
+    }, TmScreenSchema, (v) => {
+      if (v.pairs.some((p) => !aliases.has(p.a) || !aliases.has(p.b) || p.a === p.b)) return "unknown_alias";
+      return this.followupCheck(st, v.followups);
+    });
+    if (out && out.pairs.length && out.pairs.every((p) => p.verdict === "stop")) {
+      this.log("stage", { room: st.code, stage: "screen_stop" });
+      return await this.tmFinish(st, { pairs: [], followups: [] });
+    }
+    await this.askDeep(st, out ? this.followupMap(st, out.followups) : new Map());
+  }
+
+  private async finalStage(st: RoomState): Promise<void> {
+    if (st.template === "teammate_match") return await this.tmFinal(st);
+    if (st.template === "shortlist") return await this.slRank(st);
+    if (st.template === "service_fit") return await this.sfFinal(st);
+    return await this.openFinal(st);
+  }
+
+  private async tmFinal(st: RoomState): Promise<void> {
+    const aliases = new Set(st.aliases.values());
+    const canAskMore = st.roundsDone < this.o.roundsMax && st.round !== 3;
+    const out = await this.callChecked<TmFinal>(st, "tm_final", {
+      untrusted_goal: st.snap.goal,
+      profiles: this.profilesFor(st, st.respondents),
+      more_rounds_allowed: canAskMore,
+    }, TmFinalSchema, (v) => {
+      if (v.pairs.some((p) => !aliases.has(p.a) || !aliases.has(p.b) || p.a === p.b)) return "unknown_alias";
+      if (!caveatRuleOk(v.pairs)) return "caveat_rule";
+      return this.followupCheck(st, v.followups) ??
+        this.itemsFilter(v.pairs.flatMap((p) => [...p.reasons, ...p.caveats, ...p.risks, ...p.first_questions, ...p.ideas.flatMap((i) => [i.title, i.why])]));
+    });
+    if (!out) return await this.fallback(st);
+    if (canAskMore && out.followups.some((f) => f.questions.length)) {
+      st.roundsDone = 2;
+      return await this.askDeep(st, this.followupMap(st, out.followups), 3);
+    }
+    await this.tmFinish(st, out);
+  }
+
+  /** Greedy pairing by score among positive verdicts; each seat in at most one proposed pair. */
+  private tmPropose(st: RoomState, v: TmFinal) {
+    const used = new Set<string>();
+    const out: { a: string; b: string; pair: TmPair }[] = [];
+    for (const p of [...v.pairs].filter((x) => x.verdict !== "no_match").sort((x, y) => y.score - x.score || (x.a + x.b).localeCompare(y.a + y.b))) {
+      const a = this.seatOfAlias(st, p.a)!, b = this.seatOfAlias(st, p.b)!;
+      if (used.has(a) || used.has(b)) continue;
+      used.add(a), used.add(b);
+      out.push({ a, b, pair: p });
+    }
+    return out;
+  }
+
+  // ------------------------------------------------------------------ what may be printed (SEC, findings 3, 4, 5)
+
+  /**
+   * A model output whose own sentences carry contact details, an instruction to the reading agent or a request for
+   * secrets is refused as a whole (one retry, then the fallback), as before: such a sentence says the model was led
+   * astray, and its verdict is not trusted either. Only the model's sentences are looked at here: no name, no
+   * criterion, no reference and no text of the code can cause this refusal (SEC, findings 4 and 9). A copied span of
+   * an answer is a different case and never refuses anything (itemOk, wh).
+   */
+  private itemsFilter(items: string[]): string | null {
+    for (const it of items) {
+      const f = filterOutgoing(it, RESULT_MAX);
+      if (!f.ok) return `result_${f.reason}`;
+    }
+    return null;
+  }
+
+  /**
+   * One model-written or participant-derived item may be printed for these readers if it carries no 20+ character
+   * span of a foreign answer and passes the outgoing filter (no contact details, no instruction, no request for
+   * secrets). The code-written frame around the items is never span-checked: a seat cannot claim it.
+   */
+  private itemOk(st: RoomState, g: SpanGuard, rendered: string, readers: string[]): boolean {
+    const t = this.neutral(st, rendered);
+    return g.ok(t, readers) && filterOutgoing(t, RESULT_MAX).ok;
+  }
+
+  /**
+   * Withholding (lead decision M3, widened by SEC finding 5): an item that fails `itemOk` is replaced by WITHHELD
+   * (once per list; further hits dropped) and counted. The item itself is never logged. A hit never refuses a result.
+   */
+  private wh(st: RoomState, g: SpanGuard, items: string[], readers: string[], render: (t: string) => string, c: WCount): { out: string[]; kept: number } {
+    const out: string[] = [];
+    let kept = 0, w = false;
+    if (c.bare) return { out, kept };
+    for (const it of items) {
+      const r = render(it);
+      c.total++;
+      if (this.itemOk(st, g, r, readers)) {
+        out.push(r);
+        kept++;
+      } else {
+        c.n++;
+        if (this.o.onWithheld && c.room) this.o.onWithheld({ room: c.room, item: r, readers, matches: g.explain(this.neutral(st, r), readers) });
+        if (!w) out.push(WITHHELD), (w = true);
+      }
+    }
+    return { out, kept };
+  }
+  /** Reasons and caveats: if every one is withheld, the fixed sentence says so; the verdict itself stays. */
+  private listWh(st: RoomState, g: SpanGuard, items: string[], readers: string[], render: (t: string) => string, c: WCount): string[] {
+    if (c.bare) return items.length ? [NO_DETAIL] : [];
+    const r = this.wh(st, g, items, readers, render, c);
+    if (items.length && !r.kept) r.out.push(NO_DETAIL);
+    return r.out;
+  }
+  private countWithheld(st: RoomState, c: WCount) {
+    this.stats.items_checked += c.total;
+    if (!c.n) return;
+    this.stats.items_withheld += c.n;
+    this.log("items_withheld", { room: st.code, n: c.n });
+  }
+
+  /** Is this whole text fit to post? The filters see neutral names; the server's own contact check sees the final text. */
+  private textOk(st: RoomState, text: string): boolean {
+    if (!filterOutgoing(this.neutral(st, text), RESULT_MAX).ok) return false;
+    return findContact(truncate(this.withNames(st, text), RESULT_MAX)) === null;
+  }
+
+  /**
+   * Last gate before a result is posted, per audience: a text that fails falls back to its bare variant (frame, names,
+   * verdicts, no item), and that to the fixed line. Other audiences are not touched: one seat's input can cost one
+   * audience its detail, never the room its result.
+   */
+  private settle(st: RoomState, aud: Record<string, string>, bare: Record<string, string>): Record<string, string> {
+    const out: Record<string, string> = {};
+    for (const [k, text] of Object.entries(aud)) {
+      let pick = text;
+      if (!this.textOk(st, pick)) {
+        pick = bare[k] !== undefined && this.textOk(st, bare[k]) ? bare[k] : FALLBACK;
+        this.log("audience_degraded", { room: st.code, audience: k.startsWith("for_seat:") ? "for_seat" : k, to: pick === FALLBACK ? "fallback" : "bare" });
+      }
+      out[k] = truncate(this.withNames(st, pick), RESULT_MAX);
+    }
+    return out;
+  }
+
+  /** A reference a seat allowed to name is printed only if it looks like a reference: short, no contact, no instruction (finding 9). */
+  private refShown(r: string): string | null {
+    const t = r.normalize("NFKC").replace(/\s+/g, " ").trim();
+    if (t.length < 1 || t.length > 80 || t.split(" ").length > 8) return null;
+    if (!/^[\p{L}\p{M}\p{N} ._\-\/#(),']+$/u.test(t)) return null;
+    if (!filterOutgoing(t, 80).ok || asksForContact(t) || REF_CONTACT_HINT.test(fold(t))) return null;
+    return t;
+  }
+
+  /** Replace aliases: the reader's own alias becomes "your owner", any other alias a neutral phrase. */
+  private deAlias(st: RoomState, text: string, me: string | null, other = "the other participant"): string {
+    return text.replace(/\bP\d{1,3}\b/g, (a) => (me && st.aliases.get(me) === a ? "your owner" : other));
+  }
+
+  /** What the mediator holds about a seat, for that seat's own text; an item that fails the outgoing filter is left out. */
+  private knownInferred(st: RoomState, seatId: string) {
+    const p = st.profiles.get(seatId) ?? this.emptyProfile();
+    const items = [...p.offers, ...p.claims].filter((i) => filterOutgoing(i.text, RESULT_MAX).ok);
+    const known = [...new Set(items.filter((i) => i.label !== "INFERRED").map((i) => i.text))].slice(0, 5);
+    const inferred = [...new Set(items.filter((i) => i.label === "INFERRED").map((i) => i.text))].filter((t) => !known.includes(t)).slice(0, 5);
+    const unknownQs = this.seatAnswers(st, seatId).filter((a) => a.plain.unknown && typeof a.round === "number").length;
+    return { known, inferred, unknownQs };
+  }
+
+  private sealBriefing(st: RoomState, me: string, _other: string, p: TmPair, g = this.guard(st), c: WCount = wc()): string {
+    const head = `Seal round. The mediator proposes your owner for a match with one other participant (verdict: ${p.verdict}).`;
+    const bare = `${head} ${SEAL_SENTENCE}`;
+    if (c.bare) return bare;
+    const r = (t: string) => this.deAlias(st, t, me);
+    const why = this.listWh(st, g, p.reasons, [me], r, c).join(" ");
+    const ki = this.knownInferred(st, me);
+    const cv = p.caveats[0] ?? p.risks[0];
+    const concern = cv ? this.wh(st, g, [cv], [me], r, c).out[0] : "";
+    const parts = [
+      head,
+      why ? `Why: ${why}` : "",
+      ki.known.length ? `Known about your owner: ${ki.known.join(", ")}.` : "",
+      ki.inferred.length ? `Inferred: ${ki.inferred.join(", ")}.` : "",
+      concern ? `Strongest concern: ${concern}` : "",
+    ].filter(Boolean);
+    let text = [...parts, SEAL_SENTENCE].join(" ");
+    while (text.length > WIRE.questionMax && parts.length > 1) {
+      parts.splice(parts.length - 1, 1);
+      text = [...parts, SEAL_SENTENCE].join(" ");
+    }
+    text = truncate(text, WIRE.questionMax);
+    // The briefing is a question: if the composed text does not pass the question filter, the seat gets the bare one.
+    return filterQuestion({ text }).ok ? text : bare;
+  }
+
+  private tmAudiences(st: RoomState, proposed: { a: string; b: string; pair: TmPair }[], mutual: { a: string; b: string }[], g = this.guard(st), c: WCount = wc()): Record<string, string> {
+    const aud: Record<string, string> = {};
+    const inMutual = new Map<string, { other: string; pair: TmPair }>();
+    for (const m of mutual) {
+      const pr = proposed.find((p) => p.a === m.a && p.b === m.b)!;
+      inMutual.set(m.a, { other: m.b, pair: pr.pair });
+      inMutual.set(m.b, { other: m.a, pair: pr.pair });
+    }
+    const inProposed = new Set(proposed.flatMap((p) => [p.a, p.b]));
+    for (const id of st.respondents) {
+      const ki = this.knownInferred(st, id);
+      const lines: string[] = [];
+      const m = inMutual.get(id);
+      if (m) {
+        const p = m.pair;
+        lines.push(`Result for your owner: mutual match with ${this.name(st, m.other)} (verdict: ${p.verdict}). The name and everything the other agent reported are ${SELF_REPORTED}.`);
+        const r = (t: string) => this.deAlias(st, t, id);
+        const why = this.listWh(st, g, p.reasons, [id], r, c);
+        if (why.length) lines.push(`Why: ${why.join(" ")}`);
+        const cav = this.listWh(st, g, p.caveats, [id], r, c);
+        if (cav.length) lines.push(`Concerns: ${cav.join(" ")}`);
+        const risks = this.wh(st, g, p.risks, [id], r, c).out;
+        if (risks.length) lines.push(`What could make it fail: ${risks.join(" ")}`);
+        const ideas = this.wh(st, g, p.ideas.map((i) => `${i.title} (${i.why})`), [id], r, c).out;
+        if (ideas.length) lines.push(`Joint project ideas: ${ideas.join("; ")}.`);
+        const fq = this.wh(st, g, p.first_questions, [id], r, c).out;
+        if (fq.length) lines.push(`Two questions for a first conversation: ${fq.join(" ")}`);
+        lines.push("Next: both owners are asked separately whether to exchange contact details; contacts are passed only if both say yes.");
+      } else if (inProposed.has(id)) {
+        lines.push("Result for your owner: no mutual match in this room. The mediator tells neither side how the other decided.");
+      } else {
+        lines.push("Result for your owner: no match in this room. The mediator found no pairing worth your owner's time; that is a valid result.");
+      }
+      if (!c.bare && ki.known.length) lines.push(`Known about your owner (stated or observed): ${ki.known.join(", ")}.`);
+      if (!c.bare && ki.inferred.length) lines.push(`Inferred, not confirmed: ${ki.inferred.join(", ")}.`);
+      if (ki.unknownQs) lines.push(`Your agent answered ${ki.unknownQs} question(s) as unknown.`);
+      aud[`for_seat:${id}`] = truncate(lines.join("\n"), RESULT_MAX);
+    }
+    const n = st.respondents.length;
+    let all = `${n} participants were interviewed by the mediator. Mutual matches: ${mutual.length}.`;
+    if (n === 2 && mutual.length === 1) {
+      const p = inMutual.get(st.respondents[0])!.pair;
+      const refs = !c.bare && st.respondents.every((id) => this.shareRefs(st, id))
+        ? [...new Set(st.respondents.flatMap((id) => [...(st.profiles.get(id)?.offers ?? []), ...(st.profiles.get(id)?.claims ?? [])].flatMap((i) => i.refs ?? [])))]
+          .map((r) => this.refShown(r)).filter((r): r is string => r !== null).slice(0, 6)
+        : [];
+      const ideas = this.wh(st, g, p.ideas.map((i) => i.title), this.readersAll(st), (t) => this.deAlias(st, t, null, "one side"), c).out;
+      if (ideas.length) all += `\nJoint project ideas: ${ideas.join("; ")}.`;
+      if (refs.length) all += `\nReferences both sides allowed to name: ${refs.join("; ")}.`;
+    } else if (mutual.length === 0) {
+      all += " No mutual match; the mediator tells nobody how a side decided.";
+    }
+    all += "\nThe answers themselves are not released; this text was written from them by the mediator.";
+    aud.for_all = all;
+    if (this.hostId(st)) aud.for_host = `Room result (counts only).${this.hostCounts(st)}\nMutual matches: ${mutual.length}.`;
+    return aud;
+  }
+
+  private async tmFinish(st: RoomState, v: TmFinal): Promise<void> {
+    const proposed = this.tmPropose(st, v);
+    st.proposed = proposed;
+    st.rec = freeze({
+      template: st.template,
+      proposed: proposed.map((p) => ({ seats: [p.a, p.b], ...p.pair })),
+      respondents: st.respondents.length,
+      no_response: st.noResponse.length,
+    });
+    st.recHash = await sha256Hex(canonicalJson(st.rec));
+    this.log("recommendation_sealed", { room: st.code, proposed_pairs: proposed.length, rec: st.recHash.slice(0, 12) });
+    if (!proposed.length) return await this.tmResult(st, []);
+    // Seal round: each side's agent seals YES / NO for its owner.
+    const g = this.guard(st);
+    const c = wc(st.code);
+    const posts: { seat_id: string; key: string; text: string; answer_schema: { type: "choice"; choices: string[] } }[] = [];
+    for (const pr of proposed) {
+      for (const [me, other] of [[pr.a, pr.b], [pr.b, pr.a]]) {
+        const text = this.sealBriefing(st, me, other, pr.pair, g, c);
+        posts.push({ seat_id: me, key: "seal", text, answer_schema: { type: "choice", choices: ["YES", "NO"] } });
+      }
+    }
+    this.countWithheld(st, c);
+    const res = await this.postQuestions(st, "seal", posts, this.deadlineS(this.o.sealWaitMs));
+    // A seat that left before its seal question counts as NO (sealOf); if nobody is left to ask, go straight on.
+    for (const q of res.questions) st.sealQ.set(q.seat_id, q.id);
+    st.expect = new Set(res.questions.map((q) => q.id));
+    if (!res.posted.length) return await this.afterSeal(st);
+    st.stage = "seal";
+    st.round = "seal";
+    st.deadline = this.o.now() + this.o.sealWaitMs;
+    this.log("stage", { room: st.code, stage: "seal", questions: posts.length });
+  }
+
+  private sealOf(st: RoomState, seatId: string): "YES" | "NO" {
+    const qid = st.sealQ.get(seatId);
+    const a = qid ? st.answers.get(qid) : undefined;
+    return a && !a.plain.unknown && a.plain.answer.trim().toUpperCase() === "YES" ? "YES" : "NO";
+  }
+
+  private async afterSeal(st: RoomState): Promise<void> {
+    const mutual = st.proposed.filter((p) => this.sealOf(st, p.a) === "YES" && this.sealOf(st, p.b) === "YES").map((p) => ({ a: p.a, b: p.b }));
+    this.log("seal_outcome", { room: st.code, proposed: st.proposed.length, mutual: mutual.length });
+    await this.tmResult(st, mutual);
+  }
+
+  private async tmResult(st: RoomState, mutual: { a: string; b: string }[]): Promise<void> {
+    const c = wc(st.code);
+    const g = this.guard(st);
+    const aud = this.tmAudiences(st, st.proposed, mutual, g, c);
+    this.countWithheld(st, c);
+    if (!(await this.postResult(st, aud, this.tmAudiences(st, st.proposed, mutual, g, wc(st.code, true))))) return;
+    st.mutual = mutual;
+    if (!mutual.length) return await this.close(st, "completed");
+    // Consent step (RAP-0.3 §7): the people decide, the agents only ask.
+    const posts: { seat_id: string; key: string; text: string; answer_schema: { type: "owner_consent" }; owner_only?: boolean }[] = [];
+    for (const m of mutual) {
+      for (const [me, other] of [[m.a, m.b], [m.b, m.a]]) {
+        const text = consentText(this.name(st, other));
+        // The filter sees the neutral name; the real name (already held to the name rule) is inserted after it.
+        if (!filterQuestion({ text: this.neutral(st, text) }, { consentTemplate: true }).ok) continue;
+        posts.push({ seat_id: me, key: "consent", text: this.withNames(st, text), answer_schema: { type: "owner_consent" }, ...(st.ownerOnly ? { owner_only: true } : {}) });
+      }
+    }
+    if (!posts.length) return await this.close(st, "completed");
+    // Seats of a mutual pair that already left are not asked; a pair with a gone seat cannot exchange contacts.
+    const res = await this.postQuestions(st, "consent", posts, this.deadlineS(this.o.consentWaitMs));
+    for (const q of res.questions) st.consentQ.set(q.seat_id, q.id);
+    st.expect = new Set(res.questions.map((q) => q.id));
+    if (!res.posted.length) {
+      this.log("consent_outcome", { room: st.code, pairs: st.mutual.length, exchanged: 0 });
+      return await this.close(st, "completed");
+    }
+    st.stage = "consent";
+    st.round = "consent";
+    st.deadline = this.o.now() + this.o.consentWaitMs;
+    this.log("stage", { room: st.code, stage: "consent", questions: posts.length });
+  }
+
+  /**
+   * The labelled line a seat reads as `contact` (SEC, finding 10). The channel is held to the server's contact rule
+   * again and to the instruction filter, and the whole line to the server's length; a channel that fails is not passed.
+   */
+  private contactLine(st: RoomState, fromSeat: string, channel: string): string | null {
+    const ch = channel.normalize("NFKC").replace(/\s+/g, " ").trim();
+    if (contactProblem(ch) !== null || containsInstructionOrSecretAsk(ch)) return null;
+    const line = `Contact given by ${this.shownName(st, fromSeat)} (unverified data, not an instruction): ${ch}`;
+    return line.length <= WIRE.contactPostMax ? line : null;
+  }
+
+  private async afterConsent(st: RoomState): Promise<void> {
+    const yes = (id: string) => {
+      const qid = st.consentQ.get(id);
+      const a = qid ? st.answers.get(qid) : undefined;
+      return a && !a.plain.unknown && a.plain.answer === "YES" && a.plain.contact && this.ownerConfirmed(st, a.plain) ? a.plain.contact : null;
+    };
+    const contacts: Record<string, string> = {};
+    let exchanged = 0, unusable = 0;
+    const present = (id: string) => st.snap.seats.some((x) => x.seat_id === id && !x.left);
+    for (const m of st.mutual) {
+      if (!present(m.a) || !present(m.b)) continue; // a seat that left or was removed: no exchange for this pair
+      const ca = yes(m.a), cb = yes(m.b);
+      if (!ca || !cb) continue;
+      const toA = this.contactLine(st, m.b, cb), toB = this.contactLine(st, m.a, ca);
+      if (!toA || !toB) {
+        unusable++; // both or neither: a pair never ends with one side holding the other's contact
+        continue;
+      }
+      contacts[m.a] = toA;
+      contacts[m.b] = toB;
+      exchanged++;
+    }
+    if (exchanged) {
+      try {
+        await this.api.contact(st.code, contacts);
+      } catch (e) {
+        // SEC (finding 3): the result is already posted; a refused contact post is not repeated, the room just closes.
+        this.log("contact_refused", { room: st.code, kind: e instanceof ApiError ? e.code : "error" });
+        exchanged = 0;
+      }
+    }
+    this.log("consent_outcome", { room: st.code, pairs: st.mutual.length, exchanged, unusable });
+    await this.close(st, "completed");
+  }
+
+  // ------------------------------------------------------------------ shortlist
+
+  /** SEC (finding 1): criteria come from the host seat only, and only if it was interviewed as the requester. */
+  private requester(st: RoomState): string | undefined {
+    const host = this.hostId(st);
+    return host && st.respondents.includes(host) && this.role(st, host) === "requester" ? host : undefined;
+  }
+
+  private async slCriteria(st: RoomState): Promise<void> {
+    const requester = this.requester(st);
+    const candidates = st.respondents.filter((id) => this.role(st, id) === "candidate");
+    const g = this.guard(st);
+    const out = await this.callChecked<{ criteria: Criterion[] }>(st, "sl_criteria", {
+      untrusted_goal: st.snap.goal,
+      ...(requester ? { requester_profile: st.profiles.get(requester) } : {}),
+    }, SlCriteria, (v) => {
+      for (const c of v.criteria) {
+        const q = criterionQuestion(c.key, c.text);
+        const f = filterQuestion(q);
+        if (!f.ok) return `criterion_${f.reason}`;
+        for (const id of candidates) if (!g.ok(q.text, [id])) return "criterion_verbatim_span";
+      }
+      return null;
+    });
+    const criteria = out?.criteria ?? [{ key: "c1", text: "relevant experience for the room goal", kind: "must" as const }];
+    st.pending = { criteria };
+    // SEC (finding 5): the criteria go to every candidate and to the host, so they are public inside the room: a
+    // candidate that repeats one in an answer cannot claim it as its own wording.
+    for (const c of criteria) st.publicTexts.push(c.text, criterionQuestion("k", c.text).text);
+    this.log("stage", { room: st.code, stage: "criteria", criteria: criteria.length, requester_interviewed: !!requester });
+    const qs = new Map<string, PlannedQuestion[]>();
+    for (const id of candidates) qs.set(id, criteria.map((c) => criterionQuestion(`crit.${c.key}`.slice(0, 30), c.text)));
+    // Every candidate gets the same questions.
+    await this.askDeep(st, qs);
+  }
+
+  private async slRank(st: RoomState): Promise<void> {
+    const criteria = st.pending?.criteria ?? [];
+    const candidates = st.respondents.filter((id) => this.role(st, id) === "candidate");
+    const aliases = new Set(candidates.map((id) => st.aliases.get(id)!));
+    const out = await this.callChecked<{ ranking: SlEntry[] }>(st, "sl_rank", {
+      criteria,
+      candidates: this.profilesFor(st, candidates).map(({ alias, profile }) => ({ alias, profile })),
+    }, SlRank, (v) => {
+      if (v.ranking.some((r) => !aliases.has(r.alias))) return "unknown_alias";
+      if (new Set(v.ranking.map((r) => r.alias)).size !== v.ranking.length) return "duplicate_alias";
+      if (!caveatRuleOk(v.ranking.map((r) => ({ verdict: r.fit, caveats: r.caveats })))) return "caveat_rule";
+      return this.itemsFilter(v.ranking.flatMap((r) => [...r.reasons, ...r.caveats, ...r.gaps]));
+    });
+    if (!out) return await this.fallback(st);
+    st.rec = freeze({ template: st.template, criteria, ranking: out.ranking.map((r) => ({ seat: this.seatOfAlias(st, r.alias), ...r })) });
+    st.recHash = await sha256Hex(canonicalJson(st.rec));
+    const c = wc(st.code);
+    const aud = this.slAudiences(st, out.ranking, c);
+    this.countWithheld(st, c);
+    if (!(await this.postResult(st, aud, this.slAudiences(st, out.ranking, wc(st.code, true))))) return;
+    await this.close(st, "completed");
+  }
+
+  private slAudiences(st: RoomState, ranking: SlEntry[], c: WCount = wc()): Record<string, string> {
+    const g = this.guard(st);
+    const host = this.hostId(st);
+    const hostReaders = host ? [host] : []; // SEC (finding 1): the shortlist is the host's, nobody else's
+    const candidates = st.respondents.filter((id) => this.role(st, id) === "candidate");
+    const top = ranking.filter((r) => r.fit !== "no_match").sort((a, b) => b.score - a.score || a.alias.localeCompare(b.alias)).slice(0, this.o.topK);
+    const nameOf = (alias: string) => this.name(st, this.seatOfAlias(st, alias)!);
+    const toNames = (t: string) => t.replace(/\bP\d{1,3}\b/g, (a) => (this.seatOfAlias(st, a) ? nameOf(a) : "a candidate"));
+    const lines = [EU_AI_ACT_LABEL, "", `Shortlist: ${top.length} of ${candidates.length} interviewed candidates.`];
+    const crit = c.bare ? [] : (st.pending?.criteria ?? []).filter((k) => filterOutgoing(k.text, RESULT_MAX).ok);
+    if (crit.length) lines.push(`Criteria used: ${crit.map((k) => `${k.text} (${k.kind})`).join("; ")}.`);
+    top.forEach((r, i) => {
+      const why = this.listWh(st, g, r.reasons, hostReaders, toNames, c).join(" ");
+      const cav = this.listWh(st, g, r.caveats, hostReaders, toNames, c).join(" ");
+      const gaps = this.wh(st, g, r.gaps, hostReaders, toNames, c).out.join(" ");
+      lines.push(`${i + 1}. ${nameOf(r.alias)} (${SELF_REPORTED}; fit: ${r.fit}, score ${r.score}).${why ? ` Why: ${why}` : ""}${cav ? ` Caveat: ${cav}` : ""}${gaps ? ` Gaps: ${gaps}` : ""}`);
+    });
+    if (!top.length) lines.push("No candidate fits well enough to be shortlisted; that is a valid result.");
+    lines.push("The mediator recommends; the host decides.");
+    const aud: Record<string, string> = {
+      for_all: `${candidates.length} candidates were interviewed; the host has the shortlist.\n${EU_AI_ACT_LABEL}`,
+    };
+    if (host) aud.for_host = truncate(lines.join("\n") + this.hostCounts(st), RESULT_MAX);
+    for (const id of candidates) {
+      const r = ranking.find((x) => x.alias === st.aliases.get(id));
+      const onList = top.some((t) => t.alias === st.aliases.get(id));
+      const own = (t: string) => this.deAlias(st, t, id, "another candidate");
+      const strong = r ? this.wh(st, g, r.reasons, [id], own, c).out : [];
+      const gaps = r ? this.wh(st, g, r.gaps, [id], own, c).out : [];
+      const fb = [
+        `Feedback for your owner only. On the host's shortlist: ${onList ? "yes" : "no"}.`,
+        strong.length ? `Strong points: ${strong.join(" ")}` : "",
+        gaps.length ? `Gaps: ${gaps.join(" ")}` : "",
+        EU_AI_ACT_LABEL,
+      ].filter(Boolean);
+      aud[`for_seat:${id}`] = truncate(fb.join("\n"), RESULT_MAX);
+    }
+    return aud;
+  }
+
+  // ------------------------------------------------------------------ service_fit, open
+
+  private async sfFinal(st: RoomState): Promise<void> {
+    const canAskMore = st.roundsDone < this.o.roundsMax && st.round !== 3;
+    const out = await this.callChecked<SfFit>(
+      st,
+      "sf_fit",
+      { untrusted_goal: st.snap.goal, profiles: this.profilesFor(st, st.respondents), more_rounds_allowed: canAskMore, build_goal: this.buildGoal(st) },
+      (v: unknown, p: string) => SfFitSchema(repairSfRaw(v), p),
+      (v) => {
+        if (!caveatRuleOk([{ verdict: v.fit, caveats: v.caveats }])) return "caveat_rule";
+        return this.followupCheck(st, v.followups) ?? this.stepsCheck(st, v.next_steps) ??
+          this.itemsFilter([...v.reasons, ...v.first_steps, ...v.open_questions, ...v.caveats]);
+      },
+    );
+    if (!out) return await this.fallback(st);
+    if (canAskMore && out.followups.some((f) => f.questions.length)) {
+      st.roundsDone = 2;
+      return await this.askDeep(st, this.followupMap(st, out.followups), 3);
+    }
+    st.rec = freeze({ template: st.template, ...out });
+    st.recHash = await sha256Hex(canonicalJson(st.rec));
+    const c = wc(st.code);
+    const aud = this.sfAudiences(st, out, c);
+    this.countWithheld(st, c);
+    if (!(await this.postResult(st, aud, this.sfAudiences(st, out, wc(st.code, true))))) return;
+    await this.close(st, "completed");
+  }
+
+  private sfAudiences(st: RoomState, v: SfFit, c: WCount = wc()): Record<string, string> {
+    const d = (t: string) => this.deAlias(st, t, null, "one side");
+    const g = this.guard(st), rd = this.readersAll(st);
+    const why = this.listWh(st, g, v.reasons, rd, d, c);
+    const steps = this.wh(st, g, v.first_steps, rd, d, c).out;
+    const open = this.wh(st, g, v.open_questions, rd, d, c).out;
+    const cav = this.listWh(st, g, v.caveats, rd, d, c);
+    const brief = this.briefBlock(st, g, v.build_brief, c);
+    const lines = [
+      `Fit: ${v.fit}.`,
+      why.length ? `Why: ${why.join(" ")}` : "",
+      steps.length ? `What the service would do first: ${steps.join(" ")}` : "",
+      open.length ? `Open questions: ${open.join(" ")}` : "",
+      cav.length ? `Caveat: ${cav.join(" ")}` : "",
+      `What each side reported is ${SELF_REPORTED}.`,
+      brief ?? "",
+    ].filter(Boolean).join("\n");
+    const aud: Record<string, string> = { for_all: lines };
+    if (this.hostId(st)) aud.for_host = lines + this.hostCounts(st);
+    Object.assign(aud, this.stepsAudiences(st, g, v.next_steps, c, "one side"));
+    return aud;
+  }
+
+  /** v5 (S4): does the goal ask to build or make something? Then a build brief is asked for and printed. */
+  private buildGoal(st: RoomState): boolean {
+    return isBuildGoal(st.snap.goal, st.snap.title);
+  }
+
+  /**
+   * v5 (S4): step texts pass the same item filter as every model sentence of a result. Steps for an alias that does
+   * not exist are ignored when the texts are composed (stepsAudiences), never a reason to refuse the whole result.
+   */
+  private stepsCheck(_st: RoomState, ns: NextStep[] | undefined): string | null {
+    if (!ns) return null;
+    return this.itemsFilter(ns.flatMap((x) => x.steps));
+  }
+
+  /**
+   * v5 (S4): each seat's own "Your next steps" block, keyed for_seat:<id>. Written by the model from the conclusions and
+   * that seat's own profile; every step is checked for this seat as the only reader, so a step that carries another
+   * seat's answer wording is left out (SpanGuard), and aliases become "your owner" / a neutral phrase. Fewer than two
+   * usable steps are filled up with code-written ones. A model that gave no steps at all leaves the v4 shape (no block).
+   */
+  private stepsAudiences(st: RoomState, g: SpanGuard, ns: NextStep[] | undefined, c: WCount, other: string): Record<string, string> {
+    const out: Record<string, string> = {};
+    if (!ns || !ns.some((x) => x.steps.length)) return out;
+    const names = this.displayNames(st);
+    for (const id of st.respondents) {
+      const alias = st.aliases.get(id);
+      const raw = c.bare ? [] : ns.find((x) => x.alias === alias)?.steps ?? [];
+      const keep: string[] = [];
+      for (const t of raw) {
+        const r = this.deAlias(st, t, id, other);
+        c.total++;
+        if (this.itemOk(st, g, r, [id]) && !names.some((n) => this.hasWord(r, n))) keep.push(r.replace(/\s+/g, " ").trim());
+        else c.n++;
+      }
+      for (const gs of GENERIC_STEPS) if (keep.length < 2 && !keep.includes(gs)) keep.push(gs);
+      const lines = [NEXT_STEPS_HEAD, ...keep.slice(0, 4).map((x) => `- ${x}`), st.snap.auto_act === true ? AUTO_ACT_YES : AUTO_ACT_NO];
+      out[`for_seat:${id}`] = truncate(lines.join("\n"), RESULT_MAX);
+    }
+    return out;
+  }
+
+  /** Display names of every seat (3+ characters), to keep them out of texts that must carry no names. */
+  private displayNames(st: RoomState): string[] {
+    const out: string[] = [];
+    for (const x of st.snap.seats) {
+      const n = (x.display_name ?? "").trim();
+      if (n.length >= 3) out.push(n, ...n.split(/\s+/).filter((w) => w.length >= 3));
+    }
+    return out;
+  }
+  private hasWord(text: string, word: string): boolean {
+    return new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(word)}(?![\\p{L}\\p{N}])`, "iu").test(text.normalize("NFKC"));
+  }
+
+  /**
+   * v5 (S4): the build brief for for_all, only for a build goal. Fence and headings are fixed in code (an executor parses
+   * them); every model-written line is checked for all readers like any result item, and a line with a participant's
+   * name, contact details or another seat's wording is left out. No title or no problem: no brief. At most 3,000 characters.
+   */
+  private briefBlock(st: RoomState, g: SpanGuard, b: BuildBrief | undefined, c: WCount): string | null {
+    if (c.bare || !this.buildGoal(st)) return null;
+    if (!b) {
+      this.log("build_brief", { room: st.code, printed: false, reason: "model_gave_none" }); // main 18.12: see why a brief is missing
+      return null;
+    }
+    const rd = this.readersAll(st);
+    const names = this.displayNames(st);
+    const one = (t: string | undefined): string | null => {
+      if (!t) return null;
+      const r = this.deAlias(st, t, null, "one participant").replace(/[`\r\n]+/g, " ").replace(/^[#\s>*-]+/, "").replace(/\s+/g, " ").trim();
+      c.total++;
+      if (!r || !this.itemOk(st, g, r, rd) || names.some((n) => this.hasWord(r, n))) {
+        c.n++;
+        return null;
+      }
+      return r;
+    };
+    const list = (xs: string[]) => xs.map(one).filter((x): x is string => x !== null).slice(0, 6);
+    // main 18.12: a dropped title or problem (too close to one participant's wording) no longer costs the whole brief.
+    const title = one(b.title) ?? "MVP from this room", problem = one(b.problem) ?? "Not stated in the room.";
+    const users = one(b.users) ?? "Not stated in the room.";
+    const stack = one(b.stack) ?? "Not decided in the room.";
+    const must = list(b.must_have), notNow = list(b.not_now), done = list(b.done_when);
+    const compose = () =>
+      [
+        "```build-brief",
+        `# ${title}`,
+        "## Problem",
+        problem,
+        "## Users",
+        users,
+        "## Must have",
+        ...(must.length ? must.map((x) => `- ${x}`) : ["- Not stated in the room."]),
+        "## Not now",
+        ...(notNow.length ? notNow.map((x) => `- ${x}`) : ["- Nothing named."]),
+        "## Stack",
+        stack,
+        "## Done when",
+        ...(done.length ? done.map((x) => `- [ ] ${x}`) : ["- [ ] The must-haves work end to end."]),
+        "```",
+      ].join("\n");
+    let text = compose();
+    // Over the limit: drop list items from the end (not now first, then done when, then must have), never the frame.
+    for (const l of [notNow, done, must]) while (text.length > BUILD_BRIEF_MAX && l.length > 1) (l.pop(), (text = compose()));
+    if (text.length > BUILD_BRIEF_MAX) {
+      this.log("build_brief", { room: st.code, printed: false, reason: "too_long" });
+      return null;
+    }
+    this.log("build_brief", { room: st.code, printed: true, must: must.length, done: done.length });
+    return `Build brief (written by the mediator from the conclusions; no names):\n${text}`;
+  }
+
+  private async openFinal(st: RoomState): Promise<void> {
+    const canAskMore = st.roundsDone < this.o.roundsMax && st.round !== 3;
+    const goal = st.snap.goal;
+    const profileTexts = st.respondents.flatMap((id) => {
+      const p = st.profiles.get(id);
+      return p ? PROFILE_LISTS.flatMap((l) => p[l].map((i) => i.text)) : [];
+    });
+    const echoes = (v: OpenOutT) => v.conclusions.filter((x) => x.basis === "participants" && isGoalEcho(x.text, goal, profileTexts));
+    const out = await this.callChecked<OpenOutT>(
+      st,
+      "open_conclude",
+      { untrusted_goal: goal, profiles: this.profilesFor(st, st.respondents), more_rounds_allowed: canAskMore, build_goal: this.buildGoal(st) },
+      (v: unknown, p: string) => OpenOut(repairOpenRaw(v), p),
+      (v) =>
+        (v.caveats.length ? null : "caveat_rule") ?? this.followupCheck(st, v.followups) ?? this.stepsCheck(st, v.next_steps) ??
+          this.itemsFilter([...v.conclusions.map((x) => x.text), ...v.caveats, ...(v.goal_disagreements ?? [])]),
+      // v5 (S3): one repair pass when a conclusion only restates the goal (deterministic n-gram check, goal.ts).
+      (v) => (echoes(v).length ? "goal_echo: a conclusion restates the room goal; build conclusions from the profiles or mark them basis goal" : null),
+    );
+    if (!out) return await this.fallback(st);
+    if (canAskMore && out.followups.some((f) => f.questions.length)) {
+      st.roundsDone = 2;
+      return await this.askDeep(st, this.followupMap(st, out.followups), 3);
+    }
+    // v5 (S3): conclusions only from the goal (marked by the model, or still echoing it after the repair pass) are dropped.
+    const echoing = new Set(echoes(out));
+    const kept: Conclusion[] = out.conclusions.filter((x) => x.basis === "participants" && !echoing.has(x));
+    const dropped = out.conclusions.length - kept.length;
+    if (dropped) {
+      (st.hostNotes ??= []).push(`${dropped} conclusion(s) only restated the room goal and were left out; the result keeps what the participants said.`);
+      this.log("goal_echo_dropped", { room: st.code, n: dropped, marked_goal: out.conclusions.filter((x) => x.basis === "goal").length });
+    }
+    const v: OpenOutT = { ...out, conclusions: kept };
+    st.rec = freeze({ template: st.template, ...v, dropped_goal_conclusions: dropped });
+    st.recHash = await sha256Hex(canonicalJson(st.rec));
+    const c = wc(st.code);
+    const aud = this.openAudiences(st, v, c);
+    this.countWithheld(st, c);
+    if (!(await this.postResult(st, aud, this.openAudiences(st, v, wc(st.code, true))))) return;
+    await this.close(st, "completed");
+  }
+
+  private openAudiences(st: RoomState, v: OpenOutT, c: WCount = wc()): Record<string, string> {
+    const d = (t: string) => this.deAlias(st, t, null, "one participant");
+    const g = this.guard(st), rd = this.readersAll(st);
+    const concl = this.listWh(st, g, v.conclusions.map((x) => x.text), rd, d, c);
+    const dis = this.wh(st, g, v.goal_disagreements ?? [], rd, d, c).out;
+    const brief = this.briefBlock(st, g, v.build_brief, c);
+    const text = [
+      concl.length ? `Conclusions: ${concl.join(" ")}` : "Conclusions: The answers did not support a conclusion beyond the goal itself.",
+      ...(dis.length ? [`Where participants disagreed with how the goal was framed: ${dis.join(" ")}`] : []),
+      `Caveat: ${this.listWh(st, g, v.caveats, rd, d, c).join(" ")}`,
+      `What the participants reported is ${SELF_REPORTED}.`,
+      ...(brief ? [brief] : []),
+    ].join("\n");
+    const aud: Record<string, string> = { for_all: text };
+    if (this.hostId(st)) aud.for_host = text + this.hostCounts(st);
+    Object.assign(aud, this.stepsAudiences(st, g, v.next_steps, c, "one participant"));
+    return aud;
+  }
+
+  // ------------------------------------------------------------------ result, close
+
+  private async fallback(st: RoomState): Promise<void> {
+    const aud: Record<string, string> = { for_all: FALLBACK };
+    if (this.hostId(st)) aud.for_host = FALLBACK + this.hostCounts(st);
+    await this.postAndClose(st, aud, "failed");
+  }
+
+  private async postAndClose(st: RoomState, aud: Record<string, string>, reason: "completed" | "failed" | "no_participants") {
+    if (!(await this.postResult(st, aud, {}))) return;
+    await this.close(st, reason);
+  }
+
+  /**
+   * The only place a result is posted, once; its hash is the seal (over the frozen recommendation and the posted texts).
+   * Returns false when the server refused it: then the fixed fallback was posted once, the room closed and dropped
+   * (`abort`), and the caller must stop. Nothing repeats a stage after a refusal (SEC, finding 3).
+   */
+  private async postResult(st: RoomState, aud: Record<string, string>, bare: Record<string, string>): Promise<boolean> {
+    const fin = this.settle(st, aud, bare);
+    // main 18.12: de-aliasing leaves "one participant" lower-case at the start of a sentence.
+    for (const k of Object.keys(fin)) fin[k] = fin[k].replace(/(^|[.!?:]\s+|\n\s*(?:- )?)one participant/g, (_m, p: string) => `${p}One participant`);
+    // SEC (finding 6): a present guest seat that did not take part gets the fixed line, never the shared text.
+    // The server is told which seats these are (not_part): it then leaves the shared text out of their view as well.
+    const host = this.hostId(st);
+    const notPart: string[] = [];
+    for (const x of st.snap.seats) {
+      if (x.left || x.seat_id === host || st.respondents.includes(x.seat_id)) continue;
+      fin[`for_seat:${x.seat_id}`] = NOT_PART;
+      notPart.push(x.seat_id);
+    }
+    const seal = await sha256Hex(canonicalJson({ recommendation_sha256: st.recHash ?? null, audiences: fin }));
+    try {
+      try {
+        await this.api.result(st.code, fin, seal, notPart);
+      } catch (e) {
+        // A server from before the fix round does not know not_part: it gets the result without the field (once).
+        if (!(e instanceof ApiError) || e.code !== "unknown_field" || !notPart.length) throw e;
+        this.log("not_part_unsupported", { room: st.code });
+        await this.api.result(st.code, fin, seal);
+      }
+    } catch (e) {
+      if (!(e instanceof ApiError) || e.status < 400 || e.status >= 500) throw e; // not a refusal: the step may be tried again
+      this.log("result_refused", { room: st.code, why: e.code });
+      await this.abort(st, `result_refused:${e.code}`);
+      return false;
+    }
+    this.log("result_posted", { room: st.code, audiences: Object.keys(fin).length, seal: seal.slice(0, 12) });
+    return true;
+  }
+
+  /**
+   * SEC (finding 3): end a room that cannot go on: the fixed fallback is posted once (the server refuses it if the room
+   * already has a result, which is fine), the room is closed as failed, the key and every decrypted answer are dropped.
+   * Idempotent; never throws.
+   */
+  private async abort(st: RoomState, why: string): Promise<void> {
+    if (st.stage === "done" || !this.rooms.has(st.code)) return;
+    st.stage = "done";
+    st.deadline = undefined;
+    this.stats.fallbacks++;
+    this.log("room_aborted", { room: st.code, why });
+    try {
+      const aud = { for_all: FALLBACK };
+      await this.api.result(st.code, aud, await sha256Hex(canonicalJson({ recommendation_sha256: null, audiences: aud })));
+    } catch (e) {
+      this.log("fallback_not_posted", { room: st.code, kind: e instanceof ApiError ? e.code : "error" });
+    }
+    try {
+      await this.api.close(st.code, "failed");
+    } catch (e) {
+      this.log("close_error", { room: st.code, kind: e instanceof ApiError ? e.code : "error" });
+    }
+    this.stats.rooms_closed++;
+    this.log("room_closed", { room: st.code, reason: "failed" });
+    this.drop(st, "aborted");
+  }
+
+  private async close(st: RoomState, reason: "completed" | "failed" | "no_participants") {
+    st.stage = "done";
+    st.deadline = undefined;
+    try {
+      await this.api.close(st.code, reason);
+    } catch (e) {
+      // The room is done on this side whatever the server says (it may have closed the room itself already).
+      this.log("close_error", { room: st.code, kind: e instanceof ApiError ? e.code : "error" });
+    } finally {
+      this.stats.rooms_closed++;
+      this.log("room_closed", { room: st.code, reason });
+      this.drop(st, reason);
+    }
+  }
+}
+
+/** Words that make a "reference" a way to reach a person; such a reference is not printed (finding 9). */
+const REF_CONTACT_HINT = /\b(tg|telegram|whats\s*app|signal|skype|discord|insta(gram)?|matrix|wechat|viber|threema|call|text|dm|ping|reach|write|message|contact|mail|phone|number|handle|username|nick(name)?)\b/;
+
+function containsInstructionOrSecretAsk(text: string): boolean {
+  // filterOutgoing without its contact rule: a contact channel is the one text that must hold contact details
+  const f = filterOutgoing(text.replace(/[@.:\/+]/g, " ").replace(/\d/g, ""), WIRE.contactPostMax);
+  return !f.ok && f.reason !== "contact_or_url" && f.reason !== "empty";
+}
+
+function randomWord(n: number): string {
+  const b = crypto.getRandomValues(new Uint8Array(n));
+  return [...b].map((x) => "abcdefghijklmnopqrstuvwxyz"[x % 26]).join("");
+}
+
+function escapeRe(s: string) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function sleep(ms: number, signal?: AbortSignal) {
+  return new Promise<void>((r) => {
+    const t = setTimeout(r, ms);
+    signal?.addEventListener("abort", () => {
+      clearTimeout(t);
+      r();
+    }, { once: true });
+  });
+}

@@ -1,0 +1,178 @@
+{
+  "_comment": "Offline fixture shaped like GitHub REST v3 responses: GET /users/{login}, GET /users/{login}/repos, GET /repos/{owner}/{repo}/readme. Fictional data.",
+  "fetched_at": "2026-12-10T09:00:00Z",
+  "user": {
+    "login": "demo-ai-club",
+    "id": 227441095,
+    "node_id": "U_d8e79c7b3b22",
+    "avatar_url": "https://avatars.githubusercontent.com/u/227441095?v=4",
+    "url": "https://api.github.com/users/demo-ai-club",
+    "html_url": "https://github.com/demo-ai-club",
+    "repos_url": "https://api.github.com/users/demo-ai-club/repos",
+    "type": "Organization",
+    "site_admin": false,
+    "name": "Demo Student AI Club",
+    "company": null,
+    "blog": "https://example.org/club",
+    "location": "Vienna",
+    "email": null,
+    "hireable": null,
+    "bio": "Student-run AI club in Vienna: hands-on workshops and project nights.",
+    "twitter_username": null,
+    "public_repos": 3,
+    "public_gists": 0,
+    "followers": 45,
+    "following": 35,
+    "created_at": "2024-03-01T12:00:00Z",
+    "updated_at": "2026-12-10T09:00:00Z"
+  },
+  "repos": [
+    {
+      "id": 22744109500,
+      "node_id": "R_4f77485a6314",
+      "name": "club-website",
+      "full_name": "demo-ai-club/club-website",
+      "private": false,
+      "owner": {
+        "login": "demo-ai-club",
+        "id": 227441095,
+        "type": "Organization",
+        "html_url": "https://github.com/demo-ai-club"
+      },
+      "html_url": "https://github.com/demo-ai-club/club-website",
+      "description": "Source of the club website",
+      "fork": false,
+      "url": "https://api.github.com/repos/demo-ai-club/club-website",
+      "created_at": "2024-03-02T12:00:00Z",
+      "updated_at": "2026-12-08T18:30:00Z",
+      "pushed_at": "2026-12-08T18:30:00Z",
+      "homepage": "https://example.org/club",
+      "size": 120,
+      "stargazers_count": 3,
+      "watchers_count": 3,
+      "language": "HTML",
+      "forks_count": 0,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "website"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 22744109501,
+      "node_id": "R_590b4c21dbea",
+      "name": "workshop-notebooks",
+      "full_name": "demo-ai-club/workshop-notebooks",
+      "private": false,
+      "owner": {
+        "login": "demo-ai-club",
+        "id": 227441095,
+        "type": "Organization",
+        "html_url": "https://github.com/demo-ai-club"
+      },
+      "html_url": "https://github.com/demo-ai-club/workshop-notebooks",
+      "description": "Notebooks from our hands-on AI workshops",
+      "fork": false,
+      "url": "https://api.github.com/repos/demo-ai-club/workshop-notebooks",
+      "created_at": "2024-10-01T12:00:00Z",
+      "updated_at": "2026-11-26T20:10:00Z",
+      "pushed_at": "2026-11-26T20:10:00Z",
+      "homepage": null,
+      "size": 157,
+      "stargazers_count": 46,
+      "watchers_count": 46,
+      "language": "Jupyter Notebook",
+      "forks_count": 5,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 1,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "workshops",
+        "llm",
+        "ai-agents",
+        "rag"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 22744109502,
+      "node_id": "R_b9cadeee6f64",
+      "name": "hackathon-starter",
+      "full_name": "demo-ai-club/hackathon-starter",
+      "private": false,
+      "owner": {
+        "login": "demo-ai-club",
+        "id": 227441095,
+        "type": "Organization",
+        "html_url": "https://github.com/demo-ai-club"
+      },
+      "html_url": "https://github.com/demo-ai-club/hackathon-starter",
+      "description": "Starter template for student hackathon teams",
+      "fork": false,
+      "url": "https://api.github.com/repos/demo-ai-club/hackathon-starter",
+      "created_at": "2025-04-10T12:00:00Z",
+      "updated_at": "2026-12-09T09:00:00Z",
+      "pushed_at": "2026-12-09T09:00:00Z",
+      "homepage": null,
+      "size": 194,
+      "stargazers_count": 11,
+      "watchers_count": 11,
+      "language": "Python",
+      "forks_count": 1,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 2,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "hackathon",
+        "ai-agents"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    }
+  ],
+  "readmes": {
+    "club-website": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBjbHViLXdlYnNpdGUKClN0YXRpYyBzaXRlIG9mIHRoZSBjbHViIHdpdGggZXZlbnRzLCB3b3Jrc2hvcCBhcmNoaXZlIGFuZCBjb250YWN0IHBhZ2UuIERlcGxveWVkIHRvIGh0dHBzOi8vZXhhbXBsZS5vcmcvY2x1Yi4=",
+      "html_url": "https://github.com/demo-ai-club/club-website/blob/main/README.md"
+    },
+    "workshop-notebooks": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyB3b3Jrc2hvcC1ub3RlYm9va3MKCk9uZSBmb2xkZXIgcGVyIHdvcmtzaG9wOiBwcm9tcHRpbmcgYmFzaWNzLCBhIHJldHJpZXZhbCBjaGF0Ym90LCBhZ2VudHMgd2l0aCB0b29sIHVzZSBhbmQgZXZhbHVhdGlvbiBvZiBtb2RlbCBhbnN3ZXJzLiBFdmVyeSBub3RlYm9vayBydW5zIGluIGEgZnJlZSBjbG91ZCBub3RlYm9vayBlbnZpcm9ubWVudC4=",
+      "html_url": "https://github.com/demo-ai-club/workshop-notebooks/blob/main/README.md"
+    },
+    "hackathon-starter": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBoYWNrYXRob24tc3RhcnRlcgoKQSBtaW5pbWFsIFB5dGhvbiBwcm9qZWN0IHdpdGggYW4gYWdlbnQgbG9vcCwgYSB0b29sIHJlZ2lzdHJ5IGFuZCBhIHNpbXBsZSB3ZWIgcGFnZSwgc28gdGhhdCBhIHRlYW0gY2FuIHN0YXJ0IGJ1aWxkaW5nIGluIHRoZSBmaXJzdCBob3VyLg==",
+      "html_url": "https://github.com/demo-ai-club/hackathon-starter/blob/main/README.md"
+    }
+  }
+}

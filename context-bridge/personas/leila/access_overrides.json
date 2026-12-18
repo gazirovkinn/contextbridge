@@ -1,0 +1,47 @@
+{
+  "_comment": "Fictional owner's review decisions. Matched by section + title (or title_prefix, or primary topic); ids are derived and not used.",
+  "reviewed_at": "2026-12-11",
+  "overrides": [
+    {
+      "match": {
+        "section": "looking_for",
+        "title_prefix": "Looking for:"
+      },
+      "access": "public",
+      "reason": "Wants builders to find her"
+    },
+    {
+      "match": {
+        "section": "can_give",
+        "title_prefix": "Can help with:"
+      },
+      "access": "public",
+      "reason": "Offer is meant to be seen"
+    },
+    {
+      "match": {
+        "section": "skill",
+        "topic": "experiment-design"
+      },
+      "access": "public",
+      "reason": "Core public expertise"
+    },
+    {
+      "match": {
+        "section": "skill",
+        "topic": "statistics"
+      },
+      "access": "public",
+      "reason": "Core public expertise"
+    },
+    {
+      "match": {
+        "section": "working_on",
+        "title": "Now: December 2026"
+      },
+      "access": "on_request",
+      "reason": "Share after a mutual match",
+      "reveal_on_match": true
+    }
+  ]
+}

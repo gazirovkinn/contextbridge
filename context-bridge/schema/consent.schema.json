@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/consent.schema.json",
+  "title": "ContextBridge consent: disclosure request event, grant, scripted consent policy",
+  "oneOf": [
+    { "$ref": "#/$defs/request" },
+    { "$ref": "#/$defs/grant" },
+    { "$ref": "#/$defs/policy" }
+  ],
+  "$defs": {
+    "request": {
+      "type": "object",
+      "required": ["request_id", "ts", "owner_id", "requester_id", "item_ids", "reason", "status", "decided_at", "decided_by"],
+      "additionalProperties": false,
+      "properties": {
+        "request_id": { "type": "string", "pattern": "^req_[0-9a-f]+$" },
+        "ts": { "type": "string", "format": "date-time" },
+        "owner_id": { "type": "string" },
+        "requester_id": { "type": "string" },
+        "item_ids": { "type": "array", "items": { "type": "string" } },
+        "reason": { "type": "string" },
+        "status": { "enum": ["pending", "approved", "denied", "expired"] },
+        "decided_at": { "type": ["string", "null"] },
+        "decided_by": { "enum": ["owner", "auto_policy", "timeout", null] },
+        "run_id": { "type": ["string", "null"] }
+      }
+    },
+    "grant": {
+      "type": "object",
+      "required": ["grant_id", "owner_id", "audience", "item_ids", "run_id", "expires_at"],
+      "additionalProperties": false,
+      "properties": {
+        "grant_id": { "type": "string", "pattern": "^gr_[0-9a-f]+$" },
+        "owner_id": { "type": "string" },
+        "audience": { "type": "string" },
+        "item_ids": { "type": "array", "items": { "type": "string" } },
+        "run_id": { "type": ["string", "null"] },
+        "expires_at": { "type": "string", "format": "date-time" },
+        "request_id": { "type": ["string", "null"] }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "required": ["rules", "default"],
+      "additionalProperties": false,
+      "properties": {
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["decision"],
+            "additionalProperties": false,
+            "properties": {
+              "audience_prefix": { "type": "string" },
+              "topics_any": { "type": "array", "items": { "type": "string" } },
+              "sections_any": { "type": "array", "items": { "type": "string" } },
+              "decision": { "enum": ["approve", "deny", "ask"] }
+            }
+          }
+        },
+        "default": { "enum": ["approve", "deny", "ask"] }
+      }
+    }
+  }
+}

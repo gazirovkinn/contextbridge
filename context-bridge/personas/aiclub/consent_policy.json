@@ -1,0 +1,22 @@
+{
+  "_comment": "Services asking about GEO get the request queued for the board; everything else is denied.",
+  "rules": [
+    {
+      "audience_prefix": "service:",
+      "topics_any": [
+        "geo",
+        "brand-positioning"
+      ],
+      "decision": "ask"
+    },
+    {
+      "audience_prefix": "agent:",
+      "topics_any": [
+        "teaching",
+        "community-building"
+      ],
+      "decision": "approve"
+    }
+  ],
+  "default": "deny"
+}

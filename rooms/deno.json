@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net=127.0.0.1 --allow-read=. --allow-write=.dev --allow-env=ROOMS_MEDIATOR_KEY server/dev.ts",
+    "mediator": "deno run -A mediator/main.ts",
+    "test": "deno test -A tests/",
+    "demo": "deno run -A demo/demo.ts",
+    "demo:live": "deno run -A demo/demo.ts --live",
+    "check": "deno check server/dev.ts mediator/main.ts deploy/functions/rooms/index.ts"
+  },
+  "fmt": { "lineWidth": 140 },
+  "lint": { "rules": { "exclude": ["no-explicit-any"] } }
+}

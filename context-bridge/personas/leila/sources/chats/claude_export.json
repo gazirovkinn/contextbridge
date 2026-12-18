@@ -1,0 +1,146 @@
+[
+  {
+    "uuid": "8429d035-ebb8-533d-94cd-781aef085491",
+    "name": "Power by simulation for students",
+    "summary": "",
+    "created_at": "2026-11-08T15:22:19.000000Z",
+    "updated_at": "2026-11-08T15:23:39.000000Z",
+    "account": {
+      "uuid": "1f9ba96d-a650-512b-843b-81c611e61bb9"
+    },
+    "chat_messages": [
+      {
+        "uuid": "c1e8d512-f982-59a3-9144-714608179459",
+        "text": "Explanation for my R students, please check that it is correct. To estimate power by simulation you write a function that generates one fake data set under the effect you care about, analyse it exactly as you will analyse the real data, and record whether the test is significant. Repeat that a thousand times; the share of significant results is the power. The advantage over formulas is that you can simulate whatever is realistic: unequal groups, clustered users, repeated measurements, missing data. Students should always start with the effect size that would change a decision, not with the effect they hope to see.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Explanation for my R students, please check that it is correct. To estimate power by simulation you write a function that generates one fake data set under the effect you care about, analyse it exactly as you will analyse the real data, and record whether the test is significant. Repeat that a thousand times; the share of significant results is the power. The advantage over formulas is that you can simulate whatever is realistic: unequal groups, clustered users, repeated measurements, missing data. Students should always start with the effect size that would change a decision, not with the effect they hope to see.",
+            "start_timestamp": "2026-11-08T15:22:19.000000Z",
+            "stop_timestamp": "2026-11-08T15:22:19.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-11-08T15:22:19.000000Z",
+        "updated_at": "2026-11-08T15:22:19.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "40ee4cdd-abd0-534a-b19c-ee6725ef3423",
+        "text": "Correct and clear. You might add that the simulation also shows the false positive rate if students set the effect to zero.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Correct and clear. You might add that the simulation also shows the false positive rate if students set the effect to zero.",
+            "start_timestamp": "2026-11-08T15:22:59.000000Z",
+            "stop_timestamp": "2026-11-08T15:22:59.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-11-08T15:22:59.000000Z",
+        "updated_at": "2026-11-08T15:22:59.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "721630ec-1087-536d-be8a-2e8c45ed9758",
+    "name": "Variance of language model answers",
+    "summary": "",
+    "created_at": "2026-11-21T11:40:02.000000Z",
+    "updated_at": "2026-11-21T11:41:22.000000Z",
+    "account": {
+      "uuid": "1f9ba96d-a650-512b-843b-81c611e61bb9"
+    },
+    "chat_messages": [
+      {
+        "uuid": "c4ceca42-02d1-5d9b-a2f1-dc7bce7c9e30",
+        "text": "If I ask a language model the same question 20 times, how should I model the variation between runs when I compare two prompts?",
+        "content": [
+          {
+            "type": "text",
+            "text": "If I ask a language model the same question 20 times, how should I model the variation between runs when I compare two prompts?",
+            "start_timestamp": "2026-11-21T11:40:02.000000Z",
+            "stop_timestamp": "2026-11-21T11:40:02.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-11-21T11:40:02.000000Z",
+        "updated_at": "2026-11-21T11:40:02.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "9e4aed6c-b976-512e-a5a6-2634d11843a8",
+        "text": "Treat each run as a Bernoulli or categorical outcome and use a mixed model with a random effect for the question, so that the comparison between prompts accounts for differences between questions and the repeated runs.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Treat each run as a Bernoulli or categorical outcome and use a mixed model with a random effect for the question, so that the comparison between prompts accounts for differences between questions and the repeated runs.",
+            "start_timestamp": "2026-11-21T11:40:42.000000Z",
+            "stop_timestamp": "2026-11-21T11:40:42.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-11-21T11:40:42.000000Z",
+        "updated_at": "2026-11-21T11:40:42.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "f63f56cf-3733-5dfe-ab12-c4b5e87a0867",
+    "name": "MCP for researchers",
+    "summary": "",
+    "created_at": "2026-12-04T09:12:45.000000Z",
+    "updated_at": "2026-12-04T09:14:05.000000Z",
+    "account": {
+      "uuid": "1f9ba96d-a650-512b-843b-81c611e61bb9"
+    },
+    "chat_messages": [
+      {
+        "uuid": "1d28fe5d-c40f-5641-8348-0ebf0c73c8a7",
+        "text": "What is an MCP server, and could I use one to let an AI assistant read my survey data in R?",
+        "content": [
+          {
+            "type": "text",
+            "text": "What is an MCP server, and could I use one to let an AI assistant read my survey data in R?",
+            "start_timestamp": "2026-12-04T09:12:45.000000Z",
+            "stop_timestamp": "2026-12-04T09:12:45.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-12-04T09:12:45.000000Z",
+        "updated_at": "2026-12-04T09:12:45.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "7f3e398c-3968-52ab-910f-28652f16706c",
+        "text": "An MCP server exposes tools and data to an AI assistant through a standard protocol. You could write a small server that loads your survey data and offers tools such as 'describe variable' or 'run crosstab'; it does not have to be written in R.",
+        "content": [
+          {
+            "type": "text",
+            "text": "An MCP server exposes tools and data to an AI assistant through a standard protocol. You could write a small server that loads your survey data and offers tools such as 'describe variable' or 'run crosstab'; it does not have to be written in R.",
+            "start_timestamp": "2026-12-04T09:13:25.000000Z",
+            "stop_timestamp": "2026-12-04T09:13:25.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-12-04T09:13:25.000000Z",
+        "updated_at": "2026-12-04T09:13:25.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  }
+]

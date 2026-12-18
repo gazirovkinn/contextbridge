@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Add the connector · ContextBridge Rooms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span class="brand" data-i18n="app_name">ContextBridge Rooms</span>
+    <nav class="nav">
+      <a href="index.html" data-i18n="nav_create">Create a room</a>
+      <button type="button" id="lang-toggle" class="btn-small" data-i18n="lang_toggle" data-i18n-aria="lang_toggle_aria">Русский</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1 data-i18n="c_title">Add the ContextBridge Rooms connector</h1>
+    <p class="lead" data-i18n="explain_connector"></p>
+
+    <section class="panel" aria-labelledby="c-link-h">
+      <h2 id="c-link-h" data-i18n="c_link_title">The install link</h2>
+      <p data-i18n="c_link_text"></p>
+      <p><a id="install-btn" class="btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="step1_button">Add to Claude</a></p>
+      <p class="label" id="c-url-label" data-i18n="c_url_label">Connector URL</p>
+      <p class="copy-row"><code id="mcp-url" class="mono" aria-labelledby="c-url-label"></code>
+        <button type="button" id="copy-mcp" class="btn-small" data-i18n="copy">Copy</button></p>
+      <div class="qr-pair">
+        <figure>
+          <div id="install-qr" class="qr qr-small"></div>
+          <figcaption data-i18n="c_qr_install">Install link</figcaption>
+        </figure>
+        <figure>
+          <div id="page-qr" class="qr qr-small"></div>
+          <figcaption id="page-qr-cap" data-i18n="c_qr_page">This page, to open on a phone</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="c-create-h">
+      <h2 id="c-create-h" data-i18n="c_create_title">Create a room from Claude</h2>
+      <p data-i18n="c_create_text"></p>
+      <blockquote id="create-sentence" class="sentence" data-i18n="c_create_sentence"></blockquote>
+      <p><button type="button" id="copy-create" class="btn-small" data-i18n="copy">Copy</button></p>
+    </section>
+
+    <section class="panel" aria-labelledby="c-perm-h">
+      <h2 id="c-perm-h" data-i18n="c_perm_title">When a question asks for your permission</h2>
+      <p data-i18n="limits_11"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="c-web-h">
+      <h2 id="c-web-h" data-i18n="c_web_title">claude.ai in a browser</h2>
+      <ol>
+        <li data-i18n="c_web_1"></li>
+        <li data-i18n="c_web_2"></li>
+        <li data-i18n="c_web_3"></li>
+        <li data-i18n="c_web_4"></li>
+      </ol>
+    </section>
+
+    <section class="panel" aria-labelledby="c-desk-h">
+      <h2 id="c-desk-h" data-i18n="c_desktop_title">Claude desktop app</h2>
+      <p data-i18n="c_desktop_text"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="c-phone-h">
+      <h2 id="c-phone-h" data-i18n="c_phone_title">Phone</h2>
+      <p data-i18n="c_phone_text"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="c-code-h">
+      <h2 id="c-code-h" data-i18n="c_code_title">Claude Code</h2>
+      <p data-i18n="c_code_text"></p>
+      <p class="copy-row"><code id="cc-cmd" class="mono"></code>
+        <button type="button" id="copy-cc" class="btn-small" data-i18n="copy">Copy</button></p>
+    </section>
+
+    <section class="panel" aria-labelledby="c-plans-h">
+      <h2 id="c-plans-h" data-i18n="c_plans_title">Plan limits</h2>
+      <ul class="plain">
+        <li data-i18n="c_plans_free"></li>
+        <li data-i18n="c_plans_team"></li>
+      </ul>
+    </section>
+
+    <section class="panel" id="limits" aria-labelledby="limits-h">
+      <h2 id="limits-h" data-i18n="limits_title">Honest limits</h2>
+      <ul class="plain limits">
+        <li data-i18n="limits_1"></li>
+        <li data-i18n="limits_2"></li>
+        <li data-i18n="limits_3"></li>
+        <li data-i18n="limits_4"></li>
+        <li data-i18n="limits_5"></li>
+        <li data-i18n="limits_6"></li>
+        <li data-i18n="limits_7"></li>
+        <li data-i18n="limits_8"></li>
+        <li data-i18n="limits_9"></li>
+        <li data-i18n="limits_10"></li>
+        <li data-i18n="limits_11"></li>
+        <li data-i18n="limits_12"></li>
+        <li data-i18n="limits_13"></li>
+        <li data-i18n="limits_14"></li>
+      </ul>
+      <p id="shortlist-note" class="hint shortlist-note" data-i18n="limits_shortlist"></p>
+    </section>
+
+    <section class="panel panel-warn" aria-labelledby="c-unv-h">
+      <h2 id="c-unv-h" data-i18n="c_unverified_title">Not verified, said plainly</h2>
+      <ul class="plain">
+        <li data-i18n="c_unv_1"></li>
+        <li data-i18n="c_unv_2"></li>
+        <li data-i18n="c_unv_3"></li>
+        <li data-i18n="c_unv_4"></li>
+      </ul>
+      <p class="hint"><span data-i18n="c_sources"></span>
+        <a href="https://claude.com/docs/connectors/building/directory-vs-custom#custom-connector-install-link" target="_blank" rel="noopener noreferrer">claude.com/docs · install link</a>,
+        <a href="https://claude.com/docs/connectors/custom/add-unlisted" target="_blank" rel="noopener noreferrer">claude.com/docs · custom connectors</a>,
+        <a href="https://code.claude.com/docs/en/mcp" target="_blank" rel="noopener noreferrer">code.claude.com/docs · MCP</a></p>
+    </section>
+  </main>
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/qr.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/page-connect.js" defer></script>
+</body>
+</html>

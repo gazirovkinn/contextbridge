@@ -1,0 +1,18 @@
+{
+  "_comment": "Fictional demo persona. Owner block of the card; sources are read from ./sources by `cb build-card --persona`.",
+  "owner": {
+    "id": "tomas",
+    "kind": "person",
+    "display_name": "Tomas Wieser",
+    "headline": "Embedded engineer in Graz: drone firmware, real-time systems, embedded Rust",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "tomas@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z"
+}

@@ -1,0 +1,58 @@
+{
+  "_comment": "ASSUMED SHAPE, NOT VERIFIED: a recorded response of a Grok model call with the xAI x_search tool, asked to return the handle's recent posts as JSON. Fields of the real xAI response (citations, tool-call records) may differ. Fictional data.",
+  "request": {
+    "task": "x_search",
+    "handle": "tomas_fc",
+    "max_posts": 20,
+    "tools": [
+      {
+        "type": "x_search"
+      }
+    ]
+  },
+  "response": {
+    "ok": true,
+    "engine": "xai-api",
+    "model": "grok-recorded-fixture",
+    "text": "{\"handle\": \"tomas_fc\", \"posts\": [{\"id\": \"139927708991078765\", \"url\": \"https://x.com/tomas_fc/status/139927708991078765\", \"author_handle\": \"tomas_fc\", \"created_at\": \"2026-10-06T20:10:00Z\", \"text\": \"New IMU on the flight controller: SPI burst reads via DMA, attitude loop at 2 kHz, 30% CPU headroom left.\"}, {\"id\": \"298473711971814399\", \"url\": \"https://x.com/tomas_fc/status/298473711971814399\", \"author_handle\": \"tomas_fc\", \"created_at\": \"2026-11-18T21:00:00Z\", \"text\": \"Battery monitor in embedded Rust on RP2040, cell voltages over CAN every 50 ms. embassy + probe-rs made this a weekend job.\"}, {\"id\": \"582969243724971627\", \"url\": \"https://x.com/tomas_fc/status/582969243724971627\", \"author_handle\": \"tomas_fc\", \"created_at\": \"2026-12-05T18:25:00Z\", \"text\": \"PID-Tuning am 7-Zoll-Rahmen: Roll und Pitch sitzen, Yaw kommt nächste Woche.\"}, {\"id\": \"499904959008314489\", \"url\": \"https://x.com/tomas_fc/status/499904959008314489\", \"author_handle\": \"tomas_fc\", \"created_at\": \"2026-12-09T12:00:00Z\", \"text\": \"Building a small robotics team after the Vienna hackathon: autonomous shelf-counting drone. Need computer vision, mechanics and a ground-station backend.\"}]}",
+    "data": {
+      "handle": "tomas_fc",
+      "posts": [
+        {
+          "id": "139927708991078765",
+          "url": "https://x.com/tomas_fc/status/139927708991078765",
+          "author_handle": "tomas_fc",
+          "created_at": "2026-10-06T20:10:00Z",
+          "text": "New IMU on the flight controller: SPI burst reads via DMA, attitude loop at 2 kHz, 30% CPU headroom left."
+        },
+        {
+          "id": "298473711971814399",
+          "url": "https://x.com/tomas_fc/status/298473711971814399",
+          "author_handle": "tomas_fc",
+          "created_at": "2026-11-18T21:00:00Z",
+          "text": "Battery monitor in embedded Rust on RP2040, cell voltages over CAN every 50 ms. embassy + probe-rs made this a weekend job."
+        },
+        {
+          "id": "582969243724971627",
+          "url": "https://x.com/tomas_fc/status/582969243724971627",
+          "author_handle": "tomas_fc",
+          "created_at": "2026-12-05T18:25:00Z",
+          "text": "PID-Tuning am 7-Zoll-Rahmen: Roll und Pitch sitzen, Yaw kommt nächste Woche."
+        },
+        {
+          "id": "499904959008314489",
+          "url": "https://x.com/tomas_fc/status/499904959008314489",
+          "author_handle": "tomas_fc",
+          "created_at": "2026-12-09T12:00:00Z",
+          "text": "Building a small robotics team after the Vienna hackathon: autonomous shelf-counting drone. Need computer vision, mechanics and a ground-station backend."
+        }
+      ]
+    },
+    "citations": [
+      "https://x.com/tomas_fc/status/139927708991078765",
+      "https://x.com/tomas_fc/status/298473711971814399",
+      "https://x.com/tomas_fc/status/582969243724971627",
+      "https://x.com/tomas_fc/status/499904959008314489"
+    ]
+  }
+}

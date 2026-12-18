@@ -1,0 +1,335 @@
+[
+  {
+    "title": "FAQ answer rewrite",
+    "create_time": 1789211100.0,
+    "update_time": 1789211180.0,
+    "mapping": {
+      "b85ddac9-c48e-5171-a5c0-13249a1f496b": {
+        "id": "b85ddac9-c48e-5171-a5c0-13249a1f496b",
+        "message": null,
+        "parent": null,
+        "children": [
+          "e97bbb09-1ff9-5470-9bfa-edde4c7a7036"
+        ]
+      },
+      "e97bbb09-1ff9-5470-9bfa-edde4c7a7036": {
+        "id": "e97bbb09-1ff9-5470-9bfa-edde4c7a7036",
+        "message": {
+          "id": "e97bbb09-1ff9-5470-9bfa-edde4c7a7036",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "b85ddac9-c48e-5171-a5c0-13249a1f496b",
+        "children": [
+          "16938b3c-5cc6-57d2-bee9-30db20c67db2"
+        ]
+      },
+      "16938b3c-5cc6-57d2-bee9-30db20c67db2": {
+        "id": "16938b3c-5cc6-57d2-bee9-30db20c67db2",
+        "message": {
+          "id": "16938b3c-5cc6-57d2-bee9-30db20c67db2",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1789211100.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Rewrite this FAQ answer so that it still makes sense when an assistant quotes it alone: 'Our tool integrates with most CRMs and is priced fairly.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "e97bbb09-1ff9-5470-9bfa-edde4c7a7036",
+        "children": [
+          "71ded9c9-ef92-57a4-89a9-bf08f7f98c2f"
+        ]
+      },
+      "71ded9c9-ef92-57a4-89a9-bf08f7f98c2f": {
+        "id": "71ded9c9-ef92-57a4-89a9-bf08f7f98c2f",
+        "message": {
+          "id": "71ded9c9-ef92-57a4-89a9-bf08f7f98c2f",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1789211140.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "'The tool integrates with HubSpot, Salesforce and Pipedrive and costs 49 euros per user per month.' Name the integrations and the price, because a quoted sentence cannot rely on the rest of the page."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "16938b3c-5cc6-57d2-bee9-30db20c67db2",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "71ded9c9-ef92-57a4-89a9-bf08f7f98c2f",
+    "plugin_ids": null,
+    "conversation_id": "58450af2-a880-5b11-9ed2-a0050f35812c",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "58450af2-a880-5b11-9ed2-a0050f35812c"
+  },
+  {
+    "title": "Talk notes: third-party pages",
+    "create_time": 1793897061.0,
+    "update_time": 1793897141.0,
+    "mapping": {
+      "36764bc5-7963-5f31-8b39-e2b74a4a0b48": {
+        "id": "36764bc5-7963-5f31-8b39-e2b74a4a0b48",
+        "message": null,
+        "parent": null,
+        "children": [
+          "cda6cd68-2822-5c29-813c-80464e1e9c5c"
+        ]
+      },
+      "cda6cd68-2822-5c29-813c-80464e1e9c5c": {
+        "id": "cda6cd68-2822-5c29-813c-80464e1e9c5c",
+        "message": {
+          "id": "cda6cd68-2822-5c29-813c-80464e1e9c5c",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "36764bc5-7963-5f31-8b39-e2b74a4a0b48",
+        "children": [
+          "3a39744c-7d8c-511d-8f00-4c4daf52af52"
+        ]
+      },
+      "3a39744c-7d8c-511d-8f00-4c4daf52af52": {
+        "id": "3a39744c-7d8c-511d-8f00-4c4daf52af52",
+        "message": {
+          "id": "3a39744c-7d8c-511d-8f00-4c4daf52af52",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1793897061.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Notes for my meetup talk, please tighten the wording but keep the content. In my panel, comparison prompts are answered mostly from third-party pages: review sites, listicles and community threads. The client's own site is cited mainly for pricing and integration questions. When a client got listed on two independent comparison pages, the mention rate on comparison prompts went up within three weeks, while rewriting the client's own comparison page changed nothing for a month. My conclusion for clients is that content on their own site answers factual questions, and third-party presence decides whether they are recommended at all."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "cda6cd68-2822-5c29-813c-80464e1e9c5c",
+        "children": [
+          "0c09f898-b210-59fc-babe-016fb8c28217"
+        ]
+      },
+      "0c09f898-b210-59fc-babe-016fb8c28217": {
+        "id": "0c09f898-b210-59fc-babe-016fb8c28217",
+        "message": {
+          "id": "0c09f898-b210-59fc-babe-016fb8c28217",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1793897101.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Tightened: 'Own pages answer facts; third-party pages decide recommendations. Two independent listings moved comparison mentions within three weeks; rewriting the own comparison page did not move them in a month.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "3a39744c-7d8c-511d-8f00-4c4daf52af52",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "0c09f898-b210-59fc-babe-016fb8c28217",
+    "plugin_ids": null,
+    "conversation_id": "b3be2c5a-d60e-5bb7-8540-1d0237eb2409",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "b3be2c5a-d60e-5bb7-8540-1d0237eb2409"
+  },
+  {
+    "title": "Weekly cron job",
+    "create_time": 1795331742.0,
+    "update_time": 1795331822.0,
+    "mapping": {
+      "43e3cbbe-a84a-5769-b66e-d7310ebba288": {
+        "id": "43e3cbbe-a84a-5769-b66e-d7310ebba288",
+        "message": null,
+        "parent": null,
+        "children": [
+          "8767e878-d3e7-5fef-a562-e621242b3802"
+        ]
+      },
+      "8767e878-d3e7-5fef-a562-e621242b3802": {
+        "id": "8767e878-d3e7-5fef-a562-e621242b3802",
+        "message": {
+          "id": "8767e878-d3e7-5fef-a562-e621242b3802",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "43e3cbbe-a84a-5769-b66e-d7310ebba288",
+        "children": [
+          "b622a27e-6d7b-579a-8bf3-882db8c2a96f"
+        ]
+      },
+      "b622a27e-6d7b-579a-8bf3-882db8c2a96f": {
+        "id": "b622a27e-6d7b-579a-8bf3-882db8c2a96f",
+        "message": {
+          "id": "b622a27e-6d7b-579a-8bf3-882db8c2a96f",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1795331742.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "How do I schedule a Python script to run every Monday at 6 am on a small cloud server?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "8767e878-d3e7-5fef-a562-e621242b3802",
+        "children": [
+          "d931567c-f97e-5baa-a121-a2f69b25a31e"
+        ]
+      },
+      "d931567c-f97e-5baa-a121-a2f69b25a31e": {
+        "id": "d931567c-f97e-5baa-a121-a2f69b25a31e",
+        "message": {
+          "id": "d931567c-f97e-5baa-a121-a2f69b25a31e",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1795331782.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Use cron: run 'crontab -e' and add '0 6 * * 1 /usr/bin/python3 /home/you/panel/run.py >> /home/you/panel/log.txt 2>&1'. Check the server time zone first."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "b622a27e-6d7b-579a-8bf3-882db8c2a96f",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "d931567c-f97e-5baa-a121-a2f69b25a31e",
+    "plugin_ids": null,
+    "conversation_id": "178b45f6-25aa-5a21-9dbb-631f9c571fa6",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "178b45f6-25aa-5a21-9dbb-631f9c571fa6"
+  }
+]

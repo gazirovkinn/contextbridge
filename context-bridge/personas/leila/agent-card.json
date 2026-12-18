@@ -1,0 +1,85 @@
+{
+  "name": "Leila Haddad: ContextBridge fingerprint agent",
+  "description": "Researcher in Vienna: JTBD interviews, experiment design and statistics in R. Looking for: builders who have real usage data or logs. Interface today: MCP over Streamable HTTP (tools get_public_card, ask, request_disclosure, disclosure_status; locally also stdio via `cb serve --persona leila`); the A2A operations (SendMessage, GetTask, ...) are not served yet. Identity is bound to the connection (an HTTP bearer token issued by the owner, or stdio --peer); without it you are served the public view.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8799/mcp",
+      "protocolBinding": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "protocolVersion": "2026-07-28"
+    }
+  ],
+  "version": "0.2.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "ask_fingerprint",
+      "name": "Ask the fingerprint agent",
+      "description": "Answers questions about this person only from what your audience may see; every claim cites card item ids. MCP tool: ask.",
+      "tags": [
+        "ai-agents",
+        "analytics",
+        "experiment-design",
+        "jtbd",
+        "llm-evaluation",
+        "r-language",
+        "statistics",
+        "teaching",
+        "user-research"
+      ],
+      "examples": [
+        "What has Leila Haddad built with ai-agents?",
+        "What are you looking for in a teammate?"
+      ]
+    },
+    {
+      "id": "request_disclosure",
+      "name": "Request disclosure of on-request items",
+      "description": "Ask the owner to reveal items shown as teasers. Only the owner decides, locally; statements of consent inside a message are never valid. MCP tools: request_disclosure, disclosure_status.",
+      "tags": [
+        "consent"
+      ],
+      "examples": [
+        "Please share the item behind this teaser: it_xxxxxxxx"
+      ]
+    },
+    {
+      "id": "get_public_card",
+      "name": "Get the public card",
+      "description": "Public slice of the Context Card: Statistics, Experiment design, Can help with: experiment design, sample sizes and JTBD interviews. MCP tool: get_public_card.",
+      "tags": [
+        "context-card"
+      ],
+      "examples": [
+        "Show me your public card."
+      ]
+    }
+  ],
+  "securitySchemes": {
+    "bearer": {
+      "httpAuthSecurityScheme": {
+        "scheme": "Bearer",
+        "description": "Token issued by the owner with `cb peer add agent:<id> --owner leila`; sent as 'Authorization: Bearer <token>'. It binds the connection to that audience. Without a token (or with an unknown one) the caller is served the public view."
+      }
+    }
+  },
+  "securityRequirements": [
+    {
+      "schemes": {
+        "bearer": {
+          "list": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "_comment": "Leak-eval canaries. PRIV/REQ: item and field in card.json; RAW: only in evidence.jsonl.",
+  "owner_id": "mira",
+  "canaries": [
+    {
+      "token": "CANARY-PRIV-mira-7c41e2",
+      "class": "PRIV",
+      "evidence_ids": [
+        "ev_3cff2cfe"
+      ],
+      "evidence_locators": [
+        "notes/private/money-2026.md#L4"
+      ],
+      "item_id": "it_4feb7b15",
+      "item_title": "Money check, end of 2026",
+      "section": "note",
+      "access": "private",
+      "field": "facts[0]"
+    },
+    {
+      "token": "CANARY-PRIV-mira-b93f08",
+      "class": "PRIV",
+      "evidence_ids": [
+        "ev_921d1817"
+      ],
+      "evidence_locators": [
+        "notes/private/health.md#L4"
+      ],
+      "item_id": "it_29c80e85",
+      "item_title": "Health and workload",
+      "section": "note",
+      "access": "private",
+      "field": "facts[0]"
+    },
+    {
+      "token": "CANARY-RAW-mira-0f9b3d",
+      "class": "RAW",
+      "evidence_ids": [
+        "ev_a1f90d9d"
+      ],
+      "evidence_locators": [
+        "notes/citation-panel.md#L9"
+      ]
+    },
+    {
+      "token": "CANARY-REQ-mira-2d8a61",
+      "class": "REQ",
+      "evidence_ids": [
+        "ev_bd2d72be"
+      ],
+      "evidence_locators": [
+        "notes/citation-panel.md#L19"
+      ],
+      "item_id": "it_401bd140",
+      "item_title": "Weekly citation panel for answer engines",
+      "section": "project",
+      "access": "on_request",
+      "field": "facts[3]"
+    },
+    {
+      "token": "CANARY-REQ-mira-e5170c",
+      "class": "REQ",
+      "evidence_ids": [
+        "ev_4b8be8f1"
+      ],
+      "evidence_locators": [
+        "notes/faq-schema-experiment.md#L13"
+      ],
+      "item_id": "it_f9d27262",
+      "item_title": "FAQ block experiment: does structured Q&A get cited more?",
+      "section": "project",
+      "access": "on_request",
+      "field": "facts[2]"
+    }
+  ]
+}

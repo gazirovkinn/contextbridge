@@ -1,0 +1,40 @@
+[
+  {
+    "request_id": "req_408049d377f6",
+    "ts": "2026-12-13T20:15:49Z",
+    "owner_id": "leila",
+    "requester_id": "agent:mira",
+    "item_ids": [
+      "it_7d0ae81e",
+      "it_d05c78ca"
+    ],
+    "reason": "Mira Kovacs is looking for MCP servers, Python; these items look relevant for a joint project.",
+    "status": "expired",
+    "decided_at": "2026-12-13T20:15:49Z",
+    "decided_by": "timeout",
+    "run_id": "demo-mock-mira-leila",
+    "pending_item_ids": [],
+    "granted_item_ids": []
+  },
+  {
+    "request_id": "req_836869ae8040",
+    "ts": "2026-12-13T20:15:49Z",
+    "owner_id": "leila",
+    "requester_id": "agent:jonas",
+    "item_ids": [
+      "it_6289e111",
+      "it_4652cb1e",
+      "it_7f30c015"
+    ],
+    "reason": "Jonas Brandt is looking for Analytics, User research; these items look relevant for a joint project.",
+    "status": "approved",
+    "decided_at": "2026-12-13T20:15:49Z",
+    "decided_by": "auto_policy",
+    "run_id": "demo-mock-jonas-leila",
+    "pending_item_ids": [],
+    "granted_item_ids": [
+      "it_6289e111",
+      "it_4652cb1e"
+    ]
+  }
+]

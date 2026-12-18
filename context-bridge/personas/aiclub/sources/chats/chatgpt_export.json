@@ -1,0 +1,335 @@
+[
+  {
+    "title": "Email to a cloud provider",
+    "create_time": 1794322327.0,
+    "update_time": 1794322407.0,
+    "mapping": {
+      "f21e6b4e-9279-5990-aa58-5e956f333a7c": {
+        "id": "f21e6b4e-9279-5990-aa58-5e956f333a7c",
+        "message": null,
+        "parent": null,
+        "children": [
+          "2fed5262-c9f9-56d6-9da3-6129263c68bc"
+        ]
+      },
+      "2fed5262-c9f9-56d6-9da3-6129263c68bc": {
+        "id": "2fed5262-c9f9-56d6-9da3-6129263c68bc",
+        "message": {
+          "id": "2fed5262-c9f9-56d6-9da3-6129263c68bc",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "f21e6b4e-9279-5990-aa58-5e956f333a7c",
+        "children": [
+          "e0748bbc-bd53-57a0-aad8-36dc6f8a5ae4"
+        ]
+      },
+      "e0748bbc-bd53-57a0-aad8-36dc6f8a5ae4": {
+        "id": "e0748bbc-bd53-57a0-aad8-36dc6f8a5ae4",
+        "message": {
+          "id": "e0748bbc-bd53-57a0-aad8-36dc6f8a5ae4",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1794322327.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Write a short email to a cloud provider asking for credits for a student AI workshop series."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "2fed5262-c9f9-56d6-9da3-6129263c68bc",
+        "children": [
+          "b832d93b-1902-582b-bbc3-9fe9c2e7e6c5"
+        ]
+      },
+      "b832d93b-1902-582b-bbc3-9fe9c2e7e6c5": {
+        "id": "b832d93b-1902-582b-bbc3-9fe9c2e7e6c5",
+        "message": {
+          "id": "b832d93b-1902-582b-bbc3-9fe9c2e7e6c5",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1794322367.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Subject: Cloud credits for a student AI workshop series in Vienna. We run six hands-on workshops this winter for about 40 students each and would like to use your platform for the exercises. Could you support us with education credits? We would mention you at every session."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "e0748bbc-bd53-57a0-aad8-36dc6f8a5ae4",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "b832d93b-1902-582b-bbc3-9fe9c2e7e6c5",
+    "plugin_ids": null,
+    "conversation_id": "dbcf726e-2e86-5828-abbf-cac108e70672",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "dbcf726e-2e86-5828-abbf-cac108e70672"
+  },
+  {
+    "title": "Club mission statement",
+    "create_time": 1788463735.0,
+    "update_time": 1788463815.0,
+    "mapping": {
+      "8add797a-e3e3-5bb9-a20f-ddf8b04e8241": {
+        "id": "8add797a-e3e3-5bb9-a20f-ddf8b04e8241",
+        "message": null,
+        "parent": null,
+        "children": [
+          "250f843f-67d5-5137-ab15-0f8b14cff015"
+        ]
+      },
+      "250f843f-67d5-5137-ab15-0f8b14cff015": {
+        "id": "250f843f-67d5-5137-ab15-0f8b14cff015",
+        "message": {
+          "id": "250f843f-67d5-5137-ab15-0f8b14cff015",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "8add797a-e3e3-5bb9-a20f-ddf8b04e8241",
+        "children": [
+          "9dd33317-3847-55aa-adb6-0726c934c91b"
+        ]
+      },
+      "9dd33317-3847-55aa-adb6-0726c934c91b": {
+        "id": "9dd33317-3847-55aa-adb6-0726c934c91b",
+        "message": {
+          "id": "9dd33317-3847-55aa-adb6-0726c934c91b",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1788463735.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Please polish our mission statement draft. We are a student club in Vienna for people who want to build with AI, not only talk about it. We bring together students from business, computer science and design, run hands-on workshops and project nights, and connect members with companies that have real problems. Everything we build is shared openly so that the next generation of members can start where we stopped."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "250f843f-67d5-5137-ab15-0f8b14cff015",
+        "children": [
+          "0e1a0a8a-ef3b-5cbb-af2c-e8e72255de69"
+        ]
+      },
+      "0e1a0a8a-ef3b-5cbb-af2c-e8e72255de69": {
+        "id": "0e1a0a8a-ef3b-5cbb-af2c-e8e72255de69",
+        "message": {
+          "id": "0e1a0a8a-ef3b-5cbb-af2c-e8e72255de69",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1788463775.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Polished: 'We help students in Vienna build with AI. Business, computer science and design students meet in hands-on workshops and project nights, work on real company problems and share everything they build openly.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "9dd33317-3847-55aa-adb6-0726c934c91b",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "0e1a0a8a-ef3b-5cbb-af2c-e8e72255de69",
+    "plugin_ids": null,
+    "conversation_id": "933eeb84-6a21-534b-ab00-03814b2ef093",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "933eeb84-6a21-534b-ab00-03814b2ef093"
+  },
+  {
+    "title": "Positioning statement",
+    "create_time": 1796659889.0,
+    "update_time": 1796659969.0,
+    "mapping": {
+      "34565e92-f691-5df1-8487-f7e06b2c6e3a": {
+        "id": "34565e92-f691-5df1-8487-f7e06b2c6e3a",
+        "message": null,
+        "parent": null,
+        "children": [
+          "54b02ea5-9303-5a61-84b9-a51681e494fb"
+        ]
+      },
+      "54b02ea5-9303-5a61-84b9-a51681e494fb": {
+        "id": "54b02ea5-9303-5a61-84b9-a51681e494fb",
+        "message": {
+          "id": "54b02ea5-9303-5a61-84b9-a51681e494fb",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "34565e92-f691-5df1-8487-f7e06b2c6e3a",
+        "children": [
+          "c987cf1e-d170-5ef0-bd7c-11a7f89f0fa0"
+        ]
+      },
+      "c987cf1e-d170-5ef0-bd7c-11a7f89f0fa0": {
+        "id": "c987cf1e-d170-5ef0-bd7c-11a7f89f0fa0",
+        "message": {
+          "id": "c987cf1e-d170-5ef0-bd7c-11a7f89f0fa0",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796659889.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "How do we write a one-sentence positioning statement for a student AI club that is different from two bigger clubs in the city?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "54b02ea5-9303-5a61-84b9-a51681e494fb",
+        "children": [
+          "37f38435-fdff-5341-8730-6c1a03cd147d"
+        ]
+      },
+      "37f38435-fdff-5341-8730-6c1a03cd147d": {
+        "id": "37f38435-fdff-5341-8730-6c1a03cd147d",
+        "message": {
+          "id": "37f38435-fdff-5341-8730-6c1a03cd147d",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796659929.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Use the pattern 'For [audience] who [need], we are the [category] that [difference].' For example: 'For students who want to build with AI rather than listen to talks, we are the hands-on club in Vienna where every event ends with something working.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "c987cf1e-d170-5ef0-bd7c-11a7f89f0fa0",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "37f38435-fdff-5341-8730-6c1a03cd147d",
+    "plugin_ids": null,
+    "conversation_id": "5069bb8e-af1b-5e5f-a36a-6d96e6c15d96",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "5069bb8e-af1b-5e5f-a36a-6d96e6c15d96"
+  }
+]

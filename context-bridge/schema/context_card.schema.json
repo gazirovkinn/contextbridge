@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/context_card.schema.json",
+  "title": "ContextBridge Context Card (cb.card/0.1)",
+  "type": "object",
+  "required": ["schema_version", "card_id", "owner", "generated_at", "built_by", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "cb.card/0.1" },
+    "card_id": { "type": "string", "minLength": 1 },
+    "owner": {
+      "type": "object",
+      "required": ["id", "kind", "display_name", "headline", "languages"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$" },
+        "kind": { "enum": ["person", "team", "company", "service", "application"] },
+        "display_name": { "type": "string", "minLength": 1 },
+        "headline": { "type": "string" },
+        "languages": { "type": "array", "items": { "type": "string" } },
+        "contact": {
+          "type": "object",
+          "required": ["access", "value"],
+          "additionalProperties": false,
+          "properties": {
+            "access": { "enum": ["public", "on_request", "private"] },
+            "value": { "type": "string" }
+          }
+        }
+      }
+    },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "built_by": {
+      "type": "object",
+      "required": ["extractor", "connectors", "version"],
+      "additionalProperties": false,
+      "properties": {
+        "extractor": { "enum": ["heuristic", "llm", "manual"] },
+        "connectors": { "type": "array", "items": { "type": "string" } },
+        "version": { "type": "string" }
+      }
+    },
+    "items": { "type": "array", "items": { "$ref": "#/$defs/item" } }
+  },
+  "$defs": {
+    "evidence_ref": {
+      "type": "object",
+      "required": ["id", "connector", "kind", "locator", "date", "public_url"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^ev_[0-9a-f]{8}$" },
+        "connector": { "enum": ["folder", "chat_export", "github", "x", "expertise_map", "memory_export", "manual"] },
+        "kind": { "enum": ["wrote", "asked", "built"] },
+        "locator": { "type": "string" },
+        "date": { "type": ["string", "null"] },
+        "public_url": { "type": ["string", "null"] }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["id", "section", "title", "summary", "facts", "topics", "source_type",
+                   "confidence", "status", "access", "teaser", "evidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^it_[0-9a-f]{8}$" },
+        "section": { "enum": ["skill", "project", "working_on", "looking_for", "can_give", "note"] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "summary": { "type": "string", "maxLength": 400 },
+        "facts": { "type": "array", "maxItems": 5, "items": { "type": "string", "maxLength": 200 } },
+        "topics": { "type": "array", "items": { "type": "string" } },
+        "source_type": { "enum": ["wrote", "asked", "built"] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 0.95 },
+        "status": { "enum": ["confirmed", "unconfirmed"] },
+        "access": { "enum": ["public", "on_request", "private"] },
+        "teaser": { "type": ["string", "null"], "maxLength": 200 },
+        "reveal_on_match": { "type": "boolean" },
+        "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence_ref" } }
+      }
+    }
+  }
+}

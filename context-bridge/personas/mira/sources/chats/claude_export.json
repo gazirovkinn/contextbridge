@@ -1,0 +1,266 @@
+[
+  {
+    "uuid": "de50340f-b294-5df8-8f85-5f4e9745770a",
+    "name": "MCP server for running prompts",
+    "summary": "",
+    "created_at": "2026-11-20T14:03:11.000000Z",
+    "updated_at": "2026-11-20T14:05:51.000000Z",
+    "account": {
+      "uuid": "b9fc06a4-179f-55d9-be81-ad113edc54dd"
+    },
+    "chat_messages": [
+      {
+        "uuid": "b0db071e-9139-594b-a210-bd369ef32760",
+        "text": "Can an MCP server call several answer engines in parallel and store the answers, or do I need a separate scheduler for that?",
+        "content": [
+          {
+            "type": "text",
+            "text": "Can an MCP server call several answer engines in parallel and store the answers, or do I need a separate scheduler for that?",
+            "start_timestamp": "2026-11-20T14:03:11.000000Z",
+            "stop_timestamp": "2026-11-20T14:03:11.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-11-20T14:03:11.000000Z",
+        "updated_at": "2026-11-20T14:03:11.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "249f64fb-a201-5171-8ab3-f169a0ef5995",
+        "text": "An MCP server exposes tools to a client; it does not run on its own schedule. For a weekly panel you would usually have a small scheduler (cron or a workflow runner) that calls a script, and the script can use the same functions your MCP tools use. The MCP server is then useful when you want to ask an assistant ad hoc questions about the stored answers.",
+        "content": [
+          {
+            "type": "text",
+            "text": "An MCP server exposes tools to a client; it does not run on its own schedule. For a weekly panel you would usually have a small scheduler (cron or a workflow runner) that calls a script, and the script can use the same functions your MCP tools use. The MCP server is then useful when you want to ask an assistant ad hoc questions about the stored answers.",
+            "start_timestamp": "2026-11-20T14:03:51.000000Z",
+            "stop_timestamp": "2026-11-20T14:03:51.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-11-20T14:03:51.000000Z",
+        "updated_at": "2026-11-20T14:03:51.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "6a7db4b6-73a4-5ff1-ab3c-15d17cb5619e",
+        "text": "What would be the simplest Python stack for a weekly run that a non-developer can maintain?",
+        "content": [
+          {
+            "type": "text",
+            "text": "What would be the simplest Python stack for a weekly run that a non-developer can maintain?",
+            "start_timestamp": "2026-11-20T14:04:31.000000Z",
+            "stop_timestamp": "2026-11-20T14:04:31.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-11-20T14:04:31.000000Z",
+        "updated_at": "2026-11-20T14:04:31.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "3fb3ac5c-2358-5083-98e3-1e8300e09ce4",
+        "text": "A single Python script with one config file for prompts and engines, SQLite for storage, and a cron entry. Keep the prompts in a CSV so you can edit them without touching code.",
+        "content": [
+          {
+            "type": "text",
+            "text": "A single Python script with one config file for prompts and engines, SQLite for storage, and a cron entry. Keep the prompts in a CSV so you can edit them without touching code.",
+            "start_timestamp": "2026-11-20T14:05:11.000000Z",
+            "stop_timestamp": "2026-11-20T14:05:11.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-11-20T14:05:11.000000Z",
+        "updated_at": "2026-11-20T14:05:11.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "17f27ede-5eab-5561-ab1d-8be263395abb",
+    "name": "Defining a citation for my panel",
+    "summary": "",
+    "created_at": "2026-10-02T09:41:57.000000Z",
+    "updated_at": "2026-10-02T09:43:17.000000Z",
+    "account": {
+      "uuid": "b9fc06a4-179f-55d9-be81-ad113edc54dd"
+    },
+    "chat_messages": [
+      {
+        "uuid": "ea509281-91b6-55f8-88c4-1e27c550e3e1",
+        "text": "Here is how I define things in my citation panel, please check it for gaps. A citation counts when the engine links to a page or names it as the source of a claim in the answer. A brand mention counts separately: the brand appears in the answer text, with or without a link. Position is the rank of the first mention among the recommended products, and I only count the first three as a top placement. Every prompt runs five times per engine and I report the share of runs with a mention, not a single yes or no. Answers that refuse or ask a follow-up question are logged but excluded from the rate.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Here is how I define things in my citation panel, please check it for gaps. A citation counts when the engine links to a page or names it as the source of a claim in the answer. A brand mention counts separately: the brand appears in the answer text, with or without a link. Position is the rank of the first mention among the recommended products, and I only count the first three as a top placement. Every prompt runs five times per engine and I report the share of runs with a mention, not a single yes or no. Answers that refuse or ask a follow-up question are logged but excluded from the rate.",
+            "start_timestamp": "2026-10-02T09:41:57.000000Z",
+            "stop_timestamp": "2026-10-02T09:41:57.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-10-02T09:41:57.000000Z",
+        "updated_at": "2026-10-02T09:41:57.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "fe7224f1-e3fc-5969-b325-3f9eff4f9667",
+        "text": "The definitions are clear. Two gaps: decide how you treat a brand that is mentioned only as a negative example, and record the engine version or date, because engines change silently between runs.",
+        "content": [
+          {
+            "type": "text",
+            "text": "The definitions are clear. Two gaps: decide how you treat a brand that is mentioned only as a negative example, and record the engine version or date, because engines change silently between runs.",
+            "start_timestamp": "2026-10-02T09:42:37.000000Z",
+            "stop_timestamp": "2026-10-02T09:42:37.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-10-02T09:42:37.000000Z",
+        "updated_at": "2026-10-02T09:42:37.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "d0ad02bc-43d2-5814-8b11-2c76765ec897",
+    "name": "Runs per prompt",
+    "summary": "",
+    "created_at": "2026-10-20T18:12:30.000000Z",
+    "updated_at": "2026-10-20T18:15:10.000000Z",
+    "account": {
+      "uuid": "b9fc06a4-179f-55d9-be81-ad113edc54dd"
+    },
+    "chat_messages": [
+      {
+        "uuid": "9b92a3ae-e894-5715-8e84-124fa14c89cc",
+        "text": "How many times do I need to repeat the same prompt to get a stable mention rate for one brand?",
+        "content": [
+          {
+            "type": "text",
+            "text": "How many times do I need to repeat the same prompt to get a stable mention rate for one brand?",
+            "start_timestamp": "2026-10-20T18:12:30.000000Z",
+            "stop_timestamp": "2026-10-20T18:12:30.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-10-20T18:12:30.000000Z",
+        "updated_at": "2026-10-20T18:12:30.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "f14bdfe7-0f59-55ee-a68b-091427261aca",
+        "text": "It depends on the rate and on how precise you need it. For a rate around 20 percent, 60 runs give an interval of roughly plus or minus 10 points. Spread the runs over prompts rather than repeating one prompt, because the variation between prompts is usually larger than within one prompt.",
+        "content": [
+          {
+            "type": "text",
+            "text": "It depends on the rate and on how precise you need it. For a rate around 20 percent, 60 runs give an interval of roughly plus or minus 10 points. Spread the runs over prompts rather than repeating one prompt, because the variation between prompts is usually larger than within one prompt.",
+            "start_timestamp": "2026-10-20T18:13:10.000000Z",
+            "stop_timestamp": "2026-10-20T18:13:10.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-10-20T18:13:10.000000Z",
+        "updated_at": "2026-10-20T18:13:10.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "a06d01e2-b582-53cf-a52c-ed63c73ea5ba",
+        "text": "Is a Wilson interval the right thing to report for a mention rate of 9 out of 60?",
+        "content": [
+          {
+            "type": "text",
+            "text": "Is a Wilson interval the right thing to report for a mention rate of 9 out of 60?",
+            "start_timestamp": "2026-10-20T18:13:50.000000Z",
+            "stop_timestamp": "2026-10-20T18:13:50.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-10-20T18:13:50.000000Z",
+        "updated_at": "2026-10-20T18:13:50.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "42816537-8d51-5989-a58b-6c49db276033",
+        "text": "Yes, the Wilson interval behaves well for small counts. For 9 of 60 it is about 8 to 26 percent.",
+        "content": [
+          {
+            "type": "text",
+            "text": "Yes, the Wilson interval behaves well for small counts. For 9 of 60 it is about 8 to 26 percent.",
+            "start_timestamp": "2026-10-20T18:14:30.000000Z",
+            "stop_timestamp": "2026-10-20T18:14:30.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-10-20T18:14:30.000000Z",
+        "updated_at": "2026-10-20T18:14:30.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  },
+  {
+    "uuid": "6e233be0-a31a-5bd3-82f7-acb222906f72",
+    "name": "Agents versus scripts",
+    "summary": "",
+    "created_at": "2026-12-02T20:30:05.000000Z",
+    "updated_at": "2026-12-02T20:31:25.000000Z",
+    "account": {
+      "uuid": "b9fc06a4-179f-55d9-be81-ad113edc54dd"
+    },
+    "chat_messages": [
+      {
+        "uuid": "eed4027f-2090-5c6c-803c-3152eaa3972a",
+        "text": "What is the difference between an AI agent with tool use and a normal script that calls an API?",
+        "content": [
+          {
+            "type": "text",
+            "text": "What is the difference between an AI agent with tool use and a normal script that calls an API?",
+            "start_timestamp": "2026-12-02T20:30:05.000000Z",
+            "stop_timestamp": "2026-12-02T20:30:05.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "human",
+        "created_at": "2026-12-02T20:30:05.000000Z",
+        "updated_at": "2026-12-02T20:30:05.000000Z",
+        "attachments": [],
+        "files": []
+      },
+      {
+        "uuid": "d5c37c8e-3162-5978-84e3-4e09e31c72fe",
+        "text": "A script follows a fixed path you wrote. An agent lets a model decide which tool to call next based on the intermediate results. For a fixed weekly panel a script is enough; an agent helps when the next step depends on what the answers say, for example following up on a new competitor.",
+        "content": [
+          {
+            "type": "text",
+            "text": "A script follows a fixed path you wrote. An agent lets a model decide which tool to call next based on the intermediate results. For a fixed weekly panel a script is enough; an agent helps when the next step depends on what the answers say, for example following up on a new competitor.",
+            "start_timestamp": "2026-12-02T20:30:45.000000Z",
+            "stop_timestamp": "2026-12-02T20:30:45.000000Z",
+            "citations": []
+          }
+        ],
+        "sender": "assistant",
+        "created_at": "2026-12-02T20:30:45.000000Z",
+        "updated_at": "2026-12-02T20:30:45.000000Z",
+        "attachments": [],
+        "files": []
+      }
+    ]
+  }
+]

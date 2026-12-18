@@ -1,0 +1,335 @@
+[
+  {
+    "title": "Advisory locks vs SKIP LOCKED",
+    "create_time": 1795613487.0,
+    "update_time": 1795613567.0,
+    "mapping": {
+      "b7896d4f-bebd-5e66-9e7a-63794d74792c": {
+        "id": "b7896d4f-bebd-5e66-9e7a-63794d74792c",
+        "message": null,
+        "parent": null,
+        "children": [
+          "92c6f0d4-ab71-5847-8af7-030c2f2dbe8e"
+        ]
+      },
+      "92c6f0d4-ab71-5847-8af7-030c2f2dbe8e": {
+        "id": "92c6f0d4-ab71-5847-8af7-030c2f2dbe8e",
+        "message": {
+          "id": "92c6f0d4-ab71-5847-8af7-030c2f2dbe8e",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "b7896d4f-bebd-5e66-9e7a-63794d74792c",
+        "children": [
+          "3f89e062-8044-54e9-a3ed-5bbe101d4833"
+        ]
+      },
+      "3f89e062-8044-54e9-a3ed-5bbe101d4833": {
+        "id": "3f89e062-8044-54e9-a3ed-5bbe101d4833",
+        "message": {
+          "id": "3f89e062-8044-54e9-a3ed-5bbe101d4833",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1795613487.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Should a Postgres job queue use advisory locks or SELECT ... FOR UPDATE SKIP LOCKED?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "92c6f0d4-ab71-5847-8af7-030c2f2dbe8e",
+        "children": [
+          "112aab43-5cad-5c54-b716-35261c52613d"
+        ]
+      },
+      "112aab43-5cad-5c54-b716-35261c52613d": {
+        "id": "112aab43-5cad-5c54-b716-35261c52613d",
+        "message": {
+          "id": "112aab43-5cad-5c54-b716-35261c52613d",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1795613527.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "For a table-based queue, FOR UPDATE SKIP LOCKED is the usual choice: workers claim rows without blocking each other and the lock is released with the transaction. Advisory locks are useful when the thing you lock is not a row."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "3f89e062-8044-54e9-a3ed-5bbe101d4833",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "112aab43-5cad-5c54-b716-35261c52613d",
+    "plugin_ids": null,
+    "conversation_id": "4285b9bd-7666-564a-b6ee-f1f97e0a609b",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "4285b9bd-7666-564a-b6ee-f1f97e0a609b"
+  },
+  {
+    "title": "Idempotent workers",
+    "create_time": 1796151770.0,
+    "update_time": 1796151850.0,
+    "mapping": {
+      "b93be54d-0eda-5837-b2ef-82c07cc5b36c": {
+        "id": "b93be54d-0eda-5837-b2ef-82c07cc5b36c",
+        "message": null,
+        "parent": null,
+        "children": [
+          "7dbf9318-3bf0-5b41-9445-b64d6199c40f"
+        ]
+      },
+      "7dbf9318-3bf0-5b41-9445-b64d6199c40f": {
+        "id": "7dbf9318-3bf0-5b41-9445-b64d6199c40f",
+        "message": {
+          "id": "7dbf9318-3bf0-5b41-9445-b64d6199c40f",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "b93be54d-0eda-5837-b2ef-82c07cc5b36c",
+        "children": [
+          "41cd82b6-6432-54a4-bdb9-b3fa794327d2"
+        ]
+      },
+      "41cd82b6-6432-54a4-bdb9-b3fa794327d2": {
+        "id": "41cd82b6-6432-54a4-bdb9-b3fa794327d2",
+        "message": {
+          "id": "41cd82b6-6432-54a4-bdb9-b3fa794327d2",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796151770.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Draft for our engineering wiki, make it clearer. Every background job gets an idempotency key that is derived from what the job does, for example the email template plus the recipient plus the day. Before a handler does anything with side effects it inserts the key into a table with a unique constraint; if the insert fails, the job was already done and the handler returns early. This makes retries safe, which matters because the queue retries every job that does not finish within its timeout. Handlers must therefore never assume they run only once."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "7dbf9318-3bf0-5b41-9445-b64d6199c40f",
+        "children": [
+          "11885bd2-492a-506d-9ea9-11890443d34a"
+        ]
+      },
+      "11885bd2-492a-506d-9ea9-11890443d34a": {
+        "id": "11885bd2-492a-506d-9ea9-11890443d34a",
+        "message": {
+          "id": "11885bd2-492a-506d-9ea9-11890443d34a",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1796151810.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Clearer version: 'Each job has an idempotency key built from its effect (template + recipient + day). The handler first inserts the key under a unique constraint; a conflict means the work is done, so it returns. Retries are therefore safe, and no handler may assume a single run.'"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "41cd82b6-6432-54a4-bdb9-b3fa794327d2",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "11885bd2-492a-506d-9ea9-11890443d34a",
+    "plugin_ids": null,
+    "conversation_id": "8ee5e53a-8f9b-5687-8ded-787b722dcf86",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "8ee5e53a-8f9b-5687-8ded-787b722dcf86"
+  },
+  {
+    "title": "Embedded Rust for a backend developer",
+    "create_time": 1795949313.0,
+    "update_time": 1795949393.0,
+    "mapping": {
+      "430277d8-eb8e-52e4-8550-116ae606a28b": {
+        "id": "430277d8-eb8e-52e4-8550-116ae606a28b",
+        "message": null,
+        "parent": null,
+        "children": [
+          "972cf883-6cb4-5111-9327-8ca0df0b361a"
+        ]
+      },
+      "972cf883-6cb4-5111-9327-8ca0df0b361a": {
+        "id": "972cf883-6cb4-5111-9327-8ca0df0b361a",
+        "message": {
+          "id": "972cf883-6cb4-5111-9327-8ca0df0b361a",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {
+            "is_visually_hidden_from_conversation": true
+          },
+          "recipient": "all"
+        },
+        "parent": "430277d8-eb8e-52e4-8550-116ae606a28b",
+        "children": [
+          "0df0d23d-0eef-5d80-b251-9b6e7c642db7"
+        ]
+      },
+      "0df0d23d-0eef-5d80-b251-9b6e7c642db7": {
+        "id": "0df0d23d-0eef-5d80-b251-9b6e7c642db7",
+        "message": {
+          "id": "0df0d23d-0eef-5d80-b251-9b6e7c642db7",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1795949313.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Is embedded Rust on a microcontroller realistic for a backend developer with no electronics background?"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all"
+        },
+        "parent": "972cf883-6cb4-5111-9327-8ca0df0b361a",
+        "children": [
+          "eac744f9-fbf2-58c1-8110-79eb3d1d5759"
+        ]
+      },
+      "eac744f9-fbf2-58c1-8110-79eb3d1d5759": {
+        "id": "eac744f9-fbf2-58c1-8110-79eb3d1d5759",
+        "message": {
+          "id": "eac744f9-fbf2-58c1-8110-79eb3d1d5759",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 1795949353.0,
+          "update_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Yes, with a board that has good support such as the RP2040 and a framework like embassy. Expect to learn about pins, interrupts and DMA; start with blinking an LED and reading a sensor over I2C."
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "gpt-4o"
+          },
+          "recipient": "all"
+        },
+        "parent": "0df0d23d-0eef-5d80-b251-9b6e7c642db7",
+        "children": []
+      }
+    },
+    "moderation_results": [],
+    "current_node": "eac744f9-fbf2-58c1-8110-79eb3d1d5759",
+    "plugin_ids": null,
+    "conversation_id": "cf78f99a-ac2f-58dc-b555-c9590bbe68b2",
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "is_archived": false,
+    "safe_urls": [],
+    "default_model_slug": "gpt-4o",
+    "id": "cf78f99a-ac2f-58dc-b555-c9590bbe68b2"
+  }
+]

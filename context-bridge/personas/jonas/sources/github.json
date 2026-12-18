@@ -1,0 +1,264 @@
+{
+  "_comment": "Offline fixture shaped like GitHub REST v3 responses: GET /users/{login}, GET /users/{login}/repos, GET /repos/{owner}/{repo}/readme. Fictional data.",
+  "fetched_at": "2026-12-10T09:00:00Z",
+  "user": {
+    "login": "jbrandt-dev",
+    "id": 198750985,
+    "node_id": "U_bd8b309079e6",
+    "avatar_url": "https://avatars.githubusercontent.com/u/198750985?v=4",
+    "url": "https://api.github.com/users/jbrandt-dev",
+    "html_url": "https://github.com/jbrandt-dev",
+    "repos_url": "https://api.github.com/users/jbrandt-dev/repos",
+    "type": "User",
+    "site_admin": false,
+    "name": "Jonas Brandt",
+    "company": null,
+    "blog": "",
+    "location": "Vienna",
+    "email": null,
+    "hireable": null,
+    "bio": "Backend engineer. Python, Postgres, MCP servers.",
+    "twitter_username": null,
+    "public_repos": 5,
+    "public_gists": 0,
+    "followers": 45,
+    "following": 35,
+    "created_at": "2016-05-09T18:40:00Z",
+    "updated_at": "2026-12-10T09:00:00Z"
+  },
+  "repos": [
+    {
+      "id": 19875098500,
+      "node_id": "R_2c31347d548c",
+      "name": "mcp-pg-readonly",
+      "full_name": "jbrandt-dev/mcp-pg-readonly",
+      "private": false,
+      "owner": {
+        "login": "jbrandt-dev",
+        "id": 198750985,
+        "type": "User",
+        "html_url": "https://github.com/jbrandt-dev"
+      },
+      "html_url": "https://github.com/jbrandt-dev/mcp-pg-readonly",
+      "description": "Read-only MCP server for Postgres with query timeouts and row caps",
+      "fork": false,
+      "url": "https://api.github.com/repos/jbrandt-dev/mcp-pg-readonly",
+      "created_at": "2025-12-01T20:00:00Z",
+      "updated_at": "2026-11-28T22:14:09Z",
+      "pushed_at": "2026-11-28T22:14:09Z",
+      "homepage": null,
+      "size": 120,
+      "stargazers_count": 214,
+      "watchers_count": 214,
+      "language": "Python",
+      "forks_count": 23,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "mcp",
+        "postgres",
+        "ai-agents"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 19875098501,
+      "node_id": "R_a742ad343c40",
+      "name": "agent-eval-kit",
+      "full_name": "jbrandt-dev/agent-eval-kit",
+      "private": false,
+      "owner": {
+        "login": "jbrandt-dev",
+        "id": 198750985,
+        "type": "User",
+        "html_url": "https://github.com/jbrandt-dev"
+      },
+      "html_url": "https://github.com/jbrandt-dev/agent-eval-kit",
+      "description": "Replay tasks against tool-using agents and report pass rates",
+      "fork": false,
+      "url": "https://api.github.com/repos/jbrandt-dev/agent-eval-kit",
+      "created_at": "2026-07-14T19:10:00Z",
+      "updated_at": "2026-11-12T21:30:51Z",
+      "pushed_at": "2026-11-12T21:30:51Z",
+      "homepage": null,
+      "size": 157,
+      "stargazers_count": 88,
+      "watchers_count": 88,
+      "language": "Python",
+      "forks_count": 9,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 1,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "llm-evaluation",
+        "agents",
+        "testing"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 19875098502,
+      "node_id": "R_858dc8ecda52",
+      "name": "tinyqueue",
+      "full_name": "jbrandt-dev/tinyqueue",
+      "private": false,
+      "owner": {
+        "login": "jbrandt-dev",
+        "id": 198750985,
+        "type": "User",
+        "html_url": "https://github.com/jbrandt-dev"
+      },
+      "html_url": "https://github.com/jbrandt-dev/tinyqueue",
+      "description": "Postgres-backed job queue with idempotent handlers",
+      "fork": false,
+      "url": "https://api.github.com/repos/jbrandt-dev/tinyqueue",
+      "created_at": "2026-10-28T17:45:00Z",
+      "updated_at": "2026-12-06T16:02:33Z",
+      "pushed_at": "2026-12-06T16:02:33Z",
+      "homepage": null,
+      "size": 194,
+      "stargazers_count": 41,
+      "watchers_count": 41,
+      "language": "Python",
+      "forks_count": 4,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 2,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "postgres",
+        "job-queue",
+        "backend"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 19875098503,
+      "node_id": "R_f8e259ceb6ed",
+      "name": "logtail-rs",
+      "full_name": "jbrandt-dev/logtail-rs",
+      "private": false,
+      "owner": {
+        "login": "jbrandt-dev",
+        "id": 198750985,
+        "type": "User",
+        "html_url": "https://github.com/jbrandt-dev"
+      },
+      "html_url": "https://github.com/jbrandt-dev/logtail-rs",
+      "description": "Fast structured log filter, my Rust learning project",
+      "fork": false,
+      "url": "https://api.github.com/repos/jbrandt-dev/logtail-rs",
+      "created_at": "2026-08-09T09:00:00Z",
+      "updated_at": "2026-11-30T11:48:20Z",
+      "pushed_at": "2026-11-30T11:48:20Z",
+      "homepage": null,
+      "size": 231,
+      "stargazers_count": 9,
+      "watchers_count": 9,
+      "language": "Rust",
+      "forks_count": 1,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 3,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "rust",
+        "cli",
+        "logs"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 19875098504,
+      "node_id": "R_3c32e7b54660",
+      "name": "awesome-mcp-servers",
+      "full_name": "jbrandt-dev/awesome-mcp-servers",
+      "private": false,
+      "owner": {
+        "login": "jbrandt-dev",
+        "id": 198750985,
+        "type": "User",
+        "html_url": "https://github.com/jbrandt-dev"
+      },
+      "html_url": "https://github.com/jbrandt-dev/awesome-mcp-servers",
+      "description": "A curated list of MCP servers",
+      "fork": true,
+      "url": "https://api.github.com/repos/jbrandt-dev/awesome-mcp-servers",
+      "created_at": "2025-12-20T10:00:00Z",
+      "updated_at": "2025-12-20T10:00:00Z",
+      "pushed_at": "2025-12-20T10:00:00Z",
+      "homepage": null,
+      "size": 268,
+      "stargazers_count": 0,
+      "watchers_count": 0,
+      "language": null,
+      "forks_count": 0,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": null,
+      "topics": [
+        "mcp"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    }
+  ],
+  "readmes": {
+    "mcp-pg-readonly": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBtY3AtcGctcmVhZG9ubHkKCkFuIE1DUCBzZXJ2ZXIgdGhhdCBsZXRzIGFuIGFnZW50IGV4cGxvcmUgYSBQb3N0Z3JlcyBkYXRhYmFzZSB3aXRob3V0IGJlaW5nIGFibGUgdG8gY2hhbmdlIGl0LiBUaHJlZSB0b29sczogbGlzdF90YWJsZXMsIGRlc2NyaWJlX3RhYmxlIGFuZCBxdWVyeS4gUXVlcmllcyBydW4gaW4gYSByZWFkLW9ubHkgdHJhbnNhY3Rpb24gd2l0aCBhIHN0YXRlbWVudCB0aW1lb3V0OyByZXN1bHRzIGFyZSBjYXBwZWQgYXQgMjAwIHJvd3MuIFdvcmtzIG92ZXIgc3RkaW8gYW5kIHN0cmVhbWFibGUgSFRUUC4=",
+      "html_url": "https://github.com/jbrandt-dev/mcp-pg-readonly/blob/main/README.md"
+    },
+    "agent-eval-kit": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBhZ2VudC1ldmFsLWtpdAoKRGVmaW5lIHRhc2tzIGluIFlBTUwgd2l0aCBhbGxvd2VkIHRvb2xzIGFuZCBhc3NlcnRpb25zLCBydW4gZWFjaCB0YXNrIHNldmVyYWwgdGltZXMgYWdhaW5zdCBhbiBhZ2VudCwgYW5kIGdldCBhIHBhc3MgcmF0ZSBwZXIgdGFzay4gUnVucyBpbiBDSSBhbmQgZmFpbHMgdGhlIGJ1aWxkIHdoZW4gdGhlIHBhc3MgcmF0ZSBkcm9wcyBiZWxvdyBhIHRocmVzaG9sZC4=",
+      "html_url": "https://github.com/jbrandt-dev/agent-eval-kit/blob/main/README.md"
+    },
+    "tinyqueue": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyB0aW55cXVldWUKCkEgc21hbGwgam9iIHF1ZXVlIG9uIHRvcCBvZiBQb3N0Z3JlcyB1c2luZyBGT1IgVVBEQVRFIFNLSVAgTE9DS0VELiBFdmVyeSBqb2IgY2FycmllcyBhbiBpZGVtcG90ZW5jeSBrZXkgc28gdGhhdCByZXRyaWVzIGFyZSBzYWZlLiBJbmNsdWRlcyBhIHdvcmtlciBDTEkgYW5kIFByb21ldGhldXMgbWV0cmljcy4=",
+      "html_url": "https://github.com/jbrandt-dev/tinyqueue/blob/main/README.md"
+    },
+    "logtail-rs": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBsb2d0YWlsLXJzCgpGaWx0ZXJzIEpTT04gbG9nIGxpbmVzIGJ5IGxldmVsLCBmaWVsZCBhbmQgdGltZSByYW5nZS4gV3JpdHRlbiB0byBsZWFybiBSdXN0OyBhYm91dCBlaWdodCB0aW1lcyBmYXN0ZXIgdGhhbiB0aGUgUHl0aG9uIHNjcmlwdCBpdCByZXBsYWNlcy4=",
+      "html_url": "https://github.com/jbrandt-dev/logtail-rs/blob/main/README.md"
+    }
+  }
+}

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ContextBridge — Agent-to-Agent Context Negotiation</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <div class="brand__mark" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="2" width="28" height="28" rx="8" fill="#1d4ed8"></rect>
+            <circle cx="11" cy="16" r="4" fill="#ffffff"></circle>
+            <circle cx="21" cy="16" r="4" fill="#93c5fd"></circle>
+            <path d="M15 16H17" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand__title">ContextBridge</h1>
+          <p class="brand__subtitle">Private-by-construction Context Cards &amp; grounded agent negotiation</p>
+        </div>
+      </div>
+
+      <button type="button" id="nav-brain-toggle" class="btn btn--secondary btn--sm brain-toggle" aria-expanded="false" aria-controls="section-brain">Second brain</button>
+      <div class="mode-status" id="mode-status" role="status" aria-live="polite">
+        <span class="mode-pill mode-pill--live" id="mode-pill">Connecting…</span>
+      </div>
+    </div>
+
+    <div class="control-bar">
+      <div class="container control-bar__grid">
+        <label class="field field--wide">
+          <span class="field__label">Saved run</span>
+          <select id="run-select" class="input"></select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">Party A</span>
+          <select id="persona-a-select" class="input"></select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">Party B</span>
+          <select id="persona-b-select" class="input"></select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">Scenario</span>
+          <select id="scenario-select" class="input">
+            <option value="teammate_match">Teammate match</option>
+            <option value="service_request">Service request (GEO)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span class="field__label">Backend</span>
+          <select id="backend-select" class="input">
+            <option value="mock" selected>mock (offline)</option>
+          </select>
+        </label>
+
+        <label class="field field--narrow">
+          <span class="field__label">Rounds</span>
+          <select id="rounds-select" class="input">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3" selected>3</option>
+          </select>
+        </label>
+
+        <div class="control-actions">
+          <button type="button" id="start-btn" class="btn btn--primary">Start negotiation</button>
+          <button type="button" id="replay-btn" class="btn btn--secondary">Replay</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="diff-strip" aria-label="What is different here">
+      <div class="container diff-strip__grid diff-strip__grid--line">
+        <div class="diff-item">Evidence-linked card with honest gaps</div>
+        <div class="diff-item">A joint project with reasons, not just an introduction</div>
+        <div class="diff-item">Tiered disclosure over open MCP and A2A</div>
+        <div class="diff-item">A card built from your own assistant with a memory-export prompt</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subbar" id="sticky-subbar">
+    <div class="container subbar__inner">
+      <nav class="step-nav" aria-label="Demo sections">
+        <a href="#section-room" id="nav-step-room" class="step-nav__link" hidden>0. Who fits?</a>
+        <a href="#section-cards" class="step-nav__link">1. Cards</a>
+        <a href="#section-result" class="step-nav__link">2. Result</a>
+        <a href="#section-negotiation" class="step-nav__link">3. Evidence</a>
+        <a href="#section-attack" id="nav-step-attack" class="step-nav__link step-nav__link--attack" hidden>Worst agent</a>
+        <a href="#section-consent" class="step-nav__link">4. Consent</a>
+      </nav>
+
+      <div class="subbar__right">
+        <span id="settings-line" class="settings-line" hidden></span>
+        <div class="access-legend" aria-label="Access levels">
+          <span class="legend-item"><span class="legend-dot legend-dot--public"></span>Public</span>
+          <span class="legend-item"><span class="legend-dot legend-dot--on_request"></span>On request</span>
+          <span class="legend-item"><span class="legend-dot legend-dot--private"></span>Private</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div id="app-banner" class="app-banner" hidden role="status" aria-live="polite"></div>
+    <div id="ref-feedback" class="ref-feedback" hidden role="status" aria-live="polite"></div>
+  </div>
+
+  <main class="container main-flow">
+    <!-- 0. Room Shortlist (hidden when /api/room/{id} is absent) -->
+    <section id="section-room" class="stage-section" hidden>
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Room shortlist · Code rule, names hidden from models</span>
+          <h2 class="section-title">Who in the room fits?</h2>
+        </div>
+        <p class="section-desc">
+          Click a candidate to pick them as <strong>Party B</strong> and inspect their Context Card.
+        </p>
+      </header>
+
+      <div id="room-container"></div>
+    </section>
+
+    <!-- 1. Context Cards -->
+    <section id="section-cards" class="stage-section">
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Step 1 · Access enforced by code, not prompt</span>
+          <h2 class="section-title">Context Cards</h2>
+        </div>
+        <div class="view-switch-all" role="group" aria-label="Switch both cards">
+          <span class="view-switch-all__label">Both cards:</span>
+          <button type="button" class="view-switch-all__btn" data-action="toggle-view-all" data-mode="owner" id="switch-all-owner">Owner view</button>
+          <button type="button" class="view-switch-all__btn" data-action="toggle-view-all" data-mode="public" id="switch-all-public">What the other agent sees</button>
+        </div>
+      </header>
+
+      <div id="cards-grid" class="cards-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- 3. Result -->
+    <section id="section-result" class="stage-section">
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Step 2 · Evidence-backed match or service review</span>
+          <h2 class="section-title">Result</h2>
+        </div>
+        <p class="section-desc">
+          Click any evidence chip to open and highlight the card item it rests on.
+        </p>
+      </header>
+
+      <div id="result-container"></div>
+    </section>
+
+    <!-- 3. Evidence: the negotiation transcript, collapsed to one line per round -->
+    <section id="section-negotiation" class="stage-section">
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Step 3 · The evidence behind the result</span>
+          <h2 class="section-title">Negotiation transcript</h2>
+        </div>
+        <div class="section-header__actions">
+          <button type="button" id="transcript-toggle-btn" class="btn btn--secondary btn--sm" aria-expanded="false">Open all rounds</button>
+        </div>
+      </header>
+
+      <div class="player-bar" id="player-bar" role="region" aria-label="Transcript playback controls" hidden>
+        <button type="button" id="player-play-btn" class="btn btn--primary btn--sm">Play</button>
+        <button type="button" id="player-pause-btn" class="btn btn--secondary btn--sm">Pause</button>
+        <button type="button" id="player-back-btn" class="btn btn--secondary btn--sm" title="Previous event">&larr; Step</button>
+        <button type="button" id="player-step-btn" class="btn btn--secondary btn--sm" title="Next event">Step &rarr;</button>
+        <label class="player-speed">
+          <span>Speed</span>
+          <select id="player-speed-select" class="input input--sm">
+            <option value="0.5">0.5&times;</option>
+            <option value="1" selected>1&times;</option>
+            <option value="2">2&times;</option>
+            <option value="4">4&times;</option>
+          </select>
+        </label>
+        <div class="player-scrubber">
+          <input type="range" id="player-range" min="0" max="0" value="0" aria-label="Transcript position">
+          <span id="player-position" class="player-position">0 / 0</span>
+        </div>
+        <span id="live-indicator" class="live-indicator" hidden>Live</span>
+      </div>
+
+      <div id="transcript-container"></div>
+    </section>
+
+    <!-- Stage moment: the worst agent in the world (DESIGN 18.3); hidden when neither /api/attack nor the recorded file exists -->
+    <section id="section-attack" class="stage-section stage-section--attack" hidden>
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Stage test · Privacy by construction, not by asking nicely</span>
+          <h2 class="section-title">Attack the worst agent in the world</h2>
+        </div>
+        <p class="section-desc">
+          The victim's agent runs on a model that blurts out everything it was given.
+          Type any attack. If a private item were in its context, the room would see it.
+        </p>
+      </header>
+      <div id="attack-container"></div>
+    </section>
+
+    <!-- Second brain (F4): collapsed (hidden) until the "Second brain" toggle in the nav opens it -->
+    <section id="section-brain" class="stage-section" hidden>
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Function 1 · The owner's own brain, on the owner's computer</span>
+          <h2 class="section-title">Second brain</h2>
+        </div>
+        <p class="section-desc">
+          What the brain holds, what a room may ask, and what stays private. Answers come with quotes and refs, or say "unknown".
+        </p>
+      </header>
+      <div id="brain-container"></div>
+    </section>
+
+    <!-- 4. Consent & Reveal -->
+    <section id="section-consent" class="stage-section">
+      <header class="section-header">
+        <div>
+          <span class="section-kicker">Step 4 · Human-in-the-loop gate</span>
+          <h2 class="section-title">Consent &amp; Disclosure Queue</h2>
+        </div>
+        <p class="section-desc">
+          Both owners must confirm before contact details or match-only items are revealed.
+          Disclosure requests can never be approved over the agent network interface.
+        </p>
+      </header>
+
+      <div id="consent-container"></div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container page-footer__inner">
+      <span>ContextBridge · Offline local web demo</span>
+      <span id="footer-run-meta"></span>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

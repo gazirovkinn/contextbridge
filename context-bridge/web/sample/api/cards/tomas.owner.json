@@ -1,0 +1,1220 @@
+{
+  "schema_version": "cb.card/0.1",
+  "card_id": "card_tomas",
+  "owner": {
+    "id": "tomas",
+    "kind": "person",
+    "display_name": "Tomas Wieser",
+    "headline": "Embedded engineer in Graz: drone firmware, real-time systems, embedded Rust",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "tomas@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z",
+  "built_by": {
+    "extractor": "heuristic",
+    "connectors": [
+      "chat_export",
+      "folder",
+      "github",
+      "x"
+    ],
+    "version": "0.1"
+  },
+  "items": [
+    {
+      "id": "it_2883a2fc",
+      "section": "skill",
+      "title": "Drones",
+      "summary": "Drones: shown in 2 public repositories (fc-bench-rig, imu-spi-dma), 6 own notes, 1 explanation written in AI chats, 2 questions asked in AI chats. Evidence dated 2026-08-22 to 2026-12-09. Example: The flight controller runs FreeRTOS on an STM32 with four main tasks…",
+      "facts": [
+        "The flight controller runs FreeRTOS on an STM32 with four main tasks: sensor acquisition, attitude estimation, rate control and telemetry.",
+        "Telemetry runs over CAN: the battery monitor sends cell voltages every 50 ms and the controller lands the drone on over-temperature.",
+        "The old IMU went end-of-life, so I ported the flight controller firmware to a newer six-axis sensor on the same STM32 board.",
+        "Our main flight controller is STM32 with a large C code base, so a full switch makes no sense."
+      ],
+      "topics": [
+        "drones"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Drones. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_7224e97e",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/fc-bench-rig",
+          "date": "2026-09-28",
+          "public_url": "https://github.com/tomas-fc/fc-bench-rig"
+        },
+        {
+          "id": "ev_210ca820",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/imu-spi-dma",
+          "date": "2026-10-05",
+          "public_url": "https://github.com/tomas-fc/imu-spi-dma"
+        },
+        {
+          "id": "ev_6b6163ca",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "claude:5f833e1a-cd37-5a6c-aafb-501ddb4508d4#m0",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_baa97c7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L5",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_345413cf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/firmware-architecture.pdf#p1",
+          "date": "2026-09-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_b08dd549",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L13",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_78ce2d2e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L17",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_575f1653",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L5",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1b12f6fa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L9",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1fb2b5e7",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L13",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_7f9082c8",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L5",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_44304d81",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L9",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_b6d8482c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_48768ce1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L5",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_499a983c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L13",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_66448b49",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:7f9952b6-23ad-5223-91ba-17ced6b2e5a4#m0",
+          "date": "2026-11-02",
+          "public_url": null
+        },
+        {
+          "id": "ev_9137c716",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:33272ac6-8f4c-5692-bf9d-d45a69d3ec5f#m0",
+          "date": "2026-12-08",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_2fa45c9a",
+      "section": "skill",
+      "title": "Embedded systems",
+      "summary": "Embedded systems: shown in 2 public repositories (bms-can-rs, imu-spi-dma), 5 own notes, 1 explanation written in AI chats, 1 question asked in AI chats. Evidence dated 2026-08-15 to 2026-12-09. Example: RP2040 firmware written with embassy that reads cell voltages and temperature and sends them over CAN every 50 ms.",
+      "facts": [
+        "RP2040 firmware written with embassy that reads cell voltages and temperature and sends them over CAN every 50 ms.",
+        "The old IMU went end-of-life, so I ported the flight controller firmware to a newer six-axis sensor on the same STM32 board.",
+        "The new sensor talks SPI at 10 MHz with a FIFO, so I rewrote the driver to read bursts via DMA instead of polling single registers.",
+        "Summer project: can I write the ESC telemetry decoder in Rust instead of C? I used the embassy framework on an RP2040 board."
+      ],
+      "topics": [
+        "embedded"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Embedded systems. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_75457519",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/bms-can-rs",
+          "date": "2026-11-17",
+          "public_url": "https://github.com/tomas-fc/bms-can-rs"
+        },
+        {
+          "id": "ev_210ca820",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/imu-spi-dma",
+          "date": "2026-10-05",
+          "public_url": "https://github.com/tomas-fc/imu-spi-dma"
+        },
+        {
+          "id": "ev_656b21e7",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "chatgpt:039cc820-3e71-57e9-b9fa-75de1285ae12#m0",
+          "date": "2026-10-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_f5ce878f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L19",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_baa97c7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L5",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_6bbc92db",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L9",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_345413cf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/firmware-architecture.pdf#p1",
+          "date": "2026-09-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_575f1653",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L5",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1b12f6fa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L9",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_b6d8482c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_499a983c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L13",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_669e574f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L17",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_20857742",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L5",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_4c6863ce",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L9",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_356b4875",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:1b49c324-5b33-5923-b473-16a2d8270725#m0",
+          "date": "2026-08-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_d2d7e0ef",
+      "section": "skill",
+      "title": "Firmware",
+      "summary": "Firmware: shown in 2 public repositories (fc-bench-rig, imu-spi-dma), 5 own notes, 1 question asked in AI chats. Evidence dated 2026-08-15 to 2026-12-09. Example: Burst-reading IMU driver for STM32 with SPI DMA and FreeRTOS",
+      "facts": [
+        "Burst-reading IMU driver for STM32 with SPI DMA and FreeRTOS",
+        "The flight controller runs FreeRTOS on an STM32 with four main tasks: sensor acquisition, attitude estimation, rate control and telemetry.",
+        "The old IMU went end-of-life, so I ported the flight controller firmware to a newer six-axis sensor on the same STM32 board.",
+        "The new sensor talks SPI at 10 MHz with a FIFO, so I rewrote the driver to read bursts via DMA instead of polling single registers."
+      ],
+      "topics": [
+        "firmware"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_7224e97e",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/fc-bench-rig",
+          "date": "2026-09-28",
+          "public_url": "https://github.com/tomas-fc/fc-bench-rig"
+        },
+        {
+          "id": "ev_210ca820",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/imu-spi-dma",
+          "date": "2026-10-05",
+          "public_url": "https://github.com/tomas-fc/imu-spi-dma"
+        },
+        {
+          "id": "ev_baa97c7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L5",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_6bbc92db",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L9",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_345413cf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/firmware-architecture.pdf#p1",
+          "date": "2026-09-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_b08dd549",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L13",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_78ce2d2e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L17",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_575f1653",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L5",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1b12f6fa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L9",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_b6d8482c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_499a983c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L13",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_356b4875",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:1b49c324-5b33-5923-b473-16a2d8270725#m0",
+          "date": "2026-08-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_c2650f14",
+      "section": "skill",
+      "title": "Electronics and PCB",
+      "summary": "Electronics and PCB: shown in 2 public repositories (fc-bench-rig, imu-spi-dma), 5 own notes, 1 explanation written in AI chats, 1 question asked in AI chats. Evidence dated 2026-08-15 to 2026-12-09. Example: Burst-reading IMU driver for STM32 with SPI DMA and FreeRTOS",
+      "facts": [
+        "Burst-reading IMU driver for STM32 with SPI DMA and FreeRTOS",
+        "The old IMU went end-of-life, so I ported the flight controller firmware to a newer six-axis sensor on the same STM32 board.",
+        "The new sensor talks SPI at 10 MHz with a FIFO, so I rewrote the driver to read bursts via DMA instead of polling single registers.",
+        "Summer project: can I write the ESC telemetry decoder in Rust instead of C? I used the embassy framework on an RP2040 board."
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "source_type": "built",
+      "confidence": 0.95,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Electronics and PCB. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_7224e97e",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/fc-bench-rig",
+          "date": "2026-09-28",
+          "public_url": "https://github.com/tomas-fc/fc-bench-rig"
+        },
+        {
+          "id": "ev_210ca820",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/imu-spi-dma",
+          "date": "2026-10-05",
+          "public_url": "https://github.com/tomas-fc/imu-spi-dma"
+        },
+        {
+          "id": "ev_656b21e7",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "chatgpt:039cc820-3e71-57e9-b9fa-75de1285ae12#m0",
+          "date": "2026-10-01",
+          "public_url": null
+        },
+        {
+          "id": "ev_f5ce878f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L19",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_345413cf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/firmware-architecture.pdf#p1",
+          "date": "2026-09-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_b08dd549",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L13",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_78ce2d2e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L17",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_575f1653",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L5",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1b12f6fa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L9",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_b6d8482c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        },
+        {
+          "id": "ev_20857742",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L5",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_356b4875",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "chatgpt:1b49c324-5b33-5923-b473-16a2d8270725#m0",
+          "date": "2026-08-15",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_b1eea2f1",
+      "section": "skill",
+      "title": "Control systems",
+      "summary": "Control systems: shown in 3 own notes, 1 explanation written in AI chats. Evidence dated 2026-09-30 to 2026-12-04. Example: The rate controller is a PID loop per axis at 2 kHz with conditional integration as anti-windup…",
+      "facts": [
+        "The rate controller is a PID loop per axis at 2 kHz with conditional integration as anti-windup and RPM-tracked notch filters.",
+        "I added a notch filter tracked to motor RPM from the ESC telemetry and retuned the complementary filter.",
+        "Diesen Monat stimme ich die Regelung für unseren neuen 7-Zoll-Rahmen ab.",
+        "Anti-Windup ist aktiv, weil der Rahmen bei Wind sonst nachschwingt."
+      ],
+      "topics": [
+        "control-systems"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.8,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Skill on Control systems. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_6b6163ca",
+          "connector": "chat_export",
+          "kind": "wrote",
+          "locator": "claude:5f833e1a-cd37-5a6c-aafb-501ddb4508d4#m0",
+          "date": "2026-11-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_345413cf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/firmware-architecture.pdf#p1",
+          "date": "2026-09-30",
+          "public_url": null
+        },
+        {
+          "id": "ev_b08dd549",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L13",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1fb2b5e7",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L13",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_7f9082c8",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L5",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_44304d81",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L9",
+          "date": "2026-12-04",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_394329e7",
+      "section": "skill",
+      "title": "Exploring Computer vision",
+      "summary": "Asked 1 question about Computer vision in AI chats (2026-12-06); not yet shown in own notes, code or posts.",
+      "facts": [
+        "Asked: Which object detection model runs at 30 fps on a Jetson Orin Nano for counting boxes on warehouse shelves?"
+      ],
+      "topics": [
+        "computer-vision"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Skill on Computer vision. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_df1e703b",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:51aa6c06-48b9-5913-a7ec-c01a627fe14f#m0",
+          "date": "2026-12-06",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_dbdcd3d9",
+      "section": "skill",
+      "title": "Exploring Backend and APIs",
+      "summary": "Asked 1 question about Backend and APIs in AI chats (2026-12-08); not yet shown in own notes, code or posts.",
+      "facts": [
+        "Asked: Wie strukturiere ich einen ROS-2-Workspace für eine Drohne und eine Bodenstation, damit beide dieselben Nachrichtentypen nutzen?"
+      ],
+      "topics": [
+        "backend-api"
+      ],
+      "source_type": "asked",
+      "confidence": 0.35,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Skill on Backend and APIs. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_9137c716",
+          "connector": "chat_export",
+          "kind": "asked",
+          "locator": "claude:33272ac6-8f4c-5692-bf9d-d45a69d3ec5f#m0",
+          "date": "2026-12-08",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_1ce2fe88",
+      "section": "project",
+      "title": "CAN-Telemetrie für den Akku",
+      "summary": "Der Akku unserer großen Drohne meldet Spannung, Strom und Temperatur jetzt über CAN an den Flugcontroller. Vorher hatten wir nur eine analoge Spannungsmessung, die unter Last ungenau war.",
+      "facts": [
+        "Ein kleiner Mikrocontroller auf dem Akkupack liest die Zellspannungen und schickt alle 50 Millisekunden ein Telegramm auf den Bus.",
+        "Die Firmware im Flugcontroller prüft die Prüfsumme und löst bei Übertemperatur eine Landung aus.",
+        "Die Nachrichten-IDs sind in der Tabelle CANARY-REQ-tomas-1fe806 dokumentiert.",
+        "Die Platine braucht noch einen besseren Verpolungsschutz.",
+        "Im Januar baue ich die zweite Revision und teste sie am Prüfstand."
+      ],
+      "topics": [
+        "embedded",
+        "firmware",
+        "hardware"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Project on Embedded systems and Firmware. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_baa97c7b",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L5",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_6bbc92db",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L9",
+          "date": "2026-11-16",
+          "public_url": null
+        },
+        {
+          "id": "ev_f5ce878f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/can-telemetrie.md#L19",
+          "date": "2026-11-16",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_19ac38ed",
+      "section": "project",
+      "title": "Porting our flight controller to the new IMU",
+      "summary": "The old IMU went end-of-life, so I ported the flight controller firmware to a newer six-axis sensor on the same STM32… The port took five weeks including the bench rig and two crashed frames.",
+      "facts": [
+        "The new sensor talks SPI at 10 MHz with a FIFO, so I rewrote the driver to read bursts via DMA instead of polling single registers.",
+        "The FreeRTOS task for attitude estimation now wakes on the data-ready interrupt and runs at 2 kHz without missed samples.",
+        "I added a notch filter tracked to motor RPM from the ESC telemetry and retuned the complementary filter.",
+        "The calibration table for the production batch is stored as CANARY-REQ-tomas-7a94bf on the team drive.",
+        "Hover is as stable as with the old sensor, and the loop has 30 percent headroom left on the CPU."
+      ],
+      "topics": [
+        "hardware",
+        "firmware",
+        "embedded",
+        "drones",
+        "control-systems"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Project on Electronics and PCB and Firmware. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_575f1653",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L5",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_1b12f6fa",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L9",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_b08dd549",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L13",
+          "date": "2026-10-03",
+          "public_url": null
+        },
+        {
+          "id": "ev_78ce2d2e",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/imu-port.md#L17",
+          "date": "2026-10-03",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_6898f42c",
+      "section": "project",
+      "title": "bms-can-rs: Battery monitor for drones in embedded Rust: cell voltages over CAN",
+      "summary": "Public Rust repository, 22 stars, last push 2026-11-17. RP2040 firmware written with embassy that reads cell voltages and temperature and sends them over CAN every 50 ms.",
+      "facts": [
+        "Built in GitHub Actions with a Docker cross toolchain."
+      ],
+      "topics": [
+        "embedded",
+        "rust",
+        "devops"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_75457519",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/bms-can-rs",
+          "date": "2026-11-17",
+          "public_url": "https://github.com/tomas-fc/bms-can-rs"
+        }
+      ]
+    },
+    {
+      "id": "it_21c77aeb",
+      "section": "project",
+      "title": "imu-spi-dma: Burst-reading IMU driver for STM32 with SPI DMA and FreeRTOS",
+      "summary": "Public C repository, 57 stars, last push 2026-10-05. Driver for a six-axis IMU over SPI with FIFO burst reads via DMA and a double buffer.",
+      "facts": [
+        "A FreeRTOS task wakes on data-ready and runs the attitude estimation at 2 kHz."
+      ],
+      "topics": [
+        "embedded",
+        "firmware",
+        "hardware",
+        "rtos",
+        "c-cpp"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_210ca820",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/imu-spi-dma",
+          "date": "2026-10-05",
+          "public_url": "https://github.com/tomas-fc/imu-spi-dma"
+        }
+      ]
+    },
+    {
+      "id": "it_c1bf5334",
+      "section": "project",
+      "title": "fc-bench-rig: Hardware-in-the-loop bench rig for flight controller firmware",
+      "summary": "Public C++ repository, 14 stars, last push 2026-09-28. A bench rig that feeds recorded sensor traces into the flight controller and checks the motor outputs.",
+      "facts": [
+        "Used to test PID changes before flying."
+      ],
+      "topics": [
+        "hardware",
+        "firmware",
+        "drones",
+        "c-cpp"
+      ],
+      "source_type": "built",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_7224e97e",
+          "connector": "github",
+          "kind": "built",
+          "locator": "https://github.com/tomas-fc/fc-bench-rig",
+          "date": "2026-09-28",
+          "public_url": "https://github.com/tomas-fc/fc-bench-rig"
+        }
+      ]
+    },
+    {
+      "id": "it_8b0d75ed",
+      "section": "working_on",
+      "title": "Aktuell: PID-Tuning für den 7-Zoll-Rahmen",
+      "summary": "Diesen Monat stimme ich die Regelung für unseren neuen 7-Zoll-Rahmen ab. Der Rahmen ist schwerer als der alte und schwingt bei Vollgas leicht.",
+      "facts": [
+        "Vorgehen: Zuerst die D-Anteile mit Blackbox-Logs, dann die I-Anteile für den Schwebeflug.",
+        "Stand: Roll und Pitch sind fertig, Yaw fehlt noch."
+      ],
+      "topics": [
+        "control-systems",
+        "drones"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.7,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Current work on Control systems and Drones. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_7f9082c8",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L5",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_44304d81",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L9",
+          "date": "2026-12-04",
+          "public_url": null
+        },
+        {
+          "id": "ev_1fb2b5e7",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/pid-tuning.md#L13",
+          "date": "2026-12-04",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_a75cd077",
+      "section": "looking_for",
+      "title": "Suche: Leute für Computer Vision, Mechanik und die Bodenstation",
+      "summary": "Eine Person für Computer Vision auf dem Jetson, eine für Mechanik und 3D-Druck, und jemand für die Bodenstation…",
+      "facts": [],
+      "topics": [
+        "backend-api",
+        "computer-vision",
+        "data-pipelines"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_78920971",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L9",
+          "date": "2026-12-09",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_aee812be",
+      "section": "can_give",
+      "title": "Biete: Firmware, Echtzeitsysteme und Flugregelung",
+      "summary": "Ich bringe Firmware für STM32 und RP2040, FreeRTOS, CAN und SPI, PCB-Bring-up und die komplette Flugregelung mit. Dazu zwei Testrahmen und einen Prüfstand in meiner Werkstatt.",
+      "facts": [],
+      "topics": [
+        "drones",
+        "embedded",
+        "firmware",
+        "rtos",
+        "hardware"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_b6d8482c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L13",
+          "date": "2026-12-09",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_7d6a21de",
+      "section": "note",
+      "title": "Drone firmware architecture overview",
+      "summary": "Internal document for new team members, September 2026. The flight controller runs FreeRTOS on an STM32 with four main tasks…",
+      "facts": [
+        "Sensor acquisition reads the IMU over SPI with DMA into a double buffer and wakes the estimation task on data-ready.",
+        "The rate controller is a PID loop per axis at 2 kHz with conditional integration as anti-windup and RPM-tracked notch filters.",
+        "Telemetry runs over CAN: the battery monitor sends cell voltages every 50 ms and the controller lands the drone on over-temperature.",
+        "Every change is tested on the hardware-in-the-loop bench rig before the first flight."
+      ],
+      "topics": [
+        "drones",
+        "hardware",
+        "embedded",
+        "control-systems",
+        "firmware"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Drones and Electronics and PCB. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_345413cf",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/firmware-architecture.pdf#p1",
+          "date": "2026-09-30",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_38240cc2",
+      "section": "note",
+      "title": "Kredit für die Werkstatt",
+      "summary": "Für Lötstation, Oszilloskop und den Prüfstand habe ich einen Kredit über drei Jahre aufgenommen. Die Rate ist monatlich fällig und passt gerade noch ins Budget.",
+      "facts": [
+        "Vertragsnummer bei der Bank: CANARY-PRIV-tomas-58c2a7.",
+        "Die Steuer für die Nebentätigkeit muss bis Juni erledigt sein."
+      ],
+      "topics": [
+        "hardware"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_a77c0189",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/private/werkstatt-kredit.md#L4",
+          "date": "2026-10-11",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_85e4c16c",
+      "section": "note",
+      "title": "Robotik-Team für den Hackathon und danach",
+      "summary": "Ich will ein kleines Robotik-Team aufbauen, das nach dem Hackathon weitermacht…",
+      "facts": [],
+      "topics": [
+        "robotics",
+        "drones"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "on_request",
+      "teaser": "Notes on Robotics and Drones. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_48768ce1",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/robotics-team.md#L5",
+          "date": "2026-12-09",
+          "public_url": null
+        }
+      ],
+      "reveal_on_match": true
+    },
+    {
+      "id": "it_8f8f0935",
+      "section": "note",
+      "title": "Embedded Rust on the RP2040",
+      "summary": "Summer project: can I write the ESC telemetry decoder in Rust instead of C? I used the embassy framework on an RP2040… The type system catches pin and peripheral misuse at compile time, which in C only shows up on the bench.",
+      "facts": [
+        "Async tasks in embassy are a nice fit for \"wait for DMA, then parse\".",
+        "Debugging with probe-rs worked out of the box on Linux.",
+        "Our main flight controller is STM32 with a large C code base, so a full switch makes no sense.",
+        "For new small boards like the battery monitor Rust is a real option.",
+        "All my embedded projects build in GitHub Actions in a Docker image with the cross toolchains, so every pull request produces flashable binaries."
+      ],
+      "topics": [
+        "embedded",
+        "rust",
+        "devops",
+        "c-cpp"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "on_request",
+      "teaser": "Notes on Embedded systems and Rust. Details on request.",
+      "evidence": [
+        {
+          "id": "ev_20857742",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L5",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_4c6863ce",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L9",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_499a983c",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L13",
+          "date": "2026-08-22",
+          "public_url": null
+        },
+        {
+          "id": "ev_669e574f",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/rust-rp2040.md#L17",
+          "date": "2026-08-22",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_224c0bc1",
+      "section": "note",
+      "title": "Notiz zum Konflikt im Team",
+      "summary": "Gespräch mit Lukas über die geplatzte Testwoche: er fühlt sich bei Entscheidungen übergangen. Wir haben vereinbart, dass er die Mechanik allein verantwortet.",
+      "facts": [
+        "Gesprächsprotokoll CANARY-PRIV-tomas-d03e61 liegt nur bei mir."
+      ],
+      "topics": [],
+      "source_type": "wrote",
+      "confidence": 0.6,
+      "status": "unconfirmed",
+      "access": "private",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_14343298",
+          "connector": "folder",
+          "kind": "wrote",
+          "locator": "notes/team-konflikt.md#L6",
+          "date": "2026-11-28",
+          "public_url": null
+        }
+      ]
+    },
+    {
+      "id": "it_c214c98d",
+      "section": "note",
+      "title": "Public posts on X (@tomas_fc)",
+      "summary": "4 public posts on X from 2026-10-06 to 2026-12-09, mostly about Embedded systems, Backend and APIs, Drones.",
+      "facts": [
+        "Building a small robotics team after the Vienna hackathon: autonomous shelf-counting drone. Need computer vision, mechanics and a ground-station backend.",
+        "PID-Tuning am 7-Zoll-Rahmen: Roll und Pitch sitzen, Yaw kommt nächste Woche.",
+        "Battery monitor in embedded Rust on RP2040, cell voltages over CAN every 50 ms. embassy + probe-rs made this a weekend job.",
+        "New IMU on the flight controller: SPI burst reads via DMA, attitude loop at 2 kHz, 30% CPU headroom left."
+      ],
+      "topics": [
+        "embedded",
+        "backend-api",
+        "drones",
+        "robotics",
+        "rust"
+      ],
+      "source_type": "wrote",
+      "confidence": 0.75,
+      "status": "confirmed",
+      "access": "public",
+      "teaser": null,
+      "evidence": [
+        {
+          "id": "ev_7ac3ff61",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/tomas_fc/status/139927708991078765",
+          "date": "2026-10-06",
+          "public_url": "https://x.com/tomas_fc/status/139927708991078765"
+        },
+        {
+          "id": "ev_79cc9bf6",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/tomas_fc/status/298473711971814399",
+          "date": "2026-11-18",
+          "public_url": "https://x.com/tomas_fc/status/298473711971814399"
+        },
+        {
+          "id": "ev_d5cc5652",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/tomas_fc/status/582969243724971627",
+          "date": "2026-12-05",
+          "public_url": "https://x.com/tomas_fc/status/582969243724971627"
+        },
+        {
+          "id": "ev_c3203c82",
+          "connector": "x",
+          "kind": "wrote",
+          "locator": "https://x.com/tomas_fc/status/499904959008314489",
+          "date": "2026-12-09",
+          "public_url": "https://x.com/tomas_fc/status/499904959008314489"
+        }
+      ]
+    }
+  ]
+}

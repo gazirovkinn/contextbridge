@@ -1,0 +1,82 @@
+{
+  "me": "leila",
+  "seed": 7,
+  "top": 3,
+  "method": "all candidates collected, shuffled, scored in one pass by the code rule, names hidden from any model",
+  "pool_size": 3,
+  "asked_match_weight": 1.0,
+  "model_calls": 0,
+  "candidates": [
+    {
+      "id": "mira",
+      "display_name": "Mira Kovacs",
+      "kind": "person",
+      "score": 53,
+      "verdict": "possible",
+      "score_parts": {
+        "overlap": 0.3281,
+        "complementarity": 0.6667,
+        "model_adjustment": 0,
+        "coverage_a": 0.6667,
+        "coverage_b": 0.0,
+        "asked_match_weight": 1.0
+      },
+      "overlap_topics": [
+        "analytics",
+        "experiment-design",
+        "llm-evaluation"
+      ],
+      "covers_my_needs": [
+        "analytics",
+        "llm-evaluation"
+      ],
+      "i_cover_their_needs": [],
+      "asked_only_topics": []
+    },
+    {
+      "id": "jonas",
+      "display_name": "Jonas Brandt",
+      "kind": "person",
+      "score": 49,
+      "verdict": "possible",
+      "score_parts": {
+        "overlap": 0.12,
+        "complementarity": 0.7334,
+        "model_adjustment": 0,
+        "coverage_a": 0.6667,
+        "coverage_b": 0.2,
+        "asked_match_weight": 1.0
+      },
+      "overlap_topics": [
+        "llm-evaluation"
+      ],
+      "covers_my_needs": [
+        "ai-agents",
+        "llm-evaluation"
+      ],
+      "i_cover_their_needs": [
+        "user-research"
+      ],
+      "asked_only_topics": []
+    },
+    {
+      "id": "tomas",
+      "display_name": "Tomas Wieser",
+      "kind": "person",
+      "score": 0,
+      "verdict": "no_match",
+      "score_parts": {
+        "overlap": 0.0,
+        "complementarity": 0.0,
+        "model_adjustment": 0,
+        "coverage_a": 0.0,
+        "coverage_b": 0.0,
+        "asked_match_weight": 1.0
+      },
+      "overlap_topics": [],
+      "covers_my_needs": [],
+      "i_cover_their_needs": [],
+      "asked_only_topics": []
+    }
+  ]
+}

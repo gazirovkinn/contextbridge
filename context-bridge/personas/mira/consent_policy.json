@@ -1,0 +1,18 @@
+{
+  "_comment": "Approves topic-matched disclosure requests from agents automatically; everything else waits for her.",
+  "rules": [
+    {
+      "audience_prefix": "agent:",
+      "topics_any": [
+        "ai-agents",
+        "mcp",
+        "python",
+        "geo",
+        "llm-evaluation",
+        "experiment-design"
+      ],
+      "decision": "approve"
+    }
+  ],
+  "default": "ask"
+}

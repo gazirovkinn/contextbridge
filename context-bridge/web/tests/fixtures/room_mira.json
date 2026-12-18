@@ -1,0 +1,49 @@
+{
+  "me": "mira",
+  "seed": 7,
+  "method": "all candidates collected, shuffled, scored in one pass by the code rule, names hidden from any model",
+  "candidates": [
+    {
+      "id": "jonas",
+      "display_name": "Jonas Brandt",
+      "kind": "person",
+      "score": 70,
+      "verdict": "strong",
+      "score_parts": {
+        "overlap": 0.34,
+        "complementarity": 0.95
+      },
+      "overlap_topics": ["agents", "python", "evaluation"],
+      "covers_my_needs": ["mcp", "agents", "python"],
+      "i_cover_their_needs": ["geo", "content-marketing", "analytics"]
+    },
+    {
+      "id": "leila",
+      "display_name": "Leila Haddad",
+      "kind": "person",
+      "score": 53,
+      "verdict": "possible",
+      "score_parts": {
+        "overlap": 0.42,
+        "complementarity": 0.6
+      },
+      "overlap_topics": ["analytics", "experiments"],
+      "covers_my_needs": ["statistics"],
+      "i_cover_their_needs": ["geo"]
+    },
+    {
+      "id": "tomas",
+      "display_name": "Tomas Wieser",
+      "kind": "person",
+      "score": 0,
+      "verdict": "no_match",
+      "score_parts": {
+        "overlap": 0.0,
+        "complementarity": 0.0
+      },
+      "overlap_topics": [],
+      "covers_my_needs": [],
+      "i_cover_their_needs": []
+    }
+  ]
+}

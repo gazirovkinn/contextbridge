@@ -1,0 +1,39 @@
+{
+  "_comment": "Fictional owner's review decisions. Matched by section + title (or title_prefix, or primary topic); ids are derived and not used.",
+  "reviewed_at": "2026-12-11",
+  "overrides": [
+    {
+      "match": {
+        "section": "looking_for",
+        "title_prefix": "Looking for:"
+      },
+      "access": "public",
+      "reason": "Service providers should see the need"
+    },
+    {
+      "match": {
+        "section": "can_give",
+        "title_prefix": "Can help with:"
+      },
+      "access": "public",
+      "reason": "Partner offer is public"
+    },
+    {
+      "match": {
+        "section": "skill",
+        "topic": "teaching"
+      },
+      "access": "public",
+      "reason": "Workshops are public"
+    },
+    {
+      "match": {
+        "section": "note",
+        "title": "Partner and sponsor pipeline"
+      },
+      "access": "on_request",
+      "reason": "Partner names only after consent",
+      "teaser": "Partner pipeline for the summer semester; details on request."
+    }
+  ]
+}

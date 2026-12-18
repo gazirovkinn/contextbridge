@@ -1,0 +1,274 @@
+{
+  "schema_version": "cb.result/0.1",
+  "run_id": "sample-service-0001",
+  "scenario": "service_request",
+  "created_at": "2026-12-12T20:05:00Z",
+  "parties": [
+    {
+      "id": "aiclub",
+      "role": "a",
+      "kind": "company",
+      "display_name": "Demo Student AI Club (fictional)"
+    },
+    {
+      "id": "geo-lab",
+      "role": "b",
+      "kind": "service",
+      "display_name": "GEO Lab (demo stub)"
+    }
+  ],
+  "backend": {
+    "engine": "mock",
+    "model": "mock-1"
+  },
+  "match": {
+    "score": 78,
+    "verdict": "strong",
+    "score_parts": {
+      "overlap": 0.5,
+      "complementarity": 1.0,
+      "model_adjustment": 0,
+      "model_adjustment_reason": null
+    },
+    "reasons": [
+      {
+        "text": "The club looks for visibility in AI answers; the service audits exactly that.",
+        "evidence": {
+          "a": [
+            "it_5a0c1e77"
+          ],
+          "b": []
+        }
+      }
+    ],
+    "overlap_topics": [
+      "geo"
+    ],
+    "complementary_gaps": [
+      {
+        "need": "geo",
+        "needed_by": "a",
+        "covered_by": "b",
+        "evidence": {
+          "a": [
+            "it_5a0c1e77"
+          ],
+          "b": []
+        }
+      }
+    ],
+    "not_confirmed": [
+      "service skills are self-declared in its agent card"
+    ]
+  },
+  "project_ideas": [],
+  "service": {
+    "service_id": "geo-lab",
+    "agent_card": {
+      "protocolVersion": "0.3.0",
+      "name": "GEO Lab (demo stub)",
+      "description": "Measures how AI engines mention an offer and recommends evidence-based actions.",
+      "url": "mcp+stdio://geo-lab",
+      "version": "0.1.0",
+      "capabilities": {
+        "streaming": false,
+        "pushNotifications": false
+      },
+      "defaultInputModes": [
+        "application/json"
+      ],
+      "defaultOutputModes": [
+        "application/json"
+      ],
+      "skills": [
+        {
+          "id": "geo_audit",
+          "name": "GEO audit",
+          "description": "Audit AI-engine visibility of an offer",
+          "tags": [
+            "geo",
+            "audit"
+          ],
+          "examples": [
+            "optimize me geo"
+          ]
+        },
+        {
+          "id": "geo_recommend",
+          "name": "GEO recommendations",
+          "description": "Top actions with published evidence",
+          "tags": [
+            "geo"
+          ],
+          "examples": [
+            "what should we change first?"
+          ]
+        }
+      ]
+    },
+    "request": {
+      "url": "https://example.org/club",
+      "market": "Vienna, students",
+      "language": "en",
+      "depth": "quick"
+    },
+    "report": {
+      "job_id": "demo-0001",
+      "offer": {
+        "url": "https://example.org/club",
+        "name": "Demo Student AI Club",
+        "market": "Vienna, students",
+        "language": "en"
+      },
+      "measured_at": "2026-12-12T18:00:00Z",
+      "engines": [
+        "demo-engine-1",
+        "demo-engine-2"
+      ],
+      "sample": {
+        "intents": 3,
+        "prompts": 12,
+        "runs": 60
+      },
+      "scores": {
+        "mention_rate": 0.42,
+        "top3_rate": 0.25,
+        "avg_position": 3.4,
+        "share_of_voice": 0.18,
+        "sentiment": 0.6,
+        "ci95": {
+          "mention_rate": [
+            0.3,
+            0.55
+          ],
+          "top3_rate": [
+            0.16,
+            0.37
+          ]
+        }
+      },
+      "competitors": [
+        {
+          "name": "Demo Competitor A",
+          "mention_rate": 0.78,
+          "top3_rate": 0.65
+        },
+        {
+          "name": "Demo Competitor B",
+          "mention_rate": 0.51,
+          "top3_rate": 0.3
+        }
+      ],
+      "top_gaps": [
+        {
+          "criterion": "Third-party proof",
+          "finding": "Competitor A is listed on two university pages and one city guide; the offer on one.",
+          "evidence_urls": [
+            "https://example.org/source-1"
+          ]
+        },
+        {
+          "criterion": "Clear positioning statement",
+          "finding": "The landing page does not say who the club is for in the first screen.",
+          "evidence_urls": [
+            "https://example.org/club"
+          ]
+        }
+      ],
+      "caveats": [
+        "demo data, not a measurement"
+      ]
+    },
+    "recommendations": [
+      {
+        "id": "rec-1",
+        "action": "Add a one-sentence factual positioning statement to the page header and footer.",
+        "why": "Engines quote short factual statements; the page has none.",
+        "evidence": [
+          {
+            "source": "demo evidence base",
+            "url": "https://example.org/evidence-1",
+            "result": "confirmed in a published experiment"
+          }
+        ],
+        "effort": "low",
+        "expected_effect": "higher mention rate on category prompts",
+        "remeasure_after_days": 14,
+        "fit": {
+          "score": 0.9,
+          "why": "The club runs events and can edit its own header today.",
+          "card_evidence": [
+            "it_c3e9a215"
+          ]
+        }
+      },
+      {
+        "id": "rec-2",
+        "action": "Get listed on two independent directories that the engines already cite for this category.",
+        "why": "Cited sources for the category do not include the offer.",
+        "evidence": [
+          {
+            "source": "demo evidence base",
+            "url": "https://example.org/evidence-2",
+            "result": "confirmed"
+          }
+        ],
+        "effort": "medium",
+        "expected_effect": "appears in comparison answers",
+        "remeasure_after_days": 30,
+        "fit": {
+          "score": 0.6,
+          "why": "Directory listings need a club officer's time; possible next term.",
+          "card_evidence": [
+            "it_5a0c1e77"
+          ]
+        }
+      },
+      {
+        "id": "rec-3",
+        "action": "Publish an up-to-date events page with dates.",
+        "why": "Engines returned last year's event as current.",
+        "evidence": [
+          {
+            "source": "demo evidence base",
+            "url": "https://example.org/evidence-3",
+            "result": "plausible, not tested"
+          }
+        ],
+        "effort": "low",
+        "expected_effect": "fewer stale answers",
+        "remeasure_after_days": 14,
+        "fit": {
+          "score": 0.95,
+          "why": "The club already holds regular events; a dated page is cheap.",
+          "card_evidence": [
+            "it_8b2d4f10"
+          ]
+        }
+      }
+    ],
+    "caveats": [
+      "demo data, not a measurement"
+    ]
+  },
+  "consent": {
+    "a": {
+      "status": "pending",
+      "at": null
+    },
+    "b": {
+      "status": "confirmed",
+      "at": null
+    },
+    "state": "awaiting"
+  },
+  "stats": {
+    "rounds": 3,
+    "model_calls": 4,
+    "seconds": 0.05,
+    "tokens_in": null,
+    "tokens_out": null,
+    "disclosure_requests": 1,
+    "guard_violations": 0
+  }
+}

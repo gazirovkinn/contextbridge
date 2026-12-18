@@ -1,0 +1,18 @@
+{
+  "_comment": "Fictional demo persona. Owner block of the card; sources are read from ./sources by `cb build-card --persona`.",
+  "owner": {
+    "id": "mira",
+    "kind": "person",
+    "display_name": "Mira Kovacs",
+    "headline": "Content strategist in Vienna who measures what AI answer engines cite",
+    "languages": [
+      "en",
+      "de"
+    ],
+    "contact": {
+      "access": "on_request",
+      "value": "mira@example.org"
+    }
+  },
+  "generated_at": "2026-12-12T12:00:00Z"
+}

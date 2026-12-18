@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/transcript_event.schema.json",
+  "title": "ContextBridge transcript event (one line of runs/<run_id>/transcript.jsonl)",
+  "type": "object",
+  "required": [
+    "seq",
+    "ts",
+    "run_id",
+    "round",
+    "phase",
+    "from",
+    "to",
+    "type",
+    "text",
+    "data",
+    "refs",
+    "call"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "seq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "phase": {
+      "enum": [
+        "setup",
+        "overlap",
+        "gaps",
+        "project",
+        "service",
+        "consent"
+      ]
+    },
+    "from": {
+      "type": "string",
+      "pattern": "^(matchmaker|system|agent:.+|service:.+|owner:.+)$"
+    },
+    "to": {
+      "type": "string",
+      "pattern": "^(matchmaker|system|all|agent:.+|service:.+|owner:.+)$"
+    },
+    "type": {
+      "enum": [
+        "public_card",
+        "question",
+        "answer",
+        "disclosure_request",
+        "disclosure_decision",
+        "tool_call",
+        "tool_result",
+        "score",
+        "result",
+        "consent",
+        "note",
+        "error"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object"
+    },
+    "refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "call": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "engine",
+        "model",
+        "seconds"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "engine": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "$ref": "result.schema.json#/$defs/flag"
+      },
+      "description": "injection flags of this event's text (also allowed as data.flags)"
+    }
+  }
+}

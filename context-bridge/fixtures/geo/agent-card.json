@@ -1,0 +1,28 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "GEO Lab (stub)",
+  "description": "Generative engine optimization service agent (stub for ContextBridge tests and offline demos): audits how often and how prominently an offer URL appears in AI answers, compares it with competitors and recommends evidence-backed actions. Serves demo data, not a measurement.",
+  "url": "mcp+stdio://contextbridge/negotiation/geo_stub_server",
+  "preferredTransport": "MCP",
+  "version": "0.1.0",
+  "provider": {"organization": "ContextBridge fixture (fictional)", "url": "https://example.org/geo-lab"},
+  "capabilities": {"streaming": false, "pushNotifications": false, "stateTransitionHistory": false},
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "geo_audit",
+      "name": "GEO audit",
+      "description": "Measure the AI-answer visibility of an offer URL: mention rate, top-3 rate, average position, share of voice and sentiment, with competitors, top gaps and caveats. MCP tools: geo_audit, geo_status, geo_report.",
+      "tags": ["geo", "ai-visibility", "audit", "competitors"],
+      "examples": ["optimize me geo: audit https://example.org/club for the Vienna student market"]
+    },
+    {
+      "id": "geo_recommend",
+      "name": "GEO recommendations",
+      "description": "Evidence-backed actions for a finished audit, each with the experiment it rests on, effort, expected effect and when to re-measure. MCP tool: geo_recommend.",
+      "tags": ["geo", "recommendations", "evidence", "experiments"],
+      "examples": ["What should we change first to show up in AI answers?"]
+    }
+  ]
+}

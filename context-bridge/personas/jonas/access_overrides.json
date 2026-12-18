@@ -1,0 +1,55 @@
+{
+  "_comment": "Fictional owner's review decisions. Matched by section + title (or title_prefix, or primary topic); ids are derived and not used.",
+  "reviewed_at": "2026-12-11",
+  "overrides": [
+    {
+      "match": {
+        "section": "looking_for",
+        "title_prefix": "Looking for:"
+      },
+      "access": "public",
+      "reason": "Hackathon wish list is public"
+    },
+    {
+      "match": {
+        "section": "can_give",
+        "title_prefix": "Can help with:"
+      },
+      "access": "public",
+      "reason": "Offer is meant to be seen"
+    },
+    {
+      "match": {
+        "section": "skill",
+        "topic": "mcp"
+      },
+      "access": "public",
+      "reason": "Public anyway through GitHub"
+    },
+    {
+      "match": {
+        "section": "skill",
+        "topic": "ai-agents"
+      },
+      "access": "public",
+      "reason": "Public anyway through GitHub"
+    },
+    {
+      "match": {
+        "section": "working_on",
+        "title": "Now: rewriting the job queue at work"
+      },
+      "access": "private",
+      "reason": "Employer internals stay with me"
+    },
+    {
+      "match": {
+        "section": "note",
+        "title": "Hackathon wishlist"
+      },
+      "access": "on_request",
+      "reason": "Share after a mutual match",
+      "reveal_on_match": true
+    }
+  ]
+}

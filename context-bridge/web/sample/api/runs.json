@@ -1,0 +1,288 @@
+[
+  {
+    "run_id": "demo-mock-mira-jonas",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "mira",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Mira Kovacs"
+      },
+      {
+        "id": "jonas",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Jonas Brandt"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:48Z",
+    "verdict": "strong",
+    "score": 70,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-mock-mira-leila",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "mira",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Mira Kovacs"
+      },
+      {
+        "id": "leila",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Leila Haddad"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:49Z",
+    "verdict": "possible",
+    "score": 53,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-mock-jonas-leila",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "jonas",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Jonas Brandt"
+      },
+      {
+        "id": "leila",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Leila Haddad"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:49Z",
+    "verdict": "possible",
+    "score": 49,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-mock-mira-tomas",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "mira",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Mira Kovacs"
+      },
+      {
+        "id": "tomas",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Tomas Wieser"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:49Z",
+    "verdict": "no_match",
+    "score": 0,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-mock-leila-tomas",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "leila",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Leila Haddad"
+      },
+      {
+        "id": "tomas",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Tomas Wieser"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:49Z",
+    "verdict": "no_match",
+    "score": 0,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-mock-jonas-tomas",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "jonas",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Jonas Brandt"
+      },
+      {
+        "id": "tomas",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Tomas Wieser"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:49Z",
+    "verdict": "possible",
+    "score": 33,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-mock-aiclub-geo",
+    "scenario": "service_request",
+    "parties": [
+      {
+        "id": "aiclub",
+        "role": "a",
+        "kind": "company",
+        "display_name": "Demo Student AI Club"
+      },
+      {
+        "id": "geo-lab",
+        "role": "b",
+        "kind": "service",
+        "display_name": "GEO Lab (stub)"
+      }
+    ],
+    "created_at": "2026-12-13T20:15:49Z",
+    "verdict": "strong",
+    "score": 67,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-live-aiclub-geo",
+    "scenario": "service_request",
+    "parties": [
+      {
+        "id": "aiclub",
+        "role": "a",
+        "kind": "company",
+        "display_name": "Demo Student AI Club"
+      },
+      {
+        "id": "geo-lab",
+        "role": "b",
+        "kind": "service",
+        "display_name": "GEO Lab"
+      }
+    ],
+    "created_at": "2026-12-13T04:42:38Z",
+    "verdict": "strong",
+    "score": 67,
+    "backend": {
+      "engine": "claude-cli",
+      "model": "sonnet"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-live-mira-jonas",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "mira",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Mira Kovacs"
+      },
+      {
+        "id": "jonas",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Jonas Brandt"
+      }
+    ],
+    "created_at": "2026-12-12T23:51:11Z",
+    "verdict": "strong",
+    "score": 70,
+    "backend": {
+      "engine": "claude-cli",
+      "model": "sonnet"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-live-mira-tomas",
+    "scenario": "teammate_match",
+    "parties": [
+      {
+        "id": "mira",
+        "role": "a",
+        "kind": "person",
+        "display_name": "Mira Kovacs"
+      },
+      {
+        "id": "tomas",
+        "role": "b",
+        "kind": "person",
+        "display_name": "Tomas Wieser"
+      }
+    ],
+    "created_at": "2026-12-12T23:48:05Z",
+    "verdict": "no_match",
+    "score": 0,
+    "backend": {
+      "engine": "claude-cli",
+      "model": "sonnet"
+    },
+    "status": "done"
+  },
+  {
+    "run_id": "demo-real-aiclub-geo",
+    "scenario": "service_request",
+    "parties": [
+      {
+        "id": "aiclub",
+        "role": "a",
+        "kind": "company",
+        "display_name": "Demo Student AI Club"
+      },
+      {
+        "id": "geo-lab",
+        "role": "b",
+        "kind": "service",
+        "display_name": "GEO Lab"
+      }
+    ],
+    "created_at": "2026-12-13T04:42:23Z",
+    "verdict": "strong",
+    "score": 67,
+    "backend": {
+      "engine": "mock",
+      "model": "mock-1"
+    },
+    "status": "done"
+  }
+]

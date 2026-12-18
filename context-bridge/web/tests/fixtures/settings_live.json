@@ -1,0 +1,19 @@
+{
+  "asked": {
+    "confidence_base": 0.35,
+    "match_weight": 0.0
+  },
+  "model_adjustment": {
+    "enabled": false
+  },
+  "matchmaker": {
+    "hide_names": true
+  },
+  "rounds_max": 3,
+  "live_call_cap": 200,
+  "server": {
+    "live_backends_allowed": true,
+    "backends": ["mock", "claude-cli"],
+    "default_backend": "mock"
+  }
+}

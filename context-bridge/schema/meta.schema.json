@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contextbridge.local/schema/meta.schema.json",
+  "title": "ContextBridge run meta (runs/<run_id>/meta.json); not normative in DESIGN, proposed by B1",
+  "type": "object",
+  "required": ["run_id", "scenario", "created_at", "finished_at", "parties", "backend", "rounds", "status", "events", "model_calls", "seconds"],
+  "additionalProperties": true,
+  "properties": {
+    "run_id": { "type": "string" },
+    "scenario": { "enum": ["teammate_match", "service_request"] },
+    "created_at": { "type": "string", "format": "date-time" },
+    "finished_at": { "type": ["string", "null"] },
+    "parties": { "type": "object", "required": ["a", "b"], "properties": { "a": { "type": "string" }, "b": { "type": "string" } } },
+    "backend": { "type": "object", "required": ["engine", "model"] },
+    "rounds": { "type": "integer", "minimum": 0, "maximum": 3 },
+    "status": { "enum": ["running", "done", "failed"] },
+    "events": { "type": "integer", "minimum": 0 },
+    "model_calls": { "type": "integer", "minimum": 0 },
+    "seconds": { "type": "number", "minimum": 0 },
+    "kept": { "type": "boolean" },
+    "source": { "type": "string" }
+  }
+}

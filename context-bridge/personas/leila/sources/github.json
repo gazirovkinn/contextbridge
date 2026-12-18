@@ -1,0 +1,179 @@
+{
+  "_comment": "Offline fixture shaped like GitHub REST v3 responses: GET /users/{login}, GET /users/{login}/repos, GET /repos/{owner}/{repo}/readme. Fictional data.",
+  "fetched_at": "2026-12-10T09:00:00Z",
+  "user": {
+    "login": "leila-methods",
+    "id": 152572883,
+    "node_id": "U_91813d3ecb5e",
+    "avatar_url": "https://avatars.githubusercontent.com/u/152572883?v=4",
+    "url": "https://api.github.com/users/leila-methods",
+    "html_url": "https://github.com/leila-methods",
+    "repos_url": "https://api.github.com/users/leila-methods/repos",
+    "type": "User",
+    "site_admin": false,
+    "name": "Leila Haddad",
+    "company": null,
+    "blog": "",
+    "location": "Vienna",
+    "email": null,
+    "hireable": null,
+    "bio": "Researcher: JTBD, experiment design, statistics in R.",
+    "twitter_username": null,
+    "public_repos": 3,
+    "public_gists": 0,
+    "followers": 43,
+    "following": 33,
+    "created_at": "2019-10-01T08:00:00Z",
+    "updated_at": "2026-12-10T09:00:00Z"
+  },
+  "repos": [
+    {
+      "id": 15257288300,
+      "node_id": "R_4de20b5e08e1",
+      "name": "power-sim",
+      "full_name": "leila-methods/power-sim",
+      "private": false,
+      "owner": {
+        "login": "leila-methods",
+        "id": 152572883,
+        "type": "User",
+        "html_url": "https://github.com/leila-methods"
+      },
+      "html_url": "https://github.com/leila-methods/power-sim",
+      "description": "Power analysis by simulation: teaching materials in R",
+      "fork": false,
+      "url": "https://api.github.com/repos/leila-methods/power-sim",
+      "created_at": "2025-03-10T10:00:00Z",
+      "updated_at": "2026-11-09T14:12:00Z",
+      "pushed_at": "2026-11-09T14:12:00Z",
+      "homepage": null,
+      "size": 120,
+      "stargazers_count": 31,
+      "watchers_count": 31,
+      "language": "R",
+      "forks_count": 3,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 0,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "statistics",
+        "power-analysis",
+        "teaching"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 15257288301,
+      "node_id": "R_087136452db9",
+      "name": "llm-answer-variance",
+      "full_name": "leila-methods/llm-answer-variance",
+      "private": false,
+      "owner": {
+        "login": "leila-methods",
+        "id": 152572883,
+        "type": "User",
+        "html_url": "https://github.com/leila-methods"
+      },
+      "html_url": "https://github.com/leila-methods/llm-answer-variance",
+      "description": "How many repeated runs before a change in model answers is more than noise?",
+      "fork": false,
+      "url": "https://api.github.com/repos/leila-methods/llm-answer-variance",
+      "created_at": "2026-11-15T19:00:00Z",
+      "updated_at": "2026-12-05T20:41:00Z",
+      "pushed_at": "2026-12-05T20:41:00Z",
+      "homepage": null,
+      "size": 157,
+      "stargazers_count": 5,
+      "watchers_count": 5,
+      "language": "R",
+      "forks_count": 0,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 1,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "llm-evaluation",
+        "statistics",
+        "simulation"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    {
+      "id": 15257288302,
+      "node_id": "R_72aa06d9e8d3",
+      "name": "jtbd-codebook-template",
+      "full_name": "leila-methods/jtbd-codebook-template",
+      "private": false,
+      "owner": {
+        "login": "leila-methods",
+        "id": 152572883,
+        "type": "User",
+        "html_url": "https://github.com/leila-methods"
+      },
+      "html_url": "https://github.com/leila-methods/jtbd-codebook-template",
+      "description": "Codebook template for JTBD switch interviews",
+      "fork": false,
+      "url": "https://api.github.com/repos/leila-methods/jtbd-codebook-template",
+      "created_at": "2026-06-01T09:00:00Z",
+      "updated_at": "2026-10-30T16:30:00Z",
+      "pushed_at": "2026-10-30T16:30:00Z",
+      "homepage": null,
+      "size": 194,
+      "stargazers_count": 18,
+      "watchers_count": 18,
+      "language": null,
+      "forks_count": 2,
+      "archived": false,
+      "disabled": false,
+      "open_issues_count": 2,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT"
+      },
+      "topics": [
+        "jtbd",
+        "qualitative-research"
+      ],
+      "visibility": "public",
+      "default_branch": "main"
+    }
+  ],
+  "readmes": {
+    "power-sim": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBwb3dlci1zaW0KClIgZnVuY3Rpb25zIGFuZCBleGVyY2lzZXMgZm9yIGVzdGltYXRpbmcgc3RhdGlzdGljYWwgcG93ZXIgYnkgc2ltdWxhdGlvbiwgaW5jbHVkaW5nIGNsdXN0ZXJlZCBhbmQgcmVwZWF0ZWQtbWVhc3VyZXMgZGVzaWducy4gVXNlZCBpbiBhIG1hc3RlciBtZXRob2RzIGNvdXJzZS4=",
+      "html_url": "https://github.com/leila-methods/power-sim/blob/main/README.md"
+    },
+    "llm-answer-variance": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBsbG0tYW5zd2VyLXZhcmlhbmNlCgpTaW11bGF0aW9uIHN0dWR5OiByZXBlYXRlZCBhbnN3ZXJzIGZyb20gYSBsYW5ndWFnZSBtb2RlbCBhcmUgbW9kZWxsZWQgYXMgYmlub21pYWwgb3V0Y29tZXMgd2l0aCBhIHJhbmRvbSBlZmZlY3QgcGVyIHByb21wdC4gVGhlIHNjcmlwdCBlc3RpbWF0ZXMgaG93IG1hbnkgcnVucyBwZXIgcHJvbXB0IGFyZSBuZWVkZWQgdG8gZGV0ZWN0IGEgZ2l2ZW4gY2hhbmdlIGluIG1lbnRpb24gcmF0ZS4gTm8gcmVhbCBkYXRhIHlldC4=",
+      "html_url": "https://github.com/leila-methods/llm-answer-variance/blob/main/README.md"
+    },
+    "jtbd-codebook-template": {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file",
+      "encoding": "base64",
+      "content": "IyBqdGJkLWNvZGVib29rLXRlbXBsYXRlCgpBIGNvZGVib29rIGZvciBzd2l0Y2ggaW50ZXJ2aWV3cyB3aXRoIGNvZGVzIGZvciBwdXNoLCBwdWxsLCBhbnhpZXR5IGFuZCBoYWJpdCwgcGx1cyBhIHRpbWVsaW5lIHRlbXBsYXRlIGZyb20gZmlyc3QgdGhvdWdodCB0byBmaXJzdCB1c2Uu",
+      "html_url": "https://github.com/leila-methods/jtbd-codebook-template/blob/main/README.md"
+    }
+  }
+}
