@@ -1,0 +1,62 @@
+{
+  "name": "ContextBridge Rooms A2A bridge (prototype)",
+  "description": "Lets an A2A client send a representative into a ContextBridge room. The bridge joins over MCP, answers the neutral mediator only from the context in the client's message, and returns the sealed result and the person's next steps as artifacts.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8790/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "version": "0.1.0",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "create-room",
+      "name": "Create a room",
+      "description": "Creates a room with a title, a goal and a template and returns the room code, the join link and a share sentence.",
+      "tags": [
+        "contextbridge",
+        "room",
+        "host"
+      ],
+      "examples": [
+        "{ \"action\": \"create\", \"title\": \"Weekend project\", \"goal\": \"Find what we should build\", \"template\": \"open\", \"host_name\": \"Alex Example\" }"
+      ]
+    },
+    {
+      "id": "join-room",
+      "name": "Join a room on behalf of a person",
+      "description": "Joins a room as the person and answers the mediator's questions only from the facts in the message. Unknown stays unknown; permissions and consent go back to the person as input-required.",
+      "tags": [
+        "contextbridge",
+        "room",
+        "representative"
+      ],
+      "examples": [
+        "Join room ABCD-EFGH as Alex Example; here is what you know about me: I build MCP servers. I am free on weekends."
+      ]
+    },
+    {
+      "id": "report-result",
+      "name": "Report the result",
+      "description": "When the room has a result, the task completes with the sealed result as an artifact and each next step as its own artifact. Nothing is executed.",
+      "tags": [
+        "contextbridge",
+        "result",
+        "next-steps"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "GEO Lab (mock service agent)",
+  "description": "Stand-in for the GEO Lab service on the ContextBridge network. Takes a geo_audit task and returns the stub report from docs/stub_geo_report.json as an artifact. Demo data, not a measurement.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8791/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "ContextBridge demo (fictional)",
+    "url": "https://example.org/geo-lab"
+  },
+  "version": "0.1.0",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "geo_audit",
+      "name": "GEO audit",
+      "description": "How AI engines mention an offer URL against its competitors: mention rate, top-3 rate, position, share of voice, top gaps and caveats. Input: { url, market?, language?, depth? } as a data part { skill: \"geo_audit\", input }.",
+      "tags": [
+        "geo",
+        "ai-visibility",
+        "audit",
+        "competitors"
+      ],
+      "examples": [
+        "{ \"skill\": \"geo_audit\", \"input\": { \"url\": \"https://example.org/club\", \"market\": \"Vienna, students\", \"language\": \"en\" } }"
+      ]
+    }
+  ]
+}
