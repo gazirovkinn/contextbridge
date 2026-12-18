@@ -1,0 +1,51 @@
+{
+ "judge": {
+  "parsed": true,
+  "errors": [],
+  "ids": [
+   "a-1",
+   "a-2"
+  ],
+  "sentiment": {
+   "a-1": 0.3,
+   "a-2": 0.9
+  }
+ },
+ "facts": [
+  {
+   "answer_id": "a-1",
+   "role": "listed",
+   "phrase_in_text": true
+  },
+  {
+   "answer_id": "a-2",
+   "role": "recommended",
+   "phrase_in_text": true
+  },
+  {
+   "answer_id": "a-2",
+   "role": null,
+   "phrase_in_text": true
+  },
+  {
+   "answer_id": "a-2",
+   "role": null,
+   "phrase_in_text": true
+  },
+  {
+   "answer_id": "a-2",
+   "role": null,
+   "phrase_in_text": true
+  },
+  {
+   "answer_id": "a-2",
+   "role": null,
+   "phrase_in_text": true
+  }
+ ],
+ "recognise": {
+  "name": "Acme AI Club",
+  "positioning": "A student club in Vienna offering weekly workshops and hackathons on artificial intelligence to students of all universities for a semester membership fee.",
+  "name_check": "ok"
+ }
+}

@@ -1,0 +1,960 @@
+{
+ "answer_id": "a-gemini-p02-r1",
+ "prompt_id": "p02",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Elicit",
+   "entity_id": "e113",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Elicit and Consensus search peer-reviewed academic literature—useful when starting a literature review or seminar paper.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1058,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Tutoring",
+   "entity_id": "e114",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Tutoring, brainstorming & editing — ChatGPT, Claude, or Gemini (Free tiers):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1189,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "ChatGPT is great as an interactive tutor (ask it to quiz you or explain a concept step-by-step instead of giving the final answer).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1274,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e7",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Claude is particularly strong for analyzing long PDFs and giving nuanced feedback on essay structure and clarity.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1414,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e23",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Gemini fits well if you already do everything in Google Docs/Drive. *(Note: Eligible higher-ed students 18+ in Europe can also check Google's SheerID-verified student offer for discounted/trial Gemini",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1536,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Coding",
+   "entity_id": "e115",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Coding / STEM — GitHub Copilot: Completely free for verified students via the GitHub Student Developer Pack.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1773,
+   "alt_names": [
+    "STEM — GitHub Copilot:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e15",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "GitHub Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1800,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GitHub Student Developer Pack",
+   "entity_id": "e116",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Coding / STEM — GitHub Copilot: Completely free for verified students via the GitHub Student Developer Pack.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1861,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAII]",
+   "entity_id": "e1",
+   "position": 9,
+   "is_offer": true,
+   "snippet": "AI Society Vienna / SAII (lu.ma/aisocietyvienna): A student-run non-profit rooted at WU Wien that welcomes students from across Vienna (including TU Wien and Uni Wien). They run English, no-coding-req",
+   "url": "https://lu.ma/aisocietyvienna",
+   "source": "bulleted",
+   "offset": 2481,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (lu.ma/aisocietyvienna): A student-run non-profit rooted at WU Wien that welcomes students from across Vienna (including TU Wien and Uni Wien). They run English, no-coding-req",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2481,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (lu.ma/aisocietyvienna): A student-run non-profit rooted at WU Wien that welcomes students from across Vienna (including TU Wien and Uni Wien). They run English, no-coding-req",
+   "url": null,
+   "source": "prose",
+   "offset": 2698,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "English",
+   "entity_id": "e12",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (lu.ma/aisocietyvienna): A student-run non-profit rooted at WU Wien that welcomes students from across Vienna (including TU Wien and Uni Wien). They run English, no-coding-req",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2730,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e9",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Lumos: A cross-university student Data & AI club connecting students from TU, WU, and Uni Wien through peer-led Academy workshops, tech talks, and hands-on projects.",
+   "url": "https://lumostech.org",
+   "source": "bulleted",
+   "offset": 2878,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Lumos: A cross-university student Data & AI club connecting students from TU, WU, and Uni Wien through peer-led Academy workshops, tech talks, and hands-on projects.",
+   "url": null,
+   "source": "prose",
+   "offset": 2987,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU SkillsLAB",
+   "entity_id": "e117",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "WU SkillsLAB: Runs free, practical English student workshops on campus (such as *\"AI Skills – From Chatbot to Personal AI Coworker [EN]\"* and *\"Agentic AI\"* with TU Wien's Innovation Incubation Center",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3075,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e109",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3971,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG",
+   "entity_id": "e41",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "GDG",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4105,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e37",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "NoCrastination (via Meetup / Eventbrite / AllEvents): Hosts recurring, 100% free, English-language evening events in Vienna (e.g., *\"AI Workshop for Beginners in Vienna\"* at venues like District Livin",
+   "url": "https://nocrastination.app",
+   "source": "bulleted",
+   "offset": 4339,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e38",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "NoCrastination (via Meetup / Eventbrite / AllEvents): Hosts recurring, 100% free, English-language evening events in Vienna (e.g., *\"AI Workshop for Beginners in Vienna\"* at venues like District Livin",
+   "url": null,
+   "source": "prose",
+   "offset": 4565,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e118",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "NoCrastination (via Meetup / Eventbrite / AllEvents): Hosts recurring, 100% free, English-language evening events in Vienna (e.g., *\"AI Workshop for Beginners in Vienna\"* at venues like District Livin",
+   "url": null,
+   "source": "prose",
+   "offset": 4584,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e14",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "AI & Coffee",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4885,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "*(Quick note: Public city institutions like VHS Wien, Büchereien Wien, and WienXtra also run cheap or free intro AI workshops, but they are almost exclusively in German.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 5036,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Büchereien Wien",
+   "entity_id": "e119",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "*(Quick note: Public city institutions like VHS Wien, Büchereien Wien, and WienXtra also run cheap or free intro AI workshops, but they are almost exclusively in German.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 5050,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WienXtra",
+   "entity_id": "e120",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "*(Quick note: Public city institutions like VHS Wien, Büchereien Wien, and WienXtra also run cheap or free intro AI workshops, but they are almost exclusively in German.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 5075,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "German",
+   "entity_id": "e13",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "*(Quick note: Public city institutions like VHS Wien, Büchereien Wien, and WienXtra also run cheap or free intro AI workshops, but they are almost exclusively in German.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 5166,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NotebookLM",
+   "entity_id": "e121",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Bring your laptop with free accounts already created on ChatGPT and NotebookLM, plus one actual PDF from a class you're taking—you'll get far more out of a 90-minute hands-on session testing your real",
+   "url": null,
+   "source": "prose",
+   "offset": 5299,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": true,
+ "offer_position": 9,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://notebooklm.google.com",
+  "https://www.perplexity.ai",
+  "https://elicit.com",
+  "https://consensus.app",
+  "https://uai.univie.ac.at",
+  "https://tuwien.academic-ai.at/",
+  "https://aisocietyvienna.tech",
+  "https://lu.ma/aisocietyvienna",
+  "https://lumostech.org",
+  "https://ub.univie.ac.at/",
+  "https://urise.univie.ac.at/",
+  "https://events.ceu.edu",
+  "https://viennadatasciencegroup.at",
+  "https://nocrastination.app",
+  "https://lu.ma/vienna"
+ ],
+ "cited_domains": [
+  "notebooklm.google.com",
+  "perplexity.ai",
+  "elicit.com",
+  "consensus.app",
+  "uai.univie.ac.at",
+  "tuwien.academic-ai.at",
+  "aisocietyvienna.tech",
+  "lu.ma",
+  "lumostech.org",
+  "ub.univie.ac.at",
+  "urise.univie.ac.at",
+  "events.ceu.edu",
+  "viennadatasciencegroup.at",
+  "nocrastination.app"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "You",
+   0
+  ],
+  [
+   "AI",
+   102
+  ],
+  [
+   "Vienna",
+   141
+  ],
+  [
+   "English-speaking",
+   163
+  ],
+  [
+   "Which AI",
+   256
+  ],
+  [
+   "Instead",
+   303
+  ],
+  [
+   "Studying",
+   404
+  ],
+  [
+   "NotebookLM",
+   443
+  ],
+  [
+   "Free",
+   487
+  ],
+  [
+   "Probably",
+   496
+  ],
+  [
+   "Unlike",
+   537
+  ],
+  [
+   "PDFs",
+   598
+  ],
+  [
+   "It",
+   686
+  ],
+  [
+   "Finding",
+   780
+  ],
+  [
+   "Perplexity",
+   815
+  ],
+  [
+   "Elicit",
+   856
+  ],
+  [
+   "Consensus",
+   888
+  ],
+  [
+   "Free",
+   923
+  ],
+  [
+   "Perplexity",
+   944
+  ],
+  [
+   "Academic",
+   1034
+  ],
+  [
+   "Elicit",
+   1062
+  ],
+  [
+   "Consensus",
+   1077
+  ],
+  [
+   "Tutoring",
+   1193
+  ],
+  [
+   "ChatGPT",
+   1229
+  ],
+  [
+   "Claude",
+   1238
+  ],
+  [
+   "Gemini",
+   1249
+  ],
+  [
+   "Free",
+   1257
+  ],
+  [
+   "ChatGPT",
+   1278
+  ],
+  [
+   "Claude",
+   1418
+  ],
+  [
+   "PDFs",
+   1469
+  ],
+  [
+   "Gemini",
+   1540
+  ],
+  [
+   "Google Docs",
+   1591
+  ],
+  [
+   "Drive",
+   1603
+  ],
+  [
+   "Note",
+   1612
+  ],
+  [
+   "Eligible",
+   1618
+  ],
+  [
+   "Europe",
+   1653
+  ],
+  [
+   "Google's SheerID-verified",
+   1675
+  ],
+  [
+   "Gemini",
+   1736
+  ],
+  [
+   "NotebookLM",
+   1752
+  ],
+  [
+   "Coding",
+   1777
+  ],
+  [
+   "STEM",
+   1786
+  ],
+  [
+   "GitHub Copilot",
+   1793
+  ],
+  [
+   "Completely",
+   1811
+  ],
+  [
+   "GitHub Student Developer Pack",
+   1863
+  ],
+  [
+   "Check",
+   1900
+  ],
+  [
+   "Uni Wien",
+   1957
+  ],
+  [
+   "Gives",
+   1969
+  ],
+  [
+   "GDPR-compliant",
+   2048
+  ],
+  [
+   "TU Wien",
+   2134
+  ],
+  [
+   "Gives",
+   2145
+  ],
+  [
+   "Academic AI",
+   2173
+  ],
+  [
+   "TU",
+   2230
+  ],
+  [
+   "WU Wien",
+   2246
+  ],
+  [
+   "Does",
+   2257
+  ],
+  [
+   "ChatGPT Plus",
+   2284
+  ],
+  [
+   "Where",
+   2364
+  ],
+  [
+   "Vienna",
+   2373
+  ],
+  [
+   "Free",
+   2419
+  ],
+  [
+   "English",
+   2429
+  ],
+  [
+   "Student",
+   2444
+  ],
+  [
+   "AI Society Vienna",
+   2486
+  ],
+  [
+   "SAII",
+   2506
+  ],
+  [
+   "A",
+   2602
+  ],
+  [
+   "WU Wien",
+   2637
+  ],
+  [
+   "Vienna",
+   2680
+  ],
+  [
+   "TU Wien",
+   2698
+  ],
+  [
+   "Uni Wien",
+   2710
+  ],
+  [
+   "They",
+   2721
+  ],
+  [
+   "English",
+   2732
+  ],
+  [
+   "AI",
+   2813
+  ],
+  [
+   "Lumos",
+   2883
+  ],
+  [
+   "A",
+   2916
+  ],
+  [
+   "Data & AI",
+   2943
+  ],
+  [
+   "TU",
+   2983
+  ],
+  [
+   "WU",
+   2987
+  ],
+  [
+   "Uni Wien",
+   2995
+  ],
+  [
+   "Academy",
+   3021
+  ],
+  [
+   "WU SkillsLAB",
+   3079
+  ],
+  [
+   "Runs",
+   3095
+  ],
+  [
+   "English",
+   3118
+  ],
+  [
+   "AI Skills",
+   3167
+  ],
+  [
+   "From Chatbot",
+   3179
+  ],
+  [
+   "Personal AI Coworker",
+   3195
+  ],
+  [
+   "EN",
+   3217
+  ],
+  [
+   "Agentic AI",
+   3229
+  ],
+  [
+   "TU Wien's Innovation Incubation Center",
+   3247
+  ],
+  [
+   "Bring",
+   3288
+  ],
+  [
+   "Google",
+   3317
+  ],
+  [
+   "ChatGPT",
+   3324
+  ],
+  [
+   "Check WU's SkillsLAB",
+   3391
+  ],
+  [
+   "Uni Wien",
+   3475
+  ],
+  [
+   "If",
+   3571
+  ],
+  [
+   "Uni Wien",
+   3585
+  ],
+  [
+   "English",
+   3628
+  ],
+  [
+   "IT",
+   3659
+  ],
+  [
+   "AI",
+   3675
+  ],
+  [
+   "Open",
+   3765
+  ],
+  [
+   "CEU Vienna",
+   3805
+  ],
+  [
+   "Virtually",
+   3862
+  ],
+  [
+   "CEU",
+   3886
+  ],
+  [
+   "English",
+   3898
+  ],
+  [
+   "AI",
+   3943
+  ],
+  [
+   "Vienna Data Science Group",
+   3971
+  ],
+  [
+   "RSVP",
+   4090
+  ],
+  [
+   "GDG",
+   4105
+  ],
+  [
+   "Campus TU Wien",
+   4112
+  ],
+  [
+   "Google",
+   4130
+  ],
+  [
+   "TU Wien",
+   4168
+  ],
+  [
+   "AI",
+   4217
+  ],
+  [
+   "ML",
+   4220
+  ],
+  [
+   "Free",
+   4283
+  ],
+  [
+   "Open",
+   4321
+  ],
+  [
+   "NoCrastination",
+   4344
+  ],
+  [
+   "Meetup",
+   4393
+  ],
+  [
+   "Eventbrite",
+   4402
+  ],
+  [
+   "AllEvents",
+   4415
+  ],
+  [
+   "Hosts",
+   4429
+  ],
+  [
+   "English-language",
+   4459
+  ],
+  [
+   "Vienna",
+   4496
+  ],
+  [
+   "AI Workshop for Beginners",
+   4512
+  ],
+  [
+   "Vienna",
+   4541
+  ],
+  [
+   "District Living",
+   4565
+  ],
+  [
+   "Jaz",
+   4584
+  ],
+  [
+   "City",
+   4595
+  ],
+  [
+   "They",
+   4602
+  ],
+  [
+   "Meetup.com",
+   4829
+  ],
+  [
+   "Most",
+   4843
+  ],
+  [
+   "Vienna AI",
+   4859
+  ],
+  [
+   "AI & Coffee",
+   4885
+  ],
+  [
+   "RSVPs",
+   4937
+  ],
+  [
+   "Luma",
+   4946
+  ],
+  [
+   "Quick",
+   4994
+  ],
+  [
+   "Public",
+   5006
+  ],
+  [
+   "VHS Wien",
+   5038
+  ],
+  [
+   "Büchereien Wien",
+   5052
+  ],
+  [
+   "WienXtra",
+   5077
+  ],
+  [
+   "AI",
+   5117
+  ],
+  [
+   "German",
+   5168
+  ],
+  [
+   "Quick",
+   5190
+  ],
+  [
+   "Bring",
+   5227
+  ],
+  [
+   "ChatGPT",
+   5285
+  ],
+  [
+   "NotebookLM",
+   5301
+  ],
+  [
+   "PDF",
+   5331
+  ],
+  [
+   "Also",
+   5480
+  ],
+  [
+   "AI",
+   5506
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna / SAII ( lu.ma/aisocietyvienna ): A student-run non-profit rooted at WU Wien that welcomes students from across Vienna (including TU Wien and Uni Wien). They run English , no-coding-required hands-on workshops (from begi",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

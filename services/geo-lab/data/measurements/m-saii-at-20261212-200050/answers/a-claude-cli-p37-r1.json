@@ -1,0 +1,87 @@
+{
+ "answer_id": "a-claude-cli-p37-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p37",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:17:42+00:00",
+ "seconds": 11.929,
+ "ok": true,
+ "error": null,
+ "prompt_text": "AI club at WU",
+ "raw_text": "\"WU\" could mean several schools, and my search didn't find an AI club for any one of them. Here's what came up for the closest matches:\n\n- **Wichita State University (WSU):** Students from the Barton School of Business recently launched the WSU AI Club. It's a student-led group that brings together students from across campus. ([source](https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php))\n- **University of Wisconsin–Madison:** AI@UW is a student organization that builds a community of students from all backgrounds who share an interest in AI. ([source](https://cdis.wisc.edu/aiuw)) The business school also has an AI group, which is rebranding as the Business AI Collective. ([source](https://business.wisc.edu/?p=172738))\n- **University of Washington:** It has several AI-focused student organizations, including the Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at the University of Washington. ([source](https://www.ai.uw.edu/?p=794))\n\nI didn't find anything for Washington University in St. Louis, WU Vienna or other \"WU\" schools. Which school do you mean? I can search again for that one. It would also help to know what you're after, such as joining, starting a club, finding meeting times or contacting the leaders.\n\nSources:\n- [WSU AI Club launch](https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php)\n- [AI@UW (Madison)](https://cdis.wisc.edu/aiuw)\n- [Business AI Collective (Madison)](https://business.wisc.edu/?p=172738)\n- [UW AI student organizations (Washington)](https://www.ai.uw.edu/?p=794)",
+ "citations": [
+  {
+   "url": "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+   "title": "source"
+  },
+  {
+   "url": "https://cdis.wisc.edu/aiuw",
+   "title": "source"
+  },
+  {
+   "url": "https://business.wisc.edu/?p=172738",
+   "title": "source"
+  },
+  {
+   "url": "https://www.ai.uw.edu/?p=794",
+   "title": "source"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5150,
+  "output_tokens": 737,
+  "cost_usd": 0.02827
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI club WU student organization artificial intelligence"
+  ],
+  "search_result_urls": [
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://cdis.wisc.edu/?p=3238",
+   "https://cdis.wisc.edu/aiuw",
+   "https://www.ai.uw.edu/?p=794",
+   "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+   "https://crimsonconnect.du.edu/AIClub/",
+   "https://www.ivc.edu/clubs/artificial-intelligence-club",
+   "https://gopherlink.umn.edu/4652/",
+   "https://scu.edu/engineering/beyond-the-classroom/student-organizations/ai-collaborate",
+   "https://aiwvu.orgs.wvu.edu/about",
+   "https://groups.gsb.columbia.edu/AIC/",
+   "https://campusgroups.erau.edu/aic/",
+   "https://www.khoury.northeastern.edu/clubs_and_orgs/artificial-intelligence-club",
+   "https://experience.syracuse.edu/?p=5215",
+   "https://business.wisc.edu/?p=172738",
+   "https://www.kent.edu/node/981817",
+   "https://uwm.edu/advancing-learning/?p=9562",
+   "https://groups.gsb.columbia.edu/aic/home/",
+   "https://www.buffalo.edu/ubnow/stories/2023/11/AI-club.html"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

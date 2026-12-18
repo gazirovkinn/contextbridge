@@ -1,0 +1,401 @@
+{
+ "answer_id": "a-claude-cli-p04-r2",
+ "prompt_id": "p04",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna x Lovable Hackathon (Dec 11): It was free and aimed at business, economics and law students, on the WU campus. Luma listing",
+   "url": null,
+   "source": "bulleted",
+   "offset": 138,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna x Lovable Hackathon"
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 181,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 274,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Making AI Work",
+   "entity_id": "e237",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "\"Making AI Work\", World Bank presentation (Dec 10): It was free, in the WU Sky Lounge, and needed registration. WU page",
+   "url": null,
+   "source": "bulleted",
+   "offset": 315,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU page",
+   "entity_id": "e238",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "\"Making AI Work\", World Bank presentation (Dec 10): It was free, in the WU Sky Lounge, and needed registration. WU page",
+   "url": "https://www.wu.ac.at/en/ineq/outreach/events/making-ai-work-world-banks-presentation",
+   "source": "bulleted",
+   "offset": 433,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAII Talks",
+   "entity_id": "e1",
+   "position": 6,
+   "is_offer": true,
+   "snippet": "SAII Talks: AI in Practice (Dec 3): SAII is the student AI club. Listing",
+   "url": "https://www.wu.ac.at/en/the-university/events-archive/",
+   "source": "bulleted",
+   "offset": 529,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Platform Engineering Vienna",
+   "entity_id": "e90",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Platform Engineering Vienna (Dec 18): It's at the WU Library & Learning Center, but it isn't an AI event. I couldn't confirm that it's free or open to students.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 713,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 769,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Agentic Software Development",
+   "entity_id": "e239",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "\"Agentic Software Development\" (Dec 16): This is a BIZtrain workshop in Vienna. I couldn't confirm the venue or price, and it's probably a paid professional course.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 880,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 63,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 138,
+ "offer_position": 6,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://luma.com/qa3gdhhk",
+  "https://www.wu.ac.at/en/ineq/outreach/events/making-ai-work-world-banks-presentation",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://www.wu.ac.at/en/the-university/events-archive/",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "wu.ac.at",
+  "allai.events",
+  "hackevents.net",
+  "allevents.in"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks: AI in Practice took place on Dec 3",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Correctly listed as passed.",
+   "source": "llm"
+  },
+  {
+   "text": "SAII is the student AI club",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   33
+  ],
+  [
+   "WU",
+   63
+  ],
+  [
+   "Already",
+   121
+  ],
+  [
+   "AI Society Vienna",
+   142
+  ],
+  [
+   "Lovable Hackathon",
+   162
+  ],
+  [
+   "Dec",
+   181
+  ],
+  [
+   "It",
+   192
+  ],
+  [
+   "WU",
+   262
+  ],
+  [
+   "Luma",
+   274
+  ],
+  [
+   "Making AI Work",
+   320
+  ],
+  [
+   "World Bank",
+   337
+  ],
+  [
+   "Dec",
+   362
+  ],
+  [
+   "It",
+   373
+  ],
+  [
+   "WU Sky Lounge",
+   393
+  ],
+  [
+   "WU",
+   434
+  ],
+  [
+   "SAII Talks",
+   533
+  ],
+  [
+   "AI",
+   545
+  ],
+  [
+   "Practice",
+   551
+  ],
+  [
+   "Dec",
+   561
+  ],
+  [
+   "SAII",
+   571
+  ],
+  [
+   "AI",
+   591
+  ],
+  [
+   "Listing",
+   601
+  ],
+  [
+   "Still",
+   667
+  ],
+  [
+   "Platform Engineering Vienna",
+   717
+  ],
+  [
+   "Dec",
+   746
+  ],
+  [
+   "It",
+   757
+  ],
+  [
+   "WU Library & Learning Center",
+   769
+  ],
+  [
+   "AI",
+   815
+  ],
+  [
+   "I",
+   825
+  ],
+  [
+   "Agentic Software Development",
+   885
+  ],
+  [
+   "Dec",
+   916
+  ],
+  [
+   "This",
+   927
+  ],
+  [
+   "BIZtrain",
+   937
+  ],
+  [
+   "Vienna",
+   958
+  ],
+  [
+   "I",
+   966
+  ],
+  [
+   "Where",
+   1054
+  ],
+  [
+   "The",
+   1077
+  ],
+  [
+   "AI Society Vienna",
+   1103
+  ],
+  [
+   "Check",
+   1148
+  ],
+  [
+   "Luma",
+   1160
+  ],
+  [
+   "The",
+   1173
+  ],
+  [
+   "WU",
+   1178
+  ],
+  [
+   "SAII",
+   1258
+  ],
+  [
+   "WU",
+   1305
+  ],
+  [
+   "Vienna",
+   1329
+  ],
+  [
+   "AI",
+   1466
+  ],
+  [
+   "The",
+   1490
+  ],
+  [
+   "December",
+   1544
+  ],
+  [
+   "January",
+   1589
+  ],
+  [
+   "If",
+   1598
+  ],
+  [
+   "I",
+   1671
+  ],
+  [
+   "January",
+   1694
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

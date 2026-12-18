@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p21-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p21",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:45:37+00:00",
+ "seconds": 121.252,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI-Studierendenverein in Wien gesucht, der über mehrere Semester einen klaren Lernweg bietet und nicht nur einzelne Vorträge. Was gibt es da?",
+ "raw_text": "Ehrlich vorweg: Einen klassischen Wiener Studierendenverein mit einem **festen, mehrsemestrig durchgetakteten Lehrplan** (z. B. Semester 1 → Grundlagen, Semester 2 → Deep Learning, Semester 3 → Spezialisierung) gibt es so in Wien derzeit **nicht** in strenger Kursform. \n\nEs gibt aber **drei Richtungen**, die über lose Einzelvorträge hinausgehen und entweder einen **klaren Stufen-Lernpfad** oder eine **mehrsemestrige Progression über echte Projekte** bieten:\n\n---\n\n### 1. Klarer Stufen-Lernweg (anwendungs- & tool-orientiert)\n* **AI Society Vienna / SAII** (*Solutions for AI Integration*, `aisocietyvienna.tech` / `saii.at`)\n  * **Basis:** Eingetragener, gemeinnütziger Studierendenverein an der **WU Wien** (2026 gegründet, Mitgliedschaft kostenlos).\n  * **Der Lernweg:** Kommt einem strukturierten Curriculum am nächsten – allerdings nicht nach Semestern, sondern über ein **5-Level-System** auf `saii.at` plus begleitende Hands-on-Workshops und Hackathons:\n    * **Level 1 (User):** Prompting & KI im Studienalltag\n    * **Level 2 (Advanced):** Fortgeschrittene Assistenten & KI-Videotools\n    * **Level 3 (Developer):** Workflow-Automatisierungen (z. B. mit n8n), Apps & „Vibe Coding“\n    * **Level 4 (Applied Integrations):** Spezialisierte Tracks für *Marketing, Finance, Consulting, Logistics, Entrepreneurship* und *HR*\n    * **Level 5 (Cutting Edge):** Multi-Agent-Systeme, Ontologien & Company Brains\n  * **Geeignet für:** Studierende (auch ohne Informatik-Hintergrund), die systematisch von der Alltagsnutzung bis zu eigenen Automatisierungen/Agenten aufbauen wollen.\n\n---\n\n### 2. Mehrsemestriger Lernweg über Praxisprojekte (technisch / ML & Engineering)\nWenn du **tiefes technisches Machine Learning, Computer Vision oder Reinforcement Learning** über mehrere Semester hinweg lernen willst, läuft das in Wien eher über **langfristige Engineering-Teams** statt über Workshop-Serien:\n\n* **TU Wien Robotics Club (TUWRC)** (`tuwrc.at`)\n  * **Ansatz:** Studentischer Deep-Tech-Club an der TU Wien mit Fokus auf **AI/ML, Robotik und Hardware** (inkl. eigenem Makerspace/Lab-Zugang).\n  * **Struktur:** Aktive Mitglieder durchlaufen zu Semesterbeginn ein Onboarding/Auswahlverfahren und arbeiten dann oft **über mehrere Semester** in festen Teams (z. B. an humanoiden Robotern, Drohnen, autonomen Systemen oder Virtual Robotics mit Reinforcement Learning & Vision-Language-Action-Modellen), begleitet von technischen Workshops und Mentoring.\n* **TU Wien Racing (Driverless) & F1TENTH / TU Wien Space Team** (`tuwienracing.at`, `spaceteam.at`)\n  * **Ansatz:** Studentische Wettbewerbs- und Rennteams. Im Driverless- bzw. Autonomie-Bereich entwickelst du über mehrere Semester in spezialisierten Subteams (z. B. Sensorik/Computer Vision, Pfadplanung, Steuerung) echte KI- und Autonomie-Pipelines – häufig eng verzahnt mit TU-Lehrveranstaltungen wie *Autonomous Racing Cars*.\n\n---\n\n### 3. Weitere Formate mit Struktur (falls die obigen nicht ganz passen)\n* **innovAIte** (`innovaite.at`): Studentische Initiative / Verein in Wien rund um KI und digitale Innovation. Statt Einzelvorträgen arbeitest du dort kontinuierlich in internen **Departments** an laufenden Projekten, Case Studies und Workshops (Fokus liegt auf Anwendung und Innovation, weniger auf tiefer ML-Programmierung).\n* **Safe AI Austria** (`safeaiaustria.org`) / **Effective Altruism Austria** (`ea-austria.org`): Wenn es um **AI Safety & Alignment** geht – in Wien gibt es Symposien und Reading Groups (Lesekreise zu Safety-Papern) sowie den Anschluss an strukturierte, mehrwöchige Remote-/Europa-Fellowships (wie *ARENA* oder *SPAR*).\n* **Young AI Leaders Austria – Vienna Hub** (`youngaileaders.at`): Nachwuchsnetzwerk (18–30 Jahre, u. a. beim Hub von *AI Factory Austria / AI:AT*), das längerfristige Projekte in den Bereichen KI-Bildung, Governance und KMU-Praxis umsetzt.\n\n---\n\n**Kurz zur Einordnung:**  \n* Willst du **ohne tiefen Mathe-/CS-Fokus** in klaren Levels KI-Tools, Automatisierungen und Agenten lernen → schau dir **AI Society Vienna / SAII** an.  \n* Willst du **technisch tief in ML/Code/Robotik** einsteigen und über mehrere Semester an einem System wachsen → schau dir **TUWRC** oder **TU Wien Racing (Driverless)** an.  \n\nWenn du sagst, in welche Richtung es gehen soll (eher **Business/Anwendung/Agents** oder **technisches ML/Deep Learning**) und an welcher Uni du bist, kann ich das noch genauer eingrenzen.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 72878,
+  "output_tokens": 8422,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 119.136916,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

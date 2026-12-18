@@ -1,0 +1,271 @@
+{
+ "answer_id": "a-claude-cli-p38-r1",
+ "prompt_id": "p38",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Applied AI Network: Es veranstaltet Events rund um angewandte KI, und die vergangenen Termine sind online einsehbar.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 267,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU matters",
+   "entity_id": null,
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU matters: Die Reihe hatte KI-Veranstaltungen, zum Beispiel „KI kontrovers!“ und „KI – Fluch oder Segen?“.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 390,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI in Action Hackathon: Das Innovation Office der WU veranstaltet ihn.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 504,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Das Innovation Office",
+   "entity_id": "e97",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Das Innovation Office der WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 534,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 57,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 5,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 267,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+  "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+  "https://www.wu.ac.at/wumatters/terminkalender/details/detail/ki-kontrovers",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025"
+ ],
+ "cited_domains": [
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Studierendenclub",
+   16
+  ],
+  [
+   "KI Club",
+   41
+  ],
+  [
+   "WU Wien",
+   57
+  ],
+  [
+   "In",
+   75
+  ],
+  [
+   "Suchergebnissen",
+   82
+  ],
+  [
+   "Das",
+   119
+  ],
+  [
+   "Suche",
+   169
+  ],
+  [
+   "Club-Seiten",
+   193
+  ],
+  [
+   "Detail",
+   214
+  ],
+  [
+   "Was",
+   231
+  ],
+  [
+   "WU",
+   245
+  ],
+  [
+   "Thema KI",
+   252
+  ],
+  [
+   "Applied AI Network",
+   271
+  ],
+  [
+   "Es",
+   293
+  ],
+  [
+   "Events",
+   309
+  ],
+  [
+   "KI",
+   335
+  ],
+  [
+   "Termine",
+   359
+  ],
+  [
+   "WU",
+   394
+  ],
+  [
+   "Die Reihe",
+   408
+  ],
+  [
+   "KI-Veranstaltungen",
+   424
+  ],
+  [
+   "Beispiel",
+   448
+  ],
+  [
+   "KI",
+   458
+  ],
+  [
+   "KI",
+   479
+  ],
+  [
+   "Fluch",
+   484
+  ],
+  [
+   "Segen",
+   495
+  ],
+  [
+   "AI",
+   508
+  ],
+  [
+   "Action Hackathon",
+   514
+  ],
+  [
+   "Das Innovation Office der WU",
+   534
+  ],
+  [
+   "Student Clubs",
+   585
+  ],
+  [
+   "Die",
+   602
+  ],
+  [
+   "Übersicht",
+   617
+  ],
+  [
+   "Clubs",
+   651
+  ],
+  [
+   "Dort",
+   658
+  ],
+  [
+   "KI-bezogenen Club",
+   694
+  ],
+  [
+   "Namen",
+   742
+  ],
+  [
+   "AI Club",
+   761
+  ],
+  [
+   "Wenn Sie",
+   772
+  ],
+  [
+   "Sie",
+   796
+  ],
+  [
+   "Club",
+   825
+  ],
+  [
+   "Events",
+   843
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

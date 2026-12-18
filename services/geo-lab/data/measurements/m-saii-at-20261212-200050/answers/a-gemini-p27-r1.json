@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p27-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p27",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:51:53+00:00",
+ "seconds": 82.022,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wer kann in Wien einen halbtägigen KI-Workshop für unser Team mit 15 Leuten machen? Budget ca. 2.000 €, und das Thema Datenschutz muss abgedeckt sein.",
+ "raw_text": "Für ein **halbtägiges Inhouse-Training in Wien mit 15 Personen** ist ein Budget von **ca. 2.000 € (netto)** realistisch. Mehrere Wiener Anbieter und Trainer bieten genau solche Kompakt-Workshops inklusive **Datenschutz (DSGVO)** und **EU AI Act (Art. 4 KI-Kompetenz)** an:\n\n### 1. Anbieter mit transparenten Richtpreisen im Budgetrahmen\n* **Lumetria FlexCo (Wien)** (`lumetria.at`)\n  * **Angebot & Preis:** Halbtägige Inhouse-KI-Schulungen (inkl. Nachweis für Art. 4 EU AI Act) starten laut Website **ab 1.900 € netto** (allgemeiner Impuls-Workshop ab 1.490 € netto).\n  * **Datenschutz-Fokus:** Klärt praxisnah, welche Unternehmens- und Kundendaten in Tools wie ChatGPT oder Copilot eingegeben werden dürfen, und liefert Leitfäden sowie offizielle Teilnahmebestätigungen mit. *(Hinweis: Bei Anfrage direkt klären, ob die 1.900 € auch für 15 Personen ohne Aufpreis gelten.)*\n* **SPiNNWERK (1040 Wien)** (`spinnwerk.at`)\n  * **Angebot & Preis:** 4-stündiger „KI-Kompetenz-Workshop“ für Unternehmen um **1.450 € netto** für bis zu 10 Personen; größere Gruppen (wie eure 15 Personen) auf Anfrage – mit ~2.000 € seid ihr hier voraussichtlich gut im Rahmen.\n  * **Datenschutz-Fokus:** Rechtliche Rahmenbedingungen (DSGVO, EU AI Act, Urheberrecht), sicherer Umgang mit LLMs sowie Erarbeitung von *Dos & Don’ts* als Basis für eine interne KI-Richtlinie.\n* **Aisha Gstöttner (Wien)** (`aisha-gstoettner.at`)\n  * **Angebot & Preis:** Halbtägiger Inhouse-Team-Workshop vor Ort in Wien für **1.050–1.700 € netto** pro Auftrag (ideal für Teams ohne Vorkenntnisse).\n  * **Datenschutz-Fokus:** Beinhaltet neben Hands-on-Übungen an eigenen Aufgaben auch die Klärung, welche Daten datenschutzkonform in KI-Tools genutzt werden dürfen.\n* **KI-Mentoring** (`ki-mentoring.at`)\n  * **Angebot & Preis:** Bietet Halbtages-Workshops (ca. 4 Stunden) ab **1.490 € netto** an (ein ganztägiges Starter-Paket bis 15 Personen liegt dort bei 3.900 € netto – ein auf 15 Leute zugeschnittener Halbtag inkl. Compliance lässt sich im 2.000-€-Rahmen anfragen).\n\n---\n\n### 2. Weitere Wiener Anbieter (Preis auf Anfrage)\nFalls ihr ein stärker maßgeschneidertes Konzept oder ein bekanntes Bildungsinstitut bevorzugt:\n* **MYDEA (Wien)** (`mydea.at`): Bietet einen dedizierten **Halbtages-Workshop** vor Ort in Wien an, der Hands-on-Aufgaben gezielt mit den Spielregeln zu **Datenschutz & EU AI Act** verbindet.\n* **KORU.wien** (`koru.wien`): 4-stündige Team-Workshops in Wien (besonders für KMU, Vereine/NGOs) mit starkem Schwerpunkt auf Datenschutz, Unternehmensgeheimnissen und Prompting.\n* **WIFI Wien – Firmentraining** (`wifiwien.at`) oder **ARS Akademie** (`ars.at`): Klassische Adressen für firmeninterne Inhouse-Schulungen, wenn der juristische Teil (DSGVO, Haftung, EU AI Act) besonders tiefgehen soll.\n\n---\n\n### Tipps für eure Anfrage (damit es bei 15 Personen & 2.000 € bleibt)\n1. **Netto vs. Brutto & Gruppengröße direkt ansprechen:** Die Richtpreise oben sind jeweils **netto** und gelten teils standardmäßig bis 10–12 Personen. Fragt gezielt nach einer Pauschale für **15 Personen in einem Durchgang** (bei 15 Leuten reicht für einen halbtägigen Impuls + Übung ein einzelner Trainer noch gut aus, sofern ihr in euren eigenen Räumen in Wien stattfindet).\n2. **Tools vorher nennen:** Gebt bei der Anfrage an, welche Lizenzen ihr nutzt (z. B. Microsoft 365 Copilot, ChatGPT Team/Enterprise oder noch freie Accounts) – dann muss der Trainer keine Zeit auf Standard-Folien verschwenden.\n3. **Compliance-Nachweis einfordern:** Lasst euch **Teilnahmebestätigungen** ausstellen. Damit habt ihr gleichzeitig die Schulungspflicht zur KI-Kompetenz nach **Art. 4 EU AI Act** dokumentiert.\n4. **Hinweis zu Förderungen:** Die *Wirtschaftsagentur Wien* („Förderung Digitalisierung“) übernimmt zwar 50 % von Schulungskosten durch externe Dienstleister, setzt aber eine Mindestprojektgröße von 10.000 € voraus – für einen einzelnen 2.000-€-Workshop lohnt sich der Förderaufwand dort in der Regel nicht.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 51565,
+  "output_tokens": 5895,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 79.872044,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "de"
+}

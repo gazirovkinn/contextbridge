@@ -1,0 +1,669 @@
+{
+ "answer_id": "a-gemini-p04-r2",
+ "prompt_id": "p04",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "bulleted",
+   "offset": 492,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 664,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 696,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 806,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "District Living",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1293,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Donau-City-Straße",
+   "entity_id": "e492",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Donau-City-Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Jaz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1465,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1531,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1542,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VIBE CODE WEDNESDAY",
+   "entity_id": "e63",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "VIBE CODE WEDNESDAY at weXelerate Plaza",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1797,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "weXelerate Plaza",
+   "entity_id": "e489",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "VIBE CODE WEDNESDAY at weXelerate Plaza",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1826,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Plaza",
+   "entity_id": "e776",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Xelerate Plaza",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1839,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Praterstraße",
+   "entity_id": "e777",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Praterstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1950,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Austria's",
+   "entity_id": "e490",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "*Tip:* You can also keep an eye on AI Society Vienna (aisocietyvienna.tech) for newly added WU student sessions, or check Digital Austria's free „Digital Überall“ AI workshops (digitalaustria.gv.at/ko",
+   "url": null,
+   "source": "prose",
+   "offset": 2298,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Austria",
+   "entity_id": "e20",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Digital Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2300,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 141,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "IB Club AI Workshop",
+   "entity_id": "e488",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Based on web search results for December 12–31, 2026, there is no remaining student-exclusive, classroom-style AI workshop listed at WU for the rest of the month (two WU student events—the IB Club AI ",
+   "url": null,
+   "source": "prose",
+   "offset": 197,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 224,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Based on web search results for December 12–31, 2026, there is no remaining student-exclusive, classroom-style AI workshop listed at WU for the rest of the month (two WU student events—the IB Club AI ",
+   "url": null,
+   "source": "prose",
+   "offset": 235,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna x Lovable Hackathon"
+  },
+  {
+   "name_raw": "ÖH WU",
+   "entity_id": "e180",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Based on web search results for December 12–31, 2026, there is no remaining student-exclusive, classroom-style AI workshop listed at WU for the rest of the month (two WU student events—the IB Club AI ",
+   "url": null,
+   "source": "prose",
+   "offset": 307,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 492,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Based",
+   0
+  ],
+  [
+   "December",
+   34
+  ],
+  [
+   "AI",
+   117
+  ],
+  [
+   "WU",
+   141
+  ],
+  [
+   "WU",
+   175
+  ],
+  [
+   "IB Club AI Workshop",
+   199
+  ],
+  [
+   "Dec",
+   224
+  ],
+  [
+   "AI Society Vienna",
+   237
+  ],
+  [
+   "Lovable Hackathon",
+   257
+  ],
+  [
+   "Dec",
+   280
+  ],
+  [
+   "ÖH WU",
+   309
+  ],
+  [
+   "AI",
+   326
+  ],
+  [
+   "December",
+   355
+  ],
+  [
+   "However",
+   367
+  ],
+  [
+   "AI",
+   397
+  ],
+  [
+   "Closest",
+   445
+  ],
+  [
+   "WU Campus",
+   456
+  ],
+  [
+   "Hackathon",
+   467
+  ],
+  [
+   "Build Event",
+   479
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   496
+  ],
+  [
+   "When",
+   528
+  ],
+  [
+   "Friday",
+   536
+  ],
+  [
+   "December",
+   544
+  ],
+  [
+   "AM",
+   578
+  ],
+  [
+   "PM",
+   600
+  ],
+  [
+   "PM",
+   608
+  ],
+  [
+   "PM",
+   643
+  ],
+  [
+   "Where",
+   653
+  ],
+  [
+   "WU Library & Learning Center",
+   664
+  ],
+  [
+   "Welthandelsplatz",
+   696
+  ],
+  [
+   "Wien",
+   721
+  ],
+  [
+   "WU",
+   740
+  ],
+  [
+   "Cost",
+   757
+  ],
+  [
+   "Free",
+   765
+  ],
+  [
+   "Luma",
+   806
+  ],
+  [
+   "Note",
+   894
+  ],
+  [
+   "This",
+   902
+  ],
+  [
+   "AI",
+   923
+  ],
+  [
+   "Next Hands-On Beginner AI Workshop",
+   1093
+  ],
+  [
+   "Nearby",
+   1128
+  ],
+  [
+   "AI Workshop for Beginners",
+   1139
+  ],
+  [
+   "Vienna",
+   1168
+  ],
+  [
+   "AI",
+   1180
+  ],
+  [
+   "When",
+   1208
+  ],
+  [
+   "Tuesday",
+   1216
+  ],
+  [
+   "December",
+   1225
+  ],
+  [
+   "PM",
+   1249
+  ],
+  [
+   "PM CET",
+   1259
+  ],
+  [
+   "Where",
+   1272
+  ],
+  [
+   "Listed",
+   1281
+  ],
+  [
+   "District Living",
+   1293
+  ],
+  [
+   "Floor",
+   1317
+  ],
+  [
+   "Donau-City-Straße",
+   1324
+  ],
+  [
+   "Wien",
+   1350
+  ],
+  [
+   "Danube",
+   1368
+  ],
+  [
+   "Kaisermühlen",
+   1380
+  ],
+  [
+   "VIC",
+   1393
+  ],
+  [
+   "WU",
+   1424
+  ],
+  [
+   "One",
+   1431
+  ],
+  [
+   "Jaz",
+   1465
+  ],
+  [
+   "City",
+   1476
+  ],
+  [
+   "Wien",
+   1489
+  ],
+  [
+   "Eventbrite",
+   1531
+  ],
+  [
+   "AllEvents",
+   1542
+  ],
+  [
+   "Cost",
+   1587
+  ],
+  [
+   "Free",
+   1595
+  ],
+  [
+   "BYO",
+   1601
+  ],
+  [
+   "Note",
+   1619
+  ],
+  [
+   "General",
+   1627
+  ],
+  [
+   "AI",
+   1693
+  ],
+  [
+   "Nearby Free Weekly AI Build",
+   1751
+  ],
+  [
+   "Night",
+   1779
+  ],
+  [
+   "Wien",
+   1791
+  ],
+  [
+   "VIBE CODE WEDNESDAY",
+   1801
+  ],
+  [
+   "Xelerate Plaza",
+   1830
+  ],
+  [
+   "When",
+   1853
+  ],
+  [
+   "Wednesday",
+   1861
+  ],
+  [
+   "December",
+   1872
+  ],
+  [
+   "Wednesdays",
+   1901
+  ],
+  [
+   "Where",
+   1941
+  ],
+  [
+   "Praterstraße",
+   1950
+  ],
+  [
+   "Wien",
+   1971
+  ],
+  [
+   "Leopoldstadt",
+   1977
+  ],
+  [
+   "Schwedenplatz",
+   1996
+  ],
+  [
+   "WU",
+   2030
+  ],
+  [
+   "Cost",
+   2040
+  ],
+  [
+   "Free",
+   2048
+  ],
+  [
+   "BYO",
+   2054
+  ],
+  [
+   "Note",
+   2072
+  ],
+  [
+   "Open",
+   2080
+  ],
+  [
+   "AI",
+   2121
+  ],
+  [
+   "Tip",
+   2171
+  ],
+  [
+   "You",
+   2177
+  ],
+  [
+   "AI Society Vienna",
+   2207
+  ],
+  [
+   "WU",
+   2268
+  ],
+  [
+   "Digital Austria",
+   2300
+  ],
+  [
+   "Digital Überall",
+   2326
+  ],
+  [
+   "AI",
+   2343
+  ],
+  [
+   "Vienna",
+   2450
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Based on web search results for December 12–31, 2026, there is no remaining student-exclusive, classroom-style AI workshop listed at WU for the rest of the month (two WU student events—the IB Club AI Workshop on Dec 10 and AI Society Vienna",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

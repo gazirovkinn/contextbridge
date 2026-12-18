@@ -1,0 +1,80 @@
+{
+ "answer_id": "a-claude-cli-p12-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p12",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:18:58+00:00",
+ "seconds": 23.496,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was ist SAII (saii.at) in Wien, was bieten die an, was kostet es und wann ist der nächste Termin?",
+ "raw_text": "**Kurz gesagt:** Eine gesicherte Antwort auf alles habe ich nicht gefunden. Eine offizielle Seite von saii.at kam in keiner Suche vor. Die Angaben unten stammen aus einem Veranstaltungsportal und sind deshalb nur ein Hinweis.\n\n**Was SAII wahrscheinlich ist**\n- SAII scheint der Studierenden-KI-Club der WU Wien zu sein. Das schließe ich aus einem Eintrag auf einem Eventportal. Dass saii.at dessen Website ist, konnte ich nicht bestätigen.\n- Der einzige Treffer ist **„SAII Talks: AI in Practice\"**. Das ist ein Vortrags- und Seminarabend dazu, wie man KI im Geschäftsalltag anwendet. Er richtet sich vor allem an WU-Studierende.\n\n**Kosten**\n- Der Eintritt zu diesem Event war laut Eintrag frei. Die Plätze waren begrenzt.\n- Zu einer Mitgliedschaft oder zu anderen Angeboten habe ich keine Preise gefunden.\n\n**Nächster Termin**\n- Das gefundene Event fand am **3. Dezember 2026** (18:00–21:30 Uhr, vor Ort an der WU) statt. Es ist also schon vorbei, denn heute ist der 12. Dezember 2026.\n- Einen späteren Termin habe ich nicht gefunden. Aktuelle Termine stehen am ehesten auf den SAII-Kanälen selbst, also auf saii.at, Instagram oder LinkedIn. Auch die WU-Seiten für Studierendeninitiativen können helfen.\n\n**Andere Treffer mit ähnlichem Namen**\nDiese Treffer gehören vermutlich nicht zu dem, was du suchst:\n- Sai CookArt, ein vietnamesisches Restaurant im 12. Bezirk.\n- Das Sathya Sai Zentrum im 4. Bezirk.\n- Die SAI Immobilien Investment GmbH im 1. Bezirk.\n\nWenn du mir sagst, woher du SAII kennst (Flyer, Social Media, Uni), kann ich gezielter weitersuchen.\n\nQuellen:\n- [SAII Talks: AI in Practice 2026 – allai.events](https://allai.events/event/saii-talks-ai-in-practice)\n- [AI Events in Wien 2026–2027 – allai.events](https://allai.events/events/city/wien)\n- [Sai CookArt](https://sai-cookart.at/)\n- [Sathya Sai Zentrum – Yelp](https://www.yelp.com/biz/sathya-sai-zentrum-wien)\n- [SAI Immobilien Investment GmbH – evi.gv.at](https://www.evi.gv.at/f/502322i)",
+ "citations": [
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "SAII Talks: AI in Practice 2026 – allai.events"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "AI Events in Wien 2026–2027 – allai.events"
+  },
+  {
+   "url": "https://sai-cookart.at/",
+   "title": "Sai CookArt"
+  },
+  {
+   "url": "https://www.yelp.com/biz/sathya-sai-zentrum-wien",
+   "title": "Sathya Sai Zentrum – Yelp"
+  },
+  {
+   "url": "https://www.evi.gv.at/f/502322i",
+   "title": "SAI Immobilien Investment GmbH – evi.gv.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 9254,
+  "output_tokens": 1510,
+  "cost_usd": 0.051385
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "SAII saii.at Wien",
+   "SAII Wien Künstliche Intelligenz Verein Kurs Event Termin"
+  ],
+  "search_result_urls": [
+   "https://www.evi.gv.at/f/502322i",
+   "https://www.lieferando.at/en/menu/sai-cookart",
+   "https://www.lieferando.at/speisekarte/sai-cookart",
+   "https://www.yelp.com/biz/sathya-sai-zentrum-wien",
+   "https://wanderlog.com/place/details/11648214/sai-cookart",
+   "https://www.saicookart-wien.at/contact",
+   "https://www.saicookart-wien.at/",
+   "https://sai-cookart.at/",
+   "https://sai-cookart.at/delivery/",
+   "https://www.wifiwien.at/kurs/28108x-intensivkurs-kuenstliche-intelligenz-in-der-wirtschaft",
+   "https://kalender.seniorinnen.wien/event/kurs-was-ist-kuenstliche-intelligenz/2026-10-02/",
+   "https://kalender.seniorinnen.wien/event/kurs-was-ist-ki-und-wie-kann-sie-mir-im-alltag-nuetzlich-sein/",
+   "https://kalender.seniorinnen.wien/event/kurs-ki-fuer-alle/",
+   "https://www.wifiwien.at/kurs/28120x-ki-fuehrerschein",
+   "https://allai.events/events/city/wien",
+   "https://www.wiwi-online.de/Veranstaltungen/24745/AI+Advanced+%7C+KI-Schulung+mit+Zertifizierung",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://www.asai.ac.at/en/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "brand_probe",
+ "intent_id": "i4",
+ "language": "de"
+}

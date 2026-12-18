@@ -1,0 +1,57 @@
+baseline: 52 tests, failing: []
+M01 killed    no clickable trace element (span instead of button)  <- test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='first_place_rate'), test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='mention_rate'), test_c5_headline_per_engine_and_intent (group='by_intent', key='i1', metric='first_place_rate')
+M02 killed    num_ids dropped from trace buttons  <- test_traceability_on_real_report, avg_position'), citation_rate')
+M03 killed    JS: drawer lists every answer, not the metric's den_ids  <- test_drawer_js_shows_exactly_den_ids
+M04 killed    JS: numerator membership inverted  <- test_drawer_js_shows_exactly_den_ids
+M05 killed    embedded JSON: '</' not escaped  <- test_hostile_strings_everywhere, test_embedded_json_roundtrips, test_script_injection_escaped_and_balanced_scripts
+M06 killed    URL filter accepts any scheme (javascript:)  <- test_hostile_strings_everywhere, test_hostile_strings_in_research_fields
+M07 killed    raw answer text not escaped  <- test_hostile_strings_everywhere, test_script_injection_escaped_and_balanced_scripts, test_hostile_strings_in_research_fields
+M08 killed    interval printed hi;lo  <- test_by_language_rendered_with_n_and_interval (lang='de'), test_by_language_rendered_with_n_and_interval (lang='en'), test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='first_place_rate')
+M09 killed    ci95_runs (second interval) not shown  <- test_mention_rate_two_intervals_explained
+M10 n/a (anchor not found) by_engine rows not sorted (non-deterministic order)
+M11 killed    k and n not shown on KPI cards  <- test_mention_rate_two_intervals_explained
+M12 killed    JS: textContent replaced by innerHTML in drawer (XSS)  <- test_drawer_js_shows_exactly_den_ids
+M13 SURVIVED  JS: engine filter compares wrong attribute
+M14 n/a (anchor not found) precision table rows dropped
+M15 killed    stop reason not shown  <- test_plan_stop_rule_shown
+M16 killed    sources table empty  <- test_tables_list_every_source_and_readiness_check
+M17 killed    accuracy facts table empty  <- test_tables_list_every_source_and_readiness_check
+M18 killed    readiness checks table empty  <- test_tables_list_every_source_and_readiness_check
+M19 killed    rel=noopener removed from links  <- example/tallinn'), example/tallinn/workshops'), example/faq')
+M20 killed    offer row not highlighted  <- test_fixture_contract_and_offer_highlight, test_lookalike_marked_and_never_the_offer
+M21 n/a (anchor not found) null value shown as 0
+M22 killed    caveats dropped  <- test_headline_numbers_formatted
+M10b killed    by_* rows not sorted (fixed renderer anchor)  <- test_deterministic_output
+M21b killed    null value shown as 0 (fixed renderer anchor)  <- test_null_values_render_as_not_measured
+M23 killed    B5: n removed from slice/competitor cells  <- test_by_language_rendered_with_n_and_interval (lang='de'), test_by_language_rendered_with_n_and_interval (lang='en'), test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='first_place_rate')
+M24 killed    B5: small-sample flag never shown  <- test_small_slices_marked (group='by_intent', key='i1', prompts=2), test_small_slices_marked (group='by_intent', key='i2', prompts=2), test_small_slices_marked (group='by_intent', key='i3', prompts=2)
+M25 killed    B5: by_language section empty  <- test_all_sections_present_and_filled (section='sec-languages'), test_by_language_rendered_with_n_and_interval, avg_position')
+M26 killed    B5: precision rows not sorted by cost  <- test_precision_table_is_a_budget_tradeoff
+M27 killed    B5: stop rule text dropped  <- test_plan_stop_rule_shown
+M28 killed    B5: sample statement dropped  <- test_sample_statement_shown (line='Доля упоминаний известна с точностью ±28'), test_sample_statement_shown (line='Не поддерживает: выводы по отдельным инт'), test_sample_statement_shown (line='Что поддерживает выборка: 6 небрендовых ')
+M29 killed    B5: two-interval explanation swapped  <- test_mention_rate_two_intervals_explained
+M30 killed    B5: NaN no longer sanitised in embedded JSON  <- test_nan_does_not_break_embedded_json
+M31 killed    B5: expected_halfwidth_runs column dropped  <- test_precision_table_is_a_budget_tradeoff
+C01 killed    C5: first_place_rate dropped from the metric specs  <- first_place_rate'), first_place_rate'), test_avg_position_is_descriptive_not_a_headline_card
+C02 killed    C5: slice verdict badge never shown  <- test_c5_every_slice_verdict_visible, test_c5_every_slice_verdict_visible (group='by_engine', key='mock', metric='avg_position'), test_c5_every_slice_verdict_visible (group='by_engine', key='mock', metric='citation_rate')
+C03 killed    C5: verdict reason hidden in the headline  <- test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='first_place_rate'), test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='mention_rate'), test_c5_headline_per_engine_and_intent (group='by_intent', key='i1', metric='first_place_rate')
+C04 killed    C5: GeoHealth shown without its per-engine breakdown  <- test_geohealth_only_with_by_engine_and_convention_note
+C05 killed    C5: look-alike can be shown as the offer  <- test_lookalike_marked_and_never_the_offer
+C06 killed    C5: identity story counts only fused answers  <- test_identity_story_numbers_and_trace
+C07 killed    C5: frozen prompt set not disclosed  <- test_c5_identity_and_hygiene_from_pipeline, test_hygiene_labels_prompt_set_waves_urls, test_hygiene_labels_prompt_set_waves_urls (prompt='p01')
+C08 killed    C5: CLI/API surface sentence dropped  <- test_hygiene_labels_prompt_set_waves_urls
+C09 killed    C5: reason quotes dropped  <- test_reason_quotes_with_engine_and_answer
+C10 killed    C5: engines of a recommendation dropped  <- test_recommendation_kind_words_engines_evidence_levels
+C11 killed    C5: evidence level/setting/source type dropped  <- test_recommendation_kind_words_engines_evidence_levels
+C12 killed    C5: promised effect size never flagged  <- test_recommendation_kind_words_engines_evidence_levels
+C13 killed    C5: experiment power block dropped  <- test_c5_recommendations_and_experiments_from_pipeline, test_experiment_power_prompts_and_verdict
+C14 killed    C5: experiment verdict words and control movement dropped  <- test_experiment_power_prompts_and_verdict
+C15 killed    C5: engine difference table dropped  <- test_engine_difference_rendered_with_verdict
+C16 killed    C5: verdict rule anchor removed  <- test_differs_block_links_resolve, test_not_enough_data_is_a_result_with_rule_one_click_away
+C17 killed    C5: average position back as a headline card  <- test_avg_position_is_descriptive_not_a_headline_card
+C18 killed    C5: tracker-reconcile fallback text dropped  <- test_differs_block_links_resolve
+C19 killed    C5: cited-URL check rows dropped  <- test_hygiene_labels_prompt_set_waves_urls
+C20 killed    C5: headline trace buttons get wrong metric keys  <- test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='first_place_rate'), test_c5_headline_per_engine_and_intent (group='by_engine', key='mock', metric='mention_rate'), test_c5_headline_per_engine_and_intent (group='by_intent', key='i1', metric='first_place_rate')
+C21 killed    C5: reason quote not escaped  <- test_hostile_strings_everywhere, test_hostile_strings_in_research_fields
+C22 killed    C5: identity per-engine table dropped  <- test_c5_identity_and_hygiene_from_pipeline, test_identity_story_numbers_and_trace (engine='claude-cli', metric='identity_fusion_rate'), test_identity_story_numbers_and_trace (engine='claude-cli', metric='lookalike_only_rate')
+killed 51 of 52 applicable mutants

@@ -1,0 +1,607 @@
+{
+ "answer_id": "a-claude-cli-p25-r2",
+ "prompt_id": "p25",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Universität Wien, Bibliothek: Laut dem Studierenden-Leitfaden zu KI gibt es die Workshop-Reihe „AI Literacy – KI-Kompetenz für Studierende\". Dazu gehört ein Workshop „KI-Literaturrecherche Tools\". Zu ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 281,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 452,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 466,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Literaturrecherche",
+   "entity_id": "e681",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "KI-Literaturrecherche Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 523,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Aktuelle Termine",
+   "entity_id": "e252",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Aktuelle Termine",
+   "url": null,
+   "source": "known_entity",
+   "offset": 799,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI und Forschungsdaten",
+   "entity_id": "e387",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Universität Wien, Forschungsdaten: Die Seite KI und Forschungsdaten passt zu deinem Thema Datenanalyse. Einen Workshop-Termin habe ich dort nicht gesehen.",
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/ki-und-wissenschaftliches-arbeiten/ki-und-forschungsdaten",
+   "source": "bulleted",
+   "offset": 990,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "PH Wien SchreibStudio",
+   "entity_id": "e388",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "PH Wien SchreibStudio: Im Programm Sommersemester 2026 gab es einen Workshop zu KI-Tools beim Schreiben von Abschlussarbeiten. Die Anmeldung läuft per Mail an schreibstudio@phwien.ac.at. Der Preis sta",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1227,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Programm Sommersemester 2026",
+   "entity_id": "e389",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "PH Wien SchreibStudio: Im Programm Sommersemester 2026 gab es einen Workshop zu KI-Tools beim Schreiben von Abschlussarbeiten. Die Anmeldung läuft per Mail an schreibstudio@phwien.ac.at. Der Preis sta",
+   "url": "https://phwien.ac.at/wp-content/uploads/2026/03/schreibstudio_phwien_workshops_sose_26-69b035177248b.pdf",
+   "source": "bulleted",
+   "offset": 1259,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1421,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Abschlussarbeiten",
+   "entity_id": "e270",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Abschlussarbeiten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1449,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Data Literacy & AI Essentials",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1783,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VSC-Kurs „Datenanalyse mit KI",
+   "entity_id": "e390",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Der VSC-Kurs „Datenanalyse mit KI\" fand im April 2025 statt. Das Material (Folien und Notebooks) liegt aber auf GitLab und ist frei nutzbar.",
+   "url": "https://gitlab.tuwien.ac.at/vsc-public/training/datenanalyse/-/tree/main",
+   "source": "bulleted",
+   "offset": 1966,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2211,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 281,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://bibliothek.univie.ac.at/fb-psychologie/files/Folien_AI-Literacy.pdf",
+  "https://bibliothek.univie.ac.at/fb-psychologie/files/Handout_AI-Literacy.pdf",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/ki-und-wissenschaftliches-arbeiten/ki-und-forschungsdaten",
+  "https://phwien.ac.at/wp-content/uploads/2026/03/schreibstudio_phwien_workshops_sose_26-69b035177248b.pdf",
+  "https://www.tuwien.at/ace/kompakt-programme/technology-engineering/data-literacy-ai-essentials",
+  "https://gitlab.tuwien.ac.at/vsc-public/training/datenanalyse/-/tree/main",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "bibliothek.univie.ac.at",
+  "phwien.ac.at",
+  "tuwien.at",
+  "gitlab.tuwien.ac.at",
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Workshop",
+   16
+  ],
+  [
+   "Wien",
+   28
+  ],
+  [
+   "Studierende",
+   74
+  ],
+  [
+   "Es",
+   134
+  ],
+  [
+   "Anlaufstellen",
+   156
+  ],
+  [
+   "Nachfragen",
+   186
+  ],
+  [
+   "Wahrscheinlich",
+   207
+  ],
+  [
+   "Termine",
+   246
+  ],
+  [
+   "Preise",
+   258
+  ],
+  [
+   "Universität Wien",
+   285
+  ],
+  [
+   "Bibliothek",
+   303
+  ],
+  [
+   "Laut",
+   317
+  ],
+  [
+   "Studierenden-Leitfaden",
+   327
+  ],
+  [
+   "KI",
+   353
+  ],
+  [
+   "Workshop-Reihe",
+   436
+  ],
+  [
+   "AI Literacy",
+   452
+  ],
+  [
+   "KI-Kompetenz",
+   466
+  ],
+  [
+   "Studierende",
+   483
+  ],
+  [
+   "Dazu",
+   497
+  ],
+  [
+   "Workshop",
+   513
+  ],
+  [
+   "KI-Literaturrecherche Tools",
+   523
+  ],
+  [
+   "Zu",
+   553
+  ],
+  [
+   "Reihe",
+   563
+  ],
+  [
+   "Folien",
+   578
+  ],
+  [
+   "Handout",
+   672
+  ],
+  [
+   "Fachbereichsbibliothek Psychologie",
+   763
+  ],
+  [
+   "Aktuelle Termine",
+   799
+  ],
+  [
+   "Bibliotheksschulungen",
+   841
+  ],
+  [
+   "Unis",
+   871
+  ],
+  [
+   "Reihe",
+   921
+  ],
+  [
+   "Universität Wien",
+   943
+  ],
+  [
+   "Forschungsdaten",
+   961
+  ],
+  [
+   "Die Seite",
+   980
+  ],
+  [
+   "KI",
+   991
+  ],
+  [
+   "Forschungsdaten",
+   998
+  ],
+  [
+   "Thema Datenanalyse",
+   1156
+  ],
+  [
+   "Einen Workshop-Termin",
+   1176
+  ],
+  [
+   "PH Wien SchreibStudio",
+   1231
+  ],
+  [
+   "Im",
+   1256
+  ],
+  [
+   "Programm Sommersemester",
+   1260
+  ],
+  [
+   "Workshop",
+   1409
+  ],
+  [
+   "KI-Tools",
+   1421
+  ],
+  [
+   "Schreiben",
+   1435
+  ],
+  [
+   "Abschlussarbeiten",
+   1449
+  ],
+  [
+   "Die Anmeldung",
+   1468
+  ],
+  [
+   "Mail",
+   1492
+  ],
+  [
+   "Der Preis",
+   1528
+  ],
+  [
+   "Dieses Semester",
+   1557
+  ],
+  [
+   "Sommersemester",
+   1612
+  ],
+  [
+   "Programm",
+   1642
+  ],
+  [
+   "Ob",
+   1652
+  ],
+  [
+   "Studierende",
+   1660
+  ],
+  [
+   "Hochschulen",
+   1680
+  ],
+  [
+   "Eher",
+   1730
+  ],
+  [
+   "Das",
+   1753
+  ],
+  [
+   "TU-Wien-Kompaktprogramm",
+   1758
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   1783
+  ],
+  [
+   "Berufstätige",
+   1927
+  ],
+  [
+   "Der",
+   1962
+  ],
+  [
+   "VSC-Kurs",
+   1967
+  ],
+  [
+   "Datenanalyse",
+   1977
+  ],
+  [
+   "KI",
+   1994
+  ],
+  [
+   "April",
+   2081
+  ],
+  [
+   "Das Material",
+   2099
+  ],
+  [
+   "Folien",
+   2113
+  ],
+  [
+   "Notebooks",
+   2124
+  ],
+  [
+   "GitLab",
+   2150
+  ],
+  [
+   "Das Format",
+   2181
+  ],
+  [
+   "AI",
+   2193
+  ],
+  [
+   "Action",
+   2199
+  ],
+  [
+   "WU",
+   2211
+  ],
+  [
+   "Hackathon",
+   2223
+  ],
+  [
+   "Workshop",
+   2342
+  ],
+  [
+   "Was",
+   2355
+  ],
+  [
+   "Stelle",
+   2373
+  ],
+  [
+   "Schau",
+   2395
+  ],
+  [
+   "Veranstaltungskalender der Bibliothek",
+   2404
+  ],
+  [
+   "Uni",
+   2449
+  ],
+  [
+   "Fachbereichsbibliothek",
+   2486
+  ],
+  [
+   "Wenn",
+   2510
+  ],
+  [
+   "Uni Wien",
+   2531
+  ],
+  [
+   "Frag",
+   2594
+  ],
+  [
+   "Schreibzentrum",
+   2604
+  ],
+  [
+   "Studienvertretung",
+   2632
+  ],
+  [
+   "Hochschule",
+   2657
+  ],
+  [
+   "Angeboten",
+   2673
+  ],
+  [
+   "KI",
+   2686
+  ],
+  [
+   "Abschlussarbeiten",
+   2693
+  ],
+  [
+   "Kläre",
+   2715
+  ],
+  [
+   "Betreuung",
+   2732
+  ],
+  [
+   "KI-Nutzung",
+   2750
+  ],
+  [
+   "Laut",
+   2774
+  ],
+  [
+   "Uni-Wien-Material",
+   2783
+  ],
+  [
+   "KI",
+   2805
+  ],
+  [
+   "Studium",
+   2811
+  ],
+  [
+   "Die Regeln",
+   2866
+  ],
+  [
+   "Lehrenden",
+   2897
+  ],
+  [
+   "Wenn",
+   2914
+  ],
+  [
+   "Hochschule",
+   2944
+  ],
+  [
+   "Fach",
+   2983
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

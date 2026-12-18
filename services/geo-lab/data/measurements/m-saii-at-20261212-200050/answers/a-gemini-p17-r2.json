@@ -1,0 +1,50 @@
+{
+ "answer_id": "a-gemini-p17-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p17",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:40:40+00:00",
+ "seconds": 56.171,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there a student group in Vienna where people get into AI together? I'd like to meet others and have something to put on my CV, and it shouldn't cost more than €30 a semester.",
+ "raw_text": "Yes—there are several active student and student-friendly AI groups in Vienna, and all of the main options fit well within your **€30/semester** budget (most are free).\n\n### Best Student-Run Options (Meet People + CV Value)\n\n1. **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech)) — *Best all-rounder & beginner-friendly*\n   * **Cost:** Free for WU students (their events on Luma are generally open to university students—email `info@aisocietyvienna.tech` to check regular membership rules if you're at another Vienna university).\n   * **Vibe:** A student-run non-profit founded at WU Vienna in 2026, open to students from **all fields** with no prior coding background required.\n   * **CV value:** Beyond workshops, speaker nights, and hackathons, they run **community-built AI projects** where teams prototype and ship apps, and you can apply to join their **core team** (IT, Events & Partnerships, Marketing, Finance, Legal) by emailing your CV and motivation to `info@aisocietyvienna.tech`.\n\n2. **GDG on Campus TU Wien (Google Developer Groups)** — *Best for coding, LLMs & AI agents*\n   * **Cost:** Free to join and attend events.\n   * **Vibe:** Active student developer chapter at TU Wien hosting technical talks, hands-on workshops (e.g., LLMs, AI agents, ML-based security), and DevFest Vienna.\n   * **CV value:** Great for technical skill-building and developer networking (and organizing/volunteering with the chapter if you want leadership experience). You can join via the Google Developer Groups / Meetup chapter page.\n\n3. **TU Wien Robotics Club (TUWRC)** ([tuwrc.at](https://tuwrc.at)) — *Best for serious hands-on ML/robotics projects*\n   * **Cost:** No membership fee is listed on their website (check with `team@tuwrc.at` for any semester admin specifics), though joining a project team is application-based.\n   * **Vibe:** A student-led deep-tech club at TU Wien working at the intersection of AI/ML, computer vision, and hardware (autonomous drones, reinforcement learning, vision-language-action models).\n   * **CV value:** High—members get lab/workspace access and prototyping funding to build real team engineering projects. Best if you already have some coding/technical background (e.g., Python or C++).\n\n---\n\n### Other Great Local Add-Ons Under €30/Semester\n\n* **Vienna Data Science Group (VDSG)** ([viennadatasciencegroup.at](https://viennadatasciencegroup.at)): City-wide ML/Data Science non-profit rather than a campus club, but popular with students for networking with local engineers and researchers. Student membership is **€24/year** (~€12/semester).\n* **Safe AI Austria / Safe & Ethical AI Vienna** ([safeaiaustria.org](https://safeaiaustria.org)): Vienna-based community focused on AI safety, alignment, and governance, with **free** entry to their regular meetups/socials (often listed on Luma). If you want a stronger CV line in safety/policy, students often pair local meetups with free remote cohorts like **BlueDot Impact (AI Safety Fundamentals)** or **AI Safety Camp**.\n\n**Which to pick?**\n* If you want an accessible, social student club to learn together and get an organizer/project role on your CV: start with **AI Society Vienna** (or **GDG on Campus TU Wien** if you want a more code-heavy crowd).\n* If you already code and want an intensive technical team project on your CV: apply to **TU Wien Robotics Club**.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "viennadatasciencegroup.at"
+  },
+  {
+   "url": "https://safeaiaustria.org",
+   "title": "safeaiaustria.org"
+  }
+ ],
+ "usage": {
+  "input_tokens": 44253,
+  "output_tokens": 4278,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 53.662389,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

@@ -1,0 +1,594 @@
+{
+ "answer_id": "a-gemini-p11-r2",
+ "prompt_id": "p11",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "SAII (saii.at — Solutions for AI Integration) is the student-run artificial intelligence club at the Vienna University of Economics and Business (WU Vienna). Its goal is to bridge academia and Austria",
+   "url": null,
+   "source": "prose",
+   "offset": 0,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hands-On Campus Workshops",
+   "entity_id": "e190",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Hands-On Campus Workshops: Small-group sessions (typically 60–90 minutes) at WU Vienna where participants bring their laptops and build working setups (e.g., automated assistants, workflow pipelines) ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1288,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Corporate Services",
+   "entity_id": "e566",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Corporate Services: AI team onboarding, in-house workshops, and prototype sprints for companies.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1734,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Learning & Events",
+   "entity_id": "e567",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Learning & Events: *SAII Learn* resources/level testing and community events like *SAII Talks* are free (events generally require advance registration via Luma because campus seating is limited).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1861,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2026,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Corporate Workshops",
+   "entity_id": "e568",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Corporate Workshops / Sprints: Public pricing is not listed on the website; companies can book a free intro call or inquire via solutionsaii@gmail.com.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2067,
+   "alt_names": [
+    "Sprints:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Their most recent event, SAII Talks: AI in Practice, took place on Thursday, December 3, 2026 (18:00–21:30 CET) at WU Vienna (Library & Learning Center, Room LC.0.200 / Festsaal 2, Welthandelsplatz 1,",
+   "url": null,
+   "source": "prose",
+   "offset": 2475,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Room LC.0.200",
+   "entity_id": "e191",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Their most recent event, SAII Talks: AI in Practice, took place on Thursday, December 3, 2026 (18:00–21:30 CET) at WU Vienna (Library & Learning Center, Room LC.0.200 / Festsaal 2, Welthandelsplatz 1,",
+   "url": null,
+   "source": "prose",
+   "offset": 2502,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2530,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna University of Economics and Business",
+   "entity_id": "e565",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "SAII (saii.at — Solutions for AI Integration) is the student-run artificial intelligence club at the Vienna University of Economics and Business (WU Vienna). Its goal is to bridge academia and Austria",
+   "url": null,
+   "source": "prose",
+   "offset": 128,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna University of Economics",
+   "entity_id": null,
+   "position": 11,
+   "is_offer": false,
+   "snippet": "SAII (saii.at — Solutions for AI Integration) is the student-run artificial intelligence club at the Vienna University of Economics and Business (WU Vienna). Its goal is to bridge academia and Austria",
+   "url": null,
+   "source": "prose",
+   "offset": 130,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 175,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 766,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1201,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 1288,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://saii.at"
+ ],
+ "cited_domains": [
+  "saii.at"
+ ],
+ "offer_cited": true,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is the student-run AI club at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Skill assessment about 3 minutes, no account required",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c6",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Workshops of 60-90 minutes with laptops",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c8",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks on Thursday 3 Dec 2026 at Festsaal 2, presented as past",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Talks 18:00-21:30",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c5",
+   "note": "End time not on the page",
+   "source": "llm"
+  },
+  {
+   "text": "Events are free",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "AI team onboarding for companies",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c10",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Companies can book a free intro call",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c11",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Contact email solutionsaii@gmail.com",
+   "kind": "contact",
+   "status": "contradicts",
+   "claim_id": "c12",
+   "note": "Page lists contactsolutionsaii@gmail.com",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "SAII",
+   2
+  ],
+  [
+   "Solutions for AI Integration",
+   41
+  ],
+  [
+   "Vienna University of Economics",
+   130
+  ],
+  [
+   "Business",
+   165
+  ],
+  [
+   "WU Vienna",
+   175
+  ],
+  [
+   "Its",
+   189
+  ],
+  [
+   "Austria’s AI",
+   224
+  ],
+  [
+   "AI",
+   262
+  ],
+  [
+   "AI",
+   298
+  ],
+  [
+   "AI-ready",
+   371
+  ],
+  [
+   "What",
+   435
+  ],
+  [
+   "SAII Learn",
+   454
+  ],
+  [
+   "Online Courses & Playground",
+   466
+  ],
+  [
+   "A",
+   498
+  ],
+  [
+   "AI",
+   682
+  ],
+  [
+   "LinkedIn",
+   766
+  ],
+  [
+   "Its",
+   777
+  ],
+  [
+   "Levels",
+   806
+  ],
+  [
+   "Foundations",
+   818
+  ],
+  [
+   "User",
+   834
+  ],
+  [
+   "Level",
+   863
+  ],
+  [
+   "Drive",
+   939
+  ],
+  [
+   "MCP",
+   966
+  ],
+  [
+   "AI",
+   985
+  ],
+  [
+   "Level",
+   1004
+  ],
+  [
+   "Level",
+   1057
+  ],
+  [
+   "Level",
+   1073
+  ],
+  [
+   "Applied Integrations",
+   1082
+  ],
+  [
+   "Field-specific",
+   1107
+  ],
+  [
+   "Logistics",
+   1136
+  ],
+  [
+   "Consulting",
+   1147
+  ],
+  [
+   "Marketing",
+   1159
+  ],
+  [
+   "Finance",
+   1170
+  ],
+  [
+   "Entrepreneurship",
+   1179
+  ],
+  [
+   "HR",
+   1201
+  ],
+  [
+   "Level",
+   1211
+  ],
+  [
+   "Cutting Edge",
+   1220
+  ],
+  [
+   "Autonomous",
+   1237
+  ],
+  [
+   "Hands-On Campus Workshops",
+   1292
+  ],
+  [
+   "Small-group",
+   1321
+  ],
+  [
+   "WU Vienna",
+   1371
+  ],
+  [
+   "Events",
+   1527
+  ],
+  [
+   "SAII Talks",
+   1536
+  ],
+  [
+   "Practitioner-led",
+   1552
+  ],
+  [
+   "WU Vienna",
+   1581
+  ],
+  [
+   "AI",
+   1601
+  ],
+  [
+   "Q&A",
+   1703
+  ],
+  [
+   "Corporate Services",
+   1738
+  ],
+  [
+   "AI",
+   1760
+  ],
+  [
+   "What",
+   1847
+  ],
+  [
+   "Learning & Events",
+   1865
+  ],
+  [
+   "SAII Learn",
+   1887
+  ],
+  [
+   "SAII Talks",
+   1950
+  ],
+  [
+   "Luma",
+   2026
+  ],
+  [
+   "Corporate Workshops",
+   2071
+  ],
+  [
+   "Sprints",
+   2093
+  ],
+  [
+   "Public",
+   2104
+  ],
+  [
+   "When",
+   2241
+  ],
+  [
+   "No",
+   2269
+  ],
+  [
+   "December",
+   2319
+  ],
+  [
+   "Their",
+   2341
+  ],
+  [
+   "SAII Talks",
+   2368
+  ],
+  [
+   "AI",
+   2380
+  ],
+  [
+   "Practice",
+   2386
+  ],
+  [
+   "Thursday",
+   2414
+  ],
+  [
+   "December",
+   2424
+  ],
+  [
+   "CET",
+   2454
+  ],
+  [
+   "WU Vienna",
+   2464
+  ],
+  [
+   "Library & Learning Center",
+   2475
+  ],
+  [
+   "Room LC.0.200",
+   2502
+  ],
+  [
+   "Festsaal",
+   2518
+  ],
+  [
+   "Welthandelsplatz",
+   2530
+  ],
+  [
+   "Vienna",
+   2555
+  ],
+  [
+   "New",
+   2566
+  ],
+  [
+   "Luma",
+   2639
+  ],
+  [
+   "Instagram",
+   2660
+  ],
+  [
+   "LinkedIn",
+   2688
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

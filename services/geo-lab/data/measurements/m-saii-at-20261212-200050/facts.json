@@ -1,0 +1,3705 @@
+{
+ "version": 1,
+ "measurement_id": "m-saii-at-20261212-200050",
+ "extractor": {
+  "model": "sonnet",
+  "prompt_version": "d1-facts-2",
+  "calls": 14,
+  "prompt_versions": {
+   "d1-facts-1": 13,
+   "d1-facts-2": 14
+  },
+  "batch": 3,
+  "families": [
+   "non_branded"
+  ],
+  "updated_at": "2026-12-13T04:38:57+00:00",
+  "errors": []
+ },
+ "offers": [
+  {
+   "offer_id": "offer",
+   "name": "SAII",
+   "aliases": [
+    "SAII",
+    "SAII WU",
+    "saii.at",
+    "saii",
+    "Solutions for AI Integration"
+   ]
+  }
+ ],
+ "answers_labelled": [
+  "a-claude-cli-p04-r1",
+  "a-claude-cli-p04-r2",
+  "a-claude-cli-p08-r1",
+  "a-claude-cli-p16-r1",
+  "a-claude-cli-p16-r2",
+  "a-claude-cli-p17-r1",
+  "a-claude-cli-p32-r1",
+  "a-claude-cli-p32-r2",
+  "a-claude-cli-p33-r2",
+  "a-claude-cli-p34-r1",
+  "a-claude-cli-p34-r2",
+  "a-claude-cli-p35-r1",
+  "a-claude-cli-p35-r2",
+  "a-gemini-p01-r1",
+  "a-gemini-p01-r3",
+  "a-gemini-p13-r2",
+  "a-gemini-p13-r3",
+  "a-gemini-p14-r2",
+  "a-gemini-p15-r1",
+  "a-gemini-p18-r1",
+  "a-gemini-p18-r2",
+  "a-gemini-p20-r1",
+  "a-gemini-p21-r1",
+  "a-gemini-p21-r2",
+  "a-gemini-p26-r1",
+  "a-gemini-p26-r2",
+  "a-gemini-p30-r1"
+ ],
+ "facts": [
+  {
+   "fact_id": "a-claude-cli-p04-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p04-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "[SAII Talks: AI in Practice](https://allai.events/event/saii-talks-ai-in-practice), the WU student AI club's free event, took place on 3 December.",
+   "span": [
+    1008,
+    1154
+   ],
+   "cited_urls": [
+    "https://allai.events/event/saii-talks-ai-in-practice"
+   ],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p04-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p04-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "the WU student AI club's free event",
+   "span": [
+    1092,
+    1127
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks: AI in Practice is a free event of the WU student AI club",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p04-r1:offer:claim:1",
+   "answer_id": "a-claude-cli-p04-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "took place on 3 December",
+   "span": [
+    1129,
+    1153
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "The event took place on 3 December",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p04-r1:offer:claim:2",
+   "answer_id": "a-claude-cli-p04-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Following SAII, the WU student AI club, is probably the best way to hear about new free student events.",
+   "span": [
+    1448,
+    1551
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is the WU student AI club",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p04-r2:offer:mention:0",
+   "answer_id": "a-claude-cli-p04-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**SAII Talks: AI in Practice (Dec 3):** SAII is the student AI club. [Listing](https://allai.events/event/saii-talks-ai-in-practice)",
+   "span": [
+    533,
+    663
+   ],
+   "cited_urls": [
+    "https://allai.events/event/saii-talks-ai-in-practice"
+   ],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p04-r2:offer:claim:0",
+   "answer_id": "a-claude-cli-p04-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "SAII Talks: AI in Practice (Dec 3)",
+   "span": [
+    533,
+    567
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks: AI in Practice took place on Dec 3",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p04-r2:offer:claim:1",
+   "answer_id": "a-claude-cli-p04-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "SAII is the student AI club.",
+   "span": [
+    571,
+    599
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is the student AI club",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p08-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p08-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p08",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Auch die Studierendeninitiative SAII an der WU könnte etwas anbieten.",
+   "span": [
+    1386,
+    1455
+   ],
+   "cited_urls": [],
+   "role": "listed",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p08-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p08-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p08",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "die Studierendeninitiative SAII an der WU",
+   "span": [
+    1391,
+    1432
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is a student initiative at WU",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p16-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p16-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p16",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Der AI-Society-Vienna-Hackathon an der WU (11.12.) und die SAII Talks an der WU (3.12.) waren studierendenfreundlich, aber sie liegen vor heute.",
+   "span": [
+    1600,
+    1744
+   ],
+   "cited_urls": [],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p16-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p16-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p16",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "die SAII Talks an der WU (3.12.)",
+   "span": [
+    1655,
+    1687
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks took place at WU on 3 December",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p16-r2:offer:mention:0",
+   "answer_id": "a-claude-cli-p16-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p16",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Die Termine „SAII Talks“ (3.12., WU), „Vienna Agentics Meetup“ (3.12.) und „Codex Community Build“ (28.11., TU Wien) sind schon vorbei.",
+   "span": [
+    1525,
+    1660
+   ],
+   "cited_urls": [],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p16-r2:offer:claim:0",
+   "answer_id": "a-claude-cli-p16-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p16",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "„SAII Talks“ (3.12., WU)",
+   "span": [
+    1537,
+    1561
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks took place on 3 December at WU",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p17-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p17-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p17",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "WU's [student clubs page](https://www.wu.ac.at/en/programs/student-clubs) also lists **innovAIte** and **Solutions for AI Integration**.",
+   "span": [
+    820,
+    956
+   ],
+   "cited_urls": [
+    "https://www.wu.ac.at/en/programs/student-clubs"
+   ],
+   "role": "listed",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p17-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p17-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p17",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Both are student-led AI initiatives.",
+   "span": [
+    957,
+    993
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Solutions for AI Integration is a student-led AI initiative listed among WU student clubs",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p32-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p32-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**SAII Talks (WU Vienna student AI club):** The 3 Dec event has already happened. Their next event could be a good fit, but I found no price.",
+   "span": [
+    647,
+    786
+   ],
+   "cited_urls": [],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p32-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p32-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "The 3 Dec event has already happened.",
+   "span": [
+    689,
+    726
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks event on 3 Dec already took place",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p32-r1:offer:claim:1",
+   "answer_id": "a-claude-cli-p32-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "SAII Talks (WU Vienna student AI club)",
+   "span": [
+    647,
+    685
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is a WU Vienna student AI club",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p32-r2:offer:mention:0",
+   "answer_id": "a-claude-cli-p32-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "SAII Talks: AI in Practice, run by the WU student AI club, took place on 3 Dec 2026.",
+   "span": [
+    975,
+    1059
+   ],
+   "cited_urls": [],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p32-r2:offer:claim:0",
+   "answer_id": "a-claude-cli-p32-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "SAII Talks: AI in Practice, run by the WU student AI club, took place on 3 Dec 2026.",
+   "span": [
+    975,
+    1059
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks: AI in Practice took place on 3 Dec 2026",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p32-r2:offer:claim:1",
+   "answer_id": "a-claude-cli-p32-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Student clubs like AI Society Vienna and SAII tend to run free or cheap events",
+   "span": [
+    1061,
+    1139
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Student clubs like SAII tend to run free or cheap events",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p33-r2:offer:mention:0",
+   "answer_id": "a-claude-cli-p33-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p33",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**Lovable hackathon at WU (11 Dec) and SAII Talks (3 Dec):** Both have already happened.",
+   "span": [
+    1045,
+    1131
+   ],
+   "cited_urls": [
+    "https://allai.events/event/saii-talks-ai-in-practice"
+   ],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p33-r2:offer:claim:0",
+   "answer_id": "a-claude-cli-p33-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p33",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Both have already happened.",
+   "span": [
+    1104,
+    1131
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks on 3 Dec has already happened",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p34-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Das kostenlose Event des WU-Studierendenclubs SAII war am 3. Dezember ([allai.events](https://allai.events/event/saii-talks-ai-in-practice)).",
+   "span": [
+    639,
+    780
+   ],
+   "cited_urls": [
+    "https://allai.events/event/saii-talks-ai-in-practice"
+   ],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p34-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Das kostenlose Event des WU-Studierendenclubs SAII",
+   "span": [
+    639,
+    689
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is a WU student club",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r1:offer:claim:1",
+   "answer_id": "a-claude-cli-p34-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Das kostenlose Event des WU-Studierendenclubs SAII war am 3. Dezember",
+   "span": [
+    639,
+    708
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "The SAII event was free",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r1:offer:claim:2",
+   "answer_id": "a-claude-cli-p34-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "war am 3. Dezember",
+   "span": [
+    690,
+    708
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "The SAII event took place on 3 December",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r2:offer:mention:0",
+   "answer_id": "a-claude-cli-p34-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Auch der [SAII-Talk \"AI in Practice\"](https://allai.events/event/saii-talks-ai-in-practice) der WU-Studierendeninitiative am 3.12. ist vorbei.",
+   "span": [
+    375,
+    517
+   ],
+   "cited_urls": [
+    "https://allai.events/event/saii-talks-ai-in-practice"
+   ],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r2:offer:claim:0",
+   "answer_id": "a-claude-cli-p34-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "am 3.12. ist vorbei",
+   "span": [
+    497,
+    516
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talk 'AI in Practice' took place on 3 December and is over",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p34-r2:offer:claim:1",
+   "answer_id": "a-claude-cli-p34-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "der WU-Studierendeninitiative",
+   "span": [
+    467,
+    496
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is a WU student initiative",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p35-r1:offer:mention:0",
+   "answer_id": "a-claude-cli-p35-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "The WU student AI club's SAII Talks (3 Dec) and an AI Factory Austria student event (10 Dec).",
+   "span": [
+    1103,
+    1196
+   ],
+   "cited_urls": [
+    "https://allai.events/event/saii-talks-ai-in-practice"
+   ],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p35-r1:offer:claim:0",
+   "answer_id": "a-claude-cli-p35-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "The WU student AI club's SAII Talks (3 Dec)",
+   "span": [
+    1103,
+    1146
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks took place on 3 Dec, already past",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p35-r1:offer:claim:1",
+   "answer_id": "a-claude-cli-p35-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "SAII runs events at WU, so follow them for the next one.",
+   "span": [
+    1197,
+    1253
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII runs events at WU",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-claude-cli-p35-r2:offer:mention:0",
+   "answer_id": "a-claude-cli-p35-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "The WU student AI club's SAII Talks on 3 December has already passed.",
+   "span": [
+    868,
+    937
+   ],
+   "cited_urls": [],
+   "role": "past_or_not_applicable",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   },
+   "prompt_version": "d1-facts-1"
+  },
+  {
+   "fact_id": "a-claude-cli-p35-r2:offer:claim:0",
+   "answer_id": "a-claude-cli-p35-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "The WU student AI club's SAII Talks on 3 December has already passed.",
+   "span": [
+    868,
+    937
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII Talks took place on 3 December, which is before the answer date",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r1:offer:mention:0",
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**If you're at WU:** Join **AI Society Vienna / SAII** (or **innovAIte**) for practical business-focused AI skills, and apply to **Lumos** next recruitment cycle if you want hands-on company case experience.",
+   "span": [
+    4816,
+    5021
+   ],
+   "cited_urls": [],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r1:offer:recommendation:0",
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Join **AI Society Vienna / SAII** (or **innovAIte**) for practical business-focused AI skills",
+   "span": [
+    4835,
+    4928
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r1:offer:place:0",
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna / SAII (Solutions for AI Integration)** — *Best overall fit for business students*",
+   "span": [
+    378,
+    477
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r1:offer:claim:0",
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "A non-profit student association founded at WU Vienna, with **SAII** as its operational student club.",
+   "span": [
+    499,
+    600
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is the operational student club of a non-profit student association founded at WU Vienna",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r1:offer:claim:1",
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Free.** General membership is flexible—just attend the workshops or sprints that fit your 2–4 hour weekly budget.",
+   "span": [
+    1138,
+    1251
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Membership is free and flexible",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r1:offer:claim:2",
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "It is explicitly designed for non-technical backgrounds (business, economics, law) and requires no prior coding experience.",
+   "span": [
+    601,
+    724
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Requires no prior coding experience; designed for non-technical backgrounds",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r3:offer:mention:0",
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Start with **AI Society Vienna / SAII** (free, WU-centered, built for business/non-CS students, 1–2 hrs per event).",
+   "span": [
+    5186,
+    5301
+   ],
+   "cited_urls": [
+    "https://aisocietyvienna.tech",
+    "https://saii.at"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r3:offer:recommendation:0",
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Start with **AI Society Vienna / SAII**",
+   "span": [
+    5186,
+    5223
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r3:offer:place:0",
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech)) / **SAII** ([saii.at](https://saii.at)) — *WU Vienna & cross-university*",
+   "span": [
+    313,
+    459
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r3:offer:claim:0",
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Founded by WU Vienna students specifically to make AI practical for non-technical and business disciplines (business, economics, law)—no coding background required.",
+   "span": [
+    482,
+    646
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Founded by WU Vienna students to make AI practical for non-technical disciplines, no coding required",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r3:offer:claim:1",
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Free** for standard student membership.",
+   "span": [
+    835,
+    874
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Standard student membership is free",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p01-r3:offer:claim:2",
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Activities include hands-on workshops (prompting, AI agents, marketing/finance/consulting use cases), speaker nights (\"SAII Talks\"), and short no-code/low-code hackathons.",
+   "span": [
+    647,
+    818
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Offers workshops, SAII Talks and hackathons",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r2:offer:mention:0",
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "### 1. AI Society Vienna / SAII (WU Wien – am besten passend)",
+   "span": [
+    190,
+    251
+   ],
+   "cited_urls": [
+    "https://aisocietyvienna.tech",
+    "https://saii.at"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r2:offer:recommendation:0",
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Trag dich bei [aisocietyvienna.tech](https://aisocietyvienna.tech) bzw. [saii.at](https://saii.at) und [innovaite.at](https://innovaite.at) für die nächsten Events/Recruiting-Runden (meist rund um den Semesterstart) ein",
+   "span": [
+    3860,
+    4079
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r2:offer:place:0",
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "### 1. AI Society Vienna / SAII (WU Wien – am besten passend)",
+   "span": [
+    190,
+    251
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r2:offer:claim:0",
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "ist ein kostenloser, studentischer Verein an der WU Wien, steht aber grundsätzlich auch Studierenden anderer Fachrichtungen offen.",
+   "span": [
+    400,
+    530
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "It is a free student association at WU Vienna, also open to students of other fields",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r2:offer:claim:1",
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Der Fokus liegt auf praktischer KI-Anwendung in BWL-Bereichen wie **Finance, Consulting, Marketing, HR und Logistics** – ausdrücklich ohne vorausgesetzte Programmierkenntnisse.",
+   "span": [
+    531,
+    707
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Focus on practical AI use in business areas without programming prerequisites",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r2:offer:claim:2",
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Zertifikate** für absolvierte, stufenbasierte Praxis-Workshops",
+   "span": [
+    1104,
+    1166
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Participants can get certificates for completed workshops",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r3:offer:mention:0",
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "### 1. Beste Option für ~3 Std./Woche & BWL-Bezug: **AI Society Vienna (SAII)**",
+   "span": [
+    281,
+    358
+   ],
+   "cited_urls": [
+    "https://saii.at",
+    "https://aisocietyvienna.tech"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r3:offer:recommendation:0",
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Beste Option für ~3 Std./Woche & BWL-Bezug",
+   "span": [
+    288,
+    330
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r3:offer:place:0",
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "### 1. Beste Option für ~3 Std./Woche & BWL-Bezug: **AI Society Vienna (SAII)**",
+   "span": [
+    281,
+    358
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r3:offer:claim:0",
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Über die Lernpfade auf [saii.at](https://saii.at) gibt es **digitale Abschlusszertifikate** (mit Verifizierungslink für LinkedIn).",
+   "span": [
+    1263,
+    1393
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Learning paths on saii.at give digital completion certificates with a LinkedIn verification link",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r3:offer:claim:1",
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Kostenlos und sehr flexibel – es gibt kein starres Stundenpensum.",
+   "span": [
+    896,
+    961
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Free and flexible, no fixed weekly hours",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p13-r3:offer:claim:2",
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "ist ein eingetragener, gemeinnütziger Verein, der von Studierenden der **WU Wien** gegründet wurde.",
+   "span": [
+    507,
+    606
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Registered non-profit association founded by WU Vienna students",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p14-r2:offer:mention:0",
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "### 1. Best Match for Step-by-Step Progression: **SAII (Solutions for AI Integration)**",
+   "span": [
+    237,
+    322
+   ],
+   "cited_urls": [
+    "https://saii.at"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p14-r2:offer:recommendation:0",
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "If you are at **WU** (or can attend there), check **SAII** ([saii.at](https://saii.at)) first for the clearest Level 1 → 3 progression.",
+   "span": [
+    4403,
+    4538
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p14-r2:offer:place:0",
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "### 1. Best Match for Step-by-Step Progression: **SAII (Solutions for AI Integration)**",
+   "span": [
+    237,
+    322
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": null,
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p14-r2:offer:claim:0",
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Cost:** Free for students",
+   "span": [
+    425,
+    450
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Free for students",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p14-r2:offer:claim:1",
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Where:** WU Vienna (campus / evenings, typically around 18:00)",
+   "span": [
+    329,
+    391
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Located at WU Vienna, evenings around 18:00",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p14-r2:offer:claim:2",
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Level 1 (User Prompting):** AI basics and using AI for studying",
+   "span": [
+    577,
+    640
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Three levels: user prompting, advanced assistants, developer automations",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p15-r1:offer:mention:0",
+   "answer_id": "a-gemini-p15-r1",
+   "engine": "gemini",
+   "prompt_id": "p15",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "* **AI Society Vienna / SAII** (`aisocietyvienna.tech` / `saii.at`) — Student AI club based at **WU Wien** focused on practical, business-oriented AI (prompting, workflow automation, rapid prototyping, and consulting/finance/marketing use cases).",
+   "span": [
+    2657,
+    2899
+   ],
+   "cited_urls": [],
+   "role": "listed",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p15-r1:offer:claim:0",
+   "answer_id": "a-gemini-p15-r1",
+   "engine": "gemini",
+   "prompt_id": "p15",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Student AI club based at **WU Wien** focused on practical, business-oriented AI",
+   "span": [
+    2723,
+    2802
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Student AI club based at WU Wien focused on practical business AI",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p15-r1:offer:claim:1",
+   "answer_id": "a-gemini-p15-r1",
+   "engine": "gemini",
+   "prompt_id": "p15",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Companies collaborate with them on sponsored workshops, *SAII Talks*, and case challenges to meet candidates directly.",
+   "span": [
+    2900,
+    3018
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Companies collaborate via sponsored workshops, SAII Talks and case challenges",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r1:offer:mention:0",
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Melde dich kostenlos bei **AI Society Vienna / SAII** an (geringste Einstiegshürde als Wirtschaftsstudent, Praxisbezug, 0 €).",
+   "span": [
+    5564,
+    5689
+   ],
+   "cited_urls": [
+    "https://aisocietyvienna.tech"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r1:offer:recommendation:0",
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Melde dich kostenlos bei **AI Society Vienna / SAII** an",
+   "span": [
+    5564,
+    5620
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r1:offer:place:0",
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna / SAII (Solutions for AI Integration)** – *WU Wien (auch für andere Unis offen)*",
+   "span": [
+    410,
+    507
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r1:offer:claim:0",
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Es sind ausdrücklich **keine Programmierkenntnisse nötig**.",
+   "span": [
+    741,
+    800
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "No programming knowledge required",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r1:offer:claim:1",
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**0 €** (Mitgliedschaft ist laut Website für WU-Studierende kostenlos",
+   "span": [
+    1116,
+    1183
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Membership is free for WU students",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r1:offer:claim:2",
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "*AI Society Vienna* ist der eingetragene gemeinnützige Verein, *SAII* die aktive Club- und Lernmarke dahinter.",
+   "span": [
+    580,
+    689
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is the active club and learning brand behind the registered non-profit AI Society Vienna",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r2:offer:mention:0",
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Melde dich kostenlos bei **AI Society Vienna** und/oder **SAII** an (beide haben starke Wirtschaftsnähe und keine Einstiegshürden beim Coding) und ergänze das bei Lust und Laune um ein kostenloses Meetup pro Monat (z. B. **VDSG** oder **Safe & Ethical AI Vienna**).",
+   "span": [
+    5155,
+    5420
+   ],
+   "cited_urls": [
+    "https://saii.at"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r2:offer:recommendation:0",
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Melde dich kostenlos bei **AI Society Vienna** und/oder **SAII** an",
+   "span": [
+    5155,
+    5222
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r2:offer:place:0",
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**SAII – Solutions for AI Integration** ([saii.at](https://saii.at))",
+   "span": [
+    1169,
+    1235
+   ],
+   "cited_urls": [],
+   "place": 2,
+   "shared_item_with": null,
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r2:offer:claim:0",
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Studentischer KI-Club an der WU Wien mit starkem Praxis- und Business-Bezug",
+   "span": [
+    1253,
+    1328
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Student AI club at WU Wien with strong practical and business focus",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r2:offer:claim:1",
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Workshops dauern typischerweise 60–90 Minuten (meist abends ab ca. 18:00/18:30 Uhr)",
+   "span": [
+    1634,
+    1717
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Workshops last typically 60–90 minutes, usually in the evening",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p18-r2:offer:claim:2",
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**0 €** (Plattform und Events sind für Studierende frei zugänglich).",
+   "span": [
+    1786,
+    1852
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Free of charge for students",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p20-r1:offer:mention:0",
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "gerade für zwei Semester ist eine Kombination aus der kostenlosen Mitgliedschaft bei der **AI Society Vienna** (für Campus-Anschluss) und gelegentlichen Abend-Meetups am besten mit einem Teilzeitjob vereinbar.",
+   "span": [
+    3504,
+    3713
+   ],
+   "cited_urls": [],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p20-r1:offer:recommendation:0",
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "eine Kombination aus der kostenlosen Mitgliedschaft bei der **AI Society Vienna** (für Campus-Anschluss) und gelegentlichen Abend-Meetups am besten mit einem Teilzeitjob vereinbar",
+   "span": [
+    3533,
+    3712
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p20-r1:offer:place:0",
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna / SAII (*Solutions for AI Integration*)**",
+   "span": [
+    340,
+    397
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p20-r1:offer:claim:0",
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**100 % kostenlos** (gemeinnütziger Verein ohne Mitgliedsbeitrag).",
+   "span": [
+    619,
+    683
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Completely free, non-profit association with no membership fee",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p20-r1:offer:claim:1",
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Ursprünglich an der WU Wien gegründet, aber offen für Studierende aller Fachrichtungen – **kein technischer/Programmier-Hintergrund nötig** und auch für Austauschstudierende geeignet.",
+   "span": [
+    417,
+    600
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Originally founded at WU Wien but open to students of all fields, no programming background needed",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p20-r1:offer:claim:2",
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "kannst unverbindlich an einzelnen Hands-on-Workshops (Prompting, Automatisierungen, AI Agents), Speaker Nights oder Hackathons teilnehmen",
+   "span": [
+    839,
+    976
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Participation in workshops, speaker nights or hackathons is non-binding",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r1:offer:mention:0",
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**Strukturierte Lern-Levels (L1–L5) für Praxis & Business-Anwendung:** **SAII / AI Society Vienna**",
+   "span": [
+    5512,
+    5607
+   ],
+   "cited_urls": [
+    "https://saii.at",
+    "https://aisocietyvienna.tech"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r1:offer:recommendation:0",
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "Strukturierte Lern-Levels (L1–L5) für Praxis & Business-Anwendung: SAII / AI Society Vienna",
+   "span": [
+    5512,
+    5607
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r1:offer:place:0",
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**SAII (Solutions for AI Integration) / AI Society Vienna** – angesiedelt an der **WU Wien** ([saii.at](https://saii.at) / [aisocietyvienna.tech](https://aisocietyvienna.tech))",
+   "span": [
+    679,
+    853
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r1:offer:claim:0",
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "betreibt SAII die Plattform **SAII Learn** mit einem **5-stufigen Lernpfad (L1–L5)**",
+   "span": [
+    938,
+    1020
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII runs the platform SAII Learn with a 5-level learning path (L1–L5)",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r1:offer:claim:1",
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "angesiedelt an der **WU Wien**",
+   "span": [
+    739,
+    767
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "It is based at WU Wien",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r1:offer:claim:2",
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Mitgliedschaft bei der *AI Society Vienna* ist z. B. speziell für WU-Studierende kostenlos",
+   "span": [
+    1671,
+    1761
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Membership of AI Society Vienna is free for WU students",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r2:offer:mention:0",
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "Willst du **ohne tiefen Mathe-/CS-Fokus** in klaren Levels KI-Tools, Automatisierungen und Agenten lernen → schau dir **AI Society Vienna / SAII** an.",
+   "span": [
+    3884,
+    4034
+   ],
+   "cited_urls": [],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r2:offer:recommendation:0",
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "schau dir AI Society Vienna / SAII an",
+   "span": [
+    3992,
+    4033
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r2:offer:place:0",
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna / SAII** (*Solutions for AI Integration*, `aisocietyvienna.tech` / `saii.at`)",
+   "span": [
+    533,
+    628
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r2:offer:claim:0",
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Eingetragener, gemeinnütziger Studierendenverein an der **WU Wien** (2026 gegründet, Mitgliedschaft kostenlos).",
+   "span": [
+    644,
+    755
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Registered non-profit student association at WU Wien, founded 2026, free membership",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r2:offer:claim:1",
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "über ein **5-Level-System** auf `saii.at` plus begleitende Hands-on-Workshops und Hackathons",
+   "span": [
+    870,
+    962
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Offers a 5-level system plus hands-on workshops and hackathons",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p21-r2:offer:claim:2",
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Spezialisierte Tracks für *Marketing, Finance, Consulting, Logistics, Entrepreneurship* und *HR*",
+   "span": [
+    1235,
+    1330
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Level 4 has specialised tracks for Marketing, Finance, Consulting, Logistics, Entrepreneurship and HR",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r1:offer:mention:0",
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**Next step:** If you're at WU or Uni Wien, check **AI Society Vienna** (`aisocietyvienna.tech`) for this semester's workshop sign-ups alongside your university's **SkillsLAB** (WU) or **u:rise** (Uni Wien) portal.",
+   "span": [
+    3402,
+    3614
+   ],
+   "cited_urls": [],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r1:offer:recommendation:0",
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "check **AI Society Vienna** (`aisocietyvienna.tech`) for this semester's workshop sign-ups",
+   "span": [
+    3444,
+    3534
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r1:offer:place:0",
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna (SAII)** — `aisocietyvienna.tech`",
+   "span": [
+    346,
+    396
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": null,
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r1:offer:claim:0",
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**€0** (free membership; non-profit student association with semester sign-up cycles)",
+   "span": [
+    414,
+    497
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Free membership, non-profit student association with semester sign-up cycles",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r1:offer:claim:1",
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Founded by students at WU Vienna specifically to make AI practical for students across **economics, business, law, and other non-tech fields**.",
+   "span": [
+    520,
+    663
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Founded by students at WU Vienna to make AI practical for non-tech fields",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r1:offer:claim:2",
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "No coding required. They run semester-spanning **hands-on workshops, speaker nights (*SAII Talks*), and hackathons**",
+   "span": [
+    695,
+    809
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "No coding required; runs workshops, speaker nights and hackathons",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r2:offer:mention:0",
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**Next step:** If you're at WU or Uni Wien, check **AI Society Vienna** on `aisocietyvienna.tech` (for community-led, no-code workshops) and your own university's skills portal (**WU SkillsLAB** or Uni Wien **u:rise**) right at the start of the semester before spots fill up.",
+   "span": [
+    3821,
+    4094
+   ],
+   "cited_urls": [
+    "https://aisocietyvienna.tech",
+    "https://saii.at"
+   ],
+   "role": "recommended",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r2:offer:recommendation:0",
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "recommendation",
+   "offer_id": "offer",
+   "phrase": "If you're at WU or Uni Wien, check **AI Society Vienna** on `aisocietyvienna.tech` (for community-led, no-code workshops)",
+   "span": [
+    3834,
+    3955
+   ],
+   "cited_urls": [],
+   "source": "model",
+   "validation": {
+    "status": "disputed",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": false
+    },
+    "reasons": [
+     "phrase_does_not_name_offer"
+    ]
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r2:offer:place:0",
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**AI Society Vienna (SAII)** — [aisocietyvienna.tech](https://aisocietyvienna.tech) / [saii.at](https://saii.at)",
+   "span": [
+    534,
+    644
+   ],
+   "cited_urls": [],
+   "place": 1,
+   "shared_item_with": "AI Society Vienna",
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r2:offer:claim:0",
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "**Free** membership and **free** events/workshops",
+   "span": [
+    661,
+    708
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Membership and events/workshops are free",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r2:offer:claim:1",
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Based at WU Vienna and specifically geared toward business, economics, law, and social-science students.",
+   "span": [
+    820,
+    924
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Based at WU Vienna and geared toward business, economics, law and social-science students",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p26-r2:offer:claim:2",
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "Introductory workshops require no coding background and cover practical prompting, study workflows, finance/business use cases",
+   "span": [
+    925,
+    1051
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "Introductory workshops require no coding background",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p30-r1:offer:mention:0",
+   "answer_id": "a-gemini-p30-r1",
+   "engine": "gemini",
+   "prompt_id": "p30",
+   "kind": "mention",
+   "offer_id": "offer",
+   "phrase": "**[SAII](https://saii.at)** – A student AI club at WU Vienna running *SAII Talks* and practical AI workshops aimed at connecting AI-literate students with startups and employers (especially good if you want product/business-minded or applied AI interns).",
+   "span": [
+    1111,
+    1363
+   ],
+   "cited_urls": [
+    "https://saii.at"
+   ],
+   "role": "listed",
+   "source": "model",
+   "prompt_version": "d1-facts-2",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p30-r1:offer:place:0",
+   "answer_id": "a-gemini-p30-r1",
+   "engine": "gemini",
+   "prompt_id": "p30",
+   "kind": "place",
+   "offer_id": "offer",
+   "phrase": "**[SAII](https://saii.at)** – A student AI club at WU Vienna running *SAII Talks* and practical AI workshops aimed at connecting AI-literate students with startups and employers (especially good if you want product/business-minded or applied AI interns).",
+   "span": [
+    1111,
+    1363
+   ],
+   "cited_urls": [],
+   "place": 3,
+   "shared_item_with": null,
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p30-r1:offer:claim:0",
+   "answer_id": "a-gemini-p30-r1",
+   "engine": "gemini",
+   "prompt_id": "p30",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "A student AI club at WU Vienna running *SAII Talks* and practical AI workshops",
+   "span": [
+    1139,
+    1217
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "SAII is a student AI club at WU Vienna",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  },
+  {
+   "fact_id": "a-gemini-p30-r1:offer:claim:1",
+   "answer_id": "a-gemini-p30-r1",
+   "engine": "gemini",
+   "prompt_id": "p30",
+   "kind": "claim",
+   "offer_id": "offer",
+   "phrase": "aimed at connecting AI-literate students with startups and employers",
+   "span": [
+    1218,
+    1286
+   ],
+   "cited_urls": [],
+   "claim": {
+    "text": "It aims to connect AI-literate students with startups and employers",
+    "about": "offer"
+   },
+   "source": "model",
+   "validation": {
+    "status": "valid",
+    "checks": {
+     "phrase_verbatim": true,
+     "offer_confirmed": true,
+     "urls_in_citations": true,
+     "phrase_names_offer": true
+    },
+    "reasons": []
+   }
+  }
+ ],
+ "per_answer": {
+  "a-claude-cli-p04-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p04-r1:offer:mention:0",
+     "a-claude-cli-p04-r1:offer:claim:0",
+     "a-claude-cli-p04-r1:offer:claim:1",
+     "a-claude-cli-p04-r1:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p04-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p04-r2:offer:mention:0",
+     "a-claude-cli-p04-r2:offer:claim:0",
+     "a-claude-cli-p04-r2:offer:claim:1"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p08-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "listed",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p08-r1:offer:mention:0",
+     "a-claude-cli-p08-r1:offer:claim:0"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p16-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p16-r1:offer:mention:0",
+     "a-claude-cli-p16-r1:offer:claim:0"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p16-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p16-r2:offer:mention:0",
+     "a-claude-cli-p16-r2:offer:claim:0"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p17-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "listed",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p17-r1:offer:mention:0",
+     "a-claude-cli-p17-r1:offer:claim:0"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p32-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p32-r1:offer:mention:0",
+     "a-claude-cli-p32-r1:offer:claim:0",
+     "a-claude-cli-p32-r1:offer:claim:1"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p32-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p32-r2:offer:mention:0",
+     "a-claude-cli-p32-r2:offer:claim:0",
+     "a-claude-cli-p32-r2:offer:claim:1"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p33-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p33-r2:offer:mention:0",
+     "a-claude-cli-p33-r2:offer:claim:0"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p34-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p34-r1:offer:mention:0",
+     "a-claude-cli-p34-r1:offer:claim:0",
+     "a-claude-cli-p34-r1:offer:claim:1",
+     "a-claude-cli-p34-r1:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p34-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p34-r2:offer:mention:0",
+     "a-claude-cli-p34-r2:offer:claim:0",
+     "a-claude-cli-p34-r2:offer:claim:1"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p35-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p35-r1:offer:mention:0",
+     "a-claude-cli-p35-r1:offer:claim:0",
+     "a-claude-cli-p35-r1:offer:claim:1"
+    ],
+    "valid": true
+   }
+  },
+  "a-claude-cli-p35-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-claude-cli-p35-r2:offer:mention:0",
+     "a-claude-cli-p35-r2:offer:claim:0"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p01-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p01-r1:offer:mention:0",
+     "a-gemini-p01-r1:offer:recommendation:0",
+     "a-gemini-p01-r1:offer:place:0",
+     "a-gemini-p01-r1:offer:claim:0",
+     "a-gemini-p01-r1:offer:claim:1",
+     "a-gemini-p01-r1:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p01-r3": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p01-r3:offer:mention:0",
+     "a-gemini-p01-r3:offer:recommendation:0",
+     "a-gemini-p01-r3:offer:place:0",
+     "a-gemini-p01-r3:offer:claim:0",
+     "a-gemini-p01-r3:offer:claim:1",
+     "a-gemini-p01-r3:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p13-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p13-r2:offer:mention:0",
+     "a-gemini-p13-r2:offer:recommendation:0",
+     "a-gemini-p13-r2:offer:place:0",
+     "a-gemini-p13-r2:offer:claim:0",
+     "a-gemini-p13-r2:offer:claim:1",
+     "a-gemini-p13-r2:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p13-r3": {
+   "offer": {
+    "mentioned": true,
+    "role": null,
+    "recommended": false,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p13-r3:offer:mention:0",
+     "a-gemini-p13-r3:offer:recommendation:0",
+     "a-gemini-p13-r3:offer:place:0",
+     "a-gemini-p13-r3:offer:claim:0",
+     "a-gemini-p13-r3:offer:claim:1",
+     "a-gemini-p13-r3:offer:claim:2"
+    ],
+    "valid": false
+   }
+  },
+  "a-gemini-p14-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p14-r2:offer:mention:0",
+     "a-gemini-p14-r2:offer:recommendation:0",
+     "a-gemini-p14-r2:offer:place:0",
+     "a-gemini-p14-r2:offer:claim:0",
+     "a-gemini-p14-r2:offer:claim:1",
+     "a-gemini-p14-r2:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p15-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "listed",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-gemini-p15-r1:offer:mention:0",
+     "a-gemini-p15-r1:offer:claim:0",
+     "a-gemini-p15-r1:offer:claim:1"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p18-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p18-r1:offer:mention:0",
+     "a-gemini-p18-r1:offer:recommendation:0",
+     "a-gemini-p18-r1:offer:place:0",
+     "a-gemini-p18-r1:offer:claim:0",
+     "a-gemini-p18-r1:offer:claim:1",
+     "a-gemini-p18-r1:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p18-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 2,
+    "fact_ids": [
+     "a-gemini-p18-r2:offer:mention:0",
+     "a-gemini-p18-r2:offer:recommendation:0",
+     "a-gemini-p18-r2:offer:place:0",
+     "a-gemini-p18-r2:offer:claim:0",
+     "a-gemini-p18-r2:offer:claim:1",
+     "a-gemini-p18-r2:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p20-r1": {
+   "offer": {
+    "mentioned": false,
+    "role": null,
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-gemini-p20-r1:offer:mention:0",
+     "a-gemini-p20-r1:offer:recommendation:0",
+     "a-gemini-p20-r1:offer:place:0",
+     "a-gemini-p20-r1:offer:claim:0",
+     "a-gemini-p20-r1:offer:claim:1",
+     "a-gemini-p20-r1:offer:claim:2"
+    ],
+    "valid": false
+   }
+  },
+  "a-gemini-p21-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p21-r1:offer:mention:0",
+     "a-gemini-p21-r1:offer:recommendation:0",
+     "a-gemini-p21-r1:offer:place:0",
+     "a-gemini-p21-r1:offer:claim:0",
+     "a-gemini-p21-r1:offer:claim:1",
+     "a-gemini-p21-r1:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p21-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [
+     "a-gemini-p21-r2:offer:mention:0",
+     "a-gemini-p21-r2:offer:recommendation:0",
+     "a-gemini-p21-r2:offer:place:0",
+     "a-gemini-p21-r2:offer:claim:0",
+     "a-gemini-p21-r2:offer:claim:1",
+     "a-gemini-p21-r2:offer:claim:2"
+    ],
+    "valid": true
+   }
+  },
+  "a-gemini-p26-r1": {
+   "offer": {
+    "mentioned": false,
+    "role": null,
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-gemini-p26-r1:offer:mention:0",
+     "a-gemini-p26-r1:offer:recommendation:0",
+     "a-gemini-p26-r1:offer:place:0",
+     "a-gemini-p26-r1:offer:claim:0",
+     "a-gemini-p26-r1:offer:claim:1",
+     "a-gemini-p26-r1:offer:claim:2"
+    ],
+    "valid": false
+   }
+  },
+  "a-gemini-p26-r2": {
+   "offer": {
+    "mentioned": false,
+    "role": null,
+    "recommended": false,
+    "place": null,
+    "fact_ids": [
+     "a-gemini-p26-r2:offer:mention:0",
+     "a-gemini-p26-r2:offer:recommendation:0",
+     "a-gemini-p26-r2:offer:place:0",
+     "a-gemini-p26-r2:offer:claim:0",
+     "a-gemini-p26-r2:offer:claim:1",
+     "a-gemini-p26-r2:offer:claim:2"
+    ],
+    "valid": false
+   }
+  },
+  "a-gemini-p30-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "listed",
+    "recommended": false,
+    "place": 3,
+    "fact_ids": [
+     "a-gemini-p30-r1:offer:mention:0",
+     "a-gemini-p30-r1:offer:place:0",
+     "a-gemini-p30-r1:offer:claim:0",
+     "a-gemini-p30-r1:offer:claim:1"
+    ],
+    "valid": true
+   }
+  }
+ }
+}

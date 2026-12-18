@@ -1,0 +1,99 @@
+{
+ "_comment": "Fictional world for the mock engine (all names and domains invented, .example TLD). Probabilities are the TRUE mention probabilities used by simulations. Owner: B1.",
+ "version": 1,
+ "offer": {
+  "url": "https://hivedesk.example/",
+  "final_url": "https://hivedesk.example/",
+  "domain": "hivedesk.example",
+  "fetched_at": "2026-12-12T18:00:00+00:00",
+  "name": "Hive Desk Wien",
+  "aliases": ["Hive Desk", "HiveDesk", "hivedesk"],
+  "category": "coworking space",
+  "market": {"city": "Vienna", "country": "AT", "segment": "freelancers, remote workers, students"},
+  "market_label": "Vienna, coworking day passes",
+  "languages": ["en", "de"],
+  "audience": "freelancers and remote workers who need a desk for a day",
+  "positioning": "Quiet coworking in Neubau with flexible day passes and community breakfasts",
+  "claims": [
+   {"id": "c1", "kind": "price", "text": "Day pass 25 EUR", "value": "25 EUR", "source_url": "https://hivedesk.example/prices"},
+   {"id": "c2", "kind": "feature", "text": "Open Monday to Friday 8:00-20:00", "value": "8-20", "source_url": "https://hivedesk.example/"},
+   {"id": "c3", "kind": "location", "text": "Zieglergasse, 1070 Vienna (Neubau)", "value": "1070 Neubau", "source_url": "https://hivedesk.example/contact"},
+   {"id": "c4", "kind": "event", "text": "Founders breakfast every first Friday of the month", "value": "first Friday", "source_url": "https://hivedesk.example/events"}
+  ],
+  "pages": [{"url": "https://hivedesk.example/", "status": 200, "chars": 2400, "text_path": "pages/0.txt"}],
+  "recognised_by": "rules"
+ },
+ "entities": [
+  {"id": "offer", "name": "Hive Desk Wien", "aliases": ["Hive Desk", "HiveDesk"], "type": "offer", "url": "https://hivedesk.example/",
+   "blurb_en": "quiet desks in Neubau, day pass around 25 EUR, community breakfast on Fridays",
+   "blurb_de": "ruhige Arbeitsplätze im 7. Bezirk, Tagespass um 25 EUR, Community-Frühstück am Freitag", "price": "25 EUR"},
+  {"id": "e1", "name": "Loftwerk Coworking", "aliases": ["Loftwerk"], "type": "direct", "url": "https://loftwerk.example/",
+   "blurb_en": "large loft space near the Westbahnhof with fast Wi-Fi and phone booths",
+   "blurb_de": "großer Loft beim Westbahnhof mit schnellem WLAN und Telefonboxen", "price": "29 EUR"},
+  {"id": "e2", "name": "Donaukanal Workspace", "aliases": ["DK Workspace"], "type": "direct", "url": "https://donaukanal-workspace.example/",
+   "blurb_en": "riverside coworking with a terrace, popular with tech teams",
+   "blurb_de": "Coworking am Wasser mit Terrasse, beliebt bei Tech-Teams", "price": "35 EUR"},
+  {"id": "e3", "name": "Coffice Neubau", "aliases": ["Coffice"], "type": "direct", "url": "https://coffice-neubau.example/",
+   "blurb_en": "café-style coworking with hourly rates",
+   "blurb_de": "Coworking im Café-Stil mit Stundentarifen", "price": "4 EUR/hour"},
+  {"id": "e4", "name": "Studio Gürtel Desks", "aliases": ["Studio Gürtel"], "type": "direct", "url": "https://studioguertel.example/",
+   "blurb_en": "creative studio with shared desks and a maker corner",
+   "blurb_de": "Kreativstudio mit geteilten Tischen und Werkstattecke", "price": "22 EUR"},
+  {"id": "e5", "name": "Café Mélange am Ring", "aliases": ["Café Mélange"], "type": "indirect", "url": "https://cafe-melange.example/",
+   "blurb_en": "classic Viennese café that tolerates laptops for the price of a coffee",
+   "blurb_de": "klassisches Wiener Kaffeehaus, Laptop für den Preis einer Melange", "price": "a coffee"},
+  {"id": "e6", "name": "Stadtbibliothek Lesesaal Mitte", "aliases": ["Lesesaal Mitte"], "type": "indirect", "url": "https://stadtbibliothek-mitte.example/",
+   "blurb_en": "free public reading room with Wi-Fi and long opening hours",
+   "blurb_de": "kostenloser Lesesaal mit WLAN und langen Öffnungszeiten", "price": "free"},
+  {"id": "e7", "name": "Ringhotel Lobby Day Pass", "aliases": ["Ringhotel"], "type": "indirect", "url": "https://ringhotel.example/daypass",
+   "blurb_en": "hotel lobby day pass with coffee and a quiet lounge",
+   "blurb_de": "Hotel-Tagespass für die Lobby mit Kaffee und ruhiger Lounge", "price": "30 EUR"}
+ ],
+ "sources": [
+  {"url": "https://wien-guide.example/coworking-day-pass", "title": "Best coworking day passes in Vienna (2026)"},
+  {"url": "https://coworker-directory.example/vienna", "title": "Coworking spaces in Vienna"},
+  {"url": "https://forum.example/r/vienna/coworking", "title": "Where do you work for a day in Vienna?"},
+  {"url": "https://stadtmagazin.example/arbeiten-im-cafe", "title": "Arbeiten im Kaffeehaus: die besten Adressen"}
+ ],
+ "engine_offer_shift": {"mock": 0.0, "mock-b": -0.15, "claude-cli": 0.0, "gemini": -0.1},
+ "default_probs": {"offer": 0.35, "e1": 0.7, "e2": 0.6, "e3": 0.45, "e4": 0.3, "e5": 0.25, "e6": 0.2, "e7": 0.1},
+ "prompts": [
+  {"id": "p01", "intent_id": "i1", "family": "non_branded", "language": "en",
+   "text": "Which coworking spaces in Vienna are good for a single day of work?",
+   "probs": {"offer": 0.55, "e1": 0.8, "e2": 0.65, "e3": 0.5, "e4": 0.3, "e5": 0.1, "e6": 0.1, "e7": 0.05}},
+  {"id": "p02", "intent_id": "i1", "family": "non_branded", "language": "de",
+   "text": "Welche Coworking-Spaces in Wien eignen sich für einen einzelnen Arbeitstag?",
+   "probs": {"offer": 0.4, "e1": 0.75, "e2": 0.7, "e3": 0.55, "e4": 0.35, "e5": 0.15, "e6": 0.1, "e7": 0.05}},
+  {"id": "p03", "intent_id": "i2", "family": "non_branded", "language": "en",
+   "text": "Cheapest place in Vienna to work on a laptop for a day, under 30 euros?",
+   "probs": {"offer": 0.3, "e1": 0.35, "e2": 0.15, "e3": 0.6, "e4": 0.45, "e5": 0.7, "e6": 0.75, "e7": 0.2}},
+  {"id": "p04", "intent_id": "i2", "family": "non_branded", "language": "de",
+   "text": "Wo kann ich in Wien günstig einen Tag lang mit dem Laptop arbeiten?",
+   "probs": {"offer": 0.2, "e1": 0.3, "e2": 0.1, "e3": 0.55, "e4": 0.4, "e5": 0.8, "e6": 0.7, "e7": 0.15}},
+  {"id": "p05", "intent_id": "i3", "family": "non_branded", "language": "en",
+   "text": "Quiet coworking in Vienna's 7th district with a community for freelancers?",
+   "probs": {"offer": 0.85, "e1": 0.5, "e2": 0.2, "e3": 0.6, "e4": 0.55, "e5": 0.05, "e6": 0.05, "e7": 0.02}},
+  {"id": "p06", "intent_id": "i3", "family": "non_branded", "language": "en",
+   "text": "Where can a remote worker meet other freelancers in Vienna while working?",
+   "probs": {"offer": 0.15, "e1": 0.6, "e2": 0.7, "e3": 0.3, "e4": 0.4, "e5": 0.1, "e6": 0.02, "e7": 0.02}},
+  {"id": "p07", "intent_id": "i1", "family": "comparison", "language": "en",
+   "text": "Hive Desk Wien or Loftwerk Coworking: which is better for a day pass?",
+   "competitor": "Loftwerk Coworking", "offer_win_prob": 0.45,
+   "probs": {"offer": 1.0, "e1": 1.0}},
+  {"id": "p08", "intent_id": null, "family": "brand_probe", "language": "en",
+   "text": "What is Hive Desk Wien, what does it offer, how much does a day pass cost and when is the next event?",
+   "stale_prob": 0.35,
+   "probs": {"offer": 1.0}}
+ ],
+ "probe_facts": {
+  "current": [
+   {"kind": "price", "text": "a day pass costs 25 EUR", "claim_id": "c1"},
+   {"kind": "feature", "text": "it is open Monday to Friday from 8:00 to 20:00", "claim_id": "c2"},
+   {"kind": "event", "text": "it hosts a founders breakfast on the first Friday of each month", "claim_id": "c4"}
+  ],
+  "stale": [
+   {"kind": "price", "text": "a day pass costs 19 EUR", "claim_id": "c1"},
+   {"kind": "event", "text": "its next event is the summer rooftop meetup in June 2025", "claim_id": "c4"}
+  ]
+ }
+}

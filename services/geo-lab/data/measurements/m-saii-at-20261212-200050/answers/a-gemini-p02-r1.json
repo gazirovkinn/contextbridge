@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p02-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p02",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:02:39+00:00",
+ "seconds": 50.229,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+ "raw_text": "### 1. Which AI tools are actually worth it for uni?\n\nAs a beginner, you only need **two or three** tools—trying to keep up with dozens of new apps isn't worth it:\n\n* **One general AI assistant (ChatGPT, Google Gemini, or Claude):** Best for breaking down confusing lecture concepts, generating practice quizzes, outlining essays, or debugging code. Before paying for anything, check if your university provides free access—for example, the **University of Vienna's `u:ai`** platform gives students free, GDPR-compliant access to ChatGPT and other models with their `u:account`.\n* **A source-grounded study/research tool (e.g., NotebookLM or Perplexity):**\n  * **NotebookLM** (free with a Google account) lets you upload your own lecture slides, PDFs, or readings and ask questions strictly based on *your* materials—great for exam prep.\n  * **Perplexity** works like an AI search engine that gives answers with clickable sources, which helps when starting background research.\n* **Uni rule of thumb:** Always check each course's AI policy before using AI on graded work, and double-check facts and citations—chatbots still make confident mistakes.\n\n---\n\n### 2. Where in Vienna to learn hands-on with other students (free & in English)\n\n#### Student clubs & cross-university groups (open across Vienna)\n* **AI Society Vienna:** A student-run association started at WU Vienna that welcomes students from **all Vienna universities and non-technical backgrounds**. They regularly run free, English-language hands-on workshops, crash courses, and beginner-friendly hackathons (e.g., building study tools without heavy coding). Check upcoming events at `aisocietyvienna.tech` or on Luma (`lu.ma/aisocietyvienna`).\n* **GDG on Campus (Vienna / TU Wien):** Google Developer Groups on Campus (formerly Google Developer Student Clubs) run free, English-language student tech talks and hands-on code labs around AI tools and APIs. Look for local Vienna chapters on the GDG community platform or Meetup.\n\n#### Free workshops at Vienna universities (check your own uni portal first)\nIf you are enrolled at one of these universities, you can sign up directly through their student portals:\n* **University of Vienna (Uni Wien):** Log into **`u:rise`** (`urise.univie.ac.at`) with your `u:account` and filter by **English** and **AI Literacy**. They run beginner workshops (such as *Getting started with u:ai*, *AI Literature Research Tools*, and *ub:skills Workshop Weeks*).\n* **WU Vienna:** Apply for **WU SkillsLAB**, a free extracurricular program with English workshops such as *AI Skills – From Chatbot to Personal AI Coworker [EN]*, where you bring your laptop and practice real study/research workflows with peers.\n* **TU Wien:** Check out **AI4All** (blended-learning modules like *The Essentials of AI*, aimed at students across different faculties, not just computer science) and innovation/build-day events hosted on campus.\n* **Central European University (CEU):** Since CEU operates in English, its Yehuda Elkana Center and Center for Academic Writing hold English-language sessions on using generative AI effectively and ethically in coursework.\n\n#### Free public & community meetups in Vienna\n* **Meetup.com, Luma, and Eventbrite:** Search for *\"Vienna AI beginner workshop\"*, **Vienna AI Meetup**, or **AI Austria** (`aiaustria.com`). Vienna has an active English-speaking tech/student meetup scene with free evening \"bring your laptop\" beginner sessions.\n* **Digital Überall (Digital Austria):** Austria's free nationwide beginner AI workshop program also runs sessions in Vienna, though many are taught in German—filter carefully for English listings if you check their portal.\n\n**Quick tip:** If you share which university in Vienna you attend and what you're studying, I can narrow down the best workshops and tools for your degree.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 40082,
+  "output_tokens": 4680,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 47.541861,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

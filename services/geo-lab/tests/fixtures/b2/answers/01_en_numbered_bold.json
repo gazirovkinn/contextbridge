@@ -1,0 +1,32 @@
+{
+ "name": "en_numbered_bold",
+ "class": "numbered",
+ "language": "en",
+ "offer": "saii",
+ "answer": {
+  "answer_id": "a-test-en_numbered_bold",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Here are some of the best student AI clubs in Vienna:\n\n1. **AI Society Vienna Tech** – a large community focused on technical workshops.\n2. **SAII** – a student-run AI initiative with hackathons and networking events.\n3. **Data Science Club TU Wien** – meetups for data science students.\n4. **SAIC** – a smaller, research-focused collective.\n\n**Tip:** check their event calendars before joining.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "AI Society Vienna Tech",
+   "SAII",
+   "Data Science Club TU Wien",
+   "SAIC"
+  ],
+  "list_style": "numbered",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": false
+ }
+}

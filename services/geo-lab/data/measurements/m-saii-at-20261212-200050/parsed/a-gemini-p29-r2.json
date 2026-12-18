@@ -1,0 +1,1779 @@
+{
+ "answer_id": "a-gemini-p29-r2",
+ "prompt_id": "p29",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Feiertage & Uni-Ferien",
+   "entity_id": "e721",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Feiertage & Uni-Ferien: Bis 6. Jänner 2027 sind in Österreich Weihnachtsferien bzw. Feiertage (1.1. Neujahr, 6.1. Heilige Drei Könige). An der TU Wien etwa ist vom 21.12.2026 bis 06.01.2027 lehrverans",
+   "url": null,
+   "source": "bulleted",
+   "offset": 472,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 511,
+   "alt_names": []
+  },
+  {
+   "name_raw": "der TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "An der TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 621,
+   "alt_names": []
+  },
+  {
+   "name_raw": "12.2026 bis 06.01.2027",
+   "entity_id": "e722",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Feiertage & Uni-Ferien: Bis 6. Jänner 2027 sind in Österreich Weihnachtsferien bzw. Feiertage (1.1. Neujahr, 6.1. Heilige Drei Könige). An der TU Wien etwa ist vom 21.12.2026 bis 06.01.2027 lehrverans",
+   "url": null,
+   "source": "bulleted",
+   "offset": 646,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 700,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vorlaufzeiten an Unis",
+   "entity_id": "e723",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Vorlaufzeiten an Unis: Die TU Wien verlangt für Raumreservierungen laut Richtlinien mindestens 4 Wochen Vorlauf, und klassische Seminarräume sind während des laufenden Semesters stark durch die Lehre ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 775,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "4 Wochen Vorlauf",
+   "entity_id": "e724",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Vorlaufzeiten an Unis: Die TU Wien verlangt für Raumreservierungen laut Richtlinien mindestens 4 Wochen Vorlauf, und klassische Seminarräume sind während des laufenden Semesters stark durch die Lehre ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 876,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der Termin",
+   "entity_id": "e311",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Falls der Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1113,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Academy (Academy for Continuing Education):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1458,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1573,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Generative AI",
+   "entity_id": "e713",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Generative AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1642,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Foundation Models",
+   "entity_id": "e165",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Foundation Models",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1657,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Agents",
+   "entity_id": "e711",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Agents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1676,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Executive Academy",
+   "entity_id": "e48",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "WU Executive Academy (Wirtschaftsuniversität Wien):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1841,
+   "alt_names": [
+    "Wirtschaftsuniversität Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Strategie",
+   "entity_id": "e408",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "KI-Strategie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1977,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2082,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Essentials",
+   "entity_id": "e280",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AI Essentials",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2329,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Universität Wien / Postgraduate Center",
+   "entity_id": "e725",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "*(Hinweis zur Universität Wien / Postgraduate Center: Dort liegt der Fokus eher auf mehrwöchigen Zertifikats- und Masterprogrammen statt auf kurzfristigen 1-Tages-Firmenworkshops.)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2683,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Agenturen",
+   "entity_id": "e726",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Wenn es terminlich für Anfang Jänner klappen soll, sind lokale KI-Agenturen, Akademien und IT-Trainingsanbieter deutlich flexibler:",
+   "url": null,
+   "source": "prose",
+   "offset": 2989,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IT-Trainingsanbieter",
+   "entity_id": "e727",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Wenn es terminlich für Anfang Jänner klappen soll, sind lokale KI-Agenturen, Akademien und IT-Trainingsanbieter deutlich flexibler:",
+   "url": null,
+   "source": "prose",
+   "offset": 3017,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Künstliche Intelligenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3129,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cillian Studio",
+   "entity_id": "e50",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Cillian Studio",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3193,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3308,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3316,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3323,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3383,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Etablierte IT-Beratungen & Trainingscenter",
+   "entity_id": "e728",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Etablierte IT-Beratungen & Trainingscenter:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3598,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TIMETOACT GROUP Österreich",
+   "entity_id": "e712",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "TIMETOACT GROUP Österreich",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3654,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Grundlagen",
+   "entity_id": "e578",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "KI-Grundlagen Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3763,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ETC",
+   "entity_id": "e72",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "ETC",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3976,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Enterprise Training Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3982,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Microsoft Copilot",
+   "entity_id": "e186",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Microsoft Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4029,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NobleProg Österreich",
+   "entity_id": "e54",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "NobleProg Österreich",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4233,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "WU Wien (Veranstaltungsmanagement, 1020 Wien):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4581,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fr",
+   "entity_id": "e770",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "Fr",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5206,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien & Universität Wien",
+   "entity_id": "e729",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "TU Wien & Universität Wien (Veranstaltungsmanagement):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5241,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUtheSky",
+   "entity_id": "e204",
+   "position": 37,
+   "is_offer": false,
+   "snippet": "TUtheSky",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5346,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Talent Garden Vienna",
+   "entity_id": "e123",
+   "position": 38,
+   "is_offer": false,
+   "snippet": "Plan B falls alle Unis über die Feiertage/Anfang Jänner blockiert sind: Innovation-Spaces wie das Talent Garden Vienna (9. oder 3. Bezirk) bieten Workshop-Räume bis ca. 50 Personen auf Anfrage.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5640,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e313",
+   "position": 39,
+   "is_offer": false,
+   "snippet": "Inhalt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5830,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lokaler KI-Spezialist",
+   "entity_id": "e730",
+   "position": 40,
+   "is_offer": false,
+   "snippet": "Lokaler KI-Spezialist (inhouse bei euch) | ca. 1.600 – 2.500 € netto | – | ca. 1.600 – 2.500 € netto",
+   "url": null,
+   "source": "table",
+   "offset": 5938,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lokaler KI-Spezialist + Uni-Seminarraum",
+   "entity_id": "e731",
+   "position": 41,
+   "is_offer": false,
+   "snippet": "Lokaler KI-Spezialist + Uni-Seminarraum (z. B. WU) | ca. 1.600 – 2.500 € netto | ca. 420 – 950 € inkl. USt. | ca. 2.000 – 3.300 € netto",
+   "url": null,
+   "source": "table",
+   "offset": 6051,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Größere IT-Beratung / Trainingscenter",
+   "entity_id": "e732",
+   "position": 42,
+   "is_offer": false,
+   "snippet": "Größere IT-Beratung / Trainingscenter | ca. 3.500 – 5.000 € netto | optional + Raum | ca. 3.500 – 5.800 € netto",
+   "url": null,
+   "source": "table",
+   "offset": 6199,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Uni-Akademie Custom Program",
+   "entity_id": "e733",
+   "position": 43,
+   "is_offer": false,
+   "snippet": "Uni-Akademie Custom Program (TU / WU) | Komplettangebot auf Anfrage | i. d. R. inkludiert | meist oberes Preissegment (auf Anfrage)",
+   "url": null,
+   "source": "table",
+   "offset": 6323,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Entwicklung/Technik",
+   "entity_id": "e734",
+   "position": 44,
+   "is_offer": false,
+   "snippet": "Wenn ihr mir kurz sagt, wie groß euer Team ist, welches konkrete Datum im Jänner angedacht ist und ob der Schwerpunkt eher auf Praxis-Tools (ChatGPT/Copilot/Workflows), Management-Strategie oder Entwi",
+   "url": null,
+   "source": "prose",
+   "offset": 6761,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 45,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 24,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Anfang Jänner",
+   "entity_id": "e709",
+   "position": 46,
+   "is_offer": false,
+   "snippet": "Anfang Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 367,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Mitte Dezember",
+   "entity_id": "e708",
+   "position": 47,
+   "is_offer": false,
+   "snippet": "Mitte Dezember",
+   "url": null,
+   "source": "known_entity",
+   "offset": 396,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 47,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 472,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "KI-Workshop",
+   24
+  ],
+  [
+   "Englisch",
+   40
+  ],
+  [
+   "Team",
+   73
+  ],
+  [
+   "Wien",
+   81
+  ],
+  [
+   "Wege",
+   113
+  ],
+  [
+   "Komplettpaket",
+   134
+  ],
+  [
+   "Hochschul-Akademie",
+   158
+  ],
+  [
+   "Kombination",
+   224
+  ],
+  [
+   "Wiener KI-Trainer",
+   262
+  ],
+  [
+   "Seminarraum",
+   303
+  ],
+  [
+   "Uni",
+   324
+  ],
+  [
+   "Wichtig",
+   341
+  ],
+  [
+   "Timing",
+   359
+  ],
+  [
+   "Anfang Jänner",
+   367
+  ],
+  [
+   "Da",
+   387
+  ],
+  [
+   "Mitte Dezember",
+   396
+  ],
+  [
+   "Zeitplan",
+   424
+  ],
+  [
+   "Anfang",
+   438
+  ],
+  [
+   "Monats",
+   454
+  ],
+  [
+   "Feiertage & Uni-Ferien",
+   476
+  ],
+  [
+   "Bis",
+   502
+  ],
+  [
+   "Jänner",
+   511
+  ],
+  [
+   "Österreich Weihnachtsferien",
+   533
+  ],
+  [
+   "Feiertage",
+   566
+  ],
+  [
+   "Neujahr",
+   582
+  ],
+  [
+   "Heilige Drei Könige",
+   596
+  ],
+  [
+   "An der TU Wien",
+   618
+  ],
+  [
+   "Zeit",
+   700
+  ],
+  [
+   "Vorlesungsbetrieb",
+   740
+  ],
+  [
+   "Ende Jänner",
+   762
+  ],
+  [
+   "Vorlaufzeiten",
+   779
+  ],
+  [
+   "Unis",
+   796
+  ],
+  [
+   "Die TU Wien",
+   804
+  ],
+  [
+   "Raumreservierungen",
+   829
+  ],
+  [
+   "Richtlinien",
+   853
+  ],
+  [
+   "Wochen Vorlauf",
+   880
+  ],
+  [
+   "Seminarräume",
+   913
+  ],
+  [
+   "Semesters",
+   953
+  ],
+  [
+   "Lehre",
+   979
+  ],
+  [
+   "Maßgeschneiderte Uni-Corporate-Programme",
+   996
+  ],
+  [
+   "Wochen Abstimmung",
+   1070
+  ],
+  [
+   "Empfehlung",
+   1093
+  ],
+  [
+   "Falls der Termin",
+   1107
+  ],
+  [
+   "Jännerwoche",
+   1157
+  ],
+  [
+   "Kombination",
+   1249
+  ],
+  [
+   "Trainer",
+   1271
+  ],
+  [
+   "Uni-Raum",
+   1281
+  ],
+  [
+   "B",
+   1294
+  ],
+  [
+   "WU",
+   1297
+  ],
+  [
+   "Innovationscampus",
+   1311
+  ],
+  [
+   "Talent Garden",
+   1334
+  ],
+  [
+   "Option",
+   1387
+  ],
+  [
+   "Hochschul-Akademien",
+   1397
+  ],
+  [
+   "Inhalte",
+   1418
+  ],
+  [
+   "Uni-Standort",
+   1428
+  ],
+  [
+   "Hand",
+   1451
+  ],
+  [
+   "TU Wien Academy",
+   1462
+  ],
+  [
+   "Academy for Continuing Education",
+   1479
+  ],
+  [
+   "Bietet",
+   1520
+  ],
+  [
+   "Custom Corporate",
+   1545
+  ],
+  [
+   "Inhouse",
+   1564
+  ],
+  [
+   "Formate",
+   1573
+  ],
+  [
+   "Crash Courses",
+   1602
+  ],
+  [
+   "Englisch",
+   1624
+  ],
+  [
+   "B",
+   1639
+  ],
+  [
+   "Generative AI",
+   1642
+  ],
+  [
+   "Foundation Models",
+   1657
+  ],
+  [
+   "AI Agents",
+   1676
+  ],
+  [
+   "Data Science",
+   1687
+  ],
+  [
+   "EU AI Act",
+   1701
+  ],
+  [
+   "TU-Standorten",
+   1741
+  ],
+  [
+   "Kosten",
+   1762
+  ],
+  [
+   "Individuelle Kalkulation",
+   1772
+  ],
+  [
+   "Anfrage",
+   1801
+  ],
+  [
+   "Fixpreise",
+   1829
+  ],
+  [
+   "WU Executive Academy",
+   1845
+  ],
+  [
+   "Wirtschaftsuniversität Wien",
+   1867
+  ],
+  [
+   "Entwickelt",
+   1903
+  ],
+  [
+   "Custom Programs",
+   1932
+  ],
+  [
+   "Englisch",
+   1955
+  ],
+  [
+   "Fokus",
+   1967
+  ],
+  [
+   "KI-Strategie",
+   1977
+  ],
+  [
+   "Governance",
+   1991
+  ],
+  [
+   "Human-AI Collaboration",
+   2003
+  ],
+  [
+   "Workflow-Optimierung",
+   2030
+  ],
+  [
+   "WU Campus",
+   2071
+  ],
+  [
+   "Welthandelsplatz",
+   2082
+  ],
+  [
+   "Kosten",
+   2122
+  ],
+  [
+   "Auf Anfrage",
+   2132
+  ],
+  [
+   "Executive-Education-Segment",
+   2145
+  ],
+  [
+   "Regel",
+   2181
+  ],
+  [
+   "Trainingsagenturen",
+   2215
+  ],
+  [
+   "Technikum Wien Academy",
+   2240
+  ],
+  [
+   "FH Technikum Wien",
+   2264
+  ],
+  [
+   "Bietet",
+   2290
+  ],
+  [
+   "KI-Programme",
+   2308
+  ],
+  [
+   "B",
+   2325
+  ],
+  [
+   "AI Essentials",
+   2329
+  ],
+  [
+   "Fach",
+   2348
+  ],
+  [
+   "Führungskräfte",
+   2354
+  ],
+  [
+   "AI Bootcamp",
+   2375
+  ],
+  [
+   "Tech-Teams",
+   2392
+  ],
+  [
+   "Inhouse-Workshops",
+   2426
+  ],
+  [
+   "Wunsch",
+   2449
+  ],
+  [
+   "Englisch",
+   2460
+  ],
+  [
+   "Standort",
+   2479
+  ],
+  [
+   "Wien",
+   2496
+  ],
+  [
+   "Meldemannstraße",
+   2502
+  ],
+  [
+   "Kosten",
+   2529
+  ],
+  [
+   "Inhouse",
+   2539
+  ],
+  [
+   "Anfrage",
+   2551
+  ],
+  [
+   "Orientierungswert",
+   2571
+  ],
+  [
+   "Tages-Seminare",
+   2605
+  ],
+  [
+   "USt",
+   2648
+  ],
+  [
+   "Person",
+   2657
+  ],
+  [
+   "Hinweis",
+   2671
+  ],
+  [
+   "Universität Wien",
+   2685
+  ],
+  [
+   "Postgraduate Center",
+   2704
+  ],
+  [
+   "Dort",
+   2727
+  ],
+  [
+   "Fokus",
+   2742
+  ],
+  [
+   "Zertifikats",
+   2770
+  ],
+  [
+   "Masterprogrammen",
+   2787
+  ],
+  [
+   "Tages-Firmenworkshops",
+   2830
+  ],
+  [
+   "Option",
+   2865
+  ],
+  [
+   "Spezialisierte KI-Anbieter",
+   2875
+  ],
+  [
+   "Wien",
+   2905
+  ],
+  [
+   "Englisch",
+   2915
+  ],
+  [
+   "Wenn",
+   2926
+  ],
+  [
+   "Anfang Jänner",
+   2949
+  ],
+  [
+   "KI-Agenturen",
+   2989
+  ],
+  [
+   "Akademien",
+   3003
+  ],
+  [
+   "IT-Trainingsanbieter",
+   3017
+  ],
+  [
+   "Spezialisierte",
+   3063
+  ],
+  [
+   "KI-Trainer & Boutiquen",
+   3085
+  ],
+  [
+   "B",
+   3112
+  ],
+  [
+   "Akademie",
+   3116
+  ],
+  [
+   "Künstliche Intelligenz",
+   3129
+  ],
+  [
+   "Digitalisierung",
+   3156
+  ],
+  [
+   "Cillian Studio",
+   3193
+  ],
+  [
+   "Bieten",
+   3217
+  ],
+  [
+   "Ganztages-Workshops",
+   3261
+  ],
+  [
+   "B",
+   3285
+  ],
+  [
+   "Prompt Engineering",
+   3288
+  ],
+  [
+   "ChatGPT",
+   3308
+  ],
+  [
+   "Claude",
+   3316
+  ],
+  [
+   "Copilot",
+   3323
+  ],
+  [
+   "Arbeitsalltag",
+   3334
+  ],
+  [
+   "Use-Case-Entwicklung",
+   3349
+  ],
+  [
+   "EU AI Act",
+   3371
+  ],
+  [
+   "AI Literacy",
+   3383
+  ],
+  [
+   "Teams",
+   3415
+  ],
+  [
+   "Wien",
+   3424
+  ],
+  [
+   "Kosten",
+   3436
+  ],
+  [
+   "Workshop-Tag",
+   3508
+  ],
+  [
+   "Team",
+   3529
+  ],
+  [
+   "B",
+   3538
+  ],
+  [
+   "Cillian Studio AI Kickstart",
+   3542
+  ],
+  [
+   "Tag",
+   3590
+  ],
+  [
+   "Etablierte IT-Beratungen & Trainingscenter",
+   3602
+  ],
+  [
+   "TIMETOACT GROUP Österreich",
+   3654
+  ],
+  [
+   "Wien",
+   3682
+  ],
+  [
+   "Bietet",
+   3691
+  ],
+  [
+   "Prompt Engineering Workshop",
+   3721
+  ],
+  [
+   "KI-Grundlagen Workshop",
+   3763
+  ],
+  [
+   "Ort",
+   3804
+  ],
+  [
+   "Wien",
+   3811
+  ],
+  [
+   "Fixpreis",
+   3821
+  ],
+  [
+   "The Knowledge Academy",
+   3859
+  ],
+  [
+   "Wien",
+   3882
+  ],
+  [
+   "Standardisierte",
+   3891
+  ],
+  [
+   "Tages-Präsenzkurse",
+   3909
+  ],
+  [
+   "Wien",
+   3931
+  ],
+  [
+   "USt",
+   3963
+  ],
+  [
+   "ETC",
+   3976
+  ],
+  [
+   "Enterprise Training Center",
+   3982
+  ],
+  [
+   "Wien",
+   4010
+  ],
+  [
+   "Stark",
+   4019
+  ],
+  [
+   "Microsoft Copilot",
+   4029
+  ],
+  [
+   "Azure AI",
+   4048
+  ],
+  [
+   "AI Security",
+   4061
+  ],
+  [
+   "Anfrage",
+   4078
+  ],
+  [
+   "Englisch",
+   4090
+  ],
+  [
+   "Kurse",
+   4108
+  ],
+  [
+   "Halbtag",
+   4146
+  ],
+  [
+   "Person",
+   4180
+  ],
+  [
+   "Tage",
+   4194
+  ],
+  [
+   "Team-Termine",
+   4201
+  ],
+  [
+   "Anfrage",
+   4218
+  ],
+  [
+   "NobleProg Österreich",
+   4233
+  ],
+  [
+   "Wien",
+   4255
+  ],
+  [
+   "Know-Center",
+   4263
+  ],
+  [
+   "Bieten",
+   4278
+  ],
+  [
+   "Onsite-Trainings",
+   4303
+  ],
+  [
+   "AI Tools",
+   4326
+  ],
+  [
+   "Workday",
+   4343
+  ],
+  [
+   "Trusted AI",
+   4357
+  ],
+  [
+   "Data Science",
+   4370
+  ],
+  [
+   "Gruppenpreise",
+   4386
+  ],
+  [
+   "Anfrage",
+   4404
+  ],
+  [
+   "Option",
+   4423
+  ],
+  [
+   "Uni-Raum",
+   4433
+  ],
+  [
+   "KI-Trainer",
+   4468
+  ],
+  [
+   "Das",
+   4487
+  ],
+  [
+   "Kompromiss",
+   4509
+  ],
+  [
+   "Uni-Flair",
+   4525
+  ],
+  [
+   "Termin",
+   4547
+  ],
+  [
+   "Budget",
+   4571
+  ],
+  [
+   "WU Wien",
+   4585
+  ],
+  [
+   "Veranstaltungsmanagement",
+   4594
+  ],
+  [
+   "Wien",
+   4625
+  ],
+  [
+   "Vermietet",
+   4638
+  ],
+  [
+   "Seminarräume",
+   4656
+  ],
+  [
+   "Sitzungssäle",
+   4673
+  ],
+  [
+   "Unternehmen",
+   4702
+  ],
+  [
+   "Standard-AV-Technik",
+   4726
+  ],
+  [
+   "Catering",
+   4747
+  ],
+  [
+   "Campus-Partner",
+   4766
+  ],
+  [
+   "Kosten Raummiete",
+   4803
+  ],
+  [
+   "Ganztag",
+   4821
+  ],
+  [
+   "Kleinere Seminarräume",
+   4839
+  ],
+  [
+   "Sitzungssäle",
+   4863
+  ],
+  [
+   "USt",
+   4903
+  ],
+  [
+   "Größere Event-Locations",
+   4916
+  ],
+  [
+   "B",
+   4944
+  ],
+  [
+   "Sky Lounge",
+   4947
+  ],
+  [
+   "Festräume",
+   4960
+  ],
+  [
+   "USt",
+   5003
+  ],
+  [
+   "FH Technikum Wien",
+   5014
+  ],
+  [
+   "Technikum Wien Academy",
+   5033
+  ],
+  [
+   "Wien",
+   5062
+  ],
+  [
+   "Vermietet Seminarräume",
+   5075
+  ],
+  [
+   "B",
+   5102
+  ],
+  [
+   "Arbeitsplätze",
+   5116
+  ],
+  [
+   "Beamer",
+   5137
+  ],
+  [
+   "Whiteboards",
+   5144
+  ],
+  [
+   "Lounge",
+   5166
+  ],
+  [
+   "Catering-Bereich",
+   5174
+  ],
+  [
+   "Cantina",
+   5193
+  ],
+  [
+   "Mo",
+   5203
+  ],
+  [
+   "Fr",
+   5206
+  ],
+  [
+   "Preise",
+   5220
+  ],
+  [
+   "Anfrage",
+   5231
+  ],
+  [
+   "TU Wien & Universität Wien",
+   5245
+  ],
+  [
+   "Veranstaltungsmanagement",
+   5273
+  ],
+  [
+   "Bieten",
+   5306
+  ],
+  [
+   "Locations",
+   5328
+  ],
+  [
+   "B",
+   5342
+  ],
+  [
+   "TUtheSky",
+   5346
+  ],
+  [
+   "Kuppelsaal",
+   5358
+  ],
+  [
+   "Räume",
+   5375
+  ],
+  [
+   "Uni-Wien-Hauptgebäude",
+   5384
+  ],
+  [
+   "Campus",
+   5408
+  ],
+  [
+   "Preise",
+   5417
+  ],
+  [
+   "Anfrage",
+   5428
+  ],
+  [
+   "Vorlaufzeit",
+   5444
+  ],
+  [
+   "Semesterbetrieb",
+   5460
+  ],
+  [
+   "Anfang Jänner",
+   5480
+  ],
+  [
+   "Plan B",
+   5540
+  ],
+  [
+   "Unis",
+   5558
+  ],
+  [
+   "Feiertage",
+   5572
+  ],
+  [
+   "Anfang Jänner",
+   5582
+  ],
+  [
+   "Innovation-Spaces",
+   5614
+  ],
+  [
+   "Talent Garden Vienna",
+   5642
+  ],
+  [
+   "Bezirk",
+   5677
+  ],
+  [
+   "Workshop-Räume",
+   5692
+  ],
+  [
+   "Personen",
+   5718
+  ],
+  [
+   "Anfrage",
+   5731
+  ],
+  [
+   "Realistische Gesamtkosten",
+   5750
+  ],
+  [
+   "Richtwert",
+   5777
+  ],
+  [
+   "Tag",
+   5793
+  ],
+  [
+   "Wien",
+   5800
+  ],
+  [
+   "Variante",
+   5809
+  ],
+  [
+   "Trainer",
+   5820
+  ],
+  [
+   "Inhalt",
+   5830
+  ],
+  [
+   "Uni-Raummiete",
+   5839
+  ],
+  [
+   "Geschätzte Gesamtkosten",
+   5866
+  ],
+  [
+   "Catering",
+   5896
+  ],
+  [
+   "Lokaler KI-Spezialist",
+   5942
+  ],
+  [
+   "Lokaler KI-Spezialist",
+   6055
+  ],
+  [
+   "Uni-Seminarraum",
+   6079
+  ],
+  [
+   "B",
+   6099
+  ],
+  [
+   "WU",
+   6102
+  ],
+  [
+   "USt",
+   6160
+  ],
+  [
+   "Größere IT-Beratung",
+   6203
+  ],
+  [
+   "Trainingscenter",
+   6225
+  ],
+  [
+   "Raum",
+   6284
+  ],
+  [
+   "Uni-Akademie Custom Program",
+   6327
+  ],
+  [
+   "TU",
+   6356
+  ],
+  [
+   "WU",
+   6361
+  ],
+  [
+   "Komplettangebot",
+   6369
+  ],
+  [
+   "Anfrage",
+   6389
+  ],
+  [
+   "R",
+   6405
+  ],
+  [
+   "Preissegment",
+   6436
+  ],
+  [
+   "Anfrage",
+   6456
+  ],
+  [
+   "Plus",
+   6470
+  ],
+  [
+   "Catering",
+   6480
+  ],
+  [
+   "Kaffeepausen",
+   6489
+  ],
+  [
+   "Person",
+   6522
+  ],
+  [
+   "Wenn",
+   6550
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

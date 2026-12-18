@@ -1,0 +1,97 @@
+{
+ "answer_id": "a-claude-cli-p04-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p04",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:05:23+00:00",
+ "seconds": 14.824,
+ "ok": true,
+ "error": null,
+ "prompt_text": "next AI workshop for students in Vienna this month, free entry, near WU campus?",
+ "raw_text": "The closest match is the **Grok Build Hackathon on 18 December at the WU Library & Learning Center**, which is on the WU campus. I couldn't confirm that it's free. Doors open at 10:00 and you have to apply. Sources disagree slightly on the details, so check with the organisers.\n\nThe next-best option is **Kode, Keks & Build on 16 December at AI Factory Austria in Vienna**. It isn't at WU. It's listed as free, hands-on workshops, runs 09:30–18:00, and you should bring a laptop. I only saw it on aggregator listings, so confirm the venue and registration before you go.\n\n- **Already over:** The [AI Society Vienna x Lovable Hackathon](https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108) was at WU on 11 December. The [SAII Talks](https://allai.events/event/saii-talks-ai-in-practice) were on 3 December.\n- **Undated:** WU's [AI Skills workshop](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills) page gave no date or price, so I can't say if it's running this month.\n\nTo find the exact dates and prices, look at the [AI Austria December update](https://aiaustria.substack.com/p/ai-austria-monthly-december26-update) and the [Vienna AI events list](https://allai.events/events/city/wien). I didn't find a free, student-oriented AI workshop at WU after the 18th.\n\nSources:\n- [AI Austria monthly: December'26 Update](https://aiaustria.substack.com/p/ai-austria-monthly-december26-update)\n- [AI Society Vienna x Lovable Hackathon](https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108)\n- [SAII Talks: AI in Practice 2026](https://allai.events/event/saii-talks-ai-in-practice)\n- [AI Events in Wien 2026–2027](https://allai.events/events/city/wien)\n- [WU Skills Academy: AI Skills](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)",
+ "citations": [
+  {
+   "url": "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "title": "AI Society Vienna x Lovable Hackathon"
+  },
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "SAII Talks"
+  },
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "AI Skills workshop"
+  },
+  {
+   "url": "https://aiaustria.substack.com/p/ai-austria-monthly-december26-update",
+   "title": "AI Austria December update"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "Vienna AI events list"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6829,
+  "output_tokens": 1173,
+  "cost_usd": 0.051544200000000005
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI workshop students Vienna December 2026 free WU Wien",
+   "free AI workshop students Vienna Prater Campus WU events December 2026"
+  ],
+  "search_result_urls": [
+   "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "https://at.linkedin.com/in/ramona-bordea/en",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://www.wien.gv.at/umwelt/ai-und-green-jobs",
+   "https://www.tuwien.at/kooperationen/eulist/gelegenheiten-und-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "https://www.eventbrite.at/e/ai-workshop-event-tickets-1987697885884",
+   "https://www.oeaw.ac.at/en/ari/news/event/ai-winter-school-2026-1",
+   "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20",
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://www.eventbrite.at/e/ai-workshop-with-thinkbeyondai-tickets-1989678861034",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/idx-26895-1-3-2-1-1",
+   "https://indico.global/event/15854/page/4900-lecturers-and-courses",
+   "https://aiaustria.substack.com/p/ai-austria-monthly-december26-update",
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "https://www.hackevents.net/at/for/students",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://allai.events/events/city/wien",
+   "https://foundercal.com/events/fair-ai-impact-summit-wu-wien-317379969",
+   "https://allai.events/events/austria/vienna",
+   "https://ai-at.eu/en/events/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

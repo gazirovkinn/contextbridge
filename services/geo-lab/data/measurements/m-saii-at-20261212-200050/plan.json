@@ -1,0 +1,2074 @@
+{
+ "engines": [
+  "claude-cli",
+  "gemini"
+ ],
+ "budget_calls": 88,
+ "pilot_reps": 2,
+ "pilot_reps_effective": 2,
+ "max_reps": 6,
+ "target_halfwidth": 0.1,
+ "batch_size": null,
+ "run_method": "normal_jeffreys_runs",
+ "cells": [
+  {
+   "prompt_id": "p01",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p01",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p02",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p02",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p03",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p03",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p04",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p04",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p05",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p05",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p06",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p06",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p07",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p07",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p08",
+   "engine": "claude-cli",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p08",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p13",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p13",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p14",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p14",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p15",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p15",
+   "engine": "gemini",
+   "reps_done": 3,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p16",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p16",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": true,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p09",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "comparison",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p09",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "comparison",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p10",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "comparison",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p10",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "comparison",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p11",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "brand_probe",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p11",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "brand_probe",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p12",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "brand_probe",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p12",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "brand_probe",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false
+  },
+  {
+   "prompt_id": "p17",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p17",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p18",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p18",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p19",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p19",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p20",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p20",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p21",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p21",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p22",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p22",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p23",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p23",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p24",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p24",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p25",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p25",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p26",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p26",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p27",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p27",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p28",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p28",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p29",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p29",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p30",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p30",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p31",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p31",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p32",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p32",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p33",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p33",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p34",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p34",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p35",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p35",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p36",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p36",
+   "engine": "gemini",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 2
+  },
+  {
+   "prompt_id": "p37",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p37",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p38",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p38",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p39",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p39",
+   "engine": "gemini",
+   "reps_done": 1,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p40",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p40",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p41",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p41",
+   "engine": "gemini",
+   "reps_done": 1,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p42",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p42",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p43",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p43",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p44",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p44",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  }
+ ],
+ "calls_made": 170,
+ "stop_reason": "волна 1: сбор остановлен из-за ошибок движка (ответы, которые не удалось получить, исключены из знаменателей); выборка затем добрана волнами 2, 3 (последняя: достигнута целевая точность)",
+ "history": [
+  {
+   "round": 1,
+   "phase": "pilot",
+   "cells": [
+    [
+     "p01",
+     "claude-cli"
+    ],
+    [
+     "p01",
+     "claude-cli"
+    ],
+    [
+     "p01",
+     "gemini"
+    ],
+    [
+     "p01",
+     "gemini"
+    ],
+    [
+     "p02",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "gemini"
+    ],
+    [
+     "p02",
+     "gemini"
+    ],
+    [
+     "p03",
+     "claude-cli"
+    ],
+    [
+     "p03",
+     "claude-cli"
+    ],
+    [
+     "p03",
+     "gemini"
+    ],
+    [
+     "p03",
+     "gemini"
+    ],
+    [
+     "p04",
+     "claude-cli"
+    ],
+    [
+     "p04",
+     "claude-cli"
+    ],
+    [
+     "p04",
+     "gemini"
+    ],
+    [
+     "p04",
+     "gemini"
+    ],
+    [
+     "p05",
+     "claude-cli"
+    ],
+    [
+     "p05",
+     "claude-cli"
+    ],
+    [
+     "p05",
+     "gemini"
+    ],
+    [
+     "p05",
+     "gemini"
+    ],
+    [
+     "p06",
+     "claude-cli"
+    ],
+    [
+     "p06",
+     "claude-cli"
+    ],
+    [
+     "p06",
+     "gemini"
+    ],
+    [
+     "p06",
+     "gemini"
+    ],
+    [
+     "p07",
+     "claude-cli"
+    ],
+    [
+     "p07",
+     "claude-cli"
+    ],
+    [
+     "p07",
+     "gemini"
+    ],
+    [
+     "p07",
+     "gemini"
+    ],
+    [
+     "p08",
+     "claude-cli"
+    ],
+    [
+     "p08",
+     "claude-cli"
+    ],
+    [
+     "p08",
+     "gemini"
+    ],
+    [
+     "p08",
+     "gemini"
+    ],
+    [
+     "p13",
+     "claude-cli"
+    ],
+    [
+     "p13",
+     "claude-cli"
+    ],
+    [
+     "p13",
+     "gemini"
+    ],
+    [
+     "p13",
+     "gemini"
+    ],
+    [
+     "p14",
+     "claude-cli"
+    ],
+    [
+     "p14",
+     "claude-cli"
+    ],
+    [
+     "p14",
+     "gemini"
+    ],
+    [
+     "p14",
+     "gemini"
+    ],
+    [
+     "p15",
+     "claude-cli"
+    ],
+    [
+     "p15",
+     "claude-cli"
+    ],
+    [
+     "p15",
+     "gemini"
+    ],
+    [
+     "p15",
+     "gemini"
+    ],
+    [
+     "p16",
+     "claude-cli"
+    ],
+    [
+     "p16",
+     "claude-cli"
+    ],
+    [
+     "p16",
+     "gemini"
+    ],
+    [
+     "p16",
+     "gemini"
+    ]
+   ]
+  },
+  {
+   "round": 2,
+   "phase": "pilot",
+   "cells": [
+    [
+     "p09",
+     "claude-cli"
+    ],
+    [
+     "p09",
+     "claude-cli"
+    ],
+    [
+     "p09",
+     "gemini"
+    ],
+    [
+     "p09",
+     "gemini"
+    ],
+    [
+     "p10",
+     "claude-cli"
+    ],
+    [
+     "p10",
+     "claude-cli"
+    ],
+    [
+     "p10",
+     "gemini"
+    ],
+    [
+     "p10",
+     "gemini"
+    ],
+    [
+     "p11",
+     "claude-cli"
+    ],
+    [
+     "p11",
+     "claude-cli"
+    ],
+    [
+     "p11",
+     "gemini"
+    ],
+    [
+     "p11",
+     "gemini"
+    ],
+    [
+     "p12",
+     "claude-cli"
+    ],
+    [
+     "p12",
+     "claude-cli"
+    ],
+    [
+     "p12",
+     "gemini"
+    ],
+    [
+     "p12",
+     "gemini"
+    ]
+   ]
+  },
+  {
+   "round": 3,
+   "phase": "adaptive",
+   "halfwidth": 0.11387663328549408,
+   "cells": [
+    [
+     "p01",
+     "gemini"
+    ],
+    [
+     "p08",
+     "claude-cli"
+    ],
+    [
+     "p13",
+     "gemini"
+    ],
+    [
+     "p14",
+     "gemini"
+    ],
+    [
+     "p15",
+     "gemini"
+    ],
+    [
+     "p01",
+     "claude-cli"
+    ]
+   ]
+  },
+  {
+   "round": 4,
+   "phase": "adaptive",
+   "halfwidth": 0.10679323018234278,
+   "cells": [
+    [
+     "p01",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "gemini"
+    ],
+    [
+     "p03",
+     "claude-cli"
+    ],
+    [
+     "p03",
+     "gemini"
+    ],
+    [
+     "p04",
+     "gemini"
+    ]
+   ]
+  },
+  {
+   "round": 5,
+   "phase": "adaptive",
+   "halfwidth": 0.10365722918001398,
+   "cells": [
+    [
+     "p01",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "claude-cli"
+    ],
+    [
+     "p03",
+     "claude-cli"
+    ],
+    [
+     "p05",
+     "claude-cli"
+    ],
+    [
+     "p05",
+     "gemini"
+    ],
+    [
+     "p06",
+     "claude-cli"
+    ]
+   ]
+  },
+  {
+   "round": 6,
+   "phase": "adaptive",
+   "halfwidth": 0.10259059513804195,
+   "cells": [
+    [
+     "p01",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "claude-cli"
+    ],
+    [
+     "p03",
+     "claude-cli"
+    ],
+    [
+     "p05",
+     "claude-cli"
+    ],
+    [
+     "p06",
+     "claude-cli"
+    ],
+    [
+     "p06",
+     "gemini"
+    ]
+   ]
+  },
+  {
+   "round": 7,
+   "phase": "adaptive",
+   "halfwidth": 0.10151275417541054,
+   "cells": [
+    [
+     "p01",
+     "claude-cli"
+    ],
+    [
+     "p02",
+     "claude-cli"
+    ],
+    [
+     "p03",
+     "claude-cli"
+    ],
+    [
+     "p05",
+     "claude-cli"
+    ],
+    [
+     "p06",
+     "claude-cli"
+    ],
+    [
+     "p07",
+     "claude-cli"
+    ]
+   ]
+  },
+  {
+   "round": 1,
+   "phase": "pilot",
+   "cells": [
+    [
+     "p17",
+     "claude-cli"
+    ],
+    [
+     "p17",
+     "claude-cli"
+    ],
+    [
+     "p17",
+     "gemini"
+    ],
+    [
+     "p17",
+     "gemini"
+    ],
+    [
+     "p18",
+     "claude-cli"
+    ],
+    [
+     "p18",
+     "claude-cli"
+    ],
+    [
+     "p18",
+     "gemini"
+    ],
+    [
+     "p18",
+     "gemini"
+    ],
+    [
+     "p19",
+     "claude-cli"
+    ],
+    [
+     "p19",
+     "claude-cli"
+    ],
+    [
+     "p19",
+     "gemini"
+    ],
+    [
+     "p19",
+     "gemini"
+    ],
+    [
+     "p20",
+     "claude-cli"
+    ],
+    [
+     "p20",
+     "claude-cli"
+    ],
+    [
+     "p20",
+     "gemini"
+    ],
+    [
+     "p20",
+     "gemini"
+    ],
+    [
+     "p21",
+     "claude-cli"
+    ],
+    [
+     "p21",
+     "claude-cli"
+    ],
+    [
+     "p21",
+     "gemini"
+    ],
+    [
+     "p21",
+     "gemini"
+    ],
+    [
+     "p22",
+     "claude-cli"
+    ],
+    [
+     "p22",
+     "claude-cli"
+    ],
+    [
+     "p22",
+     "gemini"
+    ],
+    [
+     "p22",
+     "gemini"
+    ],
+    [
+     "p23",
+     "claude-cli"
+    ],
+    [
+     "p23",
+     "claude-cli"
+    ],
+    [
+     "p23",
+     "gemini"
+    ],
+    [
+     "p23",
+     "gemini"
+    ],
+    [
+     "p24",
+     "claude-cli"
+    ],
+    [
+     "p24",
+     "claude-cli"
+    ],
+    [
+     "p24",
+     "gemini"
+    ],
+    [
+     "p24",
+     "gemini"
+    ],
+    [
+     "p25",
+     "claude-cli"
+    ],
+    [
+     "p25",
+     "claude-cli"
+    ],
+    [
+     "p25",
+     "gemini"
+    ],
+    [
+     "p25",
+     "gemini"
+    ],
+    [
+     "p26",
+     "claude-cli"
+    ],
+    [
+     "p26",
+     "claude-cli"
+    ],
+    [
+     "p26",
+     "gemini"
+    ],
+    [
+     "p26",
+     "gemini"
+    ],
+    [
+     "p27",
+     "claude-cli"
+    ],
+    [
+     "p27",
+     "claude-cli"
+    ],
+    [
+     "p27",
+     "gemini"
+    ],
+    [
+     "p27",
+     "gemini"
+    ],
+    [
+     "p28",
+     "claude-cli"
+    ],
+    [
+     "p28",
+     "claude-cli"
+    ],
+    [
+     "p28",
+     "gemini"
+    ],
+    [
+     "p28",
+     "gemini"
+    ],
+    [
+     "p29",
+     "claude-cli"
+    ],
+    [
+     "p29",
+     "claude-cli"
+    ],
+    [
+     "p29",
+     "gemini"
+    ],
+    [
+     "p29",
+     "gemini"
+    ],
+    [
+     "p30",
+     "claude-cli"
+    ],
+    [
+     "p30",
+     "claude-cli"
+    ],
+    [
+     "p30",
+     "gemini"
+    ],
+    [
+     "p30",
+     "gemini"
+    ],
+    [
+     "p31",
+     "claude-cli"
+    ],
+    [
+     "p31",
+     "claude-cli"
+    ],
+    [
+     "p31",
+     "gemini"
+    ],
+    [
+     "p31",
+     "gemini"
+    ],
+    [
+     "p32",
+     "claude-cli"
+    ],
+    [
+     "p32",
+     "claude-cli"
+    ],
+    [
+     "p32",
+     "gemini"
+    ],
+    [
+     "p32",
+     "gemini"
+    ],
+    [
+     "p33",
+     "claude-cli"
+    ],
+    [
+     "p33",
+     "claude-cli"
+    ],
+    [
+     "p33",
+     "gemini"
+    ],
+    [
+     "p33",
+     "gemini"
+    ],
+    [
+     "p34",
+     "claude-cli"
+    ],
+    [
+     "p34",
+     "claude-cli"
+    ],
+    [
+     "p34",
+     "gemini"
+    ],
+    [
+     "p34",
+     "gemini"
+    ],
+    [
+     "p35",
+     "claude-cli"
+    ],
+    [
+     "p35",
+     "claude-cli"
+    ],
+    [
+     "p35",
+     "gemini"
+    ],
+    [
+     "p35",
+     "gemini"
+    ],
+    [
+     "p36",
+     "claude-cli"
+    ],
+    [
+     "p36",
+     "claude-cli"
+    ],
+    [
+     "p36",
+     "gemini"
+    ],
+    [
+     "p36",
+     "gemini"
+    ]
+   ],
+   "wave": 2
+  },
+  {
+   "round": 1,
+   "phase": "pilot",
+   "cells": [
+    [
+     "p37",
+     "claude-cli"
+    ],
+    [
+     "p37",
+     "claude-cli"
+    ],
+    [
+     "p37",
+     "gemini"
+    ],
+    [
+     "p37",
+     "gemini"
+    ],
+    [
+     "p38",
+     "claude-cli"
+    ],
+    [
+     "p38",
+     "claude-cli"
+    ],
+    [
+     "p38",
+     "gemini"
+    ],
+    [
+     "p38",
+     "gemini"
+    ],
+    [
+     "p39",
+     "claude-cli"
+    ],
+    [
+     "p39",
+     "claude-cli"
+    ],
+    [
+     "p39",
+     "gemini"
+    ],
+    [
+     "p39",
+     "gemini"
+    ],
+    [
+     "p40",
+     "claude-cli"
+    ],
+    [
+     "p40",
+     "claude-cli"
+    ],
+    [
+     "p40",
+     "gemini"
+    ],
+    [
+     "p40",
+     "gemini"
+    ],
+    [
+     "p41",
+     "claude-cli"
+    ],
+    [
+     "p41",
+     "claude-cli"
+    ],
+    [
+     "p41",
+     "gemini"
+    ],
+    [
+     "p41",
+     "gemini"
+    ],
+    [
+     "p42",
+     "claude-cli"
+    ],
+    [
+     "p42",
+     "claude-cli"
+    ],
+    [
+     "p42",
+     "gemini"
+    ],
+    [
+     "p42",
+     "gemini"
+    ],
+    [
+     "p43",
+     "claude-cli"
+    ],
+    [
+     "p43",
+     "claude-cli"
+    ],
+    [
+     "p43",
+     "gemini"
+    ],
+    [
+     "p43",
+     "gemini"
+    ],
+    [
+     "p44",
+     "claude-cli"
+    ],
+    [
+     "p44",
+     "claude-cli"
+    ],
+    [
+     "p44",
+     "gemini"
+    ],
+    [
+     "p44",
+     "gemini"
+    ]
+   ],
+   "wave": 3
+  }
+ ],
+ "last_halfwidth": 0.10151275417541054,
+ "rule": "pilot 2 reps per cell; then non_branded cells get +1 rep in batches to the cells with the largest p~(1-p~)/(n(n+1)) (Jeffreys p~); stop when the run-level 95% half-width of the macro mention rate <= 0.1 (normal_jeffreys_runs), or budget 88 calls used, or all adaptive cells at max_reps=6",
+ "notes": [],
+ "retarget": {
+  "from": [
+   "Vienna Data Science Group"
+  ],
+  "to": "TU Wien",
+  "entity_aliases": [
+   "TU Wien",
+   "CAIML",
+   "AI4ALL Vienna",
+   "AI4All",
+   "AI4all"
+  ],
+  "answers_mentioning": 17,
+  "pilot_answers": 48,
+  "prompt_ids": [
+   "p09",
+   "p10"
+  ],
+  "method": "rules-only entities on the non_branded pilot",
+  "applied": true,
+  "helper": "prompts.retarget_comparison",
+  "skipped": {}
+ },
+ "failures": {
+  "gemini": 1,
+  "claude-cli": 8
+ },
+ "engines_stopped": {
+  "claude-cli": "после 7 неудачных ответов (движок упёрся в лимит подписки)"
+ },
+ "main_run_plan": {
+  "budget_calls": 80,
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "n_cells": 24,
+  "cells_from": "non_branded cells with ok answers (pilot and adaptive reps)",
+  "result": {
+   "icc": 0.6792459776885976,
+   "between_prompt_var": 0.061553030303030304,
+   "engine_prompt_var": 0.10021219135802469,
+   "within_prompt_var": 0.0763888888888889,
+   "pilot_prompts": 12,
+   "engines": 2,
+   "budget_calls": 80,
+   "target_halfwidth": 0.1,
+   "options": [
+    {
+     "prompts": 20,
+     "reps": 2,
+     "engines": 2,
+     "calls": 80,
+     "new_prompts": 8,
+     "in_reps_options": true,
+     "design_effect": 1.679,
+     "effective_n": 47.6,
+     "expected_halfwidth": 0.1692,
+     "expected_halfwidth_runs": 0.0606
+    },
+    {
+     "prompts": 13,
+     "reps": 3,
+     "engines": 2,
+     "calls": 78,
+     "new_prompts": 1,
+     "in_reps_options": true,
+     "design_effect": 2.358,
+     "effective_n": 33.1,
+     "expected_halfwidth": 0.2131,
+     "expected_halfwidth_runs": 0.0613
+    },
+    {
+     "prompts": 10,
+     "reps": 4,
+     "engines": 2,
+     "calls": 80,
+     "new_prompts": 0,
+     "in_reps_options": false,
+     "design_effect": 3.038,
+     "effective_n": 26.3,
+     "expected_halfwidth": 0.249,
+     "expected_halfwidth_runs": 0.0606
+    },
+    {
+     "prompts": 6,
+     "reps": 6,
+     "engines": 2,
+     "calls": 72,
+     "new_prompts": 0,
+     "in_reps_options": false,
+     "design_effect": 4.396,
+     "effective_n": 16.4,
+     "expected_halfwidth": 0.3606,
+     "expected_halfwidth_runs": 0.0638
+    },
+    {
+     "prompts": 4,
+     "reps": 10,
+     "engines": 2,
+     "calls": 80,
+     "new_prompts": 0,
+     "in_reps_options": false,
+     "design_effect": 7.113,
+     "effective_n": 11.2,
+     "expected_halfwidth": 0.5407,
+     "expected_halfwidth_runs": 0.0606
+    }
+   ],
+   "recommended": {
+    "prompts": 20,
+    "reps": 2,
+    "engines": 2,
+    "calls": 80,
+    "new_prompts": 8,
+    "in_reps_options": true,
+    "design_effect": 1.679,
+    "effective_n": 47.6,
+    "expected_halfwidth": 0.1692,
+    "expected_halfwidth_runs": 0.0606,
+    "meets_target": false
+   },
+   "calls_for_target": {
+    "prompts": 53,
+    "reps": 2,
+    "calls": 212,
+    "new_prompts": 41
+   },
+   "reason": "ICC пилота 0.68 (дисперсия между промптами 0.162, внутри промпта 0.076; больше между промптами). При фиксированном бюджете ожидаемая ширина растёт с числом повторов на промпт, поэтому рекомендуется ширина: 20 промптов по 2 прогона (8 новых перефразов к 12 пилотным), ожидаемая полуширина ±0.169; для сравнения глубина 4×10 дала бы ±0.541. Цель ±0.10 требует около 212 вызовов."
+  }
+ },
+ "waves": [
+  {
+   "wave": 1,
+   "prompt_ids": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p15",
+    "p16"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "reps": 2,
+   "max_reps": 6,
+   "adaptive": true,
+   "budget_calls": 88,
+   "calls": 83,
+   "failures": {
+    "gemini": 1,
+    "claude-cli": 8
+   },
+   "engines_stopped": {
+    "claude-cli": "после 7 неудачных ответов (движок упёрся в лимит подписки)"
+   },
+   "stop_reason": "engine_errors",
+   "why": "first measurement: pilot and adaptive rounds",
+   "ok_answers": 74,
+   "engines_stopped_kind": {
+    "claude-cli": "usage_limit"
+   },
+   "stop_reason_text": "сбор остановлен из-за ошибок движка (ответы, которые не удалось получить, исключены из знаменателей)"
+  },
+  {
+   "wave": 2,
+   "prompt_ids": [
+    "p17",
+    "p18",
+    "p19",
+    "p20",
+    "p21",
+    "p22",
+    "p23",
+    "p24",
+    "p25",
+    "p26",
+    "p27",
+    "p28",
+    "p29",
+    "p30",
+    "p31",
+    "p32",
+    "p33",
+    "p34",
+    "p35",
+    "p36"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "reps": 2,
+   "adaptive": false,
+   "budget_calls": 80,
+   "why": "width wave: 20 new non_branded prompts (C3), plan_main_run budget 80",
+   "calls": 80,
+   "ok_answers": 78,
+   "failed_answer_files": 2,
+   "failures": {
+    "gemini": 2
+   },
+   "engines_stopped": {},
+   "stop_reason": "budget",
+   "reps_done": {
+    "p17|claude-cli": 2,
+    "p17|gemini": 2,
+    "p18|claude-cli": 2,
+    "p18|gemini": 2,
+    "p19|claude-cli": 2,
+    "p19|gemini": 2,
+    "p20|claude-cli": 2,
+    "p20|gemini": 2,
+    "p21|claude-cli": 2,
+    "p21|gemini": 2,
+    "p22|claude-cli": 2,
+    "p22|gemini": 2,
+    "p23|claude-cli": 2,
+    "p23|gemini": 2,
+    "p24|claude-cli": 2,
+    "p24|gemini": 2,
+    "p25|claude-cli": 2,
+    "p25|gemini": 2,
+    "p26|claude-cli": 2,
+    "p26|gemini": 2,
+    "p27|claude-cli": 2,
+    "p27|gemini": 2,
+    "p28|claude-cli": 2,
+    "p28|gemini": 2,
+    "p29|claude-cli": 2,
+    "p29|gemini": 2,
+    "p30|claude-cli": 2,
+    "p30|gemini": 2,
+    "p31|claude-cli": 2,
+    "p31|gemini": 2,
+    "p32|claude-cli": 2,
+    "p32|gemini": 2,
+    "p33|claude-cli": 2,
+    "p33|gemini": 0,
+    "p34|claude-cli": 2,
+    "p34|gemini": 2,
+    "p35|claude-cli": 2,
+    "p35|gemini": 2,
+    "p36|claude-cli": 2,
+    "p36|gemini": 2
+   },
+   "stop_reason_text": "исчерпан бюджет вызовов замера"
+  },
+  {
+   "wave": 3,
+   "prompt_ids": [
+    "p37",
+    "p38",
+    "p39",
+    "p40",
+    "p41",
+    "p42",
+    "p43",
+    "p44"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "reps": 2,
+   "adaptive": false,
+   "budget_calls": 32,
+   "why": "short-query slice short_wu (IMPROVE point 9, EXPERT_GEO finding 6); reported under by_slice, not in the main headline",
+   "calls": 25,
+   "ok_answers": 18,
+   "failed_answer_files": 7,
+   "failures": {
+    "gemini": 7
+   },
+   "engines_stopped": {
+    "gemini": "ошибка сбора"
+   },
+   "stop_reason": "target_reached",
+   "reps_done": {
+    "p37|claude-cli": 2,
+    "p37|gemini": 0,
+    "p38|claude-cli": 2,
+    "p38|gemini": 0,
+    "p39|claude-cli": 2,
+    "p39|gemini": 1,
+    "p40|claude-cli": 2,
+    "p40|gemini": 0,
+    "p41|claude-cli": 2,
+    "p41|gemini": 1,
+    "p42|claude-cli": 2,
+    "p42|gemini": 0,
+    "p43|claude-cli": 2,
+    "p43|gemini": 0,
+    "p44|claude-cli": 2,
+    "p44|gemini": 0
+   },
+   "engines_stopped_kind": {
+    "gemini": "error"
+   },
+   "stop_reason_text": "достигнута целевая точность"
+  }
+ ],
+ "engines_stopped_kind": {
+  "claude-cli": "usage_limit"
+ },
+ "stop_reason_code": "engine_errors",
+ "stop_reason_text": "волна 1: сбор остановлен из-за ошибок движка (ответы, которые не удалось получить, исключены из знаменателей); выборка затем добрана волнами 2, 3 (последняя: достигнута целевая точность)"
+}

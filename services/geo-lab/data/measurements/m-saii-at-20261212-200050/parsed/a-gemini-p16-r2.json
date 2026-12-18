@@ -1,0 +1,1401 @@
+{
+ "answer_id": "a-gemini-p16-r2",
+ "prompt_id": "p16",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Growth Meetup Vienna #5",
+   "entity_id": "e121",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Growth Meetup Vienna #5",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1419,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna – December Social",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1901,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "December Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1941,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Safety",
+   "entity_id": "e206",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Safety",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2165,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna December",
+   "entity_id": "e763",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna December",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2288,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hands-on Workshop",
+   "entity_id": "e493",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Hands-on Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2384,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2480,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2523,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build *(AI Factory Austria / AI:AT)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2569,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Kekse & Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2579,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3061,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna *(an der WU Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3165,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3309,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3336,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3458,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien CTSi Science Insights Seminar",
+   "entity_id": "e202",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights Seminar: „Who Does the User Interface Serve Today? Exploring the Tension Between Usability, Market Logic, and Agentic AI“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3763,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3767,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Exploring the Tension Between Usability",
+   "entity_id": "e758",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Exploring the Tension Between Usability",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3848,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Market Logic",
+   "entity_id": "e759",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Market Logic",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3889,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Agentic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3907,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4014,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Austria Meetup",
+   "entity_id": "e26",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "AI Austria Meetup: GenAI Community – Codeforce Christmas Special",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4190,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "GenAI Community",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4213,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Christmas",
+   "entity_id": "e443",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Codeforce Christmas Special",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4241,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS",
+   "entity_id": "e8",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "VHS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4736,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "AI Society Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 242,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "intro": true
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 268,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 376,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Wiener Unis",
+   "entity_id": "e523",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Wiener Unis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 488,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 743,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "GTM",
+   "entity_id": "e200",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Test & Scale Performance Marketing with fonio.ai *(AI Factory Austria / AI:AT – Reihe „GTM, First Hand“)*",
+   "url": null,
+   "source": "prose",
+   "offset": 779,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "First Hand",
+   "entity_id": "e201",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Test & Scale Performance Marketing with fonio.ai *(AI Factory Austria / AI:AT – Reihe „GTM, First Hand“)*",
+   "url": null,
+   "source": "prose",
+   "offset": 784,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1150,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1411,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 34,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1419,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allevents.in/wien/test-scale-performance-marketing-with-fonioai/200027694363294",
+  "https://ai-at.eu/",
+  "https://www.meetup.com/ai-growth-meetup-vienna/events/311655100/",
+  "https://lu.ma/gewchotu",
+  "https://www.eventbrite.com/e/kode-kekse-build-tickets-1254336067759",
+  "https://luma.com/spacexaihackathon",
+  "https://tuwien.zoom.us/j/67404826993",
+  "https://www.meetup.com/ai-austria/events/311749174/"
+ ],
+ "cited_domains": [
+  "allevents.in",
+  "ai-at.eu",
+  "meetup.com",
+  "lu.ma",
+  "eventbrite.com",
+  "luma.com",
+  "tuwien.zoom.us"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In",
+   0
+  ],
+  [
+   "Wochen",
+   21
+  ],
+  [
+   "Dezember",
+   37
+  ],
+  [
+   "Auswahl",
+   60
+  ],
+  [
+   "Wien",
+   71
+  ],
+  [
+   "Weihnachten",
+   80
+  ],
+  [
+   "Studierenden-Workshop",
+   119
+  ],
+  [
+   "Ort",
+   146
+  ],
+  [
+   "Nachmittag",
+   167
+  ],
+  [
+   "Studierenden-Hackathon",
+   214
+  ],
+  [
+   "AI Society Vienna",
+   242
+  ],
+  [
+   "WU",
+   268
+  ],
+  [
+   "Dezember",
+   291
+  ],
+  [
+   "Workshop Week",
+   330
+  ],
+  [
+   "Uni Wien",
+   349
+  ],
+  [
+   "Jänner",
+   376
+  ],
+  [
+   "Es",
+   391
+  ],
+  [
+   "KI-Vorträge",
+   435
+  ],
+  [
+   "Workshops",
+   448
+  ],
+  [
+   "Meetups",
+   462
+  ],
+  [
+   "Wien",
+   473
+  ],
+  [
+   "Wiener Unis",
+   488
+  ],
+  [
+   "Studierende",
+   517
+  ],
+  [
+   "Anmelde",
+   557
+  ],
+  [
+   "Teilnahmelink",
+   571
+  ],
+  [
+   "Vor Ort",
+   605
+  ],
+  [
+   "Wien",
+   616
+  ],
+  [
+   "Nachmittag",
+   631
+  ],
+  [
+   "Abend",
+   644
+  ],
+  [
+   "Studierende",
+   672
+  ],
+  [
+   "Test & Scale Performance Marketing",
+   690
+  ],
+  [
+   "AI Factory Austria",
+   743
+  ],
+  [
+   "AI",
+   764
+  ],
+  [
+   "AT",
+   767
+  ],
+  [
+   "Reihe",
+   772
+  ],
+  [
+   "GTM",
+   779
+  ],
+  [
+   "First Hand",
+   784
+  ],
+  [
+   "Wann",
+   804
+  ],
+  [
+   "Montag",
+   812
+  ],
+  [
+   "Dezember",
+   824
+  ],
+  [
+   "Uhr",
+   855
+  ],
+  [
+   "Wo",
+   867
+  ],
+  [
+   "AI",
+   873
+  ],
+  [
+   "AT AI Factory Austria",
+   876
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   899
+  ],
+  [
+   "Wien",
+   926
+  ],
+  [
+   "Eintritt",
+   937
+  ],
+  [
+   "Kostenlos",
+   949
+  ],
+  [
+   "Format",
+   965
+  ],
+  [
+   "Praxis-Talk",
+   975
+  ],
+  [
+   "EffortlessGTM",
+   991
+  ],
+  [
+   "KI-gestütztes Performance-Marketing",
+   1021
+  ],
+  [
+   "Wachstum",
+   1061
+  ],
+  [
+   "Startup",
+   1071
+  ],
+  [
+   "Business-Fokus",
+   1080
+  ],
+  [
+   "Community",
+   1110
+  ],
+  [
+   "Anmeldung",
+   1128
+  ],
+  [
+   "Infos",
+   1140
+  ],
+  [
+   "AllEvents",
+   1150
+  ],
+  [
+   "Test & Scale Performance Marketing",
+   1162
+  ],
+  [
+   "Eventkalender",
+   1315
+  ],
+  [
+   "AI Factory Austria",
+   1334
+  ],
+  [
+   "Ticket-Registrierung",
+   1385
+  ],
+  [
+   "Luma",
+   1411
+  ],
+  [
+   "AI Growth Meetup Vienna",
+   1423
+  ],
+  [
+   "Wann",
+   1458
+  ],
+  [
+   "Mittwoch",
+   1466
+  ],
+  [
+   "Dezember",
+   1480
+  ],
+  [
+   "Uhr",
+   1511
+  ],
+  [
+   "Wo",
+   1523
+  ],
+  [
+   "Café Neunzehn",
+   1529
+  ],
+  [
+   "Döblinger Hauptstraße",
+   1544
+  ],
+  [
+   "Wien",
+   1578
+  ],
+  [
+   "Eintritt",
+   1589
+  ],
+  [
+   "Kostenlos",
+   1601
+  ],
+  [
+   "Speisen",
+   1613
+  ],
+  [
+   "Getränke",
+   1621
+  ],
+  [
+   "Café",
+   1633
+  ],
+  [
+   "Kosten",
+   1649
+  ],
+  [
+   "Format",
+   1664
+  ],
+  [
+   "Vortrag",
+   1674
+  ],
+  [
+   "Stephan Orth",
+   1683
+  ],
+  [
+   "KI",
+   1699
+  ],
+  [
+   "Marketing",
+   1715
+  ],
+  [
+   "PPC",
+   1725
+  ],
+  [
+   "Networking",
+   1732
+  ],
+  [
+   "Interessierten",
+   1759
+  ],
+  [
+   "Anmeldelink",
+   1781
+  ],
+  [
+   "Meetup",
+   1797
+  ],
+  [
+   "AI Growth Meetup Vienna",
+   1806
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   1905
+  ],
+  [
+   "December Social",
+   1932
+  ],
+  [
+   "Wann",
+   1956
+  ],
+  [
+   "Montag",
+   1964
+  ],
+  [
+   "Dezember",
+   1976
+  ],
+  [
+   "Uhr",
+   2007
+  ],
+  [
+   "Wo",
+   2019
+  ],
+  [
+   "Wien-Hernals",
+   2025
+  ],
+  [
+   "Adresse",
+   2047
+  ],
+  [
+   "Anmeldung",
+   2060
+  ],
+  [
+   "Eintritt",
+   2078
+  ],
+  [
+   "Kostenlos",
+   2090
+  ],
+  [
+   "Format",
+   2106
+  ],
+  [
+   "Offenes Community-Treffen",
+   2116
+  ],
+  [
+   "Vortrag",
+   2154
+  ],
+  [
+   "AI Safety",
+   2165
+  ],
+  [
+   "Risiken",
+   2176
+  ],
+  [
+   "Alignment",
+   2188
+  ],
+  [
+   "Forschung",
+   2199
+  ],
+  [
+   "Industrie",
+   2210
+  ],
+  [
+   "Policy",
+   2221
+  ],
+  [
+   "Studierende",
+   2239
+  ],
+  [
+   "Anmeldelink",
+   2265
+  ],
+  [
+   "Luma",
+   2281
+  ],
+  [
+   "Safe & Ethical AI Vienna December",
+   2288
+  ],
+  [
+   "Social",
+   2322
+  ],
+  [
+   "Vor Ort",
+   2367
+  ],
+  [
+   "Wien",
+   2378
+  ],
+  [
+   "Hands-on Workshop",
+   2384
+  ],
+  [
+   "Hackathon",
+   2404
+  ],
+  [
+   "Vormittag",
+   2439
+  ],
+  [
+   "Falls",
+   2451
+  ],
+  [
+   "Tag",
+   2469
+  ],
+  [
+   "Zeit",
+   2480
+  ],
+  [
+   "Formate",
+   2523
+  ],
+  [
+   "Studierende",
+   2555
+  ],
+  [
+   "Kode",
+   2573
+  ],
+  [
+   "Kekse & Build",
+   2579
+  ],
+  [
+   "AI Factory Austria",
+   2597
+  ],
+  [
+   "AI",
+   2618
+  ],
+  [
+   "AT",
+   2621
+  ],
+  [
+   "Wann",
+   2632
+  ],
+  [
+   "Mittwoch",
+   2640
+  ],
+  [
+   "Dezember",
+   2654
+  ],
+  [
+   "Uhr",
+   2685
+  ],
+  [
+   "Workshop-Sessions",
+   2693
+  ],
+  [
+   "Nachmittagsblock",
+   2721
+  ],
+  [
+   "Ausklang",
+   2757
+  ],
+  [
+   "Wo",
+   2774
+  ],
+  [
+   "AI",
+   2780
+  ],
+  [
+   "AT AI Factory Austria",
+   2783
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   2806
+  ],
+  [
+   "Wien",
+   2833
+  ],
+  [
+   "Eintritt",
+   2844
+  ],
+  [
+   "Kostenlos",
+   2856
+  ],
+  [
+   "Format",
+   2872
+  ],
+  [
+   "Hands-on-KI-Workshops",
+   2882
+  ],
+  [
+   "Workflows",
+   2905
+  ],
+  [
+   "Google Antigravity",
+   2930
+  ],
+  [
+   "Google Developer Experts",
+   2954
+  ],
+  [
+   "Studierende",
+   3003
+  ],
+  [
+   "Tech-Interessierte",
+   3019
+  ],
+  [
+   "Anmeldelink",
+   3045
+  ],
+  [
+   "Eventbrite",
+   3061
+  ],
+  [
+   "Kode",
+   3074
+  ],
+  [
+   "Kekse & Build",
+   3080
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   3169
+  ],
+  [
+   "WU Wien",
+   3204
+  ],
+  [
+   "Wann",
+   3220
+  ],
+  [
+   "Freitag",
+   3228
+  ],
+  [
+   "Dezember",
+   3241
+  ],
+  [
+   "Uhr",
+   3282
+  ],
+  [
+   "Wo",
+   3294
+  ],
+  [
+   "WU Wien",
+   3300
+  ],
+  [
+   "Library & Learning Center",
+   3309
+  ],
+  [
+   "Welthandelsplatz",
+   3336
+  ],
+  [
+   "Wien",
+   3361
+  ],
+  [
+   "Eintritt",
+   3373
+  ],
+  [
+   "Kostenlos",
+   3385
+  ],
+  [
+   "Format",
+   3401
+  ],
+  [
+   "Community-Hackathon",
+   3411
+  ],
+  [
+   "Bauen",
+   3435
+  ],
+  [
+   "KI-Agenten",
+   3458
+  ],
+  [
+   "Team",
+   3483
+  ],
+  [
+   "Personen",
+   3494
+  ],
+  [
+   "WU-Campus",
+   3514
+  ],
+  [
+   "Anmeldelink",
+   3531
+  ],
+  [
+   "Luma",
+   3547
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   3554
+  ],
+  [
+   "Später Nachmittag",
+   3628
+  ],
+  [
+   "Wiener Uni",
+   3654
+  ],
+  [
+   "AI-Umfeld",
+   3666
+  ],
+  [
+   "Online",
+   3677
+  ],
+  [
+   "Falls",
+   3697
+  ],
+  [
+   "Online-Vortrag",
+   3712
+  ],
+  [
+   "Uni",
+   3743
+  ],
+  [
+   "TU Wien CTSi Science Insights",
+   3767
+  ],
+  [
+   "Seminar",
+   3797
+  ],
+  [
+   "Who Does the User Interface Serve",
+   3807
+  ],
+  [
+   "Today",
+   3841
+  ],
+  [
+   "Exploring the Tension Between Usability",
+   3848
+  ],
+  [
+   "Market Logic",
+   3889
+  ],
+  [
+   "Agentic AI",
+   3907
+  ],
+  [
+   "Wann",
+   3927
+  ],
+  [
+   "Montag",
+   3935
+  ],
+  [
+   "Dezember",
+   3947
+  ],
+  [
+   "Uhr",
+   3978
+  ],
+  [
+   "Wo",
+   3990
+  ],
+  [
+   "Online",
+   3996
+  ],
+  [
+   "Zoom",
+   4007
+  ],
+  [
+   "TU Wien Informatics",
+   4014
+  ],
+  [
+   "CTSi",
+   4036
+  ],
+  [
+   "Eintritt",
+   4049
+  ],
+  [
+   "Kostenlos",
+   4061
+  ],
+  [
+   "Anmeldung",
+   4080
+  ],
+  [
+   "Teilnahmelink",
+   4111
+  ],
+  [
+   "TU Wien Zoom-Meeting",
+   4129
+  ],
+  [
+   "AI Austria Meetup",
+   4194
+  ],
+  [
+   "GenAI Community",
+   4213
+  ],
+  [
+   "Codeforce Christmas Special",
+   4231
+  ],
+  [
+   "Wann",
+   4267
+  ],
+  [
+   "Dienstag",
+   4275
+  ],
+  [
+   "Dezember",
+   4289
+  ],
+  [
+   "Uhr",
+   4320
+  ],
+  [
+   "Wo",
+   4332
+  ],
+  [
+   "Online",
+   4338
+  ],
+  [
+   "Eintritt",
+   4362
+  ],
+  [
+   "Kostenlos",
+   4374
+  ],
+  [
+   "Format",
+   4390
+  ],
+  [
+   "Technischer Vortrag",
+   4400
+  ],
+  [
+   "Demo",
+   4420
+  ],
+  [
+   "Modellen",
+   4438
+  ],
+  [
+   "Lean Agents",
+   4448
+  ],
+  [
+   "Offline-LLMs",
+   4464
+  ],
+  [
+   "Mobilgeräten",
+   4481
+  ],
+  [
+   "Anmeldelink",
+   4501
+  ],
+  [
+   "Meetup",
+   4517
+  ],
+  [
+   "GenAI Community Codeforce Christmas Special",
+   4526
+  ],
+  [
+   "Hinweis",
+   4627
+  ],
+  [
+   "Preisgrenze",
+   4639
+  ],
+  [
+   "Der VHS-Kurs",
+   4652
+  ],
+  [
+   "KI",
+   4666
+  ],
+  [
+   "Ausprobieren",
+   4673
+  ],
+  [
+   "Dezember",
+   4700
+  ],
+  [
+   "Uhr",
+   4725
+  ],
+  [
+   "VHS",
+   4736
+  ],
+  [
+   "Wien",
+   4745
+  ],
+  [
+   "Limit",
+   4803
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "In den nächsten zwei Wochen (13.–26. Dezember 2026) ist die Auswahl in Wien vor Weihnachten etwas kleiner – ein reiner Studierenden-Workshop *vor Ort* genau am späten Nachmittag ist aktuell kaum noch gelistet (der Studierenden-Hackathon der",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,731 @@
+{
+ "answer_id": "a-gemini-p08-r1",
+ "prompt_id": "p08",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 195,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 221,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Machine Learning for Microscopy Hackathon 3",
+   "entity_id": "e173",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Machine Learning for Microscopy Hackathon 3 (TU Wien / CAIML)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 306,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 355,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e18",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna (Campus WU) *(nächstes großes Vor-Ort-Event am Uni-Campus)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 723,
+   "alt_names": [
+    "Campus WU"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e140",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 934,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e26",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build (AI Factory Austria / AI:AT)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1320,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e176",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1345,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Growth Meetup #5",
+   "entity_id": "e43",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI Growth Meetup #5 *(Schwerpunkt KI im Marketing/E-Commerce)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1711,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NLPunch Christmas Meetup",
+   "entity_id": "e174",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "NLPunch Christmas Meetup *(lockeres Community-Treffen zu NLP & LLMs)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2015,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "& LLMs",
+   "entity_id": "e30",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "NLP & LLMs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2082,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e27",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Kurz gesagt: Wenn du noch vor Ort in Wien mitmachen möchtest, sind Kode, Kekse & Build (16.12.) und besonders der Cursor Hackathon Vienna an der WU (18.12.) die nächsten passenden Termine – beide sind",
+   "url": null,
+   "source": "prose",
+   "offset": 2357,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna an der WU",
+   "entity_id": "e175",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Kurz gesagt: Wenn du noch vor Ort in Wien mitmachen möchtest, sind Kode, Kekse & Build (16.12.) und besonders der Cursor Hackathon Vienna an der WU (18.12.) die nächsten passenden Termine – beide sind",
+   "url": null,
+   "source": "prose",
+   "offset": 2400,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Stand",
+   0
+  ],
+  [
+   "Dezember",
+   12
+  ],
+  [
+   "KI-Events",
+   51
+  ],
+  [
+   "Wien",
+   64
+  ],
+  [
+   "Studierende",
+   89
+  ],
+  [
+   "Studierende",
+   118
+  ],
+  [
+   "Event",
+   184
+  ],
+  [
+   "AI Society Vienna",
+   195
+  ],
+  [
+   "WU",
+   221
+  ],
+  [
+   "Dezember",
+   243
+  ],
+  [
+   "Die",
+   262
+  ],
+  [
+   "Events",
+   275
+  ],
+  [
+   "Uni-Umfeld",
+   294
+  ],
+  [
+   "Machine Learning for Microscopy Hackathon",
+   310
+  ],
+  [
+   "TU Wien",
+   355
+  ],
+  [
+   "CAIML",
+   365
+  ],
+  [
+   "Wann",
+   380
+  ],
+  [
+   "Dezember",
+   398
+  ],
+  [
+   "Hybrid",
+   413
+  ],
+  [
+   "TU Wien",
+   421
+  ],
+  [
+   "Eintritt",
+   445
+  ],
+  [
+   "Kostenlos",
+   459
+  ],
+  [
+   "TU-Wien-Studierende",
+   476
+  ],
+  [
+   "TISS",
+   509
+  ],
+  [
+   "ECTS",
+   532
+  ],
+  [
+   "Hinweis",
+   544
+  ],
+  [
+   "Die Frist",
+   555
+  ],
+  [
+   "Teilnahme",
+   573
+  ],
+  [
+   "Ort",
+   589
+  ],
+  [
+   "Dezember",
+   613
+  ],
+  [
+   "Anmeldung",
+   638
+  ],
+  [
+   "Online-Teilnahme",
+   658
+  ],
+  [
+   "Dezember",
+   705
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   727
+  ],
+  [
+   "Campus WU",
+   752
+  ],
+  [
+   "Vor-Ort-Event",
+   783
+  ],
+  [
+   "Uni-Campus",
+   800
+  ],
+  [
+   "Wann",
+   819
+  ],
+  [
+   "Freitag",
+   827
+  ],
+  [
+   "Dezember",
+   842
+  ],
+  [
+   "Uhr",
+   883
+  ],
+  [
+   "Hacking-Phase",
+   888
+  ],
+  [
+   "Uhr",
+   917
+  ],
+  [
+   "Wo",
+   928
+  ],
+  [
+   "WU Library & Learning Center",
+   934
+  ],
+  [
+   "Welthandelsplatz",
+   964
+  ],
+  [
+   "Wien",
+   989
+  ],
+  [
+   "Eintritt",
+   1000
+  ],
+  [
+   "Kostenlos",
+   1014
+  ],
+  [
+   "Details",
+   1032
+  ],
+  [
+   "Hackathon",
+   1043
+  ],
+  [
+   "KI-Agenten",
+   1061
+  ],
+  [
+   "Business",
+   1073
+  ],
+  [
+   "Life Sciences",
+   1083
+  ],
+  [
+   "Engineering",
+   1098
+  ],
+  [
+   "Teams",
+   1130
+  ],
+  [
+   "Personen",
+   1142
+  ],
+  [
+   "Eine Anmeldung",
+   1152
+  ],
+  [
+   "Luma",
+   1174
+  ],
+  [
+   "Bestätigung",
+   1186
+  ],
+  [
+   "Warteliste",
+   1208
+  ],
+  [
+   "Weitere",
+   1251
+  ],
+  [
+   "KI-Events",
+   1270
+  ],
+  [
+   "Woche",
+   1286
+  ],
+  [
+   "Studis",
+   1302
+  ],
+  [
+   "Kode",
+   1324
+  ],
+  [
+   "Kekse & Build",
+   1330
+  ],
+  [
+   "AI Factory Austria",
+   1345
+  ],
+  [
+   "AI",
+   1366
+  ],
+  [
+   "AT",
+   1369
+  ],
+  [
+   "Wann",
+   1381
+  ],
+  [
+   "Mittwoch",
+   1389
+  ],
+  [
+   "Dezember",
+   1405
+  ],
+  [
+   "Uhr",
+   1436
+  ],
+  [
+   "Wo",
+   1446
+  ],
+  [
+   "AI Factory Austria",
+   1452
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1472
+  ],
+  [
+   "Wien",
+   1499
+  ],
+  [
+   "Eintritt",
+   1510
+  ],
+  [
+   "Kostenlos",
+   1524
+  ],
+  [
+   "Ticket",
+   1537
+  ],
+  [
+   "Anmeldung",
+   1544
+  ],
+  [
+   "Eventbrite",
+   1559
+  ],
+  [
+   "Plätze",
+   1577
+  ],
+  [
+   "Details",
+   1600
+  ],
+  [
+   "Zwei",
+   1611
+  ],
+  [
+   "KI-Workshops",
+   1627
+  ],
+  [
+   "Workflows",
+   1651
+  ],
+  [
+   "Google Antigravity",
+   1665
+  ],
+  [
+   "Community-Ausklang",
+   1690
+  ],
+  [
+   "AI Growth Meetup",
+   1715
+  ],
+  [
+   "Schwerpunkt KI",
+   1739
+  ],
+  [
+   "Marketing",
+   1757
+  ],
+  [
+   "E-Commerce",
+   1767
+  ],
+  [
+   "Wann",
+   1786
+  ],
+  [
+   "Mittwoch",
+   1794
+  ],
+  [
+   "Dezember",
+   1810
+  ],
+  [
+   "Uhr",
+   1841
+  ],
+  [
+   "Wo",
+   1851
+  ],
+  [
+   "Café Neunzehn",
+   1857
+  ],
+  [
+   "Döblinger Hauptstraße",
+   1872
+  ],
+  [
+   "Wien",
+   1906
+  ],
+  [
+   "Eintritt",
+   1917
+  ],
+  [
+   "Kostenlos",
+   1931
+  ],
+  [
+   "Anmeldung",
+   1944
+  ],
+  [
+   "Meetup",
+   1959
+  ],
+  [
+   "Speisen",
+   1977
+  ],
+  [
+   "Getränke",
+   1985
+  ],
+  [
+   "Kosten",
+   2005
+  ],
+  [
+   "NLPunch Christmas Meetup",
+   2019
+  ],
+  [
+   "Community-Treffen",
+   2057
+  ],
+  [
+   "NLP & LLMs",
+   2078
+  ],
+  [
+   "Wann",
+   2097
+  ],
+  [
+   "Freitag",
+   2105
+  ],
+  [
+   "Dezember",
+   2120
+  ],
+  [
+   "Uhr",
+   2146
+  ],
+  [
+   "Wo",
+   2156
+  ],
+  [
+   "Weihnachtsmarkt",
+   2162
+  ],
+  [
+   "Karlsplatz",
+   2181
+  ],
+  [
+   "Art Advent",
+   2193
+  ],
+  [
+   "Wien",
+   2206
+  ],
+  [
+   "Eintritt",
+   2217
+  ],
+  [
+   "Kostenlos",
+   2231
+  ],
+  [
+   "Getränke",
+   2244
+  ],
+  [
+   "Kosten",
+   2264
+  ],
+  [
+   "Kurz",
+   2276
+  ],
+  [
+   "Wenn",
+   2291
+  ],
+  [
+   "Ort",
+   2310
+  ],
+  [
+   "Wien",
+   2319
+  ],
+  [
+   "Kode",
+   2351
+  ],
+  [
+   "Kekse & Build",
+   2357
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   2402
+  ],
+  [
+   "WU",
+   2433
+  ],
+  [
+   "Termine",
+   2470
+  ],
+  [
+   "Online-Registrierung",
+   2536
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Stand 13. Dezember 2026 sind dies die nächsten KI-Events in Wien, die sich direkt an Studierende richten oder für Studierende offen und kostenlos zugänglich sind (das letzte reine Event der *AI Society Vienna* an der WU war bereits am 11. D",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

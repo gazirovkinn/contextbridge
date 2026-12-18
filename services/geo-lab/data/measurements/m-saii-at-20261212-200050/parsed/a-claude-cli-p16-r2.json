@@ -1,0 +1,697 @@
+{
+ "answer_id": "a-claude-cli-p16-r2",
+ "prompt_id": "p16",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Veranstaltungsseite der UB MedUni Wien",
+   "entity_id": "e314",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Anmeldung: Die Seite nennt einen Anmeldelink, den ich in den Suchergebnissen nicht als URL gesehen habe. Sie finden ihn auf der Veranstaltungsseite der UB MedUni Wien.",
+   "url": "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "source": "bulleted",
+   "offset": 596,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zielgruppe",
+   "entity_id": "e315",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 807,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna, December Social am 14.12.: Das ist ein informelles Treffen. Ich habe weder Uhrzeit noch Preis noch Anmeldelink gefunden. Details stehen in den Listen bei allai.events und hac",
+   "url": null,
+   "source": "bulleted",
+   "offset": 990,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "December Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1029,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna am 18.12",
+   "entity_id": "e316",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna am 18.12.: Dazu gab es nur eine kurze Erwähnung ohne Angaben zu Kosten oder Zielgruppe. Das sollten Sie auf der Veranstaltungsseite prüfen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1310,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1314,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Termine „SAII Talks",
+   "entity_id": "e1",
+   "position": 7,
+   "is_offer": true,
+   "snippet": "Die Termine „SAII Talks“ (3.12., WU), „Vienna Agentics Meetup“ (3.12.) und „Codex Community Build“ (28.11., TU Wien) sind schon vorbei. Die Organisatoren wiederholen solche Formate oft, deshalb lohnt ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1523,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1558,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1633,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1698,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Workshops der Wirtschaftsagentur Wien",
+   "entity_id": "e317",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Die Workshops der Wirtschaftsagentur Wien sind für Schulklassen und im Dezember ausgebucht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1896,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Der ÖPWZ-Kurs",
+   "entity_id": "e318",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Der ÖPWZ-Kurs ist kostenpflichtig und für Führungskräfte.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1990,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2169,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Instagram",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2265,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2289,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ihre Uni",
+   "entity_id": "e319",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Wenn Sie mir Ihre Uni und Ihr Fach nennen, suche ich gezielter.",
+   "url": null,
+   "source": "prose",
+   "offset": 2309,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Ihr Fach",
+   "entity_id": "e320",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Wenn Sie mir Ihre Uni und Ihr Fach nennen, suche ich gezielter.",
+   "url": null,
+   "source": "prose",
+   "offset": 2322,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MedUni Wien",
+   "entity_id": "e74",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "MedUni Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 188,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 207,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "der Universitätsbibliothek",
+   "entity_id": "e160",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Mehrzweckraum der Universitätsbibliothek",
+   "url": null,
+   "source": "known_entity",
+   "offset": 318,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e313",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Inhalt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 378,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Abschlussarbeiten",
+   "entity_id": "e270",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Abschlussarbeiten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 443,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 596,
+ "offer_position": 7,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://ub.meduniwien.ac.at/blog/?p=50541",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/"
+ ],
+ "cited_domains": [
+  "ub.meduniwien.ac.at",
+  "allai.events",
+  "hackevents.net",
+  "benn-ibler.com"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.3,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII Talks (3 Dec, WU) has already passed",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Correctly treated as past",
+   "source": "llm"
+  },
+  {
+   "text": "SAII is a student club at WU",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Veranstaltungen",
+   14
+  ],
+  [
+   "Ihren Kriterien",
+   47
+  ],
+  [
+   "Bei",
+   79
+  ],
+  [
+   "Preis",
+   95
+  ],
+  [
+   "Anmeldelink",
+   105
+  ],
+  [
+   "Beste Option",
+   137
+  ],
+  [
+   "Wissenschaftlich Schreiben",
+   152
+  ],
+  [
+   "KI",
+   183
+  ],
+  [
+   "MedUni Wien",
+   188
+  ],
+  [
+   "Termin",
+   207
+  ],
+  [
+   "Dienstag",
+   217
+  ],
+  [
+   "Uhr",
+   251
+  ],
+  [
+   "Nachmittag",
+   271
+  ],
+  [
+   "Abend",
+   286
+  ],
+  [
+   "Ort",
+   297
+  ],
+  [
+   "Mehrzweckraum der Universitätsbibliothek",
+   304
+  ],
+  [
+   "AKH",
+   348
+  ],
+  [
+   "Ebene",
+   353
+  ],
+  [
+   "Präsenz",
+   365
+  ],
+  [
+   "Inhalt",
+   378
+  ],
+  [
+   "KI-Einsatz",
+   409
+  ],
+  [
+   "Abschlussarbeiten",
+   443
+  ],
+  [
+   "Anmeldung",
+   466
+  ],
+  [
+   "Die Seite",
+   479
+  ],
+  [
+   "Anmeldelink",
+   501
+  ],
+  [
+   "Suchergebnissen",
+   529
+  ],
+  [
+   "URL",
+   555
+  ],
+  [
+   "Sie",
+   573
+  ],
+  [
+   "Veranstaltungsseite der UB MedUni Wien",
+   597
+  ],
+  [
+   "Preis",
+   685
+  ],
+  [
+   "Dazu",
+   694
+  ],
+  [
+   "Solche Bibliotheksworkshops",
+   725
+  ],
+  [
+   "Zielgruppe",
+   807
+  ],
+  [
+   "Der Workshop",
+   821
+  ],
+  [
+   "MedUni-Studierende",
+   861
+  ],
+  [
+   "Ob",
+   881
+  ],
+  [
+   "Studierende",
+   891
+  ],
+  [
+   "Weitere Möglichkeiten",
+   949
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   994
+  ],
+  [
+   "December Social",
+   1020
+  ],
+  [
+   "Das",
+   1049
+  ],
+  [
+   "Treffen",
+   1073
+  ],
+  [
+   "Ich",
+   1082
+  ],
+  [
+   "Uhrzeit",
+   1097
+  ],
+  [
+   "Preis",
+   1110
+  ],
+  [
+   "Anmeldelink",
+   1121
+  ],
+  [
+   "Details",
+   1143
+  ],
+  [
+   "Listen",
+   1165
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   1314
+  ],
+  [
+   "Dazu",
+   1351
+  ],
+  [
+   "Erwähnung",
+   1378
+  ],
+  [
+   "Angaben",
+   1393
+  ],
+  [
+   "Kosten",
+   1404
+  ],
+  [
+   "Zielgruppe",
+   1416
+  ],
+  [
+   "Das",
+   1428
+  ],
+  [
+   "Sie",
+   1440
+  ],
+  [
+   "Veranstaltungsseite",
+   1452
+  ],
+  [
+   "Nicht",
+   1483
+  ],
+  [
+   "Die Termine",
+   1525
+  ],
+  [
+   "SAII Talks",
+   1538
+  ],
+  [
+   "WU",
+   1558
+  ],
+  [
+   "Vienna Agentics Meetup",
+   1564
+  ],
+  [
+   "Codex Community Build",
+   1601
+  ],
+  [
+   "TU Wien",
+   1633
+  ],
+  [
+   "Die Organisatoren",
+   1661
+  ],
+  [
+   "Formate",
+   1698
+  ],
+  [
+   "Blick",
+   1734
+  ],
+  [
+   "Seiten",
+   1749
+  ],
+  [
+   "Der Workshop",
+   1759
+  ],
+  [
+   "Jus-Studierende",
+   1776
+  ],
+  [
+   "Benn-Ibler",
+   1797
+  ],
+  [
+   "Die Workshops der Wirtschaftsagentur Wien",
+   1898
+  ],
+  [
+   "Schulklassen",
+   1949
+  ],
+  [
+   "Dezember",
+   1969
+  ],
+  [
+   "Der ÖPWZ-Kurs",
+   1992
+  ],
+  [
+   "Führungskräfte",
+   2034
+  ],
+  [
+   "Viele Unis",
+   2051
+  ],
+  [
+   "Weihnachten",
+   2084
+  ],
+  [
+   "Fragen Sie",
+   2113
+  ],
+  [
+   "Ihrer Uni-Bibliothek",
+   2143
+  ],
+  [
+   "ÖH",
+   2169
+  ],
+  [
+   "Studierendenclubs",
+   2181
+  ],
+  [
+   "B",
+   2203
+  ],
+  [
+   "SAII",
+   2206
+  ],
+  [
+   "WU",
+   2218
+  ],
+  [
+   "Dort",
+   2228
+  ],
+  [
+   "Anmeldungen",
+   2244
+  ],
+  [
+   "Instagram",
+   2265
+  ],
+  [
+   "Discord",
+   2276
+  ],
+  [
+   "Luma",
+   2289
+  ],
+  [
+   "Wenn Sie",
+   2296
+  ],
+  [
+   "Ihre Uni",
+   2309
+  ],
+  [
+   "Ihr Fach",
+   2322
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,817 @@
+{
+ "answer_id": "a-claude-cli-p27-r1",
+ "prompt_id": "p27",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e30",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Blck Alpaca (Wien) bietet einen KI-Workshop für Unternehmen an. Er behandelt ChatGPT, Copilot, Claude und weitere Tools und kann auf Deutsch oder Englisch stattfinden. Das Angebot ist vor Ort bei Ihne",
+   "url": "https://blckalpaca.at/de/services/ki-workshop.md",
+   "source": "bulleted",
+   "offset": 237,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 327,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 372,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 381,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 390,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Ob Datenschutz Teil",
+   "url": null,
+   "source": "known_entity",
+   "offset": 591,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖPWZ",
+   "entity_id": "e57",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ÖPWZ (Wien) hat den Workshop „KI kompakt für Anwender:innen\". Er behandelt AI Act, DSGVO, Urheberrecht und Kennzeichnung und bezieht sich auf die KI-Kompetenzpflicht nach Art. 4 AI Act. Das PDF nennt ",
+   "url": "https://www.opwz.com/programme/AI612435.pdf",
+   "source": "bulleted",
+   "offset": 650,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 874,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das PDF",
+   "entity_id": "e129",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Das PDF",
+   "url": null,
+   "source": "known_entity",
+   "offset": 889,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TÜV SÜD Akademie",
+   "entity_id": "e40",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie hat das Seminar „Datenschutz & EU AI Act\". Es dauert zwei Tage und eignet sich eher als Vertiefung. Eine Inhouse-Variante gibt es, eine halbtägige Version habe ich nicht gefunden.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "source": "bulleted",
+   "offset": 991,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz & EU AI Act",
+   "entity_id": "e166",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Datenschutz & EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1131,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e59",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Haufe Akademie bietet Inhouse-Schulungen zur KI-Verordnung vor Ort oder online an. Abgerechnet wird nach Tagessatz, in der Regel für maximal 12 Teilnehmende. Bei 15 Personen müssten Sie daher nachverh",
+   "url": "https://www.haufe-akademie.de/ki-inhouse",
+   "source": "bulleted",
+   "offset": 1294,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zum Budget",
+   "entity_id": "e391",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Zum Budget",
+   "url": null,
+   "source": "headings",
+   "offset": 1553,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zum Datenschutz-Teil",
+   "entity_id": "e392",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Zum Datenschutz-Teil",
+   "url": null,
+   "source": "headings",
+   "offset": 1940,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2182,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IHK Bodensee-Oberschwaben",
+   "entity_id": "e393",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Die Pflicht zur KI-Kompetenz nach Art. 4 AI Act gilt laut mehreren Quellen seit dem 2. Februar 2025. Laut IHK Bodensee-Oberschwaben ist ein Verstoß aktuell nicht bußgeldbehaftet.",
+   "url": "https://www.ihk.de/bodensee-oberschwaben/innovation/e-commerce-und-e-business/kuenstliche-intelligenz/ai-act-verpflichtet-6785586",
+   "source": "bulleted",
+   "offset": 2272,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Nachweis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2617,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO",
+   "entity_id": "e6",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Die WKO listet Schulungen und Weiterbildungen zu KI. Dort finden Sie auch kostenlose Basisschulungen, etwa als Ergänzung für einzelne Personen.",
+   "url": "https://www.wko.at/digitalisierung/ki-guidelines/schulungen-und-weiterbildungen",
+   "source": "prose",
+   "offset": 2674,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 18,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 237,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/de/services/ki-workshop.md",
+  "https://www.opwz.com/programme/AI612435.pdf",
+  "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+  "https://www.haufe-akademie.de/ki-inhouse",
+  "https://skill-sprinters.de/ki-kompetenzpflicht-art-4/",
+  "https://www.ihk.de/bodensee-oberschwaben/innovation/e-commerce-und-e-business/kuenstliche-intelligenz/ai-act-verpflichtet-6785586",
+  "https://www.wko.at/digitalisierung/ki-guidelines/schulungen-und-weiterbildungen"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "opwz.com",
+  "tuvsud.com",
+  "haufe-akademie.de",
+  "skill-sprinters.de",
+  "ihk.de",
+  "wko.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Anbieter",
+   16
+  ],
+  [
+   "Inhouse-KI-Workshop",
+   70
+  ],
+  [
+   "Wien",
+   93
+  ],
+  [
+   "Datenschutz-Modul",
+   102
+  ],
+  [
+   "Personen",
+   127
+  ],
+  [
+   "Es",
+   146
+  ],
+  [
+   "Anbieter",
+   167
+  ],
+  [
+   "Sie",
+   181
+  ],
+  [
+   "Anbieter",
+   211
+  ],
+  [
+   "Wien-Bezug",
+   224
+  ],
+  [
+   "Blck Alpaca",
+   242
+  ],
+  [
+   "Wien",
+   308
+  ],
+  [
+   "KI-Workshop",
+   327
+  ],
+  [
+   "Unternehmen",
+   343
+  ],
+  [
+   "Er",
+   359
+  ],
+  [
+   "ChatGPT",
+   372
+  ],
+  [
+   "Copilot",
+   381
+  ],
+  [
+   "Claude",
+   390
+  ],
+  [
+   "Tools",
+   409
+  ],
+  [
+   "Deutsch",
+   428
+  ],
+  [
+   "Englisch",
+   441
+  ],
+  [
+   "Das Angebot",
+   463
+  ],
+  [
+   "Ort",
+   483
+  ],
+  [
+   "Ihnen",
+   491
+  ],
+  [
+   "Location",
+   520
+  ],
+  [
+   "Sie",
+   542
+  ],
+  [
+   "Die Seite",
+   560
+  ],
+  [
+   "Eigenwerbung",
+   574
+  ],
+  [
+   "Ob Datenschutz Teil",
+   588
+  ],
+  [
+   "Programms",
+   612
+  ],
+  [
+   "Sie",
+   634
+  ],
+  [
+   "ÖPWZ",
+   655
+  ],
+  [
+   "Wien",
+   709
+  ],
+  [
+   "Workshop",
+   723
+  ],
+  [
+   "KI",
+   733
+  ],
+  [
+   "Anwender",
+   748
+  ],
+  [
+   "Er",
+   765
+  ],
+  [
+   "AI Act",
+   778
+  ],
+  [
+   "DSGVO",
+   786
+  ],
+  [
+   "Urheberrecht",
+   793
+  ],
+  [
+   "Kennzeichnung",
+   810
+  ],
+  [
+   "KI-Kompetenzpflicht",
+   849
+  ],
+  [
+   "Art",
+   874
+  ],
+  [
+   "AI Act",
+   881
+  ],
+  [
+   "Das PDF",
+   889
+  ],
+  [
+   "Dauer",
+   909
+  ],
+  [
+   "Inhouse-Format",
+   920
+  ],
+  [
+   "Fragen Sie",
+   936
+  ],
+  [
+   "Firmenseminar",
+   976
+  ],
+  [
+   "TÜV SÜD Akademie",
+   996
+  ],
+  [
+   "Seminar",
+   1122
+  ],
+  [
+   "Datenschutz & EU AI Act",
+   1131
+  ],
+  [
+   "Es",
+   1157
+  ],
+  [
+   "Tage",
+   1172
+  ],
+  [
+   "Vertiefung",
+   1202
+  ],
+  [
+   "Eine Inhouse-Variante",
+   1214
+  ],
+  [
+   "Version",
+   1261
+  ],
+  [
+   "Haufe Akademie",
+   1299
+  ],
+  [
+   "Inhouse-Schulungen",
+   1366
+  ],
+  [
+   "KI-Verordnung",
+   1389
+  ],
+  [
+   "Ort",
+   1407
+  ],
+  [
+   "Abgerechnet",
+   1427
+  ],
+  [
+   "Tagessatz",
+   1449
+  ],
+  [
+   "Regel",
+   1467
+  ],
+  [
+   "Teilnehmende",
+   1488
+  ],
+  [
+   "Bei",
+   1502
+  ],
+  [
+   "Personen",
+   1509
+  ],
+  [
+   "Sie",
+   1526
+  ],
+  [
+   "Zum Budget",
+   1555
+  ],
+  [
+   "Eine Quelle",
+   1568
+  ],
+  [
+   "Inhouse-Workshops",
+   1668
+  ],
+  [
+   "Tag",
+   1708
+  ],
+  [
+   "Wochen Vorlauf",
+   1724
+  ],
+  [
+   "Die Herkunft",
+   1740
+  ],
+  [
+   "Zahlen",
+   1760
+  ],
+  [
+   "Ein Halbtag",
+   1786
+  ],
+  [
+   "Ende",
+   1855
+  ],
+  [
+   "Mit",
+   1861
+  ],
+  [
+   "Anbietern",
+   1875
+  ],
+  [
+   "Einzeltrainer",
+   1889
+  ],
+  [
+   "Sie",
+   1915
+  ],
+  [
+   "Chancen",
+   1930
+  ],
+  [
+   "Zum Datenschutz-Teil",
+   1942
+  ],
+  [
+   "Nennen Sie",
+   1967
+  ],
+  [
+   "Anfrage",
+   1985
+  ],
+  [
+   "Sie",
+   2006
+  ],
+  [
+   "Das",
+   2020
+  ],
+  [
+   "DSGVO",
+   2031
+  ],
+  [
+   "KI-Alltag",
+   2040
+  ],
+  [
+   "Daten",
+   2063
+  ],
+  [
+   "ChatGPT",
+   2072
+  ],
+  [
+   "Copilot",
+   2081
+  ],
+  [
+   "Claude",
+   2094
+  ],
+  [
+   "Auftragsverarbeitung",
+   2127
+  ],
+  [
+   "AI Act",
+   2156
+  ],
+  [
+   "Die Pflicht",
+   2166
+  ],
+  [
+   "KI-Kompetenz",
+   2182
+  ],
+  [
+   "Art",
+   2200
+  ],
+  [
+   "AI Act",
+   2207
+  ],
+  [
+   "Quellen",
+   2233
+  ],
+  [
+   "Februar",
+   2253
+  ],
+  [
+   "Laut",
+   2267
+  ],
+  [
+   "IHK Bodensee-Oberschwaben",
+   2273
+  ],
+  [
+   "Verstoß",
+   2439
+  ],
+  [
+   "Ein Zertifikat",
+   2480
+  ],
+  [
+   "AI Act",
+   2508
+  ],
+  [
+   "Wiener Anbieter",
+   2526
+  ],
+  [
+   "Andere Anbieter",
+   2549
+  ],
+  [
+   "Schulungen",
+   2575
+  ],
+  [
+   "Zertifikat",
+   2590
+  ],
+  [
+   "Wenn Sie",
+   2602
+  ],
+  [
+   "Nachweis",
+   2617
+  ],
+  [
+   "Sie",
+   2643
+  ],
+  [
+   "Förderung",
+   2658
+  ],
+  [
+   "Die",
+   2670
+  ],
+  [
+   "WKO",
+   2675
+  ],
+  [
+   "Schulungen",
+   2768
+  ],
+  [
+   "Weiterbildungen",
+   2783
+  ],
+  [
+   "KI",
+   2802
+  ],
+  [
+   "Dort",
+   2806
+  ],
+  [
+   "Sie",
+   2818
+  ],
+  [
+   "Basisschulungen",
+   2838
+  ],
+  [
+   "Ergänzung",
+   2864
+  ],
+  [
+   "Personen",
+   2887
+  ],
+  [
+   "Nächster Schritt",
+   2900
+  ],
+  [
+   "Schicken Sie",
+   2919
+  ],
+  [
+   "Anbietern",
+   2940
+  ],
+  [
+   "Anfrage",
+   2965
+  ],
+  [
+   "Teamgröße",
+   2977
+  ],
+  [
+   "Halbtag",
+   2988
+  ],
+  [
+   "Ort Wien",
+   2997
+  ],
+  [
+   "Datenschutz-Schwerpunkt",
+   3007
+  ],
+  [
+   "Budget",
+   3032
+  ],
+  [
+   "Wunschtermin",
+   3043
+  ],
+  [
+   "So",
+   3057
+  ],
+  [
+   "Angebote",
+   3069
+  ],
+  [
+   "Planen Sie",
+   3092
+  ],
+  [
+   "Vorlaufs",
+   3113
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

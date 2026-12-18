@@ -1,0 +1,27 @@
+{
+ "name": "de_no_brands",
+ "class": "hard_no_brands",
+ "language": "de",
+ "offer": "mueller",
+ "answer": {
+  "answer_id": "a-test-de_no_brands",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Ich habe leider keine verlässlichen aktuellen Informationen zu Coworking-Tagespässen in Wien. Bitte prüfen Sie die Websites der Anbieter direkt, da sich Preise häufig ändern.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [],
+  "list_style": "prose",
+  "offer_mentioned": false,
+  "offer_position": null,
+  "offer_cited": false
+ }
+}

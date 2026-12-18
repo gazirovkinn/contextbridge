@@ -1,0 +1,547 @@
+{
+ "answer_id": "a-claude-cli-p02-r1",
+ "prompt_id": "p02",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e46",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "BOKU, BASE:academy. The search results describe a workshop on ChatGPT basics and prompting. It's free for students and in English. It's the closest match to what you asked for, but I couldn't see a da",
+   "url": null,
+   "source": "bulleted",
+   "offset": 185,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "English",
+   "entity_id": "e12",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "English",
+   "url": null,
+   "source": "known_entity",
+   "offset": 313,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BOKU page",
+   "entity_id": "e47",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "BOKU, BASE:academy. The search results describe a workshop on ChatGPT basics and prompting. It's free for students and in English. It's the closest match to what you asked for, but I couldn't see a da",
+   "url": "https://base.boku.ac.at/?p=3843",
+   "source": "bulleted",
+   "offset": 405,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI4All Vienna",
+   "entity_id": "e20",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI4All Vienna (Meetup). This series aims to make AI approachable for newcomers. I didn't find a specific upcoming date, so look at the group page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 515,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e14",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI & Coffee (Meetup). An in-person community that says students and curious beginners are welcome. See the group page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 708,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna Skills Academy",
+   "entity_id": "e48",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Vienna Skills Academy. It has an AI skills workshop in English where you bring a laptop or tablet. I couldn't confirm that it's free or beginner-level, and it may be limited to WU students.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 928,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI skills workshop",
+   "entity_id": "e21",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU Vienna Skills Academy. It has an AI skills workshop in English where you bring a laptop or tablet. I couldn't confirm that it's free or beginner-level, and it may be limited to WU students.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 970,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1203,
+   "alt_names": []
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e10",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "START Vienna. A student-run non-profit that organizes hackathons, including START Hack Vienna '26. It's more hands-on and may be a lot for a complete beginner. See the group page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1216,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna",
+   "entity_id": "e22",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna. A Meetup group that describes itself as open to students who want to learn.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1442,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "TU Wien. It runs AI events, but the ones I found were mostly for teaching staff. It also held a beginner-friendly EULiST Codex Community Build on Nov 28, which has already passed. Ask the organizers w",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1579,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EULiST Codex Community Build",
+   "entity_id": "e49",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien. It runs AI events, but the ones I found were mostly for teaching staff. It also held a beginner-friendly EULiST Codex Community Build on Nov 28, which has already passed. Ask the organizers w",
+   "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "source": "bulleted",
+   "offset": 1699,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Tinkerers Vienna",
+   "entity_id": "e50",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Tinkerers Vienna and Vienna AI Engineering are aimed at developers. Many Eventbrite \"AI workshops\" are paid and aimed at professionals.",
+   "url": null,
+   "source": "prose",
+   "offset": 1980,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Engineering",
+   "entity_id": "e51",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Tinkerers Vienna and Vienna AI Engineering are aimed at developers. Many Eventbrite \"AI workshops\" are paid and aimed at professionals.",
+   "url": null,
+   "source": "prose",
+   "offset": 2008,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Start with one general assistant, such as ChatGPT, Claude or Gemini. Most have free tiers, and you don't need to pay as a beginner.",
+   "url": null,
+   "source": "prose",
+   "offset": 2262,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e7",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Start with one general assistant, such as ChatGPT, Claude or Gemini. Most have free tiers, and you don't need to pay as a beginner.",
+   "url": null,
+   "source": "prose",
+   "offset": 2271,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e23",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Start with one general assistant, such as ChatGPT, Claude or Gemini. Most have free tiers, and you don't need to pay as a beginner.",
+   "url": null,
+   "source": "prose",
+   "offset": 2281,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NotebookLM",
+   "entity_id": "e121",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "NotebookLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2399,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 18,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://base.boku.ac.at/?p=3843",
+  "https://www.meetup.com/ai4all-vienna",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.meetup.com/openai-vienna",
+  "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien"
+ ],
+ "cited_domains": [
+  "base.boku.ac.at",
+  "meetup.com",
+  "wu.ac.at",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Learning AI",
+   2
+  ],
+  [
+   "Vienna\n\nI",
+   32
+  ],
+  [
+   "I",
+   63
+  ],
+  [
+   "Best",
+   164
+  ],
+  [
+   "BOKU",
+   189
+  ],
+  [
+   "BASE",
+   195
+  ],
+  [
+   "The",
+   211
+  ],
+  [
+   "ChatGPT",
+   253
+  ],
+  [
+   "It",
+   283
+  ],
+  [
+   "English",
+   313
+  ],
+  [
+   "It",
+   322
+  ],
+  [
+   "I",
+   372
+  ],
+  [
+   "Check",
+   395
+  ],
+  [
+   "BOKU",
+   406
+  ],
+  [
+   "You",
+   480
+  ],
+  [
+   "BOKU",
+   501
+  ],
+  [
+   "AI4All Vienna",
+   519
+  ],
+  [
+   "Meetup",
+   534
+  ],
+  [
+   "This",
+   545
+  ],
+  [
+   "AI",
+   570
+  ],
+  [
+   "I",
+   601
+  ],
+  [
+   "AI & Coffee",
+   712
+  ],
+  [
+   "Meetup",
+   725
+  ],
+  [
+   "An",
+   736
+  ],
+  [
+   "See",
+   813
+  ],
+  [
+   "Also",
+   910
+  ],
+  [
+   "WU Vienna Skills Academy",
+   932
+  ],
+  [
+   "It",
+   960
+  ],
+  [
+   "AI",
+   971
+  ],
+  [
+   "English",
+   1081
+  ],
+  [
+   "I",
+   1125
+  ],
+  [
+   "WU",
+   1203
+  ],
+  [
+   "START Vienna",
+   1220
+  ],
+  [
+   "A",
+   1236
+  ],
+  [
+   "START Hack Vienna",
+   1298
+  ],
+  [
+   "It",
+   1321
+  ],
+  [
+   "See",
+   1382
+  ],
+  [
+   "OpenAI Vienna",
+   1446
+  ],
+  [
+   "A",
+   1463
+  ],
+  [
+   "Meetup",
+   1466
+  ],
+  [
+   "TU Wien",
+   1583
+  ],
+  [
+   "It",
+   1594
+  ],
+  [
+   "AI",
+   1602
+  ],
+  [
+   "I",
+   1626
+  ],
+  [
+   "It",
+   1666
+  ],
+  [
+   "EULiST Codex Community Build",
+   1700
+  ],
+  [
+   "Nov",
+   1881
+  ],
+  [
+   "Ask",
+   1915
+  ],
+  [
+   "Skip",
+   1967
+  ],
+  [
+   "AI Tinkerers Vienna",
+   1982
+  ],
+  [
+   "Vienna AI Engineering",
+   2010
+  ],
+  [
+   "Many Eventbrite",
+   2059
+  ],
+  [
+   "AI",
+   2076
+  ],
+  [
+   "Which",
+   2131
+  ],
+  [
+   "This",
+   2165
+  ],
+  [
+   "Start",
+   2220
+  ],
+  [
+   "ChatGPT",
+   2262
+  ],
+  [
+   "Claude",
+   2271
+  ],
+  [
+   "Gemini",
+   2281
+  ],
+  [
+   "Most",
+   2289
+  ],
+  [
+   "Add",
+   2354
+  ],
+  [
+   "NotebookLM",
+   2399
+  ],
+  [
+   "Check",
+   2438
+  ],
+  [
+   "AI",
+   2480
+  ],
+  [
+   "Never",
+   2525
+  ],
+  [
+   "AI",
+   2538
+  ],
+  [
+   "Your",
+   2623
+  ],
+  [
+   "AI",
+   2686
+  ],
+  [
+   "Which",
+   2699
+  ],
+  [
+   "If",
+   2728
+  ],
+  [
+   "I",
+   2744
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

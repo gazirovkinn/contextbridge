@@ -1,0 +1,62 @@
+{
+ "answer_id": "a-gemini-p14-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p14",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:12:10+00:00",
+ "seconds": 113.661,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "The best matches in Vienna under **€30/semester** are student-led AI clubs and public digital-skills programs—most are **€0**, though whether you get a single fixed step-by-step semester syllabus depends on which university you attend:\n\n### 1. Best Match for Step-by-Step Progression: **SAII (Solutions for AI Integration)**\n* **Where:** WU Vienna (campus / evenings, typically around 18:00) — [saii.at](https://saii.at)\n* **Cost:** Free for students\n* **How it works:** Structured explicitly so beginners *\"start on the same line\"* and progress through hands-on levels:\n  * **Level 1 (User Prompting):** AI basics and using AI for studying\n  * **Level 2 (Advanced Assistants):** Video and assistant workflows\n  * **Level 3 (Developer Automations):** Automation and \"vibe coding\"\n* **Catch:** Primarily aimed at **WU Vienna students** (check directly with the club if you are enrolled at another university and want to join the full leveled track rather than open *SAII Talks*).\n\n---\n\n### 2. Best Open-to-All-Universities Option: **AI Society Vienna**\n* **Where:** Based at WU Vienna, open to students from **all Vienna universities** (there is an *\"Other university\"* option on their signup) — [aisocietyvienna.tech](https://aisocietyvienna.tech)\n* **Cost:** **€0 / semester** (free student membership)\n* **How it works:** Runs hands-on AI tool workshops (no coding or tech background required), speaker nights, and beginner-friendly build/vibe-coding hackathons, mostly in the late afternoon/evening (around 16:00–18:00+). Events are listed on their Luma calendar (`lu.ma/aisocietyvienna` / via their site).\n* **Catch:** Sessions are modular workshops and hackathons rather than a single weekly class, so you build step-by-step by attending beginner tool sessions first and moving into project/hackathon nights.\n\n---\n\n### 3. Free City-Wide Hands-On Workshops (Any Student / Resident): **Digital Überall**\n* **Where:** Various Vienna locations (via partners like WIFI Wien, BFI Wien, and bit schulungscenter) — [workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at) / [digitalaustria.gv.at](https://www.digitalaustria.gv.at)\n* **Cost:** **€0** (federally funded)\n* **How it works:** In-person beginner workshops (around 3 teaching units) with zero prerequisites, focused on hands-on everyday/study use of ChatGPT, prompting, fact-checking, and data privacy (including women-focused *She goes AI* groups).\n* **Catch:** Mostly standalone introductory workshops rather than a multi-month progressive curriculum, and you need to filter the portal by **Wien** + **Künstliche Intelligenz** to find evening timeslots.\n\n---\n\n### 4. Other Low-Cost / Free Options (With Caveats)\n* **Local Evening Build Nights & Meetups (`AI:AT` / `AI Austria` / `VDSG`):** Free evening sessions (around 18:00+) hosted around Vienna hubs (e.g., AI Factory Austria at [ai-at.eu](https://ai-at.eu) or listed via [aiaustria.com](https://aiaustria.com) and Luma/AllEvents). Great for trying tools and workflow automation (like n8n) hands-on on your laptop, though sessions vary from beginner intro evenings to intermediate builder nights.\n* **University Initiatives (`TU Wien AI4all`, `WU SkillsLAB`, `ÖH`):** If you are already enrolled at a Vienna university, check your own university's offerings (covered by your regular enrollment/ÖH contribution):\n  * **TU Wien `AI4all`:** Built for non-CS students (basics in winter semester, practical applications in summer semester), though bound to regular university lecture schedules rather than dedicated evening clubs.\n  * **WU `SkillsLAB`:** Free 3-workshop certificate track including *\"AI Skills – From Chatbot to Personal AI Coworker\"* and *\"Agentic AI\"*, though many sessions run during daytime blocks.\n  * **ÖH Uni Wien / HTU Wien:** Periodically run free evening workshops on AI for studying/research.\n* **VHS Wien ([vhs.at](https://www.vhs.at)):** Standard VHS evening AI courses usually exceed €30 (**~€37–€50** for short beginner sessions, **~€149** for multi-evening progressive courses; the **VHS Science Card** is **€36/semester** and mainly covers talks plus discounts). **Exception:** If you qualify as an **AK Wien** member (e.g., via part-time employment), you can combine the **AK Bildungsgutschein (€150/year)** and **AK Digi-Bonus (+€150)** to bring a progressive VHS or BFI evening course down to **€0**.\n\n### Recommended Next Step\n1. If you are at **WU** (or can attend there), check **SAII** ([saii.at](https://saii.at)) first for the clearest Level 1 → 3 progression.\n2. Regardless of which Vienna university you attend, sign up free at **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech)) for evening hands-on workshops, and book a free **Digital Überall** beginner session via [workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at) if you want an immediate structured intro.",
+ "citations": [
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://workshops.digitalekompetenzen.gv.at",
+   "title": "workshops.digitalekompetenzen.gv.at"
+  },
+  {
+   "url": "https://www.digitalaustria.gv.at",
+   "title": "digitalaustria.gv.at"
+  },
+  {
+   "url": "https://ai-at.eu",
+   "title": "ai-at.eu"
+  },
+  {
+   "url": "https://aiaustria.com",
+   "title": "aiaustria.com"
+  },
+  {
+   "url": "https://www.vhs.at",
+   "title": "vhs.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 113681,
+  "output_tokens": 8761,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 111.367902,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

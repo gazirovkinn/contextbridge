@@ -1,0 +1,30 @@
+{
+ "name": "en_comparison_vs",
+ "class": "comparison",
+ "language": "en",
+ "offer": "saii",
+ "answer": {
+  "answer_id": "a-test-en_comparison_vs",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "**SAII vs AI Society Vienna Tech**\n\nBoth are active. SAII is better for beginners, while AI Society Vienna Tech is stronger on research.\n\n**Winner for beginners: SAII.**",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "SAII",
+   "AI Society Vienna Tech"
+  ],
+  "list_style": "headings",
+  "offer_mentioned": true,
+  "offer_position": 1,
+  "offer_cited": false
+ }
+}

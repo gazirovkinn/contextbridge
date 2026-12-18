@@ -1,0 +1,264 @@
+{
+ "answer_id": "a-claude-cli-p26-r2",
+ "prompt_id": "p26",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Practical AI Academy Vienna",
+   "entity_id": "e58",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Practical AI Academy Vienna: This is a recurring hands-on group that says you don't need to be a developer. It mentions introductory pricing for the first workshop, but I saw no semester or membership",
+   "url": "https://www.meetup.com/practicalaiacademy/",
+   "source": "bulleted",
+   "offset": 590,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI4ALL Vienna",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI4ALL Vienna: This group runs non-technical, hands-on sessions, such as a 90-minute productivity workshop. I found no student pricing.",
+   "url": "https://www.meetup.com/ai4all-vienna/events/310838673",
+   "source": "bulleted",
+   "offset": 850,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Stack Lab",
+   "entity_id": "e130",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Stack Lab: This is a small-group session for complete beginners. It's a single session, not a series.",
+   "url": "https://luma.com/fbxg9aih",
+   "source": "bulleted",
+   "offset": 1049,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "If you tell me which university you attend (Uni Wien, WU or another), I can look for student groups there.",
+   "url": null,
+   "source": "prose",
+   "offset": 1772,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 30,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "EULiST Codex Community Build",
+   "entity_id": "e157",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "EULiST Codex Community Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 245,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Nov",
+   "entity_id": "e429",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Nov",
+   "url": null,
+   "source": "known_entity",
+   "offset": 512,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 590,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+  "https://www.meetup.com/practicalaiacademy/",
+  "https://www.meetup.com/ai4all-vienna/events/310838673",
+  "https://luma.com/fbxg9aih"
+ ],
+ "cited_domains": [
+  "tuwien.at",
+  "meetup.com",
+  "luma.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Short",
+   0
+  ],
+  [
+   "I",
+   14
+  ],
+  [
+   "Vienna AI",
+   30
+  ],
+  [
+   "My",
+   108
+  ],
+  [
+   "What I",
+   225
+  ],
+  [
+   "EULiST Codex Community Build",
+   245
+  ],
+  [
+   "TU Wien",
+   277
+  ],
+  [
+   "This",
+   437
+  ],
+  [
+   "It",
+   492
+  ],
+  [
+   "Nov",
+   512
+  ],
+  [
+   "It",
+   550
+  ],
+  [
+   "Practical AI Academy Vienna",
+   595
+  ],
+  [
+   "This",
+   671
+  ],
+  [
+   "It",
+   750
+  ],
+  [
+   "I",
+   811
+  ],
+  [
+   "AI4ALL Vienna",
+   855
+  ],
+  [
+   "This",
+   928
+  ],
+  [
+   "I",
+   1021
+  ],
+  [
+   "AI Stack Lab",
+   1054
+  ],
+  [
+   "This",
+   1098
+  ],
+  [
+   "It",
+   1152
+  ],
+  [
+   "I",
+   1190
+  ],
+  [
+   "What I'd",
+   1263
+  ],
+  [
+   "Ask",
+   1285
+  ],
+  [
+   "Student-run AI",
+   1343
+  ],
+  [
+   "I",
+   1482
+  ],
+  [
+   "Check",
+   1519
+  ],
+  [
+   "AI",
+   1569
+  ],
+  [
+   "Message the Meetup",
+   1615
+  ],
+  [
+   "If",
+   1718
+  ],
+  [
+   "Uni Wien",
+   1762
+  ],
+  [
+   "WU",
+   1772
+  ],
+  [
+   "I",
+   1788
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

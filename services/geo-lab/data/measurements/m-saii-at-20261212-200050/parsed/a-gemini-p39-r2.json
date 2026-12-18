@@ -1,0 +1,357 @@
+{
+ "answer_id": "a-gemini-p39-r2",
+ "prompt_id": "p39",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech) — Student-led AI society based at WU Vienna (Vienna University of Economics and Business), open to students across all fields and universities. Focuses on appl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 125,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech) — Student-led AI society based at WU Vienna (Vienna University of Economics and Business), open to students across all fields and universities. Focuses on appl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 238,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna University of Economics",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech) — Student-led AI society based at WU Vienna (Vienna University of Economics and Business), open to students across all fields and universities. Focuses on appl",
+   "url": null,
+   "source": "prose",
+   "offset": 253,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 504,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (tuwrc.at) — Student-led deep-tech club at TU Wien focused on robotics, hardware development, and applied AI/machine learning.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 511,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (tuwrc.at) — Student-led deep-tech club at TU Wien focused on robotics, hardware development, and applied AI/machine learning.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 602,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Projected",
+   "entity_id": null,
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Projected (projected.at) — Independent student tech circle in Vienna exploring frontier tech, AI agents, and ML engineering.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 690,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe AI Austria",
+   "entity_id": "e12",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Safe AI Austria (safeaiaustria.org) — Grassroots community emerging from Vienna student and researcher networks; hosts meetups, symposia, and reading groups on AI safety and systemic/existential risks",
+   "url": null,
+   "source": "bulleted",
+   "offset": 912,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Center for Artificial Intelligence",
+   "entity_id": "e631",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Center for Artificial Intelligence",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1160,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) — City-wide non-profit data science and ML community with strong participation from Uni Wien and TU Wien students and researchers.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1364,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 125,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://tuwrc.at",
+  "https://projected.at",
+  "https://safeaiaustria.org",
+  "https://caiml.org"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "tuwrc.at",
+  "projected.at",
+  "safeaiaustria.org",
+  "caiml.org"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "AI",
+   30
+  ],
+  [
+   "AI",
+   76
+  ],
+  [
+   "Vienna",
+   94
+  ],
+  [
+   "Student-Run Clubs",
+   107
+  ],
+  [
+   "AI Society Vienna",
+   129
+  ],
+  [
+   "Student-led AI",
+   206
+  ],
+  [
+   "WU Vienna",
+   240
+  ],
+  [
+   "Vienna University of Economics",
+   253
+  ],
+  [
+   "Business",
+   288
+  ],
+  [
+   "Focuses",
+   352
+  ],
+  [
+   "AI",
+   371
+  ],
+  [
+   "Luma",
+   504
+  ],
+  [
+   "TU Wien Robotics Club",
+   515
+  ],
+  [
+   "Student-led",
+   572
+  ],
+  [
+   "TU Wien",
+   604
+  ],
+  [
+   "AI",
+   669
+  ],
+  [
+   "Projected",
+   694
+  ],
+  [
+   "Independent",
+   747
+  ],
+  [
+   "Vienna",
+   782
+  ],
+  [
+   "AI",
+   814
+  ],
+  [
+   "ML",
+   829
+  ],
+  [
+   "Research",
+   850
+  ],
+  [
+   "Safety & City-Wide Communities",
+   860
+  ],
+  [
+   "Student-Accessible",
+   892
+  ],
+  [
+   "Safe AI Austria",
+   916
+  ],
+  [
+   "Grassroots",
+   985
+  ],
+  [
+   "Vienna",
+   1020
+  ],
+  [
+   "AI",
+   1107
+  ],
+  [
+   "CAIML",
+   1153
+  ],
+  [
+   "Center for Artificial Intelligence",
+   1160
+  ],
+  [
+   "Machine Learning",
+   1199
+  ],
+  [
+   "TU Wien's AI",
+   1254
+  ],
+  [
+   "ML",
+   1267
+  ],
+  [
+   "AI4all",
+   1355
+  ],
+  [
+   "Vienna Data Science Group",
+   1368
+  ],
+  [
+   "VDSG",
+   1395
+  ],
+  [
+   "City-wide",
+   1405
+  ],
+  [
+   "ML",
+   1443
+  ],
+  [
+   "Uni Wien",
+   1487
+  ],
+  [
+   "TU Wien",
+   1500
+  ],
+  [
+   "Are",
+   1540
+  ],
+  [
+   "AI",
+   1660
+  ],
+  [
+   "Vienna",
+   1671
+  ],
+  [
+   "Let",
+   1679
+  ],
+  [
+   "I",
+   1725
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech) — Student-led AI society based at WU Vienna (Vienna University of Economics and Business), open to students across all fields and universities. Focuses on applied AI, prompt engineering and tool wo",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

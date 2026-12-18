@@ -1,0 +1,50 @@
+{
+ "answer_id": "a-gemini-p26-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p26",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:50:46+00:00",
+ "seconds": 88.39,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Second-year economics student here, zero coding background. Is there a hands-on AI workshop series in Vienna for people like me that costs no more than €30 a semester?",
+ "raw_text": "Yes—you actually don’t even need to spend €30. In Vienna, the best hands-on, no-coding AI workshop series for economics students are **free (€0/semester)** through university clubs and campus skill programs, which easily beats paid adult-education courses (like VHS Wien, where even a single short beginner workshop usually starts around €37–€50).\n\nHere are the main options depending on where you study and whether you want a student club or a structured campus series:\n\n### 1. Best for Hands-On Peer Learning & No-Code Building\n* **AI Society Vienna (SAII)** — [aisocietyvienna.tech](https://aisocietyvienna.tech) / [saii.at](https://saii.at)\n  * **Cost:** **Free** membership and **free** events/workshops (registration is typically via their member portal or Luma calendar, with limited spots).\n  * **Fit for you:** Based at WU Vienna and specifically geared toward business, economics, law, and social-science students. Introductory workshops require no coding background and cover practical prompting, study workflows, finance/business use cases, and no-code/\"vibe-coding\" app-building hackathons. Activities run on a semester rhythm.\n\n### 2. University-Specific Workshop Series (Free with Enrollment)\n*(Note: Regular enrollment at an Austrian public university only requires the statutory ÖH fee of around €26.20/semester, with no extra workshop fees.)*\n\n* **If you’re at WU Vienna — WU SkillsLAB:**\n  * **Cost:** **€0** for WU students (you just bring a laptop; free tiers of AI tools are normally sufficient).\n  * **Format:** Practical extracurricular workshops—such as *\"AI Skills – From Chatbot to Personal AI Coworker\"* and sessions on agentic workflows—designed for non-technical students, with a participation certificate on completion. Check WU’s student portal / SkillsLAB schedule at the start of the semester.\n\n* **If you’re at the University of Vienna — `ub:skills` \"AI Literacy\" Series:**\n  * **Cost:** **€0** for Uni Wien students (registration via **u:rise**).\n  * **Format:** A semester-long workshop series (*\"AI Literacy – KI-Kompetenz für Studierende\"*) run by the University Library both on campus and online. It covers effective prompting, AI-assisted literature search, citation/academic integrity rules, and data privacy—zero coding required.\n  * **Bonus at Uni Wien:** You also get free access to **u:ai** (Uni Wien's privacy-compliant LLM interface with monthly student credits), and can check **u:find** for non-technical offerings like the *\"Understanding Artificial Intelligence\"* extension curriculum or student-run courses (*SOLV: AI and Economics*).\n\n### 3. Open to Anyone in Vienna (Non-University)\n* **\"Digital Überall\" (KI Focus)** — [workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at)\n  * **Cost:** **€0** (federally funded).\n  * **Format:** In-person 3-unit beginner workshops held across Vienna (including *She goes AI* sessions for women) requiring zero prior knowledge. These are standalone foundational sessions rather than a multi-part progressive series, so they work best as a starting point alongside a student group.\n* **Vienna Data Science Group (VDSG)** — [viennadatasciencegroup.at](https://viennadatasciencegroup.at)\n  * **Cost:** Community meetups and *Data Science Cafés* are generally **free** (RSVP via Meetup), though many sessions lean slightly more technical than campus business/economics clubs.\n\n### What to Skip on a €30/Semester Budget\n* **Commercial academies & bootcamps** (e.g., CodeFactory, Technikum Academy, NobleProg) cost hundreds to thousands of euros.\n* **VHS Wien** offers beginner-friendly *\"KI zum Ausprobieren\"* sessions, but single workshops run ~€37–€50 and multi-part courses run ~€99–€149 (only fitting your budget if you are eligible for and apply an Arbeiterkammer voucher like the *AK-Digi-Bonus*).\n\n**Next step:** If you're at WU or Uni Wien, check **AI Society Vienna** on `aisocietyvienna.tech` (for community-led, no-code workshops) and your own university's skills portal (**WU SkillsLAB** or Uni Wien **u:rise**) right at the start of the semester before spots fill up.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  },
+  {
+   "url": "https://workshops.digitalekompetenzen.gv.at",
+   "title": "workshops.digitalekompetenzen.gv.at"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "viennadatasciencegroup.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 61042,
+  "output_tokens": 5945,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 86.44437,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

@@ -1,0 +1,126 @@
+{
+ "status": "ok",
+ "measurement": "m-saii-at-20261212-200050",
+ "extractor": {
+  "model": "sonnet",
+  "prompt_version": "d1-facts-1",
+  "calls": 9,
+  "batch": 3,
+  "families": [
+   "non_branded"
+  ],
+  "updated_at": "2026-12-13T04:34:25+00:00",
+  "errors": []
+ },
+ "n_labels": 27,
+ "labelled_by_model": 27,
+ "role_agreement": {
+  "k": 25,
+  "n": 27,
+  "rate": 0.9259,
+  "ci95_wilson": [
+   0.7663,
+   0.9794
+  ]
+ },
+ "recommended_agreement": {
+  "k": 25,
+  "n": 27,
+  "rate": 0.9259,
+  "ci95_wilson": [
+   0.7663,
+   0.9794
+  ]
+ },
+ "place_agreement": {
+  "k": 26,
+  "n": 27,
+  "rate": 0.963,
+  "ci95_wilson": [
+   0.8172,
+   0.9934
+  ],
+  "both_non_null": 14,
+  "rule": "equal including both null"
+ },
+ "confusion_label_by_model": {
+  "past_or_not_applicable": {
+   "past_or_not_applicable": 11
+  },
+  "listed": {
+   "listed": 2,
+   "recommended": 2
+  },
+  "recommended": {
+   "recommended": 12
+  }
+ },
+ "by_engine": {
+  "claude-cli": {
+   "n": 13,
+   "role_agree": 13,
+   "recommended_agree": 13,
+   "place_agree": 12
+  },
+  "gemini": {
+   "n": 14,
+   "role_agree": 12,
+   "recommended_agree": 12,
+   "place_agree": 14
+  }
+ },
+ "phrases": {
+  "facts": 117,
+  "verbatim_strict": 117,
+  "verbatim_tolerant": 117,
+  "span_exact": 76,
+  "span_tolerant": 117,
+  "file_says_valid": 117,
+  "not_verbatim": [],
+  "label_phrase_covered_by_model_mention": 26
+ },
+ "disagreements": [
+  {
+   "answer_id": "a-claude-cli-p17-r1",
+   "engine": "claude-cli",
+   "label_role": "listed",
+   "model_role": "listed",
+   "label_recommended": false,
+   "model_recommended": false,
+   "label_place": 3,
+   "model_place": null,
+   "role_agree": true,
+   "recommended_agree": true,
+   "place_agree": false,
+   "in_facts": true
+  },
+  {
+   "answer_id": "a-gemini-p15-r1",
+   "engine": "gemini",
+   "label_role": "listed",
+   "model_role": "recommended",
+   "label_recommended": false,
+   "model_recommended": true,
+   "label_place": 2,
+   "model_place": 2,
+   "role_agree": false,
+   "recommended_agree": false,
+   "place_agree": true,
+   "in_facts": true
+  },
+  {
+   "answer_id": "a-gemini-p30-r1",
+   "engine": "gemini",
+   "label_role": "listed",
+   "model_role": "recommended",
+   "label_recommended": false,
+   "model_recommended": true,
+   "label_place": 3,
+   "model_place": 3,
+   "role_agree": false,
+   "recommended_agree": false,
+   "place_agree": true,
+   "in_facts": true
+  }
+ ]
+}

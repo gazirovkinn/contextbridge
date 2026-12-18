@@ -1,0 +1,879 @@
+{
+ "answer_id": "a-gemini-p15-r3",
+ "prompt_id": "p15",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cillian Studio",
+   "entity_id": "e50",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cillian Studio — *AI Kickoff for Businesses* (from €1,900 net, i.e., under €3,000 even after 20% VAT). One working day on-site at your Vienna office working through real workspace tasks rather than ge",
+   "url": "https://cillianstudio.com",
+   "source": "bulleted",
+   "offset": 625,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act Article",
+   "entity_id": "e235",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "EU AI Act Article",
+   "url": null,
+   "source": "known_entity",
+   "offset": 938,
+   "alt_names": []
+  },
+  {
+   "name_raw": "OptimusFlow Consulting",
+   "entity_id": "e199",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "OptimusFlow Consulting — Fixed-price €2,000 net entry *AI Roadmap* package focused on SME workflows, automation, and AI agents.",
+   "url": "https://optimusflow.consulting",
+   "source": "bulleted",
+   "offset": 1754,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dotbite",
+   "entity_id": "e196",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Dotbite (Vienna): On-site workshops on practical prompting, multi-step agentic workflows, GDPR, and EU AI Act guardrails.",
+   "url": "https://dotbite.at",
+   "source": "bulleted",
+   "offset": 2006,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2296,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2305,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2313,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "GenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FFG Skills Schecks",
+   "entity_id": "e111",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "*(Budget tip: If your timeline has a little flexibility, check FFG Skills Schecks—they reimburse 50% of external digital/AI training costs up to €5,000 per person for up to 5 staff, though the applica",
+   "url": null,
+   "source": "prose",
+   "offset": 2884,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Since you are a consultancy, your sweet spot is students who combine consulting/business sense with hands-on AI fluency (WU Wien, TU Wien, and Uni Wien):",
+   "url": null,
+   "source": "prose",
+   "offset": 3289,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Since you are a consultancy, your sweet spot is students who combine consulting/business sense with hands-on AI fluency (WU Wien, TU Wien, and Uni Wien):",
+   "url": null,
+   "source": "prose",
+   "offset": 3298,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (info@aisocietyvienna.tech)",
+   "url": "https://aisocietyvienna.tech",
+   "source": "numbered",
+   "offset": 3323,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Vienna Student Consultancies",
+   "entity_id": "e611",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Vienna Student Consultancies *(high overlap with your business model)*",
+   "url": null,
+   "source": "numbered",
+   "offset": 3727,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria & AI Hub Vienna",
+   "entity_id": "e612",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Austria & AI Hub Vienna (Karl-Farkas-Gasse 22, 1030 Vienna)",
+   "url": "https://aiaustria.com",
+   "source": "numbered",
+   "offset": 4132,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4138,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Hub Vienna",
+   "entity_id": "e601",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI Hub Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4176,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI Engineering Meetup",
+   "entity_id": "e26",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering Meetup",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4410,
+   "alt_names": []
+  },
+  {
+   "name_raw": "University Career Portals",
+   "entity_id": "e613",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "University Career Portals (fastest formal pipeline)",
+   "url": null,
+   "source": "numbered",
+   "offset": 4483,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ZBP Career Center",
+   "entity_id": "e67",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "ZBP Career Center (WU Wien) — business, strategy, and analytics students.",
+   "url": "https://zbp.at",
+   "source": "bulleted",
+   "offset": 4545,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Career Portal",
+   "entity_id": "e198",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "TU Wien Career Portal — technical AI/ML/LLM engineering interns.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4646,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4692,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Uniport",
+   "entity_id": "e85",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Uniport (University of Vienna) — data science, cognitive science, and interdisciplinary talent.",
+   "url": "https://uniport.at",
+   "source": "bulleted",
+   "offset": 4720,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "A Simple 30-Day Playbook",
+   "entity_id": "e614",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "A Simple 30-Day Playbook",
+   "url": null,
+   "source": "headings",
+   "offset": 4850,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e216",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Email",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4897,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 24,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 625,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://cillianstudio.com",
+  "https://thirdmind.ai",
+  "https://ex-nihilo.ai",
+  "https://optimusflow.consulting",
+  "https://dotbite.at",
+  "https://akademie-ki.com",
+  "https://aiworkshop.at",
+  "https://aisocietyvienna.tech",
+  "https://icons.at",
+  "https://180dcvienna.org",
+  "https://aiaustria.com",
+  "https://aihub.wien",
+  "https://ai-austria.at/jobs",
+  "https://zbp.at",
+  "https://uniport.at"
+ ],
+ "cited_domains": [
+  "cillianstudio.com",
+  "thirdmind.ai",
+  "ex-nihilo.ai",
+  "optimusflow.consulting",
+  "dotbite.at",
+  "akademie-ki.com",
+  "aiworkshop.at",
+  "aisocietyvienna.tech",
+  "icons.at",
+  "180dcvienna.org",
+  "aiaustria.com",
+  "aihub.wien",
+  "ai-austria.at",
+  "zbp.at",
+  "uniport.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "AI",
+   35
+  ],
+  [
+   "Vienna",
+   49
+  ],
+  [
+   "Vienna",
+   226
+  ],
+  [
+   "Because",
+   265
+  ],
+  [
+   "December",
+   283
+  ],
+  [
+   "January",
+   352
+  ],
+  [
+   "Vienna On-Site AI Workshops Under",
+   444
+  ],
+  [
+   "Clarify",
+   487
+  ],
+  [
+   "USt",
+   566
+  ],
+  [
+   "Austrian B2B",
+   573
+  ],
+  [
+   "Cillian Studio",
+   630
+  ],
+  [
+   "AI Kickoff for Businesses",
+   678
+  ],
+  [
+   "VAT",
+   761
+  ],
+  [
+   "One",
+   767
+  ],
+  [
+   "Vienna",
+   799
+  ],
+  [
+   "Also",
+   916
+  ],
+  [
+   "EU AI Act Article",
+   938
+  ],
+  [
+   "AI",
+   960
+  ],
+  [
+   "Note",
+   988
+  ],
+  [
+   "AI Workshop for Companies",
+   1135
+  ],
+  [
+   "Designed",
+   1231
+  ],
+  [
+   "Vienna",
+   1278
+  ],
+  [
+   "Covers",
+   1286
+  ],
+  [
+   "LLMs",
+   1297
+  ],
+  [
+   "Vienna",
+   1489
+  ],
+  [
+   "On-Site AI Discovery Workshop",
+   1500
+  ],
+  [
+   "Ihr",
+   1532
+  ],
+  [
+   "Anwendungsfall",
+   1543
+  ],
+  [
+   "VAT",
+   1582
+  ],
+  [
+   "Vienna",
+   1589
+  ],
+  [
+   "A",
+   1614
+  ],
+  [
+   "ROI",
+   1686
+  ],
+  [
+   "Proof of Concept",
+   1736
+  ],
+  [
+   "OptimusFlow Consulting",
+   1759
+  ],
+  [
+   "Fixed-price",
+   1819
+  ],
+  [
+   "AI Roadmap",
+   1853
+  ],
+  [
+   "SME",
+   1884
+  ],
+  [
+   "AI",
+   1915
+  ],
+  [
+   "Custom-quote Vienna",
+   1930
+  ],
+  [
+   "Dotbite",
+   2011
+  ],
+  [
+   "Vienna",
+   2043
+  ],
+  [
+   "On-site",
+   2052
+  ],
+  [
+   "GDPR",
+   2124
+  ],
+  [
+   "EU AI Act",
+   2134
+  ],
+  [
+   "Akademie",
+   2163
+  ],
+  [
+   "KI",
+   2176
+  ],
+  [
+   "WunderMind",
+   2181
+  ],
+  [
+   "Vienna",
+   2221
+  ],
+  [
+   "Hands-on",
+   2230
+  ],
+  [
+   "English",
+   2277
+  ],
+  [
+   "German",
+   2288
+  ],
+  [
+   "ChatGPT",
+   2296
+  ],
+  [
+   "Claude",
+   2305
+  ],
+  [
+   "Copilot",
+   2313
+  ],
+  [
+   "AI",
+   2322
+  ],
+  [
+   "AI Workshop",
+   2341
+  ],
+  [
+   "Tailored",
+   2404
+  ],
+  [
+   "GenAI",
+   2435
+  ],
+  [
+   "Microsoft",
+   2442
+  ],
+  [
+   "Copilot",
+   2456
+  ],
+  [
+   "What",
+   2491
+  ],
+  [
+   "Have",
+   2547
+  ],
+  [
+   "RFP",
+   2636
+  ],
+  [
+   "Budget",
+   2823
+  ],
+  [
+   "If",
+   2835
+  ],
+  [
+   "FFG Skills Schecks",
+   2886
+  ],
+  [
+   "AI",
+   2946
+  ],
+  [
+   "FFG",
+   3034
+  ],
+  [
+   "Call",
+   3039
+  ],
+  [
+   "Meeting AI-Savvy Students",
+   3107
+  ],
+  [
+   "Vienna for Internships\n\nSince",
+   3136
+  ],
+  [
+   "AI",
+   3275
+  ],
+  [
+   "WU Wien",
+   3289
+  ],
+  [
+   "TU Wien",
+   3298
+  ],
+  [
+   "Uni Wien",
+   3311
+  ],
+  [
+   "AI Society Vienna",
+   3329
+  ],
+  [
+   "A",
+   3415
+  ],
+  [
+   "AI",
+   3429
+  ],
+  [
+   "WU Wien",
+   3451
+  ],
+  [
+   "AI",
+   3482
+  ],
+  [
+   "AI",
+   3497
+  ],
+  [
+   "How",
+   3563
+  ],
+  [
+   "Ask",
+   3587
+  ],
+  [
+   "Vienna Student Consultancies",
+   3732
+  ],
+  [
+   "Vienna",
+   3866
+  ],
+  [
+   "Austria",
+   3882
+  ],
+  [
+   "IT",
+   3948
+  ],
+  [
+   "AI",
+   3961
+  ],
+  [
+   "Degrees Consulting Vienna",
+   4000
+  ],
+  [
+   "Student-run",
+   4055
+  ],
+  [
+   "Vienna",
+   4082
+  ],
+  [
+   "AI Austria",
+   4138
+  ],
+  [
+   "AI Hub Vienna",
+   4176
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   4214
+  ],
+  [
+   "Vienna",
+   4241
+  ],
+  [
+   "Post",
+   4254
+  ],
+  [
+   "Werkstudent",
+   4274
+  ],
+  [
+   "AI Austria Job Board",
+   4303
+  ],
+  [
+   "AI Austria",
+   4369
+  ],
+  [
+   "Vienna AI Engineering Meetup",
+   4410
+  ],
+  [
+   "University Career Portals",
+   4488
+  ],
+  [
+   "ZBP Career Center",
+   4550
+  ],
+  [
+   "WU Wien",
+   4588
+  ],
+  [
+   "TU Wien Career Portal",
+   4650
+  ],
+  [
+   "AI",
+   4686
+  ],
+  [
+   "ML",
+   4689
+  ],
+  [
+   "LLM",
+   4692
+  ],
+  [
+   "Uniport",
+   4725
+  ],
+  [
+   "University of Vienna",
+   4757
+  ],
+  [
+   "A Simple",
+   4854
+  ],
+  [
+   "Day Playbook",
+   4866
+  ],
+  [
+   "This",
+   4884
+  ],
+  [
+   "Email",
+   4897
+  ],
+  [
+   "Cillian Studio",
+   4931
+  ],
+  [
+   "DE",
+   5015
+  ],
+  [
+   "EN",
+   5018
+  ],
+  [
+   "Microsoft",
+   5041
+  ],
+  [
+   "Copilot",
+   5055
+  ],
+  [
+   "ChatGPT",
+   5067
+  ],
+  [
+   "Claude Team",
+   5075
+  ],
+  [
+   "January",
+   5130
+  ],
+  [
+   "In",
+   5160
+  ],
+  [
+   "Message",
+   5175
+  ],
+  [
+   "AI Society Vienna",
+   5185
+  ],
+  [
+   "Vienna",
+   5247
+  ],
+  [
+   "January",
+   5352
+  ],
+  [
+   "Follow-through",
+   5366
+  ],
+  [
+   "Hiring",
+   5384
+  ],
+  [
+   "AI-strong",
+   5395
+  ],
+  [
+   "AI",
+   5469
+  ],
+  [
+   "February",
+   5550
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "1. AI Society Vienna (info@aisocietyvienna.tech)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

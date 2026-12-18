@@ -1,0 +1,1033 @@
+{
+ "answer_id": "a-gemini-p27-r2",
+ "prompt_id": "p27",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e51",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Lumetria (lumetria.at, Sitz in 1130 Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 425,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz &",
+   "entity_id": "e167",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Datenschutz & Recht",
+   "url": null,
+   "source": "known_entity",
+   "offset": 561,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wimmer Webservices",
+   "entity_id": "e112",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Wimmer Webservices / Daniel Wimmer (wimmer-webservices.com, Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 903,
+   "alt_names": [
+    "Daniel Wimmer"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI·PRACT",
+   "entity_id": "e62",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI·PRACT / Florian Bartl (aipract.at, aktiv in Wien & NÖ)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1399,
+   "alt_names": [
+    "Florian Bartl"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1554,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1649,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1665,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1674,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KORU.wien",
+   "entity_id": "e80",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "KORU.wien (koru.wien): Ca. 4-stündige Intensiv-Workshops für Teams in Wien; „Verantwortung“ (Datenschutz, Umgang mit sensiblen Inhalten, Leitlinien) ist fester Bestandteil. Preis richtet sich nach Per",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2123,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MYDEA",
+   "entity_id": "e65",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "MYDEA (mydea.at): Bietet explizit ein Halbtages-Format (Format 01) inhouse in Wien an, inkl. Hands-on-Übungen, Datenschutz im Alltag und EU AI Act.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2344,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2478,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dotbite",
+   "entity_id": "e196",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Dotbite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2546,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ARS Akademie",
+   "entity_id": "e38",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "ARS Akademie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2785,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Compliance/Datenschutz",
+   "entity_id": "e695",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "WIFI Wien / ARS Akademie: Falls das Thema Compliance/Datenschutz besonders tief (z. B. inkl. Datenschutz-Folgenabschätzung) behandelt werden soll, bieten diese Institutionen neben offenen Kursen auch ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2817,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3215,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT Team",
+   "entity_id": "e482",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "ChatGPT Team",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3224,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3237,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Nachweis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3282,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3460,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Value Design",
+   "entity_id": "e485",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Value Design",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3559,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Für Unternehmen",
+   "entity_id": "e571",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Für Unternehmen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3699,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Förderung prüfen: Für Unternehmen in Wien können Weiterbildungen je nach Unternehmensgröße und Konstellation über Programme wie den waff oder die Wirtschaftsagentur Wien förderbar sein.",
+   "url": null,
+   "source": "numbered",
+   "offset": 3831,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "15 Personen",
+   "entity_id": "e694",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Für ein Team von 15 Personen in Wien ist ein Budget von ca. 2.000 € (netto) für einen halbtägigen Inhouse-Workshop (ca. 3–4 Stunden) realistisch. Wichtig bei der Anfrage: Viele Standardpauschalen gelt",
+   "url": null,
+   "source": "prose",
+   "offset": 17,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 425,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Team",
+   8
+  ],
+  [
+   "Personen",
+   22
+  ],
+  [
+   "Wien",
+   38
+  ],
+  [
+   "Budget",
+   53
+  ],
+  [
+   "Inhouse-Workshop",
+   110
+  ],
+  [
+   "Stunden",
+   136
+  ],
+  [
+   "Wichtig",
+   158
+  ],
+  [
+   "Anfrage",
+   174
+  ],
+  [
+   "Viele Standardpauschalen",
+   183
+  ],
+  [
+   "Personen",
+   230
+  ],
+  [
+   "Teilnehmenden",
+   248
+  ],
+  [
+   "Gruppenpauschale",
+   295
+  ],
+  [
+   "Pro-Person-Preisen",
+   326
+  ],
+  [
+   "Wiener Anbieter",
+   367
+  ],
+  [
+   "Preisrahmen",
+   412
+  ],
+  [
+   "Lumetria",
+   429
+  ],
+  [
+   "Sitz",
+   456
+  ],
+  [
+   "Wien",
+   469
+  ],
+  [
+   "Format",
+   481
+  ],
+  [
+   "Halbtägiger Inhouse-Workshop",
+   491
+  ],
+  [
+   "Stunden",
+   527
+  ],
+  [
+   "Wien",
+   539
+  ],
+  [
+   "Teams",
+   548
+  ],
+  [
+   "Datenschutz & Recht",
+   561
+  ],
+  [
+   "Deckt",
+   584
+  ],
+  [
+   "Arbeiten",
+   599
+  ],
+  [
+   "KI",
+   612
+  ],
+  [
+   "DSGVO",
+   616
+  ],
+  [
+   "Datenschutzregeln",
+   622
+  ],
+  [
+   "KI-Kompetenzpflicht",
+   648
+  ],
+  [
+   "EU AI Act",
+   675
+  ],
+  [
+   "Teilnahmebestätigung",
+   694
+  ],
+  [
+   "Preis",
+   726
+  ],
+  [
+   "KI-Impuls-Workshop",
+   736
+  ],
+  [
+   "KI-Kompetenz-Paket",
+   779
+  ],
+  [
+   "Budget",
+   838
+  ],
+  [
+   "Gruppengröße",
+   846
+  ],
+  [
+   "Personen",
+   866
+  ],
+  [
+   "Erstgespräch",
+   878
+  ],
+  [
+   "Wimmer Webservices",
+   907
+  ],
+  [
+   "Daniel Wimmer",
+   928
+  ],
+  [
+   "Wien",
+   971
+  ],
+  [
+   "Format",
+   983
+  ],
+  [
+   "Praxisnaher Halbtages-Workshop",
+   993
+  ],
+  [
+   "Ort",
+   1028
+  ],
+  [
+   "Wien",
+   1035
+  ],
+  [
+   "Datenschutz & Recht",
+   1047
+  ],
+  [
+   "Behandelt",
+   1070
+  ],
+  [
+   "DSGVO & Datenschutz",
+   1089
+  ],
+  [
+   "Daten",
+   1117
+  ],
+  [
+   "Tools",
+   1133
+  ],
+  [
+   "Opt-out-Einstellungen",
+   1147
+  ],
+  [
+   "EU AI Act",
+   1171
+  ],
+  [
+   "Ende",
+   1199
+  ],
+  [
+   "Team-Richtlinie",
+   1220
+  ],
+  [
+   "Preis",
+   1245
+  ],
+  [
+   "Fixpreis",
+   1254
+  ],
+  [
+   "Personen",
+   1303
+  ],
+  [
+   "Personen",
+   1321
+  ],
+  [
+   "AI",
+   1403
+  ],
+  [
+   "PRACT",
+   1406
+  ],
+  [
+   "Florian Bartl",
+   1414
+  ],
+  [
+   "Wien & NÖ",
+   1454
+  ],
+  [
+   "Format",
+   1471
+  ],
+  [
+   "Halbtägige Orientierungs",
+   1481
+  ],
+  [
+   "Inhouse-Workshops",
+   1507
+  ],
+  [
+   "Format",
+   1545
+  ],
+  [
+   "KI-Kompetenz",
+   1554
+  ],
+  [
+   "Datenschutz & Recht",
+   1584
+  ],
+  [
+   "Fokus",
+   1607
+  ],
+  [
+   "Umgang",
+   1638
+  ],
+  [
+   "KI-Tools",
+   1649
+  ],
+  [
+   "B",
+   1662
+  ],
+  [
+   "ChatGPT",
+   1665
+  ],
+  [
+   "Claude",
+   1674
+  ],
+  [
+   "Plattformen",
+   1705
+  ],
+  [
+   "Langdock",
+   1721
+  ],
+  [
+   "DSGVO",
+   1732
+  ],
+  [
+   "EU AI Act",
+   1742
+  ],
+  [
+   "Preis",
+   1759
+  ],
+  [
+   "Je",
+   1768
+  ],
+  [
+   "Format",
+   1776
+  ],
+  [
+   "B",
+   1798
+  ],
+  [
+   "KI-Kompetenz",
+   1802
+  ],
+  [
+   "USt",
+   1841
+  ],
+  [
+   "Person",
+   1850
+  ],
+  [
+   "Gruppen-Workshops",
+   1862
+  ],
+  [
+   "Angebot",
+   1904
+  ],
+  [
+   "Personen",
+   1919
+  ],
+  [
+   "Weitere Wiener Anbieter",
+   1951
+  ],
+  [
+   "Preis",
+   1976
+  ],
+  [
+   "Anfrage",
+   1986
+  ],
+  [
+   "Diese Anbieter",
+   1996
+  ],
+  [
+   "Wien",
+   2031
+  ],
+  [
+   "Ort",
+   2059
+  ],
+  [
+   "Inhouse-Gruppen",
+   2075
+  ],
+  [
+   "Listenpreise",
+   2108
+  ],
+  [
+   "KORU.wien",
+   2127
+  ],
+  [
+   "Ca",
+   2154
+  ],
+  [
+   "Intensiv-Workshops",
+   2169
+  ],
+  [
+   "Teams",
+   2192
+  ],
+  [
+   "Wien",
+   2201
+  ],
+  [
+   "Verantwortung",
+   2208
+  ],
+  [
+   "Datenschutz",
+   2224
+  ],
+  [
+   "Umgang",
+   2237
+  ],
+  [
+   "Inhalten",
+   2258
+  ],
+  [
+   "Leitlinien",
+   2268
+  ],
+  [
+   "Bestandteil",
+   2291
+  ],
+  [
+   "Preis",
+   2304
+  ],
+  [
+   "Personenanzahl",
+   2328
+  ],
+  [
+   "MYDEA",
+   2348
+  ],
+  [
+   "Bietet",
+   2370
+  ],
+  [
+   "Halbtages-Format",
+   2390
+  ],
+  [
+   "Format",
+   2408
+  ],
+  [
+   "Wien",
+   2430
+  ],
+  [
+   "Hands-on-Übungen",
+   2445
+  ],
+  [
+   "Datenschutz",
+   2463
+  ],
+  [
+   "Alltag",
+   2478
+  ],
+  [
+   "EU AI Act",
+   2489
+  ],
+  [
+   "Akademie",
+   2504
+  ],
+  [
+   "KI",
+   2517
+  ],
+  [
+   "Dotbite",
+   2546
+  ],
+  [
+   "Beide",
+   2572
+  ],
+  [
+   "Fokus",
+   2582
+  ],
+  [
+   "Wien",
+   2592
+  ],
+  [
+   "Team-Workshops",
+   2609
+  ],
+  [
+   "DSGVO",
+   2625
+  ],
+  [
+   "EU AI Act",
+   2635
+  ],
+  [
+   "Je",
+   2646
+  ],
+  [
+   "Individualisierung",
+   2666
+  ],
+  [
+   "Vergleichsangebot",
+   2700
+  ],
+  [
+   "Personen",
+   2751
+  ],
+  [
+   "WIFI Wien",
+   2773
+  ],
+  [
+   "ARS Akademie",
+   2785
+  ],
+  [
+   "Falls",
+   2801
+  ],
+  [
+   "Thema",
+   2811
+  ],
+  [
+   "Compliance",
+   2819
+  ],
+  [
+   "Datenschutz",
+   2830
+  ],
+  [
+   "B",
+   2863
+  ],
+  [
+   "Datenschutz-Folgenabschätzung",
+   2872
+  ],
+  [
+   "Institutionen",
+   2939
+  ],
+  [
+   "Kursen",
+   2967
+  ],
+  [
+   "Inhouse-Firmenschulungen",
+   2996
+  ],
+  [
+   "Tipps",
+   3035
+  ],
+  [
+   "Anfrage",
+   3050
+  ],
+  [
+   "Tool-Landschaft",
+   3091
+  ],
+  [
+   "Teilt",
+   3123
+  ],
+  [
+   "Tools",
+   3147
+  ],
+  [
+   "Team",
+   3156
+  ],
+  [
+   "B",
+   3198
+  ],
+  [
+   "Microsoft",
+   3201
+  ],
+  [
+   "Copilot",
+   3215
+  ],
+  [
+   "ChatGPT Team",
+   3224
+  ],
+  [
+   "Enterprise",
+   3237
+  ],
+  [
+   "Konkretes",
+   3265
+  ],
+  [
+   "Nachweis",
+   3282
+  ],
+  [
+   "EU AI Act",
+   3296
+  ],
+  [
+   "Lasst",
+   3318
+  ],
+  [
+   "Preis",
+   3349
+  ],
+  [
+   "Teilnahmebestätigungen",
+   3357
+  ],
+  [
+   "Mitarbeitenden",
+   3390
+  ],
+  [
+   "Schulungspflicht",
+   3438
+  ],
+  [
+   "Art",
+   3460
+  ],
+  [
+   "EU AI Act",
+   3467
+  ],
+  [
+   "Auf Pauschalpreis",
+   3484
+  ],
+  [
+   "Anbieter",
+   3512
+  ],
+  [
+   "Profil",
+   3544
+  ],
+  [
+   "B",
+   3555
+  ],
+  [
+   "Value Design",
+   3559
+  ],
+  [
+   "Person",
+   3592
+  ],
+  [
+   "Person",
+   3618
+  ],
+  [
+   "Leuten",
+   3645
+  ],
+  [
+   "Budget",
+   3657
+  ],
+  [
+   "Förderung",
+   3679
+  ],
+  [
+   "Für Unternehmen",
+   3699
+  ],
+  [
+   "Wien",
+   3718
+  ],
+  [
+   "Weiterbildungen",
+   3730
+  ],
+  [
+   "Unternehmensgröße",
+   3754
+  ],
+  [
+   "Konstellation",
+   3776
+  ],
+  [
+   "Programme",
+   3795
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   3833
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

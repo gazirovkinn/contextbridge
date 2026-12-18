@@ -1,0 +1,384 @@
+{
+ "answer_id": "a-gemini-p41-r1",
+ "prompt_id": "p41",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "numbered",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": null,
+   "source": "numbered",
+   "offset": 226,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 700,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 3,
+   "is_offer": true,
+   "snippet": "SAII – Solutions for AI Integration (saii.at)",
+   "url": null,
+   "source": "numbered",
+   "offset": 941,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1199,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1407,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Applied AI Network (WU): At the institutional level, WU also hosts the Applied AI Network for campus-wide AI events, research exchange, and collaborative hackathons (such as events with corporate part",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1501,
+   "alt_names": [
+    "WU"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IBM",
+   "entity_id": "e583",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "IBM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1717,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Student Clubs Directory",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU Student Clubs Directory: You can browse recognized clubs and contact details on the official WU Student Clubs page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1723,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Student Clubs",
+   "entity_id": "e143",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU Student Clubs Directory",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1727,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Student Clubs page",
+   "entity_id": "e124",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WU Student Clubs Directory: You can browse recognized clubs and contact details on the official WU Student Clubs page.",
+   "url": "https://www.wu.ac.at/en/students/campus-life/student-clubs",
+   "source": "bulleted",
+   "offset": 1825,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Yes — there are two student-led AI organizations specifically geared toward students at WU Vienna (Vienna University of Economics and Business), both designed to make AI practical for business and non",
+   "url": null,
+   "source": "prose",
+   "offset": 88,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna University of Economics",
+   "entity_id": null,
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Yes — there are two student-led AI organizations specifically geared toward students at WU Vienna (Vienna University of Economics and Business), both designed to make AI practical for business and non",
+   "url": null,
+   "source": "prose",
+   "offset": 101,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 226,
+ "offer_position": 3,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://saii.at",
+  "https://www.wu.ac.at/en/students/campus-life/student-clubs"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "saii.at",
+  "wu.ac.at"
+ ],
+ "offer_cited": true,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "AI",
+   32
+  ],
+  [
+   "WU Vienna",
+   90
+  ],
+  [
+   "Vienna University of Economics",
+   101
+  ],
+  [
+   "Business",
+   136
+  ],
+  [
+   "AI",
+   171
+  ],
+  [
+   "AI Society Vienna",
+   231
+  ],
+  [
+   "Focus",
+   313
+  ],
+  [
+   "A",
+   322
+  ],
+  [
+   "WU Vienna",
+   370
+  ],
+  [
+   "AI",
+   500
+  ],
+  [
+   "Activities",
+   538
+  ],
+  [
+   "Hands-on",
+   552
+  ],
+  [
+   "AI",
+   613
+  ],
+  [
+   "Lovable",
+   691
+  ],
+  [
+   "Claude",
+   700
+  ],
+  [
+   "Cursor",
+   712
+  ],
+  [
+   "Membership",
+   808
+  ],
+  [
+   "Free for WU",
+   822
+  ],
+  [
+   "WhatsApp",
+   866
+  ],
+  [
+   "AI",
+   927
+  ],
+  [
+   "Penn",
+   932
+  ],
+  [
+   "SAII",
+   946
+  ],
+  [
+   "Solutions for AI Integration",
+   953
+  ],
+  [
+   "Focus",
+   1020
+  ],
+  [
+   "A WU",
+   1029
+  ],
+  [
+   "AI",
+   1042
+  ],
+  [
+   "AI",
+   1079
+  ],
+  [
+   "Austria",
+   1124
+  ],
+  [
+   "AI",
+   1142
+  ],
+  [
+   "AI Factory Austria",
+   1199
+  ],
+  [
+   "AI",
+   1220
+  ],
+  [
+   "AT",
+   1223
+  ],
+  [
+   "Activities",
+   1236
+  ],
+  [
+   "Level-based",
+   1250
+  ],
+  [
+   "HR",
+   1407
+  ],
+  [
+   "SAII Talks",
+   1463
+  ],
+  [
+   "Other WU Resources",
+   1482
+  ],
+  [
+   "Applied AI Network",
+   1505
+  ],
+  [
+   "WU",
+   1525
+  ],
+  [
+   "At",
+   1532
+  ],
+  [
+   "WU",
+   1560
+  ],
+  [
+   "Applied AI Network",
+   1578
+  ],
+  [
+   "AI",
+   1613
+  ],
+  [
+   "IBM",
+   1717
+  ],
+  [
+   "WU Student Clubs Directory",
+   1727
+  ],
+  [
+   "You",
+   1757
+  ],
+  [
+   "WU Student Clubs",
+   1826
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

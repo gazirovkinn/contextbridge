@@ -1,0 +1,93 @@
+{
+ "answer_id": "a-claude-cli-p24-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p24",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:46:24+00:00",
+ "seconds": 19.049,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Any hands-on AI workshops for students in Vienna that I can also join online? I can only make one or two sessions a month, ideally on a weekday between lectures.",
+ "raw_text": "I didn't find a recurring, student-focused, hands-on AI workshop in Vienna that you can also join online. A few options come close, and I couldn't confirm dates or prices for some of them.\n\n**Hybrid (in person or online)**\n- **ETC \"Introduction to AI Security\"**: 12 March 2027, 9:00–18:00. It's practical, with interactive sessions and case studies. It's a full day, so it would take up one of your monthly slots, and it isn't student-specific. [Listing](https://allai.events/event/introduction-to-artificial-intelligence-security)\n\n**Online and flexible**\n- **KI-Impulsreihe (PH Tirol / HAUP Wien)**: 90-minute online sessions open to students and lecturers. I couldn't confirm whether it's free or whether it's hands-on. [Info](https://www.virtuelle-ph.at/32036-2/)\n- **BFI Wien \"KI im Alltag\"**: a free, self-paced beginner course with no fixed dates, so it fits around lectures. It's general-public and not very hands-on. [Overview of Austrian AI courses](https://ki-kompass.at/ki-weiterbildung/)\n- **WIFI KI-Akademie**: a free online info session. It's an evening course, so it won't clash with lectures. [WIFI Wien](https://www.wifiwien.at/kurs/18221x-ki-akademie)\n- **AI:AT trainings**: online hands-on sessions are listed for December 2026. They aren't student-specific. [AI:AT](https://ai-at.eu/en/trainings/)\n\n**Student-oriented, but in person only**\n- hackevents.net lists a free AI/ML workshop in Vienna on 16 December 2026. I couldn't tell whether it has an online option. [Student events in Austria](https://www.hackevents.net/at/for/students)\n- TU Wien's free Codex Community Build (28 November) and the Benn-Ibler AI evening for law students (November) were both in person and have already happened. TU Wien's was run through EULiST, so a repeat is possible. [EULiST](https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/)\n\n**Next steps**\n- Ask your university's student services or IT/digital-skills office. Many run hybrid sessions that aren't listed publicly.\n- Check [allai.events/events/city/wien](https://allai.events/events/city/wien) for new Vienna listings. You can filter for hybrid events there.\n- If you tell me your university and field, I can search for faculty-specific workshops.\n\nSources:\n- [ETC AI Security workshop](https://allai.events/event/introduction-to-artificial-intelligence-security)\n- [Virtuelle PH](https://www.virtuelle-ph.at/32036-2/)\n- [ki-kompass.at](https://ki-kompass.at/ki-weiterbildung/)\n- [WIFI Wien KI-Akademie](https://www.wifiwien.at/kurs/18221x-ki-akademie)\n- [AI:AT trainings](https://ai-at.eu/en/trainings/)\n- [hackevents.net](https://www.hackevents.net/at/for/students)\n- [EULiST](https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/)\n- [allai.events Wien](https://allai.events/events/city/wien)",
+ "citations": [
+  {
+   "url": "https://allai.events/event/introduction-to-artificial-intelligence-security",
+   "title": "Listing"
+  },
+  {
+   "url": "https://www.virtuelle-ph.at/32036-2/",
+   "title": "Info"
+  },
+  {
+   "url": "https://ki-kompass.at/ki-weiterbildung/",
+   "title": "Overview of Austrian AI courses"
+  },
+  {
+   "url": "https://www.wifiwien.at/kurs/18221x-ki-akademie",
+   "title": "WIFI Wien"
+  },
+  {
+   "url": "https://ai-at.eu/en/trainings/",
+   "title": "AI:AT"
+  },
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "Student events in Austria"
+  },
+  {
+   "url": "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+   "title": "EULiST"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "allai.events/events/city/wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6789,
+  "output_tokens": 1414,
+  "cost_usd": 0.054098200000000006
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "hands-on AI workshop students Vienna hybrid online 2026",
+   "Wien KI Workshop Studierende kostenlos online Teilnahme"
+  ],
+  "search_result_urls": [
+   "https://www.eventbrite.com/e/hands-on-ai-workshop-tickets-1982192369737",
+   "https://amee.org/events/amee-2026/programme/amee-2026-pre-conference-activities/",
+   "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+   "https://www.nobleprog.at/en/artificial-intelligence-ai/training/vienna",
+   "https://www.hackevents.net/at/for/students",
+   "https://allai.events/events/city/wien",
+   "https://allai.events/event/introduction-to-artificial-intelligence-security",
+   "https://allai.events/ai-coding-events/austria",
+   "https://ai-at.eu/en/trainings/",
+   "https://tedai-vienna.ted.com/program",
+   "https://www.virtuelle-ph.at/32036-2/",
+   "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/",
+   "https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/",
+   "https://www.bfi.wien/kurs/1079/KB001795/kikompass-durch-den-alltag-mit-kuenstlicher-intelligenz",
+   "https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/",
+   "https://slidebird.com/ki-workshop/",
+   "https://weiterbildung-finder.at/blog/ki-kurse-wien",
+   "https://ki-kompass.at/ki-weiterbildung/",
+   "https://www.wifiwien.at/kurs/18221x-ki-akademie"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

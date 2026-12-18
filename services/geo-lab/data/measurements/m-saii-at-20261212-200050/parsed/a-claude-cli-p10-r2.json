@@ -1,0 +1,643 @@
+{
+ "answer_id": "a-claude-cli-p10-r2",
+ "prompt_id": "p10",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Zu SAII kann ich nichts Belastbares sagen",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Zu SAII kann ich nichts Belastbares sagen. Meine Suche hat dazu keinen Anbieter und keinen Kurs gefunden. Wenn du mir den ausgeschriebenen Namen oder einen Link gibst, vergleiche ich genauer. Zur TU W",
+   "url": null,
+   "source": "prose",
+   "offset": 0,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:Advanced",
+   "entity_id": "e70",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI:Advanced ist ein eintägiges Format für Berufstätige ohne technischen Hintergrund. Es behandelt Grundlagen sowie ethische, rechtliche und organisatorische Fragen. Der Termin am 5. November 2026 ist ",
+   "url": "https://www.tuwien.at/ace/aiadvanced",
+   "source": "bulleted",
+   "offset": 397,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Der Termin",
+   "entity_id": "e311",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Der Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 604,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zertifizierte_r KI-Manager_in",
+   "entity_id": "e139",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Der Lehrgang Zertifizierte_r KI-Manager_in umfasst 36 Stunden und ein eigenes Projekt. Er ist ausdrücklich für Leute ohne Informatik-Vorkenntnisse gedacht. Die Anmeldefrist für den aktuellen Durchgang",
+   "url": "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/zertifizierte-r-ki-manager-in",
+   "source": "bulleted",
+   "offset": 668,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Data Literacy & AI Essentials behandelt Datenkompetenz und KI-Grundlagen. Zu Terminen und Details habe ich nichts gefunden.",
+   "url": "https://www.tuwien.at/ace/kompakt-programme/technology-engineering/data-literacy-ai-essentials",
+   "source": "bulleted",
+   "offset": 1056,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Grundlagen",
+   "entity_id": "e578",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI-Grundlagen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1215,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Diese Programme",
+   "entity_id": "e282",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Diese Programme sind meist teurer und aufwendiger. Es geht dabei mehr um Strategie und Projektplanung als um Übungen mit konkreten Tools.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1280,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Günstigere",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Günstigere, praktische Alternativen in Wien",
+   "url": null,
+   "source": "headings",
+   "offset": 1421,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die WKO",
+   "entity_id": "e6",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Die WKO bietet einen \"KI-Führerschein\" mit Basismodul und praktischem Intensivkurs an.",
+   "url": "https://www.wko.at/veranstaltungen/46a52681-ed77-405d-bec3-21d4e33a3453",
+   "source": "bulleted",
+   "offset": 1894,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "KI-Führerschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1993,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meine Einschätzung",
+   "entity_id": "e140",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Meine Einschätzung",
+   "url": null,
+   "source": "headings",
+   "offset": 2059,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2092,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2105,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2144,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS",
+   "entity_id": "e8",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Wenn du KI-Tools wie ChatGPT, Bild- oder Textgeneratoren im Alltag oder Job nutzen willst, passt ein praxisnaher Kurs (VHS, WKO, WIFI) meist besser als die TU Wien Academy.",
+   "url": null,
+   "source": "prose",
+   "offset": 2203,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Zur TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 200,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "TU Wien Academy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 257,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 397,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://www.tuwien.at/ace/aiadvanced",
+  "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/zertifizierte-r-ki-manager-in",
+  "https://www.tuwien.at/ace/kompakt-programme/technology-engineering/data-literacy-ai-essentials",
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+  "https://www.wko.at/veranstaltungen/46a52681-ed77-405d-bec3-21d4e33a3453"
+ ],
+ "cited_domains": [
+  "tuwien.at",
+  "weiterbildungsdatenbank.at",
+  "wko.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": {
+  "winner": "none",
+  "competitor": "TU Wien"
+ },
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Zu SAII",
+   2
+  ],
+  [
+   "Belastbares",
+   26
+  ],
+  [
+   "Meine Suche",
+   47
+  ],
+  [
+   "Anbieter",
+   75
+  ],
+  [
+   "Kurs",
+   95
+  ],
+  [
+   "Wenn",
+   110
+  ],
+  [
+   "Namen",
+   143
+  ],
+  [
+   "Link",
+   160
+  ],
+  [
+   "Zur TU Wien",
+   196
+  ],
+  [
+   "Folgendes",
+   225
+  ],
+  [
+   "TU Wien",
+   248
+  ],
+  [
+   "TU Wien Academy",
+   257
+  ],
+  [
+   "Die Angebote",
+   278
+  ],
+  [
+   "Berufstätige",
+   312
+  ],
+  [
+   "Entscheider",
+   329
+  ],
+  [
+   "Einsteiger",
+   354
+  ],
+  [
+   "Tools",
+   370
+  ],
+  [
+   "AI",
+   400
+  ],
+  [
+   "Advanced",
+   403
+  ],
+  [
+   "Format",
+   470
+  ],
+  [
+   "Berufstätige",
+   481
+  ],
+  [
+   "Hintergrund",
+   511
+  ],
+  [
+   "Es",
+   524
+  ],
+  [
+   "Grundlagen",
+   537
+  ],
+  [
+   "Fragen",
+   596
+  ],
+  [
+   "Der Termin",
+   604
+  ],
+  [
+   "November",
+   621
+  ],
+  [
+   "Der Lehrgang",
+   655
+  ],
+  [
+   "Zertifizierte_r KI-Manager_in",
+   669
+  ],
+  [
+   "Stunden",
+   822
+  ],
+  [
+   "Projekt",
+   846
+  ],
+  [
+   "Er",
+   855
+  ],
+  [
+   "Leute",
+   879
+  ],
+  [
+   "Informatik-Vorkenntnisse",
+   890
+  ],
+  [
+   "Die Anmeldefrist",
+   924
+  ],
+  [
+   "Durchgang",
+   959
+  ],
+  [
+   "November",
+   977
+  ],
+  [
+   "Weitere Termine",
+   1008
+  ],
+  [
+   "Seite",
+   1037
+  ],
+  [
+   "Anfrage",
+   1047
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   1059
+  ],
+  [
+   "Datenkompetenz",
+   1196
+  ],
+  [
+   "KI-Grundlagen",
+   1215
+  ],
+  [
+   "Zu Terminen",
+   1230
+  ],
+  [
+   "Details",
+   1246
+  ],
+  [
+   "Diese Programme",
+   1282
+  ],
+  [
+   "Es",
+   1333
+  ],
+  [
+   "Strategie",
+   1355
+  ],
+  [
+   "Projektplanung",
+   1369
+  ],
+  [
+   "Übungen",
+   1391
+  ],
+  [
+   "Tools",
+   1413
+  ],
+  [
+   "Günstigere",
+   1423
+  ],
+  [
+   "Alternativen",
+   1446
+  ],
+  [
+   "Wien",
+   1462
+  ],
+  [
+   "KI",
+   1472
+  ],
+  [
+   "Ausprobieren",
+   1479
+  ],
+  [
+   "Frauen",
+   1496
+  ],
+  [
+   "Kurs",
+   1570
+  ],
+  [
+   "KI-Anwendungen",
+   1596
+  ],
+  [
+   "Laut Datenbank",
+   1631
+  ],
+  [
+   "Ich",
+   1667
+  ],
+  [
+   "Angaben",
+   1698
+  ],
+  [
+   "Bei der Weiterbildungsdatenbank",
+   1727
+  ],
+  [
+   "Kurse",
+   1776
+  ],
+  [
+   "Einführung",
+   1787
+  ],
+  [
+   "Generieren",
+   1805
+  ],
+  [
+   "Bildern",
+   1820
+  ],
+  [
+   "KI",
+   1832
+  ],
+  [
+   "Die",
+   1896
+  ],
+  [
+   "WKO",
+   1901
+  ],
+  [
+   "KI-Führerschein",
+   1993
+  ],
+  [
+   "Basismodul",
+   2014
+  ],
+  [
+   "Intensivkurs",
+   2041
+  ],
+  [
+   "Meine Einschätzung",
+   2061
+  ],
+  [
+   "Wenn",
+   2084
+  ],
+  [
+   "KI-Tools",
+   2092
+  ],
+  [
+   "ChatGPT",
+   2105
+  ],
+  [
+   "Bild",
+   2114
+  ],
+  [
+   "Textgeneratoren",
+   2125
+  ],
+  [
+   "Alltag",
+   2144
+  ],
+  [
+   "Job",
+   2156
+  ],
+  [
+   "Kurs",
+   2197
+  ],
+  [
+   "VHS",
+   2203
+  ],
+  [
+   "WKO",
+   2208
+  ],
+  [
+   "WIFI",
+   2213
+  ],
+  [
+   "TU Wien Academy",
+   2240
+  ],
+  [
+   "Die TU Wien",
+   2259
+  ],
+  [
+   "KI",
+   2291
+  ],
+  [
+   "Zertifikat",
+   2359
+  ],
+  [
+   "Gewicht",
+   2374
+  ],
+  [
+   "Bei SAII",
+   2392
+  ],
+  [
+   "Wenn",
+   2465
+  ],
+  [
+   "Budget",
+   2482
+  ],
+  [
+   "Zeitrahmen",
+   2497
+  ],
+  [
+   "Ziel",
+   2517
+  ],
+  [
+   "Job",
+   2538
+  ],
+  [
+   "Karrierewechsel",
+   2543
+  ],
+  [
+   "Empfehlung",
+   2574
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

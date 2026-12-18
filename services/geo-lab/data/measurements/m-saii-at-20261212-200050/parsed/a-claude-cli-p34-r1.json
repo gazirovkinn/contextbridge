@@ -1,0 +1,457 @@
+{
+ "answer_id": "a-claude-cli-p34-r1",
+ "prompt_id": "p34",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Das kostenlose Event des WU-Studierendenclubs SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Das kostenlose Event des WU-Studierendenclubs SAII war am 3. Dezember (allai.events).",
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "source": "bulleted",
+   "offset": 637,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Noch im Dezember",
+   "entity_id": "e439",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Noch im Dezember, aber unklar",
+   "url": null,
+   "source": "headings",
+   "offset": 782,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Agentic Software Development",
+   "entity_id": "e239",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Agentic Software Development",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1130,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Kode",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1338,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Tipp: Prüfe den Veranstaltungskalender der WU und die Kanäle von SAII und AI Society Vienna. Dort werden neue Termine meist zuerst angekündigt. Mit KI Cafe und den KI-Events von ai-at.eu kannst du auß",
+   "url": null,
+   "source": "prose",
+   "offset": 1588,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "KI Cafe",
+   "entity_id": "e103",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Tipp: Prüfe den Veranstaltungskalender der WU und die Kanäle von SAII und AI Society Vienna. Dort werden neue Termine meist zuerst angekündigt. Mit KI Cafe und den KI-Events von ai-at.eu kannst du auß",
+   "url": "https://ki-cafe.at/",
+   "source": "prose",
+   "offset": 1662,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 41,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 102,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 469,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 637,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://luma.com/qa3gdhhk",
+  "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://ub.meduniwien.ac.at/blog/?p=50541",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://allai.events/events/city/wien",
+  "https://ki-cafe.at/",
+  "https://ai-at.eu/en/events/"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "allevents.in",
+  "allai.events",
+  "ub.meduniwien.ac.at",
+  "hackevents.net",
+  "ki-cafe.at",
+  "ai-at.eu"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII is a WU student club",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII event was on 3 December and was free",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "Date matches c2 and free matches c3.",
+   "source": "llm"
+  },
+  {
+   "text": "SAII event on 3 Dec already past",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Workshop",
+   41
+  ],
+  [
+   "Studierende",
+   57
+  ],
+  [
+   "Campus",
+   81
+  ],
+  [
+   "Bezirk",
+   94
+  ],
+  [
+   "WU",
+   102
+  ],
+  [
+   "Dezember",
+   128
+  ],
+  [
+   "Ich",
+   150
+  ],
+  [
+   "WU Campus",
+   182
+  ],
+  [
+   "Schon",
+   203
+  ],
+  [
+   "Der Hackathon",
+   220
+  ],
+  [
+   "AI Society Vienna",
+   238
+  ],
+  [
+   "Lovable",
+   260
+  ],
+  [
+   "Dezember",
+   279
+  ],
+  [
+   "WU Campus",
+   296
+  ],
+  [
+   "Er",
+   307
+  ],
+  [
+   "Wirtschafts",
+   347
+  ],
+  [
+   "Jus-Studierende",
+   364
+  ],
+  [
+   "Programmierkenntnisse",
+   404
+  ],
+  [
+   "Die Anmeldung",
+   427
+  ],
+  [
+   "Luma",
+   469
+  ],
+  [
+   "Das",
+   639
+  ],
+  [
+   "Event",
+   654
+  ],
+  [
+   "WU-Studierendenclubs SAII",
+   664
+  ],
+  [
+   "Dezember",
+   700
+  ],
+  [
+   "Noch",
+   784
+  ],
+  [
+   "Dezember",
+   792
+  ],
+  [
+   "Uhr",
+   834
+  ],
+  [
+   "Die MedUni-Wien-Bibliothek",
+   841
+  ],
+  [
+   "Workshop",
+   879
+  ],
+  [
+   "Wissenschaftlich Schreiben",
+   889
+  ],
+  [
+   "KI",
+   920
+  ],
+  [
+   "Studierende",
+   928
+  ],
+  [
+   "AKH",
+   947
+  ],
+  [
+   "Das",
+   952
+  ],
+  [
+   "Bezirk",
+   968
+  ],
+  [
+   "Zur Gebühr",
+   988
+  ],
+  [
+   "Ergebnissen",
+   1019
+  ],
+  [
+   "Anmeldeseite",
+   1052
+  ],
+  [
+   "Agentic Software Development",
+   1130
+  ],
+  [
+   "Workshop",
+   1193
+  ],
+  [
+   "Wien",
+   1205
+  ],
+  [
+   "Ort",
+   1211
+  ],
+  [
+   "Preis",
+   1219
+  ],
+  [
+   "Hackevents",
+   1251
+  ],
+  [
+   "Kode",
+   1338
+  ],
+  [
+   "Keks & Build",
+   1344
+  ],
+  [
+   "KI-Workshop",
+   1378
+  ],
+  [
+   "Community-Treffen",
+   1394
+  ],
+  [
+   "Wien",
+   1415
+  ],
+  [
+   "Auch",
+   1421
+  ],
+  [
+   "Ort",
+   1438
+  ],
+  [
+   "Preis",
+   1446
+  ],
+  [
+   "Tipp",
+   1512
+  ],
+  [
+   "Prüfe",
+   1520
+  ],
+  [
+   "Veranstaltungskalender der WU",
+   1530
+  ],
+  [
+   "Kanäle",
+   1568
+  ],
+  [
+   "SAII",
+   1579
+  ],
+  [
+   "AI Society Vienna",
+   1588
+  ],
+  [
+   "Dort",
+   1607
+  ],
+  [
+   "Termine",
+   1624
+  ],
+  [
+   "Mit",
+   1658
+  ],
+  [
+   "KI Cafe",
+   1663
+  ],
+  [
+   "KI-Events",
+   1702
+  ],
+  [
+   "Soll",
+   1789
+  ],
+  [
+   "Termine Ort",
+   1816
+  ],
+  [
+   "Preis",
+   1832
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

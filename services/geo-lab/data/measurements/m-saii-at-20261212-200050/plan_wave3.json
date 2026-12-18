@@ -1,0 +1,315 @@
+{
+ "engines": [
+  "claude-cli",
+  "gemini"
+ ],
+ "pilot_reps": 2,
+ "max_reps": 2,
+ "budget_calls": 184,
+ "cells": [
+  {
+   "prompt_id": "p37",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p37",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p38",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p38",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p39",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p39",
+   "engine": "gemini",
+   "reps_done": 1,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p40",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p40",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p41",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p41",
+   "engine": "gemini",
+   "reps_done": 1,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p42",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p42",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p43",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p43",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p44",
+   "engine": "claude-cli",
+   "reps_done": 2,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  },
+  {
+   "prompt_id": "p44",
+   "engine": "gemini",
+   "reps_done": 0,
+   "family": "non_branded",
+   "adaptive": false,
+   "reps_target": 2,
+   "skipped": false,
+   "wave": 3
+  }
+ ],
+ "history": [
+  {
+   "round": 1,
+   "phase": "pilot",
+   "cells": [
+    [
+     "p37",
+     "claude-cli"
+    ],
+    [
+     "p37",
+     "claude-cli"
+    ],
+    [
+     "p37",
+     "gemini"
+    ],
+    [
+     "p37",
+     "gemini"
+    ],
+    [
+     "p38",
+     "claude-cli"
+    ],
+    [
+     "p38",
+     "claude-cli"
+    ],
+    [
+     "p38",
+     "gemini"
+    ],
+    [
+     "p38",
+     "gemini"
+    ],
+    [
+     "p39",
+     "claude-cli"
+    ],
+    [
+     "p39",
+     "claude-cli"
+    ],
+    [
+     "p39",
+     "gemini"
+    ],
+    [
+     "p39",
+     "gemini"
+    ],
+    [
+     "p40",
+     "claude-cli"
+    ],
+    [
+     "p40",
+     "claude-cli"
+    ],
+    [
+     "p40",
+     "gemini"
+    ],
+    [
+     "p40",
+     "gemini"
+    ],
+    [
+     "p41",
+     "claude-cli"
+    ],
+    [
+     "p41",
+     "claude-cli"
+    ],
+    [
+     "p41",
+     "gemini"
+    ],
+    [
+     "p41",
+     "gemini"
+    ],
+    [
+     "p42",
+     "claude-cli"
+    ],
+    [
+     "p42",
+     "claude-cli"
+    ],
+    [
+     "p42",
+     "gemini"
+    ],
+    [
+     "p42",
+     "gemini"
+    ],
+    [
+     "p43",
+     "claude-cli"
+    ],
+    [
+     "p43",
+     "claude-cli"
+    ],
+    [
+     "p43",
+     "gemini"
+    ],
+    [
+     "p43",
+     "gemini"
+    ],
+    [
+     "p44",
+     "claude-cli"
+    ],
+    [
+     "p44",
+     "claude-cli"
+    ],
+    [
+     "p44",
+     "gemini"
+    ],
+    [
+     "p44",
+     "gemini"
+    ]
+   ]
+  }
+ ],
+ "stop_reason": "target_reached",
+ "failures": {
+  "gemini": 7
+ },
+ "engines_stopped": {
+  "gemini": "после 7 неудачных ответов (движок отказал в инструменте (команда запрещена в режиме без интерфейса))"
+ },
+ "calls_made": 170
+}

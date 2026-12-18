@@ -1,0 +1,54 @@
+{
+ "answer_id": "a-gemini-p05-r3",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p05",
+ "rep": 3,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:26:55+00:00",
+ "seconds": 71.556,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+ "raw_text": "Ja, in Wien gibt es mehrere aktive Studierendengruppen mit starkem KI-Fokus, bei denen du Kontakte knüpfen und konkrete Projekte oder Rollen für den Lebenslauf mitnehmen kannst. Alle unten genannten Optionen liegen **kostenlos bzw. deutlich unter deinem Limit von 30 € pro Semester**.\n\n---\n\n### 1. Die besten Anlaufstellen direkt für KI\n\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech))\n  * **Fokus:** Interdisziplinäre KI-Studierendeninitiative (ursprünglich an der WU Wien gegründet, offen für Studierende aller Fachrichtungen).\n  * **Leute & Lebenslauf:** Es gibt Hands-on-Workshops, Speaker Nights, Hackathons und Projektteams, in denen gemeinsam Prototypen gebaut werden. Wenn du etwas Konkretes für den Lebenslauf suchst, kannst du dich (mit CV und kurzem Motivationsabsatz) fürs **Core Team** bewerben (Bereiche: *Events & Partnerships*, *Marketing*, *Finance*, *Legal* oder *IT*).\n  * **Kosten:** Die Mitgliedschaft ist **kostenlos**.\n\n* **Lumos** ([lumostech.org](https://lumostech.org))\n  * **Fokus:** Universitätsübergreifende Initiative & Junior Enterprise (u. a. TU Wien, WU Wien, Uni Wien) speziell für **Data & AI**.\n  * **Leute & Lebenslauf:** Sehr stark fürs CV-Profil, weil der Fokus auf Praxis und Industrieprojekten liegt (z. B. über den *Builders Club* oder die *Academy*: Data-Pipelines, AI-Prototypen, Hackathons und Projekte mit Partnerunternehmen).\n  * **Aufnahme & Kosten:** Die Mitgliedschaft/Teilnahme für akzeptierte Studierende ist **kostenlos**, allerdings ist die Gruppe selektiver und rekrutiert über **Bewerbungsfenster** (meist zu Semesterbeginn; zwischendurch gibt es eine Warteliste auf der Website).\n\n* **TU Wien Robotics Club (TUWRC)** ([tuwrc.at](https://tuwrc.at))\n  * **Fokus:** Studentischer Deep-Tech-Club an der TU Wien mit Schwerpunkt auf **AI/ML**, Robotik und Hardware (inkl. eigenem Hub im Arsenal).\n  * **Leute & Lebenslauf:** Du kannst zunächst „passiv“ über offene Events (z. B. *HARDWIRED*-Meetups oder *Demo Nights*) Leute kennenlernen oder als aktives Mitglied in Projektteams mitarbeiten (autonome Systeme, Drohnen, Humanoide – oder nicht-technisch in *Partnerships*, *Events*, *Marketing*).\n  * **Kosten:** Auf den öffentlichen Seiten wird kein fester Mitgliedsbeitrag genannt; die Community-Events sind kostenlos zugänglich (Details zur aktiven Team-Mitgliedschaft am besten direkt bei einem Event oder über `team@tuwrc.at` erfragen).\n\n---\n\n### 2. Weitere passende Alternativen (je nach Richtung)\n\n* **GDG on Campus TU Wien** (ehemals *Google Developer Student Club*): Studentische Entwickler-Community für Tech-Talks, Workshops und Networking auf dem Campus (in der Regel kostenlos über Events).\n* **Effective Altruism Austria / EA Vienna** ([effectivealtruism.at](https://www.effectivealtruism.at)): Interessant, wenn dich **AI Safety & AI Governance** reizen – dort gibt es regelmäßig offene Meetups und mehrwöchige *Introductory Fellowships* / Reading Groups mit Studierenden verschiedener Wiener Unis.\n* **IEEE Student Branch TU Wien** ([ieee.org](https://www.ieee.org/membership/join/index.html)): Breiter aufgestellt (Informatik/Elektrotechnik statt rein KI), aber gut für Workshops, Vorträge und internationale Verbandsarbeit im Lebenslauf. Der reguläre **IEEE Student Member**-Beitrag liegt bei **27 USD pro Jahr** (also unter 30 € pro Semester); ein lokaler Zusatzbeitrag für die Student Branch fällt nicht an.\n\n---\n\n### Kurze Entscheidungshilfe\n* **Ohne Bewerbungshürde sofort loslegen & interdisziplinär vernetzen:** → **AI Society Vienna**\n* **Maximaler Lebenslauf-Hebel durch reale Data/AI-Projekte mit Firmen:** → **Lumos** (Bewerbungsfenster beachten)\n* **Hands-on KI + Hardware/Robotik:** → **TU Wien Robotics Club**",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://lumostech.org",
+   "title": "lumostech.org"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://www.effectivealtruism.at",
+   "title": "effectivealtruism.at"
+  },
+  {
+   "url": "https://www.ieee.org/membership/join/index.html",
+   "title": "ieee.org"
+  }
+ ],
+ "usage": {
+  "input_tokens": 45087,
+  "output_tokens": 5392,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 69.15679,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

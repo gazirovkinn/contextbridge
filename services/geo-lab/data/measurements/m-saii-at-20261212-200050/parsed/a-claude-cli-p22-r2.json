@@ -1,0 +1,746 @@
+{
+ "answer_id": "a-claude-cli-p22-r2",
+ "prompt_id": "p22",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "VHS Wien (Volkshochschulen): Sie bieten Abendkurse an, zum Beispiel eine Einführung in KI-Bildgenerierung. Die Ausgabe, die ich gefunden habe, lief montags von 18 bis 20:30 Uhr über 6 Abende und koste",
+   "url": null,
+   "source": "bulleted",
+   "offset": 391,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Volkshochschulen",
+   "entity_id": "e679",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Volkshochschulen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 405,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Einführung in KI-Bildgenerierung",
+   "entity_id": "e358",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "VHS Wien (Volkshochschulen): Sie bieten Abendkurse an, zum Beispiel eine Einführung in KI-Bildgenerierung. Die Ausgabe, die ich gefunden habe, lief montags von 18 bis 20:30 Uhr über 6 Abende und koste",
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+   "source": "bulleted",
+   "offset": 470,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WKO Wien: Hier gibt es Workshops zu ChatGPT. Die Reihe \"KI-Power im Unternehmen\" läuft alle 2–3 Monate online. Sie richtet sich an Gründer:innen, EPU und WK-Wien-Mitglieder. Der Präsenz-Workshop zu Ch",
+   "url": null,
+   "source": "bulleted",
+   "offset": 886,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 928,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Reihe \"KI-Power im Unternehmen",
+   "entity_id": "e359",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WKO Wien: Hier gibt es Workshops zu ChatGPT. Die Reihe \"KI-Power im Unternehmen\" läuft alle 2–3 Monate online. Sie richtet sich an Gründer:innen, EPU und WK-Wien-Mitglieder. Der Präsenz-Workshop zu Ch",
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "source": "bulleted",
+   "offset": 941,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EPU",
+   "entity_id": "e360",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WKO Wien: Hier gibt es Workshops zu ChatGPT. Die Reihe \"KI-Power im Unternehmen\" läuft alle 2–3 Monate online. Sie richtet sich an Gründer:innen, EPU und WK-Wien-Mitglieder. Der Präsenz-Workshop zu Ch",
+   "url": null,
+   "source": "prose",
+   "offset": 1143,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WK-Wien-Mitglieder",
+   "entity_id": "e361",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WKO Wien: Hier gibt es Workshops zu ChatGPT. Die Reihe \"KI-Power im Unternehmen\" läuft alle 2–3 Monate online. Sie richtet sich an Gründer:innen, EPU und WK-Wien-Mitglieder. Der Präsenz-Workshop zu Ch",
+   "url": null,
+   "source": "prose",
+   "offset": 1151,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CodeFactory Vienna",
+   "entity_id": "e33",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "CodeFactory Vienna: Das AI Engineer Program ist ein achtwöchiger Abendkurs. Er ist praxisnah und laut Anbieter auch für motivierte Einsteiger machbar. Wer schon mit APIs oder Skripten gearbeitet hat, ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1946,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Engineer Program",
+   "entity_id": "e362",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "CodeFactory Vienna: Das AI Engineer Program ist ein achtwöchiger Abendkurs. Er ist praxisnah und laut Anbieter auch für motivierte Einsteiger machbar. Wer schon mit APIs oder Skripten gearbeitet hat, ",
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27540725/",
+   "source": "bulleted",
+   "offset": 1976,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "APIs",
+   "entity_id": "e510",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "APIs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2177,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Academy for Continuing Education",
+   "entity_id": "e7",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien Academy for Continuing Education: Das Angebot ist eher für Fach- und Führungskräfte gedacht, zum Beispiel Data Literacy & AI Essentials. Es ist meist teurer und weniger auf Abende ausgerichtet",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2269,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "TU Wien Academy for Continuing Education: Das Angebot ist eher für Fach- und Führungskräfte gedacht, zum Beispiel Data Literacy & AI Essentials. Es ist meist teurer und weniger auf Abende ausgerichtet",
+   "url": "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "source": "bulleted",
+   "offset": 2389,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2863,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Beruf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3036,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fortgeschritten",
+   "entity_id": "e251",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Fortgeschritten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 83,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 391,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+  "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+  "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.wko.at/oe/news/bleib-neugierig-auf-die-zukunft",
+  "https://www.weiterbildungsdatenbank.at/seminar/27540725/",
+  "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials"
+ ],
+ "cited_domains": [
+  "weiterbildungsdatenbank.at",
+  "wko.at",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Wiener Anbieter",
+   26
+  ],
+  [
+   "Abendprogramm",
+   52
+  ],
+  [
+   "Anfänger",
+   70
+  ],
+  [
+   "Fortgeschritten",
+   83
+  ],
+  [
+   "Du",
+   109
+  ],
+  [
+   "Weg",
+   141
+  ],
+  [
+   "Stationen",
+   158
+  ],
+  [
+   "Die Termine",
+   185
+  ],
+  [
+   "Vergangenheit",
+   254
+  ],
+  [
+   "Sie",
+   269
+  ],
+  [
+   "Anbieter",
+   299
+  ],
+  [
+   "Termine",
+   343
+  ],
+  [
+   "Einstieg",
+   369
+  ],
+  [
+   "Anfänger",
+   379
+  ],
+  [
+   "VHS Wien",
+   395
+  ],
+  [
+   "Volkshochschulen",
+   405
+  ],
+  [
+   "Sie",
+   426
+  ],
+  [
+   "Abendkurse",
+   437
+  ],
+  [
+   "Beispiel",
+   456
+  ],
+  [
+   "Einführung",
+   471
+  ],
+  [
+   "KI-Bildgenerierung",
+   485
+  ],
+  [
+   "Die Ausgabe",
+   563
+  ],
+  [
+   "Uhr",
+   629
+  ],
+  [
+   "Abende",
+   640
+  ],
+  [
+   "Sie",
+   666
+  ],
+  [
+   "März",
+   682
+  ],
+  [
+   "Schau",
+   714
+  ],
+  [
+   "VHS-Programm",
+   733
+  ],
+  [
+   "Folgeterminen",
+   751
+  ],
+  [
+   "Auf der Seite",
+   766
+  ],
+  [
+   "Kurs",
+   793
+  ],
+  [
+   "Einführung",
+   799
+  ],
+  [
+   "KI-Programmierung",
+   817
+  ],
+  [
+   "Details",
+   863
+  ],
+  [
+   "WKO Wien",
+   890
+  ],
+  [
+   "Hier",
+   902
+  ],
+  [
+   "Workshops",
+   915
+  ],
+  [
+   "ChatGPT",
+   928
+  ],
+  [
+   "Die",
+   937
+  ],
+  [
+   "Reihe",
+   942
+  ],
+  [
+   "KI-Power",
+   949
+  ],
+  [
+   "Unternehmen",
+   961
+  ],
+  [
+   "Monate",
+   1093
+  ],
+  [
+   "Sie",
+   1108
+  ],
+  [
+   "Gründer",
+   1128
+  ],
+  [
+   "EPU",
+   1143
+  ],
+  [
+   "WK-Wien-Mitglieder",
+   1151
+  ],
+  [
+   "Der",
+   1171
+  ],
+  [
+   "Präsenz-Workshop",
+   1176
+  ],
+  [
+   "ChatGPT",
+   1196
+  ],
+  [
+   "Abenden",
+   1325
+  ],
+  [
+   "Nur",
+   1338
+  ],
+  [
+   "Frauen",
+   1346
+  ],
+  [
+   "KI",
+   1357
+  ],
+  [
+   "Ausprobieren",
+   1364
+  ],
+  [
+   "Frauen",
+   1381
+  ],
+  [
+   "Wien",
+   1455
+  ],
+  [
+   "Dort",
+   1473
+  ],
+  [
+   "Schritt",
+   1496
+  ],
+  [
+   "Schritt",
+   1508
+  ],
+  [
+   "Texte",
+   1522
+  ],
+  [
+   "Bilder",
+   1533
+  ],
+  [
+   "ChatGPT",
+   1544
+  ],
+  [
+   "Die Uhrzeit",
+   1566
+  ],
+  [
+   "Mittelstufe",
+   1600
+  ],
+  [
+   "Fortgeschritten",
+   1616
+  ],
+  [
+   "WIFI Wien",
+   1638
+  ],
+  [
+   "Laut",
+   1651
+  ],
+  [
+   "WKO",
+   1657
+  ],
+  [
+   "WIFI",
+   1731
+  ],
+  [
+   "KI-Akademie",
+   1742
+  ],
+  [
+   "Lernpfaden",
+   1774
+  ],
+  [
+   "Viele Kurse",
+   1790
+  ],
+  [
+   "Präsenz",
+   1813
+  ],
+  [
+   "Konkrete Abendtermine",
+   1834
+  ],
+  [
+   "Das WIFI-Kursbuch",
+   1881
+  ],
+  [
+   "Anlaufstelle",
+   1913
+  ],
+  [
+   "Kurse",
+   1939
+  ],
+  [
+   "CodeFactory Vienna",
+   1950
+  ],
+  [
+   "Das",
+   1972
+  ],
+  [
+   "AI Engineer Program",
+   1977
+  ],
+  [
+   "Abendkurs",
+   2077
+  ],
+  [
+   "Er",
+   2088
+  ],
+  [
+   "Anbieter",
+   2114
+  ],
+  [
+   "Einsteiger",
+   2143
+  ],
+  [
+   "Wer",
+   2163
+  ],
+  [
+   "APIs",
+   2177
+  ],
+  [
+   "Skripten",
+   2187
+  ],
+  [
+   "Das",
+   2235
+  ],
+  [
+   "Weg",
+   2264
+  ],
+  [
+   "TU Wien Academy for Continuing Education",
+   2273
+  ],
+  [
+   "Das Angebot",
+   2317
+  ],
+  [
+   "Fach",
+   2342
+  ],
+  [
+   "Führungskräfte",
+   2352
+  ],
+  [
+   "Beispiel",
+   2380
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   2390
+  ],
+  [
+   "Es",
+   2520
+  ],
+  [
+   "Abende",
+   2556
+  ],
+  [
+   "Vorschlag",
+   2580
+  ],
+  [
+   "Ablauf",
+   2598
+  ],
+  [
+   "Starte",
+   2610
+  ],
+  [
+   "VHS-Kurs",
+   2627
+  ],
+  [
+   "WKO-Workshop",
+   2647
+  ],
+  [
+   "Übe",
+   2697
+  ],
+  [
+   "Tag",
+   2716
+  ],
+  [
+   "Aufgaben",
+   2735
+  ],
+  [
+   "Beispiel E-Mails",
+   2749
+  ],
+  [
+   "Zusammenfassungen",
+   2767
+  ],
+  [
+   "Recherche",
+   2790
+  ],
+  [
+   "Nimm",
+   2804
+  ],
+  [
+   "WIFI-Kurs",
+   2822
+  ],
+  [
+   "Thema",
+   2851
+  ],
+  [
+   "Prompting",
+   2863
+  ],
+  [
+   "Automatisierung",
+   2874
+  ],
+  [
+   "KI",
+   2895
+  ],
+  [
+   "Büro",
+   2901
+  ],
+  [
+   "Wenn",
+   2910
+  ],
+  [
+   "Technik",
+   2924
+  ],
+  [
+   "CodeFactory-Programm",
+   2947
+  ],
+  [
+   "Schritt",
+   2980
+  ],
+  [
+   "Wenn",
+   2990
+  ],
+  [
+   "KI",
+   3018
+  ],
+  [
+   "Beruf",
+   3036
+  ],
+  [
+   "Kreatives",
+   3043
+  ],
+  [
+   "Programmieren",
+   3058
+  ],
+  [
+   "Terminen",
+   3143
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

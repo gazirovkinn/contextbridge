@@ -1,0 +1,412 @@
+{
+ "answer_id": "a-claude-cli-p24-r2",
+ "prompt_id": "p24",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI:AT's \"Hands-On AI\" workshop",
+   "entity_id": "e377",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI:AT's \"Hands-On AI\" workshop took place on 16 April.",
+   "url": "https://www.eventbrite.com/e/hands-on-ai-workshop-tickets-1982192369737",
+   "source": "bulleted",
+   "offset": 527,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The ETC",
+   "entity_id": "e72",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "The ETC",
+   "url": null,
+   "source": "known_entity",
+   "offset": 661,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Practical AI Academy",
+   "entity_id": "e58",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Practical AI Academy (Meetup) runs hands-on workshops in Vienna. Single sessions suit your one-or-two-a-month limit, but I couldn't see whether they offer an online option.",
+   "url": "https://www.meetup.com/practicalaiacademy/",
+   "source": "bulleted",
+   "offset": 835,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Deep Learning Meetup",
+   "entity_id": "e47",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Vienna Deep Learning Meetup is more research-oriented. Its talks are recorded on YouTube, which helps if you can't attend live.",
+   "url": "https://www.meetup.com/Vienna-Deep-Learning-Meetup/",
+   "source": "bulleted",
+   "offset": 1157,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Events in Wien",
+   "entity_id": "e159",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Events in Wien and tech events for students in Austria are aggregators you can filter by date.",
+   "url": "https://allai.events/events/city/wien",
+   "source": "bulleted",
+   "offset": 1342,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ESSAI",
+   "entity_id": "e380",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "ESSAI, the European Summer School on AI, ran at TU Wien in July. It's intensive, so it's less relevant for a monthly schedule.",
+   "url": "https://www.tuwien.at/en/research/events/detail/news/idx-27354",
+   "source": "bulleted",
+   "offset": 1938,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e216",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Email",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2404,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Email your university's computer science or student-union office (e.g. TU Wien Informatics or ÖH) and ask whether any AI workshops are streamed.",
+   "url": null,
+   "source": "prose",
+   "offset": 2475,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Email your university's computer science or student-union office (e.g. TU Wien Informatics or ÖH) and ask whether any AI workshops are streamed.",
+   "url": null,
+   "source": "prose",
+   "offset": 2498,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EULiST Codex Community Build",
+   "entity_id": "e157",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "EULiST Codex Community Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 261,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 293,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 527,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+  "https://www.eventbrite.com/e/hands-on-ai-workshop-tickets-1982192369737",
+  "https://www.meetup.com/practicalaiacademy/",
+  "https://www.meetup.com/vienna-ai/",
+  "https://www.meetup.com/Vienna-Deep-Learning-Meetup/",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/for/students",
+  "https://informatics.tuwien.ac.at/news/filter/tag/workshop/as/cards",
+  "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+  "https://www.tuwien.at/en/research/events/detail/news/idx-27354"
+ ],
+ "cited_domains": [
+  "eulist.university",
+  "eventbrite.com",
+  "meetup.com",
+  "allai.events",
+  "hackevents.net",
+  "informatics.tuwien.ac.at",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   60
+  ],
+  [
+   "Vienna",
+   75
+  ],
+  [
+   "Several",
+   114
+  ],
+  [
+   "I",
+   172
+  ],
+  [
+   "Already",
+   206
+  ],
+  [
+   "EULiST Codex Community Build",
+   261
+  ],
+  [
+   "TU Wien",
+   293
+  ],
+  [
+   "AI",
+   458
+  ],
+  [
+   "It",
+   462
+  ],
+  [
+   "November",
+   517
+  ],
+  [
+   "AI",
+   530
+  ],
+  [
+   "AT",
+   533
+  ],
+  [
+   "Hands-On AI",
+   539
+  ],
+  [
+   "April",
+   652
+  ],
+  [
+   "The ETC",
+   661
+  ],
+  [
+   "AI-901",
+   686
+  ],
+  [
+   "December",
+   705
+  ],
+  [
+   "It",
+   715
+  ],
+  [
+   "Worth",
+   797
+  ],
+  [
+   "Practical AI Academy",
+   838
+  ],
+  [
+   "Meetup",
+   860
+  ],
+  [
+   "Vienna",
+   940
+  ],
+  [
+   "Single",
+   948
+  ],
+  [
+   "I",
+   1004
+  ],
+  [
+   "Meetup",
+   1070
+  ],
+  [
+   "Vienna Deep Learning Meetup",
+   1160
+  ],
+  [
+   "Its",
+   1269
+  ],
+  [
+   "YouTube",
+   1295
+  ],
+  [
+   "AI Events",
+   1345
+  ],
+  [
+   "Wien",
+   1358
+  ],
+  [
+   "Austria",
+   1436
+  ],
+  [
+   "TU Wien Informatics",
+   1532
+  ],
+  [
+   "TU Wien AI",
+   1644
+  ],
+  [
+   "ESSAI",
+   1941
+  ],
+  [
+   "European Summer School",
+   2017
+  ],
+  [
+   "AI",
+   2043
+  ],
+  [
+   "TU Wien",
+   2054
+  ],
+  [
+   "July",
+   2065
+  ],
+  [
+   "It",
+   2071
+  ],
+  [
+   "Limits",
+   2136
+  ],
+  [
+   "I",
+   2151
+  ],
+  [
+   "The",
+   2163
+  ],
+  [
+   "I",
+   2235
+  ],
+  [
+   "Many",
+   2317
+  ],
+  [
+   "Next",
+   2389
+  ],
+  [
+   "Email",
+   2404
+  ],
+  [
+   "TU Wien Informatics",
+   2475
+  ],
+  [
+   "ÖH",
+   2498
+  ],
+  [
+   "AI",
+   2522
+  ],
+  [
+   "Message",
+   2551
+  ],
+  [
+   "Many",
+   2628
+  ],
+  [
+   "Filter",
+   2650
+  ],
+  [
+   "January",
+   2683
+  ],
+  [
+   "If",
+   2754
+  ],
+  [
+   "I",
+   2817
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

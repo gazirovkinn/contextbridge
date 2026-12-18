@@ -1,0 +1,130 @@
+{
+ "answer_id": "a-claude-cli-p22-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p22",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:44:13+00:00",
+ "seconds": 25.08,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Where in Vienna can I learn AI tools in a practical way, starting as a complete beginner and getting more advanced over time? Evenings work best, German or English is fine.",
+ "raw_text": "Evening classes for AI beginners in Vienna do exist, but my searches found no current, dated evening course that is beginner-friendly. Treat what follows as leads to check, not confirmed bookings.\n\n## Step 1: Complete beginner (German, evenings)\n- **VHS Wien (Volkshochschulen):** This is your best starting point. A recent six-evening course, \"Einführung in das Generieren von Bildern mit KI / Introduction to AI Image Generation\", ran Mondays 18:00–20:30 and cost €180. It was [eligible for AK Digi-Bonus funding](https://www.weiterbildungsdatenbank.at/seminar/27589608), and it has already finished. The same provider lists [\"KI zum Ausprobieren für Frauen\"](https://www.weiterbildungsdatenbank.at/seminar/27661152/) (€50, women only, Lustkandlgasse, 1090), plus related courses like \"Prompt Engineering für ChatGPT und Co\". Search \"KI\" in the VHS spring 2027 programme.\n- **equalizent (1020):** It ran a free, practical [\"ChatGPT im Alltag und Beruf\"](https://equalizent.wien/fileadmin/user_upload/pdf/Kursinfobl%C3%A4tter/2025/Workshop_CHatGPT.pdf) workshop from 16:30 to 19:30. That date has passed, but ask whether it repeats.\n\n## Step 2: Intermediate (work-focused)\n- **WKO Wien:** It runs short workshops such as [\"KI-Held\"](https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc), which covers ChatGPT basics for workflows. The one I found is a daytime slot, so check the events page for evening ones.\n- **ÖPWZ:** It offers an [online workshop on prompting and data analysis](https://www.opwz.com/programme/AI703757.pdf) (9 March 2027). It assumes some prior experience, so it fits after step 1.\n\n## Step 3: Advanced\n- **CodeFactory Vienna, [AI Engineer Programme](https://www.weiterbildungsdatenbank.at/seminar/27540725/):** This is an eight-week evening course for motivated beginners. It costs €2,490. Confirm the teaching language with them.\n- **TU Wien ACE:** Its [Certified AI Manager](https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager) programme is in English and needs no AI background. The 2026 cohort is mostly over, and I couldn't confirm evening hours. [Data Literacy & AI Essentials](https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials) is also in English, but I found no schedule.\n\n## Tips\n- **Funding:** Check **AK Wien Digi-Bonus** if you're employed in Vienna, because it subsidised the VHS course above. Also check **waff** for Vienna training funding.\n- **Search terms:** On [weiterbildungsdatenbank.at](https://www.weiterbildungsdatenbank.at), search \"KI\", \"ChatGPT\" or \"Prompt\" and filter for Wien and evening times.\n- **Practice between classes:** Free tools like ChatGPT, Claude and Copilot are enough for daily practice. A beginner course plus regular use will teach you more than one expensive course.\n\nIf you tell me your goal (work, creative, or programming) and your budget, I can narrow this down and suggest a 6–12 month path.\n\nSources:\n- [KI zum Ausprobieren für Frauen](https://www.weiterbildungsdatenbank.at/seminar/27661152/)\n- [Einführung in das Generieren von Bildern mit KI](https://www.weiterbildungsdatenbank.at/seminar/27589608)\n- [equalizent Workshop ChatGPT](https://equalizent.wien/fileadmin/user_upload/pdf/Kursinfobl%C3%A4tter/2025/Workshop_CHatGPT.pdf)\n- [WKO KI-Held](https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc)\n- [ÖPWZ workshop](https://www.opwz.com/programme/AI703757.pdf)\n- [CodeFactory AI Engineer Program](https://www.weiterbildungsdatenbank.at/seminar/27540725/)\n- [TU Wien Certified AI Manager](https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager)\n- [TU Wien Data Literacy & AI Essentials](https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials)",
+ "citations": [
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+   "title": "eligible for AK Digi-Bonus funding"
+  },
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "title": "\"KI zum Ausprobieren für Frauen\""
+  },
+  {
+   "url": "https://equalizent.wien/fileadmin/user_upload/pdf/Kursinfobl%C3%A4tter/2025/Workshop_CHatGPT.pdf",
+   "title": "\"ChatGPT im Alltag und Beruf\""
+  },
+  {
+   "url": "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "title": "\"KI-Held\""
+  },
+  {
+   "url": "https://www.opwz.com/programme/AI703757.pdf",
+   "title": "online workshop on prompting and data analysis"
+  },
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27540725/",
+   "title": "AI Engineer Programme"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "title": "Certified AI Manager"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "title": "Data Literacy & AI Essentials"
+  },
+  {
+   "url": "https://www.weiterbildungsdatenbank.at",
+   "title": "weiterbildungsdatenbank.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 11136,
+  "output_tokens": 2323,
+  "cost_usd": 0.1035305
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Kurse Wien Abend Anfänger ChatGPT Workshop",
+   "AI course Vienna evening beginners English generative AI workshop",
+   "Volkshochschule Wien VHS Künstliche Intelligenz Kurse"
+  ],
+  "search_result_urls": [
+   "https://www.igmguru.com/machine-learning-ai/generative-ai-training-in-vienna",
+   "https://www.igmguru.com/machine-learning-ai/generative-ai-training-in-vienna?currency_id=2",
+   "https://www.weiterbildungsdatenbank.at/seminar/27540725/",
+   "https://digital-skills-jobs.europa.eu/en/opportunities/training/chatgpt-co-basics-generative-ai-level",
+   "https://caiml.dbai.tuwien.ac.at/news/92",
+   "https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_(Heitzinger)",
+   "https://www.citylit.ac.uk/courses/generative-ai-a-short-introduction",
+   "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "https://www.citylit.ac.uk/generative-ai-a-short-introduction",
+   "https://www.citylit.ac.uk/courses/generative-ai-a-short-introduction/cmart18-2526",
+   "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "https://www.tlu.ee/en/tuitions/generative-ai-writing-research-analytics-and-prototyping",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://mmf.univie.ac.at/mathsplus/iv-mint-stipendium/ml-and-cv/",
+   "https://www.aalto.fi/sites/default/files/2026-09/Introduction-to-AI-and-ML-syllabus.pdf",
+   "https://www.cardiff.ac.uk/part-time-courses-for-adults/courses/view/practical-ai-artificial-intelligence-in-the-digital-age",
+   "https://www.citylit.ac.uk/courses/generative-ai-a-short-introduction/cmart30-2324",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "https://www.wko.at/wien/gewerbe-handwerk/gewerbliche-dienstleister/personaldienstleister/veranstaltungen-personaldienstleister-rueckblick-2025",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27015-1",
+   "https://www.wko.at/service/w/netzwerke/epu/it-fuer-epu.html",
+   "https://hek.ch/en/program/events/ki-text-tools-workshop",
+   "https://www.bfi-ooe.at/de/kurssuche/2025l-l-175601.pdf",
+   "https://bfi-ooe.at/de/kurssuche/2024srsr175601.pdf",
+   "https://www.wko.at/veranstaltungen/36e336dd-4728-49eb-b2e5-e89cf80eebdb",
+   "https://www.uni-bremen.de/personalentwicklung/verwaltung-und-technik/seminare-fuer-mitarbeiterinnen/detailansicht/ki-kompetenzen-fuer-den-arbeitsalltag",
+   "https://indico.global/event/15225/",
+   "https://www.uni-muenster.de/IT/services/lehre/schulungen/ki-grundlagen.php",
+   "https://www.b-tu.de/forschung/aktuelles/ansicht/27368-ki-werkstatt-fuer-den-hochschulalltag",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/de-chatgpt-fuer-lehrende",
+   "https://interneweiterbildung.zhdk.ch/?p=10787",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/de-chatgpt-fuer-lehrende-1-2",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-26895-1-3-2-2",
+   "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/de-chatgpt-fuer-lehrende-1-1",
+   "https://www.tuwien.at/en/tu-wien/news/events/news/de-chatgpt-fuer-lehrende-1-1",
+   "https://equalizent.wien/fileadmin/user_upload/pdf/Kursinfobl%C3%A4tter/2025/Workshop_CHatGPT.pdf",
+   "https://www.b-tu.de/news/artikel/27516-default-360fcd941dc977b40253c8c77b4af2c0",
+   "https://www.eventbrite.com/e/1998267081633/",
+   "https://www.eventbrite.at/e/online-workshop-prompt-your-way-to-public-funding-with-chatgpt-tickets-1318490934879",
+   "https://www.wifi-ooe.at/downloads/kurse/Detailinformation%20-%202025_2881.pdf",
+   "https://www.opwz.com/programme/AI703757.pdf",
+   "https://vhs.frankfurt.de/VHSFFM/media/InfocenterDownloads/Programm_02_2023/KI-A3-Wickelfalz_v20web.pdf",
+   "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/27328/index.html",
+   "https://wien.orf.at/stories/3310417/",
+   "https://www.dortmund.de/newsroom/presse-mitteilungen/vhs-dortmund-widmet-sich-der-kuenstlichen-intelligenz-in-einer-neuen-reihe.html",
+   "https://vhs.krefeld.de/fachbereich//ki-angebote-zum-thema-kuenstliche-intelligenz",
+   "https://www.meinbezirk.at/wien/c-lokales/wiener-volkshochschulen-bieten-vielfaeltiges-programm_a8869478",
+   "https://www.berlin.de/vhs/volkshochschulen/charlottenburg-wilmersdorf/aktuelles/artikel.1229321.php"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

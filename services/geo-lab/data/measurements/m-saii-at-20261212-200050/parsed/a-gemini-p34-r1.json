@@ -1,0 +1,820 @@
+{
+ "answer_id": "a-gemini-p34-r1",
+ "prompt_id": "p34",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 352,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 423,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Kode",
+   "url": null,
+   "source": "known_entity",
+   "offset": 464,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Kekse & Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 470,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 496,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 756,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Format & Zielgruppe",
+   "entity_id": "e765",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Format & Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 785,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Direkt am Campus im 2",
+   "entity_id": "e766",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "2. Direkt am Campus im 2. Bezirk (aber Hackathon statt Workshop)",
+   "url": null,
+   "source": "headings",
+   "offset": 1072,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Grok Build Hackathon Vienna",
+   "entity_id": null,
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Grok Build Hackathon Vienna *(auch als Cursor Hackathon Vienna gelistet)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1141,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1184,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Wo: WU Library & Learning Center, Welthandelsplatz 1, 1020 Wien *(direkt am Campus)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1295,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1329,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1653,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nächster Einsteiger-Workshop",
+   "entity_id": "e767",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Nächster Einsteiger-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1744,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e58",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "NoCrastination",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1870,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Jaz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1960,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2084,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2236,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2301,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Austria",
+   "entity_id": "e20",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Auf der Plattform von Digital Austria („Digital Überall“) unter workshops.digitalekompetenzen.gv.at bzw. digitalaustria.gv.at werden laufend kostenlose, öffentlich geförderte 3-stündige KI-Grundlagenw",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2408,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Für reine Studierendentermine am Campus lohnt sich zudem ein Blick in die laufenden Ankündigungen der AI Society Vienna (aisocietyvienna.tech).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2739,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Dezember",
+   21
+  ],
+  [
+   "Einsteiger-KI-Workshop",
+   75
+  ],
+  [
+   "Bezirk",
+   116
+  ],
+  [
+   "Workshops",
+   124
+  ],
+  [
+   "WU-Campus",
+   137
+  ],
+  [
+   "IB CLUB",
+   160
+  ],
+  [
+   "AI Society Vienna",
+   188
+  ],
+  [
+   "Hier",
+   249
+  ],
+  [
+   "Termine",
+   296
+  ],
+  [
+   "Nähe",
+   322
+  ],
+  [
+   "Campus",
+   331
+  ],
+  [
+   "Bezirk",
+   344
+  ],
+  [
+   "WU Wien",
+   352
+  ],
+  [
+   "Workshop-Format",
+   372
+  ],
+  [
+   "Nächster",
+   402
+  ],
+  [
+   "KI-Workshop",
+   423
+  ],
+  [
+   "Campus-Nähe",
+   438
+  ],
+  [
+   "Wien",
+   456
+  ],
+  [
+   "Kode",
+   464
+  ],
+  [
+   "Kekse & Build",
+   470
+  ],
+  [
+   "AI",
+   488
+  ],
+  [
+   "AT",
+   491
+  ],
+  [
+   "AI Factory Austria",
+   496
+  ],
+  [
+   "Wann",
+   521
+  ],
+  [
+   "Mittwoch",
+   529
+  ],
+  [
+   "Dezember",
+   545
+  ],
+  [
+   "Uhr",
+   576
+  ],
+  [
+   "Wo",
+   584
+  ],
+  [
+   "AI",
+   590
+  ],
+  [
+   "AT AI Factory Austria",
+   593
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   616
+  ],
+  [
+   "Wien",
+   643
+  ],
+  [
+   "Neu Marx",
+   650
+  ],
+  [
+   "Bezirk",
+   681
+  ],
+  [
+   "Prater",
+   690
+  ],
+  [
+   "Eintritt",
+   703
+  ],
+  [
+   "Kostenlos",
+   717
+  ],
+  [
+   "Ticket",
+   730
+  ],
+  [
+   "Registrierung",
+   737
+  ],
+  [
+   "Eventbrite",
+   756
+  ],
+  [
+   "Format & Zielgruppe",
+   785
+  ],
+  [
+   "Hands-on-KI-Workshops",
+   808
+  ],
+  [
+   "Räumen",
+   849
+  ],
+  [
+   "Workflows",
+   863
+  ],
+  [
+   "Bauen",
+   887
+  ],
+  [
+   "Google Antigravity",
+   898
+  ],
+  [
+   "Google Developer Experts",
+   920
+  ],
+  [
+   "Studierende",
+   957
+  ],
+  [
+   "Entwickler",
+   970
+  ],
+  [
+   "KI-Interessierte",
+   991
+  ],
+  [
+   "Community-Networking",
+   1022
+  ],
+  [
+   "Keksen",
+   1047
+  ],
+  [
+   "Punsch",
+   1058
+  ],
+  [
+   "Direkt",
+   1079
+  ],
+  [
+   "Campus",
+   1089
+  ],
+  [
+   "Bezirk",
+   1102
+  ],
+  [
+   "Hackathon",
+   1115
+  ],
+  [
+   "Workshop",
+   1131
+  ],
+  [
+   "Grok Build Hackathon Vienna",
+   1143
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   1184
+  ],
+  [
+   "Wann",
+   1223
+  ],
+  [
+   "Freitag",
+   1231
+  ],
+  [
+   "Dezember",
+   1246
+  ],
+  [
+   "Uhr",
+   1281
+  ],
+  [
+   "Wo",
+   1289
+  ],
+  [
+   "WU Library & Learning Center",
+   1297
+  ],
+  [
+   "Welthandelsplatz",
+   1329
+  ],
+  [
+   "Wien",
+   1354
+  ],
+  [
+   "Campus",
+   1371
+  ],
+  [
+   "Eintritt",
+   1384
+  ],
+  [
+   "Kostenlos",
+   1398
+  ],
+  [
+   "Anmeldung",
+   1411
+  ],
+  [
+   "Approval",
+   1421
+  ],
+  [
+   "Luma",
+   1435
+  ],
+  [
+   "Plätze",
+   1464
+  ],
+  [
+   "Warteliste",
+   1476
+  ],
+  [
+   "Format & Zielgruppe",
+   1492
+  ],
+  [
+   "Kein",
+   1515
+  ],
+  [
+   "Einsteiger-Workshop",
+   1530
+  ],
+  [
+   "Build-Hackathon",
+   1574
+  ],
+  [
+   "Teams",
+   1606
+  ],
+  [
+   "Personen",
+   1618
+  ],
+  [
+   "KI-Agenten",
+   1653
+  ],
+  [
+   "Credits",
+   1679
+  ],
+  [
+   "Tools",
+   1691
+  ],
+  [
+   "Modelle",
+   1697
+  ],
+  [
+   "Ort",
+   1716
+  ],
+  [
+   "Nächster Einsteiger-Workshop",
+   1744
+  ],
+  [
+   "Wien",
+   1797
+  ],
+  [
+   "AI Workshop for Beginners",
+   1805
+  ],
+  [
+   "Vienna",
+   1834
+  ],
+  [
+   "AI",
+   1846
+  ],
+  [
+   "NoCrastination",
+   1870
+  ],
+  [
+   "Wann",
+   1891
+  ],
+  [
+   "Dienstag",
+   1899
+  ],
+  [
+   "Dezember",
+   1915
+  ],
+  [
+   "Uhr",
+   1946
+  ],
+  [
+   "Wo",
+   1954
+  ],
+  [
+   "Jaz",
+   1960
+  ],
+  [
+   "City Vienna",
+   1971
+  ],
+  [
+   "Windmühlgasse",
+   1984
+  ],
+  [
+   "Wien",
+   2007
+  ],
+  [
+   "Eintritt",
+   2016
+  ],
+  [
+   "Kostenlos",
+   2030
+  ],
+  [
+   "Registrierung",
+   2043
+  ],
+  [
+   "Eventbrite",
+   2062
+  ],
+  [
+   "Luma",
+   2074
+  ],
+  [
+   "AllEvents",
+   2084
+  ],
+  [
+   "Laptop",
+   2109
+  ],
+  [
+   "Format & Zielgruppe",
+   2132
+  ],
+  [
+   "Englischsprachiger Praxis-Workshop",
+   2155
+  ],
+  [
+   "Einsteiger",
+   2203
+  ],
+  [
+   "Vorkenntnisse",
+   2236
+  ],
+  [
+   "KI",
+   2259
+  ],
+  [
+   "Aufgaben",
+   2280
+  ],
+  [
+   "Studium",
+   2293
+  ],
+  [
+   "Alltag",
+   2301
+  ],
+  [
+   "Tipp",
+   2335
+  ],
+  [
+   "Termine",
+   2363
+  ],
+  [
+   "Bezirk",
+   2377
+  ],
+  [
+   "Auf der Plattform",
+   2386
+  ],
+  [
+   "Digital Austria",
+   2410
+  ],
+  [
+   "Digital Überall",
+   2428
+  ],
+  [
+   "KI-Grundlagenworkshops",
+   2580
+  ],
+  [
+   "Wien",
+   2606
+  ],
+  [
+   "Bezirken",
+   2616
+  ],
+  [
+   "Für",
+   2637
+  ],
+  [
+   "Studierendentermine",
+   2647
+  ],
+  [
+   "Campus",
+   2670
+  ],
+  [
+   "Blick",
+   2698
+  ],
+  [
+   "Ankündigungen",
+   2721
+  ],
+  [
+   "AI Society Vienna",
+   2741
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Für den restlichen Dezember 2026 (ab dem 13.12.) gibt es keinen reinen Einsteiger-KI-Workshop mehr direkt im 2. Bezirk (Workshops am WU-Campus wie der des *IB CLUB* am 10.12. und der *AI Society Vienna* am 11.12. haben bereits stattgefunden",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

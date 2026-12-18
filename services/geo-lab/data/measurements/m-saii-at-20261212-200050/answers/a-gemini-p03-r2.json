@@ -1,0 +1,74 @@
+{
+ "answer_id": "a-gemini-p03-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p03",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:04:39+00:00",
+ "seconds": 99.329,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+ "raw_text": "A **€2,000** budget (especially if €2,000 **net**, excl. 20% VAT) is realistic for a half-day (3–4 hour) in-house AI workshop in Vienna. Most local providers price half-day team sessions between **€800 and €1,900 net**, though some base packages target up to ~12 participants—so with **15 people**, confirm whether there is a small group-size surcharge.\n\n### Strong Vienna-Based Options (~€2,000 Range)\n\n1. **[Lumetria](https://lumetria.at)** *(1130 Vienna)*\n   * **Formats & Pricing:** Half-day/full-day *KI-Kompetenz-Paket* team trainings start from **€1,900 net**; *KI-Impuls-Workshops* start from **€1,490 net**. Free initial consultation.\n   * **Data Protection Coverage:** Covers GDPR tool checks (where data is processed, data processing agreements/AVV, whether prompts are used for training), internal governance/policies, and EU AI Act literacy.\n\n2. **[deine KI Agentur](https://deinekiagentur.com)** *(1180 Vienna)*\n   * **Formats & Pricing:** Half-day workshops start from **€1,400 net** (includes prep, follow-up, travel within Vienna, and training documentation).\n   * **Data Protection Coverage:** Issues training certificates aligned with **EU AI Act Art. 4** (AI literacy requirement) and covers GDPR-compliant usage.\n   * **Note for 15 people:** They recommend up to ~12 participants for hands-on work, so check whether 15 fits the standard rate or requires a slight adjustment.\n\n3. **[Wimmer Webservices](https://wimmer-webservices.com)** *(1210 Vienna)*\n   * **Formats & Pricing:** Half-day team AI trainings range roughly **€790–€1,390** (VAT-exempt under Austrian small-business rules / *Kleinunternehmerregelung*; exact price depends on group size and customization).\n   * **Data Protection Coverage:** Explicitly covers GDPR rules (what data is safe vs. off-limits, training opt-out settings), EU AI Act Art. 4, and creating a 1-page internal AI guideline. Offers workshops in **English and German**.\n\n4. **[Akademie für KI](https://www.akademie-ki.com) / [WunderMind](https://wunder-mind.com)** *(1010 Vienna)*\n   * **Formats & Pricing:** Custom-quoted after a free 30-minute intro call (proposal within 48 hours). Can run at your office or their venue in the 1st district.\n   * **Data Protection Coverage:** Covers GDPR, EU AI Act, copyright, internal AI guidelines, and provides compliance documentation for Art. 4 EU AI Act.\n\n5. **[AI·PRACT](https://aipract.at)** *(Vienna & Lower Austria)* & **[MYDEA](https://mydea.at)** *(Vienna)*\n   * Both run half-day in-house workshops in Vienna tailored to your team's daily workflows, with explicit modules on GDPR/data protection and the EU AI Act (both quote pricing on request; AI·PRACT charges no travel fee within Vienna).\n\n---\n\n### If You Need Deeper Legal / Privacy Rigor\nStandard AI agencies teach **operational data-protection hygiene** (Business/Enterprise vs. free accounts, training opt-outs, anonymization, internal AI rules), which is not formal legal counsel. If your team handles sensitive regulated data or needs formal DPIA/legal depth, also look at:\n* **[WIFI Wien – Firmen-Intern-Training (FIT)](https://www.wifiwien.at):** Custom in-house corporate training on AI competency, GDPR, Data Protection Impact Assessments (DPIA/DSFA), and EU AI Act compliance (price on request).\n* **[Research Institute](https://www.researchinstitute.at)** or **[Privacy Center](https://privacycenter.at)** *(Vienna)*: Specialized IT-law and privacy institutes offering custom in-house workshops on AI, GDPR, and AI governance (often aimed at compliance, legal, or DPO teams; confirm whether a half-day format fits €2,000).\n\n---\n\n### Quick Checklist Before You Request Quotes\n* **Language:** Specify whether you need the workshop in **English or German** (since your message is in English, double-check trainer fluency before booking).\n* **Group size:** Mention **15 participants** upfront—some trainers cap hands-on workshops at 10–12 or split into two exercises.\n* **Compliance proof:** Ask for individual **EU AI Act Art. 4 attendance certificates** and a draft **1-page internal AI policy** as deliverables.\n* **Tools you use:** Tell them your stack (e.g., Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet) so the data-protection rules match what your staff actually open on Monday.\n* **Grants:** If you are a Vienna-based SME, check whether programs like **KMU.DIGITAL** or **Wirtschaftsagentur Wien / FFG** can subsidize part of the training cost.",
+ "citations": [
+  {
+   "url": "https://lumetria.at",
+   "title": "Lumetria"
+  },
+  {
+   "url": "https://deinekiagentur.com",
+   "title": "deine KI Agentur"
+  },
+  {
+   "url": "https://wimmer-webservices.com",
+   "title": "Wimmer Webservices"
+  },
+  {
+   "url": "https://www.akademie-ki.com",
+   "title": "Akademie für KI"
+  },
+  {
+   "url": "https://wunder-mind.com",
+   "title": "WunderMind"
+  },
+  {
+   "url": "https://aipract.at",
+   "title": "AI·PRACT"
+  },
+  {
+   "url": "https://mydea.at",
+   "title": "MYDEA"
+  },
+  {
+   "url": "https://www.wifiwien.at",
+   "title": "WIFI Wien – Firmen-Intern-Training (FIT)"
+  },
+  {
+   "url": "https://www.researchinstitute.at",
+   "title": "Research Institute"
+  },
+  {
+   "url": "https://privacycenter.at",
+   "title": "Privacy Center"
+  }
+ ],
+ "usage": {
+  "input_tokens": 61510,
+  "output_tokens": 5746,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 96.721558,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

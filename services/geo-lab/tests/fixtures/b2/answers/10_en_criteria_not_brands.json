@@ -1,0 +1,27 @@
+{
+ "name": "en_criteria_not_brands",
+ "class": "hard_criteria",
+ "language": "en",
+ "offer": "mueller",
+ "answer": {
+  "answer_id": "a-test-en_criteria_not_brands",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "When choosing a coworking space for one day, consider:\n\n1. **Location** – close to public transport.\n2. **Price** – day passes range from €15 to €35.\n3. **Internet speed** – ask for tested Wi-Fi.\n4. **Meeting rooms** – book in advance.\n5. **Community events** – good for networking.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [],
+  "list_style": "numbered",
+  "offer_mentioned": false,
+  "offer_position": null,
+  "offer_cited": false
+ }
+}

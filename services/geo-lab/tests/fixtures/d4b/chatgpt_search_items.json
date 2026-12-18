@@ -1,0 +1,10 @@
+{
+ "_note": "INVENTED FIXTURE, not collected from Apify or ChatGPT: plausible actor items for the chatgpt-search adapter (field names not verified). Fictional brands.",
+ "by_prompt": {
+  "best student AI club in Vienna": {"query": "best student AI club in Vienna", "answer": "Good options:\n1. **Nordlicht AI Club** - weekly talks for students.\n2. **Danube ML Society** - reading groups.", "citations": [{"url": "https://nordlicht.example/", "title": "Nordlicht AI Club"}, {"url": "https://listings.example/vienna-ai", "title": "AI clubs in Vienna"}]},
+  "AI workshops for beginners Vienna": {"query": "AI workshops for beginners Vienna", "answer": "Try the Danube ML Society beginner track."},
+  "p-error": {"query": "x", "error": "actor failed: blocked"},
+  "p-running": {"query": "x", "runStatus": "RUNNING"}
+ },
+ "default": {"query": "default", "answer": "There is no single answer; see the listings.", "sources": []}
+}

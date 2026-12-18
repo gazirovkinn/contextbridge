@@ -1,0 +1,699 @@
+{
+ "answer_id": "a-gemini-p04-r3",
+ "prompt_id": "p04",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 77,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 163,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Next Free Beginner Workshop",
+   "entity_id": "e491",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Next Free Beginner Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 216,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Upcoming",
+   "entity_id": "e563",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Closest Upcoming Date",
+   "url": null,
+   "source": "known_entity",
+   "offset": 253,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e58",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "NoCrastination",
+   "url": null,
+   "source": "known_entity",
+   "offset": 325,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Where: District Living, Donau-City-Straße 3, 1220 Vienna (just across the Danube near Kaisermühlen/VIC, ~10–15 min from WU)",
+   "url": null,
+   "source": "prose",
+   "offset": 410,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Donau-City-Straße",
+   "entity_id": "e492",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Where: District Living, Donau-City-Straße 3, 1220 Vienna (just across the Danube near Kaisermühlen/VIC, ~10–15 min from WU)",
+   "url": null,
+   "source": "prose",
+   "offset": 427,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Cost: Free (registration required via AllEvents, Eventbrite, the *NoCrastination Club* Meetup page, or nocrastination.app)",
+   "url": null,
+   "source": "prose",
+   "offset": 571,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Cost: Free (registration required via AllEvents, Eventbrite, the *NoCrastination Club* Meetup page, or nocrastination.app)",
+   "url": null,
+   "source": "prose",
+   "offset": 582,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Next Free Technical",
+   "entity_id": "e493",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Next Free Technical",
+   "url": null,
+   "source": "known_entity",
+   "offset": 940,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build *(AI Factory Austria – AI:AT)*",
+   "url": null,
+   "source": "prose",
+   "offset": 980,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build *(AI Factory Austria – AI:AT)*",
+   "url": null,
+   "source": "prose",
+   "offset": 988,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1006,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1578,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Where: WU Library & Learning Center, Welthandelsplatz 1, 1020 Vienna (directly on WU campus)",
+   "url": null,
+   "source": "prose",
+   "offset": 1699,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Where: WU Library & Learning Center, Welthandelsplatz 1, 1020 Vienna (directly on WU campus)",
+   "url": null,
+   "source": "prose",
+   "offset": 1729,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Digital Überall (Federal Free AI Workshops): Check digitalaustria.gv.at/kompetenzen/workshops.html for free 3-unit introductory AI workshops at Vienna adult-education centers (e.g., VHS/BFI) throughou",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2130,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS",
+   "entity_id": "e8",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "VHS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2320,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BFI",
+   "entity_id": "e39",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "BFI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Student-specific follow-up at WU: AI Society Vienna (aisocietyvienna.tech) is the student AI society based at WU; their December hackathon ran on Dec 11, and WS 2026/27 membership applications remain ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2391,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://luma.com/spacexai-vienna"
+ ],
+ "cited_domains": [
+  "luma.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "As",
+   0
+  ],
+  [
+   "December",
+   8
+  ],
+  [
+   "WU-campus AI",
+   37
+  ],
+  [
+   "Dec",
+   77
+  ],
+  [
+   "Dec",
+   88
+  ],
+  [
+   "The",
+   117
+  ],
+  [
+   "AI",
+   133
+  ],
+  [
+   "Vienna",
+   151
+  ],
+  [
+   "WU",
+   163
+  ],
+  [
+   "December",
+   189
+  ],
+  [
+   "Next Free Beginner Workshop",
+   216
+  ],
+  [
+   "Closest Upcoming Date",
+   245
+  ],
+  [
+   "AI Workshop for Beginners",
+   270
+  ],
+  [
+   "AI",
+   301
+  ],
+  [
+   "NoCrastination",
+   325
+  ],
+  [
+   "When",
+   346
+  ],
+  [
+   "Tuesday",
+   354
+  ],
+  [
+   "December",
+   363
+  ],
+  [
+   "PM CET",
+   390
+  ],
+  [
+   "Where",
+   401
+  ],
+  [
+   "District Living",
+   410
+  ],
+  [
+   "Donau-City-Straße",
+   427
+  ],
+  [
+   "Vienna",
+   453
+  ],
+  [
+   "Danube",
+   477
+  ],
+  [
+   "Kaisermühlen",
+   489
+  ],
+  [
+   "VIC",
+   502
+  ],
+  [
+   "WU",
+   523
+  ],
+  [
+   "Cost",
+   531
+  ],
+  [
+   "Free",
+   539
+  ],
+  [
+   "AllEvents",
+   571
+  ],
+  [
+   "Eventbrite",
+   582
+  ],
+  [
+   "NoCrastination Club",
+   599
+  ],
+  [
+   "Meetup",
+   620
+  ],
+  [
+   "Details",
+   662
+  ],
+  [
+   "Beginner-friendly",
+   673
+  ],
+  [
+   "AI",
+   747
+  ],
+  [
+   "AI",
+   795
+  ],
+  [
+   "Confirm",
+   818
+  ],
+  [
+   "Vienna",
+   917
+  ],
+  [
+   "Next Free Technical",
+   940
+  ],
+  [
+   "Hands-On Workshop",
+   962
+  ],
+  [
+   "Kode",
+   982
+  ],
+  [
+   "Kekse & Build",
+   988
+  ],
+  [
+   "AI Factory Austria",
+   1006
+  ],
+  [
+   "AI",
+   1027
+  ],
+  [
+   "AT",
+   1030
+  ],
+  [
+   "When",
+   1039
+  ],
+  [
+   "Wednesday",
+   1047
+  ],
+  [
+   "December",
+   1058
+  ],
+  [
+   "AM",
+   1082
+  ],
+  [
+   "PM CET",
+   1092
+  ],
+  [
+   "Where",
+   1103
+  ],
+  [
+   "AI Factory Austria",
+   1112
+  ],
+  [
+   "AI",
+   1132
+  ],
+  [
+   "AT",
+   1135
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1140
+  ],
+  [
+   "Vienna",
+   1167
+  ],
+  [
+   "Neu Marx",
+   1175
+  ],
+  [
+   "Erdberg",
+   1186
+  ],
+  [
+   "WU",
+   1211
+  ],
+  [
+   "Cost",
+   1219
+  ],
+  [
+   "Free",
+   1227
+  ],
+  [
+   "Eventbrite",
+   1233
+  ],
+  [
+   "Almost",
+   1282
+  ],
+  [
+   "Details",
+   1347
+  ],
+  [
+   "Two",
+   1358
+  ],
+  [
+   "AI",
+   1371
+  ],
+  [
+   "Google",
+   1428
+  ],
+  [
+   "Directly",
+   1505
+  ],
+  [
+   "WU Campus",
+   1517
+  ],
+  [
+   "Hackathon Format",
+   1528
+  ],
+  [
+   "Grok Build Hackathon Vienna",
+   1548
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   1578
+  ],
+  [
+   "SpaceXSI Vienna",
+   1606
+  ],
+  [
+   "When",
+   1628
+  ],
+  [
+   "Friday",
+   1636
+  ],
+  [
+   "December",
+   1644
+  ],
+  [
+   "AM",
+   1669
+  ],
+  [
+   "PM CET",
+   1679
+  ],
+  [
+   "Where",
+   1690
+  ],
+  [
+   "WU Library & Learning Center",
+   1699
+  ],
+  [
+   "Welthandelsplatz",
+   1729
+  ],
+  [
+   "Vienna",
+   1754
+  ],
+  [
+   "WU",
+   1774
+  ],
+  [
+   "Cost",
+   1789
+  ],
+  [
+   "Free",
+   1797
+  ],
+  [
+   "Details",
+   1903
+  ],
+  [
+   "More",
+   1914
+  ],
+  [
+   "AI",
+   2038
+  ],
+  [
+   "Other",
+   2090
+  ],
+  [
+   "December",
+   2118
+  ],
+  [
+   "Digital Überall",
+   2134
+  ],
+  [
+   "Federal Free AI Workshops",
+   2151
+  ],
+  [
+   "Check",
+   2181
+  ],
+  [
+   "AI",
+   2266
+  ],
+  [
+   "Vienna",
+   2282
+  ],
+  [
+   "VHS",
+   2320
+  ],
+  [
+   "BFI",
+   2324
+  ],
+  [
+   "Student-specific",
+   2355
+  ],
+  [
+   "WU",
+   2385
+  ],
+  [
+   "AI Society Vienna",
+   2393
+  ],
+  [
+   "AI",
+   2453
+  ],
+  [
+   "WU",
+   2473
+  ],
+  [
+   "December",
+   2483
+  ],
+  [
+   "Dec",
+   2509
+  ],
+  [
+   "WS",
+   2521
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* Student-specific follow-up at WU: AI Society Vienna (aisocietyvienna.tech) is the student AI society based at WU; their December hackathon ran on Dec 11, and WS 2026/27 membership applications remain open for future student workshops.",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

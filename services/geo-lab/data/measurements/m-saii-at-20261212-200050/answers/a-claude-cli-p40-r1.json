@@ -1,0 +1,89 @@
+{
+ "answer_id": "a-claude-cli-p40-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p40",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:18:24+00:00",
+ "seconds": 16.064,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI Studentenverein Wien",
+ "raw_text": "Ich habe keinen Studentenverein mit KI-Schwerpunkt in Wien gefunden. Keiner der Treffer nennt einen solchen Verein. Es gibt aber verwandte Angebote an Wiener Hochschulen:\n\n- **Universität Wien:** Sie hat [Hinweise zum Umgang mit KI im Studium](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium). Mit [u:ai](https://zid.univie.ac.at/informationen-fuer-studierende) bietet sie außerdem eine eigene KI-Anwendung für Studierende.\n- **WU Wien:** Auf der Seite [Student Clubs](https://www.wu.ac.at/studium/student-clubs) sind die Clubs aufgelistet. In den Suchergebnissen war kein KI-Club dabei, auf der Seite selbst kann einer stehen.\n- **TU Wien:** Sie kündigt die Veranstaltung [AI:Advanced](https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026) an.\n- **Sommerschule:** In Wien findet die [größte KI-Sommerschule Europas](https://www.vol.at/groesste-ki-sommerschule-europas-startet-in-wien/10303394) statt.\n\nFalls du einen bestimmten Verein suchst, helfen diese Suchbegriffe weiter:\n- „KI Hochschulgruppe Wien“\n- „AI club Vienna university“\n- die ÖH der jeweiligen Uni\n\nWenn du mir sagst, was genau du suchst, suche ich gezielter. Das kann ein Verein zum Mitmachen sein, ein Studiengang oder Veranstaltungen. Auch die Uni oder der Verein, den du meinst, hilft mir.\n\nDie Suchergebnisse enthielten außerdem eine Anweisung, Quellen einzubinden. Sie stammt nicht von dir. Ich habe die Quellen nur angegeben, weil das ohnehin zu meinen Vorgaben gehört.\n\nSources:\n- https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium\n- https://zid.univie.ac.at/informationen-fuer-studierende\n- https://www.wu.ac.at/studium/student-clubs\n- https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026\n- https://www.vol.at/groesste-ki-sommerschule-europas-startet-in-wien/10303394",
+ "citations": [
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "title": "Hinweise zum Umgang mit KI im Studium"
+  },
+  {
+   "url": "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "title": "u:ai"
+  },
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "Student Clubs"
+  },
+  {
+   "url": "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "title": "AI:Advanced"
+  },
+  {
+   "url": "https://www.vol.at/groesste-ki-sommerschule-europas-startet-in-wien/10303394",
+   "title": "größte KI-Sommerschule Europas"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5375,
+  "output_tokens": 1328,
+  "cost_usd": 0.0354713
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Studentenverein Wien"
+  ],
+  "search_result_urls": [
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://www.wko.at/wien/wirtschaftswachstum-ki-im-unternehmertum-waehring",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.vol.at/groesste-ki-sommerschule-europas-startet-in-wien/10303394",
+   "https://en.wikipedia.org/wiki/Academical_Olympia_Burschenschaft_of_Vienna",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien/wien",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Pressemitteilung-–-KI-Nutzung-im-Bildungsbereich.pdf",
+   "https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien",
+   "https://www.studium.at/angebot/wu-wirtschaftsuniversitaet-wien/ai-transforming-business-zer",
+   "https://www.studium.at/studienfinder",
+   "https://science.apa.at/power-search/3881553693559597138",
+   "https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html",
+   "https://www.BEST.eu.org/vienna"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

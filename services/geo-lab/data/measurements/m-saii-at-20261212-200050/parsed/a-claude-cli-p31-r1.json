@@ -1,0 +1,935 @@
+{
+ "answer_id": "a-claude-cli-p31-r1",
+ "prompt_id": "p31",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WIFI (WKO): Das WIFI bietet den KI-Führerschein an. Er soll laut WKO die AI-Act-Anforderungen an die KI-Kompetenz abdecken und lässt sich nachweisen. Die Seite stammt von 2025. Prüfen Sie daher, ob In",
+   "url": "https://www.wko.at/wien/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+   "source": "bulleted",
+   "offset": 310,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 473,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e313",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Inhalt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 570,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO unter Schulungen und Weiterbildungen",
+   "entity_id": "e418",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WIFI (WKO): Das WIFI bietet den KI-Führerschein an. Er soll laut WKO die AI-Act-Anforderungen an die KI-Kompetenz abdecken und lässt sich nachweisen. Die Seite stammt von 2025. Prüfen Sie daher, ob In",
+   "url": "https://www.wko.at/digitalisierung/ki-guidelines/schulungen-und-weiterbildungen",
+   "source": "bulleted",
+   "offset": 653,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV SÜD Akademie",
+   "entity_id": "e40",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie: Das Seminar Datenschutz & AI Act behandelt Risikoklassen, DSGVO-Grundlagen und ein Handlungskonzept. Es gibt es als Inhouse-Seminar bei Ihnen vor Ort.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 778,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz & AI Act",
+   "entity_id": "e166",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie: Das Seminar Datenschutz & AI Act behandelt Risikoklassen, DSGVO-Grundlagen und ein Handlungskonzept. Es gibt es als Inhouse-Seminar bei Ihnen vor Ort.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "source": "bulleted",
+   "offset": 814,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ExperTeach",
+   "entity_id": "e92",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ExperTeach (Wien): Der Einstiegskurs für Anwender zielt auf die KI-Kompetenz nach AI Act.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1053,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz nach AI Act",
+   "entity_id": "e419",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "ExperTeach (Wien): Der Einstiegskurs für Anwender zielt auf die KI-Kompetenz nach AI Act.",
+   "url": "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-KompetenznachEUA_AIAC.pdf",
+   "source": "bulleted",
+   "offset": 1123,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI",
+   "entity_id": "e39",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "BFI: Das BFI Oberösterreich hat einen 8-stündigen Workshop für alle Abteilungen. Fragen Sie nach, ob das BFI Wien etwas Ähnliches anbietet.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1238,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e59",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Haufe Akademie: Sie bietet KI-Inhouse-Schulungen für verschiedene Kompetenzstufen an. Die Abrechnung läuft meist über einen Tagessatz, der in der Regel für höchstens 12 Teilnehmende gilt. Bei 40 Perso",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1442,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Inhouse-Schulungen",
+   "entity_id": "e420",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Haufe Akademie: Sie bietet KI-Inhouse-Schulungen für verschiedene Kompetenzstufen an. Die Abrechnung läuft meist über einen Tagessatz, der in der Regel für höchstens 12 Teilnehmende gilt. Bei 40 Perso",
+   "url": "https://www.haufe-akademie.de/ki-inhouse",
+   "source": "bulleted",
+   "offset": 1475,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2017,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2138,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Datenschutz: Die DSGVO gilt zusätzlich zum AI Act, sobald personenbezogene Daten in KI-Tools landen (WKO Wien). Bitten Sie um konkrete Do's und Don'ts für Ihre eingesetzten Tools.",
+   "url": "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "source": "numbered",
+   "offset": 2155,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2475,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Nachweis: Fragen Sie nach einer Teilnahmebestätigung oder einem Zertifikat. Das hilft bei der Dokumentation.",
+   "url": null,
+   "source": "numbered",
+   "offset": 2542,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Rechtlicher Hintergrund",
+   "entity_id": "e168",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Rechtlicher Hintergrund",
+   "url": null,
+   "source": "headings",
+   "offset": 2659,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IHK-Seite",
+   "entity_id": "e422",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Die Quellen sind sich nicht ganz einig. Die WKO sagt, die Pflicht zur KI-Kompetenz gelte für alle Unternehmen, unabhängig von Größe und Risikoeinstufung. Eine IHK-Seite betont, dass Art. 4 keine exter",
+   "url": "https://www.ihk.de/bodensee-oberschwaben/innovation/e-commerce-und-e-business/kuenstliche-intelligenz/ai-act-verpflichtet-6785586",
+   "source": "prose",
+   "offset": 2929,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3085,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TÜV",
+   "entity_id": "e161",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Die Quellen sind sich nicht ganz einig. Die WKO sagt, die Pflicht zur KI-Kompetenz gelte für alle Unternehmen, unabhängig von Größe und Risikoeinstufung. Eine IHK-Seite betont, dass Art. 4 keine exter",
+   "url": "https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act",
+   "source": "prose",
+   "offset": 3186,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Wirtschaftsagentur Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3615,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mein Vorschlag",
+   "entity_id": "e134",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag",
+   "url": null,
+   "source": "headings",
+   "offset": 3646,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 310,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wko.at/wien/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+  "https://www.wko.at/digitalisierung/ki-guidelines/schulungen-und-weiterbildungen",
+  "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+  "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-KompetenznachEUA_AIAC.pdf",
+  "https://www.bfi-ooe.at/de/kurssuche/2026wewe176201.pdf",
+  "https://www.haufe-akademie.de/ki-inhouse",
+  "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+  "https://www.ihk.de/bodensee-oberschwaben/innovation/e-commerce-und-e-business/kuenstliche-intelligenz/ai-act-verpflichtet-6785586",
+  "https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act",
+  "https://www.wko.at/stmk/kostenlose-online-ki-basisschulung"
+ ],
+ "cited_domains": [
+  "wko.at",
+  "tuvsud.com",
+  "experteach.eu",
+  "bfi-ooe.at",
+  "haufe-akademie.de",
+  "ihk.de",
+  "consulting.tuv.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Anbieter",
+   35
+  ],
+  [
+   "Für",
+   54
+  ],
+  [
+   "Beschäftigte",
+   61
+  ],
+  [
+   "Wien",
+   77
+  ],
+  [
+   "Anbieter",
+   102
+  ],
+  [
+   "Frage",
+   114
+  ],
+  [
+   "Die Angaben",
+   121
+  ],
+  [
+   "Anbieterseiten",
+   162
+  ],
+  [
+   "Inhalte",
+   185
+  ],
+  [
+   "Preise",
+   194
+  ],
+  [
+   "Termine",
+   205
+  ],
+  [
+   "Sie",
+   220
+  ],
+  [
+   "Mögliche Anbieter",
+   253
+  ],
+  [
+   "WIFI",
+   276
+  ],
+  [
+   "WKO",
+   282
+  ],
+  [
+   "Das WIFI",
+   290
+  ],
+  [
+   "KI-Führerschein",
+   311
+  ],
+  [
+   "Er",
+   424
+  ],
+  [
+   "WKO",
+   437
+  ],
+  [
+   "AI-Act-Anforderungen",
+   445
+  ],
+  [
+   "KI-Kompetenz",
+   473
+  ],
+  [
+   "Die Seite",
+   522
+  ],
+  [
+   "Prüfen Sie",
+   549
+  ],
+  [
+   "Inhalt",
+   570
+  ],
+  [
+   "Preis",
+   581
+  ],
+  [
+   "Eine Übersicht",
+   606
+  ],
+  [
+   "Angebote",
+   630
+  ],
+  [
+   "WKO",
+   654
+  ],
+  [
+   "Schulungen",
+   664
+  ],
+  [
+   "Weiterbildungen",
+   679
+  ],
+  [
+   "TÜV SÜD Akademie",
+   782
+  ],
+  [
+   "Das Seminar",
+   802
+  ],
+  [
+   "Datenschutz & AI Act",
+   815
+  ],
+  [
+   "Risikoklassen",
+   945
+  ],
+  [
+   "DSGVO-Grundlagen",
+   960
+  ],
+  [
+   "Handlungskonzept",
+   985
+  ],
+  [
+   "Es",
+   1003
+  ],
+  [
+   "Inhouse-Seminar",
+   1018
+  ],
+  [
+   "Ihnen",
+   1038
+  ],
+  [
+   "Ort",
+   1048
+  ],
+  [
+   "ExperTeach",
+   1057
+  ],
+  [
+   "Wien",
+   1069
+  ],
+  [
+   "Der Einstiegskurs",
+   1078
+  ],
+  [
+   "Anwender",
+   1100
+  ],
+  [
+   "KI-Kompetenz",
+   1124
+  ],
+  [
+   "AI Act",
+   1142
+  ],
+  [
+   "BFI",
+   1242
+  ],
+  [
+   "Das BFI Oberösterreich",
+   1249
+  ],
+  [
+   "Workshop",
+   1295
+  ],
+  [
+   "Abteilungen",
+   1370
+  ],
+  [
+   "Fragen Sie",
+   1383
+  ],
+  [
+   "BFI Wien",
+   1407
+  ],
+  [
+   "Ähnliches",
+   1422
+  ],
+  [
+   "Haufe Akademie",
+   1446
+  ],
+  [
+   "Sie",
+   1464
+  ],
+  [
+   "KI-Inhouse-Schulungen",
+   1476
+  ],
+  [
+   "Kompetenzstufen",
+   1558
+  ],
+  [
+   "Die Abrechnung",
+   1578
+  ],
+  [
+   "Tagessatz",
+   1616
+  ],
+  [
+   "Regel",
+   1638
+  ],
+  [
+   "Teilnehmende",
+   1661
+  ],
+  [
+   "Bei",
+   1680
+  ],
+  [
+   "Personen",
+   1687
+  ],
+  [
+   "Sie",
+   1704
+  ],
+  [
+   "Gruppen",
+   1726
+  ],
+  [
+   "Terminen",
+   1739
+  ],
+  [
+   "Worauf Sie",
+   1761
+  ],
+  [
+   "Auswahl",
+   1780
+  ],
+  [
+   "Praxisbezug",
+   1809
+  ],
+  [
+   "Personalarbeit",
+   1825
+  ],
+  [
+   "Fragen Sie",
+   1843
+  ],
+  [
+   "Beispielen",
+   1859
+  ],
+  [
+   "Stellenausschreibungen",
+   1874
+  ],
+  [
+   "Bewerbungsprozess",
+   1898
+  ],
+  [
+   "Mitarbeitergesprächen",
+   1917
+  ],
+  [
+   "Zeugnissen",
+   1940
+  ],
+  [
+   "HR-Auswertungen",
+   1955
+  ],
+  [
+   "Bei Bewerber",
+   1972
+  ],
+  [
+   "Beschäftigtendaten",
+   1990
+  ],
+  [
+   "Datenschutz",
+   2017
+  ],
+  [
+   "Datenschutz",
+   2052
+  ],
+  [
+   "Die DSGVO",
+   2067
+  ],
+  [
+   "AI Act",
+   2097
+  ],
+  [
+   "Daten",
+   2129
+  ],
+  [
+   "KI-Tools",
+   2138
+  ],
+  [
+   "WKO Wien",
+   2156
+  ],
+  [
+   "Bitten Sie",
+   2240
+  ],
+  [
+   "Do",
+   2263
+  ],
+  [
+   "Don'ts",
+   2272
+  ],
+  [
+   "Ihre",
+   2283
+  ],
+  [
+   "Tools",
+   2301
+  ],
+  [
+   "Gruppen",
+   2313
+  ],
+  [
+   "Vorwissen",
+   2326
+  ],
+  [
+   "Der AI Act",
+   2339
+  ],
+  [
+   "Standardschulung",
+   2365
+  ],
+  [
+   "Der Inhalt",
+   2387
+  ],
+  [
+   "Vorkenntnissen der Beschäftigten",
+   2410
+  ],
+  [
+   "Getrennte Gruppen",
+   2451
+  ],
+  [
+   "HR",
+   2475
+  ],
+  [
+   "Führungskräfte",
+   2479
+  ],
+  [
+   "Beschäftigte",
+   2505
+  ],
+  [
+   "Nachweis",
+   2547
+  ],
+  [
+   "Fragen Sie",
+   2559
+  ],
+  [
+   "Teilnahmebestätigung",
+   2581
+  ],
+  [
+   "Zertifikat",
+   2613
+  ],
+  [
+   "Das",
+   2625
+  ],
+  [
+   "Dokumentation",
+   2643
+  ],
+  [
+   "Rechtlicher Hintergrund\n\nDie Quellen",
+   2662
+  ],
+  [
+   "Die WKO",
+   2727
+  ],
+  [
+   "Pflicht",
+   2745
+  ],
+  [
+   "KI-Kompetenz",
+   2757
+  ],
+  [
+   "Unternehmen",
+   2785
+  ],
+  [
+   "Größe",
+   2814
+  ],
+  [
+   "Risikoeinstufung",
+   2824
+  ],
+  [
+   "Eine",
+   2924
+  ],
+  [
+   "IHK-Seite",
+   2930
+  ],
+  [
+   "Art",
+   3085
+  ],
+  [
+   "Schulung",
+   3106
+  ],
+  [
+   "Außerdem",
+   3125
+  ],
+  [
+   "Abschwächung der Formulierung",
+   3143
+  ],
+  [
+   "Gespräch",
+   3176
+  ],
+  [
+   "TÜV",
+   3187
+  ],
+  [
+   "Klären Sie",
+   3273
+  ],
+  [
+   "Stand",
+   3298
+  ],
+  [
+   "Ihrer Rechtsberatung",
+   3308
+  ],
+  [
+   "KI-Servicestelle der RTR",
+   3338
+  ],
+  [
+   "Förderung\n\nEine Förderung",
+   3368
+  ],
+  [
+   "Wiener Unternehmen",
+   3398
+  ],
+  [
+   "Die",
+   3442
+  ],
+  [
+   "KI-Basisschulung der WKO",
+   3457
+  ],
+  [
+   "Betriebe",
+   3507
+  ],
+  [
+   "Fragen Sie",
+   3578
+  ],
+  [
+   "WKO Wien",
+   3597
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   3615
+  ],
+  [
+   "Mein Vorschlag\n\nHolen Sie",
+   3649
+  ],
+  [
+   "Anbietern",
+   3683
+  ],
+  [
+   "Beispiel WIFI",
+   3698
+  ],
+  [
+   "TÜV SÜD",
+   3713
+  ],
+  [
+   "Angebot",
+   3745
+  ],
+  [
+   "Inhouse-Schulung",
+   3762
+  ],
+  [
+   "Schicken Sie",
+   3784
+  ],
+  [
+   "Briefing",
+   3808
+  ],
+  [
+   "Ihren Tools",
+   3821
+  ],
+  [
+   "HR-Anwendungsfällen",
+   3838
+  ],
+  [
+   "Teamgröße",
+   3866
+  ],
+  [
+   "Dann",
+   3881
+  ],
+  [
+   "Sie",
+   3892
+  ],
+  [
+   "Ihren Arbeitsalltag",
+   3922
+  ],
+  [
+   "Wenn Sie",
+   3952
+  ],
+  [
+   "Ihre Tools",
+   3965
+  ],
+  [
+   "Anwendungsfälle",
+   3996
+  ],
+  [
+   "Ihnen",
+   4033
+  ],
+  [
+   "Briefing",
+   4048
+  ],
+  [
+   "Anfrage",
+   4065
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

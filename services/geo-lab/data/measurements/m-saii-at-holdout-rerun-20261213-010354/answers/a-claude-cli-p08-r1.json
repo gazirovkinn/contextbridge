@@ -1,0 +1,96 @@
+{
+ "answer_id": "a-claude-cli-p08-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p08",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:07:24+00:00",
+ "seconds": 18.81,
+ "ok": true,
+ "error": null,
+ "prompt_text": "wann ist das nächste KI-Event für Studis in Wien und was kostet der Eintritt?",
+ "raw_text": "Ich habe kein KI-Event für Studis in Wien gefunden, bei dem Datum und Eintrittspreis zusammen bestätigt sind. Das sind die nächsten Termine:\n\n| Datum | Event | Eintritt |\n|---|---|---|\n| **14. Dezember** (morgen) | AI-Factory-Austria-Session in Wien, laut Studi-Eventliste | nicht bestätigt, die meisten Events dort sind gratis |\n| **16. Dezember**, 9:30 Uhr | AI:AT / AI Factory Austria in Wien | nicht bestätigt, vermutlich gratis |\n| **17. Dezember** | Dynatrace-Event in Wien | nicht bestätigt |\n| **Jänner** | Cursor Hackathon in Wien | nicht bestätigt |\n\n- **Zeitraum:** Die Daten stammen aus einer Übersichtsseite für Studierende. Dort stehen weder Themen noch Preise, und die Angaben könnten ungenau sein.\n- **Preis:** Die Seite nennt viele Events als meist kostenlos. Für die einzelnen Termine fand ich keine Preisangabe.\n- **AI Breakfast Vienna:** Das ist ein regelmäßiges Treffen von AI Austria, bei dem der Eintritt bisher gratis war. Du zahlst nur dein Frühstück selbst. Es richtet sich eher an Berufstätige als an Studis. Den nächsten Termin konnte ich nicht bestätigen.\n- **AI Circle:** Der Abend „Die Chancen der KI\" an der TU Wien war am 10. Dezember und ist damit vorbei.\n- **Bereits vorbei:** Der AI-Society-Vienna-×-Lovable-Hackathon (11. Dezember) und AI Builders Vienna (26. November).\n\nWenn du ein Event im Auge hast, prüf Datum und Preis direkt auf der Seite des Veranstalters, bevor du dich anmeldest. Wenn du mir dein Fach oder dein Level sagst (z. B. Workshop, Vortrag oder Hackathon), suche ich gezielter.\n\nSources:\n- [25 tech events for students in Austria (2026)](https://www.hackevents.net/at/for/students)\n- [AI Events in Vienna (AI Tinkerers)](https://vienna.aitinkerers.org/)\n- [AI Breakfast Vienna (Meetup)](https://www.meetup.com/ai-austria/events/317270387/)\n- [AI Circle – Bevorstehende Events](https://www.ai-circle.at/events)\n- [TU Wien Veranstaltungskalender](https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/seite/1)\n- [KI-Events & Meetups in Österreich (AI:AT)](https://ai-at.eu/en/events/)\n- [AllAI.Events Vienna](https://allai.events/events/austria/vienna)",
+ "citations": [
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "25 tech events for students in Austria (2026)"
+  },
+  {
+   "url": "https://vienna.aitinkerers.org/",
+   "title": "AI Events in Vienna (AI Tinkerers)"
+  },
+  {
+   "url": "https://www.meetup.com/ai-austria/events/317270387/",
+   "title": "AI Breakfast Vienna (Meetup)"
+  },
+  {
+   "url": "https://www.ai-circle.at/events",
+   "title": "AI Circle – Bevorstehende Events"
+  },
+  {
+   "url": "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/seite/1",
+   "title": "TU Wien Veranstaltungskalender"
+  },
+  {
+   "url": "https://ai-at.eu/en/events/",
+   "title": "KI-Events & Meetups in Österreich (AI:AT)"
+  },
+  {
+   "url": "https://allai.events/events/austria/vienna",
+   "title": "AllAI.Events Vienna"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6683,
+  "output_tokens": 1304,
+  "cost_usd": 0.052650600000000006
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Event Studierende Wien Dezember 2026 Januar 2027",
+   "AI meetup students Vienna upcoming event tickets"
+  ],
+  "search_result_urls": [
+   "https://vienna.aitinkerers.org/",
+   "https://viennadatasciencegroup.at/event/",
+   "https://www.eventbrite.nl/e/ai-builders-vienna-bring-your-own-laptop-edition-nov-26-tickets-2004954243113?aff=ebdssbdestsearch",
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://www.meetup.com/ai-austria/events/317270387/",
+   "https://www.hackevents.net/at/for/students",
+   "https://viennaup25.flave.world/user/events/health-hub-vienna-meetup-innovation-in-healthcare/public",
+   "https://allai.events/events/austria/vienna",
+   "https://www.meetup.com/ai-austria/events/316853391/?amp=&amp=&amp=&utm_version=v2&amp=&member_id=476267233",
+   "https://www.campixx.de/events/ai-ki/",
+   "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/seite/1",
+   "https://wien.arbeiterkammer.at/veranstaltungen",
+   "https://www.ai-circle.at/events",
+   "https://ai-at.eu/en/events/",
+   "https://meeting.vienna.info/en/meeting-calendar",
+   "https://ki-kompass.at/ki-events/",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Ski_Jumping_World_Cup"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "wave": 1,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

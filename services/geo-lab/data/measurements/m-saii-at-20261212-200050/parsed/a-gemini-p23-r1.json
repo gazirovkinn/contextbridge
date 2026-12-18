@@ -1,0 +1,1373 @@
+{
+ "answer_id": "a-gemini-p23-r1",
+ "prompt_id": "p23",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Center for Teaching and Learning",
+   "entity_id": "e657",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Uni Wien (u:ai, UB & CTL): Mit deinem u:account kannst du unter uai.univie.ac.at verschiedene Sprachmodelle, Dokumentenanalysen und Bildtools kostenlos nutzen (monatliches Gratis-Guthaben). Über u:ris",
+   "url": null,
+   "source": "bulleted",
+   "offset": 922,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien & BOKU",
+   "entity_id": "e658",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TU Wien & BOKU: Beide stellen Studierenden ebenfalls geschützte Academic AI-Zugänge zur Verfügung. An der TU Wien lohnt sich für Tech-Interessierte zudem ein Blick auf Events des i2c (Innovation Incub",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1115,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "An der TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1227,
+   "alt_names": []
+  },
+  {
+   "name_raw": "i2c",
+   "entity_id": "e659",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien & BOKU: Beide stellen Studierenden ebenfalls geschützte Academic AI-Zugänge zur Verfügung. An der TU Wien lohnt sich für Tech-Interessierte zudem ein Blick auf Events des i2c (Innovation Incub",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1304,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Innovation Club",
+   "entity_id": "e207",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien & BOKU: Beide stellen Studierenden ebenfalls geschützte Academic AI-Zugänge zur Verfügung. An der TU Wien lohnt sich für Tech-Interessierte zudem ein Blick auf Events des i2c (Innovation Incub",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1365,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUWIC",
+   "entity_id": "e458",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TUWIC",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1392,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU Wien: Das Competence Center for Applied AI und das Innovation Office veranstalten regelmäßig interdisziplinäre Formate (z. B. den *AI in Action Hackathon*), die oft auch für Studierende anderer Uni",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1402,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Competence Center for Applied AI",
+   "entity_id": "e660",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU Wien: Das Competence Center for Applied AI und das Innovation Office veranstalten regelmäßig interdisziplinäre Formate (z. B. den *AI in Action Hackathon*), die oft auch für Studierende anderer Uni",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1421,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Innovation Office",
+   "entity_id": "e97",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU Wien: Das Competence Center for Applied AI und das Innovation Office veranstalten regelmäßig interdisziplinäre Formate (z. B. den *AI in Action Hackathon*), die oft auch für Studierende anderer Uni",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1466,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1530,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH / Studienvertretung",
+   "entity_id": "e661",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Tipp für alle Unis: Frag auch bei deiner ÖH / Studienvertretung nach – viele Fachschaften organisieren zu Semesterbeginn oder vor Seminararbeits-Phasen lockere Peer-Workshops.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1680,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1682,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech): Eine von Studierenden (ursprünglich an der WU) gegründete Initiative, die genau dafür da ist, KI praxisnah und ohne tiefes Vorwissen verständlich zu machen. E",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1872,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e5",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI & Coffee / AI Austria (AI Breakfast & AI Afterwork): Sehr lockere, kostenlose Treffen in Wiener Cafés oder Event-Spaces (aktuelle Termine findest du meist über Meetup.com, Luma / lu.ma oder den Eve",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2199,
+   "alt_names": [
+    "AI Austria"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Meetup.com",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2370,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2386,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "„Digital Überall“ (Digital Austria): Über diese Bundesinitiative finden in Wien laufend kostenlose, ca. 3-stündige Präsenz-Workshops für Erwachsene ohne Vorkenntnisse statt (inkl. Praxisübungen zu Cha",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2642,
+   "alt_names": [
+    "Digital Austria"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2849,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2883,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Büchereien Wien & VHS",
+   "entity_id": "e84",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Büchereien Wien & VHS / AK Wien: Die Büchereien Wien veranstalten regelmäßig kostenlose Events zu Medien- und Digitalkompetenz. Falls du einen Praxis-Kurs an der VHS Wien (z. B. *„KI zum Ausprobieren“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3020,
+   "alt_names": [
+    "AK Wien:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Büchereien Wien",
+   "entity_id": "e208",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Büchereien Wien & VHS / AK Wien: Die Büchereien Wien veranstalten regelmäßig kostenlose Events zu Medien- und Digitalkompetenz. Falls du einen Praxis-Kurs an der VHS Wien (z. B. *„KI zum Ausprobieren“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3063,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Büchereien Wien & VHS / AK Wien: Die Büchereien Wien veranstalten regelmäßig kostenlose Events zu Medien- und Digitalkompetenz. Falls du einen Praxis-Kurs an der VHS Wien (z. B. *„KI zum Ausprobieren“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3192,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien-Bildungsgutschein / Digi-Bonus",
+   "entity_id": "e662",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Büchereien Wien & VHS / AK Wien: Die Büchereien Wien veranstalten regelmäßig kostenlose Events zu Medien- und Digitalkompetenz. Falls du einen Praxis-Kurs an der VHS Wien (z. B. *„KI zum Ausprobieren“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3283,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien-Bildungsgutschein",
+   "entity_id": "e36",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "AK Wien-Bildungsgutschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3285,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Allround-Chatbots",
+   "entity_id": "e209",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Allround-Chatbots (ChatGPT, Claude, Gemini – alle mit Gratis-Version):",
+   "url": null,
+   "source": "numbered",
+   "offset": 3752,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3785,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3793,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NotebookLM",
+   "entity_id": "e106",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "NotebookLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4097,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-gestützte Recherche",
+   "entity_id": "e663",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "KI-gestützte Recherche (z. B. Perplexity, Consensus, Elicit):",
+   "url": null,
+   "source": "numbered",
+   "offset": 4326,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Elicit",
+   "entity_id": "e467",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Elicit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4384,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 53,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 103,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Academic AI",
+   "entity_id": "e656",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Viele österreichische Hochschulen bieten über das gemeinsame Projekt Academic AI eigene, datenschutzkonforme KI-Plattformen an – und dazu passende Einsteiger-Workshops:",
+   "url": null,
+   "source": "prose",
+   "offset": 415,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Universitätsbibliothek",
+   "entity_id": "e160",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek",
+   "url": null,
+   "source": "known_entity",
+   "offset": 827,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 866,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Prompting &",
+   "entity_id": "e558",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "Prompting & Recherche",
+   "url": null,
+   "source": "known_entity",
+   "offset": 891,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 36,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 922,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://uai.univie.ac.at",
+  "https://aisocietyvienna.tech"
+ ],
+ "cited_domains": [
+  "uai.univie.ac.at",
+  "aisocietyvienna.tech"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In Wien",
+   0
+  ],
+  [
+   "Möglichkeiten",
+   38
+  ],
+  [
+   "KI-Tools",
+   53
+  ],
+  [
+   "Studierenden",
+   81
+  ],
+  [
+   "Vorkenntnisse",
+   103
+  ],
+  [
+   "Unis",
+   148
+  ],
+  [
+   "Wiener Communities",
+   180
+  ],
+  [
+   "Wo",
+   213
+  ],
+  [
+   "KI",
+   219
+  ],
+  [
+   "Wien",
+   225
+  ],
+  [
+   "A",
+   278
+  ],
+  [
+   "Direkt",
+   281
+  ],
+  [
+   "Wiener Universitäten",
+   295
+  ],
+  [
+   "Gratis-Zugang",
+   331
+  ],
+  [
+   "Viele",
+   346
+  ],
+  [
+   "Hochschulen",
+   368
+  ],
+  [
+   "Projekt",
+   407
+  ],
+  [
+   "Academic AI",
+   417
+  ],
+  [
+   "KI-Plattformen",
+   459
+  ],
+  [
+   "Einsteiger-Workshops",
+   497
+  ],
+  [
+   "Uni Wien",
+   523
+  ],
+  [
+   "UB & CTL",
+   541
+  ],
+  [
+   "Mit",
+   554
+  ],
+  [
+   "Sprachmodelle",
+   651
+  ],
+  [
+   "Dokumentenanalysen",
+   666
+  ],
+  [
+   "Bildtools",
+   689
+  ],
+  [
+   "Gratis-Guthaben",
+   729
+  ],
+  [
+   "Über",
+   747
+  ],
+  [
+   "Einsteiger-Webinare",
+   771
+  ],
+  [
+   "Erste Schritte",
+   794
+  ],
+  [
+   "Universitätsbibliothek",
+   827
+  ],
+  [
+   "UB",
+   851
+  ],
+  [
+   "AI Literacy",
+   866
+  ],
+  [
+   "Workshops",
+   880
+  ],
+  [
+   "Prompting & Recherche",
+   891
+  ],
+  [
+   "Center for Teaching",
+   924
+  ],
+  [
+   "Learning",
+   948
+  ],
+  [
+   "CTL",
+   958
+  ],
+  [
+   "Schreibworkshops",
+   965
+  ],
+  [
+   "KI",
+   985
+  ],
+  [
+   "Im Vorlesungsverzeichnis",
+   1003
+  ],
+  [
+   "Lehrveranstaltungen",
+   1058
+  ],
+  [
+   "KI",
+   1084
+  ],
+  [
+   "Studium",
+   1097
+  ],
+  [
+   "TU Wien & BOKU",
+   1119
+  ],
+  [
+   "Beide",
+   1137
+  ],
+  [
+   "Studierenden",
+   1151
+  ],
+  [
+   "Academic AI",
+   1187
+  ],
+  [
+   "Zugänge",
+   1201
+  ],
+  [
+   "Verfügung",
+   1213
+  ],
+  [
+   "An der TU Wien",
+   1224
+  ],
+  [
+   "Tech-Interessierte",
+   1254
+  ],
+  [
+   "Blick",
+   1283
+  ],
+  [
+   "Events",
+   1293
+  ],
+  [
+   "Innovation Incubation Center",
+   1311
+  ],
+  [
+   "TU Wien Innovation Club",
+   1367
+  ],
+  [
+   "TUWIC",
+   1392
+  ],
+  [
+   "WU Wien",
+   1406
+  ],
+  [
+   "Das",
+   1417
+  ],
+  [
+   "Competence Center for Applied AI",
+   1423
+  ],
+  [
+   "Innovation Office",
+   1468
+  ],
+  [
+   "Formate",
+   1530
+  ],
+  [
+   "B",
+   1542
+  ],
+  [
+   "AI",
+   1550
+  ],
+  [
+   "Action Hackathon",
+   1556
+  ],
+  [
+   "Studierende",
+   1593
+  ],
+  [
+   "Unis",
+   1613
+  ],
+  [
+   "Tipp",
+   1637
+  ],
+  [
+   "Unis",
+   1651
+  ],
+  [
+   "Frag",
+   1659
+  ],
+  [
+   "ÖH",
+   1682
+  ],
+  [
+   "Studienvertretung",
+   1687
+  ],
+  [
+   "Fachschaften",
+   1720
+  ],
+  [
+   "Semesterbeginn",
+   1749
+  ],
+  [
+   "Seminararbeits-Phasen",
+   1773
+  ],
+  [
+   "Peer-Workshops",
+   1803
+  ],
+  [
+   "B",
+   1825
+  ],
+  [
+   "Studentische Clubs",
+   1828
+  ],
+  [
+   "Meetups",
+   1856
+  ],
+  [
+   "Wien",
+   1867
+  ],
+  [
+   "AI Society Vienna",
+   1876
+  ],
+  [
+   "Eine",
+   1952
+  ],
+  [
+   "Studierenden",
+   1961
+  ],
+  [
+   "WU",
+   1995
+  ],
+  [
+   "Initiative",
+   2010
+  ],
+  [
+   "KI",
+   2046
+  ],
+  [
+   "Vorwissen",
+   2075
+  ],
+  [
+   "Es",
+   2109
+  ],
+  [
+   "Workshops",
+   2139
+  ],
+  [
+   "Studiums-Tools",
+   2152
+  ],
+  [
+   "Speaker Nights",
+   2168
+  ],
+  [
+   "Hackathons",
+   2187
+  ],
+  [
+   "AI & Coffee",
+   2203
+  ],
+  [
+   "AI Austria",
+   2217
+  ],
+  [
+   "AI Breakfast & AI Afterwork",
+   2229
+  ],
+  [
+   "Sehr",
+   2261
+  ],
+  [
+   "Treffen",
+   2286
+  ],
+  [
+   "Wiener Cafés",
+   2297
+  ],
+  [
+   "Event-Spaces",
+   2315
+  ],
+  [
+   "Termine",
+   2338
+  ],
+  [
+   "Meetup.com",
+   2370
+  ],
+  [
+   "Luma",
+   2386
+  ],
+  [
+   "Eventkalender",
+   2410
+  ],
+  [
+   "AI Austria",
+   2430
+  ],
+  [
+   "Du",
+   2445
+  ],
+  [
+   "Kaffee",
+   2478
+  ],
+  [
+   "Studierenden",
+   2522
+  ],
+  [
+   "Praktiker",
+   2539
+  ],
+  [
+   "Gespräch",
+   2559
+  ],
+  [
+   "C",
+   2575
+  ],
+  [
+   "Kostenlose Einsteiger-Workshops",
+   2578
+  ],
+  [
+   "Stadt",
+   2617
+  ],
+  [
+   "Uni-Bindung",
+   2629
+  ],
+  [
+   "Digital Überall",
+   2647
+  ],
+  [
+   "Digital Austria",
+   2665
+  ],
+  [
+   "Über",
+   2685
+  ],
+  [
+   "Bundesinitiative",
+   2696
+  ],
+  [
+   "Wien",
+   2723
+  ],
+  [
+   "Präsenz-Workshops",
+   2765
+  ],
+  [
+   "Erwachsene",
+   2789
+  ],
+  [
+   "Vorkenntnisse",
+   2805
+  ],
+  [
+   "Praxisübungen",
+   2832
+  ],
+  [
+   "ChatGPT",
+   2849
+  ],
+  [
+   "Prompting",
+   2858
+  ],
+  [
+   "Recherche",
+   2869
+  ],
+  [
+   "Datenschutz",
+   2883
+  ],
+  [
+   "Formate",
+   2914
+  ],
+  [
+   "She",
+   2928
+  ],
+  [
+   "AI",
+   2937
+  ],
+  [
+   "Termine",
+   2944
+  ],
+  [
+   "Wien",
+   2955
+  ],
+  [
+   "Workshop-Suche",
+   2980
+  ],
+  [
+   "Digital Austria",
+   3001
+  ],
+  [
+   "Büchereien Wien & VHS",
+   3024
+  ],
+  [
+   "AK Wien",
+   3048
+  ],
+  [
+   "Die",
+   3059
+  ],
+  [
+   "Büchereien Wien",
+   3065
+  ],
+  [
+   "Events",
+   3118
+  ],
+  [
+   "Medien",
+   3128
+  ],
+  [
+   "Digitalkompetenz",
+   3140
+  ],
+  [
+   "Falls",
+   3158
+  ],
+  [
+   "Praxis-Kurs",
+   3173
+  ],
+  [
+   "VHS Wien",
+   3194
+  ],
+  [
+   "B",
+   3209
+  ],
+  [
+   "KI",
+   3214
+  ],
+  [
+   "Ausprobieren",
+   3221
+  ],
+  [
+   "Auge",
+   3241
+  ],
+  [
+   "AK Wien-Bildungsgutschein",
+   3285
+  ],
+  [
+   "Digi-Bonus",
+   3313
+  ],
+  [
+   "Welche KI-Tools",
+   3382
+  ],
+  [
+   "Studium",
+   3408
+  ],
+  [
+   "Du",
+   3453
+  ],
+  [
+   "Anfang",
+   3468
+  ],
+  [
+   "Abos",
+   3488
+  ],
+  [
+   "Diese Kategorien",
+   3494
+  ],
+  [
+   "Studienalltags",
+   3527
+  ],
+  [
+   "Uni-eigene Plattform",
+   3552
+  ],
+  [
+   "Academic AI",
+   3584
+  ],
+  [
+   "Falls",
+   3601
+  ],
+  [
+   "Hochschule",
+   3613
+  ],
+  [
+   "Modelle",
+   3670
+  ],
+  [
+   "Skripte",
+   3709
+  ],
+  [
+   "Training",
+   3734
+  ],
+  [
+   "Allround-Chatbots",
+   3757
+  ],
+  [
+   "ChatGPT",
+   3776
+  ],
+  [
+   "Claude",
+   3785
+  ],
+  [
+   "Gemini",
+   3793
+  ],
+  [
+   "Gratis-Version",
+   3811
+  ],
+  [
+   "Wofür",
+   3836
+  ],
+  [
+   "Als",
+   3853
+  ],
+  [
+   "Tutor",
+   3870
+  ],
+  [
+   "Lass",
+   3877
+  ],
+  [
+   "Konzepte Schritt",
+   3895
+  ],
+  [
+   "Schritt",
+   3916
+  ],
+  [
+   "Übungsfragen",
+   3934
+  ],
+  [
+   "Notizen",
+   3958
+  ],
+  [
+   "Gliederungen",
+   3977
+  ],
+  [
+   "Fehlermeldungen",
+   4008
+  ],
+  [
+   "Code",
+   4027
+  ],
+  [
+   "Lernen",
+   4047
+  ],
+  [
+   "PDFs & Vorlesungsfolien",
+   4066
+  ],
+  [
+   "B",
+   4094
+  ],
+  [
+   "NotebookLM",
+   4097
+  ],
+  [
+   "Datei-Upload",
+   4113
+  ],
+  [
+   "Chatbots",
+   4129
+  ],
+  [
+   "Wofür",
+   4148
+  ],
+  [
+   "Du",
+   4165
+  ],
+  [
+   "Folien",
+   4174
+  ],
+  [
+   "Fachtexte",
+   4192
+  ],
+  [
+   "Fragen",
+   4228
+  ],
+  [
+   "Dokumenten",
+   4251
+  ],
+  [
+   "Prüfungen",
+   4291
+  ],
+  [
+   "Web-Antworten",
+   4311
+  ],
+  [
+   "KI-gestützte Recherche",
+   4331
+  ],
+  [
+   "B",
+   4358
+  ],
+  [
+   "Perplexity",
+   4361
+  ],
+  [
+   "Consensus",
+   4373
+  ],
+  [
+   "Elicit",
+   4384
+  ],
+  [
+   "Wofür",
+   4401
+  ],
+  [
+   "Schneller Einstieg",
+   4418
+  ],
+  [
+   "Thema",
+   4444
+  ],
+  [
+   "Auffinden",
+   4454
+  ],
+  [
+   "Paper",
+   4490
+  ],
+  [
+   "Quellenlinks",
+   4501
+  ],
+  [
+   "Lesen",
+   4545
+  ],
+  [
+   "Suche",
+   4559
+  ],
+  [
+   "Uni-Bibliothekskatalog",
+   4568
+  ],
+  [
+   "Wichtige Faustregel",
+   4596
+  ],
+  [
+   "Studium",
+   4621
+  ],
+  [
+   "Verlass",
+   4632
+  ],
+  [
+   "Fakten",
+   4659
+  ],
+  [
+   "Literaturangaben",
+   4671
+  ],
+  [
+   "KI",
+   4692
+  ],
+  [
+   "Halluzinationen",
+   4697
+  ],
+  [
+   "Daten",
+   4741
+  ],
+  [
+   "Gratis-Tools",
+   4762
+  ],
+  [
+   "Lehrveranstaltung",
+   4799
+  ],
+  [
+   "Code of Conduct",
+   4826
+  ],
+  [
+   "Uni",
+   4849
+  ],
+  [
+   "KI-Hilfsmittel",
+   4869
+  ],
+  [
+   "Wenn",
+   4903
+  ],
+  [
+   "Uni",
+   4945
+  ],
+  [
+   "FH",
+   4949
+  ],
+  [
+   "Tools",
+   5019
+  ],
+  [
+   "Anlaufstellen",
+   5029
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech): Eine von Studierenden (ursprünglich an der WU) gegründete Initiative, die genau dafür da ist, KI praxisnah und ohne tiefes Vorwissen verständlich zu machen. Es gibt regelmäßig kostenlose Workshops",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "answer_id": "a-gemini-p26-r1",
+ "prompt_id": "p26",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna (SAII) — aisocietyvienna.tech",
+   "url": null,
+   "source": "bulleted",
+   "offset": 342,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (SAII) — aisocietyvienna.tech",
+   "url": null,
+   "source": "bulleted",
+   "offset": 342,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 942,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1017,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU SkillsLAB",
+   "entity_id": "e79",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU SkillsLAB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1163,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Agentic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1528,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1624,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "„Digital Überall“ (Digital Austria / KIPPPUNKT):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2325,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2584,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "VHS Wien (Volkshochschulen): Beginner AI workshops typically cost ~€37–€50 per short course and ~€149–€298 for multi-part series, so they exceed €30 unless subsidized (e.g., if you qualify for the AK-",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2826,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Volkshochschulen",
+   "entity_id": "e679",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Volkshochschulen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2840,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK-Digi-Bonus",
+   "entity_id": "e36",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AK-Digi-Bonus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3037,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TechLabs",
+   "entity_id": "e187",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TechLabs: Often recommended for free semester-long student AI tracks, TechLabs currently has no active chapter in Vienna (techlabs.org), and its AI track normally expects Python and basic statistics.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3053,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TechLabs currently",
+   "entity_id": "e688",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "TechLabs: Often recommended for free semester-long student AI tracks, TechLabs currently has no active chapter in Vienna (techlabs.org), and its AI track normally expects Python and basic statistics.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3129,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3236,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus",
+   "entity_id": "e27",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "GDG on Campus (TU Wien) / Vienna AI Engineering meetups: Free to attend, but usually geared toward developers who already code.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3265,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3284,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI Engineering",
+   "entity_id": "e14",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3295,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Next step: If you're at WU or Uni Wien, check AI Society Vienna (aisocietyvienna.tech) for this semester's workshop sign-ups alongside your university's SkillsLAB (WU) or u:rise (Uni Wien) portal. If ",
+   "url": null,
+   "source": "prose",
+   "offset": 3428,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SkillsLAB",
+   "entity_id": "e689",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Next step: If you're at WU or Uni Wien, check AI Society Vienna (aisocietyvienna.tech) for this semester's workshop sign-ups alongside your university's SkillsLAB (WU) or u:rise (Uni Wien) portal. If ",
+   "url": null,
+   "source": "prose",
+   "offset": 3563,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 342,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "Founded by students at WU Vienna, a student association",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Free (€0) membership",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Claims only cover free talks and level test.",
+   "source": "llm"
+  },
+  {
+   "text": "Runs hands-on workshops and speaker nights (SAII Talks)",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c8",
+   "note": "Workshops and SAII Talks both exist on the site.",
+   "source": "llm"
+  },
+  {
+   "text": "Hackathons and no-code/vibe-coding app building with Lovable, v0, Claude and Cursor",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "No coding required for workshops",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "AI",
+   37
+  ],
+  [
+   "Vienna",
+   51
+  ],
+  [
+   "Best",
+   277
+  ],
+  [
+   "AI Society Vienna",
+   346
+  ],
+  [
+   "SAII",
+   365
+  ],
+  [
+   "Cost",
+   404
+  ],
+  [
+   "Why",
+   505
+  ],
+  [
+   "Founded",
+   520
+  ],
+  [
+   "WU Vienna",
+   543
+  ],
+  [
+   "AI",
+   574
+  ],
+  [
+   "Format",
+   670
+  ],
+  [
+   "No",
+   695
+  ],
+  [
+   "They",
+   715
+  ],
+  [
+   "SAII Talks",
+   781
+  ],
+  [
+   "AI",
+   841
+  ],
+  [
+   "Lovable",
+   929
+  ],
+  [
+   "Claude",
+   942
+  ],
+  [
+   "Cursor",
+   954
+  ],
+  [
+   "Their",
+   963
+  ],
+  [
+   "Luma",
+   1017
+  ],
+  [
+   "University-specific",
+   1067
+  ],
+  [
+   "If",
+   1135
+  ],
+  [
+   "WU Vienna",
+   1151
+  ],
+  [
+   "WU SkillsLAB",
+   1163
+  ],
+  [
+   "WU Entrepreneurship Center",
+   1177
+  ],
+  [
+   "Cost",
+   1214
+  ],
+  [
+   "Workshops",
+   1339
+  ],
+  [
+   "Regularly",
+   1352
+  ],
+  [
+   "English-taught",
+   1382
+  ],
+  [
+   "AI",
+   1411
+  ],
+  [
+   "AI Skills",
+   1471
+  ],
+  [
+   "From Chatbot",
+   1483
+  ],
+  [
+   "Personal AI Coworker",
+   1499
+  ],
+  [
+   "Agentic AI",
+   1528
+  ],
+  [
+   "Shaping the Future of Work",
+   1541
+  ],
+  [
+   "Student Life",
+   1572
+  ],
+  [
+   "Gemini",
+   1624
+  ],
+  [
+   "Note",
+   1656
+  ],
+  [
+   "WU",
+   1664
+  ],
+  [
+   "Skills Labs",
+   1676
+  ],
+  [
+   "WU",
+   1699
+  ],
+  [
+   "ID",
+   1720
+  ],
+  [
+   "WU's SkillsLAB",
+   1730
+  ],
+  [
+   "If",
+   1807
+  ],
+  [
+   "University of Vienna",
+   1827
+  ],
+  [
+   "Uni Wien",
+   1849
+  ],
+  [
+   "Cost",
+   1893
+  ],
+  [
+   "Workshops",
+   1939
+  ],
+  [
+   "Recurring",
+   1952
+  ],
+  [
+   "Workshop Weeks",
+   2003
+  ],
+  [
+   "AI-assisted",
+   2051
+  ],
+  [
+   "Uni Wien",
+   2137
+  ],
+  [
+   "Open",
+   2253
+  ],
+  [
+   "Vienna",
+   2271
+  ],
+  [
+   "Digital Überall",
+   2330
+  ],
+  [
+   "Digital Austria",
+   2348
+  ],
+  [
+   "KIPPPUNKT",
+   2366
+  ],
+  [
+   "Cost",
+   2386
+  ],
+  [
+   "Format",
+   2427
+  ],
+  [
+   "In-person",
+   2437
+  ],
+  [
+   "Vienna",
+   2483
+  ],
+  [
+   "ChatGPT",
+   2584
+  ],
+  [
+   "Bookable",
+   2647
+  ],
+  [
+   "Wien",
+   2694
+  ],
+  [
+   "It",
+   2701
+  ],
+  [
+   "What",
+   2797
+  ],
+  [
+   "VHS Wien",
+   2830
+  ],
+  [
+   "Volkshochschulen",
+   2840
+  ],
+  [
+   "Beginner AI",
+   2861
+  ],
+  [
+   "AK-Digi-Bonus",
+   3037
+  ],
+  [
+   "TechLabs",
+   3057
+  ],
+  [
+   "Often",
+   3069
+  ],
+  [
+   "AI",
+   3118
+  ],
+  [
+   "TechLabs",
+   3131
+  ],
+  [
+   "Vienna",
+   3175
+  ],
+  [
+   "AI",
+   3210
+  ],
+  [
+   "Python",
+   3236
+  ],
+  [
+   "GDG",
+   3269
+  ],
+  [
+   "Campus",
+   3276
+  ],
+  [
+   "TU Wien",
+   3284
+  ],
+  [
+   "Vienna AI Engineering",
+   3295
+  ],
+  [
+   "Free",
+   3328
+  ],
+  [
+   "Next",
+   3402
+  ],
+  [
+   "If",
+   3415
+  ],
+  [
+   "WU",
+   3428
+  ],
+  [
+   "Uni Wien",
+   3434
+  ],
+  [
+   "AI Society Vienna",
+   3452
+  ],
+  [
+   "SkillsLAB",
+   3565
+  ],
+  [
+   "WU",
+   3578
+  ],
+  [
+   "Uni Wien",
+   3597
+  ],
+  [
+   "If",
+   3615
+  ],
+  [
+   "German",
+   3680
+  ],
+  [
+   "English",
+   3690
+  ],
+  [
+   "I",
+   3699
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna (SAII) — aisocietyvienna.tech",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

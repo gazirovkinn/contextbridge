@@ -1,0 +1,106 @@
+{
+ "answer_id": "a-claude-cli-p17-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p17",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:39:50+00:00",
+ "seconds": 23.1,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there a student group in Vienna where people get into AI together? I'd like to meet others and have something to put on my CV, and it shouldn't cost more than €30 a semester.",
+ "raw_text": "Yes. The clearest match is **AI Society Vienna** at WU (Vienna University of Economics and Business).\n\n**AI Society Vienna (WU)**\n- It describes itself as the student society for AI at WU. It runs hands-on workshops, speaker nights, hackathons and community projects.\n- It's open to students from all fields, so you don't need a CS background.\n- It works with partner companies and international partners such as AI @ Penn, which helps if you want something for your CV.\n- It ran a hackathon with Lovable on the WU campus on 11 December 2026, which was yesterday. So it's active right now.\n- I couldn't find its membership fee. Check its [event page](https://luma.com/qa3gdhhk) or contact the group to confirm it fits your €30 limit. WU student clubs are often free or cheap, but I haven't verified that for this one.\n- WU's [student clubs page](https://www.wu.ac.at/en/programs/student-clubs) also lists **innovAIte** and **Solutions for AI Integration**. Both are student-led AI initiatives.\n\n**If you're not at WU**\n- **TU Wien:** The CAIML Generative AI group had an \"AI Builder initiative\" for students, with workshops and meetups. Its [activities page](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/) doesn't say whether it's still running. The coordinators listed are Bernhard Krüpl-Sypien and Julia Neidhardt, so ask them directly. The [CAIML site](https://caiml.org/) may have more.\n- **Uni Wien and BOKU:** I found no student-run AI club at either. Ask your ÖH faculty representation, because small groups often aren't listed online.\n\n**Other ways to get a CV line**\n- If you can't find a good fit, you could start a small reading or project group. Many student-club roles, such as organizer or event lead, look better on a CV than plain membership.\n- Active clubs often welcome people who help organize events. That's usually the easiest way to get a concrete CV entry.\n\nWhich university are you at? I can narrow this down and look for fees and how to join.\n\nSources:\n- [Build the Future of Learning – AI Society Vienna x Lovable Hackathon (Luma)](https://luma.com/qa3gdhhk)\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [TU Wien CAIML Generative AI special interest group](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/)\n- [CAIML](https://caiml.org/)",
+ "citations": [
+  {
+   "url": "https://luma.com/qa3gdhhk",
+   "title": "event page"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "student clubs page"
+  },
+  {
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "title": "activities page"
+  },
+  {
+   "url": "https://caiml.org/",
+   "title": "CAIML site"
+  }
+ ],
+ "usage": {
+  "input_tokens": 14488,
+  "output_tokens": 1322,
+  "cost_usd": 0.07741100000000001
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI group Vienna university students association artificial intelligence membership fee",
+   "AI student initiative Vienna TU Wien Uni Wien \"AI\" student club join",
+   "Vienna student-run AI society club (TU Wien, Uni Wien, WU, BOKU) machine learning students community"
+  ],
+  "search_result_urls": [
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.vetmeduni.ac.at/en/studies/admission/students-union-membership-fee-and-tuition-fee",
+   "https://oeh.univie.ac.at/en/offices/education-and-politics/general-academic-regulations-and-information",
+   "https://postgraduate.univie.ac.at/en/studying-at-the-postgraduate-center/information-service/program-fees/",
+   "https://oeh.univie.ac.at/en/page/dont-forget-to-pay-the-students-union-fee",
+   "https://studieren.univie.ac.at/en/tuition-fee/amount-tuition-fee/",
+   "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+   "https://studieren.univie.ac.at/en/tuition-fee/amount-tution-fee",
+   "https://www.tuwien.at/en/studies/admission/students-union-fee-and-tuition-fee",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "https://tally.so/r/w4JDKX",
+   "https://studieren.univie.ac.at/en/tuition-fee/paymentre-enrolment",
+   "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues",
+   "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/paying-the-tuition-fee/students-union-fee",
+   "https://studieren.univie.ac.at/en/tuition-fee/payment/",
+   "https://zid.univie.ac.at/en/article/your-study-aid-uai-for-students",
+   "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/tuition-fee/students-union-fee/remission-and-reimbursement",
+   "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.tuwien.at/en/tu-wien/futurefit/projects-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.tuwien.at/en/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://caiml.dbai.tuwien.ac.at/news/64",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.tuwien.at/en/datatudiscovery/page",
+   "https://www.tuwien.at/en/all-news/news/kick-off-datatudiscovery-nimmt-fahrt-auf",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://www.oeaw.ac.at/aithyra/news/aithyra-university-of-vienna-ai-for-science-school-for-ukrainian-students",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/digitally-supported-teaching/artificial-intelligence-in-education/task-force-on-artificial-intelligence-in-teaching-at-the-tu-vienna",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://www.tuwien.at/en/tu-wien/futurefit/projects",
+   "https://www.tuwien.at/alle-news/news/ai-factory-austria-aiat-staerkt-nationales-ki-oekosystem",
+   "https://mmf.univie.ac.at/ai-science-school",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025/as/cards",
+   "https://www.tuwien.at/en/tu-wien/news/news-articles/news/she-goes-ai-we-are-ai-frauen-wissenschaftliche-exzellenz-und-die-zukunft-von-ki",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://luma.com/qa3gdhhk",
+   "https://caiml.org/",
+   "https://informatics.tuwien.ac.at/orgs/e194-06/",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://cestlawien.github.io/organizers/",
+   "https://jobs.tuwien.ac.at/Job/270817",
+   "https://en.wikipedia.org/wiki/Erich_Prem"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

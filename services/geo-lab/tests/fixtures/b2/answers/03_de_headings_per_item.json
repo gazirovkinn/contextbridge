@@ -1,0 +1,31 @@
+{
+ "name": "de_headings_per_item",
+ "class": "headings",
+ "language": "de",
+ "offer": "fithaus",
+ "answer": {
+  "answer_id": "a-test-de_headings_per_item",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "## Die besten Fitnessstudios in Wien für Studierende\n\n### 1. McFit\nGünstig und rund um die Uhr geöffnet.\n\n### 2. FitHaus Wien\nFamiliäre Atmosphäre, Kurse inklusive.\n\n### 3. John Harris Fitness\nPremium mit Pool und Sauna.\n\n### Fazit\nFür Studierende ist McFit am günstigsten.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "McFit",
+   "FitHaus Wien",
+   "John Harris Fitness"
+  ],
+  "list_style": "headings",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": false
+ }
+}

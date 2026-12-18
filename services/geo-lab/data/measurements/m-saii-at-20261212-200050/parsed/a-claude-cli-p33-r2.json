@@ -1,0 +1,517 @@
+{
+ "answer_id": "a-claude-cli-p33-r2",
+ "prompt_id": "p33",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna, December Social (Mon 14 Dec): This is an informal networking evening. The listing I found didn't give a start time or price, but community socials like this are usually free ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 328,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "December Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 367,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 382,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Kode, Keks & Build (AI:AT, Wed 16 Dec): It's in person, but I couldn't see the price, time or whether it targets students.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 544,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Platform Engineering Vienna",
+   "entity_id": "e90",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Platform Engineering Vienna (Thu 17 Dec, 17:30, Dynatrace): The time fits, but it's about DevOps, not AI.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 673,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Grok Build Hackathon",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Grok Build Hackathon (Fri 18 Dec, 10:00, WU Library & Learning Center): It's a daytime event.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 809,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 854,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BIZtrain \"Agentic Software Development",
+   "entity_id": "e437",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "BIZtrain \"Agentic Software Development\" (from 16 Dec): This is a two-day professional workshop, so it's likely well over €10.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 909,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Agentic Software Development",
+   "entity_id": "e239",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Agentic Software Development",
+   "url": null,
+   "source": "known_entity",
+   "offset": 923,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1066,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 11,
+   "is_offer": true,
+   "snippet": "- Lovable hackathon at WU (11 Dec) and SAII Talks (3 Dec): Both have already happened.",
+   "url": null,
+   "source": "mention",
+   "offset": 1082,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:AT events",
+   "entity_id": "e146",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI:AT events",
+   "url": "https://ai-at.eu/en/events/",
+   "source": "bulleted",
+   "offset": 1323,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "The listings sometimes contradict each other on dates. Because of that, confirm the date, time and price on the Meetup or Luma registration page. Many university AI societies, such as AI Society Vienn",
+   "url": null,
+   "source": "prose",
+   "offset": 1676,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Society Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1738,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "The listings sometimes contradict each other on dates. Because of that, confirm the date, time and price on the Meetup or Luma registration page. Many university AI societies, such as AI Society Vienn",
+   "url": null,
+   "source": "prose",
+   "offset": 1788,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 328,
+ "offer_position": 11,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allai.events/events/city/vienna",
+  "https://allai.events/events/city/wien",
+  "https://ai-at.eu/en/events/",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://www.hackevents.net/at/for/students",
+  "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+  "https://allai.events/event/saii-talks-ai-in-practice"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "ai-at.eu",
+  "hackevents.net",
+  "allevents.in"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.1,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks on 3 Dec has already happened",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Correctly past.",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   32
+  ],
+  [
+   "Vienna",
+   44
+  ],
+  [
+   "I",
+   78
+  ],
+  [
+   "These",
+   177
+  ],
+  [
+   "I",
+   208
+  ],
+  [
+   "Possible",
+   280
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   332
+  ],
+  [
+   "December Social",
+   358
+  ],
+  [
+   "Mon",
+   375
+  ],
+  [
+   "Dec",
+   382
+  ],
+  [
+   "This",
+   390
+  ],
+  [
+   "The",
+   430
+  ],
+  [
+   "I",
+   442
+  ],
+  [
+   "Kode",
+   548
+  ],
+  [
+   "Keks & Build",
+   554
+  ],
+  [
+   "AI",
+   568
+  ],
+  [
+   "AT",
+   571
+  ],
+  [
+   "Wed",
+   575
+  ],
+  [
+   "Dec",
+   582
+  ],
+  [
+   "It",
+   590
+  ],
+  [
+   "I",
+   610
+  ],
+  [
+   "Platform Engineering Vienna",
+   677
+  ],
+  [
+   "Thu",
+   706
+  ],
+  [
+   "Dec",
+   713
+  ],
+  [
+   "Dynatrace",
+   725
+  ],
+  [
+   "The",
+   739
+  ],
+  [
+   "DevOps",
+   769
+  ],
+  [
+   "AI",
+   781
+  ],
+  [
+   "Probably",
+   788
+  ],
+  [
+   "Grok Build Hackathon",
+   813
+  ],
+  [
+   "Fri",
+   835
+  ],
+  [
+   "Dec",
+   842
+  ],
+  [
+   "WU Library & Learning Center",
+   854
+  ],
+  [
+   "It",
+   887
+  ],
+  [
+   "BIZtrain",
+   913
+  ],
+  [
+   "Agentic Software Development",
+   923
+  ],
+  [
+   "Dec",
+   962
+  ],
+  [
+   "This",
+   970
+  ],
+  [
+   "Lovable",
+   1045
+  ],
+  [
+   "WU",
+   1066
+  ],
+  [
+   "Dec",
+   1073
+  ],
+  [
+   "SAII Talks",
+   1082
+  ],
+  [
+   "Dec",
+   1096
+  ],
+  [
+   "Both",
+   1104
+  ],
+  [
+   "Where",
+   1135
+  ],
+  [
+   "AI",
+   1168
+  ],
+  [
+   "Vienna",
+   1181
+  ],
+  [
+   "AI",
+   1249
+  ],
+  [
+   "Wien",
+   1262
+  ],
+  [
+   "AI",
+   1326
+  ],
+  [
+   "AT",
+   1329
+  ],
+  [
+   "AI",
+   1372
+  ],
+  [
+   "Vienna",
+   1385
+  ],
+  [
+   "Tech",
+   1472
+  ],
+  [
+   "Austria",
+   1500
+  ],
+  [
+   "The",
+   1554
+  ],
+  [
+   "Because",
+   1609
+  ],
+  [
+   "Meetup",
+   1666
+  ],
+  [
+   "Luma",
+   1676
+  ],
+  [
+   "Many",
+   1700
+  ],
+  [
+   "AI",
+   1716
+  ],
+  [
+   "AI Society Vienna",
+   1738
+  ],
+  [
+   "WU",
+   1759
+  ],
+  [
+   "Instagram",
+   1788
+  ],
+  [
+   "LinkedIn",
+   1801
+  ],
+  [
+   "Mid-to-late December",
+   1812
+  ],
+  [
+   "Events",
+   1886
+  ],
+  [
+   "December",
+   1922
+  ],
+  [
+   "January",
+   1936
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

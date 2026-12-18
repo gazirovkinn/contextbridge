@@ -1,0 +1,938 @@
+{
+ "answer_id": "a-claude-cli-p06-r2",
+ "prompt_id": "p06",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "VHS Wiener Urania",
+   "entity_id": "e247",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "VHS Wiener Urania: Dort lief „KI zum Ausprobieren für Frauen“ an zwei Abenden, 18–20 Uhr, für 50 €, in der Lustkandlgasse (1090). Ein weiterer Termin war für 14.–21.11.2026 angegeben. Beide Termine si",
+   "url": null,
+   "source": "bulleted",
+   "offset": 319,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 468,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS",
+   "entity_id": "e8",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "VHS, Bildgenerierung: „Einführung in das Generieren von Bildern mit KI / Introduction to AI Image Generation“ lief im Frühjahr 2026 montagabends (18–20:30 Uhr), also zweisprachig. Der Kurs ist abgelau",
+   "url": null,
+   "source": "bulleted",
+   "offset": 662,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Experteach",
+   "entity_id": "e92",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Ein zweitägiger Kurs zu KI-Tools und LLMs ohne Vorkenntnisse. Die Termine, die ich fand, lagen im April und Oktober 2026. Er läuft vermutlich tagsüber, das habe ich nicht bestätigt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 992,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Ein zweitägiger Kurs zu KI-Tools und LLMs ohne Vorkenntnisse. Die Termine, die ich fand, lagen im April und Oktober 2026. Er läuft vermutlich tagsüber, das habe ich nicht bestätigt.",
+   "url": null,
+   "source": "prose",
+   "offset": 1041,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1064,
+   "alt_names": []
+  },
+  {
+   "name_raw": "PDF",
+   "entity_id": "e129",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Ein zweitägiger Kurs zu KI-Tools und LLMs ohne Vorkenntnisse. Die Termine, die ich fand, lagen im April und Oktober 2026. Er läuft vermutlich tagsüber, das habe ich nicht bestätigt.",
+   "url": "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+   "source": "bulleted",
+   "offset": 1199,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WKO Wien: Workshops zu ChatGPT im Unternehmen, meist online, für Wiener Gründer:innen und Mitglieder. Beispiel",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1292,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1321,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die WIFI-KI-Akademie",
+   "entity_id": "e158",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Die WIFI-KI-Akademie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1580,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "KI-Führerschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1633,
+   "alt_names": []
+  },
+  {
+   "name_raw": "n8n Starter Workshop",
+   "entity_id": "e248",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "n8n Starter Workshop (Luma): Anfängerfreundlich und auf Englisch. Du baust eine KI-Automatisierung und brauchst dafür deinen Laptop. Die Anmeldung beginnt um 16:00, danach gibt es Essen und Getränke. ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1799,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1825,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Speedfriending Wien",
+   "entity_id": "e249",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Speedfriending Wien, „Build Your AI Assistant“: Ein zweistündiger Anfänger-Workshop für etwa 10 €. Die Sprache ist nicht angegeben. Link",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2196,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die Sprache",
+   "entity_id": "e212",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Die Sprache",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2301,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI4ALL Vienna",
+   "entity_id": "e3",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI4ALL Vienna: Dort gibt es „Practical AI for Non-Techies“, ein 90-Minuten-Workshop für 28 €, allerdings online. Gruppe",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2402,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Practical AI Academy",
+   "entity_id": "e58",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Practical AI Academy (Meetup): Eine weitere Gruppe mit praxisorientierten Events. Link",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2568,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Stack Lab",
+   "entity_id": "e130",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "AI Stack Lab (Eventbrite/Luma): Sehr kleine Gruppen im Coworking Space im 2. Bezirk. Für das Event, das ich fand, war die Anmeldung geschlossen. Link",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2707,
+   "alt_names": [
+    "Eventbrite/Luma"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2725,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Individuell",
+   "entity_id": "e250",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Individuell",
+   "url": null,
+   "source": "headings",
+   "offset": 2893,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Privatunterricht",
+   "entity_id": "e246",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Privatunterricht",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2912,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fortgeschritten",
+   "entity_id": "e251",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Fortgeschritten: Besuche regelmäßig die n8n- und AI-Meetups und ergänze sie bei Bedarf mit Privatunterricht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3324,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Aktuelle Termine",
+   "entity_id": "e252",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Aktuelle Termine: Auf Meetup, Luma und Eventbrite kannst du die Gruppen abonnieren, dann bekommst du neue Events direkt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3439,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Beruf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3597,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 24,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 319,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+  "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+  "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+  "https://luma.com/pdjrjhrm",
+  "https://www.meetup.com/vienna-n8n-meetup-group/events/313811147",
+  "https://www.meetup.com/speedfriendingwien/events/314757600/",
+  "https://www.meetup.com/ai4all-vienna",
+  "https://www.meetup.com/practicalaiacademy/",
+  "https://luma.com/vaonigjn",
+  "https://www.superprof.de/chatgpt-wien-oder-online-arbeiten-lernen-und-alltag-mit-einfacher-automatisieren.html"
+ ],
+ "cited_domains": [
+  "weiterbildungsdatenbank.at",
+  "experteach.eu",
+  "wko.at",
+  "luma.com",
+  "meetup.com",
+  "superprof.de"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Anbieter",
+   16
+  ],
+  [
+   "Wien",
+   54
+  ],
+  [
+   "Anfänger",
+   68
+  ],
+  [
+   "Profi",
+   81
+  ],
+  [
+   "Die Suche",
+   89
+  ],
+  [
+   "Ansätze",
+   127
+  ],
+  [
+   "Viele Termine",
+   144
+  ],
+  [
+   "Prüfe",
+   212
+  ],
+  [
+   "Termine",
+   246
+  ],
+  [
+   "Seite",
+   273
+  ],
+  [
+   "Kurse",
+   284
+  ],
+  [
+   "Deutsch",
+   310
+  ],
+  [
+   "VHS Wiener Urania",
+   323
+  ],
+  [
+   "Dort",
+   344
+  ],
+  [
+   "KI",
+   355
+  ],
+  [
+   "Ausprobieren",
+   362
+  ],
+  [
+   "Frauen",
+   379
+  ],
+  [
+   "Abenden",
+   395
+  ],
+  [
+   "Uhr",
+   410
+  ],
+  [
+   "Lustkandlgasse",
+   432
+  ],
+  [
+   "Ein",
+   455
+  ],
+  [
+   "Termin",
+   468
+  ],
+  [
+   "Beide Termine",
+   509
+  ],
+  [
+   "Durchgang",
+   557
+  ],
+  [
+   "Kursseite",
+   593
+  ],
+  [
+   "VHS",
+   666
+  ],
+  [
+   "Bildgenerierung",
+   671
+  ],
+  [
+   "Einführung",
+   691
+  ],
+  [
+   "Generieren",
+   709
+  ],
+  [
+   "Bildern",
+   724
+  ],
+  [
+   "KI",
+   736
+  ],
+  [
+   "Introduction",
+   741
+  ],
+  [
+   "AI Image Generation",
+   757
+  ],
+  [
+   "Frühjahr",
+   786
+  ],
+  [
+   "Uhr",
+   823
+  ],
+  [
+   "Der Kurs",
+   848
+  ],
+  [
+   "Wiederholungstermin",
+   882
+  ],
+  [
+   "Nachfrage",
+   912
+  ],
+  [
+   "Kursseite",
+   924
+  ],
+  [
+   "Experteach",
+   996
+  ],
+  [
+   "Wien",
+   1008
+  ],
+  [
+   "Ein",
+   1017
+  ],
+  [
+   "Kurs",
+   1033
+  ],
+  [
+   "KI-Tools",
+   1041
+  ],
+  [
+   "LLMs",
+   1054
+  ],
+  [
+   "Vorkenntnisse",
+   1064
+  ],
+  [
+   "Die Termine",
+   1079
+  ],
+  [
+   "April",
+   1115
+  ],
+  [
+   "Oktober",
+   1125
+  ],
+  [
+   "Er",
+   1139
+  ],
+  [
+   "PDF",
+   1200
+  ],
+  [
+   "WKO Wien",
+   1296
+  ],
+  [
+   "Workshops",
+   1308
+  ],
+  [
+   "ChatGPT",
+   1321
+  ],
+  [
+   "Unternehmen",
+   1332
+  ],
+  [
+   "Wiener Gründer",
+   1363
+  ],
+  [
+   "Mitglieder",
+   1388
+  ],
+  [
+   "Beispiel",
+   1401
+  ],
+  [
+   "WIFI Wien",
+   1518
+  ],
+  [
+   "Ich",
+   1531
+  ],
+  [
+   "KI-Abendkurs",
+   1557
+  ],
+  [
+   "Die WIFI-KI-Akademie",
+   1580
+  ],
+  [
+   "Angebot",
+   1610
+  ],
+  [
+   "KI-Führerschein",
+   1633
+  ],
+  [
+   "Termin",
+   1650
+  ],
+  [
+   "Mödling",
+   1678
+  ],
+  [
+   "Schau",
+   1687
+  ],
+  [
+   "Abend",
+   1734
+  ],
+  [
+   "Meetups",
+   1746
+  ],
+  [
+   "Workshops",
+   1758
+  ],
+  [
+   "Englisch",
+   1789
+  ],
+  [
+   "Starter Workshop",
+   1807
+  ],
+  [
+   "Luma",
+   1825
+  ],
+  [
+   "Anfängerfreundlich",
+   1834
+  ],
+  [
+   "Englisch",
+   1861
+  ],
+  [
+   "Du",
+   1871
+  ],
+  [
+   "KI-Automatisierung",
+   1885
+  ],
+  [
+   "Laptop",
+   1930
+  ],
+  [
+   "Die Anmeldung",
+   1938
+  ],
+  [
+   "Essen",
+   1985
+  ],
+  [
+   "Getränke",
+   1995
+  ],
+  [
+   "Link",
+   2006
+  ],
+  [
+   "Vienna",
+   2043
+  ],
+  [
+   "Meetup",
+   2054
+  ],
+  [
+   "Passt",
+   2064
+  ],
+  [
+   "Fortgeschrittene",
+   2079
+  ],
+  [
+   "Link",
+   2125
+  ],
+  [
+   "Speedfriending Wien",
+   2200
+  ],
+  [
+   "Build Your AI Assistant",
+   2222
+  ],
+  [
+   "Ein",
+   2250
+  ],
+  [
+   "Anfänger-Workshop",
+   2268
+  ],
+  [
+   "Die Sprache",
+   2301
+  ],
+  [
+   "Link",
+   2335
+  ],
+  [
+   "AI4ALL Vienna",
+   2406
+  ],
+  [
+   "Dort",
+   2423
+  ],
+  [
+   "Practical AI for Non-Techies",
+   2437
+  ],
+  [
+   "Minuten-Workshop",
+   2475
+  ],
+  [
+   "Gruppe",
+   2522
+  ],
+  [
+   "Practical AI Academy",
+   2572
+  ],
+  [
+   "Meetup",
+   2594
+  ],
+  [
+   "Eine",
+   2605
+  ],
+  [
+   "Gruppe",
+   2618
+  ],
+  [
+   "Events",
+   2648
+  ],
+  [
+   "Link",
+   2657
+  ],
+  [
+   "AI Stack Lab",
+   2711
+  ],
+  [
+   "Eventbrite",
+   2725
+  ],
+  [
+   "Luma",
+   2736
+  ],
+  [
+   "Sehr",
+   2745
+  ],
+  [
+   "Gruppen",
+   2757
+  ],
+  [
+   "Coworking Space",
+   2768
+  ],
+  [
+   "Bezirk",
+   2790
+  ],
+  [
+   "Für",
+   2798
+  ],
+  [
+   "Event",
+   2806
+  ],
+  [
+   "Anmeldung",
+   2835
+  ],
+  [
+   "Link",
+   2859
+  ],
+  [
+   "Individuell",
+   2896
+  ],
+  [
+   "Privatunterricht",
+   2912
+  ],
+  [
+   "Superprof",
+   2934
+  ],
+  [
+   "Etwa",
+   2947
+  ],
+  [
+   "Stunde",
+   2965
+  ],
+  [
+   "Zeiten",
+   2987
+  ],
+  [
+   "Das",
+   3024
+  ],
+  [
+   "Option",
+   3042
+  ],
+  [
+   "Themen",
+   3083
+  ],
+  [
+   "Link",
+   3099
+  ],
+  [
+   "Empfehlung",
+   3221
+  ],
+  [
+   "Einstieg",
+   3236
+  ],
+  [
+   "Nimm",
+   3248
+  ],
+  [
+   "VHS-Abendkurs",
+   3259
+  ],
+  [
+   "Anfänger-Workshop",
+   3284
+  ],
+  [
+   "Meetup",
+   3306
+  ],
+  [
+   "Luma",
+   3318
+  ],
+  [
+   "Fortgeschritten",
+   3328
+  ],
+  [
+   "Besuche",
+   3347
+  ],
+  [
+   "AI-Meetups",
+   3379
+  ],
+  [
+   "Bedarf",
+   3410
+  ],
+  [
+   "Privatunterricht",
+   3421
+  ],
+  [
+   "Aktuelle Termine",
+   3443
+  ],
+  [
+   "Auf Meetup",
+   3463
+  ],
+  [
+   "Luma",
+   3475
+  ],
+  [
+   "Eventbrite",
+   3484
+  ],
+  [
+   "Gruppen",
+   3509
+  ],
+  [
+   "Events",
+   3551
+  ],
+  [
+   "Wenn",
+   3567
+  ],
+  [
+   "Ziel",
+   3584
+  ],
+  [
+   "Beruf",
+   3597
+  ],
+  [
+   "Programmieren",
+   3604
+  ],
+  [
+   "Kreatives",
+   3619
+  ],
+  [
+   "Automatisierung",
+   3630
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

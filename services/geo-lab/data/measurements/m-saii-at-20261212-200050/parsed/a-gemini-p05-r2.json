@@ -1,0 +1,1119 @@
+{
+ "answer_id": "a-gemini-p05-r2",
+ "prompt_id": "p05",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Business/Anwendung",
+   "entity_id": "e496",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Ja, in Wien gibt es mehrere passende Studierendengruppen und Initiativen rund um KI – und fast alle sind komplett kostenlos (oder liegen deutlich unter deinen 30 € pro Semester). Je nachdem, ob du ehe",
+   "url": null,
+   "source": "prose",
+   "offset": 218,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Programmieren/Deep Tech",
+   "entity_id": "e497",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Ja, in Wien gibt es mehrere passende Studierendengruppen und Initiativen rund um KI – und fast alle sind komplett kostenlos (oder liegen deutlich unter deinen 30 € pro Semester). Je nachdem, ob du ehe",
+   "url": null,
+   "source": "prose",
+   "offset": 242,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Safety/Ethik",
+   "entity_id": "e498",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Ja, in Wien gibt es mehrere passende Studierendengruppen und Initiativen rund um KI – und fast alle sind komplett kostenlos (oder liegen deutlich unter deinen 30 € pro Semester). Je nachdem, ob du ehe",
+   "url": null,
+   "source": "prose",
+   "offset": 275,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Safety",
+   "entity_id": "e206",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Safety",
+   "url": null,
+   "source": "known_entity",
+   "offset": 277,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "1. Allround & Business/Tech: AI Society Vienna",
+   "url": null,
+   "source": "headings",
+   "offset": 381,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 440,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 751,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Leute & Lebenslauf",
+   "entity_id": "e499",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Leute & Lebenslauf: Sehr gut zum Netzwerken mit Tech- und Business-Studierenden sowie Gründern. Für den Lebenslauf lohnen sich vor allem die Hackathons (echte Prototypen im Team bauen) oder eine aktiv",
+   "url": null,
+   "source": "bulleted",
+   "offset": 758,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cloud &",
+   "entity_id": "e455",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Cloud & KI-Entwicklung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1062,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "2. Software, Cloud & KI-Entwicklung: GDG on Campus TU Wien",
+   "url": null,
+   "source": "headings",
+   "offset": 1086,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Campus TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1102,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Chapter",
+   "entity_id": "e21",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Studentisches Chapter der Google Developer Groups",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1146,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DevFest Vienna",
+   "entity_id": "e456",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "DevFest Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1482,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "3. Hands-on-Technik & Robotik/Autonomes Fahren: TU Wien Robotics Club (TUWRC) & TU Wien Racing",
+   "url": null,
+   "source": "headings",
+   "offset": 1682,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Racing",
+   "entity_id": "e115",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "3. Hands-on-Technik & Robotik/Autonomes Fahren: TU Wien Robotics Club (TUWRC) & TU Wien Racing",
+   "url": null,
+   "source": "headings",
+   "offset": 1718,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Computer Vision",
+   "entity_id": "e182",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "TU Wien Racing – Driverless-Team (tuwienracing.at): Wenn du Computer Vision, Sensorfusion und KI für autonomes Fahren umsetzen willst. Rekrutiert meist zu Semesterbeginn (mit Probephase, Zeitaufwand c",
+   "url": null,
+   "source": "prose",
+   "offset": 2129,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI",
+   "entity_id": null,
+   "position": 17,
+   "is_offer": false,
+   "snippet": "TU Wien Racing – Driverless-Team (tuwienracing.at): Wenn du Computer Vision, Sensorfusion und KI für autonomes Fahren umsetzen willst. Rekrutiert meist zu Semesterbeginn (mit Probephase, Zeitaufwand c",
+   "url": null,
+   "source": "prose",
+   "offset": 2163,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeitaufwand",
+   "entity_id": "e192",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Zeitaufwand",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2256,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IEEE Student Branch TU Wien",
+   "entity_id": "e116",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "4. Klassischer Fachverband: IEEE Student Branch TU Wien",
+   "url": null,
+   "source": "headings",
+   "offset": 2563,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "27 USD pro Jahr",
+   "entity_id": "e183",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Kosten: Teilnahme an lokalen Events der Student Branch ist kostenlos; die optionale globale IEEE-Studentenmitgliedschaft kostet regulär ca. 27 USD pro Jahr (also rund 12–13 € pro Semester – deutlich u",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2745,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe AI Austria / EA Vienna",
+   "entity_id": "e500",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "5. AI Safety, Ethik & Governance: Safe AI Austria / EA Vienna",
+   "url": null,
+   "source": "headings",
+   "offset": 3058,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe AI Austria",
+   "entity_id": "e12",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Safe AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3060,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BlueDot Impact",
+   "entity_id": "e625",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "BlueDot Impact",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3475,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "*(Bonus zum Kontakteknüpfen über die Uni hinaus: Schau auch bei den kostenlosen Meetups der Vienna Data Science Group oder dem Vienna Data and AI Meetup vorbei – dort triffst du direkt Praktikerinnen ",
+   "url": null,
+   "source": "prose",
+   "offset": 4014,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data and AI Meetup",
+   "entity_id": "e501",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "*(Bonus zum Kontakteknüpfen über die Uni hinaus: Schau auch bei den kostenlosen Meetups der Vienna Data Science Group oder dem Vienna Data and AI Meetup vorbei – dort triffst du direkt Praktikerinnen ",
+   "url": null,
+   "source": "prose",
+   "offset": 4053,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data",
+   "entity_id": "e502",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "*(Bonus zum Kontakteknüpfen über die Uni hinaus: Schau auch bei den kostenlosen Meetups der Vienna Data Science Group oder dem Vienna Data and AI Meetup vorbei – dort triffst du direkt Praktikerinnen ",
+   "url": null,
+   "source": "prose",
+   "offset": 4055,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Meetup",
+   "entity_id": "e26",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "*(Bonus zum Kontakteknüpfen über die Uni hinaus: Schau auch bei den kostenlosen Meetups der Vienna Data Science Group oder dem Vienna Data and AI Meetup vorbei – dort triffst du direkt Praktikerinnen ",
+   "url": null,
+   "source": "prose",
+   "offset": 4071,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "Studierendengruppen",
+   37
+  ],
+  [
+   "Initiativen",
+   61
+  ],
+  [
+   "KI",
+   81
+  ],
+  [
+   "Semester",
+   172
+  ],
+  [
+   "Je",
+   183
+  ],
+  [
+   "Richtung",
+   209
+  ],
+  [
+   "Business",
+   220
+  ],
+  [
+   "Anwendung",
+   229
+  ],
+  [
+   "Programmieren",
+   244
+  ],
+  [
+   "Deep Tech",
+   258
+  ],
+  [
+   "AI Safety",
+   277
+  ],
+  [
+   "Ethik",
+   287
+  ],
+  [
+   "Gruppen",
+   333
+  ],
+  [
+   "Allround & Business",
+   355
+  ],
+  [
+   "Tech",
+   375
+  ],
+  [
+   "AI Society Vienna",
+   383
+  ],
+  [
+   "Wo",
+   407
+  ],
+  [
+   "Gegründet",
+   423
+  ],
+  [
+   "WU Wien",
+   440
+  ],
+  [
+   "Workshops",
+   458
+  ],
+  [
+   "Speaker Nights",
+   469
+  ],
+  [
+   "Hackathons",
+   488
+  ],
+  [
+   "Studierende",
+   508
+  ],
+  [
+   "Unis",
+   526
+  ],
+  [
+   "Fachrichtungen",
+   535
+  ],
+  [
+   "Coding-Hintergrund",
+   574
+  ],
+  [
+   "Kosten",
+   599
+  ],
+  [
+   "Kostenlos",
+   609
+  ],
+  [
+   "WU-Studierende",
+   623
+  ],
+  [
+   "Events",
+   639
+  ],
+  [
+   "Non-Profit-Initiative",
+   655
+  ],
+  [
+   "Website",
+   702
+  ],
+  [
+   "Events",
+   735
+  ],
+  [
+   "Luma",
+   751
+  ],
+  [
+   "Leute & Lebenslauf",
+   762
+  ],
+  [
+   "Sehr",
+   784
+  ],
+  [
+   "Netzwerken",
+   797
+  ],
+  [
+   "Tech",
+   812
+  ],
+  [
+   "Business-Studierenden",
+   822
+  ],
+  [
+   "Gründern",
+   850
+  ],
+  [
+   "Für",
+   860
+  ],
+  [
+   "Lebenslauf",
+   868
+  ],
+  [
+   "Hackathons",
+   907
+  ],
+  [
+   "Prototypen",
+   927
+  ],
+  [
+   "Team",
+   941
+  ],
+  [
+   "Mitarbeit",
+   970
+  ],
+  [
+   "Orga-Team",
+   983
+  ],
+  [
+   "Partnerschaft",
+   1013
+  ],
+  [
+   "AI",
+   1032
+  ],
+  [
+   "Penn",
+   1037
+  ],
+  [
+   "Software",
+   1052
+  ],
+  [
+   "Cloud & KI-Entwicklung",
+   1062
+  ],
+  [
+   "GDG",
+   1088
+  ],
+  [
+   "Campus TU Wien",
+   1095
+  ],
+  [
+   "Wo",
+   1116
+  ],
+  [
+   "Studentisches Chapter der Google Developer Groups",
+   1132
+  ],
+  [
+   "GDSC",
+   1191
+  ],
+  [
+   "TU Wien",
+   1204
+  ],
+  [
+   "GDG Vienna",
+   1248
+  ],
+  [
+   "Kosten",
+   1266
+  ],
+  [
+   "Mitgliedschaft",
+   1285
+  ],
+  [
+   "Meetups",
+   1304
+  ],
+  [
+   "Leute & Lebenslauf",
+   1333
+  ],
+  [
+   "Regelmäßige Workshops",
+   1355
+  ],
+  [
+   "Tech-Talks",
+   1378
+  ],
+  [
+   "KI",
+   1399
+  ],
+  [
+   "Cloud",
+   1403
+  ],
+  [
+   "Softwareentwicklung",
+   1413
+  ],
+  [
+   "Community-Events",
+   1446
+  ],
+  [
+   "DevFest Vienna",
+   1482
+  ],
+  [
+   "TU Wien",
+   1505
+  ],
+  [
+   "Fürs Profil",
+   1514
+  ],
+  [
+   "Orga-Team",
+   1584
+  ],
+  [
+   "Speaker",
+   1603
+  ],
+  [
+   "Helfer",
+   1611
+  ],
+  [
+   "Hands-on-Technik & Robotik",
+   1637
+  ],
+  [
+   "Autonomes Fahren",
+   1664
+  ],
+  [
+   "TU Wien Robotics Club",
+   1684
+  ],
+  [
+   "TUWRC",
+   1707
+  ],
+  [
+   "TU Wien Racing",
+   1720
+  ],
+  [
+   "TU Wien Robotics Club",
+   1741
+  ],
+  [
+   "Studentischer Deep-Tech-Club",
+   1779
+  ],
+  [
+   "TU Wien",
+   1815
+  ],
+  [
+   "Fokus",
+   1827
+  ],
+  [
+   "KI",
+   1837
+  ],
+  [
+   "Machine Learning",
+   1840
+  ],
+  [
+   "Robotik",
+   1858
+  ],
+  [
+   "Hardware",
+   1870
+  ],
+  [
+   "Nach",
+   1880
+  ],
+  [
+   "Angaben",
+   1898
+  ],
+  [
+   "Mitgliedsbeitrag",
+   1939
+  ],
+  [
+   "Events",
+   1973
+  ],
+  [
+   "Meetups",
+   1980
+  ],
+  [
+   "Projektteams",
+   2013
+  ],
+  [
+   "B",
+   2030
+  ],
+  [
+   "Systeme",
+   2042
+  ],
+  [
+   "TU Wien Racing",
+   2065
+  ],
+  [
+   "Driverless-Team",
+   2082
+  ],
+  [
+   "Wenn",
+   2121
+  ],
+  [
+   "Computer Vision",
+   2129
+  ],
+  [
+   "Sensorfusion",
+   2146
+  ],
+  [
+   "KI",
+   2163
+  ],
+  [
+   "Fahren",
+   2180
+  ],
+  [
+   "Rekrutiert",
+   2204
+  ],
+  [
+   "Semesterbeginn",
+   2224
+  ],
+  [
+   "Probephase",
+   2244
+  ],
+  [
+   "Zeitaufwand",
+   2256
+  ],
+  [
+   "Std",
+   2275
+  ],
+  [
+   "Woche",
+   2280
+  ],
+  [
+   "Vereinsbeiträge",
+   2295
+  ],
+  [
+   "Onboarding",
+   2321
+  ],
+  [
+   "Leute & Lebenslauf",
+   2346
+  ],
+  [
+   "Beides",
+   2368
+  ],
+  [
+   "Ausbildungsvereine",
+   2381
+  ],
+  [
+   "Team-Zusammenhalt",
+   2416
+  ],
+  [
+   "Echte Hardware",
+   2435
+  ],
+  [
+   "Software-Projekte",
+   2451
+  ],
+  [
+   "Lebenslauf",
+   2477
+  ],
+  [
+   "Bewerbungen",
+   2511
+  ],
+  [
+   "Klassischer Fachverband",
+   2538
+  ],
+  [
+   "IEEE Student Branch TU Wien",
+   2565
+  ],
+  [
+   "Kosten",
+   2599
+  ],
+  [
+   "Teilnahme",
+   2609
+  ],
+  [
+   "Events der Student Branch",
+   2630
+  ],
+  [
+   "IEEE-Studentenmitgliedschaft",
+   2697
+  ],
+  [
+   "USD",
+   2750
+  ],
+  [
+   "Jahr",
+   2758
+  ],
+  [
+   "Semester",
+   2788
+  ],
+  [
+   "Budget",
+   2821
+  ],
+  [
+   "Leute & Lebenslauf",
+   2834
+  ],
+  [
+   "Bietet Workshops",
+   2856
+  ],
+  [
+   "Vorträge",
+   2874
+  ],
+  [
+   "Verbandsstrukturen",
+   2902
+  ],
+  [
+   "Lebenslauf",
+   2945
+  ],
+  [
+   "Vorstand",
+   2978
+  ],
+  [
+   "Event-Teams",
+   2995
+  ],
+  [
+   "AI Safety",
+   3027
+  ],
+  [
+   "Ethik & Governance",
+   3038
+  ],
+  [
+   "Safe AI Austria",
+   3060
+  ],
+  [
+   "EA Vienna",
+   3078
+  ],
+  [
+   "Wo",
+   3094
+  ],
+  [
+   "Offene Wiener Communitys",
+   3110
+  ],
+  [
+   "Studierendenanteil",
+   3145
+  ],
+  [
+   "Kosten",
+   3209
+  ],
+  [
+   "Leute & Lebenslauf",
+   3232
+  ],
+  [
+   "Regelmäßige Meetups",
+   3254
+  ],
+  [
+   "AI Safety Symposia",
+   3276
+  ],
+  [
+   "Reading Groups",
+   3314
+  ],
+  [
+   "B",
+   3333
+  ],
+  [
+   "AI Safety Fundamentals",
+   3337
+  ],
+  [
+   "Eine",
+   3363
+  ],
+  [
+   "Vorbereitung",
+   3373
+  ],
+  [
+   "Remote-Fellowships",
+   3438
+  ],
+  [
+   "SPAR",
+   3463
+  ],
+  [
+   "BlueDot Impact",
+   3475
+  ],
+  [
+   "Tipp",
+   3519
+  ],
+  [
+   "Lebenslauf\nAls",
+   3532
+  ],
+  [
+   "Mitglied",
+   3555
+  ],
+  [
+   "Mailingliste",
+   3575
+  ],
+  [
+   "Gruppe",
+   3600
+  ],
+  [
+   "Lebenslauf",
+   3610
+  ],
+  [
+   "Am",
+   3628
+  ],
+  [
+   "Ein",
+   3668
+  ],
+  [
+   "Projekt",
+   3682
+  ],
+  [
+   "Hackathon",
+   3701
+  ],
+  [
+   "Team",
+   3716
+  ],
+  [
+   "B",
+   3736
+  ],
+  [
+   "AI Society Vienna",
+   3747
+  ],
+  [
+   "Robotics Club",
+   3773
+  ],
+  [
+   "Rolle",
+   3810
+  ],
+  [
+   "B",
+   3833
+  ],
+  [
+   "Event-Orga",
+   3836
+  ],
+  [
+   "Partnerships",
+   3848
+  ],
+  [
+   "Projektleitung",
+   3866
+  ],
+  [
+   "GDG",
+   3885
+  ],
+  [
+   "Campus",
+   3892
+  ],
+  [
+   "AI Society",
+   3901
+  ],
+  [
+   "IEEE",
+   3914
+  ],
+  [
+   "Bonus",
+   3924
+  ],
+  [
+   "Kontakteknüpfen",
+   3934
+  ],
+  [
+   "Uni",
+   3959
+  ],
+  [
+   "Schau",
+   3971
+  ],
+  [
+   "Meetups",
+   4002
+  ],
+  [
+   "Vienna Data Science Group",
+   4016
+  ],
+  [
+   "Vienna Data",
+   4055
+  ],
+  [
+   "AI Meetup",
+   4071
+  ],
+  [
+   "Praktikerinnen",
+   4115
+  ],
+  [
+   "Praktiker",
+   4134
+  ],
+  [
+   "Wiener KI-Unternehmen",
+   4148
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "### 1. Allround & Business/Tech: AI Society Vienna",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "answer_id": "a-claude-cli-p28-r2",
+ "prompt_id": "p28",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Jean Hinz",
+   "entity_id": "e132",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Jean Hinz lists a one-day team workshop from €2,990 plus VAT on one page and from €3,490 on another. With 20% VAT, either price ends up above €3,000. Ask which price is current.",
+   "url": "https://jeanhinz.io/ki-workshop/",
+   "source": "bulleted",
+   "offset": 347,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV SÜD Akademie",
+   "entity_id": "e40",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie has an open seminar on ChatGPT and Copilot at €874 net per person. It also offers in-house training on request. For a very small team, in-house could come in under budget.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "source": "bulleted",
+   "offset": 567,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie has an open seminar on ChatGPT and Copilot at €874 net per person. It also offers in-house training on request. For a very small team, in-house could come in under budget.",
+   "url": null,
+   "source": "prose",
+   "offset": 724,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie has an open seminar on ChatGPT and Copilot at €874 net per person. It also offers in-house training on request. For a very small team, in-house could come in under budget.",
+   "url": null,
+   "source": "prose",
+   "offset": 736,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Funding",
+   "entity_id": "e154",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Funding",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1208,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WK Wien",
+   "entity_id": "e402",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WK Wien: Some Fachgruppen (trade groups) fund training for their members. Check the WK Wien funding overview and ask your Fachgruppe. The money often runs out early in the year.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1218,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL: It covers consulting of up to €3,000 per company. A WKO Steiermark page says it won't continue in 2027, so confirm the current status. A new AI funding scheme is reportedly planned for 20",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1464,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "A WKO Steiermark",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1535,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WK events",
+   "entity_id": "e163",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WK events: The WK Wien runs AI workshops for members, but these are open events and not in-house sessions.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1674,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run non-profit that connects ambitious Vienna students with startups and companies. You could ask them about events or contacts.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 1928,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: Master's students in AI Engineering do AI projects. Ask whether you can submit a small project from your company.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2129,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Engineering",
+   "entity_id": "e14",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: Master's students in AI Engineering do AI projects. Ask whether you can submit a small project from your company.",
+   "url": "https://www.technikum-wien.at/en/ai-technologies-projekte/",
+   "source": "bulleted",
+   "offset": 2175,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics: The faculty posts student jobs, and you can also contact research groups directly. The new TU Wien Robotics Club is more hardware-focused.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2330,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics: The faculty posts student jobs, and you can also contact research groups directly. The new TU Wien Robotics Club is more hardware-focused.",
+   "url": "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "source": "bulleted",
+   "offset": 2488,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "WU Wien: The student clubs are a way to reach business students who are interested in AI.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2638,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna meetup",
+   "entity_id": "e152",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna meetup is a place to meet people in person.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 2780,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna",
+   "entity_id": "e53",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2785,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "From my general knowledge, and not from these searches: the career services at TU Wien, Uni Wien, WU and the FHs let you post part-time jobs or internships for free. A paid workshop for the team and a",
+   "url": null,
+   "source": "prose",
+   "offset": 2964,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FHs",
+   "entity_id": "e524",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "FHs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2994,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 19,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 347,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.daenet.com",
+  "https://jeanhinz.io/ki-workshop/",
+  "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+  "https://www.wko.at/wien/foerderung/foerderungen-uebersicht",
+  "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.technikum-wien.at/en/ai-technologies-projekte/",
+  "https://informatics.tuwien.ac.at/ai/",
+  "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.meetup.com/openai-vienna"
+ ],
+ "cited_domains": [
+  "daenet.com",
+  "jeanhinz.io",
+  "tuvsud.com",
+  "blckalpaca.at",
+  "timetoact-group.com",
+  "wko.at",
+  "meetup.com",
+  "technikum-wien.at",
+  "informatics.tuwien.ac.at",
+  "trendingtopics.eu",
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Workshop",
+   2
+  ],
+  [
+   "Prices",
+   27
+  ],
+  [
+   "I",
+   73
+  ],
+  [
+   "I",
+   102
+  ],
+  [
+   "Vienna",
+   131
+  ],
+  [
+   "Frankfurt",
+   199
+  ],
+  [
+   "Vienna",
+   214
+  ],
+  [
+   "VAT",
+   272
+  ],
+  [
+   "It",
+   277
+  ],
+  [
+   "Check",
+   318
+  ],
+  [
+   "Jean Hinz",
+   352
+  ],
+  [
+   "VAT",
+   446
+  ],
+  [
+   "With",
+   490
+  ],
+  [
+   "VAT",
+   499
+  ],
+  [
+   "Ask",
+   539
+  ],
+  [
+   "TÜV SÜD Akademie",
+   572
+  ],
+  [
+   "ChatGPT",
+   724
+  ],
+  [
+   "Copilot",
+   736
+  ],
+  [
+   "It",
+   768
+  ],
+  [
+   "For",
+   813
+  ],
+  [
+   "Too",
+   877
+  ],
+  [
+   "Vienna",
+   955
+  ],
+  [
+   "Both",
+   1126
+  ],
+  [
+   "Funding",
+   1208
+  ],
+  [
+   "WK Wien",
+   1222
+  ],
+  [
+   "Some Fachgruppen",
+   1233
+  ],
+  [
+   "Check",
+   1298
+  ],
+  [
+   "WK Wien",
+   1309
+  ],
+  [
+   "Fachgruppe",
+   1408
+  ],
+  [
+   "The",
+   1420
+  ],
+  [
+   "KMU.DIGITAL",
+   1468
+  ],
+  [
+   "It",
+   1483
+  ],
+  [
+   "A WKO Steiermark",
+   1533
+  ],
+  [
+   "A",
+   1618
+  ],
+  [
+   "AI",
+   1624
+  ],
+  [
+   "WK",
+   1678
+  ],
+  [
+   "The WK Wien",
+   1691
+  ],
+  [
+   "AI",
+   1709
+  ],
+  [
+   "Reaching",
+   1895
+  ],
+  [
+   "AI",
+   1914
+  ],
+  [
+   "START Vienna",
+   1933
+  ],
+  [
+   "Vienna",
+   2039
+  ],
+  [
+   "You",
+   2084
+  ],
+  [
+   "FH Technikum Wien",
+   2133
+  ],
+  [
+   "Master",
+   2154
+  ],
+  [
+   "AI Engineering",
+   2176
+  ],
+  [
+   "AI",
+   2255
+  ],
+  [
+   "Ask",
+   2268
+  ],
+  [
+   "TU Wien Informatics",
+   2334
+  ],
+  [
+   "The",
+   2357
+  ],
+  [
+   "The",
+   2480
+  ],
+  [
+   "TU Wien Robotics Club",
+   2489
+  ],
+  [
+   "WU Wien",
+   2642
+  ],
+  [
+   "The",
+   2653
+  ],
+  [
+   "AI",
+   2776
+  ],
+  [
+   "OpenAI Vienna",
+   2785
+  ],
+  [
+   "From",
+   2885
+  ],
+  [
+   "TU Wien",
+   2964
+  ],
+  [
+   "Uni Wien",
+   2973
+  ],
+  [
+   "WU",
+   2983
+  ],
+  [
+   "FHs",
+   2994
+  ],
+  [
+   "A",
+   3051
+  ],
+  [
+   "I",
+   3130
+  ],
+  [
+   "Tell",
+   3215
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

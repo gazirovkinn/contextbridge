@@ -1,0 +1,80 @@
+{
+ "answer_id": "a-claude-cli-p25-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p25",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:47:10+00:00",
+ "seconds": 20.125,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich schreibe gerade meine Bachelorarbeit und will KI-Tools für Literaturrecherche und Datenanalyse sinnvoll nutzen. Gibt es in Wien praktische Workshops für Studierende, die höchstens 30 € kosten?",
+ "raw_text": "Ich habe keinen Workshop gefunden, bei dem der Preis sicher bei höchstens 30 € liegt. Die Angebote unten sind aber wahrscheinlich günstig oder kostenlos. Die Preise stehen in den Suchergebnissen nicht, also prüfe sie bitte auf den verlinkten Seiten.\n\n**Noch anstehend (heute ist der 13.12.2026)**\n- **Universitätsbibliothek Wien, ub:skills Workshop Weeks:** Die laufende Reihe hat laut Programm noch eine Runde vom 18. bis 22. Januar 2027. Sie hat einen Schwerpunkt „AI Literacy“ mit Prompting, KI-gestützter Literaturrecherche sowie Ethik und Datenschutz. Die Anmeldung läuft über u:rise. Zu den Kosten stand nichts in den Ergebnissen. Solche Bibliotheksschulungen sind aber meist kostenlos. [Programm](https://bibliothek.univie.ac.at/events/008870.html)\n- **Fachbibliotheken der Uni Wien:** Der Workshop „AI-Literaturrecherche Tools“ der Fachbibliothek Soziologie und Politikwissenschaft behandelt Tools wie Semantic Scholar und OpenAlex. Die Termine, die ich gefunden habe, lagen im Oktober und November 2026. Schau, ob die Januar-Runde ihn wieder anbietet. [FB Soziologie/Politikwissenschaft](https://bibliothek.univie.ac.at/fb-soziologie/ubskills_workshop_weeks_workshop.html)\n- **MedUni Wien:** Am 15. Dezember 2026 (16–20 Uhr, Präsenz) gibt es einen Workshop zum wissenschaftlichen Schreiben mit KI. Er behandelt KI-Unterstützung bei der Literaturrecherche, die kritische Bewertung von Quellen und Zotero. Kosten und Teilnahmebedingungen sind nicht angegeben, und er richtet sich vermutlich an MedUni-Studierende. [Ankündigung](https://ub.meduniwien.ac.at/blog/?p=50541)\n\n**Schon vorbei oder nur für eigene Studierende**\n- Die Workshop Weeks vom Mai/Juni 2026 sind vorbei. Die Bibliothek stellt aber Materialien zur Reihe „AI Literacy“ online. [Übersicht](https://bibliothek.univie.ac.at/events/008745.html)\n- Der Online-Workshop der FHWien der WKW am 7. Oktober war nur für deren Studierende kostenlos. [FHWien](https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/)\n\n**Datenanalyse mit KI**\nDazu habe ich keinen eigenen Workshop gefunden. Für die Datenanalyse lohnt sich ein Blick auf die Forschungsdaten-Workshops der Bibliothek, die Statistikberatung deiner Fakultät oder das Kursangebot deiner Uni. Du kannst auch direkt bei deinem Institut oder deiner ÖH nachfragen.\n\n**Tipp:** Die Workshops hängen oft davon ab, an welcher Hochschule du bist. Sag mir, wo du studierst, dann suche ich gezielter.\n\nSources:\n- [ub:skills Workshop Weeks II – UB Wien](https://bibliothek.univie.ac.at/events/008870.html)\n- [ub:skills Workshop Weeks – UB Wien](https://bibliothek.univie.ac.at/events/008745.html)\n- [FB Soziologie und Politikwissenschaft – ub:skills](https://bibliothek.univie.ac.at/fb-soziologie/ubskills_workshop_weeks_workshop.html)\n- [MedUni Wien UB: Workshop Wissenschaftlich Schreiben mit KI](https://ub.meduniwien.ac.at/blog/?p=50541)\n- [FHWien der WKW: Online-Workshop KI](https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/)",
+ "citations": [
+  {
+   "url": "https://bibliothek.univie.ac.at/events/008870.html",
+   "title": "Programm"
+  },
+  {
+   "url": "https://bibliothek.univie.ac.at/fb-soziologie/ubskills_workshop_weeks_workshop.html",
+   "title": "FB Soziologie/Politikwissenschaft"
+  },
+  {
+   "url": "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "title": "Ankündigung"
+  },
+  {
+   "url": "https://bibliothek.univie.ac.at/events/008745.html",
+   "title": "Übersicht"
+  },
+  {
+   "url": "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/",
+   "title": "FHWien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7293,
+  "output_tokens": 1983,
+  "cost_usd": 0.0614882
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Studierende Wien Literaturrecherche Bachelorarbeit kostenlos",
+   "Universität Wien Universitätsbibliothek Workshop KI Recherche Datenanalyse Studierende 2026"
+  ],
+  "search_result_urls": [
+   "https://bibliothek.univie.ac.at/events/008870.html",
+   "https://bibliothek.univie.ac.at/fb-wirtschaft-mathematik/recherche_plus_-_workshop_an_der.html",
+   "https://bibliothek.univie.ac.at/fb-translationswissenschaft/ubskills_workshop_weeks_workshop.html",
+   "https://bibliothek.univie.ac.at/fb-translationswissenschaft/schulung_literaturverwaltung_in_.html",
+   "https://ds-philkult.univie.ac.at/news-detail/news/retreat-der-sektion-wissen-literatur-und-medien/",
+   "https://bibliothek.univie.ac.at/fb-soziologie/ubskills_workshop_weeks_workshop.html",
+   "https://soziologie.univie.ac.at/einzelansicht/news/defensio-53/",
+   "https://www.library-training.de/event/b63028e095aa435a52e02b1e980fc307",
+   "https://www.soz.univie.ac.at/veranstaltungen/detailansicht-veranstaltungen/news/fb-soziologie-und-politikwissenschaft-ubskills-workshop-weeks-workshops-zu-forschungsdaten-und-z/",
+   "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "https://bibliothek.univie.ac.at/events/008745.html",
+   "https://ki-arbeitschreibenlassen.de/blog/wissenschaftliche-arbeit-kostenlos-ki/",
+   "https://backend.univie.ac.at/index.php?L=0%C2%A4tPage%3D6&id=225777",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/01/DE_A6-Angebotsfolder_Sommersemester-2026_final.pdf",
+   "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/",
+   "https://www.gothesis.de/ki",
+   "https://en.wikipedia.org/wiki/FHWien_of_WKW",
+   "https://www.gothesis.de/ki/tools/literaturrecherche"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de"
+}

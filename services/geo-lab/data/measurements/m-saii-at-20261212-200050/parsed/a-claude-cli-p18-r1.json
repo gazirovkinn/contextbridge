@@ -1,0 +1,542 @@
+{
+ "answer_id": "a-claude-cli-p18-r1",
+ "prompt_id": "p18",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna ist ein WU-Student-Club. Er will KI für alle WU-Studierenden greifbar machen, mit praktischen Workshops, Speaker-Abenden und gemeinsamen Projekten. Er steht auf der WU-Seite unter „B",
+   "url": null,
+   "source": "bulleted",
+   "offset": 119,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU-Student-Club",
+   "entity_id": "e143",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU-Student-Club",
+   "url": null,
+   "source": "known_entity",
+   "offset": 151,
+   "alt_names": []
+  },
+  {
+   "name_raw": "innovAIte",
+   "entity_id": "e24",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "innovAIte steht auf der deutschen WU-Clubseite unter „Wirtschaft & Finanzen\". Eine Beschreibung gab es dort nicht. Schau am besten selbst auf der Seite nach, was der Club macht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 401,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Weitere KI-Angebote an der WU",
+   "entity_id": "e325",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Weitere KI-Angebote an der WU (keine Clubs)",
+   "url": null,
+   "source": "headings",
+   "offset": 586,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Der AI in Action Hackathon der WU ist ein Event, das die WU gemeinsam mit der Universität Mannheim veranstaltet. Er ist zeitlich begrenzt und passt daher gut, wenn du nur wenige Stunden pro Woche hast",
+   "url": null,
+   "source": "bulleted",
+   "offset": 640,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Das Applied AI Network der WU veranstaltet Events. Du kannst dort einzelne Termine besuchen, ohne dich fest zu binden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 848,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die Skills Academy",
+   "entity_id": "e89",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Die Skills Academy hat einen Workshop „AI Skills\".",
+   "url": null,
+   "source": "bulleted",
+   "offset": 967,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1052,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU-Clubseite",
+   "entity_id": "e148",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Öffne die WU-Clubseite und such dort die Kontaktdaten der beiden Clubs.",
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "source": "numbered",
+   "offset": 1392,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 27,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Zeitaufwand",
+   "entity_id": "e192",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Zeitaufwand",
+   "url": null,
+   "source": "known_entity",
+   "offset": 54,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 119,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://wu.ac.at/applied-ai-network/events/past-events",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills"
+ ],
+ "cited_domains": [
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Clubs",
+   14
+  ],
+  [
+   "WU",
+   27
+  ],
+  [
+   "Zu Kosten",
+   40
+  ],
+  [
+   "Zeitaufwand",
+   54
+  ],
+  [
+   "Konkretes",
+   82
+  ],
+  [
+   "Clubs",
+   96
+  ],
+  [
+   "Communitys",
+   106
+  ],
+  [
+   "AI Society Vienna",
+   123
+  ],
+  [
+   "WU-Student-Club",
+   151
+  ],
+  [
+   "Er",
+   168
+  ],
+  [
+   "KI",
+   176
+  ],
+  [
+   "WU-Studierenden",
+   188
+  ],
+  [
+   "Workshops",
+   237
+  ],
+  [
+   "Speaker-Abenden",
+   248
+  ],
+  [
+   "Projekten",
+   280
+  ],
+  [
+   "Er",
+   291
+  ],
+  [
+   "WU-Seite",
+   308
+  ],
+  [
+   "Business & Entrepreneurship",
+   324
+  ],
+  [
+   "Für Wirtschaftsstudierende",
+   354
+  ],
+  [
+   "AIte",
+   410
+  ],
+  [
+   "WU-Clubseite",
+   441
+  ],
+  [
+   "Wirtschaft & Finanzen",
+   461
+  ],
+  [
+   "Eine Beschreibung",
+   485
+  ],
+  [
+   "Schau",
+   522
+  ],
+  [
+   "Seite",
+   553
+  ],
+  [
+   "Club",
+   573
+  ],
+  [
+   "Weitere KI-Angebote",
+   588
+  ],
+  [
+   "WU",
+   615
+  ],
+  [
+   "Clubs",
+   625
+  ],
+  [
+   "Der",
+   636
+  ],
+  [
+   "AI",
+   642
+  ],
+  [
+   "Action Hackathon",
+   648
+  ],
+  [
+   "WU",
+   671
+  ],
+  [
+   "Event",
+   682
+  ],
+  [
+   "WU",
+   697
+  ],
+  [
+   "Universität Mannheim",
+   718
+  ],
+  [
+   "Er",
+   753
+  ],
+  [
+   "Stunden",
+   818
+  ],
+  [
+   "Woche",
+   830
+  ],
+  [
+   "Das",
+   844
+  ],
+  [
+   "Applied AI Network",
+   850
+  ],
+  [
+   "WU",
+   875
+  ],
+  [
+   "Events",
+   891
+  ],
+  [
+   "Du",
+   899
+  ],
+  [
+   "Termine",
+   923
+  ],
+  [
+   "Die",
+   969
+  ],
+  [
+   "Skills Academy",
+   975
+  ],
+  [
+   "Workshop",
+   1002
+  ],
+  [
+   "AI Skills",
+   1012
+  ],
+  [
+   "Zu",
+   1027
+  ],
+  [
+   "Vorgaben",
+   1037
+  ],
+  [
+   "Zeit",
+   1052
+  ],
+  [
+   "Std",
+   1062
+  ],
+  [
+   "Woche",
+   1067
+  ],
+  [
+   "Dazu",
+   1077
+  ],
+  [
+   "Suchergebnissen",
+   1102
+  ],
+  [
+   "Bei Clubs",
+   1119
+  ],
+  [
+   "Workshops",
+   1133
+  ],
+  [
+   "Speaker-Abenden",
+   1147
+  ],
+  [
+   "Frag",
+   1191
+  ],
+  [
+   "Pflichttermine",
+   1223
+  ],
+  [
+   "Kosten",
+   1248
+  ],
+  [
+   "Auch",
+   1271
+  ],
+  [
+   "Angaben",
+   1296
+  ],
+  [
+   "Frag",
+   1305
+  ],
+  [
+   "Mitgliedsbeitrag",
+   1321
+  ],
+  [
+   "Nächste Schritte",
+   1360
+  ],
+  [
+   "Öffne",
+   1382
+  ],
+  [
+   "WU-Clubseite",
+   1393
+  ],
+  [
+   "Kontaktdaten",
+   1469
+  ],
+  [
+   "Clubs",
+   1493
+  ],
+  [
+   "Schreib",
+   1503
+  ],
+  [
+   "Clubs",
+   1515
+  ],
+  [
+   "Zeit",
+   1536
+  ],
+  [
+   "Semester",
+   1561
+  ],
+  [
+   "Für Fragen",
+   1581
+  ],
+  [
+   "Clubs",
+   1599
+  ],
+  [
+   "Adresse",
+   1627
+  ],
+  [
+   "Wenn",
+   1659
+  ],
+  [
+   "WU",
+   1680
+  ],
+  [
+   "Bescheid",
+   1702
+  ],
+  [
+   "Dann",
+   1712
+  ],
+  [
+   "Angeboten",
+   1732
+  ],
+  [
+   "Uni",
+   1752
+  ],
+  [
+   "Beispiel",
+   1761
+  ],
+  [
+   "Uni Wien",
+   1777
+  ],
+  [
+   "TU Wien",
+   1795
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna ist ein WU-Student-Club. Er will KI für alle WU-Studierenden greifbar machen, mit praktischen Workshops, Speaker-Abenden und gemeinsamen Projekten. Er steht auf der WU-Seite unter „Business & Entrepreneurship\". Für Wirts",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

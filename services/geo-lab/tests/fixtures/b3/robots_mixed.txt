@@ -1,0 +1,20 @@
+# test robots with several groups
+User-agent: *
+Disallow: /private/
+Allow: /private/public-page$
+
+User-agent: GPTBot
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /events
+Allow: /events/
+
+User-agent: ClaudeBot
+Disallow: /*.pdf$
+
+Sitemap: https://naic.example/sitemap.xml

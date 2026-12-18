@@ -1,0 +1,539 @@
+{
+ "answer_id": "a-claude-cli-p44-r1",
+ "prompt_id": "p44",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "WU Skills Academy",
+   "entity_id": "e89",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WU Skills Academy: Die WU bietet einen AI-Skills-Workshop an. Ob er offen für Studierende anderer Unis ist und wann der nächste Termin stattfindet, steht auf der Seite.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 232,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Die WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 257,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI-Skills-Workshop",
+   "entity_id": "e221",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Skills Academy: Die WU bietet einen AI-Skills-Workshop an. Ob er offen für Studierende anderer Unis ist und wann der nächste Termin stattfindet, steht auf der Seite.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 277,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 455,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics: Auf der Workshop-Eventliste und der KI-Newsliste erscheinen laufend neue Termine.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 496,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Newsliste",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics: Auf der Workshop-Eventliste und der KI-Newsliste erscheinen laufend neue Termine.",
+   "url": "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "source": "bulleted",
+   "offset": 620,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien AI:Advanced",
+   "entity_id": null,
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien AI:Advanced: Die Agenda vom 5. November 2026 ist vorbei. Die Ankündigung zur Konferenz vom 3. März 2026 zeigt, dass es die Reihe jährlich gibt, ein Termin für 2027 war aber nicht zu finden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 730,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 734,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Innovation Office",
+   "entity_id": "e97",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU Innovation Office: Es veranstaltet den AI-in-Action-Hackathon. Die Ausgabe 2026 war im September und fand laut meiner Suche in Mannheim statt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1103,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI-in-Action-Hackathon",
+   "entity_id": "e44",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WU Innovation Office: Es veranstaltet den AI-in-Action-Hackathon. Die Ausgabe 2026 war im September und fand laut meiner Suche in Mannheim statt.",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "source": "bulleted",
+   "offset": 1151,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Veranstaltungen der WKO sind eher für Selbstständige und Unternehmen gedacht, manche sind aber kostenlos.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1344,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Veranstaltungen der WKO",
+   "entity_id": null,
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Veranstaltungen der WKO sind eher für Selbstständige und Unternehmen gedacht, manche sind aber kostenlos.",
+   "url": "https://www.wko.at/veranstaltungen/82aecc62-a8c8-491f-a5d4-71ac917988a7",
+   "source": "bulleted",
+   "offset": 1364,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Weitere Anlaufstellen",
+   "entity_id": "e365",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Weitere Anlaufstellen",
+   "url": null,
+   "source": "headings",
+   "offset": 1546,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1778,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1787,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 26,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 232,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://informatics.tuwien.ac.at/news/filter/tag/workshop",
+  "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+  "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda_Nov52026.pdf",
+  "https://www.tuwien.at/alle-news/news/save-the-date-aiadvanced-332026",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+  "https://www.wko.at/veranstaltungen/82aecc62-a8c8-491f-a5d4-71ac917988a7"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "informatics.tuwien.ac.at",
+  "tuwien.at",
+  "wko.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Workshop",
+   26
+  ],
+  [
+   "Wien",
+   41
+  ],
+  [
+   "Studierende",
+   73
+  ],
+  [
+   "Die",
+   125
+  ],
+  [
+   "Treffer",
+   137
+  ],
+  [
+   "Unternehmen",
+   184
+  ],
+  [
+   "Möglichkeiten",
+   200
+  ],
+  [
+   "Studierende",
+   218
+  ],
+  [
+   "WU Skills Academy",
+   236
+  ],
+  [
+   "Die WU",
+   257
+  ],
+  [
+   "AI-Skills-Workshop",
+   278
+  ],
+  [
+   "Ob",
+   389
+  ],
+  [
+   "Studierende",
+   405
+  ],
+  [
+   "Unis",
+   425
+  ],
+  [
+   "Termin",
+   455
+  ],
+  [
+   "Seite",
+   489
+  ],
+  [
+   "TU Wien Informatics",
+   500
+  ],
+  [
+   "Auf",
+   523
+  ],
+  [
+   "Workshop-Eventliste",
+   532
+  ],
+  [
+   "KI-Newsliste",
+   621
+  ],
+  [
+   "Termine",
+   721
+  ],
+  [
+   "TU Wien AI",
+   734
+  ],
+  [
+   "Advanced",
+   745
+  ],
+  [
+   "Die",
+   757
+  ],
+  [
+   "Agenda",
+   762
+  ],
+  [
+   "November",
+   776
+  ],
+  [
+   "Die",
+   898
+  ],
+  [
+   "Ankündigung",
+   903
+  ],
+  [
+   "Konferenz",
+   919
+  ],
+  [
+   "März",
+   936
+  ],
+  [
+   "Reihe",
+   1036
+  ],
+  [
+   "Termin",
+   1061
+  ],
+  [
+   "WU Innovation Office",
+   1107
+  ],
+  [
+   "Es",
+   1131
+  ],
+  [
+   "AI-in-Action-Hackathon",
+   1152
+  ],
+  [
+   "Die Ausgabe",
+   1264
+  ],
+  [
+   "September",
+   1288
+  ],
+  [
+   "Suche",
+   1319
+  ],
+  [
+   "Mannheim",
+   1328
+  ],
+  [
+   "WKO Wien",
+   1348
+  ],
+  [
+   "Die",
+   1360
+  ],
+  [
+   "Veranstaltungen der WKO",
+   1365
+  ],
+  [
+   "Selbstständige",
+   1477
+  ],
+  [
+   "Unternehmen",
+   1496
+  ],
+  [
+   "Weitere Anlaufstellen",
+   1548
+  ],
+  [
+   "Die Universität Wien",
+   1574
+  ],
+  [
+   "Das Zentrum",
+   1628
+  ],
+  [
+   "Digitale Lehre",
+   1644
+  ],
+  [
+   "ÖH-Seiten",
+   1668
+  ],
+  [
+   "Angebote",
+   1686
+  ],
+  [
+   "Über TISS",
+   1704
+  ],
+  [
+   "Karriereservice",
+   1722
+  ],
+  [
+   "Uni",
+   1745
+  ],
+  [
+   "Workshops",
+   1765
+  ],
+  [
+   "ChatGPT",
+   1778
+  ],
+  [
+   "Prompting",
+   1787
+  ],
+  [
+   "Arbeiten",
+   1821
+  ],
+  [
+   "KI",
+   1834
+  ],
+  [
+   "Ich",
+   1846
+  ],
+  [
+   "Zum Beispiel",
+   1909
+  ],
+  [
+   "Suchst",
+   1925
+  ],
+  [
+   "Workshop",
+   1941
+  ],
+  [
+   "Besuchen",
+   1954
+  ],
+  [
+   "Geht",
+   2012
+  ],
+  [
+   "Anwendungen",
+   2023
+  ],
+  [
+   "Schreiben",
+   2039
+  ],
+  [
+   "Recherche",
+   2050
+  ],
+  [
+   "Lernen",
+   2065
+  ],
+  [
+   "Programmieren",
+   2076
+  ],
+  [
+   "Machine Learning",
+   2094
+  ],
+  [
+   "Karriere",
+   2120
+  ],
+  [
+   "An",
+   2132
+  ],
+  [
+   "Uni",
+   2143
+  ],
+  [
+   "FH",
+   2152
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

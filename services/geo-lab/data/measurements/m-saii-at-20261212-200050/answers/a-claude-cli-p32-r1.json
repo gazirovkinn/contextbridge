@@ -1,0 +1,95 @@
+{
+ "answer_id": "a-claude-cli-p32-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p32",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:55:27+00:00",
+ "seconds": 15.089,
+ "ok": true,
+ "error": null,
+ "prompt_text": "when's the next AI event for students in Vienna and how much does it cost to get in?",
+ "raw_text": "I couldn't find a confirmed price for any upcoming Vienna AI event aimed at students, so I can't give you a reliable cost yet.\n\n**Possible next events (today is 13 Dec 2026):**\n- **AI Tuesday workshop at Comunio.Space:** It's listed for Wed 16 Dec in Vienna. That's the closest one, but I found no price and no sign that it's student-specific.\n- **Cursor Hackathon Vienna:** One listing gives Tue 12 Jan 2027. Another listing seems to give a different date, so check the organizer's page. I found no ticket details.\n- **AI Nights Vienna:** The premiere is on 11 March 2027. The venue isn't announced and I found no price.\n\n**Other findings:**\n- **SAII Talks (WU Vienna student AI club):** The 3 Dec event has already happened. Their next event could be a good fit, but I found no price.\n- **Free student events:** Recent Vienna student AI events, such as the TU Wien Codex Community Build on 28 Nov and START Hack, were free. Student-run events here often are, but I can't confirm that for the ones above.\n- **UNSOLVED 2027 (Hofburg, 29 Sep–1 Oct 2027):** This is a big conference. It's listed as 16+ rather than student-focused, and I didn't see its ticket prices.\n\nTo get exact prices, check the listings on [hackevents.net](https://www.hackevents.net/at/for/students) and [allai.events](https://allai.events/events/city/vienna). The [START Vienna Meetup group](https://www.meetup.com/start-vienna/) is also worth a look.\n\nSources:\n- [25 tech events for students in Austria (2026)](https://www.hackevents.net/at/for/students)\n- [AI Events in Vienna 2026–2027](https://allai.events/events/city/vienna)\n- [AI Nights in Austria](https://ainights.ai/en/countries/austria/)\n- [UNSOLVED 2027 Global AI Conference](https://unsolved.how/events/2027conference)\n- [EULiST Codex Community Build at TU Wien](https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien)\n- [start vienna (Meetup)](https://www.meetup.com/start-vienna/)",
+ "citations": [
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "hackevents.net"
+  },
+  {
+   "url": "https://allai.events/events/city/vienna",
+   "title": "allai.events"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna Meetup group"
+  },
+  {
+   "url": "https://ainights.ai/en/countries/austria/",
+   "title": "AI Nights in Austria"
+  },
+  {
+   "url": "https://unsolved.how/events/2027conference",
+   "title": "UNSOLVED 2027 Global AI Conference"
+  },
+  {
+   "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "title": "EULiST Codex Community Build at TU Wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7040,
+  "output_tokens": 1175,
+  "cost_usd": 0.0524439
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI event students Vienna December 2026 OR January 2027 tickets",
+   "AI meetup hackathon students Vienna upcoming free entry"
+  ],
+  "search_result_urls": [
+   "https://luma.com/37954ppi",
+   "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.jku.at/en/faculty-of-engineering-natural-sciences/organization/subject-areas/mechatronics/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/starting-a-business/news-events/events-workshops/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/business-school/news-events/events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://luma.com/1ka4b1nm",
+   "https://www.jku.at/en/intlaw/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/festival-university/media/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/schools/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/cdl-vasics/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/lift-c/news-events/events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/linz-institute-of-technology/news-events/events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/lit-artificial-intelligence-lab/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/virtual-morphology/news-events/detail-1/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://indico.cern.ch/event/1205595/registrations/90656/",
+   "https://www.jku.at/en/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/campus/recreation/usi-sport-classes-programs/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.jku.at/en/institut-fuer-neuere-geschichte-und-zeitgeschichte/news-events/detail/news/devfest-linz-2025-the-great-ai-hackathon/",
+   "https://www.cybervisiontech.com/blog/top-ai-conferences-and-events-to-attend-in-2027/",
+   "https://www.hackevents.net/at/for/students",
+   "https://unsolved.how/events/2027conference/tickets",
+   "https://unsolved.how/events/2027conference",
+   "https://ainights.ai/en/countries/austria/",
+   "https://dscdach.com/",
+   "https://allai.events/events/city/wien",
+   "https://ai-at.eu/en/events/",
+   "https://allai.events/events/city/vienna",
+   "https://allai.events/events/austria/vienna"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

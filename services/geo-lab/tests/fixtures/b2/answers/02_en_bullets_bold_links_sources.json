@@ -1,0 +1,36 @@
+{
+ "name": "en_bullets_bold_links_sources",
+ "class": "bulleted",
+ "language": "en",
+ "offer": "mueller",
+ "answer": {
+  "answer_id": "a-test-en_bullets_bold_links_sources",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Good options for a one-day coworking pass in Vienna:\n\n- **[Impact Hub Vienna](https://impacthub.net/vienna)**: strong community, day pass around €30.\n- **Müller Coworking** (Neubau): quiet, day pass €22.\n- **WeWork Austria Campus**: central, more expensive.\n\nSources:\n- [Best coworking spaces in Vienna 2026](https://www.viennaguide.example/coworking)\n- https://www.mueller-cowork.at/preise",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Impact Hub Vienna",
+   "Müller Coworking",
+   "WeWork Austria Campus"
+  ],
+  "list_style": "bulleted",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": true,
+  "cited_domains": [
+   "impacthub.net",
+   "viennaguide.example",
+   "mueller-cowork.at"
+  ]
+ }
+}

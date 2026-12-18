@@ -1,0 +1,723 @@
+{
+ "answer_id": "a-gemini-p26-r2",
+ "prompt_id": "p26",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna (SAII) — aisocietyvienna.tech / saii.at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 530,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (SAII) — aisocietyvienna.tech / saii.at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 530,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 763,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 805,
+   "alt_names": []
+  },
+  {
+   "name_raw": "University-Specific Workshop Series",
+   "entity_id": "e690",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "2. University-Specific Workshop Series (Free with Enrollment)",
+   "url": null,
+   "source": "headings",
+   "offset": 1142,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1296,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SkillsLAB",
+   "entity_id": "e689",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "SkillsLAB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1779,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1886,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2048,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2367,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Artificial Intelligence",
+   "entity_id": "e347",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Understanding Artificial Intelligence",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2490,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "\"Digital Überall\" (KI Focus) — workshops.digitalekompetenzen.gv.at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2638,
+   "alt_names": [
+    "KI Focus"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) — viennadatasciencegroup.at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3100,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CodeFactory",
+   "entity_id": "e33",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Commercial academies & bootcamps (e.g., CodeFactory, Technikum Academy, NobleProg) cost hundreds to thousands of euros.",
+   "url": null,
+   "source": "prose",
+   "offset": 3480,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Technikum Academy",
+   "entity_id": "e7",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Commercial academies & bootcamps (e.g., CodeFactory, Technikum Academy, NobleProg) cost hundreds to thousands of euros.",
+   "url": null,
+   "source": "prose",
+   "offset": 3493,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NobleProg",
+   "entity_id": "e54",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Commercial academies & bootcamps (e.g., CodeFactory, Technikum Academy, NobleProg) cost hundreds to thousands of euros.",
+   "url": null,
+   "source": "prose",
+   "offset": 3512,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "VHS Wien offers beginner-friendly *\"KI zum Ausprobieren\"* sessions, but single workshops run ~€37–€50 and multi-part courses run ~€99–€149 (only fitting your budget if you are eligible for and apply a",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3560,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Arbeiterkammer",
+   "entity_id": "e36",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Arbeiterkammer",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3768,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Next step: If you're at WU or Uni Wien, check AI Society Vienna on aisocietyvienna.tech (for community-led, no-code workshops) and your own university's skills portal (WU SkillsLAB or Uni Wien u:rise)",
+   "url": null,
+   "source": "prose",
+   "offset": 3847,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU SkillsLAB",
+   "entity_id": "e79",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Next step: If you're at WU or Uni Wien, check AI Society Vienna on aisocietyvienna.tech (for community-led, no-code workshops) and your own university's skills portal (WU SkillsLAB or Uni Wien u:rise)",
+   "url": null,
+   "source": "prose",
+   "offset": 3997,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 530,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://saii.at",
+  "https://workshops.digitalekompetenzen.gv.at",
+  "https://viennadatasciencegroup.at"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "saii.at",
+  "workshops.digitalekompetenzen.gv.at",
+  "viennadatasciencegroup.at"
+ ],
+ "offer_cited": true,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "Free events and workshops, with limited spots",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "The Talks are free with 70 seats.",
+   "source": "llm"
+  },
+  {
+   "text": "Based at WU Vienna",
+   "kind": "location",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Free membership",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Introductory workshops need no coding background and cover prompting and study workflows",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "Roadmap L1 covers prompting and AI for studying.",
+   "source": "llm"
+  },
+  {
+   "text": "Vibe-coding hackathons and finance/business use cases; activities run on a semester rhythm",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "In Vienna",
+   47
+  ],
+  [
+   "AI",
+   87
+  ],
+  [
+   "VHS Wien",
+   262
+  ],
+  [
+   "Here",
+   349
+  ],
+  [
+   "Best for Hands-On Peer Learning & No-Code",
+   479
+  ],
+  [
+   "Building",
+   521
+  ],
+  [
+   "AI Society Vienna",
+   534
+  ],
+  [
+   "SAII",
+   553
+  ],
+  [
+   "Cost",
+   651
+  ],
+  [
+   "Free",
+   661
+  ],
+  [
+   "Luma",
+   763
+  ],
+  [
+   "Fit",
+   805
+  ],
+  [
+   "Based",
+   820
+  ],
+  [
+   "WU Vienna",
+   829
+  ],
+  [
+   "Introductory",
+   925
+  ],
+  [
+   "Activities",
+   1104
+  ],
+  [
+   "University-Specific Workshop Series",
+   1149
+  ],
+  [
+   "Free",
+   1186
+  ],
+  [
+   "Enrollment",
+   1196
+  ],
+  [
+   "Note",
+   1210
+  ],
+  [
+   "Regular",
+   1216
+  ],
+  [
+   "Austrian",
+   1241
+  ],
+  [
+   "ÖH",
+   1296
+  ],
+  [
+   "If",
+   1366
+  ],
+  [
+   "WU Vienna",
+   1379
+  ],
+  [
+   "WU SkillsLAB",
+   1391
+  ],
+  [
+   "Cost",
+   1413
+  ],
+  [
+   "WU",
+   1432
+  ],
+  [
+   "AI",
+   1484
+  ],
+  [
+   "Format",
+   1525
+  ],
+  [
+   "Practical",
+   1535
+  ],
+  [
+   "AI Skills",
+   1581
+  ],
+  [
+   "From Chatbot",
+   1593
+  ],
+  [
+   "Personal AI Coworker",
+   1609
+  ],
+  [
+   "Check WU",
+   1751
+  ],
+  [
+   "SkillsLAB",
+   1779
+  ],
+  [
+   "If",
+   1833
+  ],
+  [
+   "University of Vienna",
+   1850
+  ],
+  [
+   "AI Literacy",
+   1886
+  ],
+  [
+   "Series",
+   1899
+  ],
+  [
+   "Cost",
+   1915
+  ],
+  [
+   "Uni Wien",
+   1934
+  ],
+  [
+   "Format",
+   1989
+  ],
+  [
+   "A",
+   1999
+  ],
+  [
+   "AI Literacy",
+   2034
+  ],
+  [
+   "KI-Kompetenz",
+   2048
+  ],
+  [
+   "Studierende",
+   2065
+  ],
+  [
+   "University Library",
+   2091
+  ],
+  [
+   "It",
+   2137
+  ],
+  [
+   "AI-assisted",
+   2168
+  ],
+  [
+   "Bonus",
+   2279
+  ],
+  [
+   "Uni Wien",
+   2288
+  ],
+  [
+   "You",
+   2300
+  ],
+  [
+   "Uni Wien",
+   2338
+  ],
+  [
+   "LLM",
+   2367
+  ],
+  [
+   "Understanding Artificial Intelligence",
+   2476
+  ],
+  [
+   "SOLV",
+   2562
+  ],
+  [
+   "AI",
+   2568
+  ],
+  [
+   "Economics",
+   2575
+  ],
+  [
+   "Open",
+   2596
+  ],
+  [
+   "Anyone",
+   2604
+  ],
+  [
+   "Vienna",
+   2614
+  ],
+  [
+   "Non-University",
+   2622
+  ],
+  [
+   "Digital Überall",
+   2643
+  ],
+  [
+   "KI Focus",
+   2661
+  ],
+  [
+   "Cost",
+   2764
+  ],
+  [
+   "Format",
+   2805
+  ],
+  [
+   "In-person",
+   2815
+  ],
+  [
+   "Vienna",
+   2863
+  ],
+  [
+   "She",
+   2882
+  ],
+  [
+   "AI",
+   2891
+  ],
+  [
+   "These",
+   2947
+  ],
+  [
+   "Vienna Data Science Group",
+   3104
+  ],
+  [
+   "VDSG",
+   3131
+  ],
+  [
+   "Cost",
+   3210
+  ],
+  [
+   "Community",
+   3218
+  ],
+  [
+   "Data Science Cafés",
+   3241
+  ],
+  [
+   "RSVP",
+   3285
+  ],
+  [
+   "Meetup",
+   3294
+  ],
+  [
+   "What",
+   3396
+  ],
+  [
+   "Skip",
+   3404
+  ],
+  [
+   "Semester Budget",
+   3418
+  ],
+  [
+   "Commercial",
+   3438
+  ],
+  [
+   "CodeFactory",
+   3480
+  ],
+  [
+   "Technikum Academy",
+   3493
+  ],
+  [
+   "NobleProg",
+   3512
+  ],
+  [
+   "VHS Wien",
+   3564
+  ],
+  [
+   "KI",
+   3602
+  ],
+  [
+   "Ausprobieren",
+   3609
+  ],
+  [
+   "Arbeiterkammer",
+   3768
+  ],
+  [
+   "AK-Digi-Bonus",
+   3801
+  ],
+  [
+   "Next",
+   3821
+  ],
+  [
+   "If",
+   3834
+  ],
+  [
+   "WU",
+   3847
+  ],
+  [
+   "Uni Wien",
+   3853
+  ],
+  [
+   "AI Society Vienna",
+   3871
+  ],
+  [
+   "WU SkillsLAB",
+   3999
+  ],
+  [
+   "Uni Wien",
+   4017
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna (SAII) — aisocietyvienna.tech / saii.at",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

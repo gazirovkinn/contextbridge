@@ -1,0 +1,77 @@
+{
+ "answer_id": "a-claude-cli-p04-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p04",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:03:35+00:00",
+ "seconds": 16.159,
+ "ok": true,
+ "error": null,
+ "prompt_text": "next AI workshop for students in Vienna this month, free entry, near WU campus?",
+ "raw_text": "The one clear match is already over. The free \"Build the Future of Learning\" AI hackathon (AI Society Vienna x Lovable) was held on the WU campus yesterday, 11 December. The search summaries called it upcoming, but today is 12 December.\n\n**What's still ahead (both unconfirmed):**\n- **Dec 18, at or near WU:** The listings mention a hackathon at the WU Library & Learning Center, with about 200 builders expected. They disagree on the sponsor: one says Cursor and the other says Grok Build. I couldn't confirm that it's free, that students can join, or that it's a workshop rather than a competition. The [hackevents student listing](https://www.hackevents.net/at/for/students) is the place to check.\n- **Cursor Hackathon, Vienna, Dec 18:** One result gives 10:00 to 21:00. It may be the same event as the one above, but I couldn't verify that.\n\n**Not a fit:**\n- The [WU Executive Academy AI Boot Camp](https://executiveacademy.at/en/management-training/ai-boot-camp) is a paid workshop for professionals.\n- [SAII Talks: AI in Practice](https://allai.events/event/saii-talks-ai-in-practice), the WU student AI club's free event, took place on 3 December.\n\nMost events seem to wind down for the holidays after about 18 December, so little else is likely this month. For more listings, try [allai.events for Vienna](https://allai.events/events/city/wien) and the [hackevents Vienna AI list](https://www.hackevents.net/at/cities/vienna/topics/ai-ml). Following SAII, the WU student AI club, is probably the best way to hear about new free student events.\n\nI can look into the Dec 18 event in more detail if you'd like.\n\nSources:\n- [Build the Future of Learning – AI Society Vienna x Lovable Hackathon](https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108)\n- [25 tech events for students in Austria (2026)](https://www.hackevents.net/at/for/students)\n- [40 AI events in Vienna (2026)](https://www.hackevents.net/at/cities/vienna/topics/ai-ml)\n- [SAII Talks: AI in Practice 2026](https://allai.events/event/saii-talks-ai-in-practice)\n- [AI Events in Wien 2026–2027](https://allai.events/events/city/wien)\n- [AI Boot Camp, WU Executive Academy](https://executiveacademy.at/en/management-training/ai-boot-camp)",
+ "citations": [
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "hackevents student listing"
+  },
+  {
+   "url": "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "title": "WU Executive Academy AI Boot Camp"
+  },
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "SAII Talks: AI in Practice"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "allai.events for Vienna"
+  },
+  {
+   "url": "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "title": "hackevents Vienna AI list"
+  },
+  {
+   "url": "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "title": "Build the Future of Learning – AI Society Vienna x Lovable Hackathon"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6202,
+  "output_tokens": 1182,
+  "cost_usd": 0.049205200000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI workshop students Vienna December 2026 free WU Wien",
+   "free AI workshop Vienna Prater Campus WU December 2026 event students"
+  ],
+  "search_result_urls": [
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://www.wu.ac.at/en/taxlaw",
+   "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "https://www.hackevents.net/at/for/students",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://foundercal.com/events/fair-ai-impact-summit-wu-wien-317379969",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://allai.events/events/city/wien",
+   "https://ai-at.eu/en/events/",
+   "https://mybzz.com/business-events/r4oex2",
+   "https://allai.events/events/austria/vienna"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

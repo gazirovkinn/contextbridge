@@ -1,0 +1,747 @@
+{
+ "answer_id": "a-gemini-p24-r1",
+ "prompt_id": "p24",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. Best Overall Match: AI Factory Austria (AI:AT)",
+   "url": null,
+   "source": "headings",
+   "offset": 435,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Schedule",
+   "entity_id": "e667",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Schedule: Many live sessions run during weekday daytime blocks (commonly 10:00–11:30 CET or 13:00–17:00 CET), and you register per session—ideal for 1–2 sessions a month between lectures.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 703,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Format & Student Access",
+   "entity_id": "e668",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Format & Student Access: They offer live online (Zoom) courses, in-person labs in Vienna, and hybrid workshops/events (check each listing, as not every session offers both modes). Trainings are genera",
+   "url": null,
+   "source": "bulleted",
+   "offset": 901,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien SkillsLAB",
+   "entity_id": "e79",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU Wien SkillsLAB (often with TU Wien i²c): Runs half-day hands-on workshops during weekday daytime hours (e.g., 09:00–13:00), such as *AI Skills – From Chatbot to Personal AI Coworker* (agentic workf",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1530,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Caveat",
+   "entity_id": "e673",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Caveat",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1745,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Entrepreneurship Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1781,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BOKU:BASE",
+   "entity_id": "e98",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "BOKU:BASE (BASE:academy): Offers recurring semester workshops (e.g., *Artificial Intelligence*, *KI: Fragst du noch oder promptest du schon?*) in weekday afternoon slots (e.g., 13:00–16:00 or 15:00–18",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1883,
+   "alt_names": [
+    "`BASE:academy`"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "BOKU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1887,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Artificial Intelligence",
+   "entity_id": "e347",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Artificial Intelligence",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1961,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ZID",
+   "entity_id": "e669",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "University of Vienna (ZID): If you study at Uni Wien, ZID runs free online webinars (e.g., *\"First steps in u:ai\"*) plus self-paced courses on u:rise—easy to fit between lectures, though focused on to",
+   "url": null,
+   "source": "prose",
+   "offset": 2395,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "TU Wien (CAIML & Hackathons): Mostly full semester courses or periodic multi-day events (such as the *Machine Learning for Microscopy Hackathon*, which included hybrid participation) rather than 1–2×/",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2596,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech / lu.ma/aisocietyvienna): Student-run association at WU open across disciplines (no coding required) hosting hands-on workshops and prototyping hackathons. Cave",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2984,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "AI Austria GenAI Community",
+   "entity_id": "e670",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Austria GenAI Community (Codeforce) & Women in AI Austria: Both run online/hybrid technical demos and community sessions via Meetup and Women in AI Austria, typically around 17:00–18:30 CET.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3323,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3379,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Austria GenAI Community (Codeforce) & Women in AI Austria: Both run online/hybrid technical demos and community sessions via Meetup and Women in AI Austria, typically around 17:00–18:30 CET.",
+   "url": "https://www.meetup.com/women-in-ai-austria/",
+   "source": "bulleted",
+   "offset": 3512,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG): Hosts technical meetups and the *Data Science Café* (around 16:30 or 18:00 CET at hubs like TU Wien, CEU, or 42 Vienna), though most sessions are in-person—check thei",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3618,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Science Café",
+   "entity_id": "e645",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Data Science Café",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3691,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CEU",
+   "entity_id": "e64",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG): Hosts technical meetups and the *Data Science Café* (around 16:30 or 18:00 CET at hubs like TU Wien, CEU, or 42 Vienna), though most sessions are in-person—check thei",
+   "url": null,
+   "source": "prose",
+   "offset": 3759,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "4. Affordable Local Backup: VHS Wien",
+   "url": null,
+   "source": "headings",
+   "offset": 3964,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e15",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4311,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 435,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://ai-at.eu/trainings",
+  "https://ai-at.eu",
+  "https://base.boku.ac.at/baseacademy/",
+  "https://aisocietyvienna.tech",
+  "https://www.meetup.com/ai-austria/",
+  "https://www.meetup.com/women-in-ai-austria/",
+  "https://www.meetup.com/vienna-data-science-group/"
+ ],
+ "cited_domains": [
+  "ai-at.eu",
+  "base.boku.ac.at",
+  "aisocietyvienna.tech",
+  "meetup.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Finding",
+   0
+  ],
+  [
+   "Vienna",
+   28
+  ],
+  [
+   "Vienna",
+   169
+  ],
+  [
+   "Most",
+   204
+  ],
+  [
+   "Here",
+   344
+  ],
+  [
+   "Best Overall Match",
+   415
+  ],
+  [
+   "AI Factory Austria",
+   437
+  ],
+  [
+   "AI",
+   457
+  ],
+  [
+   "AT",
+   460
+  ],
+  [
+   "Why",
+   470
+  ],
+  [
+   "Based",
+   485
+  ],
+  [
+   "Vienna",
+   494
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   503
+  ],
+  [
+   "Vienna",
+   530
+  ],
+  [
+   "AI",
+   540
+  ],
+  [
+   "AT",
+   543
+  ],
+  [
+   "LLMs",
+   603
+  ],
+  [
+   "RAG",
+   609
+  ],
+  [
+   "AI",
+   670
+  ],
+  [
+   "XAI",
+   674
+  ],
+  [
+   "Schedule",
+   707
+  ],
+  [
+   "Many",
+   719
+  ],
+  [
+   "CET",
+   798
+  ],
+  [
+   "CET",
+   817
+  ],
+  [
+   "Format & Student Access",
+   905
+  ],
+  [
+   "They",
+   932
+  ],
+  [
+   "Zoom",
+   958
+  ],
+  [
+   "Vienna",
+   997
+  ],
+  [
+   "Trainings",
+   1099
+  ],
+  [
+   "EU",
+   1141
+  ],
+  [
+   "EuroHPC",
+   1144
+  ],
+  [
+   "Where",
+   1241
+  ],
+  [
+   "Weekday Daytime University Workshops",
+   1361
+  ],
+  [
+   "Mostly In-Person",
+   1399
+  ],
+  [
+   "Intro Webinars",
+   1419
+  ],
+  [
+   "If",
+   1435
+  ],
+  [
+   "WU Wien SkillsLAB",
+   1534
+  ],
+  [
+   "TU Wien",
+   1564
+  ],
+  [
+   "Runs",
+   1580
+  ],
+  [
+   "AI Skills",
+   1672
+  ],
+  [
+   "From Chatbot",
+   1684
+  ],
+  [
+   "Personal AI Coworker",
+   1700
+  ],
+  [
+   "Caveat",
+   1745
+  ],
+  [
+   "Held",
+   1755
+  ],
+  [
+   "WU Entrepreneurship Center",
+   1781
+  ],
+  [
+   "BOKU",
+   1887
+  ],
+  [
+   "BASE",
+   1892
+  ],
+  [
+   "BASE",
+   1899
+  ],
+  [
+   "Offers",
+   1917
+  ],
+  [
+   "Artificial Intelligence",
+   1961
+  ],
+  [
+   "KI",
+   1988
+  ],
+  [
+   "Fragst",
+   1992
+  ],
+  [
+   "Caveat",
+   2099
+  ],
+  [
+   "Student",
+   2109
+  ],
+  [
+   "Vienna",
+   2152
+  ],
+  [
+   "BOKU",
+   2160
+  ],
+  [
+   "Zoom",
+   2174
+  ],
+  [
+   "Check",
+   2260
+  ],
+  [
+   "University of Vienna",
+   2339
+  ],
+  [
+   "ZID",
+   2361
+  ],
+  [
+   "If",
+   2369
+  ],
+  [
+   "Uni Wien",
+   2385
+  ],
+  [
+   "ZID",
+   2395
+  ],
+  [
+   "First",
+   2438
+  ],
+  [
+   "TU Wien",
+   2600
+  ],
+  [
+   "CAIML & Hackathons",
+   2609
+  ],
+  [
+   "Mostly",
+   2632
+  ],
+  [
+   "Machine Learning for Microscopy Hackathon",
+   2704
+  ],
+  [
+   "Low-Commitment Student Clubs & Community Meetups",
+   2840
+  ],
+  [
+   "Mostly Late Afternoon",
+   2890
+  ],
+  [
+   "Evening",
+   2914
+  ],
+  [
+   "If",
+   2923
+  ],
+  [
+   "AI Society Vienna",
+   2988
+  ],
+  [
+   "Student-run",
+   3090
+  ],
+  [
+   "WU",
+   3117
+  ],
+  [
+   "Caveat",
+   3222
+  ],
+  [
+   "Primarily",
+   3232
+  ],
+  [
+   "AI Austria GenAI Community",
+   3327
+  ],
+  [
+   "Codeforce",
+   3356
+  ],
+  [
+   "Women",
+   3370
+  ],
+  [
+   "AI Austria",
+   3379
+  ],
+  [
+   "Both",
+   3393
+  ],
+  [
+   "Meetup",
+   3464
+  ],
+  [
+   "Women",
+   3513
+  ],
+  [
+   "AI Austria",
+   3522
+  ],
+  [
+   "CET",
+   3611
+  ],
+  [
+   "Vienna Data Science Group",
+   3622
+  ],
+  [
+   "VDSG",
+   3649
+  ],
+  [
+   "Hosts",
+   3658
+  ],
+  [
+   "Data Science Café",
+   3691
+  ],
+  [
+   "CET",
+   3733
+  ],
+  [
+   "TU Wien",
+   3750
+  ],
+  [
+   "CEU",
+   3759
+  ],
+  [
+   "Vienna",
+   3770
+  ],
+  [
+   "Meetup",
+   3831
+  ],
+  [
+   "Affordable Local Backup",
+   3939
+  ],
+  [
+   "VHS Wien",
+   3966
+  ],
+  [
+   "Die Wiener Volkshochschulen",
+   3981
+  ],
+  [
+   "VHS Wien",
+   4010
+  ],
+  [
+   "AI",
+   4043
+  ],
+  [
+   "KI",
+   4064
+  ],
+  [
+   "Ausprobieren",
+   4071
+  ],
+  [
+   "Vienna",
+   4166
+  ],
+  [
+   "Worth",
+   4174
+  ],
+  [
+   "Practical",
+   4288
+  ],
+  [
+   "Start",
+   4311
+  ],
+  [
+   "AI",
+   4335
+  ],
+  [
+   "AT",
+   4338
+  ],
+  [
+   "Zoom",
+   4401
+  ],
+  [
+   "WU SkillsLAB",
+   4523
+  ],
+  [
+   "TU Wien",
+   4537
+  ],
+  [
+   "BOKU",
+   4550
+  ],
+  [
+   "BASE",
+   4555
+  ],
+  [
+   "Uni Wien ZID",
+   4564
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech / lu.ma/aisocietyvienna): Student-run association at WU open across disciplines (no coding required) hosting hands-on workshops and prototyping hackathons. Caveat: Primarily in-person on campus, typ",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

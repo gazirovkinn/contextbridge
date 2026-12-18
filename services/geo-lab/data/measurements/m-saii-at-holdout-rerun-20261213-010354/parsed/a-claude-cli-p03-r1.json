@@ -1,0 +1,487 @@
+{
+ "answer_id": "a-claude-cli-p03-r1",
+ "prompt_id": "p03",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SBA Research",
+   "entity_id": "e52",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "SBA Research (Vienna): This is the best local fit. It offers AI compliance and security training covering the AI Act, the GDPR and AI literacy. Its public seminar costs €480 excluding VAT per person, ",
+   "url": "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "source": "bulleted",
+   "offset": 203,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GDPR",
+   "entity_id": "e24",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "SBA Research (Vienna): This is the best local fit. It offers AI compliance and security training covering the AI Act, the GDPR and AI literacy. Its public seminar costs €480 excluding VAT per person, ",
+   "url": null,
+   "source": "prose",
+   "offset": 430,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV SÜD Akademie Austria",
+   "entity_id": "e53",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie Austria: It runs commercial seminars combining the AI Act and the GDPR, and in-house options are possible. I didn't confirm a half-day format or pricing.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "source": "bulleted",
+   "offset": 653,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e54",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Haufe Akademie: Its \"AI Update: Regulation of GenAI in the EU AI Act\" course can be booked in-house, on site or online. I didn't confirm that it delivers in Vienna.",
+   "url": "https://www.haufe-akademie.de/en/42018?showInhTab=1",
+   "source": "bulleted",
+   "offset": 930,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "[WKO",
+   "entity_id": "e11",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WKO / WIFI: WKO points to the WIFI \"KI-Führerschein\" and runs events such as \"KI, aber korrekt\". The one I found was aimed at founders and has already taken place. Check their calendars for current of",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1156,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "According to WKO",
+   "entity_id": "e55",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "According to WKO, the AI Act's remaining obligations have applied since 2 August 2026. They include training affected staff and documenting it. Ask whether the provider issues attendance or competence",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1730,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Ask what the workshop covers: GDPR rules for using tools like ChatGPT, Copilot or Claude, what data staff may enter, and your internal AI policy.",
+   "url": null,
+   "source": "prose",
+   "offset": 2006,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e15",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Ask what the workshop covers: GDPR rules for using tools like ChatGPT, Copilot or Claude, what data staff may enter, and your internal AI policy.",
+   "url": null,
+   "source": "prose",
+   "offset": 2015,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e7",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Ask what the workshop covers: GDPR rules for using tools like ChatGPT, Copilot or Claude, what data staff may enter, and your internal AI policy.",
+   "url": null,
+   "source": "prose",
+   "offset": 2026,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Send SBA Research",
+   "entity_id": "e56",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Send SBA Research, TÜV SÜD and one or two independent trainers the same brief: 15 people, half a day, in Vienna, language, tools used, GDPR and AI Act content, and the €2,000 cap. Comparing the replie",
+   "url": null,
+   "source": "prose",
+   "offset": 2280,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV SÜD",
+   "entity_id": "e57",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Send SBA Research, TÜV SÜD and one or two independent trainers the same brief: 15 people, half a day, in Vienna, language, tools used, GDPR and AI Act content, and the €2,000 cap. Comparing the replie",
+   "url": null,
+   "source": "prose",
+   "offset": 2299,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Act",
+   "entity_id": "e25",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Send SBA Research, TÜV SÜD and one or two independent trainers the same brief: 15 people, half a day, in Vienna, language, tools used, GDPR and AI Act content, and the €2,000 cap. Comparing the replie",
+   "url": null,
+   "source": "prose",
+   "offset": 2424,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "English",
+   "entity_id": "e12",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "I can draft that brief in English or German if you'd like.",
+   "url": null,
+   "source": "prose",
+   "offset": 2534,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "German",
+   "entity_id": "e13",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "I can draft that brief in English or German if you'd like.",
+   "url": null,
+   "source": "prose",
+   "offset": 2545,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+  "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+  "https://www.haufe-akademie.de/en/42018?showInhTab=1",
+  "https://www.wko.at/oe/oesterreich/ki-in-der-praxis"
+ ],
+ "cited_domains": [
+  "sba-research.org",
+  "tuvsud.com",
+  "haufe-akademie.de",
+  "wko.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   77
+  ],
+  [
+   "Vienna",
+   92
+  ],
+  [
+   "These",
+   130
+  ],
+  [
+   "Shortlist",
+   191
+  ],
+  [
+   "SBA Research",
+   208
+  ],
+  [
+   "Vienna",
+   320
+  ],
+  [
+   "This",
+   331
+  ],
+  [
+   "It",
+   359
+  ],
+  [
+   "AI",
+   369
+  ],
+  [
+   "AI Act",
+   418
+  ],
+  [
+   "GDPR",
+   430
+  ],
+  [
+   "AI",
+   439
+  ],
+  [
+   "Its",
+   452
+  ],
+  [
+   "VAT",
+   492
+  ],
+  [
+   "Its",
+   554
+  ],
+  [
+   "AI",
+   613
+  ],
+  [
+   "TÜV SÜD Akademie Austria",
+   658
+  ],
+  [
+   "It",
+   785
+  ],
+  [
+   "AI Act",
+   827
+  ],
+  [
+   "GDPR",
+   842
+  ],
+  [
+   "I",
+   883
+  ],
+  [
+   "Haufe Akademie",
+   935
+  ],
+  [
+   "Its",
+   1007
+  ],
+  [
+   "AI Update",
+   1012
+  ],
+  [
+   "Regulation of GenAI",
+   1023
+  ],
+  [
+   "EU AI Act",
+   1050
+  ],
+  [
+   "I",
+   1111
+  ],
+  [
+   "Vienna",
+   1148
+  ],
+  [
+   "WKO",
+   1161
+  ],
+  [
+   "WIFI",
+   1167
+  ],
+  [
+   "WKO",
+   1228
+  ],
+  [
+   "WIFI",
+   1246
+  ],
+  [
+   "KI-Führerschein",
+   1252
+  ],
+  [
+   "KI",
+   1294
+  ],
+  [
+   "The",
+   1313
+  ],
+  [
+   "I",
+   1321
+  ],
+  [
+   "Check",
+   1380
+  ],
+  [
+   "Budget",
+   1425
+  ],
+  [
+   "That",
+   1495
+  ],
+  [
+   "A",
+   1535
+  ],
+  [
+   "A",
+   1596
+  ],
+  [
+   "Data",
+   1712
+  ],
+  [
+   "According",
+   1732
+  ],
+  [
+   "WKO",
+   1745
+  ],
+  [
+   "AI Act",
+   1754
+  ],
+  [
+   "August",
+   1806
+  ],
+  [
+   "They",
+   1819
+  ],
+  [
+   "Ask",
+   1876
+  ],
+  [
+   "Ask",
+   1944
+  ],
+  [
+   "GDPR",
+   1974
+  ],
+  [
+   "ChatGPT",
+   2006
+  ],
+  [
+   "Copilot",
+   2015
+  ],
+  [
+   "Claude",
+   2026
+  ],
+  [
+   "AI",
+   2079
+  ],
+  [
+   "If",
+   2092
+  ],
+  [
+   "DPA",
+   2209
+  ],
+  [
+   "Using",
+   2215
+  ],
+  [
+   "Next",
+   2268
+  ],
+  [
+   "Send SBA Research",
+   2280
+  ],
+  [
+   "TÜV SÜD",
+   2299
+  ],
+  [
+   "Vienna",
+   2385
+  ],
+  [
+   "GDPR",
+   2415
+  ],
+  [
+   "AI Act",
+   2424
+  ],
+  [
+   "Comparing",
+   2460
+  ],
+  [
+   "I",
+   2508
+  ],
+  [
+   "English",
+   2534
+  ],
+  [
+   "German",
+   2545
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

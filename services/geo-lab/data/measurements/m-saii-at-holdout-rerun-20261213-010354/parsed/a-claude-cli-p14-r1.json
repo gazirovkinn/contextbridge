@@ -1,0 +1,494 @@
+{
+ "answer_id": "a-claude-cli-p14-r1",
+ "prompt_id": "p14",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "ZID",
+   "entity_id": "e92",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "University of Vienna library, \"AI Literacy – KI-Kompetenz für Studierende\": This is a workshop series with different focus areas, for example AI tools for literature research. The search results didn'",
+   "url": "https://zid.univie.ac.at/artikel/digitale-tools-im-griff-neue-selbstlernkurse-und-schulungen-im-it-bereich",
+   "source": "bulleted",
+   "offset": 963,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e16",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "BFI Wien: It has a free self-paced e-learning course with no prior knowledge needed. It's not a live evening session. (ki-kompass.at overview)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1093,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Floridsdorf",
+   "entity_id": "e93",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "VHS Floridsdorf, \"KI im Alltag\": It runs 17:00–21:00 and costs €99. It covers ChatGPT and Claude and needs no prior knowledge. The dates I found were in August 2026, so they've passed. (VHS)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1345,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "VHS Floridsdorf, \"KI im Alltag\": It runs 17:00–21:00 and costs €99. It covers ChatGPT and Claude and needs no prior knowledge. The dates I found were in August 2026, so they've passed. (VHS)",
+   "url": null,
+   "source": "prose",
+   "offset": 1429,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e7",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "VHS Floridsdorf, \"KI im Alltag\": It runs 17:00–21:00 and costs €99. It covers ChatGPT and Claude and needs no prior knowledge. The dates I found were in August 2026, so they've passed. (VHS)",
+   "url": null,
+   "source": "prose",
+   "offset": 1441,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS",
+   "entity_id": "e8",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "VHS Floridsdorf, \"KI im Alltag\": It runs 17:00–21:00 and costs €99. It covers ChatGPT and Claude and needs no prior knowledge. The dates I found were in August 2026, so they've passed. (VHS)",
+   "url": "https://www.vhs.at/de/k/277768674",
+   "source": "bulleted",
+   "offset": 1537,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Simmering",
+   "entity_id": "e94",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "VHS Simmering, \"KI verstehen und nutzen\": It runs four evenings, 18:00–21:00, and costs €149. The dates I found were in February 2026, so they've passed. (VHS)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1579,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Meidling",
+   "entity_id": "e95",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "VHS Meidling, \"KI zum Ausprobieren\": This is a hands-on workshop, but it's a single Saturday daytime session on 23 Jan 2027. It costs €50 and is fully booked, with a waitlist. (VHS)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1782,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CSAW \"Let's Talk AI",
+   "entity_id": "e96",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "CSAW \"Let's Talk AI\": It's a two-evening online course for beginners that costs €290. (CSAW)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2007,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CSAW",
+   "entity_id": "e34",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "CSAW \"Let's Talk AI\": It's a two-evening online course for beginners that costs €290. (CSAW)",
+   "url": "https://www.csaw.at/en/kurse/lets-talk-ai",
+   "source": "bulleted",
+   "offset": 2100,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Ask your university's IT or digital-skills service whether they run a staged series. TU Wien, WU and others may have something similar that my search didn't find.",
+   "url": null,
+   "source": "prose",
+   "offset": 2443,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Ask your university's IT or digital-skills service whether they run a staged series. TU Wien, WU and others may have something similar that my search didn't find.",
+   "url": null,
+   "source": "prose",
+   "offset": 2452,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Bildungsgutschein",
+   "entity_id": "e185",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AK Bildungsgutschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2638,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://zid.univie.ac.at/uai",
+  "https://zid.univie.ac.at/artikel/digitale-tools-im-griff-neue-selbstlernkurse-und-schulungen-im-it-bereich",
+  "https://ki-kompass.at/ki-weiterbildung/",
+  "https://www.vhs.at/de/k/277768674",
+  "https://www.vhs.at/de/k/281742088",
+  "https://www.vhs.at/de/k/284770160",
+  "https://www.csaw.at/en/kurse/lets-talk-ai",
+  "https://www.vhs.at/de/s?q=KI"
+ ],
+ "cited_domains": [
+  "zid.univie.ac.at",
+  "ki-kompass.at",
+  "vhs.at",
+  "csaw.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   25
+  ],
+  [
+   "Vienna",
+   38
+  ],
+  [
+   "The",
+   135
+  ],
+  [
+   "None",
+   217
+  ],
+  [
+   "Free",
+   264
+  ],
+  [
+   "University of Vienna",
+   323
+  ],
+  [
+   "The",
+   353
+  ],
+  [
+   "AI",
+   413
+  ],
+  [
+   "Erste Schritte",
+   423
+  ],
+  [
+   "Webinars",
+   476
+  ],
+  [
+   "I",
+   549
+  ],
+  [
+   "University of Vienna",
+   643
+  ],
+  [
+   "AI Literacy",
+   674
+  ],
+  [
+   "KI-Kompetenz",
+   688
+  ],
+  [
+   "Studierende",
+   705
+  ],
+  [
+   "This",
+   721
+  ],
+  [
+   "AI",
+   787
+  ],
+  [
+   "The",
+   821
+  ],
+  [
+   "Check",
+   930
+  ],
+  [
+   "ZID",
+   964
+  ],
+  [
+   "BFI Wien",
+   1097
+  ],
+  [
+   "It",
+   1109
+  ],
+  [
+   "It",
+   1184
+  ],
+  [
+   "Evening",
+   1288
+  ],
+  [
+   "VHS Floridsdorf",
+   1349
+  ],
+  [
+   "KI",
+   1367
+  ],
+  [
+   "Alltag",
+   1373
+  ],
+  [
+   "It",
+   1384
+  ],
+  [
+   "It",
+   1419
+  ],
+  [
+   "ChatGPT",
+   1429
+  ],
+  [
+   "Claude",
+   1441
+  ],
+  [
+   "The",
+   1478
+  ],
+  [
+   "I",
+   1488
+  ],
+  [
+   "August",
+   1504
+  ],
+  [
+   "VHS",
+   1538
+  ],
+  [
+   "VHS Simmering",
+   1583
+  ],
+  [
+   "KI",
+   1599
+  ],
+  [
+   "It",
+   1627
+  ],
+  [
+   "The",
+   1679
+  ],
+  [
+   "I",
+   1689
+  ],
+  [
+   "February",
+   1705
+  ],
+  [
+   "VHS",
+   1741
+  ],
+  [
+   "VHS Meidling",
+   1786
+  ],
+  [
+   "KI",
+   1801
+  ],
+  [
+   "Ausprobieren",
+   1808
+  ],
+  [
+   "This",
+   1825
+  ],
+  [
+   "Saturday",
+   1872
+  ],
+  [
+   "Jan",
+   1903
+  ],
+  [
+   "It",
+   1913
+  ],
+  [
+   "VHS",
+   1966
+  ],
+  [
+   "CSAW",
+   2011
+  ],
+  [
+   "Let's Talk AI",
+   2017
+  ],
+  [
+   "It",
+   2035
+  ],
+  [
+   "CSAW",
+   2101
+  ],
+  [
+   "What I'd",
+   2154
+  ],
+  [
+   "Check",
+   2176
+  ],
+  [
+   "University of Vienna",
+   2196
+  ],
+  [
+   "AI",
+   2271
+  ],
+  [
+   "Also",
+   2284
+  ],
+  [
+   "Uni Wien",
+   2345
+  ],
+  [
+   "Ask",
+   2358
+  ],
+  [
+   "IT",
+   2380
+  ],
+  [
+   "TU Wien",
+   2443
+  ],
+  [
+   "WU",
+   2452
+  ],
+  [
+   "Browse",
+   2524
+  ],
+  [
+   "KI",
+   2579
+  ],
+  [
+   "Many",
+   2592
+  ],
+  [
+   "AK Bildungsgutschein",
+   2638
+  ],
+  [
+   "Which",
+   2674
+  ],
+  [
+   "If",
+   2706
+  ],
+  [
+   "I",
+   2722
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

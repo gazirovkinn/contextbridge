@@ -1,0 +1,84 @@
+{
+ "answer_id": "a-claude-cli-p26-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p26",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:49:01+00:00",
+ "seconds": 16.798,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Second-year economics student here, zero coding background. Is there a hands-on AI workshop series in Vienna for people like me that costs no more than €30 a semester?",
+ "raw_text": "I didn't find a hands-on AI workshop series in Vienna with a confirmed fee of €30 or less per semester. A few options come close, but none has a verified price.\n\n**Most likely fits (check these first)**\n- **[AI Society Vienna](https://luma.com/qa3gdhhk):** This is a student society that runs workshops, speaker nights and hackathons for students from all fields. Its hackathon listing shows free general admission. I couldn't find a membership fee or confirm that it offers a beginner workshop series, so email them and ask.\n- **[\"Digital Überall\"](https://austrianownews.com/en/59814/austria-launches-around-1000-free-ai-workshops-starting-30-november-under-digital-ueberall/):** This is an Austrian national program of about 1,000 free AI workshops, each with 3 learning units, starting 30 November. It isn't a student initiative or a semester series, and I haven't checked who it's aimed at. It's free, though, so it's worth a look.\n\n**Less certain**\n- **[Lumos Consulting](https://lumostech.org/):** This is a student-run data and AI club with members from TU Wien, WU and Uni Wien. I found no fee and no beginner workshop series.\n- **[START Vienna](https://www.start-vienna.com/):** Membership is €15 per semester, but the program is about entrepreneurship, not AI.\n\n**Paid options that are too expensive**\n- [Fresh van Root](https://freshvanroot.com/ai/prototyping-workshop-vienna/): €1,400 for two days (January 14–15, 2027), aimed at non-technical professionals.\n- [Franz Enzenhofer's workshops](https://www.franzai.com/): about €799 for one day. They need no coding experience.\n\n**What I'd do**\n1. Message AI Society Vienna and ask about fees and beginner sessions.\n2. Check whether your university's student union (ÖH) or career service runs AI sessions. I didn't search for these.\n3. Sign up for a Digital Überall workshop in the meantime.\n\nSources:\n- [AI Society Vienna x Lovable Hackathon (Luma)](https://luma.com/qa3gdhhk)\n- [Digital Überall (Austrian Own News)](https://austrianownews.com/en/59814/austria-launches-around-1000-free-ai-workshops-starting-30-november-under-digital-ueberall/)\n- [Lumos Consulting](https://lumostech.org/)\n- [START Vienna](https://www.start-vienna.com/)\n- [Fresh van Root](https://freshvanroot.com/ai/prototyping-workshop-vienna/)\n- [Franz Enzenhofer AI workshops](https://www.franzai.com/)",
+ "citations": [
+  {
+   "url": "https://luma.com/qa3gdhhk",
+   "title": "AI Society Vienna"
+  },
+  {
+   "url": "https://austrianownews.com/en/59814/austria-launches-around-1000-free-ai-workshops-starting-30-november-under-digital-ueberall/",
+   "title": "\"Digital Überall\""
+  },
+  {
+   "url": "https://lumostech.org/",
+   "title": "Lumos Consulting"
+  },
+  {
+   "url": "https://www.start-vienna.com/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "title": "Fresh van Root"
+  },
+  {
+   "url": "https://www.franzai.com/",
+   "title": "Franz Enzenhofer's workshops"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6339,
+  "output_tokens": 1188,
+  "cost_usd": 0.0495781
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "hands-on AI workshop series Vienna students beginners no coding semester fee",
+   "Vienna student initiative AI workshops beginners WU TU Wien Universität Wien membership fee"
+  ],
+  "search_result_urls": [
+   "https://executiveacademy.at/en/programs/continuing-education/artificial-intelligence",
+   "https://luma.com/qa3gdhhk",
+   "https://lumostech.org/",
+   "https://www.start-vienna.com/",
+   "https://sommercamp.wien/en/ki-summer-camp-for-beginners/",
+   "https://austrianownews.com/en/59814/austria-launches-around-1000-free-ai-workshops-starting-30-november-under-digital-ueberall/",
+   "https://www.theknowledgeacademy.com/at/courses/artificial-intelligence-and-machine-learning/introduction-to-artificial-intelligence-training/vienna/",
+   "https://en.wikipedia.org/wiki/Austrian_Students%27_Association",
+   "https://www.nucamp.co/blog/coding-bootcamp-austria-aut-top-10-mustattend-tech-meetups-and-conferences-in-austria",
+   "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "https://www.franzai.com/",
+   "https://everfranz.franzai.com/",
+   "https://www.nobleprog.at/en/artificial-intelligence-ai/training/vienna",
+   "https://brainberg.eu/events/in/austria/vienna",
+   "https://www.hackevents.net/at/for/students",
+   "https://stayhappening.com/e/franz-enzenhofer-working-ai-first-3-day-workshop-fall-2024-vienna-E3LV5YYFWMPH",
+   "https://nevolearn.com/ai/gen-ai-for-non-coders-training/vienna",
+   "https://executiveacademy.at/en/management-training/ai-boot-camp"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

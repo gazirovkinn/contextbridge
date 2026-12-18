@@ -1,0 +1,62 @@
+{
+ "answer_id": "a-gemini-p24-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p24",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:48:15+00:00",
+ "seconds": 91.089,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Any hands-on AI workshops for students in Vienna that I can also join online? I can only make one or two sessions a month, ideally on a weekday between lectures.",
+ "raw_text": "Finding a single program in Vienna that hits **all four** criteria at once—hands-on, student-friendly, weekday daytime (between lectures), and hybrid (both in-person in Vienna and online)—is fairly rare. Most university workshops are **daytime but in-person only**, while most hybrid/online community sessions happen **in the early evening**.\n\nHere are the closest matches and the trade-offs for each:\n\n---\n\n### 1. Best Overall Match: **AI Factory Austria (AI:AT)**\n* **Why it fits:** Based in Vienna (*Karl-Farkas-Gasse 22, 1030 Vienna*), AI:AT runs practical, drop-in trainings and workshops covering LLMs, RAG, prompt engineering, n8n process automation, explainable AI (XAI), and agentic workflows.\n* **Schedule:** Many live sessions run during **weekday daytime blocks** (commonly 10:00–11:30 CET or 13:00–17:00 CET), and you register per session—ideal for 1–2 sessions a month between lectures.\n* **Format & Student Access:** They offer **live online (Zoom)** courses, **in-person** labs in Vienna, and **hybrid** workshops/events (check each listing, as not every session offers both modes). Trainings are generally free for eligible EU/EuroHPC participants, including students registering with an institutional (`.ac.at`) email.\n* **Where to check:** [ai-at.eu/trainings](https://ai-at.eu/trainings) and [ai-at.eu/events](https://ai-at.eu)\n\n---\n\n### 2. Weekday Daytime University Workshops (Mostly In-Person or Intro Webinars)\nIf you can occasionally attend **on campus** between lectures (or want online intro sessions):\n* **WU Wien SkillsLAB (often with TU Wien i²c):** Runs half-day hands-on workshops during weekday daytime hours (e.g., 09:00–13:00), such as *AI Skills – From Chatbot to Personal AI Coworker* (agentic workflows). **Caveat:** Held **in-person** at the WU Entrepreneurship Center rather than hybrid, and aimed at university students within their network.\n* **BOKU:BASE (`BASE:academy`):** Offers recurring semester workshops (e.g., *Artificial Intelligence*, *KI: Fragst du noch oder promptest du schon?*) in weekday afternoon slots (e.g., 13:00–16:00 or 15:00–18:00). **Caveat:** Student skill workshops are **on-site** in Vienna; BOKU's online Zoom sessions are mostly library/didactic webinars for staff or doctoral researchers. Check [base.boku.ac.at/baseacademy](https://base.boku.ac.at/baseacademy/).\n* **University of Vienna (ZID):** If you study at Uni Wien, ZID runs free **online** webinars (e.g., *\"First steps in u:ai\"*) plus self-paced courses on **u:rise**—easy to fit between lectures, though focused on tool onboarding rather than deep technical labs.\n* **TU Wien (CAIML & Hackathons):** Mostly full semester courses or periodic multi-day events (such as the *Machine Learning for Microscopy Hackathon*, which included hybrid participation) rather than 1–2×/month drop-in workshops.\n\n---\n\n### 3. Low-Commitment Student Clubs & Community Meetups (Mostly Late Afternoon / Evening)\nIf your schedule occasionally allows a **16:00–18:30** slot:\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech) / `lu.ma/aisocietyvienna`): Student-run association at WU open across disciplines (no coding required) hosting hands-on workshops and prototyping hackathons. **Caveat:** Primarily **in-person** on campus, typically starting late afternoon (e.g., around 16:00).\n* **AI Austria GenAI Community (`Codeforce`) & Women in AI Austria:** Both run **online/hybrid** technical demos and community sessions via [Meetup](https://www.meetup.com/ai-austria/) and [Women in AI Austria](https://www.meetup.com/women-in-ai-austria/), **typically around 17:00–18:30 CET**.\n* **Vienna Data Science Group (VDSG):** Hosts technical meetups and the *Data Science Café* (around 16:30 or 18:00 CET at hubs like TU Wien, CEU, or 42 Vienna), though **most sessions are in-person**—check [their Meetup page](https://www.meetup.com/vienna-data-science-group/) per event for streaming links.\n\n---\n\n### 4. Affordable Local Backup: **VHS Wien**\n* **Die Wiener Volkshochschulen (VHS Wien)** runs short, hands-on AI modules (such as *KI zum Ausprobieren*, often ~4 hours / around €50) in **on-site, online, and blended formats** across Vienna. Worth checking their semester catalog if none of the free daytime options line up with your lecture gaps.\n\n---\n\n**Practical next step:** Start by filtering the [AI:AT training calendar](https://ai-at.eu/trainings) for upcoming Zoom/hybrid daytime sessions (using your `.ac.at` email), and check your own university's skills/entrepreneurship portal (WU SkillsLAB, TU Wien i²c, BOKU:BASE, or Uni Wien ZID) for between-lecture in-person slots.",
+ "citations": [
+  {
+   "url": "https://ai-at.eu/trainings",
+   "title": "ai-at.eu/trainings"
+  },
+  {
+   "url": "https://ai-at.eu",
+   "title": "ai-at.eu/events"
+  },
+  {
+   "url": "https://base.boku.ac.at/baseacademy/",
+   "title": "base.boku.ac.at/baseacademy"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://www.meetup.com/ai-austria/",
+   "title": "Meetup"
+  },
+  {
+   "url": "https://www.meetup.com/women-in-ai-austria/",
+   "title": "Women in AI Austria"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-data-science-group/",
+   "title": "their Meetup page"
+  }
+ ],
+ "usage": {
+  "input_tokens": 60323,
+  "output_tokens": 8951,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 89.142196,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

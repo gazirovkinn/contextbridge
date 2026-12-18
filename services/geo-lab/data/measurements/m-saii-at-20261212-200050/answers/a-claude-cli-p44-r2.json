@@ -1,0 +1,90 @@
+{
+ "answer_id": "a-claude-cli-p44-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p44",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:19:37+00:00",
+ "seconds": 18.375,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI Workshop Studierende Wien",
+ "raw_text": "Ich habe keinen aktuellen KI-Workshop speziell für Studierende in Wien gefunden. Die meisten Treffer sind veraltet oder richten sich an andere Zielgruppen.\n\n**Gefunden**\n- **Universität Wien:** Es gibt eine Infoseite zum Umgang mit KI im Studium, die auf den Richtlinien der Universität basiert. Sie ist aber ein Informationsangebot und kein Workshop.\n- **Future Learning Lab (1100 Wien), „KI-Entdeckungsreise“:** Das ist ein Einführungsworkshop ohne Vorkenntnisse, auch für Studierende. Die gefundenen Termine lagen im Jänner und Februar 2025 und sind damit vorbei.\n- **Universitätsbibliothek Wien:** Die Workshops „KI braucht dich“ sind eher für Schulklassen (Sek 1 und 2) gedacht.\n- **Wirtschaftskammer Wien:** Sie bietet KI-Workshops an, etwa „KI im Business“. Diese richten sich an Unternehmen und Selbstständige, nicht an Studierende.\n- **TU Wien:** Der Workshop „Prüfen in Zeiten von KI“ war für Lehrende gedacht und fand im Jänner 2024 statt.\n\n**Wo du aktuelle Termine findest**\n- Im Veranstaltungskalender und bei den Schreibzentren oder Bibliotheksschulungen deiner Uni (Uni Wien, TU Wien, WU, BOKU, MedUni, FHs).\n- Bei der ÖH deiner Uni, die oft Workshops zu KI und wissenschaftlichem Arbeiten anbietet.\n- Auf futurelearning.at für offene Einsteigerformate.\n\nWenn du mir deine Uni oder dein Fach und dein Ziel nennst (z. B. Prompting, Literaturrecherche, Programmieren oder Schreiben), suche ich gezielter.\n\nSources:\n- [Umgang mit KI im Studium (Uni Wien)](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium)\n- [KI Entdeckungsreise (PH Wien)](https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf)\n- [KI braucht dich (Bibliothek Uni Wien)](https://bibliothek.univie.ac.at/edutube-schulungen/files/KI%20braucht%20dich_SEK-1-120%20Min_SEK-2_180%20Min.pdf)\n- [KI im Business (WKO Wien)](https://www.wko.at/wien/veranstaltungen/ki-im-business)\n- [TU Wien Veranstaltungskalender](https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27015-1)",
+ "citations": [
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "title": "Umgang mit KI im Studium (Uni Wien)"
+  },
+  {
+   "url": "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+   "title": "KI Entdeckungsreise (PH Wien)"
+  },
+  {
+   "url": "https://bibliothek.univie.ac.at/edutube-schulungen/files/KI%20braucht%20dich_SEK-1-120%20Min_SEK-2_180%20Min.pdf",
+   "title": "KI braucht dich (Bibliothek Uni Wien)"
+  },
+  {
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "title": "KI im Business (WKO Wien)"
+  },
+  {
+   "url": "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27015-1",
+   "title": "TU Wien Veranstaltungskalender"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5926,
+  "output_tokens": 1458,
+  "cost_usd": 0.038289500000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Studierende Wien"
+  ],
+  "search_result_urls": [
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27015-1",
+   "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/12/Q1_25_Workshops-Bildungsgraetzel.pdf",
+   "https://www.unesco.at/fileadmin/user_upload/Workshop_KI_und_Gesellschaft_Programm.pdf",
+   "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+   "https://bibliothek.univie.ac.at/edutube-schulungen/files/KI%20braucht%20dich_SEK-1-120%20Min_SEK-2_180%20Min.pdf",
+   "https://www.fernuni-hagen.de/studium/studyfit/aktuelle-einblicke/mai-2024-ki-workshops.shtml",
+   "https://www.wko.at/veranstaltungen/251175b5-fdb0-430c-9b5f-042acb098a3a",
+   "https://www.tuwien.at/studium/student-support/news/news/die-digitale-zukunft-ist-weiblich",
+   "https://www.wko.at/veranstaltungen/53c45e82-1cbb-46ff-9fd3-b2ae274475a2",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://bibliothek.univie.ac.at/edutube-schulungen/files/WS-6_KI%20braucht%20dich_SEK-2.pdf",
+   "https://www.tuwien.at/alle-news/news/die-digitale-zukunft-ist-weiblich",
+   "https://www.tuwien.at/alle-news/news/edulab-bildungsfruehstueck-ki-fuer-schulen",
+   "https://www.wko.at/veranstaltungen/c07a4c20-d298-4ca0-9ea5-2621aa17bb87",
+   "https://www.wko.at/wien/veranstaltungen/effizienter-arbeiten-mit-ki-tools-fuer-solo-selbststaendige",
+   "https://www.frankfurt-university.de/en/news2024/n-studycompass-en/ki-im-studium-nutzen-ein-basisworkshop/"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

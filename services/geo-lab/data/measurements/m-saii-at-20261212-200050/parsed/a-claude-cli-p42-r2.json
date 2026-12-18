@@ -1,0 +1,451 @@
+{
+ "answer_id": "a-claude-cli-p42-r2",
+ "prompt_id": "p42",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Data Science Society",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Data Science Society: Laut einem LinkedIn-Profil haben fünf WU-Studierende sie im September 2017 gegründet. Sie will Data Science fördern und die Nutzung der Technologie ausbauen. Das ist die nächstli",
+   "url": null,
+   "source": "bulleted",
+   "offset": 151,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Lumos: Der Club bietet laut WU-Seite Data-Science-Beratung an, wird dort als studentisch geführt beschrieben und ist praxisnah. Ob er offiziell zur WU gehört, konnte ich nicht bestätigen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 467,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Student Clubs",
+   "entity_id": "e143",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Übersicht aller Clubs: Auf der Seite WU Student Clubs findest du alle akkreditierten Clubs. Die Clubs sind als Verein organisiert und bieten laut WU Workshops und Talks. Dort kannst du auch nach neuer",
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "source": "bulleted",
+   "offset": 704,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI in Action Hackathon: Du probierst KI-Tools aus und baust in wenigen Stunden Prototypen. Das Innovation Office der WU veranstaltet ihn.",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "source": "bulleted",
+   "offset": 1004,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1136,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Innovation Office",
+   "entity_id": "e97",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Das Innovation Office der WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1190,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Skills Academy",
+   "entity_id": "e89",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Skills Academy: AI Skills: Dort gibt es Workshops, zum Beispiel zur OpenAI-API und zu Natural Language Processing.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 1237,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Language",
+   "entity_id": "e179",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Natural Language Processing",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1426,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Applied AI Network: Es veranstaltet Events rund um angewandte KI.",
+   "url": "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "source": "bulleted",
+   "offset": 1447,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Außerhalb der WU",
+   "entity_id": null,
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Außerhalb der WU",
+   "url": null,
+   "source": "headings",
+   "offset": 1585,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Die Vienna Data Science Group ist ein gemeinnütziger Verein mit Talks, Workshops und Hackathons. Er ist offen für alle und kein Studierendenclub.",
+   "url": "https://www.meetup.com/Vienna-Data-Science-Group-Meetup",
+   "source": "bulleted",
+   "offset": 1606,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 32,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 151,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+  "https://www.meetup.com/Vienna-Data-Science-Group-Meetup",
+  "https://at.linkedin.com/in/wernerneuwirth"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "at.linkedin.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Einen",
+   0
+  ],
+  [
+   "KI-Verein",
+   14
+  ],
+  [
+   "WU",
+   32
+  ],
+  [
+   "Es",
+   70
+  ],
+  [
+   "Anlaufstellen",
+   92
+  ],
+  [
+   "Studentische Clubs",
+   130
+  ],
+  [
+   "Data Science Society",
+   155
+  ],
+  [
+   "Laut",
+   179
+  ],
+  [
+   "LinkedIn-Profil",
+   190
+  ],
+  [
+   "WU-Studierende",
+   217
+  ],
+  [
+   "September",
+   239
+  ],
+  [
+   "Sie",
+   265
+  ],
+  [
+   "Data Science",
+   274
+  ],
+  [
+   "Nutzung der Technologie",
+   303
+  ],
+  [
+   "Das",
+   337
+  ],
+  [
+   "Option",
+   364
+  ],
+  [
+   "Die Quelle",
+   372
+  ],
+  [
+   "Profil",
+   413
+  ],
+  [
+   "Club",
+   446
+  ],
+  [
+   "Lumos",
+   471
+  ],
+  [
+   "Der Club",
+   480
+  ],
+  [
+   "WU-Seite Data-Science-Beratung",
+   501
+  ],
+  [
+   "Ob",
+   601
+  ],
+  [
+   "WU",
+   621
+  ],
+  [
+   "Übersicht",
+   665
+  ],
+  [
+   "Clubs",
+   681
+  ],
+  [
+   "Auf der Seite",
+   690
+  ],
+  [
+   "WU Student Clubs",
+   705
+  ],
+  [
+   "Clubs",
+   798
+  ],
+  [
+   "Die Clubs",
+   805
+  ],
+  [
+   "Verein",
+   824
+  ],
+  [
+   "WU Workshops",
+   859
+  ],
+  [
+   "Talks",
+   876
+  ],
+  [
+   "Dort",
+   883
+  ],
+  [
+   "KI-Clubs",
+   916
+  ],
+  [
+   "Angebote der WU",
+   965
+  ],
+  [
+   "Verein",
+   994
+  ],
+  [
+   "AI",
+   1009
+  ],
+  [
+   "Action Hackathon",
+   1015
+  ],
+  [
+   "Du",
+   1123
+  ],
+  [
+   "KI-Tools",
+   1136
+  ],
+  [
+   "Stunden Prototypen",
+   1170
+  ],
+  [
+   "Das Innovation Office der WU",
+   1190
+  ],
+  [
+   "Skills Academy",
+   1242
+  ],
+  [
+   "AI Skills",
+   1258
+  ],
+  [
+   "Dort",
+   1359
+  ],
+  [
+   "Workshops",
+   1372
+  ],
+  [
+   "Beispiel",
+   1387
+  ],
+  [
+   "OpenAI-API",
+   1400
+  ],
+  [
+   "Natural Language Processing",
+   1418
+  ],
+  [
+   "Applied AI Network",
+   1452
+  ],
+  [
+   "Es",
+   1538
+  ],
+  [
+   "Events",
+   1554
+  ],
+  [
+   "KI",
+   1580
+  ],
+  [
+   "Außerhalb der WU",
+   1587
+  ],
+  [
+   "Die",
+   1608
+  ],
+  [
+   "Vienna Data Science Group",
+   1613
+  ],
+  [
+   "Verein",
+   1720
+  ],
+  [
+   "Talks",
+   1731
+  ],
+  [
+   "Workshops",
+   1738
+  ],
+  [
+   "Hackathons",
+   1752
+  ],
+  [
+   "Er",
+   1764
+  ],
+  [
+   "Studierendenclub",
+   1795
+  ],
+  [
+   "Ich",
+   1814
+  ],
+  [
+   "Aktivität der Data Science Society",
+   1850
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

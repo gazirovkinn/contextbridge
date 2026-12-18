@@ -1,0 +1,132 @@
+{
+ "answer_id": "a-claude-cli-p28-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p28",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:51:14+00:00",
+ "seconds": 28.091,
+ "ok": true,
+ "error": null,
+ "prompt_text": "We're a small company in Vienna and want to bring AI into the team. Who can run an on-site workshop for less than €3,000, and how do we get in touch with motivated students who know AI?",
+ "raw_text": "# AI workshop and AI students in Vienna\n\n## Workshop under €3,000\nI found no named Vienna trainer with a verified price under €3,000. Here is what the search did turn up:\n\n- **Market prices:** One DACH-region consultant puts an in-house day at €1,900–4,300 plus VAT. A fixed price around €3,490 for 10–20 people is given as an example. That source is a provider's blog post about Germany. ([jeanhinz.io](https://jeanhinz.io/ki-workshop-kosten/))\n- **Vienna provider:** One Vienna provider lists on-site team workshops (up to 20 people, 1–2 days) from about €5,000 net. ([blckalpaca.at](https://blckalpaca.at/de/services/ki-workshop)) That is above your budget, but you could ask for a shorter half-day format.\n- **Larger trainers:** Haufe Akademie offers in-house AI training and charges a €150 per day surcharge per participant from the 12th person. ([Haufe](https://www.haufe-akademie.de/ki-inhouse))\n\nA one-day, on-site workshop for a small team is realistic under €3,000 if you:\n1. Request quotes from 3–4 independent trainers and ask for a fixed price. Specify your tools (such as Microsoft 365 Copilot or ChatGPT), team size and use cases.\n2. Check the funding options below before you sign anything.\n\n**Funding for Vienna SMEs** (conditions change, so confirm with the offices):\n- **Wirtschaftsagentur Wien digitalisation funding:** 50% rate, but the minimum project volume is €10,000, so it only fits a larger package. ([WKW presentation](https://www.wko.at/wien/12052026-wirtschaftsagentur-wien-2026.pdf))\n- **KMU.DIGITAL:** 30% subsidy, up to €6,000, for implementation. The consulting module is valid until 31.12.2027.\n- **WK Wien subsidised consulting:** about €44–66 per hour. Their advice is to apply first and commission afterwards. Funding contact: foerderservice@wkw.at. ([WKW funding overview](https://www.wko.at/wien/netzwerke/freie-lokale/fl-merkblatt-f-rderungen.pdf))\n- **waff:** funds AI-related innovation and employment at SMEs, with larger amounts. ([ORF Wien](https://wien.orf.at/stories/3264170/))\n- **Free WK Wien offers:** The [KI Werkstatt Wien](https://www.wko.at/wien/innovation/ki-werkstatt-wien) gave 20 companies one-to-one AI consulting. Their workshop series are free for members. The October 2026 dates I found have passed, so check the [WK Wien events](https://www.wko.at/wien/veranstaltungen/ki-im-business) for new ones.\n\n## Reaching motivated AI students\nThe search showed what other Vienna employers do. It didn't surface the university career pages, so the first three points below come from my own knowledge and I haven't verified them.\n\n- **Job boards:** Post a part-time student job or internship on [studium.at](https://www.studium.at/jobs/studentenjobs?bundesland=wien) and karriere.at. Companies such as Erste Bank, Semperit and a Vienna law firm already advertise AI-related student roles this way. ([example](https://www.studium.at/job/44532676-studentische-mitarbeit-front-office-und-ki-projekte-m-w-d))\n- **University job portals:** TU Wien, Uni Wien, WU and BOKU all run job or career portals where companies can post for free. FH Technikum Wien, FH Campus Wien and the FH Wiener Neustadt (which is close to Vienna) are good for applied AI.\n- **Projects and theses:** Offer a small, paid real-world project or a thesis topic. Contact the relevant institute or professor directly, for example in informatics, data science or business informatics.\n- **Pay:** Listings I saw ranged from about €1,415 gross per month (AIT internship) to about €2,745 (Erste Bank, full-time). A part-time student role would cost less.\n\n**Suggested approach:** Send quote requests to a few trainers this week, and ask WK Wien about subsidised consulting before you commit. In parallel, post one clearly scoped student role. A student could also help roll out the tools after the workshop.\n\nI can draft the quote request or the job posting if you'd like. Tell me your team size and the tasks you want AI to help with.\n\nSources:\n- [jeanhinz.io: KI-Workshop Kosten](https://jeanhinz.io/ki-workshop-kosten/)\n- [blckalpaca.at: KI-Workshop](https://blckalpaca.at/de/services/ki-workshop)\n- [Haufe Akademie: KI-Inhouse](https://www.haufe-akademie.de/ki-inhouse)\n- [WKW: Wirtschaftsagentur Wien 2026](https://www.wko.at/wien/12052026-wirtschaftsagentur-wien-2026.pdf)\n- [WKW: Förderungen Merkblatt](https://www.wko.at/wien/netzwerke/freie-lokale/fl-merkblatt-f-rderungen.pdf)\n- [WKW: KI Werkstatt Wien](https://www.wko.at/wien/innovation/ki-werkstatt-wien)\n- [WKW: KI im Business](https://www.wko.at/wien/veranstaltungen/ki-im-business)\n- [ORF Wien](https://wien.orf.at/stories/3264170/)\n- [studium.at: Studentenjobs Wien](https://www.studium.at/jobs/studentenjobs?bundesland=wien)",
+ "citations": [
+  {
+   "url": "https://jeanhinz.io/ki-workshop-kosten/",
+   "title": "jeanhinz.io"
+  },
+  {
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "title": "blckalpaca.at"
+  },
+  {
+   "url": "https://www.haufe-akademie.de/ki-inhouse",
+   "title": "Haufe"
+  },
+  {
+   "url": "https://www.wko.at/wien/12052026-wirtschaftsagentur-wien-2026.pdf",
+   "title": "WKW presentation"
+  },
+  {
+   "url": "https://www.wko.at/wien/netzwerke/freie-lokale/fl-merkblatt-f-rderungen.pdf",
+   "title": "WKW funding overview"
+  },
+  {
+   "url": "https://wien.orf.at/stories/3264170/",
+   "title": "ORF Wien"
+  },
+  {
+   "url": "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "title": "KI Werkstatt Wien"
+  },
+  {
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "title": "WK Wien events"
+  },
+  {
+   "url": "https://www.studium.at/jobs/studentenjobs?bundesland=wien",
+   "title": "studium.at"
+  },
+  {
+   "url": "https://www.studium.at/job/44532676-studentische-mitarbeit-front-office-und-ki-projekte-m-w-d",
+   "title": "example"
+  }
+ ],
+ "usage": {
+  "input_tokens": 10330,
+  "output_tokens": 2459,
+  "cost_usd": 0.09153619999999998
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop für Unternehmen Wien Inhouse Schulung KMU Preis",
+   "Wien KMU KI Förderung Beratung Workshop WKW Digitalisierung AI Service Desk",
+   "Wien Studierende KI Studentenjob Praktikum Unternehmen Kontakt TU Wien Uni Wien FH Technikum Career Center AI students"
+  ],
+  "search_result_urls": [
+   "https://www.wko.at/veranstaltungen/08d3c494-88d3-42bd-a194-b091cc33a21b",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://www.wko.at/veranstaltungen/53c45e82-1cbb-46ff-9fd3-b2ae274475a2",
+   "https://jeanhinz.io/ki-schulung-kosten/",
+   "https://blckalpaca.at/de/services/ki-workshop.md",
+   "https://www.regionalsuche.at/ki-schulung-in-wien-so-profitieren-unternehmen-und-beschaeftigte/",
+   "https://jeanhinz.io/ki-workshop-kosten/",
+   "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/ki-im-unternehmen-use-cases-roadmap",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://blckalpaca.at/de/services/ki-workshop",
+   "https://www.wko.at/noe/digitalisierung/ki-guidelines/ki-guidelines.pdf",
+   "https://www.haufe-akademie.de/ki-inhouse",
+   "https://www.haufe-akademie.de/themenwelt/data-driven-business/inhouse",
+   "https://at.indeed.com/informatik,student-jobs?fromage=3",
+   "https://devjobs.at/job/0a043cb7b057917d6048f2ee6f6171e5",
+   "https://www.karriere.at/jobs/7920791",
+   "https://www.karriere.at/jobs/10027435",
+   "https://www.studium.at/jobs/studentenjobs/wien?jobtyp=nebenjob",
+   "https://www.karriere.at/jobs/praktikum-man/wien",
+   "https://at.indeed.com/geringf%c3%bcgig,-it-jobs?vjk=f23aae4cb55116aa",
+   "https://www.studium.at/jobs/studentenjobs?bundesland=wien",
+   "https://www.karriere.at/jobs/7759931",
+   "https://at.indeed.com/Praktika-Jobs-Wien-22.-Bezirk-(Donaustadt),-W",
+   "https://mynejo.com/job/working-student-in-data-science~70632023-e7f0-4ae9-a333-1904002d323d",
+   "https://devjobs.at/job/8ba66171c60afaa878079328341a3c3e",
+   "https://www.studium.at/job/44532676-studentische-mitarbeit-front-office-und-ki-projekte-m-w-d",
+   "https://www.workinaustria.com/fachkraefte/jobs/jobdetail/6888",
+   "https://mynejo.com/job/ai-internship~1ac666ac-5226-464d-9b67-d3eb4bf338c9",
+   "https://mynejo.com/jobs/in/mödling/2340/werkstudenten",
+   "https://mynejo.com/job/next-generation-hci-student-talents-programme~0dba8ea6-7a03-4f78-b911-75953f8d429f",
+   "https://mynejo.com/job/ai-internship~64ddfe42-940f-4888-92e4-1ddec99ec52a",
+   "https://www.wko.at/wien/netzwerke/freie-lokale/fl-merkblatt-f-rderungen.pdf",
+   "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "https://www.wko.at/wien/netzwerke/freie-lokale/standortfoerderungen-1.pdf",
+   "https://www.wko.at/wien/update-zu-foerderungen1",
+   "https://www.wko.at/veranstaltungen/4b3f9cb6-65bd-459e-8000-2422035491ff",
+   "https://wko.at/wien/praesentation-foerderservice-wkw.pdf",
+   "https://www.wko.at/wien/kuenstliche-intelligenz-im-fokus",
+   "https://wien.orf.at/stories/3264170/",
+   "https://www.wko.at/wien/news/ki-und-cybersecurity-fuer-wiens-unternehmen",
+   "https://www.wko.at/wien/12052026-wirtschaftsagentur-wien-2026.pdf",
+   "https://www.wko.at/service/w/netzwerke/epu/epu-workshops.html",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://www.wko.at/wien/innovation/digitale-toolbox",
+   "https://transparenzportal.gv.at/tdb/tp/leistung/1067776/180570780.pdf",
+   "https://www.wko.at/oe/news/wirtschaftskammer-veroeffentlicht-zweite-auflage-ki-leitfaden",
+   "https://www.wko.at/wien/gewerbe-handwerk/gewerbliche-dienstleister/foerderung-buerodienstleister-v1-3.pdf"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

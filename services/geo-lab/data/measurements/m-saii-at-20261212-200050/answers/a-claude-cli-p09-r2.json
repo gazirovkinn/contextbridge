@@ -1,0 +1,87 @@
+{
+ "answer_id": "a-claude-cli-p09-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p09",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:16:41+00:00",
+ "seconds": 19.586,
+ "ok": true,
+ "error": null,
+ "prompt_text": "SAII or TU Wien: which is better for a WU business student who wants to learn AI tools hands-on in Vienna?",
+ "raw_text": "SAII and TU Wien aren't the same kind of thing, so it's not a straight either/or. I'm also working from thin information on SAII.\n\n**What I found**\n- **SAII** appears to be a student AI club at WU. A listing shows it hosted \"SAII Talks: AI in Practice\" at WU on 3 December 2026. It was free and aimed at students who want to apply AI outside the classroom ([listing](https://allai.events/event/saii-talks-ai-in-practice)). I found no official site, membership details or program description, so check how active it is and what it offers before relying on it. There is also an unrelated Symbiosis AI Institute in India that shares the acronym ([press release](https://theprint.in/ani-press-releases/saii-brings-ai-learning-to-students-from-all-academic-backgrounds/2631324/)).\n- **TU Wien** is a university, not a club. It has a lot of AI activity, including a student-built AI assistant called TUna ([TU Wien](https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien)) and a generative AI group with a student \"Builder initiative\" that has run GenAI workshops ([TU Wien CAIML](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/)).\n- **WU** also has a [Applied AI Network](https://wu.ac.at/applied-ai-network/events/past-events) with events, though it's mainly a research network.\n\n**How I'd weigh it for you**\n- **SAII** is likely the better starting point. It's on your own campus, so it's low-friction, and it's probably pitched at business students using AI tools. It's also a good place to find project partners. The risk is that a club can be uneven in depth.\n- **TU Wien** is better if you want technical depth, such as building models or coding. Its courses and initiatives assume more of a technical background. As a WU student you can often take courses there through inter-university cooperation, but check the rules with WU's exchange or cooperation office.\n- **Doing both** is realistic. Join SAII for community and practical tools, and add a TU Wien workshop or elective if you want to go deeper.\n\nIf you tell me whether you want to use tools like LLMs, automation and analytics, or to build and code them, I can give you a firmer recommendation.\n\nSources:\n- [SAII Talks: AI in Practice 2026](https://allai.events/event/saii-talks-ai-in-practice)\n- [TUna, TU Wien](https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien)\n- [TU Wien CAIML generative AI group](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/)\n- [WU Applied AI Network](https://wu.ac.at/applied-ai-network/events/past-events)\n- [Symbiosis AI Institute press release](https://theprint.in/ani-press-releases/saii-brings-ai-learning-to-students-from-all-academic-backgrounds/2631324/)",
+ "citations": [
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "listing"
+  },
+  {
+   "url": "https://theprint.in/ani-press-releases/saii-brings-ai-learning-to-students-from-all-academic-backgrounds/2631324/",
+   "title": "press release"
+  },
+  {
+   "url": "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "title": "TU Wien"
+  },
+  {
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "title": "TU Wien CAIML"
+  },
+  {
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "title": "Applied AI Network"
+  }
+ ],
+ "usage": {
+  "input_tokens": 10301,
+  "output_tokens": 1318,
+  "cost_usd": 0.051998
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "SAII Vienna student AI initiative WU TU Wien",
+   "SAII Vienna AI students association"
+  ],
+  "search_result_urls": [
+   "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.tuwien.at/en/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.bmimi.gv.at/en/service/press/releases/2026/0706-ai-school.html",
+   "https://www.tuwien.at/en/tu-wien/futurefit/projects-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://www.oeaw.ac.at/aithyra/news/aithyra-university-of-vienna-ai-for-science-school-for-ukrainian-students",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/",
+   "https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all",
+   "https://wwtf.at/funding/programmes/uip/UIP25-WU/pdf/",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://i2c.tuwien.ac.at/?p=62627",
+   "https://www.jku.at/en/cdl-vasics/news-events/detail/news/ki-made-in-austria-fwf-cluster-bilateral-ai-unter-der-leitung-der-jku-nimmt-arbeit-auf/",
+   "https://www.tuwien.at/en/datatudiscovery/page",
+   "https://www.vienna.at/largest-ai-summer-school-in-europe-starts-in-vienna/10304102",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://www.asai.ac.at/en/bwki",
+   "https://theprint.in/ani-press-releases/saii-brings-ai-learning-to-students-from-all-academic-backgrounds/2631324/",
+   "https://en.wikipedia.org/wiki/United_Nations_Youth_and_Students_Association_of_Austria",
+   "https://en.wikipedia.org/wiki/Austrian_Student_Aid_Foundation",
+   "https://www.asai.ac.at/en/event-detail/essai-2026-annual-summer-school-on-ai",
+   "https://www.euronews.com/2025/04/02/this-ai-successfully-applied-to-become-an-art-student-at-a-university-in-vienna",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://en.wikipedia.org/wiki/Austrian_Students%27_Association",
+   "https://en.wikipedia.org/wiki/Aktion_kritischer_Sch%C3%BCler_innen"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "comparison",
+ "intent_id": "i1",
+ "language": "en"
+}

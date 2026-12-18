@@ -1,0 +1,125 @@
+{
+ "answer_id": "a-claude-cli-p21-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p21",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:43:48+00:00",
+ "seconds": 29.831,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI-Studierendenverein in Wien gesucht, der über mehrere Semester einen klaren Lernweg bietet und nicht nur einzelne Vorträge. Was gibt es da?",
+ "raw_text": "Ich habe nach einem KI-Studierendenverein in Wien gesucht, der über mehrere Semester einen klaren Lernweg bietet, und keinen gefunden. Drei Suchläufe haben nur Angebote der Hochschulen selbst, Einzelworkshops und kommerzielle Kurse geliefert. Dass es keinen solchen Verein gibt, folgt daraus nicht. Kleine Studierendeninitiativen sind online oft schlecht auffindbar.\n\n**Was die Suche ergeben hat**\n\n- **Uni Wien:** Die Uni stellt das KI-Tool [u:ai](https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/) bereit. Es läuft in einer EU-Cloud, und eingegebene Inhalte werden nicht zum Training verwendet. Das ZID bietet [Infos und Arbeitsgruppen](https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups) zu KI. Beides ist ein Werkzeug- und Beratungsangebot und kein Lernpfad.\n- **TU Wien:** Dort wird mit [TUna](https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien) ein KI-Assistent für Studierende entwickelt. Als Studium gibt es den [Master Logic and Artificial Intelligence](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/logic-and-artificial-intelligence). Er dauert 4 Semester und 120 ECTS und ist englischsprachig.\n- **FH Technikum Wien:** Der [Master Artificial Intelligence & Data Science](https://technikum-wien.at/en/programs/master-ai-engineering) hat 4 Semester und 120 ECTS. Er wird als Abendstudium angeboten und läuft ab 2026/27 auf Englisch. Das ist ein strukturierter Weg, aber ein Studiengang und kein Verein.\n- **JKU Linz mit Wiener Standort:** Der [JKU-Bachelor in AI](https://jku.at/en/lit-artificial-intelligence-lab/about-us/bachelors-degree-in-artificial-intelligence) und der zugehörige Master werden teils per Stream an einem Wiener Satellitenstandort angeboten. Die JKU hat außerdem eine Studierendenvertretung für Informatik und KI.\n- **Einzelne Workshops:** Das [TU Wien eduLAB](https://edulab.tuwien.ac.at/programme/ki-knn/) bietet einen Workshop zu neuronalen Netzen. Er richtet sich aber an Schulklassen. Dazu kommen kommerzielle Anbieter wie [ARS Akademie](https://ars.at/seminare/ki/) und [APA-Campus](https://www.apa-campus.at/de/t/ai).\n\n**Wo du weitersuchen kannst**\n\n1. Frag bei der Studienvertretung Informatik an der TU Wien und an der Uni Wien nach, auch über die ÖH bzw. HTU. Dort weiß man meist, welche Fachgruppen und Initiativen gerade aktiv sind.\n2. Schau auf Meetup, Discord, LinkedIn und Instagram nach Gruppen wie „AI Student Club Vienna\". Solche Gruppen haben oft keine eigene Website.\n3. Prüf, ob es ein Hochschulgruppen- oder Vereinsverzeichnis deiner Uni gibt.\n\nSag mir gern, an welcher Hochschule du bist, ob du eher einsteigen oder vertiefen willst und ob Englisch in Ordnung ist. Dann suche ich gezielter. Wenn du den Namen eines Vereins im Kopf hast, suche ich auch danach.\n\nSources:\n- [u:ai – Das KI-Tool der Universität Wien](https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/)\n- [ZID Uni Wien: Data protection, help and working groups](https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups)\n- [TU Wien: TUna](https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien)\n- [TU Wien: Master Logic and Artificial Intelligence](https://www.tuwien.at/en/studies/studies/master-programmes/informatics/logic-and-artificial-intelligence)\n- [FH Technikum Wien: Master AI & Data Science](https://technikum-wien.at/en/programs/master-ai-engineering)\n- [JKU: Bachelor Artificial Intelligence](https://jku.at/en/lit-artificial-intelligence-lab/about-us/bachelors-degree-in-artificial-intelligence)\n- [TU Wien eduLAB KI](https://edulab.tuwien.ac.at/programme/ki-knn/)\n- [ARS Akademie](https://ars.at/seminare/ki/)\n- [APA-Campus](https://www.apa-campus.at/de/t/ai)",
+ "citations": [
+  {
+   "url": "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/",
+   "title": "u:ai"
+  },
+  {
+   "url": "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "title": "Infos und Arbeitsgruppen"
+  },
+  {
+   "url": "https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "title": "TUna"
+  },
+  {
+   "url": "https://www.tuwien.at/en/studies/studies/master-programmes/informatics/logic-and-artificial-intelligence",
+   "title": "Master Logic and Artificial Intelligence"
+  },
+  {
+   "url": "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "title": "Master Artificial Intelligence & Data Science"
+  },
+  {
+   "url": "https://jku.at/en/lit-artificial-intelligence-lab/about-us/bachelors-degree-in-artificial-intelligence",
+   "title": "JKU-Bachelor in AI"
+  },
+  {
+   "url": "https://edulab.tuwien.ac.at/programme/ki-knn/",
+   "title": "TU Wien eduLAB"
+  },
+  {
+   "url": "https://ars.at/seminare/ki/",
+   "title": "ARS Akademie"
+  },
+  {
+   "url": "https://www.apa-campus.at/de/t/ai",
+   "title": "APA-Campus"
+  }
+ ],
+ "usage": {
+  "input_tokens": 15312,
+  "output_tokens": 2499,
+  "cost_usd": 0.0870687
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Studierendenverein Wien Student Initiative AI",
+   "AI student association Vienna TU Wien Uni Wien curriculum program semesters",
+   "Studierendenverein Künstliche Intelligenz Wien Verein Studierende Workshops Lernpfad Machine Learning Gruppe"
+  ],
+  "search_result_urls": [
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://studieren.univie.ac.at/en/using-ai-in-your-studies",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://studieren.univie.ac.at/ki",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/",
+   "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Press-Release-–-Use-of-AI-in-Education.pdf",
+   "https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/",
+   "https://www.tuwien.at/studium/studieren-an-der-tuw/ki-im-studium",
+   "https://www.schwaebische.de/regional/bodensee/friedrichshafen/studenten-wollen-angste-im-umgang-mit-ki-abbaue-4242607",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies/uai-das-ki-tool-der-universitaet-wien",
+   "https://fh-wien.ac.at/en/research/research-at-fhwien-der-wkw/ai-in-education",
+   "https://jku.at/en/lit-artificial-intelligence-lab/about-us/bachelors-degree-in-artificial-intelligence",
+   "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "https://www.technikum-wien.at/mad-deutsch/",
+   "https://jku.at/en/degree-programs/types-of-degree-programs/bachelors-and-diploma-degree-programs/ba-artificial-intelligence/program-details",
+   "https://jku.at/en/lit-artificial-intelligence-lab/ba-ma-artificial-intelligence/bachelors-degree-in-artificial-intelligence",
+   "https://informatics.tuwien.ac.at/master/logic-and-computation/",
+   "https://www.tuwien.at/en/all-news/news/klassische-datenbanken-sind-auch-teil-des-stoffs",
+   "https://www.tuwien.at/en/library/all-news/news/klassische-datenbanken-sind-auch-teil-des-stoffs",
+   "https://www.tuwien.at/en/tu-wien/news/news-articles/news/klassische-datenbanken-sind-auch-teil-des-stoffs",
+   "https://jku.at/en/degree-programs/types-of-degree-programs/masters-degree-programs/ma-artificial-intelligence/program-details",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://jku.at/en/lit-artificial-intelligence-lab/about-us/masters-degree-in-artificial-intelligence",
+   "https://www.tuwien.at/en/studies/studies/master-programmes/informatics/logic-and-artificial-intelligence",
+   "https://www.technikum-wien.at/curriculum-master-artificial-intelligence-data-science/",
+   "https://media-hp.technikum-wien.at/media/20251210114355/FHTW_122025_MAD_Flyer_210x210mm_WEB.pdf",
+   "https://www.technikum-wien.at/neu-vorschau-mai/",
+   "https://www.technikum-wien.at/en/news/from-hype-to-key-skill-uas-technikum-wien-revamps-its-ai-program/",
+   "https://docs.google.com/document/d/1EdjCGN7fX0LiH2mpZnFiL87rnu2TeXGVCFaO8ctkvck/export?format=pdf",
+   "https://wienerleben.wko.at/veranstaltungen/69a198ad158e898bca0d1ddd/ki-workshop-beginner",
+   "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-kuenstliche-intelligenz-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-arbeitsprozess-2",
+   "https://phwien.ac.at/infos_termine/future-learning-lab-workshops-einfuhrung-in-die-kunstliche-intelligenz-und-werde-kreativ-mit-ki/",
+   "https://ars.at/seminare/ki/",
+   "https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/",
+   "https://edulab.ifs.tuwien.ac.at/programme/ki-dtl/",
+   "https://edulab.tuwien.ac.at/programme/ki-knn/",
+   "https://www.apa-campus.at/de/t/ai",
+   "https://www.10001.or.at/event-details/digital-uberall-kunstliche-intelligenz-fur-einsteiger-innen-2025-05-16-16-00"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

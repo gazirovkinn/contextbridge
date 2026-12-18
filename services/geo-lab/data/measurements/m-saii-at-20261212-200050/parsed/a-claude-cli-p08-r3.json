@@ -1,0 +1,485 @@
+{
+ "answer_id": "a-claude-cli-p08-r3",
+ "prompt_id": "p08",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Diese Woche",
+   "entity_id": "e273",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Diese Woche (Dezember 2026)",
+   "url": null,
+   "source": "headings",
+   "offset": 115,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 220,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Eventkalender von AI:AT",
+   "entity_id": "e274",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Beide stehen im KI-Eventkalender von AI:AT. Dort findest du Details und Preise.",
+   "url": "https://ai-at.eu/en/events/",
+   "source": "prose",
+   "offset": 459,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 582,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 590,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI for Consulting Professions",
+   "entity_id": "e135",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI for Consulting Professions",
+   "url": null,
+   "source": "known_entity",
+   "offset": 911,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HackerX Vienna",
+   "entity_id": "e5",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "HackerX Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1123,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1405,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Circle",
+   "entity_id": "e136",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Der AI-Circle-Abend an der TU Wien am 10. Dezember ist schon vorbei. Weitere Termine siehst du bei AI Circle und auf Eventbrite.",
+   "url": "https://www.ai-circle.at/events",
+   "source": "prose",
+   "offset": 1477,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1531,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Prüfe Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1678,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://ai-at.eu/en/events/",
+  "https://www.hackevents.net/at/for/students",
+  "https://allai.events/event/ai-for-consulting-professions",
+  "https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch",
+  "https://www.ai-circle.at/events",
+  "https://www.eventbrite.at/d/austria--wien--85681667/ki/"
+ ],
+ "cited_domains": [
+  "ai-at.eu",
+  "hackevents.net",
+  "allai.events",
+  "eventbrite.com",
+  "ai-circle.at",
+  "eventbrite.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ein",
+   0
+  ],
+  [
+   "Studi-Event",
+   11
+  ],
+  [
+   "Preis",
+   39
+  ],
+  [
+   "Die",
+   70
+  ],
+  [
+   "KI-Termine",
+   83
+  ],
+  [
+   "Wien",
+   97
+  ],
+  [
+   "Diese Woche",
+   117
+  ],
+  [
+   "Dezember",
+   130
+  ],
+  [
+   "Dezember",
+   155
+  ],
+  [
+   "AI Mondays",
+   166
+  ],
+  [
+   "LIT",
+   180
+  ],
+  [
+   "Das",
+   194
+  ],
+  [
+   "KI-Workshop",
+   220
+  ],
+  [
+   "Er",
+   233
+  ],
+  [
+   "Studis",
+   259
+  ],
+  [
+   "Den Eintrittspreis",
+   279
+  ],
+  [
+   "Dezember",
+   331
+  ],
+  [
+   "AI Tuesday",
+   342
+  ],
+  [
+   "Comunio.Space",
+   356
+  ],
+  [
+   "Auch",
+   374
+  ],
+  [
+   "Workshop",
+   405
+  ],
+  [
+   "Zum Preis",
+   415
+  ],
+  [
+   "Beide",
+   443
+  ],
+  [
+   "KI-Eventkalender",
+   460
+  ],
+  [
+   "AI",
+   481
+  ],
+  [
+   "AT",
+   484
+  ],
+  [
+   "Dort",
+   518
+  ],
+  [
+   "Details",
+   534
+  ],
+  [
+   "Preise",
+   546
+  ],
+  [
+   "Im Januar",
+   557
+  ],
+  [
+   "Jänner",
+   582
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   590
+  ],
+  [
+   "Es",
+   617
+  ],
+  [
+   "Teilnehmende",
+   636
+  ],
+  [
+   "Seite",
+   672
+  ],
+  [
+   "Studi-Tech-Events",
+   682
+  ],
+  [
+   "Der Eintrittspreis",
+   755
+  ],
+  [
+   "Das Jahr",
+   793
+  ],
+  [
+   "Eintrag",
+   809
+  ],
+  [
+   "Der",
+   832
+  ],
+  [
+   "Jänner",
+   840
+  ],
+  [
+   "Dienstag",
+   880
+  ],
+  [
+   "Jänner",
+   902
+  ],
+  [
+   "AI for Consulting Professions",
+   911
+  ],
+  [
+   "Er",
+   945
+  ],
+  [
+   "Berater",
+   984
+  ],
+  [
+   "Studis",
+   1008
+  ],
+  [
+   "Infos",
+   1016
+  ],
+  [
+   "Jänner",
+   1115
+  ],
+  [
+   "HackerX Vienna",
+   1123
+  ],
+  [
+   "AI",
+   1139
+  ],
+  [
+   "Das",
+   1146
+  ],
+  [
+   "Recruiting-Event",
+   1158
+  ],
+  [
+   "Die",
+   1176
+  ],
+  [
+   "Tickets",
+   1181
+  ],
+  [
+   "Employer-Tickets",
+   1306
+  ],
+  [
+   "USD",
+   1340
+  ],
+  [
+   "Für Studis",
+   1345
+  ],
+  [
+   "Der AI-Circle-Abend",
+   1378
+  ],
+  [
+   "TU Wien",
+   1405
+  ],
+  [
+   "Dezember",
+   1420
+  ],
+  [
+   "Weitere Termine",
+   1447
+  ],
+  [
+   "AI Circle",
+   1478
+  ],
+  [
+   "Eventbrite",
+   1531
+  ],
+  [
+   "Die Angaben",
+   1602
+  ],
+  [
+   "Suchergebnissen",
+   1626
+  ],
+  [
+   "Prüfe Termin",
+   1672
+  ],
+  [
+   "Preis",
+   1689
+  ],
+  [
+   "Anmeldung",
+   1711
+  ],
+  [
+   "Veranstalterseite",
+   1729
+  ],
+  [
+   "Viele Uni",
+   1748
+  ],
+  [
+   "Community-Events",
+   1763
+  ],
+  [
+   "Studis",
+   1789
+  ],
+  [
+   "Wenn",
+   1818
+  ],
+  [
+   "Workshops",
+   1850
+  ],
+  [
+   "Hackathons",
+   1861
+  ],
+  [
+   "Networking",
+   1877
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

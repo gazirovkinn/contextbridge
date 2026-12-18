@@ -1,0 +1,47 @@
+{
+ "answer_id": "a-gemini-p37-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p37",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:17:44+00:00",
+ "seconds": 7.037,
+ "ok": false,
+ "error": "tool_refused: движок отказал в инструменте (permission denied)",
+ "prompt_text": "AI club at WU",
+ "raw_text": "",
+ "citations": [],
+ "usage": {
+  "input_tokens": 25692,
+  "output_tokens": 357,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 4.431418,
+  "isolated": "partial",
+  "attempts": 1,
+  "no_retry": "tool refused (PERMISSION_DENIED)"
+ },
+ "status": "collection_error",
+ "surface": "cli",
+ "collector": "agy",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ },
+ "error_kind": "tool_refused"
+}

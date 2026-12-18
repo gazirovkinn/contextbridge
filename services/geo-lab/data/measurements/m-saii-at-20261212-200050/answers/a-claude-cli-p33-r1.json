@@ -1,0 +1,82 @@
+{
+ "answer_id": "a-claude-cli-p33-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p33",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:56:26+00:00",
+ "seconds": 17.147,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Where can I find an AI workshop or talk for students in Vienna in the next two weeks, ideally late afternoon after class, with a sign-up link? Entry €10 max.",
+ "raw_text": "I found a few free options in your window (13–27 Dec). I couldn't confirm a late-afternoon talk with a sign-up link for all of them, so check the details on each listing before you go.\n\n**Best fit for after class**\n- **Kode, Kekse & Build** is a hands-on workshop at AI Factory Austria (Karl-Farkas-Gasse 22) with n8n and Google Antigravity sessions. It's free and open to students. The listings disagree on timing. The ai-at.eu page shows **15 Dec, 17:30–19:30**, which would suit after class. [Eventbrite](https://www.eventbrite.at/e/kode-kekse-build-tickets-2004884486469?aff=ebdssbcitybrowse) shows Wed 16 Dec, 9:30–18:00. Check the [AI:AT events page](https://ai-at.eu/en/events/) for the right session and register there.\n\n**Other options**\n- **Safe & Ethical AI Vienna, December social (14 Dec):** This is an informal meetup, so it's more discussion than workshop. I didn't find a time or venue. The [Luma page](https://luma.com/s53xr4o0) is the place to register.\n- **Cursor Hackathon Vienna (18 Dec):** It's free and held at the WU Library & Learning Center. It runs 10:00–21:00, so you could join after class, though that's a long day to commit to. Spots are limited, so register early through the [allai.events listing](https://allai.events/event/cursor-hackathon-vienna).\n\nFor more listings, try [allai.events (Vienna)](https://allai.events/events/city/wien) and [hackevents.net](https://www.hackevents.net/at/cities/vienna/topics/ai-ml). Some other events I saw, such as AI Afterwork #7 and a Vienna Data Meetup, had no clear dates, so I left them out.\n\nSources:\n- [Eventbrite: Kode, Kekse & Build](https://www.eventbrite.at/e/kode-kekse-build-tickets-2004884486469?aff=ebdssbcitybrowse)\n- [AI:AT events](https://ai-at.eu/en/events/)\n- [Safe & Ethical AI Vienna on Luma](https://luma.com/s53xr4o0)\n- [Cursor Hackathon Vienna](https://allai.events/event/cursor-hackathon-vienna)\n- [allai.events Vienna](https://allai.events/events/city/wien)\n- [hackevents.net Vienna AI](https://www.hackevents.net/at/cities/vienna/topics/ai-ml)",
+ "citations": [
+  {
+   "url": "https://www.eventbrite.at/e/kode-kekse-build-tickets-2004884486469?aff=ebdssbcitybrowse",
+   "title": "Eventbrite"
+  },
+  {
+   "url": "https://ai-at.eu/en/events/",
+   "title": "AI:AT events page"
+  },
+  {
+   "url": "https://luma.com/s53xr4o0",
+   "title": "Luma page"
+  },
+  {
+   "url": "https://allai.events/event/cursor-hackathon-vienna",
+   "title": "allai.events listing"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "allai.events (Vienna)"
+  },
+  {
+   "url": "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "title": "hackevents.net"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6386,
+  "output_tokens": 1330,
+  "cost_usd": 0.051315200000000005
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI workshop talk students Vienna December 2026 free tickets",
+   "Vienna AI meetup December 2026 evening event registration"
+  ],
+  "search_result_urls": [
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://www.eventbrite.at/e/kode-kekse-build-tickets-2004884486469?aff=ebdssbcitybrowse",
+   "https://www.hackevents.net/at/for/students",
+   "https://mybzz.com/business-events/r4oex2",
+   "https://oazis.app/en/event/build-the-future-of-learning-ai-society-vienna-x-lovable",
+   "https://allai.events/events/city/wien",
+   "https://allai.events/event/in-the-loop--after-hours-for-viennas-ai-scene",
+   "https://allai.events/events/austria/vienna",
+   "https://ai-at.eu/en/events/",
+   "https://cloud.email.pwc.com/AI-Austria-Meetup2026",
+   "https://www.meetup.com/vienna-ai/",
+   "https://luma.com/s53xr4o0",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://allai.events/event/cursor-hackathon-vienna",
+   "https://foundercal.com/events/fair-ai-impact-summit-wu-wien-317379969",
+   "https://allai.events/event/vienna-agentics-meetup-the-terminal-is-the-engine"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

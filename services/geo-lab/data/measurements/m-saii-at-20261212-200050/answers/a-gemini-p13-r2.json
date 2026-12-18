@@ -1,0 +1,54 @@
+{
+ "answer_id": "a-gemini-p13-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p13",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:10:38+00:00",
+ "seconds": 67.987,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich studiere BWL in Wien und arbeite nebenbei. Gibt es hier eine KI-Community für Studierende, bei der ich mit ca. 3 Stunden pro Woche mitmachen kann und am Ende etwas für Bewerbungen vorzeigen kann?",
+ "raw_text": "Ja, in Wien gibt es mehrere studentische KI-Initiativen, die explizit auch **BWL-Studierende ohne tiefen Coding-Hintergrund** ansprechen und sich gut mit einem Nebenjob vereinbaren lassen.\n\n### 1. AI Society Vienna / SAII (WU Wien – am besten passend)\n* **Worum geht’s:** [AI Society Vienna](https://aisocietyvienna.tech) (auch unter der Marke [SAII – Solutions for AI Integration](https://saii.at)) ist ein kostenloser, studentischer Verein an der WU Wien, steht aber grundsätzlich auch Studierenden anderer Fachrichtungen offen. Der Fokus liegt auf praktischer KI-Anwendung in BWL-Bereichen wie **Finance, Consulting, Marketing, HR und Logistics** – ausdrücklich ohne vorausgesetzte Programmierkenntnisse.\n* **Zeitaufwand (~3 Std./Woche):** Sehr flexibel machbar, solange du als Mitglied an **Workshops und Tracks** teilnimmst (Veranstaltungen finden meist abends ab ca. 18:00/18:30 Uhr statt) und punktuell bei Tages-Hackathons mitmachst. *(Hinweis: Eine aktive Rolle im Kernteam/Vorstand braucht naturgemäß mehr Zeit als die reguläre Teilnahme.)*\n* **Was du für Bewerbungen vorzeigen kannst:**\n  * **Zertifikate** für absolvierte, stufenbasierte Praxis-Workshops (vom Einstieg bis zu Automatisierungen/No-Code-Workflows).\n  * Konkrete **Prototypen/Case-Ergebnisse** aus Hackathons oder Tool-Tests für dein Portfolio oder LinkedIn.\n\n### 2. innovAIte (universitätsübergreifend in Wien)\n* **Worum geht’s:** [innovAIte](https://innovaite.at) ist ein gemeinnütziger Wiener Studierendenverein rund um KI, Digitalisierung und Innovation. Im Mittelpunkt steht nicht reine Softwareentwicklung, sondern KI als Werkzeug zu verstehen und in interdisziplinären Teams praxisnah anzuwenden. Die Mitgliedschaft ist kostenlos.\n* **Zeitaufwand & Bewerbungsnutzen:** Du kannst dich ehrenamtlich in praxisnahen Projekten, Workshops oder Unternehmenskooperationen einbringen. Wie viele Stunden pro Woche anfallen, hängt von deiner Projektrolle ab – ein konkretes Projekt mit Unternehmensbezug eignet sich aber gut als Praxisnachweis im Lebenslauf.\n\n### 3. Young AI Leaders Austria – Vienna Hub\n* **Worum geht’s:** Der Wiener Hub von [Young AI Leaders Austria](https://youngaileaders.at) (Teil der UN/*AI for Good*-Initiative, Zielgruppe 18–30 Jahre) arbeitet am Standort der AI Factory Austria (Karl-Farkas-Gasse 22, 1030 Wien) in Teams wie *Community & Events*, *Skills & Education* oder *Software & Research*.\n* **Zeitaufwand (~3 Std./Woche):** Es gibt keine starre Wochenstunden-Vorgabe; gearbeitet wird projektbezogen (z. B. Build Nights, Workshops oder Pilotprojekte) bei punktueller Präsenz vor Ort. Man bewirbt sich dort nach Fit und Verlässlichkeit.\n* **Was du für Bewerbungen vorzeigen kannst:** Hier gibt es kein klassisches Kurszertifikat, sondern **konkrete Projekt- und Organisationserfahrung** sowie Kontakte ins Wiener KI- und Policy-Ökosystem.\n\n---\n\n### Ergänzung für schnelle Nachweise neben dem Job\n* **Zertifikat mit geringem Aufwand:** Über [AI Factory Austria (AI:AT)](https://ai-at.eu) gibt es kostenlose Trainings und Webinare für Studierende – unter anderem das *Discovery Bundle* (KI-Grundlagen, Strategie und EU AI Act ohne tiefen Tech-Fokus) mit offiziellem **Teilnahmezertifikat** (*Certificate of Completion*).\n* **Einzelne Hackathons (z. B. über Luma / WU-Events):** Wenn eine laufende Woche einmal voller ist, liefern eintägige Business-meets-Tech-Hackathons in kurzer Zeit ein fertiges Pitch-Deck oder einen KI-Prototyp für Bewerbungen.\n\n### Wovon du bei 3 Std./Woche eher Abstand nehmen solltest\nStudentische Unternehmensberatungen in Wien wie **icons** oder **180 Degrees Consulting Vienna** machen ebenfalls spannende Digitalisierungs- und KI-Projekte für BWL-Studierende, erfordern während laufender Kundenprojekte aber erfahrungsgemäß **10 bis 20 Stunden pro Woche** – das kollidiert meist mit Studium plus Nebenjob.\n\n**Nächster Schritt:** Trag dich bei [aisocietyvienna.tech](https://aisocietyvienna.tech) bzw. [saii.at](https://saii.at) und [innovaite.at](https://innovaite.at) für die nächsten Events/Recruiting-Runden (meist rund um den Semesterstart) ein und schau parallel in die Event-Kalender von [AI:AT](https://ai-at.eu) – damit siehst du direkt, welche Abende zeitlich zu deinem Job passen.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "AI Society Vienna"
+  },
+  {
+   "url": "https://saii.at",
+   "title": "SAII – Solutions for AI Integration"
+  },
+  {
+   "url": "https://innovaite.at",
+   "title": "innovAIte"
+  },
+  {
+   "url": "https://youngaileaders.at",
+   "title": "Young AI Leaders Austria"
+  },
+  {
+   "url": "https://ai-at.eu",
+   "title": "AI Factory Austria (AI:AT)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 46171,
+  "output_tokens": 5287,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 65.798598,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

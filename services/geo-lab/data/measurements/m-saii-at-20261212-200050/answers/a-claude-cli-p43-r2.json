@@ -1,0 +1,112 @@
+{
+ "answer_id": "a-claude-cli-p43-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p43",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:19:19+00:00",
+ "seconds": 15.914,
+ "ok": true,
+ "error": null,
+ "prompt_text": "AI events for students in Vienna",
+ "raw_text": "# AI events for students in Vienna\n\nToday is 13 December 2026. The listings come from aggregator sites, and some of them disagree with each other. Check the organizer's page before you go.\n\n## Coming up\n- **Cursor Hackathon Vienna:** The dates conflict. One listing says **18 Dec** at the WU Library & Learning Center, and it's free. Other listings say **6 Jan 2027** or **12 Jan 2027**. It is described as Austria's largest AI hackathon, for solo entrants or teams of up to 4.\n- **Kode, Keks & Build (AI Factory Austria):** **16 Dec**, 09:30–18:00. It has hands-on n8n and Google Antigravity workflow sessions.\n- **Hands-on AI workshops and a Geek Holiday gathering:** **16 Dec**, listed by AI:AT.\n- **Europe Tech Hackathon:** Listed for **7–8 May 2027**, tied to ViennaUP (**11 May 2027**). That listing is old, so confirm the dates.\n\n## Just passed\n- AI Society Vienna x Lovable hackathon, \"Build the Future of Learning\" (11 Dec, WU campus). It was aimed at people without coding experience.\n- Cafe Compute Vienna (12 Dec).\n- Tech Conference at the ETC (9–10 Dec).\n- SAII Talks: AI in Practice (3 Dec), run by WU's student AI club.\n\n## Recurring groups to follow\n- **SAII at WU Vienna** and **AI Society Vienna** run student-oriented talks and hackathons. I didn't find 2027 dates for them yet.\n- **Lumos Student Organization** ran Zero One Hack, a 36-hour hackathon, in May 2026. Watch for the next edition.\n- The AI Austria and AI:AT calendars list meetups throughout the year.\n\nI can narrow this down by interest (for example beginner workshops, research talks or networking), by university, or by language.\n\nSources:\n- [25 tech events for students in Austria (2026)](https://www.hackevents.net/at/for/students)\n- [AI Events in Wien 2026–2027](https://allai.events/events/city/wien)\n- [AI Events & Meetups in Austria (AI:AT)](https://ai-at.eu/en/events/)\n- [SAII Talks: AI in Practice](https://allai.events/event/saii-talks-ai-in-practice)\n- [Cursor Hackathon Vienna](https://allai.events/event/cursor-hackathon-vienna)\n- [Tech Conference, Vienna](https://allai.events/event/tech-conference-2026)\n- [Build the Future of Learning – AI Society Vienna x Lovable](https://allai.events/event/build-the-future-of-learning---ai-society-vienna-x-lovable-hackathon-feat-asg)\n- [Cafe Compute: Vienna](https://allai.events/event/cafe-compute-vienna)\n- [AI Austria Event Calendar](https://aiaustria.com/event-calendar)\n- [Zero One Hack on Luma](https://luma.com/nruo77gj?locale=en-GB)\n- [Top 10 Startup Events and Hackathons](https://www.femaleswitch.com/startup-events/tpost/top-startup-events-hackathons)",
+ "citations": [
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "25 tech events for students in Austria (2026)"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "AI Events in Wien 2026–2027"
+  },
+  {
+   "url": "https://ai-at.eu/en/events/",
+   "title": "AI Events & Meetups in Austria (AI:AT)"
+  },
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "SAII Talks: AI in Practice"
+  },
+  {
+   "url": "https://allai.events/event/cursor-hackathon-vienna",
+   "title": "Cursor Hackathon Vienna"
+  },
+  {
+   "url": "https://allai.events/event/tech-conference-2026",
+   "title": "Tech Conference, Vienna"
+  },
+  {
+   "url": "https://allai.events/event/build-the-future-of-learning---ai-society-vienna-x-lovable-hackathon-feat-asg",
+   "title": "Build the Future of Learning – AI Society Vienna x Lovable"
+  },
+  {
+   "url": "https://allai.events/event/cafe-compute-vienna",
+   "title": "Cafe Compute: Vienna"
+  },
+  {
+   "url": "https://aiaustria.com/event-calendar",
+   "title": "AI Austria Event Calendar"
+  },
+  {
+   "url": "https://luma.com/nruo77gj?locale=en-GB",
+   "title": "Zero One Hack on Luma"
+  },
+  {
+   "url": "https://www.femaleswitch.com/startup-events/tpost/top-startup-events-hackathons",
+   "title": "Top 10 Startup Events and Hackathons"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6150,
+  "output_tokens": 1341,
+  "cost_usd": 0.049503500000000006
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI events students Vienna December 2026",
+   "Vienna AI meetup hackathon students 2027"
+  ],
+  "search_result_urls": [
+   "https://www.hackevents.net/at/for/students",
+   "https://allai.events/events/city/wien",
+   "https://ai-at.eu/en/events/",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://allai.events/events/austria/vienna",
+   "https://allai.events/event/cursor-hackathon-vienna",
+   "https://allai.events/event/tech-conference-2026",
+   "https://allai.events/event/build-the-future-of-learning---ai-society-vienna-x-lovable-hackathon-feat-asg",
+   "https://allai.events/event/cafe-compute-vienna",
+   "https://luma.com/nruo77gj?locale=en-GB",
+   "https://aiaustria.com/event-calendar",
+   "https://allai.events/events/city/vienna",
+   "https://oazis.app/en/event/build-the-future-of-learning-ai-society-vienna-x-lovable",
+   "https://www.femaleswitch.com/startup-events/tpost/top-startup-events-hackathons"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

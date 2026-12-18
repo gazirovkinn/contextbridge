@@ -1,0 +1,46 @@
+{
+ "answer_id": "a-gemini-p05-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p05",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:06:11+00:00",
+ "seconds": 66.437,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+ "raw_text": "Ja, in Wien gibt es mehrere aktive studentische KI-Gruppen – und die gute Nachricht vorweg: **Alle großen Optionen sind für Studierende kostenlos (0 €)** und liegen damit deutlich unter deinem Budget von 30 € pro Semester.\n\nJe nachdem, ob du eher **reale Praxisprojekte**, **Networking/Hackathons** oder **Technik/Forschung** suchst, passen diese Gruppen am besten für Kontakte und den Lebenslauf:\n\n---\n\n### 1. Am stärksten für den Lebenslauf (echte Praxisprojekte)\n* **Lumos ([lumostech.org](https://lumostech.org))**\n  * **Was es ist:** Eine uni-übergreifende Studierendeninitiative (v. a. WU, TU Wien, Uni Wien) im Stil einer Junior Enterprise mit Fokus auf **Data Science & KI**.\n  * **Was du mitnimmst:** Im *Builders Club* arbeitest du in interdisziplinären Teams an realen KI- und Datenprojekten für Unternehmenspartner (z. B. Siemens, IBM, Erste Bank, Wiener Stadtwerke). Dazu gibt es Workshops (*Academy*), Hackathons und Community-Events.\n  * **Kosten:** **0 €** (gemeinnütziger Verein).\n  * **Hinweis zum Einstieg:** Die Aufnahme läuft über Bewerbungsfenster zu Semesterbeginn (das Herbst-Fenster 2026 lief bis Oktober; für das kommende Semester kannst du dich auf der Website auf die Warteliste setzen).\n\n* **Young AI Leaders – Vienna Hub (`youngaileaders.at`)**\n  * **Was es ist:** Der Wiener Hub der globalen *AI for Good*-Nachwuchsinitiative, u. a. verknüpft mit dem Ökosystem rund um die *AI Factory Austria (AI:AT)*.\n  * **Was du mitnimmst:** Du übernimmst fest Verantwortung in einem Team (*Software & Research*, *Skills & Education*, *Community & Events* oder *Operations & Growth*), arbeitest an lokalen Workshops/Projekten mit und vernetzt dich stark in Richtung KI-Branche, Forschung und Governance.\n  * **Kosten:** **0 €** (Bewerbung in Intake-Zyklen; erwartet wird aktive Mitarbeit).\n\n---\n\n### 2. Niedrigschwelliger Einstieg & breites Netzwerk\n* **AI Society Vienna ([aisocietyvienna.tech](https://aisocietyvienna.tech))**\n  * **Was es ist:** Ein von WU-Studierenden gegründeter gemeinnütziger KI-Verein, offen für Studierende aller Wiener Unis und Fachrichtungen (auch ohne tiefen Coding-Background).\n  * **Was du mitnimmst:** Hands-on Workshops (z. B. AI Agents, Prompting), Speaker Nights mit Gründer:innen und Forschenden sowie Hackathons. Für den Lebenslauf spannend, wenn du bei Hackathons oder direkt in den Projektteams/Orga-Rollen mitmachst.\n  * **Kosten:** **0 €** (Aufnahme jederzeit über das Formular auf der Website, inkl. WhatsApp-Community und Member-Portal).\n\n* **innovAIte (`innovaite.at`)**\n  * **Was es ist:** Eine studentische, gemeinnützige Initiative in Wien für KI und digitale Innovation.\n  * **Was du mitnimmst:** Ehrenamtliche Mitarbeit an Events, Projekten und Wissenstransfer rund um angewandte KI.\n  * **Kosten:** **0 €**.\n\n---\n\n### 3. Wenn du Informatik / Technik studierst (Coding & Deep Tech)\n* **GDG on Campus – TU Wien** *(ehem. Google Developer Student Club)*\n  * **Was es ist:** Studentische Entwickler-Community an der TU Wien rund um Software Engineering, Cloud und Machine Learning/AI mit regelmäßigen Tech-Talks und Workshops.\n  * **Kosten:** **0 €**.\n* **TU Wien Robotics Club ([tuwrc.at](https://tuwrc.at))**\n  * **Was es ist:** Studentischer Deep-Tech-Club an der TU Wien an der Schnittstelle von Robotik und AI/ML (inkl. Lab-Zugang und Budget für Prototypen; auch Rollen für Events/Partnerships ohne Tech-Studium).\n  * **Kosten:** **0 €**.\n\n---\n\n**Empfehlung für die Kombination „Leute kennenlernen + starker Lebenslauf“:**\nMelde dich direkt bei der **AI Society Vienna** an (sofortiger Einstieg in die Community, Workshops und Hackathons) und bewirb dich zum nächsten Semesterstart zusätzlich bei **Lumos** oder dem **Young AI Leaders Vienna Hub**, wenn du ein konkretes Unternehmens- oder Teamprojekt vorweisen möchtest.",
+ "citations": [
+  {
+   "url": "https://lumostech.org",
+   "title": "lumostech.org"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 52109,
+  "output_tokens": 5995,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 64.129273,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

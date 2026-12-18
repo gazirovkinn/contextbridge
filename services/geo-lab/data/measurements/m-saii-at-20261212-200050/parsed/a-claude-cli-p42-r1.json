@@ -1,0 +1,534 @@
+{
+ "answer_id": "a-claude-cli-p42-r1",
+ "prompt_id": "p42",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Data Science Society",
+   "entity_id": "e4",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Data Science Society (WU): Laut einem LinkedIn-Profil wurde sie im September 2017 von fünf WU-Studierenden gegründet, um Data Science in der Region zu fördern. Erwähnt werden Programmierkurse und ein ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 296,
+   "alt_names": [
+    "WU"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Data Science Society (WU): Laut einem LinkedIn-Profil wurde sie im September 2017 von fünf WU-Studierenden gegründet, um Data Science in der Region zu fördern. Erwähnt werden Programmierkurse und ein ",
+   "url": "https://at.linkedin.com/in/wernerneuwirth",
+   "source": "bulleted",
+   "offset": 656,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lumos: Die WU Skills Academy beschreibt Lumos als studentische Organisation, die Data-Science-Consulting in Wien anbietet. Das ist praxisnah, aber eher Projektarbeit als ein Lernverein. Mehr dazu: WU ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 711,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Skills Academy",
+   "entity_id": "e89",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Lumos: Die WU Skills Academy beschreibt Lumos als studentische Organisation, die Data-Science-Consulting in Wien anbietet. Das ist praxisnah, aber eher Projektarbeit als ein Lernverein. Mehr dazu: WU ",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 914,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Skills",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Skills-Academy-Workshops zu KI: AI Skills.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 1104,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI in Action Hackathon: Ein Hands-on-Format für Studierende mehrerer Universitäten. Die Ausgabe 2026 fand im September in Mannheim statt. Infos: WU Innovation Office.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1204,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Innovation Office",
+   "entity_id": "e97",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI in Action Hackathon: Ein Hands-on-Format für Studierende mehrerer Universitäten. Die Ausgabe 2026 fand im September in Mannheim statt. Infos: WU Innovation Office.",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "source": "bulleted",
+   "offset": 1355,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SBWL Data Science",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "SBWL Data Science: Sie enthält ein Data Science Lab mit echten Daten von Partnern. Das ist ein Studienschwerpunkt und kein Verein. Siehe die SBWL-Messe-Präsentation 2026.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1466,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SBWL-Messe-Präsentation 2026",
+   "entity_id": null,
+   "position": 9,
+   "is_offer": false,
+   "snippet": "SBWL Data Science: Sie enthält ein Data Science Lab mit echten Daten von Partnern. Das ist ein Studienschwerpunkt und kein Verein. Siehe die SBWL-Messe-Präsentation 2026.",
+   "url": "https://aic.ai.wu.ac.at/~polleres/presentations/20260113DataScience-SBWL-Messe_WU_Wien.pdf",
+   "source": "bulleted",
+   "offset": 1613,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Applied AI Network: Es veranstaltet Events an der WU: Past Events.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1737,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Past Events",
+   "entity_id": null,
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Applied AI Network: Es veranstaltet Events an der WU: Past Events.",
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "source": "bulleted",
+   "offset": 1797,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH WU",
+   "entity_id": "e180",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "ÖH WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1905,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 296,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://at.linkedin.com/in/wernerneuwirth",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+  "https://aic.ai.wu.ac.at/~polleres/presentations/20260113DataScience-SBWL-Messe_WU_Wien.pdf",
+  "https://wu.ac.at/applied-ai-network/events/past-events"
+ ],
+ "cited_domains": [
+  "at.linkedin.com",
+  "wu.ac.at",
+  "aic.ai.wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Verein",
+   16
+  ],
+  [
+   "WU",
+   30
+  ],
+  [
+   "KI-Lernen",
+   81
+  ],
+  [
+   "Es",
+   110
+  ],
+  [
+   "Anlaufstellen",
+   132
+  ],
+  [
+   "Die Angaben",
+   167
+  ],
+  [
+   "Suchtreffern",
+   191
+  ],
+  [
+   "Beitritt",
+   260
+  ],
+  [
+   "Studentische Gruppen",
+   273
+  ],
+  [
+   "Data Science Society",
+   300
+  ],
+  [
+   "WU",
+   322
+  ],
+  [
+   "Laut",
+   329
+  ],
+  [
+   "LinkedIn-Profil",
+   340
+  ],
+  [
+   "September",
+   369
+  ],
+  [
+   "WU-Studierenden",
+   393
+  ],
+  [
+   "Data Science",
+   423
+  ],
+  [
+   "Region",
+   443
+  ],
+  [
+   "Erwähnt",
+   462
+  ],
+  [
+   "Programmierkurse",
+   477
+  ],
+  [
+   "R-Booster",
+   513
+  ],
+  [
+   "Format",
+   524
+  ],
+  [
+   "Das",
+   532
+  ],
+  [
+   "Ob",
+   580
+  ],
+  [
+   "Das Profil",
+   628
+  ],
+  [
+   "LinkedIn",
+   657
+  ],
+  [
+   "Lumos",
+   715
+  ],
+  [
+   "Die WU Skills Academy",
+   724
+  ],
+  [
+   "Lumos",
+   757
+  ],
+  [
+   "Organisation",
+   780
+  ],
+  [
+   "Data-Science-Consulting",
+   798
+  ],
+  [
+   "Wien",
+   825
+  ],
+  [
+   "Das",
+   840
+  ],
+  [
+   "Projektarbeit",
+   869
+  ],
+  [
+   "Lernverein",
+   891
+  ],
+  [
+   "Mehr",
+   903
+  ],
+  [
+   "WU Skills Academy",
+   915
+  ],
+  [
+   "AI Skills",
+   935
+  ],
+  [
+   "Praktische Angebote der WU",
+   1037
+  ],
+  [
+   "Skills-Academy-Workshops",
+   1070
+  ],
+  [
+   "KI",
+   1098
+  ],
+  [
+   "AI Skills",
+   1105
+  ],
+  [
+   "AI",
+   1208
+  ],
+  [
+   "Action Hackathon",
+   1214
+  ],
+  [
+   "Ein Hands-on-Format",
+   1234
+  ],
+  [
+   "Studierende",
+   1258
+  ],
+  [
+   "Universitäten",
+   1279
+  ],
+  [
+   "Die Ausgabe",
+   1294
+  ],
+  [
+   "September",
+   1319
+  ],
+  [
+   "Mannheim",
+   1332
+  ],
+  [
+   "Infos",
+   1348
+  ],
+  [
+   "WU Innovation Office",
+   1356
+  ],
+  [
+   "SBWL Data Science",
+   1470
+  ],
+  [
+   "Sie",
+   1491
+  ],
+  [
+   "Data Science Lab",
+   1507
+  ],
+  [
+   "Daten",
+   1535
+  ],
+  [
+   "Partnern",
+   1545
+  ],
+  [
+   "Das",
+   1555
+  ],
+  [
+   "Studienschwerpunkt",
+   1567
+  ],
+  [
+   "Verein",
+   1595
+  ],
+  [
+   "Siehe",
+   1603
+  ],
+  [
+   "SBWL-Messe-Präsentation",
+   1614
+  ],
+  [
+   "Applied AI Network",
+   1741
+  ],
+  [
+   "Es",
+   1763
+  ],
+  [
+   "Events",
+   1779
+  ],
+  [
+   "WU",
+   1793
+  ],
+  [
+   "Past Events",
+   1798
+  ],
+  [
+   "Nächste Schritte",
+   1871
+  ],
+  [
+   "Frag",
+   1892
+  ],
+  [
+   "ÖH WU",
+   1905
+  ],
+  [
+   "Liste der WU-Studierendeninitiativen",
+   1923
+  ],
+  [
+   "KI-Gruppe",
+   1984
+  ],
+  [
+   "Solche Gruppen",
+   2000
+  ],
+  [
+   "Instagram",
+   2032
+  ],
+  [
+   "LinkedIn",
+   2043
+  ],
+  [
+   "Discord",
+   2057
+  ],
+  [
+   "Falls",
+   2077
+  ],
+  [
+   "Initiative",
+   2114
+  ],
+  [
+   "Option",
+   2130
+  ],
+  [
+   "Die WU",
+   2138
+  ],
+  [
+   "Studierendeninitiativen",
+   2157
+  ],
+  [
+   "Soll",
+   2183
+  ],
+  [
+   "Data Science Society",
+   2209
+  ],
+  [
+   "Website",
+   2264
+  ],
+  [
+   "Kontaktmöglichkeit",
+   2277
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

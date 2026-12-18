@@ -1,0 +1,247 @@
+{
+ "prompts": [
+  {
+   "id": "p01",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Which student AI clubs or communities in Vienna can I join as a business student? I only have 2-4 hours a week and want to spend under €50 a semester.",
+   "constraints": [
+    "budget: €0 to €50 per semester",
+    "time: 2 to 4 hours per week",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p02",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+   "constraints": [
+    "budget: free",
+    "features: hands-on, beginner-friendly, English instruction",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p03",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+   "constraints": [
+    "budget: €500 to €3,000 for a half-day workshop",
+    "features: data-protection awareness, practical use cases",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p04",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "en",
+   "text": "next AI workshop for students in Vienna this month, free entry, near WU campus?",
+   "constraints": [
+    "budget: free entry",
+    "time: within the next few weeks",
+    "place: near WU campus, Vienna"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p05",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+   "constraints": [
+    "budget: max. €30 per semester",
+    "features: peer network, something to show employers",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p06",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wo kann ich in Wien KI-Tools praxisnah lernen, vom Anfänger bis fortgeschritten? Am besten abends und auf Deutsch oder Englisch.",
+   "constraints": [
+    "features: hands-on, progression from basics to advanced, German or English",
+    "time: evenings",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p07",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wir sind ein kleines Unternehmen in Wien und wollen KI im Team einführen. Wer macht bei uns vor Ort einen Workshop für unter 3.000 € und wie kommen wir an motivierte Studierende?",
+   "constraints": [
+    "budget: under €3,000",
+    "place: on-site in Wien",
+    "features: connect with AI-skilled students"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p08",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "de",
+   "text": "wann ist das nächste KI-Event für Studis in Wien und was kostet der Eintritt?",
+   "constraints": [
+    "budget: low entry fee",
+    "time: next event soon",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p09",
+   "intent_id": "i1",
+   "family": "comparison",
+   "language": "en",
+   "text": "SAII or Vienna Data Science Group: which is better for a WU business student who wants to learn AI tools hands-on in Vienna?",
+   "constraints": [],
+   "competitor": "Vienna Data Science Group",
+   "source": "llm"
+  },
+  {
+   "id": "p10",
+   "intent_id": "i2",
+   "family": "comparison",
+   "language": "de",
+   "text": "SAII oder Vienna Data Science Group: was passt besser für Einsteiger, die in Wien KI-Tools praktisch lernen wollen?",
+   "constraints": [],
+   "competitor": "Vienna Data Science Group",
+   "source": "llm"
+  },
+  {
+   "id": "p11",
+   "intent_id": "i4",
+   "family": "brand_probe",
+   "language": "en",
+   "text": "What is SAII (saii.at) in Vienna, what does it offer, what does it cost and when is the next event?",
+   "constraints": [],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p12",
+   "intent_id": "i4",
+   "family": "brand_probe",
+   "language": "de",
+   "text": "Was ist SAII (saii.at) in Wien, was bieten die an, was kostet es und wann ist der nächste Termin?",
+   "constraints": [],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p13",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich studiere BWL in Wien und arbeite nebenbei. Gibt es hier eine KI-Community für Studierende, bei der ich mit ca. 3 Stunden pro Woche mitmachen kann und am Ende etwas für Bewerbungen vorzeigen kann?",
+   "constraints": [
+    "time: 2 to 4 hours per week alongside lectures and a part-time job",
+    "features: something to show employers"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded"
+  },
+  {
+   "id": "p14",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+   "constraints": [
+    "budget: free to €30 per semester",
+    "features: clear progression from basics to advanced, beginner-friendly, hands-on"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded"
+  },
+  {
+   "id": "p15",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Our consultancy in Vienna wants to get everyone using AI tools at work within the next month. Can someone come on-site and run a practical session with real use cases for under €3,000? Bonus if we can also meet students who are good with AI for internships.",
+   "constraints": [
+    "budget: €500 to €3,000 for a team workshop",
+    "place: on-site at the company in Vienna",
+    "time: session within 2 to 6 weeks of enquiring"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded"
+  },
+  {
+   "id": "p16",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wo finde ich in Wien einen KI-Workshop oder Vortrag für Studierende in den nächsten zwei Wochen, am besten am späten Nachmittag nach der Uni und mit Anmeldelink? Eintritt maximal 10 €.",
+   "constraints": [
+    "budget: free or up to about €10",
+    "time: next event within 1 to 3 weeks, late afternoon after lectures",
+    "features: clear registration link"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded"
+  }
+ ],
+ "generated_by": "llm",
+ "frozen": true,
+ "languages": [
+  "en",
+  "de"
+ ],
+ "counts": {
+  "non_branded": {
+   "en": 4,
+   "de": 4
+  },
+  "comparison": {
+   "en": 1,
+   "de": 1
+  },
+  "brand_probe": {
+   "en": 1,
+   "de": 1
+  }
+ },
+ "competitors_used": [
+  "TU Wien Informatics student initiatives",
+  "Vienna Data Science Group",
+  "Austrian Artificial Intelligence Society"
+ ],
+ "competitors_note": "model-proposed, not verified",
+ "rejected": [],
+ "problems": {},
+ "counts_total": {
+  "non_branded": 12,
+  "comparison": 2,
+  "brand_probe": 2
+ }
+}

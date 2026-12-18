@@ -1,0 +1,1159 @@
+{
+ "answer_id": "a-gemini-p31-r2",
+ "prompt_id": "p31",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 245,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 290,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Etablierte Institute",
+   "entity_id": "e753",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Etablierte Institute (gut für strukturierte Weiterbildung & anerkannte Zertifikate)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 503,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zertifikate",
+   "entity_id": "e576",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Zertifikate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 578,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "KI-Führerschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 777,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Microsoft Copilot",
+   "entity_id": "e186",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Microsoft Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 804,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 844,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ARS Akademie",
+   "entity_id": "e38",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "ARS Akademie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 930,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Value Design",
+   "entity_id": "e485",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Value Design",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1129,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1539,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TIMETOACT GROUP Österreich",
+   "entity_id": "e712",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TIMETOACT GROUP Österreich",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1905,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2165,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Ihrem Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2572,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Nachweis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3142,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Förderungen",
+   "entity_id": "e427",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Mögliche Förderungen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3229,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Für Unternehmen",
+   "entity_id": "e571",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Für Unternehmen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3331,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3756,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO",
+   "entity_id": "e6",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "WKO",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3778,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FFG Skills Scheck",
+   "entity_id": "e111",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "FFG Skills Scheck",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3835,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mitte Dezember",
+   "entity_id": "e708",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Einreichfrist Mitte Dezember",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3892,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Hinweis zu Bundesprogrammen: *KMU.DIGITAL* ist laut WKO budgetär ausgeschöpft und läuft Ende 2026 aus; beim *FFG Skills Scheck 2026* endet die aktuelle Einreichfrist Mitte Dezember 2026. Fragen Sie vo",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3991,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "2–3 Anbietern",
+   "entity_id": "e754",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Holen Sie bei 2–3 Anbietern (z. B. WIFI Wien Inhouse + ein bis zwei spezialisierte Wiener KMU-Anbieter wie Value Design oder Sparringpartner) ein kurzes Vorgespräch ein. Klären Sie dort direkt: *Welch",
+   "url": null,
+   "source": "prose",
+   "offset": 4231,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Richtlinie",
+   "entity_id": "e755",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Holen Sie bei 2–3 Anbietern (z. B. WIFI Wien Inhouse + ein bis zwei spezialisierte Wiener KMU-Anbieter wie Value Design oder Sparringpartner) ein kurzes Vorgespräch ein. Klären Sie dort direkt: *Welch",
+   "url": null,
+   "source": "prose",
+   "offset": 4523,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI-Act-Nachweis",
+   "entity_id": "e756",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Holen Sie bei 2–3 Anbietern (z. B. WIFI Wien Inhouse + ein bis zwei spezialisierte Wiener KMU-Anbieter wie Value Design oder Sparringpartner) ein kurzes Vorgespräch ein. Klären Sie dort direkt: *Welch",
+   "url": null,
+   "source": "prose",
+   "offset": 4543,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 25,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Wiener KMU",
+   8
+  ],
+  [
+   "Beschäftigten",
+   31
+  ],
+  [
+   "Inhouse-Training",
+   73
+  ],
+  [
+   "Statt",
+   115
+  ],
+  [
+   "Theorie",
+   132
+  ],
+  [
+   "Team",
+   153
+  ],
+  [
+   "Aufgaben",
+   175
+  ],
+  [
+   "Ihrem Büroalltag",
+   188
+  ],
+  [
+   "Datenschutz",
+   245
+  ],
+  [
+   "Compliance-Regeln",
+   262
+  ],
+  [
+   "DSGVO",
+   281
+  ],
+  [
+   "Art",
+   290
+  ],
+  [
+   "EU AI Act",
+   297
+  ],
+  [
+   "Passende Anbieter",
+   319
+  ],
+  [
+   "Wien\n\nJe",
+   340
+  ],
+  [
+   "Sie",
+   361
+  ],
+  [
+   "Weiterbildungsinstitut",
+   386
+  ],
+  [
+   "Boutique",
+   434
+  ],
+  [
+   "Wien",
+   470
+  ],
+  [
+   "Anlaufstellen",
+   484
+  ],
+  [
+   "Etablierte Institute",
+   507
+  ],
+  [
+   "Weiterbildung",
+   551
+  ],
+  [
+   "Zertifikate",
+   578
+  ],
+  [
+   "WIFI Wien",
+   599
+  ],
+  [
+   "Firmeninterne Trainings",
+   610
+  ],
+  [
+   "Konzipiert Inhouse-Schulungen",
+   638
+  ],
+  [
+   "Branche",
+   682
+  ],
+  [
+   "Wissensstand",
+   694
+  ],
+  [
+   "Ort",
+   712
+  ],
+  [
+   "Ihnen",
+   720
+  ],
+  [
+   "WIFI",
+   730
+  ],
+  [
+   "Einstieg",
+   766
+  ],
+  [
+   "KI-Führerschein",
+   777
+  ],
+  [
+   "ChatGPT",
+   795
+  ],
+  [
+   "Microsoft Copilot",
+   804
+  ],
+  [
+   "Modulen",
+   830
+  ],
+  [
+   "KI-Kompetenz",
+   844
+  ],
+  [
+   "Datenschutz",
+   861
+  ],
+  [
+   "DSGVO",
+   882
+  ],
+  [
+   "Datenschutz-Folgenabschätzung",
+   892
+  ],
+  [
+   "ARS Akademie",
+   930
+  ],
+  [
+   "Wien",
+   944
+  ],
+  [
+   "Bietet",
+   953
+  ],
+  [
+   "Schulungsformate",
+   970
+  ],
+  [
+   "Schnittstelle",
+   994
+  ],
+  [
+   "KI-Anwendung",
+   1012
+  ],
+  [
+   "Recht",
+   1026
+  ],
+  [
+   "Compliance",
+   1036
+  ],
+  [
+   "Spezialisierte Wiener Anbieter",
+   1053
+  ],
+  [
+   "KMU",
+   1088
+  ],
+  [
+   "Arbeitsalltag & Datenschutz",
+   1093
+  ],
+  [
+   "Value Design",
+   1129
+  ],
+  [
+   "Wien",
+   1143
+  ],
+  [
+   "Spezialisiert",
+   1152
+  ],
+  [
+   "Inhouse-Team-Schulungen",
+   1179
+  ],
+  [
+   "KI-Kompetenz",
+   1211
+  ],
+  [
+   "Art",
+   1231
+  ],
+  [
+   "EU AI Act",
+   1238
+  ],
+  [
+   "DSGVO-Datenschutz",
+   1266
+  ],
+  [
+   "Arbeits",
+   1285
+  ],
+  [
+   "Urheberrecht",
+   1298
+  ],
+  [
+   "Praxisübungen",
+   1317
+  ],
+  [
+   "Teilnahmebestätigungen",
+   1343
+  ],
+  [
+   "Vorlagen",
+   1370
+  ],
+  [
+   "Ihren",
+   1383
+  ],
+  [
+   "Schulungsnachweis",
+   1398
+  ],
+  [
+   "Akademie",
+   1423
+  ],
+  [
+   "KI",
+   1436
+  ],
+  [
+   "Digitalisierung",
+   1443
+  ],
+  [
+   "Wien",
+   1465
+  ],
+  [
+   "Bietet",
+   1474
+  ],
+  [
+   "Inhouse-Workshops",
+   1498
+  ],
+  [
+   "Tools",
+   1520
+  ],
+  [
+   "ChatGPT",
+   1530
+  ],
+  [
+   "Claude",
+   1539
+  ],
+  [
+   "Microsoft Copilot",
+   1551
+  ],
+  [
+   "Praxisanteil",
+   1579
+  ],
+  [
+   "Modulen",
+   1598
+  ],
+  [
+   "DSGVO-konformem Einsatz",
+   1609
+  ],
+  [
+   "Sparringpartner",
+   1640
+  ],
+  [
+   "Wien",
+   1657
+  ],
+  [
+   "Umgebung",
+   1662
+  ],
+  [
+   "Ausgerichtet",
+   1675
+  ],
+  [
+   "KMU",
+   1692
+  ],
+  [
+   "Beschäftigte",
+   1708
+  ],
+  [
+   "Vor-Ort-Workshops",
+   1742
+  ],
+  [
+   "Unternehmensabläufe",
+   1776
+  ],
+  [
+   "Alltagsnutzen",
+   1818
+  ],
+  [
+   "Datenschutz-Spielregeln",
+   1864
+  ],
+  [
+   "TIMETOACT GROUP Österreich",
+   1905
+  ],
+  [
+   "Wien",
+   1944
+  ],
+  [
+   "Sinnvoll",
+   1953
+  ],
+  [
+   "Sie",
+   1968
+  ],
+  [
+   "Anwender-Training",
+   1987
+  ],
+  [
+   "Workflows",
+   2028
+  ],
+  [
+   "M365",
+   2039
+  ],
+  [
+   "ERP-Anbindungen",
+   2045
+  ],
+  [
+   "KI-Infrastrukturen",
+   2097
+  ],
+  [
+   "Worauf Sie",
+   2150
+  ],
+  [
+   "HR",
+   2165
+  ],
+  [
+   "Beschäftigten",
+   2175
+  ],
+  [
+   "Gruppen",
+   2209
+  ],
+  [
+   "Ein Frontaltermin",
+   2230
+  ],
+  [
+   "Personen",
+   2255
+  ],
+  [
+   "Praxis",
+   2277
+  ],
+  [
+   "Teilen Sie",
+   2285
+  ],
+  [
+   "Belegschaft",
+   2300
+  ],
+  [
+   "Gruppen",
+   2338
+  ],
+  [
+   "Personen",
+   2354
+  ],
+  [
+   "B",
+   2369
+  ],
+  [
+   "Tätigkeitsprofilen",
+   2377
+  ],
+  [
+   "HR",
+   2400
+  ],
+  [
+   "Verwaltung",
+   2403
+  ],
+  [
+   "Vertrieb",
+   2415
+  ],
+  [
+   "Marketing",
+   2424
+  ],
+  [
+   "Kundenservice",
+   2435
+  ],
+  [
+   "Operative",
+   2449
+  ],
+  [
+   "Eigene Beispiele",
+   2465
+  ],
+  [
+   "Geben Sie",
+   2499
+  ],
+  [
+   "Trainer",
+   2513
+  ],
+  [
+   "Standardaufgaben",
+   2545
+  ],
+  [
+   "Ihrem Alltag",
+   2566
+  ],
+  [
+   "B",
+   2583
+  ],
+  [
+   "Stellenanzeigen",
+   2586
+  ],
+  [
+   "E-Mail-Antworten",
+   2603
+  ],
+  [
+   "Besprechungsprotokolle",
+   2621
+  ],
+  [
+   "Excel",
+   2645
+  ],
+  [
+   "Textauswertungen",
+   2652
+  ],
+  [
+   "Datenschutz",
+   2675
+  ],
+  [
+   "Im Training",
+   2705
+  ],
+  [
+   "Was",
+   2767
+  ],
+  [
+   "Mitarbeiter",
+   2800
+  ],
+  [
+   "Kundendaten",
+   2813
+  ],
+  [
+   "Verträge",
+   2826
+  ],
+  [
+   "Geschäftsgeheimnisse",
+   2840
+  ],
+  [
+   "Privat-Accounts",
+   2876
+  ],
+  [
+   "Opt-out",
+   2897
+  ],
+  [
+   "Welche Lizenzen",
+   2912
+  ],
+  [
+   "B",
+   2945
+  ],
+  [
+   "Business",
+   2948
+  ],
+  [
+   "Enterprise-Tarife",
+   2958
+  ],
+  [
+   "Auftragsverarbeitungsvertrag",
+   2980
+  ],
+  [
+   "AVV",
+   3011
+  ],
+  [
+   "Ergebnis",
+   3022
+  ],
+  [
+   "Idealerweise",
+   3033
+  ],
+  [
+   "Ende",
+   3058
+  ],
+  [
+   "KI-Richtlinie",
+   3097
+  ],
+  [
+   "Teilnahmeliste",
+   3120
+  ],
+  [
+   "Nachweis",
+   3142
+  ],
+  [
+   "Art",
+   3164
+  ],
+  [
+   "EU AI Act",
+   3171
+  ],
+  [
+   "KI-Kompetenz",
+   3192
+  ],
+  [
+   "Mögliche Förderungen",
+   3220
+  ],
+  [
+   "Wien",
+   3244
+  ],
+  [
+   "Stand Ende",
+   3250
+  ],
+  [
+   "Wiener Arbeitnehmer",
+   3278
+  ],
+  [
+   "Förderungsfonds",
+   3305
+  ],
+  [
+   "Für Unternehmen",
+   3331
+  ],
+  [
+   "Über",
+   3350
+  ],
+  [
+   "Schiene",
+   3359
+  ],
+  [
+   "Innovation",
+   3369
+  ],
+  [
+   "Beschäftigung",
+   3384
+  ],
+  [
+   "Wiener KMU",
+   3421
+  ],
+  [
+   "Voraussetzungen",
+   3449
+  ],
+  [
+   "Kosten",
+   3478
+  ],
+  [
+   "Weiterbildungen",
+   3517
+  ],
+  [
+   "Für",
+   3540
+  ],
+  [
+   "Mitarbeitende",
+   3553
+  ],
+  [
+   "Über",
+   3570
+  ],
+  [
+   "Bildungskonto",
+   3585
+  ],
+  [
+   "Zuschüsse",
+   3605
+  ],
+  [
+   "Kurs",
+   3635
+  ],
+  [
+   "Bildungsträger",
+   3671
+  ],
+  [
+   "B",
+   3694
+  ],
+  [
+   "WIFI",
+   3697
+  ],
+  [
+   "Hinweis",
+   3724
+  ],
+  [
+   "Bundesprogrammen",
+   3735
+  ],
+  [
+   "KMU.DIGITAL",
+   3756
+  ],
+  [
+   "WKO",
+   3778
+  ],
+  [
+   "Ende",
+   3814
+  ],
+  [
+   "FFG Skills Scheck",
+   3835
+  ],
+  [
+   "Einreichfrist Mitte Dezember",
+   3878
+  ],
+  [
+   "Fragen Sie",
+   3913
+  ],
+  [
+   "Buchung",
+   3934
+  ],
+  [
+   "Unternehmensservice",
+   3959
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   3993
+  ],
+  [
+   "Digitalisierungsprojekt",
+   4040
+  ],
+  [
+   "Fördercalls",
+   4102
+  ],
+  [
+   "Förderanträge",
+   4125
+  ],
+  [
+   "Beauftragung",
+   4165
+  ],
+  [
+   "Nächster Schritt\nHolen Sie",
+   4200
+  ],
+  [
+   "Anbietern",
+   4237
+  ],
+  [
+   "B",
+   4253
+  ],
+  [
+   "WIFI Wien Inhouse",
+   4256
+  ],
+  [
+   "Wiener KMU-Anbieter",
+   4304
+  ],
+  [
+   "Value Design",
+   4328
+  ],
+  [
+   "Sparringpartner",
+   4346
+  ],
+  [
+   "Vorgespräch",
+   4374
+  ],
+  [
+   "Klären Sie",
+   4391
+  ],
+  [
+   "Welche Tools",
+   4416
+  ],
+  [
+   "B",
+   4452
+  ],
+  [
+   "Microsoft",
+   4455
+  ],
+  [
+   "Wie",
+   4471
+  ],
+  [
+   "Personen",
+   4493
+  ],
+  [
+   "Gruppen",
+   4505
+  ],
+  [
+   "Und",
+   4514
+  ],
+  [
+   "KI-Richtlinie",
+   4523
+  ],
+  [
+   "AI-Act-Nachweis",
+   4543
+  ],
+  [
+   "Paket",
+   4562
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

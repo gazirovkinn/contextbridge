@@ -1,0 +1,888 @@
+{
+ "answer_id": "a-gemini-p15-r2",
+ "prompt_id": "p15",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cillian Studio",
+   "entity_id": "e50",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cillian Studio (David Scherngell, Vienna)",
+   "url": "https://cillianstudio.com",
+   "source": "bulleted",
+   "offset": 594,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "David Scherngell",
+   "entity_id": "e603",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Cillian Studio (David Scherngell, Vienna)",
+   "url": null,
+   "source": "prose",
+   "offset": 645,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act Article",
+   "entity_id": "e235",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "EU AI Act Article",
+   "url": null,
+   "source": "known_entity",
+   "offset": 991,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Deine KI Agentur",
+   "entity_id": "e604",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Deine KI Agentur",
+   "url": "https://deinekiagentur.com",
+   "source": "bulleted",
+   "offset": 1031,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Structured",
+   "entity_id": "e592",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Structured SME",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1102,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1130,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1138,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "EU AI Act Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1417,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e51",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Lumetria",
+   "url": "https://lumetria.at",
+   "source": "bulleted",
+   "offset": 1448,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Microsoft Copilot",
+   "entity_id": "e186",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Microsoft Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1525,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SPiNNWERK",
+   "entity_id": "e81",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "SPiNNWERK (Vienna)",
+   "url": "https://spinnwerk.at",
+   "source": "bulleted",
+   "offset": 1724,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1908,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2261,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wonderwerk Consulting",
+   "entity_id": "e605",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Wonderwerk Consulting (Vienna — practical bootcamps on ChatGPT, Claude, and Microsoft Copilot)",
+   "url": "https://wonderwerk.com",
+   "source": "bulleted",
+   "offset": 2292,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The Academy for AI and Digitalization",
+   "entity_id": "e606",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "The Academy for AI and Digitalization / akademie-ki.com (on-site corporate workshops in Vienna, explicitly available in English)",
+   "url": "https://aiworkshop.at",
+   "source": "bulleted",
+   "offset": 2421,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lean Coders",
+   "entity_id": "e607",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Lean Coders (Vienna — more technical AI integration & automation workshops; pricing on request)",
+   "url": "https://lean-coders.at",
+   "source": "bulleted",
+   "offset": 2614,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (info@aisocietyvienna.tech) — Student-run AI association based at WU Wien. They run practical AI workshops, speaker nights, and hackathons aimed at bridging business and AI. Ideal if",
+   "url": "https://aisocietyvienna.tech",
+   "source": "bulleted",
+   "offset": 3314,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (info@aisocietyvienna.tech) — Student-run AI association based at WU Wien. They run practical AI workshops, speaker nights, and hackathons aimed at bridging business and AI. Ideal if",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3438,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IT & AI Solutions",
+   "entity_id": "e197",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "icons – consulting by students — Austria’s largest student-run management consultancy (Vienna branch, WU/TU talent pool), with a dedicated IT & AI Solutions pillar. Great for meeting ambitious student",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3782,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e16",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria (Vienna Hub) — Youth-led AI community in Vienna focused on builders, AI literacy, and industry partnerships.",
+   "url": "https://youngaileaders.at",
+   "source": "bulleted",
+   "offset": 3887,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club & TU Wien Informatics / CAIML — Best channels if you want more technical engineering/ML builders rather than business generalists.",
+   "url": "https://tuwrc.at",
+   "source": "bulleted",
+   "offset": 4056,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics / CAIML",
+   "entity_id": "e608",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club & TU Wien Informatics / CAIML — Best channels if you want more technical engineering/ML builders rather than business generalists.",
+   "url": "https://caiml.org",
+   "source": "bulleted",
+   "offset": 4106,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4108,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CAIML",
+   "entity_id": "e3",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club & TU Wien Informatics / CAIML — Best channels if you want more technical engineering/ML builders rather than business generalists.",
+   "url": "https://caiml.org",
+   "source": "bulleted",
+   "offset": 4130,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Official Internship Portals",
+   "entity_id": "e609",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Official Internship Portals: WU ZBP Career Center (business + AI/data), TU Wien Career Portal (technical ML/software), and Uniport (University of Vienna).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4260,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU ZBP Career Center",
+   "entity_id": "e67",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Official Internship Portals: WU ZBP Career Center (business + AI/data), TU Wien Career Portal (technical ML/software), and Uniport (University of Vienna).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4295,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Career Portal",
+   "entity_id": "e198",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Official Internship Portals: WU ZBP Career Center (business + AI/data), TU Wien Career Portal (technical ML/software), and Uniport (University of Vienna).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4342,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Uniport",
+   "entity_id": "e85",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Official Internship Portals: WU ZBP Career Center (business + AI/data), TU Wien Career Portal (technical ML/software), and Uniport (University of Vienna).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4397,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 397,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 408,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Christmas",
+   "entity_id": "e443",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Christmas",
+   "url": null,
+   "source": "known_entity",
+   "offset": 494,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 31,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 594,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://cillianstudio.com",
+  "https://deinekiagentur.com",
+  "https://lumetria.at",
+  "https://spinnwerk.at",
+  "https://wonderwerk.com",
+  "https://aiworkshop.at",
+  "https://akademie-ki.com",
+  "https://lean-coders.at",
+  "https://aisocietyvienna.tech",
+  "https://icons.at",
+  "https://youngaileaders.at",
+  "https://tuwrc.at",
+  "https://caiml.org"
+ ],
+ "cited_domains": [
+  "cillianstudio.com",
+  "deinekiagentur.com",
+  "lumetria.at",
+  "spinnwerk.at",
+  "wonderwerk.com",
+  "aiworkshop.at",
+  "akademie-ki.com",
+  "lean-coders.at",
+  "aisocietyvienna.tech",
+  "icons.at",
+  "youngaileaders.at",
+  "tuwrc.at",
+  "caiml.org"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "Vienna",
+   46
+  ],
+  [
+   "AI",
+   100
+  ],
+  [
+   "Austrian VAT",
+   256
+  ],
+  [
+   "USt",
+   294
+  ],
+  [
+   "One",
+   303
+  ],
+  [
+   "December",
+   346
+  ],
+  [
+   "Vienna",
+   361
+  ],
+  [
+   "Dec",
+   397
+  ],
+  [
+   "Jan",
+   408
+  ],
+  [
+   "To",
+   417
+  ],
+  [
+   "Christmas",
+   494
+  ],
+  [
+   "Jan",
+   524
+  ],
+  [
+   "Vienna Providers Fitting Under",
+   549
+  ],
+  [
+   "Net",
+   588
+  ],
+  [
+   "Cillian Studio",
+   599
+  ],
+  [
+   "David Scherngell",
+   645
+  ],
+  [
+   "Vienna",
+   663
+  ],
+  [
+   "Best",
+   677
+  ],
+  [
+   "Practical",
+   689
+  ],
+  [
+   "Offer & Price",
+   748
+  ],
+  [
+   "KI-Einstieg",
+   766
+  ],
+  [
+   "Betriebe",
+   782
+  ],
+  [
+   "AI Kickoff",
+   793
+  ],
+  [
+   "Also",
+   978
+  ],
+  [
+   "EU AI Act Article",
+   991
+  ],
+  [
+   "Deine KI Agentur",
+   1036
+  ],
+  [
+   "Best",
+   1090
+  ],
+  [
+   "Structured SME",
+   1102
+  ],
+  [
+   "ChatGPT",
+   1130
+  ],
+  [
+   "Claude",
+   1138
+  ],
+  [
+   "Offer & Price",
+   1205
+  ],
+  [
+   "In-house",
+   1222
+  ],
+  [
+   "Austrian",
+   1270
+  ],
+  [
+   "EU AI Act Art",
+   1407
+  ],
+  [
+   "Lumetria",
+   1453
+  ],
+  [
+   "Best",
+   1492
+  ],
+  [
+   "Hands-on ChatGPT",
+   1504
+  ],
+  [
+   "Microsoft Copilot",
+   1525
+  ],
+  [
+   "Offer & Price",
+   1571
+  ],
+  [
+   "Half-day",
+   1588
+  ],
+  [
+   "SPiNNWERK",
+   1729
+  ],
+  [
+   "Vienna",
+   1765
+  ],
+  [
+   "Best",
+   1779
+  ],
+  [
+   "A",
+   1791
+  ],
+  [
+   "Offer & Price",
+   1859
+  ],
+  [
+   "KI-Kompetenz-Workshop",
+   1884
+  ],
+  [
+   "LLM",
+   1908
+  ],
+  [
+   "GDPR",
+   1931
+  ],
+  [
+   "EU AI Act",
+   1936
+  ],
+  [
+   "VAT",
+   1987
+  ],
+  [
+   "Vienna",
+   2019
+  ],
+  [
+   "VAT",
+   2125
+  ],
+  [
+   "Other Vienna",
+   2156
+  ],
+  [
+   "English",
+   2227
+  ],
+  [
+   "Microsoft",
+   2247
+  ],
+  [
+   "Copilot",
+   2261
+  ],
+  [
+   "Wonderwerk Consulting",
+   2297
+  ],
+  [
+   "Vienna",
+   2347
+  ],
+  [
+   "ChatGPT",
+   2379
+  ],
+  [
+   "Claude",
+   2388
+  ],
+  [
+   "Microsoft Copilot",
+   2400
+  ],
+  [
+   "The Academy for AI",
+   2426
+  ],
+  [
+   "Digitalization",
+   2449
+  ],
+  [
+   "Vienna",
+   2571
+  ],
+  [
+   "English",
+   2603
+  ],
+  [
+   "Lean Coders",
+   2619
+  ],
+  [
+   "Vienna",
+   2659
+  ],
+  [
+   "AI",
+   2683
+  ],
+  [
+   "Consultancy-specific",
+   2747
+  ],
+  [
+   "Before",
+   2775
+  ],
+  [
+   "RFP",
+   2900
+  ],
+  [
+   "Excel",
+   2980
+  ],
+  [
+   "Meeting AI-Savvy Students",
+   3156
+  ],
+  [
+   "Vienna for Internships\n\nVienna",
+   3185
+  ],
+  [
+   "AI",
+   3302
+  ],
+  [
+   "AI Society Vienna",
+   3319
+  ],
+  [
+   "Student-run AI",
+   3402
+  ],
+  [
+   "WU Wien",
+   3440
+  ],
+  [
+   "They",
+   3451
+  ],
+  [
+   "AI",
+   3470
+  ],
+  [
+   "AI",
+   3546
+  ],
+  [
+   "Ideal",
+   3550
+  ],
+  [
+   "AI-literate",
+   3585
+  ],
+  [
+   "Austria",
+   3676
+  ],
+  [
+   "Vienna",
+   3730
+  ],
+  [
+   "WU",
+   3745
+  ],
+  [
+   "TU",
+   3748
+  ],
+  [
+   "IT & AI Solutions",
+   3784
+  ],
+  [
+   "Great",
+   3812
+  ],
+  [
+   "Young AI Leaders Austria",
+   3892
+  ],
+  [
+   "Vienna Hub",
+   3918
+  ],
+  [
+   "Youth-led AI",
+   3962
+  ],
+  [
+   "Vienna",
+   3988
+  ],
+  [
+   "AI",
+   4016
+  ],
+  [
+   "TU Wien Robotics Club",
+   4061
+  ],
+  [
+   "TU Wien Informatics",
+   4108
+  ],
+  [
+   "CAIML",
+   4131
+  ],
+  [
+   "Best",
+   4161
+  ],
+  [
+   "ML",
+   4214
+  ],
+  [
+   "Official Internship Portals",
+   4264
+  ],
+  [
+   "WU ZBP Career Center",
+   4297
+  ],
+  [
+   "AI",
+   4332
+  ],
+  [
+   "TU Wien Career Portal",
+   4344
+  ],
+  [
+   "ML",
+   4379
+  ],
+  [
+   "Uniport",
+   4399
+  ],
+  [
+   "University of Vienna",
+   4410
+  ],
+  [
+   "Easy",
+   4436
+  ],
+  [
+   "Reach",
+   4470
+  ],
+  [
+   "AI Society Vienna",
+   4485
+  ],
+  [
+   "AI",
+   4543
+  ],
+  [
+   "Vienna",
+   4582
+  ],
+  [
+   "January",
+   4599
+  ],
+  [
+   "Watching",
+   4708
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (info@aisocietyvienna.tech) — Student-run AI association based at WU Wien. They run practical AI workshops, speaker nights, and hackathons aimed at bridging business and AI. Ideal if you want business-minded, AI-literate",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

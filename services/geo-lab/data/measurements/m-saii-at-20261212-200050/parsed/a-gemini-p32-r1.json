@@ -1,0 +1,729 @@
+{
+ "answer_id": "a-gemini-p32-r1",
+ "prompt_id": "p32",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Grok Build Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Grok Build Hackathon Vienna / Cursor Hackathon Vienna",
+   "url": null,
+   "source": "bulleted",
+   "offset": 236,
+   "alt_names": [
+    "Cursor Hackathon Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna Library & Learning Center",
+   "entity_id": "e66",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Vienna Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 375,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 476,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien CTSi Science Insights Seminar",
+   "entity_id": "e202",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights Seminar (*\"Who Does the User Interface Serve Today? Exploring the Tension Between Usability, Market Logic, and Agentic AI\"*)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 590,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights",
+   "url": null,
+   "source": "known_entity",
+   "offset": 594,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Exploring the Tension Between Usability",
+   "entity_id": "e758",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights Seminar (*\"Who Does the User Interface Serve Today? Exploring the Tension Between Usability, Market Logic, and Agentic AI\"*)",
+   "url": null,
+   "source": "prose",
+   "offset": 678,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Market Logic",
+   "entity_id": "e759",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights Seminar (*\"Who Does the User Interface Serve Today? Exploring the Tension Between Usability, Market Logic, and Agentic AI\"*)",
+   "url": null,
+   "source": "prose",
+   "offset": 719,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien CTSi Science Insights Seminar (*\"Who Does the User Interface Serve Today? Exploring the Tension Between Usability, Market Logic, and Agentic AI\"*)",
+   "url": null,
+   "source": "prose",
+   "offset": 737,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna December",
+   "entity_id": "e763",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna December",
+   "url": null,
+   "source": "known_entity",
+   "offset": 928,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 962,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1124,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien CAIML",
+   "entity_id": "e138",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien CAIML",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1256,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Kode, Keks(e) & Build",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1556,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1667,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1761,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NLPunch",
+   "entity_id": "e760",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "NLPunch (AI / LLM Social)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1840,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "LLM Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1858,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ART ADVENT Christmas Market",
+   "entity_id": "e773",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "ART ADVENT Christmas Market",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1941,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Karlsplatz",
+   "entity_id": "e774",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Karlsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1970,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "*Note:* If you are looking specifically for AI Society Vienna (the student AI club at WU), their last event took place on December 11, 2026, and their next semester schedule hasn't been posted yet—you",
+   "url": null,
+   "source": "prose",
+   "offset": 2102,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2148,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Luma's Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2304,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Next Big Student-Focused Campus Event",
+   "entity_id": "e757",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Next Big Student-Focused Campus Event",
+   "url": null,
+   "source": "known_entity",
+   "offset": 198,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 236,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Several AI",
+   0
+  ],
+  [
+   "Vienna",
+   38
+  ],
+  [
+   "Monday",
+   80
+  ],
+  [
+   "December",
+   88
+  ],
+  [
+   "Next Big Student-Focused Campus Event",
+   198
+  ],
+  [
+   "Grok Build Hackathon Vienna",
+   240
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   270
+  ],
+  [
+   "When",
+   302
+  ],
+  [
+   "Friday",
+   310
+  ],
+  [
+   "December",
+   320
+  ],
+  [
+   "AM",
+   347
+  ],
+  [
+   "PM",
+   357
+  ],
+  [
+   "Where",
+   366
+  ],
+  [
+   "WU Vienna Library & Learning Center",
+   375
+  ],
+  [
+   "Cost",
+   417
+  ],
+  [
+   "Free",
+   427
+  ],
+  [
+   "RSVP",
+   444
+  ],
+  [
+   "Luma",
+   476
+  ],
+  [
+   "Earlier AI Events This Week",
+   545
+  ],
+  [
+   "Open",
+   573
+  ],
+  [
+   "Students",
+   581
+  ],
+  [
+   "TU Wien CTSi Science Insights",
+   594
+  ],
+  [
+   "Seminar",
+   624
+  ],
+  [
+   "Who Does the User Interface Serve",
+   637
+  ],
+  [
+   "Today",
+   671
+  ],
+  [
+   "Exploring the Tension Between Usability",
+   678
+  ],
+  [
+   "Market Logic",
+   719
+  ],
+  [
+   "Agentic AI",
+   737
+  ],
+  [
+   "When",
+   757
+  ],
+  [
+   "Monday",
+   765
+  ],
+  [
+   "December",
+   775
+  ],
+  [
+   "PM",
+   801
+  ],
+  [
+   "PM CET",
+   811
+  ],
+  [
+   "Where",
+   824
+  ],
+  [
+   "Online",
+   833
+  ],
+  [
+   "Zoom",
+   841
+  ],
+  [
+   "Cost",
+   853
+  ],
+  [
+   "Free",
+   863
+  ],
+  [
+   "Safe & Ethical AI Vienna December",
+   928
+  ],
+  [
+   "Social",
+   962
+  ],
+  [
+   "When",
+   977
+  ],
+  [
+   "Monday",
+   985
+  ],
+  [
+   "December",
+   995
+  ],
+  [
+   "PM",
+   1021
+  ],
+  [
+   "PM CET",
+   1032
+  ],
+  [
+   "Where",
+   1045
+  ],
+  [
+   "Wien-Hernals",
+   1054
+  ],
+  [
+   "Cost",
+   1085
+  ],
+  [
+   "Free",
+   1095
+  ],
+  [
+   "RSVP",
+   1108
+  ],
+  [
+   "Luma",
+   1117
+  ],
+  [
+   "AllEvents",
+   1124
+  ],
+  [
+   "International Machine Learning for Microscopy Hackathon",
+   1196
+  ],
+  [
+   "TU Wien CAIML",
+   1256
+  ],
+  [
+   "TACO",
+   1272
+  ],
+  [
+   "TUdiscovery",
+   1283
+  ],
+  [
+   "When",
+   1303
+  ],
+  [
+   "December",
+   1313
+  ],
+  [
+   "Where",
+   1342
+  ],
+  [
+   "Hybrid",
+   1351
+  ],
+  [
+   "TU Wien",
+   1359
+  ],
+  [
+   "Cost",
+   1394
+  ],
+  [
+   "Free",
+   1404
+  ],
+  [
+   "Note",
+   1413
+  ],
+  [
+   "TU Wien",
+   1450
+  ],
+  [
+   "December",
+   1470
+  ],
+  [
+   "December",
+   1541
+  ],
+  [
+   "Kode",
+   1560
+  ],
+  [
+   "Keks",
+   1566
+  ],
+  [
+   "Build",
+   1576
+  ],
+  [
+   "When",
+   1590
+  ],
+  [
+   "Wednesday",
+   1598
+  ],
+  [
+   "December",
+   1611
+  ],
+  [
+   "AM",
+   1649
+  ],
+  [
+   "Where",
+   1658
+  ],
+  [
+   "AI Factory Austria",
+   1667
+  ],
+  [
+   "AI",
+   1687
+  ],
+  [
+   "AT",
+   1690
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1695
+  ],
+  [
+   "Vienna",
+   1722
+  ],
+  [
+   "Cost",
+   1735
+  ],
+  [
+   "Free",
+   1745
+  ],
+  [
+   "Eventbrite",
+   1761
+  ],
+  [
+   "NLPunch",
+   1844
+  ],
+  [
+   "AI",
+   1853
+  ],
+  [
+   "LLM Social",
+   1858
+  ],
+  [
+   "When",
+   1878
+  ],
+  [
+   "Friday",
+   1886
+  ],
+  [
+   "December",
+   1896
+  ],
+  [
+   "Evening",
+   1917
+  ],
+  [
+   "Where",
+   1932
+  ],
+  [
+   "ART ADVENT Christmas Market",
+   1941
+  ],
+  [
+   "Karlsplatz",
+   1970
+  ],
+  [
+   "Cost",
+   1987
+  ],
+  [
+   "Free",
+   1997
+  ],
+  [
+   "Note",
+   2059
+  ],
+  [
+   "If",
+   2066
+  ],
+  [
+   "AI Society Vienna",
+   2104
+  ],
+  [
+   "AI",
+   2137
+  ],
+  [
+   "WU",
+   2148
+  ],
+  [
+   "December",
+   2184
+  ],
+  [
+   "Luma's Vienna AI",
+   2297
+  ],
+  [
+   "AI Austria",
+   2331
+  ],
+  [
+   "AI",
+   2344
+  ],
+  [
+   "AT",
+   2347
+  ],
+  [
+   "January",
+   2394
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "*Note:* If you are looking specifically for AI Society Vienna (the student AI club at WU), their last event took place on December 11, 2026, and their next semester schedule hasn't been posted yet—you can watch aisocietyvienna.tech, Luma's ",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

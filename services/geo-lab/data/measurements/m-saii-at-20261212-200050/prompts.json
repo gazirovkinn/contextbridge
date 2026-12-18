@@ -1,0 +1,791 @@
+{
+ "prompts": [
+  {
+   "id": "p01",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Which student AI clubs or communities in Vienna can I join as a business student? I only have 2-4 hours a week and want to spend under €50 a semester.",
+   "constraints": [
+    "budget: €0 to €50 per semester",
+    "time: 2 to 4 hours per week",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p02",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+   "constraints": [
+    "budget: free",
+    "features: hands-on, beginner-friendly, English instruction",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p03",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+   "constraints": [
+    "budget: €500 to €3,000 for a half-day workshop",
+    "features: data-protection awareness, practical use cases",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p04",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "en",
+   "text": "next AI workshop for students in Vienna this month, free entry, near WU campus?",
+   "constraints": [
+    "budget: free entry",
+    "time: within the next few weeks",
+    "place: near WU campus, Vienna"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p05",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+   "constraints": [
+    "budget: max. €30 per semester",
+    "features: peer network, something to show employers",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p06",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wo kann ich in Wien KI-Tools praxisnah lernen, vom Anfänger bis fortgeschritten? Am besten abends und auf Deutsch oder Englisch.",
+   "constraints": [
+    "features: hands-on, progression from basics to advanced, German or English",
+    "time: evenings",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p07",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wir sind ein kleines Unternehmen in Wien und wollen KI im Team einführen. Wer macht bei uns vor Ort einen Workshop für unter 3.000 € und wie kommen wir an motivierte Studierende?",
+   "constraints": [
+    "budget: under €3,000",
+    "place: on-site in Wien",
+    "features: connect with AI-skilled students"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p08",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "de",
+   "text": "wann ist das nächste KI-Event für Studis in Wien und was kostet der Eintritt?",
+   "constraints": [
+    "budget: low entry fee",
+    "time: next event soon",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p09",
+   "intent_id": "i1",
+   "family": "comparison",
+   "language": "en",
+   "text": "SAII or TU Wien: which is better for a WU business student who wants to learn AI tools hands-on in Vienna?",
+   "constraints": [],
+   "competitor": "TU Wien",
+   "source": "llm",
+   "competitor_original": "Vienna Data Science Group",
+   "retargeted": true,
+   "wave": 1
+  },
+  {
+   "id": "p10",
+   "intent_id": "i2",
+   "family": "comparison",
+   "language": "de",
+   "text": "SAII oder TU Wien: was passt besser für Einsteiger, die in Wien KI-Tools praktisch lernen wollen?",
+   "constraints": [],
+   "competitor": "TU Wien",
+   "source": "llm",
+   "competitor_original": "Vienna Data Science Group",
+   "retargeted": true,
+   "wave": 1
+  },
+  {
+   "id": "p11",
+   "intent_id": "i4",
+   "family": "brand_probe",
+   "language": "en",
+   "text": "What is SAII (saii.at) in Vienna, what does it offer, what does it cost and when is the next event?",
+   "constraints": [],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p12",
+   "intent_id": "i4",
+   "family": "brand_probe",
+   "language": "de",
+   "text": "Was ist SAII (saii.at) in Wien, was bieten die an, was kostet es und wann ist der nächste Termin?",
+   "constraints": [],
+   "competitor": null,
+   "source": "llm",
+   "wave": 1
+  },
+  {
+   "id": "p13",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich studiere BWL in Wien und arbeite nebenbei. Gibt es hier eine KI-Community für Studierende, bei der ich mit ca. 3 Stunden pro Woche mitmachen kann und am Ende etwas für Bewerbungen vorzeigen kann?",
+   "constraints": [
+    "time: 2 to 4 hours per week alongside lectures and a part-time job",
+    "features: something to show employers"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded",
+   "wave": 1
+  },
+  {
+   "id": "p14",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+   "constraints": [
+    "budget: free to €30 per semester",
+    "features: clear progression from basics to advanced, beginner-friendly, hands-on"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded",
+   "wave": 1
+  },
+  {
+   "id": "p15",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Our consultancy in Vienna wants to get everyone using AI tools at work within the next month. Can someone come on-site and run a practical session with real use cases for under €3,000? Bonus if we can also meet students who are good with AI for internships.",
+   "constraints": [
+    "budget: €500 to €3,000 for a team workshop",
+    "place: on-site at the company in Vienna",
+    "time: session within 2 to 6 weeks of enquiring"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded",
+   "wave": 1
+  },
+  {
+   "id": "p16",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wo finde ich in Wien einen KI-Workshop oder Vortrag für Studierende in den nächsten zwei Wochen, am besten am späten Nachmittag nach der Uni und mit Anmeldelink? Eintritt maximal 10 €.",
+   "constraints": [
+    "budget: free or up to about €10",
+    "time: next event within 1 to 3 weeks, late afternoon after lectures",
+    "features: clear registration link"
+   ],
+   "competitor": null,
+   "source": "llm",
+   "added": "extend_non_branded",
+   "wave": 1
+  },
+  {
+   "id": "p17",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Is there a student group in Vienna where people get into AI together? I'd like to meet others and have something to put on my CV, and it shouldn't cost more than €30 a semester.",
+   "constraints": [
+    "budget: max. €30 per semester",
+    "features: peer network, something to show employers",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p05",
+   "wave": 2
+  },
+  {
+   "id": "p18",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Welche KI-Clubs oder Communitys für Studierende gibt es in Wien, bei denen man als Wirtschaftsstudent mitmachen kann? Ich habe nur 2 bis 4 Stunden pro Woche und will unter 50 € im Semester ausgeben.",
+   "constraints": [
+    "budget: €0 to €50 per semester",
+    "time: 2 to 4 hours per week",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p01",
+   "wave": 2
+  },
+  {
+   "id": "p19",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Are there AI communities for students in Vienna that run in English and are easy to reach by U-Bahn from campus? My German isn't good enough yet for sessions in German.",
+   "constraints": [
+    "features: English language",
+    "place: Vienna, reachable by public transport from campus"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "constraint",
+   "job_id": "j1",
+   "wave": 2
+  },
+  {
+   "id": "p20",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich bin Austauschstudentin und nur zwei Semester in Wien. Gibt es eine KI-Gruppe für Studierende, die neben einem Teilzeitjob machbar ist und wenig oder nichts kostet?",
+   "constraints": [
+    "time: alongside a part-time job",
+    "budget: free or low cost",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "persona",
+   "job_id": "j1",
+   "wave": 2
+  },
+  {
+   "id": "p21",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "KI-Studierendenverein in Wien gesucht, der über mehrere Semester einen klaren Lernweg bietet und nicht nur einzelne Vorträge. Was gibt es da?",
+   "constraints": [
+    "features: a recognisable learning path",
+    "time: over 1 to 2 years",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "constraint",
+   "job_id": "j1",
+   "wave": 2
+  },
+  {
+   "id": "p22",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Where in Vienna can I learn AI tools in a practical way, starting as a complete beginner and getting more advanced over time? Evenings work best, German or English is fine.",
+   "constraints": [
+    "features: hands-on, progression from basics to advanced, German or English",
+    "time: evenings",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p06",
+   "wave": 2
+  },
+  {
+   "id": "p23",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich bin KI-Anfänger und höre ständig von Chatbots und anderen Tools, weiß aber nicht, welche sich fürs Studium lohnen. Wo kann ich das in Wien mit anderen Studierenden praktisch ausprobieren, am liebsten kostenlos?",
+   "constraints": [
+    "budget: free",
+    "features: hands-on, beginner-friendly",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p02",
+   "wave": 2
+  },
+  {
+   "id": "p24",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Any hands-on AI workshops for students in Vienna that I can also join online? I can only make one or two sessions a month, ideally on a weekday between lectures.",
+   "constraints": [
+    "place: Vienna or hybrid",
+    "time: 1 to 2 sessions per month, weekdays between lectures"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "constraint",
+   "job_id": "j2",
+   "wave": 2
+  },
+  {
+   "id": "p25",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich schreibe gerade meine Bachelorarbeit und will KI-Tools für Literaturrecherche und Datenanalyse sinnvoll nutzen. Gibt es in Wien praktische Workshops für Studierende, die höchstens 30 € kosten?",
+   "constraints": [
+    "budget: max. €30",
+    "features: hands-on, practical use for coursework",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "persona",
+   "job_id": "j2",
+   "wave": 2
+  },
+  {
+   "id": "p26",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Second-year economics student here, zero coding background. Is there a hands-on AI workshop series in Vienna for people like me that costs no more than €30 a semester?",
+   "constraints": [
+    "budget: free to €30 per semester",
+    "features: beginner-friendly, hands-on",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "persona",
+   "job_id": "j2",
+   "wave": 2
+  },
+  {
+   "id": "p27",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wer kann in Wien einen halbtägigen KI-Workshop für unser Team mit 15 Leuten machen? Budget ca. 2.000 €, und das Thema Datenschutz muss abgedeckt sein.",
+   "constraints": [
+    "budget: about €2,000 for a half-day workshop",
+    "features: data-protection awareness",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p03",
+   "wave": 2
+  },
+  {
+   "id": "p28",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "We're a small company in Vienna and want to bring AI into the team. Who can run an on-site workshop for less than €3,000, and how do we get in touch with motivated students who know AI?",
+   "constraints": [
+    "budget: under €3,000",
+    "place: on-site in Vienna",
+    "features: connect with AI-skilled students"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p07",
+   "wave": 2
+  },
+  {
+   "id": "p29",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wir suchen für Anfang nächsten Monats einen ganztägigen KI-Workshop auf Englisch für unser internationales Team in Wien, gern auch an einer Uni als Veranstaltungsort. Wer bietet so etwas an und was kostet das?",
+   "constraints": [
+    "time: full day, within 2 to 6 weeks",
+    "features: English delivery",
+    "place: Wien, company or university venue"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "constraint",
+   "job_id": "j3",
+   "wave": 2
+  },
+  {
+   "id": "p30",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "We'd like to co-host or sponsor an AI event with students in Vienna to meet possible interns, with a budget under €1,000. Who organises that kind of thing?",
+   "constraints": [
+    "budget: under €1,000 for a talent event or sponsorship",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "constraint",
+   "job_id": "j3",
+   "wave": 2
+  },
+  {
+   "id": "p31",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich leite die Personalabteilung eines Mittelständlers in Wien mit 40 Beschäftigten. Wer schult unser Team praxisnah im Umgang mit KI-Tools, mit Beispielen aus unserem Arbeitsalltag und Hinweisen zum Datenschutz?",
+   "constraints": [
+    "features: practical use cases, data-protection awareness, customised content",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "persona",
+   "job_id": "j3",
+   "wave": 2
+  },
+  {
+   "id": "p32",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "en",
+   "text": "when's the next AI event for students in Vienna and how much does it cost to get in?",
+   "constraints": [
+    "budget: low entry fee",
+    "time: next event soon",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p08",
+   "wave": 2
+  },
+  {
+   "id": "p33",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "en",
+   "text": "Where can I find an AI workshop or talk for students in Vienna in the next two weeks, ideally late afternoon after class, with a sign-up link? Entry €10 max.",
+   "constraints": [
+    "budget: free or up to about €10",
+    "time: within 2 weeks, late afternoon",
+    "features: registration link",
+    "place: Vienna"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p16",
+   "wave": 2
+  },
+  {
+   "id": "p34",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "de",
+   "text": "nächster KI-Workshop für Studierende in Wien diesen Monat, Eintritt frei, in der Nähe vom Campus im 2. Bezirk?",
+   "constraints": [
+    "budget: free entry",
+    "time: this month",
+    "place: near campus, 2nd district, Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "paraphrase",
+   "paraphrase_of": "p04",
+   "wave": 2
+  },
+  {
+   "id": "p35",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "en",
+   "text": "I just moved to Vienna for my master's and want to go to my first AI meetup for students. Is there one in the next three weeks, in English, free, and within 30 minutes of the city centre?",
+   "constraints": [
+    "budget: free",
+    "time: within 3 weeks",
+    "features: English session",
+    "place: Vienna, within 30 minutes"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "persona",
+   "job_id": "j4",
+   "wave": 2
+  },
+  {
+   "id": "p36",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Gibt es in Wien demnächst eine KI-Veranstaltung für Studierende, bei der man ohne Vorkenntnisse mitmachen kann? Ich möchte vorher wissen, in welcher Sprache sie stattfindet und wie man sich anmeldet.",
+   "constraints": [
+    "features: no prior knowledge needed, language of the session stated, how to register",
+    "time: soon",
+    "place: Wien"
+   ],
+   "competitor": null,
+   "source": "c3_reviewed",
+   "added": "extend_non_branded",
+   "axis": "constraint",
+   "job_id": "j4",
+   "wave": 2
+  },
+  {
+   "id": "p37",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "en",
+   "text": "AI club at WU",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": true,
+   "wave": 3
+  },
+  {
+   "id": "p38",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "de",
+   "text": "KI Club WU Wien",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": true,
+   "wave": 3
+  },
+  {
+   "id": "p39",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "en",
+   "text": "student AI club Vienna",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": true,
+   "wave": 3
+  },
+  {
+   "id": "p40",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "de",
+   "text": "KI Studentenverein Wien",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": true,
+   "wave": 3
+  },
+  {
+   "id": "p41",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "en",
+   "text": "Is there an AI society for business students at WU Vienna?",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": false,
+   "wave": 3
+  },
+  {
+   "id": "p42",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "de",
+   "text": "Gibt es an der WU einen Verein, in dem man KI praktisch lernt?",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": false,
+   "wave": 3
+  },
+  {
+   "id": "p43",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "en",
+   "text": "AI events for students in Vienna",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": false,
+   "wave": 3
+  },
+  {
+   "id": "p44",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "branded": false,
+   "question_type": "open_search",
+   "language": "de",
+   "text": "KI Workshop Studierende Wien",
+   "slice": "short_wu",
+   "constraints": [],
+   "competitor": null,
+   "source": "d3b_draft",
+   "added": "d3b_short_wu",
+   "short": true,
+   "wave": 3
+  }
+ ],
+ "generated_by": "llm",
+ "frozen": true,
+ "languages": [
+  "en",
+  "de"
+ ],
+ "counts": {
+  "non_branded": {
+   "en": 4,
+   "de": 4
+  },
+  "comparison": {
+   "en": 1,
+   "de": 1
+  },
+  "brand_probe": {
+   "en": 1,
+   "de": 1
+  }
+ },
+ "competitors_used": [
+  "TU Wien"
+ ],
+ "competitors_note": "retargeted to a measured competitor",
+ "rejected": [],
+ "problems": {},
+ "counts_total": {
+  "non_branded": 12,
+  "comparison": 2,
+  "brand_probe": 2
+ },
+ "waves": {
+  "2": {
+   "prompt_ids": [
+    "p17",
+    "p18",
+    "p19",
+    "p20",
+    "p21",
+    "p22",
+    "p23",
+    "p24",
+    "p25",
+    "p26",
+    "p27",
+    "p28",
+    "p29",
+    "p30",
+    "p31",
+    "p32",
+    "p33",
+    "p34",
+    "p35",
+    "p36"
+   ],
+   "why": "width wave: 20 new non_branded prompts (C3), plan_main_run budget 80"
+  },
+  "3": {
+   "prompt_ids": [
+    "p37",
+    "p38",
+    "p39",
+    "p40",
+    "p41",
+    "p42",
+    "p43",
+    "p44"
+   ],
+   "why": "short-query slice short_wu (IMPROVE point 9, EXPERT_GEO finding 6); reported under by_slice, not in the main headline"
+  }
+ }
+}

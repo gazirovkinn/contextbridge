@@ -1,0 +1,875 @@
+{
+ "answer_id": "a-gemini-p01-r3",
+ "prompt_id": "p01",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech) / SAII (saii.at) — *WU Vienna & cross-university*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 309,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech) / SAII (saii.at) — *WU Vienna & cross-university*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 309,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 431,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1278,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e16",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria — Vienna Hub (youngaileaders.at) — *Cross-university (ages 18–30)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1300,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1515,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CEU",
+   "entity_id": "e64",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "CEU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1528,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "GDG on Campus TU Wien *(formerly Google Developer Student Club TU Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1953,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUWIC",
+   "entity_id": "e458",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TUWIC (TU Wien Innovation Club) (tuwic.at) — *TU Wien / Open founder network*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2491,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Innovation Club",
+   "entity_id": "e207",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Innovation Club",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2502,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Broader Vienna AI Communities",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3109,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) (viennadatasciencegroup.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3232,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "& Fit",
+   "entity_id": "e593",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Time & Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3462,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Meetup.com",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3546,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Free Public AI Meetups",
+   "entity_id": "e459",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Free Public AI Meetups (Women in AI Austria, AI Austria salons, Vienna AI / Deep Learning meetups)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3598,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Deep Learning",
+   "entity_id": "e335",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Deep Learning",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3678,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): Cross-university Data & AI junior enterprise doing corporate consulting projects (no advertised membership fee), but expects roughly 6–10 hours/week (more near deadlines).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4586,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "START Vienna (start-vienna.com): €15/semester, but expects ~7 hours/week during its 4-week onboarding sprint and 7–15 hours/week as an active member.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4816,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "180 Degrees Consulting Vienna",
+   "entity_id": "e105",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "180 Degrees Consulting Vienna / ICONS: Free student consultancies, but expect 5–8+ hours/week (180DC) or 8–15+ hours/week (ICONS).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5008,
+   "alt_names": [
+    "ICONS"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Add VDSG",
+   "entity_id": "e460",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Add VDSG (€24/year) or free Luma / Meetup AI events whenever your week allows.",
+   "url": null,
+   "source": "numbered",
+   "offset": 5404,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma / Meetup",
+   "entity_id": "e461",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Add VDSG (€24/year) or free Luma / Meetup AI events whenever your week allows.",
+   "url": null,
+   "source": "numbered",
+   "offset": 5439,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 309,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://saii.at",
+  "https://youngaileaders.at",
+  "https://tuwic.at",
+  "https://viennadatasciencegroup.at",
+  "https://www.womeninai.at",
+  "https://lumostech.org",
+  "https://start-vienna.com"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "saii.at",
+  "youngaileaders.at",
+  "tuwic.at",
+  "viennadatasciencegroup.at",
+  "womeninai.at",
+  "lumostech.org",
+  "start-vienna.com"
+ ],
+ "offer_cited": true,
+ "sentiment": 0.7,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is a WU Vienna student AI club founded by WU students to make AI practical for non-technical and business students",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "Consistent with SAII being the AI club at WU Vienna",
+   "source": "llm"
+  },
+  {
+   "text": "Hosts speaker nights called 'SAII Talks'",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "SAII Talks exists; the answer gives no date and does not present the 3 Dec event as upcoming",
+   "source": "llm"
+  },
+  {
+   "text": "Hands-on workshops typically last 1-2 hours",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c8",
+   "note": "Roughly consistent with the site's 60 to 90 minutes",
+   "source": "llm"
+  },
+  {
+   "text": "Free standard student membership",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "No claim covers membership cost",
+   "source": "llm"
+  },
+  {
+   "text": "Short no-code/low-code hackathons and workshops on prompting, AI agents, and marketing/finance/consulting use cases",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Not covered by the claims",
+   "source": "llm"
+  },
+  {
+   "text": "Apply at the start of the semester via aisocietyvienna.tech, usually with a university email; Luma event calendar",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "The site is saii.at; the application process is not covered",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "With",
+   0
+  ],
+  [
+   "Vienna",
+   84
+  ],
+  [
+   "AI",
+   144
+  ],
+  [
+   "AI",
+   168
+  ],
+  [
+   "Best Student AI Clubs for Business",
+   264
+  ],
+  [
+   "Students",
+   299
+  ],
+  [
+   "AI Society Vienna",
+   313
+  ],
+  [
+   "SAII",
+   392
+  ],
+  [
+   "WU Vienna",
+   431
+  ],
+  [
+   "Why",
+   467
+  ],
+  [
+   "Founded",
+   482
+  ],
+  [
+   "WU Vienna",
+   493
+  ],
+  [
+   "AI",
+   533
+  ],
+  [
+   "Activities",
+   647
+  ],
+  [
+   "AI",
+   697
+  ],
+  [
+   "SAII Talks",
+   766
+  ],
+  [
+   "Cost",
+   825
+  ],
+  [
+   "Free",
+   835
+  ],
+  [
+   "Time",
+   881
+  ],
+  [
+   "Flexible",
+   902
+  ],
+  [
+   "Note",
+   1050
+  ],
+  [
+   "How",
+   1122
+  ],
+  [
+   "Apply",
+   1137
+  ],
+  [
+   "Luma",
+   1278
+  ],
+  [
+   "Young AI Leaders Austria",
+   1304
+  ],
+  [
+   "Vienna Hub",
+   1331
+  ],
+  [
+   "Cross-university",
+   1396
+  ],
+  [
+   "Why",
+   1433
+  ],
+  [
+   "Part",
+   1448
+  ],
+  [
+   "UN-backed",
+   1460
+  ],
+  [
+   "AI for Good",
+   1471
+  ],
+  [
+   "WU",
+   1501
+  ],
+  [
+   "Uni Wien",
+   1505
+  ],
+  [
+   "TU Wien",
+   1515
+  ],
+  [
+   "CEU",
+   1528
+  ],
+  [
+   "Focuses",
+   1533
+  ],
+  [
+   "AI",
+   1544
+  ],
+  [
+   "Cost",
+   1633
+  ],
+  [
+   "Free",
+   1643
+  ],
+  [
+   "Time",
+   1678
+  ],
+  [
+   "Low",
+   1699
+  ],
+  [
+   "How",
+   1863
+  ],
+  [
+   "Selective",
+   1878
+  ],
+  [
+   "GDG",
+   1957
+  ],
+  [
+   "Campus TU Wien",
+   1964
+  ],
+  [
+   "Google Developer Student Club TU",
+   1992
+  ],
+  [
+   "Wien",
+   2025
+  ],
+  [
+   "Why",
+   2038
+  ],
+  [
+   "Centered",
+   2053
+  ],
+  [
+   "TU Wien",
+   2065
+  ],
+  [
+   "Google Developer Groups",
+   2074
+  ],
+  [
+   "Campus",
+   2101
+  ],
+  [
+   "Vienna",
+   2183
+  ],
+  [
+   "Sessions",
+   2191
+  ],
+  [
+   "AI",
+   2221
+  ],
+  [
+   "CS",
+   2325
+  ],
+  [
+   "Cost",
+   2353
+  ],
+  [
+   "Free",
+   2363
+  ],
+  [
+   "Time",
+   2377
+  ],
+  [
+   "Flexible",
+   2398
+  ],
+  [
+   "Google Developers",
+   2453
+  ],
+  [
+   "Bevy",
+   2471
+  ],
+  [
+   "TUWIC",
+   2495
+  ],
+  [
+   "TU Wien Innovation Club",
+   2502
+  ],
+  [
+   "TU Wien",
+   2563
+  ],
+  [
+   "Open",
+   2573
+  ],
+  [
+   "Why",
+   2601
+  ],
+  [
+   "A",
+   2616
+  ],
+  [
+   "Not",
+   2701
+  ],
+  [
+   "AI",
+   2717
+  ],
+  [
+   "AI",
+   2782
+  ],
+  [
+   "Cost",
+   2828
+  ],
+  [
+   "Open",
+   2836
+  ],
+  [
+   "Time",
+   2954
+  ],
+  [
+   "Self-determined",
+   2975
+  ],
+  [
+   "Broader Vienna AI Communities",
+   3101
+  ],
+  [
+   "Student-Friendly & Under Budget",
+   3132
+  ],
+  [
+   "If",
+   3166
+  ],
+  [
+   "Vienna Data Science Group",
+   3236
+  ],
+  [
+   "VDSG",
+   3263
+  ],
+  [
+   "Cost",
+   3342
+  ],
+  [
+   "Time & Fit",
+   3457
+  ],
+  [
+   "Volunteer-run",
+   3471
+  ],
+  [
+   "AI",
+   3513
+  ],
+  [
+   "Meetup.com",
+   3546
+  ],
+  [
+   "Free Public AI Meetups",
+   3602
+  ],
+  [
+   "Women",
+   3626
+  ],
+  [
+   "AI Austria",
+   3635
+  ],
+  [
+   "AI Austria",
+   3647
+  ],
+  [
+   "Vienna AI",
+   3666
+  ],
+  [
+   "Deep Learning",
+   3678
+  ],
+  [
+   "Cost",
+   3709
+  ],
+  [
+   "Attending",
+   3717
+  ],
+  [
+   "Meetup.com",
+   3763
+  ],
+  [
+   "Luma",
+   3777
+  ],
+  [
+   "AI & Coffee",
+   3891
+  ],
+  [
+   "Stammtisch",
+   3906
+  ],
+  [
+   "Budget",
+   3932
+  ],
+  [
+   "Women",
+   3950
+  ],
+  [
+   "AI Austria",
+   3959
+  ],
+  [
+   "AI Austria",
+   4125
+  ],
+  [
+   "Popular Clubs",
+   4367
+  ],
+  [
+   "Watch Out For",
+   4384
+  ],
+  [
+   "Likely Exceed",
+   4399
+  ],
+  [
+   "Hours",
+   4417
+  ],
+  [
+   "Week",
+   4423
+  ],
+  [
+   "Several",
+   4430
+  ],
+  [
+   "Vienna",
+   4449
+  ],
+  [
+   "AI",
+   4492
+  ],
+  [
+   "Lumos",
+   4590
+  ],
+  [
+   "Cross-university Data & AI",
+   4640
+  ],
+  [
+   "START Vienna",
+   4820
+  ],
+  [
+   "Degrees Consulting Vienna",
+   5016
+  ],
+  [
+   "ICONS",
+   5044
+  ],
+  [
+   "Free",
+   5053
+  ],
+  [
+   "DC",
+   5116
+  ],
+  [
+   "ICONS",
+   5145
+  ],
+  [
+   "Practical Next Step",
+   5163
+  ],
+  [
+   "Start",
+   5186
+  ],
+  [
+   "AI Society Vienna",
+   5199
+  ],
+  [
+   "SAII",
+   5219
+  ],
+  [
+   "WU-centered",
+   5233
+  ],
+  [
+   "CS",
+   5269
+  ],
+  [
+   "Apply",
+   5305
+  ],
+  [
+   "Young AI Leaders Vienna",
+   5316
+  ],
+  [
+   "Add",
+   5407
+  ],
+  [
+   "VDSG",
+   5413
+  ],
+  [
+   "Luma",
+   5441
+  ],
+  [
+   "Meetup",
+   5448
+  ],
+  [
+   "AI",
+   5457
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna ( aisocietyvienna.tech ) / SAII ( saii.at ) — WU Vienna & cross-university",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

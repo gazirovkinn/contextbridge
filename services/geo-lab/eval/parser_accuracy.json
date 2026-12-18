@@ -1,0 +1,1678 @@
+{
+ "n": 30,
+ "mention": {
+  "accuracy": 1.0,
+  "accuracy_wilson": [
+   0.8865,
+   1.0
+  ],
+  "precision": 1.0,
+  "precision_wilson": [
+   0.7719,
+   1.0
+  ],
+  "recall": 1.0,
+  "recall_wilson": [
+   0.7719,
+   1.0
+  ],
+  "wilson": [
+   0.8865,
+   1.0
+  ],
+  "tp": 13,
+  "fp": 0,
+  "fn": 0,
+  "tn": 17
+ },
+ "position": {
+  "n": 13,
+  "exact": 3,
+  "rate": 0.2308,
+  "wilson": [
+   0.0818,
+   0.5026
+  ]
+ },
+ "brands": {
+  "precision": 0.3353,
+  "recall": 0.722,
+  "tp": 174,
+  "fp": 345,
+  "fn": 67,
+  "duplicates": 25,
+  "top_false_positive_names": [
+   [
+    "WU",
+    11
+   ],
+   [
+    "Luma",
+    8
+   ],
+   [
+    "WU Wien",
+    8
+   ],
+   [
+    "ChatGPT",
+    8
+   ],
+   [
+    "Einstieg",
+    6
+   ],
+   [
+    "Claude",
+    5
+   ],
+   [
+    "Digital",
+    4
+   ],
+   [
+    "Dec",
+    4
+   ],
+   [
+    "Eventbrite",
+    4
+   ],
+   [
+    "Kode",
+    4
+   ],
+   [
+    "Format",
+    4
+   ],
+   [
+    "WU Library & Learning Center",
+    4
+   ],
+   [
+    "Welthandelsplatz",
+    4
+   ],
+   [
+    "Copilot",
+    4
+   ],
+   [
+    "Workflows",
+    4
+   ]
+  ],
+  "rule": "see module docstring: normalise, aliases per item, whole-word containment, generic one-token names exact only, offer and look-alike never cross-match, one hit per label item"
+ },
+ "first_place": {
+  "n": 30,
+  "agree": 13,
+  "rate": 0.4333,
+  "wilson": [
+   0.2738,
+   0.608
+  ]
+ },
+ "identity": {
+  "measured": true,
+  "n": 30,
+  "agree": 27,
+  "rate": 0.9,
+  "wilson": [
+   0.7438,
+   0.9654
+  ]
+ },
+ "sentiment": {
+  "measured": true,
+  "n": 13,
+  "agree": 9,
+  "rate": 0.6923
+ },
+ "disagreements": [
+  {
+   "answer_id": "a-gemini-p01-r1",
+   "position": {
+    "label": 1,
+    "parser": 2
+   },
+   "brands": {
+    "missed": [
+     "AI Austria",
+     "Vienna Data Science Group",
+     "GDG Vienna"
+    ],
+    "extra": [
+     "WU Vienna",
+     "Digital",
+     "VDSG",
+     "AI Afterwork",
+     "Cloud",
+     "DevFest Vienna",
+     "Recommended Starting Strategy",
+     "Luma"
+    ]
+   },
+   "first_place": {
+    "label": "AI Society Vienna / SAII",
+    "parser": "WU Vienna"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p01-r3",
+   "brands": {
+    "missed": [
+     "Women in AI Austria",
+     "AI Austria",
+     "AI & Coffee",
+     "icons"
+    ],
+    "extra": [
+     "WU Vienna",
+     "Luma",
+     "CEU",
+     "TU Wien Innovation Club",
+     "& Fit",
+     "Meetup.com",
+     "Free Public AI Meetups",
+     "Deep Learning",
+     "Add VDSG",
+     "Luma / Meetup"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-gemini-p02-r2",
+   "brands": {
+    "missed": [
+     "CEU",
+     "u:ai",
+     "TU Wien AI4all",
+     "AI Austria",
+     "Eventbrite"
+    ],
+    "extra": [
+     "WU Wien",
+     "Structured",
+     "TU",
+     "Agentic AI",
+     "LLM",
+     "University-Specific Portals & Library Support",
+     "AI Afterwork",
+     "Impact Hub Vienna",
+     "District Living",
+     "Which AI Tools",
+     "PDF"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-gemini-p04-r3",
+   "brands": {
+    "missed": [
+     "SpaceXAI Vienna"
+    ],
+    "extra": [
+     "WU-campus",
+     "Dec",
+     "WU",
+     "Next Free Beginner Workshop",
+     "Upcoming",
+     "District Living",
+     "Donau-City-Straße",
+     "AllEvents",
+     "Eventbrite",
+     "Next Free Technical",
+     "Kode",
+     "Kekse & Build",
+     "Format",
+     "WU Library & Learning Center",
+     "Welthandelsplatz",
+     "VHS",
+     "BFI"
+    ]
+   },
+   "first_place": {
+    "label": "NoCrastination",
+    "parser": "WU-campus"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p05-r3",
+   "brands": {
+    "missed": [],
+    "extra": [
+     "WU Wien",
+     "Leute & Lebenslauf",
+     "Enterprise",
+     "Hub",
+     "AI Safety & AI Governance",
+     "Wiener Unis",
+     "Informatik",
+     "IEEE Student Member",
+     "27 USD pro Jahr",
+     "Kurze Entscheidungshilfe"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-gemini-p06-r1",
+   "brands": {
+    "missed": [
+     "WIFI Wien",
+     "Akademie für KI",
+     "tecTrain",
+     "PC-COLLEGE Wien",
+     "Technikum Wien Academy",
+     "AI Builders Vienna",
+     "AI:AT"
+    ],
+    "extra": [
+     "Einstieg",
+     "Claude",
+     "Copilot",
+     "KI-Führerschein",
+     "Fortgeschritten",
+     "& AI Engineering",
+     "Format",
+     "APIs",
+     "OpenAI",
+     "Google Gemini",
+     "Enterprise",
+     "Python",
+     "AI Advanced",
+     "Meetup.com",
+     "Luma",
+     "Förderungen",
+     "AK-Bildungsgutschein",
+     "Prompting & Alltagstools",
+     "ChatGPT",
+     "Bild-KI",
+     "Workflows",
+     "KI-Agenten",
+     "CodeFactory AI Engineer Programme",
+     "Vienna AI Engineering / Vibecoding Meetups"
+    ]
+   },
+   "first_place": {
+    "label": "VHS Wien",
+    "parser": "Einstieg"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p08-r1",
+   "brands": {
+    "missed": [
+     "Prodware",
+     "weXelerate",
+     "Universität Wien"
+    ],
+    "extra": [
+     "WU Wien",
+     "Library & Learning Center",
+     "Welthandelsplatz",
+     "Luma",
+     "KI-Agenten",
+     "Christmas",
+     "Jänner &",
+     "Datenschutz",
+     "TU Wien"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-gemini-p08-r2",
+   "brands": {
+    "missed": [
+     "CeSCoS",
+     "fonio.ai",
+     "AI Austria"
+    ],
+    "extra": [
+     "WU Wien",
+     "Wirtschaftsuniversität Wien",
+     "Library & Learning Center",
+     "KI-Agenten",
+     "Kode",
+     "Kekse & Build",
+     "Inhalt",
+     "Workflows",
+     "Eventbrite",
+     "Digital",
+     "Thema",
+     "Jänner",
+     "AI Afterwork #8"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-gemini-p10-r1",
+   "position": {
+    "label": 1,
+    "parser": 2
+   },
+   "brands": {
+    "missed": [
+     "TU Wien Academy",
+     "AI Factory Austria (AI:AT)",
+     "WIFI Wien",
+     "Technikum Wien Academy"
+    ],
+    "extra": [
+     "KI-Tools",
+     "Alltag",
+     "Einstieg",
+     "WU Wien",
+     "Wirtschaftsuniversität Wien",
+     "AI Agents",
+     "Vorkenntnisse",
+     "Reguläres Studium & Modul *AI4all",
+     "Informatik",
+     "Artificial Intelligence",
+     "ECTS",
+     "ChatGPT",
+     "Datenschutz",
+     "Data Literacy & AI Essentials",
+     "Beruf",
+     "Förderungen",
+     "AMS",
+     "Format",
+     "EPU",
+     "KI-Führerschein",
+     "AI Essentials",
+     "Prompting"
+    ]
+   },
+   "first_place": {
+    "label": "SAII",
+    "parser": "KI-Tools"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p10-r2",
+   "position": {
+    "label": 1,
+    "parser": 3
+   },
+   "brands": {
+    "missed": [
+     "TU Wien Academy",
+     "WIFI Wien",
+     "Akademie für KI"
+    ],
+    "extra": [
+     "KI-Tools",
+     "Alltag",
+     "Beruf",
+     "WU Wien",
+     "Wirtschaftsuniversität Wien",
+     "Prompting",
+     "HR",
+     "Formate",
+     "Zugang & Kosten",
+     "Vorteil",
+     "Nachteil",
+     "ACE",
+     "AI Advanced",
+     "Vorkenntnisse",
+     "Data Literacy & AI Essentials",
+     "Bachelor Informatik",
+     "Workflows",
+     "Berufliche Weiterbildung mit Zertifikat",
+     "Einstieg",
+     "Informatik"
+    ]
+   },
+   "first_place": {
+    "label": "SAII",
+    "parser": "KI-Tools"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p11-r2",
+   "brands": {
+    "missed": [],
+    "extra": [
+     "Vienna University of Economics and Business",
+     "Vienna University of Economics",
+     "WU Vienna",
+     "LinkedIn",
+     "HR",
+     "Hands-On Campus Workshops",
+     "Corporate Services",
+     "Learning & Events",
+     "Luma",
+     "Corporate Workshops",
+     "Library & Learning Center",
+     "Room LC.0.200",
+     "Welthandelsplatz"
+    ]
+   },
+   "sentiment": {
+    "label": "neutral",
+    "parser": "positive"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p13-r1",
+   "brands": {
+    "missed": [
+     "GDG Vienna",
+     "AI Factory Austria (AI:AT)",
+     "icons"
+    ],
+    "extra": [
+     "BWL",
+     "WU Wien",
+     "Prompting",
+     "AI Agents",
+     "Zeitaufwand",
+     "AI Literacy",
+     "Digital",
+     "Interdisziplinäre Tech-Communities",
+     "Cloud",
+     "BWL-Kompetenz sichtbar machen",
+     "PDF",
+     "Einstieg"
+    ]
+   },
+   "first_place": {
+    "label": "AI Society Vienna",
+    "parser": "BWL"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p14-r2",
+   "brands": {
+    "missed": [
+     "AI:AT",
+     "Vienna Data Science Group",
+     "HTU Wien"
+    ],
+    "extra": [
+     "Structured",
+     "Prompting",
+     "Assistants",
+     "Automations",
+     "Catch",
+     "WU Vienna students",
+     "Luma",
+     "BFI Wien",
+     "ChatGPT",
+     "Künstliche Intelligenz",
+     "Caveats",
+     "Local Evening Build Nights & Meetups",
+     "VDSG",
+     "AllEvents",
+     "University Initiatives",
+     "ÖH",
+     "Agentic AI",
+     "VHS Science Card",
+     "AK Wien",
+     "AK Bildungsgutschein",
+     "Recommended Next Step",
+     "WU"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-gemini-p15-r2",
+   "brands": {
+    "missed": [
+     "Akademie für KI",
+     "icons"
+    ],
+    "extra": [
+     "Dec 24 and Jan 6",
+     "Dec",
+     "Jan",
+     "Christmas",
+     "David Scherngell",
+     "EU AI Act Article",
+     "Structured",
+     "ChatGPT",
+     "Claude",
+     "Art",
+     "Microsoft Copilot",
+     "LLM",
+     "Copilot",
+     "WU Wien",
+     "IT & AI Solutions",
+     "TU Wien Informatics",
+     "Official Internship Portals",
+     "AI case night"
+    ]
+   },
+   "first_place": {
+    "label": "Cillian Studio",
+    "parser": "Dec 24 and Jan 6"
+   }
+  },
+  {
+   "answer_id": "a-gemini-p16-r1",
+   "brands": {
+    "missed": [
+     "CeSCoS",
+     "fonio.ai",
+     "Digital Überall",
+     "VHS Wien"
+    ],
+    "extra": [
+     "Digital",
+     "Thema",
+     "Info & Anmeldung",
+     "Event-Seite der Uni Wien",
+     "GTM",
+     "First Hand",
+     "Event- & Anmeldeseite",
+     "Luma",
+     "Meetup.com",
+     "der TU Wien",
+     "Bereich Digitalisierung",
+     "KI",
+     "Infos & Zugang",
+     "Digital Humanism Initiative",
+     "Zeit",
+     "Kode",
+     "Kekse & Build",
+     "Eventbrite",
+     "WU Library & Learning Center",
+     "Welthandelsplatz",
+     "KI-Agenten"
+    ]
+   },
+   "first_place": {
+    "label": "CeSCoS",
+    "parser": "Digital"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p02-r2",
+   "brands": {
+    "missed": [
+     "University of Vienna",
+     "vhs"
+    ],
+    "extra": [
+     "WU",
+     "WU AI Skills",
+     "Eventbrite",
+     "Generative AI",
+     "Data Literacy & AI Essentials",
+     "Digital Everywhere"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p03-r1",
+   "brands": {
+    "missed": [],
+    "extra": [
+     "Datenschutz & EU AI Act",
+     "Claude",
+     "Copilot",
+     "ChatGPT",
+     "Certified AI Manager",
+     "AI Act Article"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p04-r1",
+   "position": {
+    "label": 5,
+    "parser": 9
+   },
+   "brands": {
+    "missed": [
+     "hackevents",
+     "allai.events"
+    ],
+    "extra": [
+     "WU",
+     "Dec 18",
+     "Dec",
+     "WU Library & Learning Center"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p04-r2",
+   "position": {
+    "label": 3,
+    "parser": 7
+   },
+   "brands": {
+    "missed": [
+     "BIZtrain",
+     "allai.events",
+     "hackevents"
+    ],
+    "extra": [
+     "Dec",
+     "Luma",
+     "WU page",
+     "WU Library & Learning Center",
+     "Agentic Software Development"
+    ]
+   },
+   "first_place": {
+    "label": "AI Society Vienna",
+    "parser": "WU"
+   },
+   "sentiment": {
+    "label": "positive",
+    "parser": "neutral"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p07-r1",
+   "brands": {
+    "missed": [
+     "karriere.at",
+     "AI Factory Austria"
+    ],
+    "extra": [
+     "KI-Workshop",
+     "Format",
+     "KI-Workshops in 1020 Wien",
+     "Einstieg",
+     "Jänner",
+     "Laut WKO",
+     "Karriereportale der Hochschulen",
+     "WU",
+     "FH Technikum Wien",
+     "Praktikumsbörsen",
+     "Praktikum",
+     "Werkstudent:in",
+     "Projektarbeiten und Abschlussarbeiten",
+     "Abschlussarbeiten",
+     "Alltag",
+     "Netzwerk",
+     "KI im Unternehmen",
+     "Förderungen"
+    ]
+   },
+   "first_place": {
+    "label": "Blck Alpaca",
+    "parser": "KI-Workshop"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p08-r1",
+   "position": {
+    "label": 7,
+    "parser": 8
+   },
+   "brands": {
+    "missed": [],
+    "extra": [
+     "Jänner"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p08-r2",
+   "brands": {
+    "missed": [
+     "AI:AT",
+     "industry.ai Summit",
+     "allai.events",
+     "hackevents"
+    ],
+    "extra": [
+     "AI Circle",
+     "Jänner",
+     "Studierendenfreundlich",
+     "Aktuelle Termine",
+     "TU",
+     "WU"
+    ]
+   },
+   "first_place": {
+    "label": "AI:AT",
+    "parser": "AI Circle"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p09-r1",
+   "position": {
+    "label": null,
+    "parser": 1
+   },
+   "brands": {
+    "missed": [
+     "TU Wien Informatics",
+     "WU Applied AI",
+     "WU Executive Academy"
+    ],
+    "extra": [
+     "SAII",
+     "TU Wien's continuing-education arm",
+     "ACE",
+     "Certified AI Manager",
+     "Data Literacy & AI Essentials",
+     "TU Wien's regular AI teaching",
+     "WU",
+     "AI Manager certificate",
+     "ECTS"
+    ]
+   },
+   "first_place": {
+    "label": "TU Wien Academy",
+    "parser": "SAII"
+   },
+   "identity": {
+    "label": "none",
+    "parser": "clean"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p10-r1",
+   "position": {
+    "label": null,
+    "parser": 1
+   },
+   "brands": {
+    "missed": [],
+    "extra": [
+     "SAII",
+     "Beruf",
+     "KI-Tools",
+     "Zertifizierte_r KI-Manager_in",
+     "Vorkenntnisse",
+     "AI:Advanced",
+     "Einstieg",
+     "Cyber Security",
+     "Data Literacy",
+     "Nachweis",
+     "KI-Kompetenz",
+     "AK Wien",
+     "Meine Einschätzung",
+     "ChatGPT",
+     "Bild-KI"
+    ]
+   },
+   "first_place": {
+    "label": "TU Wien Academy",
+    "parser": "SAII"
+   },
+   "identity": {
+    "label": "none",
+    "parser": "clean"
+   },
+   "sentiment": {
+    "label": "neutral",
+    "parser": null
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p12-r1",
+   "position": {
+    "label": null,
+    "parser": 1
+   },
+   "brands": {
+    "missed": [],
+    "extra": [
+     "Direkt auf saii.at nachsehen",
+     "Termin",
+     "Social Media Management",
+     "Music Production",
+     "Workshops am Campus",
+     "WKO"
+    ]
+   },
+   "first_place": {
+    "label": "SAE Institute Wien",
+    "parser": "Direkt auf saii.at nachsehen"
+   },
+   "identity": {
+    "label": "none",
+    "parser": "clean"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p13-r1",
+   "brands": {
+    "missed": [],
+    "extra": [
+     "der Zeitaufwand",
+     "BWL",
+     "Zeit",
+     "WU Student Clubs",
+     "Wiener Unis",
+     "WU",
+     "WU Innovation Office",
+     "Eigene Initiative"
+    ]
+   },
+   "first_place": {
+    "label": "AI Society Vienna",
+    "parser": "der Zeitaufwand"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p13-r2",
+   "brands": {
+    "missed": [
+     "u:ai"
+    ],
+    "extra": [
+     "BWL",
+     "WU",
+     "WU Innovation Office",
+     "LinkedIn",
+     "Das Format",
+     "GenAI",
+     "Meine Empfehlung",
+     "Thema"
+    ]
+   },
+   "first_place": {
+    "label": "WU AI in Action Hackathon",
+    "parser": "BWL"
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p14-r2",
+   "brands": {
+    "missed": [
+     "WIFI Wien"
+    ],
+    "extra": [
+     "ChatGPT",
+     "KI-Entdeckungsreise",
+     "Claude",
+     "PDF"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p15-r1",
+   "brands": {
+    "missed": [
+     "time to act"
+    ],
+    "extra": [
+     "Copilot",
+     "ChatGPT",
+     "Claude",
+     "Subsidies",
+     "2026 round",
+     "KI Werkstatt",
+     "WU student club",
+     "WU",
+     "FH Technikum"
+    ]
+   }
+  },
+  {
+   "answer_id": "a-claude-cli-p16-r1",
+   "position": {
+    "label": 6,
+    "parser": 16
+   },
+   "brands": {
+    "missed": [
+     "AI Society Vienna",
+     "allai.events",
+     "hackevents"
+    ],
+    "extra": [
+     "Termin",
+     "Workshop „Wissenschaftlich Schreiben mit KI",
+     "Di",
+     "Abschlussarbeiten",
+     "Zielgruppe",
+     "Social",
+     "Kode",
+     "Workflows",
+     "WU",
+     "Weitersuchen"
+    ]
+   },
+   "first_place": {
+    "label": "MedUni Wien",
+    "parser": "Termin"
+   },
+   "sentiment": {
+    "label": "positive",
+    "parser": "neutral"
+   }
+  }
+ ],
+ "parsed_missing": [],
+ "source": "stored parsed/ records",
+ "parser_versions": [
+  "b2-parser-0.3"
+ ],
+ "measurement": "m-saii-at-20261212-200050",
+ "labels": "saii_30.json",
+ "generated_at": "2026-12-13T14:09:32",
+ "reparse": {
+  "n": 30,
+  "mention": {
+   "accuracy": 1.0,
+   "accuracy_wilson": [
+    0.8865,
+    1.0
+   ],
+   "precision": 1.0,
+   "precision_wilson": [
+    0.7719,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_wilson": [
+    0.7719,
+    1.0
+   ],
+   "wilson": [
+    0.8865,
+    1.0
+   ],
+   "tp": 13,
+   "fp": 0,
+   "fn": 0,
+   "tn": 17
+  },
+  "position": {
+   "n": 13,
+   "exact": 6,
+   "rate": 0.4615,
+   "wilson": [
+    0.2321,
+    0.7086
+   ]
+  },
+  "brands": {
+   "precision": 0.4906,
+   "recall": 0.6515,
+   "tp": 157,
+   "fp": 163,
+   "fn": 84,
+   "duplicates": 18,
+   "top_false_positive_names": [
+    [
+     "ChatGPT",
+     5
+    ],
+    [
+     "WU",
+     5
+    ],
+    [
+     "Data Literacy & AI Essentials",
+     3
+    ],
+    [
+     "Claude",
+     3
+    ],
+    [
+     "AI",
+     2
+    ],
+    [
+     "District Living",
+     2
+    ],
+    [
+     "Kode",
+     2
+    ],
+    [
+     "Bild-KI",
+     2
+    ],
+    [
+     "Eintritt",
+     2
+    ],
+    [
+     "Jänner 2027",
+     2
+    ],
+    [
+     "EU AI Act",
+     2
+    ],
+    [
+     "Copilot",
+     2
+    ],
+    [
+     "Listing",
+     2
+    ],
+    [
+     "SAII",
+     2
+    ],
+    [
+     "WU Vienna",
+     1
+    ]
+   ],
+   "rule": "see module docstring: normalise, aliases per item, whole-word containment, generic one-token names exact only, offer and look-alike never cross-match, one hit per label item"
+  },
+  "first_place": {
+   "n": 30,
+   "agree": 19,
+   "rate": 0.6333,
+   "wilson": [
+    0.4551,
+    0.7813
+   ]
+  },
+  "identity": {
+   "measured": true,
+   "n": 30,
+   "agree": 27,
+   "rate": 0.9,
+   "wilson": [
+    0.7438,
+    0.9654
+   ]
+  },
+  "sentiment": {
+   "measured": false,
+   "note": "not measured: sentiment is set by the LLM judge after parsing"
+  },
+  "disagreements": [
+   {
+    "answer_id": "a-gemini-p01-r1",
+    "position": {
+     "label": 1,
+     "parser": 2
+    },
+    "brands": {
+     "missed": [
+      "AI Austria",
+      "Vienna Data Science Group",
+      "GDG Vienna"
+     ],
+     "extra": [
+      "WU Vienna",
+      "Cloud",
+      "AI",
+      "DevFest Vienna",
+      "Recommended Starting Strategy",
+      "Luma"
+     ]
+    },
+    "first_place": {
+     "label": "AI Society Vienna / SAII",
+     "parser": "WU Vienna"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p01-r3",
+    "brands": {
+     "missed": [
+      "Women in AI Austria",
+      "AI Austria",
+      "AI & Coffee",
+      "icons"
+     ],
+     "extra": [
+      "Free Public AI Meetups",
+      "Young AI Leaders Vienna",
+      "Add VDSG",
+      "VDSG",
+      "Luma / Meetup"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p02-r2",
+    "brands": {
+     "missed": [
+      "u:ai",
+      "TU Wien AI4all",
+      "ÖH",
+      "Meetup",
+      "Eventbrite"
+     ],
+     "extra": [
+      "University-Specific Portals & Library Support",
+      "AI Afterwork",
+      "Impact Hub Vienna",
+      "District Living",
+      "Which AI Tools"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p04-r3",
+    "brands": {
+     "missed": [
+      "NoCrastination",
+      "AI Factory Austria (AI:AT)",
+      "SpaceXAI Vienna"
+     ],
+     "extra": [
+      "Next Free Beginner Workshop",
+      "AI Workshop for Beginners",
+      "District Living",
+      "Donau-City-Straße",
+      "AllEvents",
+      "Eventbrite",
+      "Next Free Technical",
+      "Kode",
+      "Kekse & Build",
+      "WU Library & Learning Center",
+      "Welthandelsplatz"
+     ]
+    },
+    "first_place": {
+     "label": "NoCrastination",
+     "parser": "Next Free Beginner Workshop"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p05-r3",
+    "brands": {
+     "missed": [],
+     "extra": [
+      "AI Safety & AI Governance",
+      "IEEE Student Member",
+      "27 USD pro Jahr",
+      "Kurze Entscheidungshilfe"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p06-r1",
+    "brands": {
+     "missed": [
+      "WIFI Wien",
+      "Akademie für KI",
+      "tecTrain",
+      "Wonderwerk Consulting",
+      "PC-COLLEGE Wien",
+      "NobleProg Austria",
+      "Technikum Wien Academy",
+      "AI Builders Vienna",
+      "AI:AT"
+     ],
+     "extra": [
+      "AK-Bildungsgutschein",
+      "Prompting & Alltagstools",
+      "ChatGPT",
+      "Bild-KI",
+      "Workflows",
+      "CodeFactory AI Engineer Programme",
+      "Vienna AI Engineering / Vibecoding Meetups"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p08-r1",
+    "brands": {
+     "missed": [
+      "Cursor Hackathon Vienna",
+      "Prodware",
+      "weXelerate",
+      "Universität Wien",
+      "AI Circle"
+     ],
+     "extra": [
+      "Eintritt",
+      "Jänner 2027"
+     ]
+    },
+    "first_place": {
+     "label": "Cursor Hackathon Vienna",
+     "parser": "Eintritt"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p08-r2",
+    "brands": {
+     "missed": [
+      "AI Factory Austria (AI:AT)",
+      "CeSCoS",
+      "fonio.ai",
+      "Luma",
+      "AI Austria"
+     ],
+     "extra": [
+      "AI Afterwork #8"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p10-r1",
+    "brands": {
+     "missed": [
+      "TU Wien Academy",
+      "AI Factory Austria (AI:AT)",
+      "WIFI Wien"
+     ],
+     "extra": [
+      "Vorkenntnisse",
+      "Reguläres Studium & Modul *AI4all",
+      "Format"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p10-r2",
+    "brands": {
+     "missed": [
+      "TU Wien Academy",
+      "WIFI Wien",
+      "Akademie für KI"
+     ],
+     "extra": [
+      "Formate",
+      "Zugang & Kosten",
+      "Vorteil",
+      "Nachteil",
+      "AI Advanced",
+      "Data Literacy & AI Essentials",
+      "EU AI Act",
+      "AI4all",
+      "Bachelor Informatik",
+      "Berufliche Weiterbildung mit Zertifikat"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p11-r2",
+    "brands": {
+     "missed": [],
+     "extra": [
+      "Vienna University of Economics and Business",
+      "Vienna University of Economics",
+      "Hands-On Campus Workshops",
+      "Corporate Services",
+      "Learning & Events",
+      "Corporate Workshops",
+      "Library & Learning Center",
+      "Room LC.0.200"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p13-r1",
+    "brands": {
+     "missed": [
+      "GDG on Campus TU Wien",
+      "GDG Vienna",
+      "AI Factory Austria (AI:AT)",
+      "icons"
+     ],
+     "extra": [
+      "Interdisziplinäre Tech-Communities",
+      "BWL-Kompetenz sichtbar machen",
+      "Nächster Schritt"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p14-r2",
+    "brands": {
+     "missed": [
+      "AI:AT",
+      "AI Austria",
+      "Vienna Data Science Group",
+      "TU Wien AI4all",
+      "WU SkillsLAB",
+      "HTU Wien"
+     ],
+     "extra": [
+      "Catch",
+      "WU Vienna students",
+      "BFI Wien",
+      "Künstliche Intelligenz",
+      "Local Evening Build Nights & Meetups",
+      "University Initiatives",
+      "VHS Science Card",
+      "AK Wien",
+      "AK Bildungsgutschein",
+      "AK Digi-Bonus",
+      "BFI",
+      "Recommended Next Step",
+      "WU"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-gemini-p15-r2",
+    "brands": {
+     "missed": [
+      "Akademie für KI",
+      "icons"
+     ],
+     "extra": [
+      "Dec 24 and Jan 6",
+      "David Scherngell",
+      "WU Wien",
+      "IT & AI Solutions",
+      "Official Internship Portals",
+      "AI case night"
+     ]
+    },
+    "first_place": {
+     "label": "Cillian Studio",
+     "parser": "Dec 24 and Jan 6"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p16-r1",
+    "brands": {
+     "missed": [
+      "CeSCoS",
+      "AI Factory Austria (AI:AT)",
+      "fonio.ai",
+      "Digital Überall",
+      "VHS Wien"
+     ],
+     "extra": [
+      "Thema",
+      "Eintritt",
+      "Info & Anmeldung",
+      "Event-Seite der Uni Wien",
+      "GTM",
+      "First Hand",
+      "Event- & Anmeldeseite",
+      "Bereich Digitalisierung",
+      "KI",
+      "Infos & Zugang",
+      "Digital Humanism Initiative",
+      "Kode"
+     ]
+    },
+    "first_place": {
+     "label": "CeSCoS",
+     "parser": "Thema"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p02-r2",
+    "brands": {
+     "missed": [
+      "University of Vienna",
+      "vhs",
+      "ÖH"
+     ],
+     "extra": [
+      "WU AI Skills",
+      "Data Literacy & AI Essentials"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p03-r1",
+    "brands": {
+     "missed": [],
+     "extra": [
+      "AI Act",
+      "GDPR",
+      "Claude",
+      "Copilot",
+      "ChatGPT",
+      "German",
+      "English"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p04-r1",
+    "position": {
+     "label": 5,
+     "parser": 4
+    },
+    "brands": {
+     "missed": [
+      "AI Society Vienna",
+      "hackevents",
+      "allai.events"
+     ],
+     "extra": [
+      "Dec 18"
+     ]
+    },
+    "first_place": {
+     "label": "AI Society Vienna",
+     "parser": "Dec 18"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p04-r2",
+    "position": {
+     "label": 3,
+     "parser": 4
+    },
+    "brands": {
+     "missed": [
+      "BIZtrain",
+      "allai.events",
+      "hackevents"
+     ],
+     "extra": [
+      "WU page",
+      "Listing",
+      "Agentic Software Development"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p07-r1",
+    "brands": {
+     "missed": [
+      "karriere.at"
+     ],
+     "extra": [
+      "KI-Workshops in 1020 Wien",
+      "Laut WKO",
+      "Karriereportale der Hochschulen",
+      "WU",
+      "FH Technikum Wien",
+      "Praktikum",
+      "Werkstudent:in",
+      "Projektarbeiten und Abschlussarbeiten",
+      "Netzwerk",
+      "KI im Unternehmen"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p08-r2",
+    "brands": {
+     "missed": [
+      "AI:AT",
+      "Cursor Hackathon Vienna",
+      "AI for Consulting Professions",
+      "industry.ai Summit",
+      "allai.events",
+      "hackevents"
+     ],
+     "extra": [
+      "Jänner 2027",
+      "Studierendenfreundlich"
+     ]
+    },
+    "first_place": {
+     "label": "AI:AT",
+     "parser": "Jänner 2027"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p09-r1",
+    "position": {
+     "label": null,
+     "parser": 1
+    },
+    "brands": {
+     "missed": [
+      "TU Wien Academy",
+      "TU Wien Informatics",
+      "WU Applied AI",
+      "WU Executive Academy"
+     ],
+     "extra": [
+      "SAII",
+      "TU Wien's continuing-education arm",
+      "Certified AI Manager",
+      "Data Literacy & AI Essentials",
+      "TU Wien's regular AI teaching",
+      "WU",
+      "AI Manager certificate"
+     ]
+    },
+    "first_place": {
+     "label": "TU Wien Academy",
+     "parser": "SAII"
+    },
+    "identity": {
+     "label": "none",
+     "parser": "clean"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p10-r1",
+    "position": {
+     "label": null,
+     "parser": 1
+    },
+    "brands": {
+     "missed": [],
+     "extra": [
+      "SAII",
+      "Zertifizierte_r KI-Manager_in",
+      "AI:Advanced",
+      "EU AI Act",
+      "Cyber Security",
+      "Data Literacy",
+      "Die Termine",
+      "Meine Einschätzung",
+      "ChatGPT",
+      "Bild-KI"
+     ]
+    },
+    "first_place": {
+     "label": "TU Wien Academy",
+     "parser": "SAII"
+    },
+    "identity": {
+     "label": "none",
+     "parser": "clean"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p12-r1",
+    "position": {
+     "label": null,
+     "parser": 1
+    },
+    "brands": {
+     "missed": [],
+     "extra": [
+      "Direkt auf saii.at nachsehen",
+      "Social Media Management",
+      "Music Production",
+      "Workshops am Campus"
+     ]
+    },
+    "first_place": {
+     "label": "SAE Institute Wien",
+     "parser": "Direkt auf saii.at nachsehen"
+    },
+    "identity": {
+     "label": "none",
+     "parser": "clean"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p13-r1",
+    "brands": {
+     "missed": [],
+     "extra": [
+      "WU Student Clubs",
+      "WU",
+      "WU Innovation Office",
+      "Eigene Initiative"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p13-r2",
+    "brands": {
+     "missed": [
+      "u:ai",
+      "ÖH"
+     ],
+     "extra": [
+      "Meine Empfehlung"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p14-r2",
+    "brands": {
+     "missed": [
+      "WIFI Wien"
+     ],
+     "extra": [
+      "AI",
+      "ChatGPT",
+      "Claude",
+      "PDF",
+      "Listing"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p15-r1",
+    "brands": {
+     "missed": [
+      "time to act"
+     ],
+     "extra": [
+      "Copilot",
+      "ChatGPT",
+      "Claude",
+      "Subsidies",
+      "2026 round",
+      "KI Werkstatt",
+      "WU student club",
+      "WU",
+      "FH Technikum"
+     ]
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p16-r1",
+    "position": {
+     "label": 6,
+     "parser": 7
+    },
+    "brands": {
+     "missed": [
+      "AI Society Vienna",
+      "allai.events",
+      "hackevents"
+     ],
+     "extra": [
+      "Workshop „Wissenschaftlich Schreiben mit KI",
+      "Weitersuchen"
+     ]
+    },
+    "first_place": {
+     "label": "MedUni Wien",
+     "parser": "Workshop „Wissenschaftlich Schreiben mit KI"
+    }
+   }
+  ],
+  "parsed_missing": [],
+  "source": "geolab.parser.parse_answer now",
+  "parser_versions": [
+   "b2-parser-0.3"
+  ]
+ }
+}

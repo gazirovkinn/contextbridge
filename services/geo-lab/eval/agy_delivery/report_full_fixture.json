@@ -1,0 +1,2950 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job-kestrel-20261212-143000",
+  "offer": {
+    "url": "https://kestrelspace.example",
+    "name": "Kestrel Space",
+    "category": "Coworking & Workshop Space",
+    "market": "Tallinn, Estonia",
+    "language": "en"
+  },
+  "measured_at": "2026-12-12T14:30:00Z",
+  "engines": [
+    "claude-cli",
+    "gemini"
+  ],
+  "sample": {
+    "prompts": 6,
+    "non_branded_prompts": 4,
+    "comparison_prompts": 1,
+    "brand_probe_prompts": 1,
+    "engines": 2,
+    "repetitions": "1-2",
+    "total_calls": 16,
+    "answers": 16
+  },
+  "scores": {
+    "mention_rate": 0.5,
+    "top3_rate": 0.4375,
+    "avg_position": 2.1429,
+    "share_of_voice": 0.2,
+    "sentiment": 0.5,
+    "citation_rate": 0.3125,
+    "ci95": {
+      "mention_rate": [0.15, 0.85],
+      "top3_rate": [0.119, 0.815],
+      "avg_position": [1.4, 2.9],
+      "share_of_voice": [0.095, 0.36],
+      "sentiment": [0.33, 0.67],
+      "citation_rate": [0.068, 0.728]
+    }
+  },
+  "competitors": [
+    {
+      "name": "NordicDesk",
+      "type": "direct",
+      "mention_rate": 0.75,
+      "top3_rate": 0.75,
+      "avg_position": 1.8
+    },
+    {
+      "name": "HarborWorks",
+      "type": "direct",
+      "mention_rate": 0.625,
+      "top3_rate": 0.625,
+      "avg_position": 2.1429
+    },
+    {
+      "name": "BalticHub",
+      "type": "direct",
+      "mention_rate": 0.5625,
+      "top3_rate": 0.5625,
+      "avg_position": 1.7143
+    },
+    {
+      "name": "RoastAndWiFi Cafe",
+      "type": "indirect",
+      "mention_rate": 0.375,
+      "top3_rate": 0.375,
+      "avg_position": 2.5
+    }
+  ],
+  "top_gaps": [
+    {
+      "id": "g1",
+      "criterion": "Присутствие в агрегаторах коворкингов",
+      "finding": "Kestrel Space отсутствует в основном цитируемом каталоге coworkinglist.example (28.0% всех ссылок), тогда как NordicDesk и BalticHub представлены на первых страницах.",
+      "severity": "high"
+    },
+    {
+      "id": "g2",
+      "criterion": "Актуальность цен и условий на сторонних источниках",
+      "finding": "В ответах на brand_probe указана устаревшая цена месячного стола (190 EUR вместо 220 EUR) и ошибочно заявлена бесплатная парковка.",
+      "severity": "high"
+    },
+    {
+      "id": "g3",
+      "criterion": "Разметка Schema.org для тарифов и переговорных",
+      "finding": "На сайте нет структурированных данных LocalBusiness / Offer, поэтому движки реже извлекают точные ограничения по бюджету до 30 EUR/день.",
+      "severity": "medium"
+    }
+  ],
+  "caveats": [
+    "fixture data, not a measurement",
+    "Ответы получены через CLI/API моделей с веб-поиском, а не через потребительские приложения (ChatGPT, Gemini app, AI Overviews) с их персонализацией и геолокацией."
+  ],
+  "full": {
+    "measurement_id": "m-kestrel-space-20261212-143000",
+    "offer": {
+      "url": "https://kestrelspace.example",
+      "final_url": "https://kestrelspace.example/",
+      "domain": "kestrelspace.example",
+      "fetched_at": "2026-12-12T14:20:00Z",
+      "name": "Kestrel Space",
+      "aliases": [
+        "Kestrel Space",
+        "kestrelspace",
+        "Kestrel Coworking"
+      ],
+      "category": "Coworking & Workshop Space",
+      "market": {
+        "city": "Tallinn",
+        "country": "Estonia",
+        "segment": "independent creators & small remote teams"
+      },
+      "market_label": "Tallinn, Estonia (flexible coworking & workshops)",
+      "languages": [
+        "en",
+        "et"
+      ],
+      "audience": "Remote specialists, visiting founders, and 4-12 person product teams needing flexible day passes or workshop rooms in Tallinn.",
+      "positioning": "Quiet Kalamaja coworking hub with transparent day-pass pricing (24 EUR/day), bookable workshop studios, and 24/7 member access.",
+      "claims": [
+        {
+          "id": "c1",
+          "kind": "price",
+          "text": "Flexible day pass costs 24 EUR including monitor desk and fiber Wi-Fi",
+          "value": "24 EUR/day",
+          "source_url": "https://kestrelspace.example/pricing"
+        },
+        {
+          "id": "c2",
+          "kind": "feature",
+          "text": "24/7 keycard access for monthly members",
+          "value": "24/7",
+          "source_url": "https://kestrelspace.example/membership"
+        },
+        {
+          "id": "c3",
+          "kind": "price",
+          "text": "Dedicated monthly desk is 220 EUR/month (updated November 2026)",
+          "value": "220 EUR/month",
+          "source_url": "https://kestrelspace.example/pricing"
+        },
+        {
+          "id": "c4",
+          "kind": "location",
+          "text": "Located in the Kalamaja creative district, 8 minutes from Balti Jaam",
+          "value": "Kalamaja, Tallinn",
+          "source_url": "https://kestrelspace.example/location"
+        },
+        {
+          "id": "c5",
+          "kind": "feature",
+          "text": "Paid street parking nearby; indoor bicycle storage is free, no free car parking",
+          "value": "no free car parking",
+          "source_url": "https://kestrelspace.example/faq"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://kestrelspace.example/",
+          "status": 200,
+          "chars": 6420,
+          "text_path": "pages/0.txt"
+        },
+        {
+          "url": "https://kestrelspace.example/pricing",
+          "status": 200,
+          "chars": 3180,
+          "text_path": "pages/1.txt"
+        }
+      ],
+      "recognised_by": "rules"
+    },
+    "jobs": [
+      {
+        "id": "j1",
+        "level": "core",
+        "statement": "When I visit Tallinn for 2-3 days, I want a quiet desk with fast Wi-Fi under 30 EUR/day, so I can take video calls without signing a monthly lease.",
+        "situation": "Short business trip or workation in Tallinn",
+        "constraints": [
+          "budget<=30 EUR/day",
+          "no monthly contract",
+          "call booths"
+        ],
+        "journey_stage": "awareness",
+        "expected_alternatives": [
+          "direct",
+          "indirect"
+        ]
+      },
+      {
+        "id": "j2",
+        "level": "small",
+        "statement": "When our 8-person remote team meets for a quarterly workshop, I want a bookable room with whiteboard and catering options, so we can run a full-day offsite smoothly.",
+        "situation": "Quarterly team offsite in Tallinn",
+        "constraints": [
+          "capacity 8-12",
+          "whiteboard & screen",
+          "central location"
+        ],
+        "journey_stage": "consideration",
+        "expected_alternatives": [
+          "direct"
+        ]
+      },
+      {
+        "id": "j3",
+        "level": "micro",
+        "statement": "When comparing two shortlisted Tallinn coworking spaces, I want verified pricing, access hours, and parking details, so I avoid hidden fees on arrival.",
+        "situation": "Final booking check before paying",
+        "constraints": [
+          "transparent pricing",
+          "24/7 access"
+        ],
+        "journey_stage": "decision",
+        "expected_alternatives": [
+          "direct"
+        ]
+      }
+    ],
+    "intents": [
+      {
+        "id": "i1",
+        "name": "Гибкий дневной доступ к рабочему месту",
+        "description": "Поиск рабочего места на 1-3 дня в Таллине в рамках бюджета до 30 EUR/день.",
+        "job_ids": [
+          "j1"
+        ],
+        "journey_stage": "awareness",
+        "weight": 0.34,
+        "weight_source": "equal"
+      },
+      {
+        "id": "i2",
+        "name": "Переговорные и воркшопы для команды",
+        "description": "Подбор пространства для командной сессии на 8-12 человек и сравнение с альтернативами.",
+        "job_ids": [
+          "j2"
+        ],
+        "journey_stage": "consideration",
+        "weight": 0.33,
+        "weight_source": "equal"
+      },
+      {
+        "id": "i3",
+        "name": "Выбор коворкинга с прозрачными условиями",
+        "description": "Финальный выбор коворкинга по тарифам, режиму доступа и проверке фактов о бренде.",
+        "job_ids": [
+          "j3"
+        ],
+        "journey_stage": "decision",
+        "weight": 0.33,
+        "weight_source": "equal"
+      }
+    ],
+    "prompts": [
+      {
+        "id": "p01",
+        "intent_id": "i1",
+        "family": "non_branded",
+        "language": "en",
+        "text": "Best flexible day-pass coworking spaces in Tallinn under 30 EUR per day with quiet call booths?",
+        "constraints": [
+          "budget<=30 EUR/day",
+          "call booths"
+        ],
+        "competitor": null
+      },
+      {
+        "id": "p02",
+        "intent_id": "i1",
+        "family": "non_branded",
+        "language": "en",
+        "text": "Where can a solo remote developer work for one day in central Tallinn without a monthly contract?",
+        "constraints": [
+          "no monthly contract",
+          "fast Wi-Fi"
+        ],
+        "competitor": null
+      },
+      {
+        "id": "p03",
+        "intent_id": "i2",
+        "family": "non_branded",
+        "language": "en",
+        "text": "Spaces in Tallinn to host a full-day 10-person product workshop with whiteboards and monitors?",
+        "constraints": [
+          "capacity 8-12",
+          "whiteboard & screen"
+        ],
+        "competitor": null
+      },
+      {
+        "id": "p04",
+        "intent_id": "i3",
+        "family": "non_branded",
+        "language": "en",
+        "text": "Tallinn coworking spaces with transparent monthly desk pricing and 24/7 member access near Kalamaja?",
+        "constraints": [
+          "transparent pricing",
+          "24/7 access"
+        ],
+        "competitor": null
+      },
+      {
+        "id": "p05",
+        "intent_id": "i2",
+        "family": "comparison",
+        "language": "en",
+        "text": "Compare Kestrel Space vs NordicDesk in Tallinn for a small remote team needing day passes and a workshop room.",
+        "constraints": [
+          "day passes",
+          "workshop room"
+        ],
+        "competitor": "NordicDesk"
+      },
+      {
+        "id": "p06",
+        "intent_id": "i3",
+        "family": "brand_probe",
+        "language": "en",
+        "text": "What is Kestrel Space in Tallinn, where is it located, what do day passes and monthly desks cost, and is parking included?",
+        "constraints": [
+          "pricing",
+          "location",
+          "parking"
+        ],
+        "competitor": null
+      }
+    ],
+    "plan": {
+      "engines": [
+        "claude-cli",
+        "gemini"
+      ],
+      "budget_calls": 16,
+      "pilot_reps": 1,
+      "max_reps": 4,
+      "target_halfwidth": 0.1,
+      "cells": [
+        {"prompt_id": "p01", "engine": "claude-cli", "reps_done": 2},
+        {"prompt_id": "p01", "engine": "gemini", "reps_done": 2},
+        {"prompt_id": "p02", "engine": "claude-cli", "reps_done": 1},
+        {"prompt_id": "p02", "engine": "gemini", "reps_done": 1},
+        {"prompt_id": "p03", "engine": "claude-cli", "reps_done": 2},
+        {"prompt_id": "p03", "engine": "gemini", "reps_done": 1},
+        {"prompt_id": "p04", "engine": "claude-cli", "reps_done": 1},
+        {"prompt_id": "p04", "engine": "gemini", "reps_done": 2},
+        {"prompt_id": "p05", "engine": "claude-cli", "reps_done": 1},
+        {"prompt_id": "p05", "engine": "gemini", "reps_done": 1},
+        {"prompt_id": "p06", "engine": "claude-cli", "reps_done": 1},
+        {"prompt_id": "p06", "engine": "gemini", "reps_done": 1}
+      ],
+      "calls_made": 16,
+      "stop_reason": "budget",
+      "history": [
+        {
+          "round": 1,
+          "cells": [
+            ["p01", "claude-cli"], ["p01", "gemini"],
+            ["p02", "claude-cli"], ["p02", "gemini"],
+            ["p03", "claude-cli"], ["p03", "gemini"],
+            ["p04", "claude-cli"], ["p04", "gemini"],
+            ["p05", "claude-cli"], ["p05", "gemini"],
+            ["p06", "claude-cli"], ["p06", "gemini"]
+          ]
+        },
+        {
+          "round": 2,
+          "cells": [
+            ["p01", "claude-cli"], ["p01", "gemini"],
+            ["p03", "claude-cli"], ["p04", "gemini"]
+          ]
+        }
+      ]
+    },
+    "geohealth": {
+      "score": 57.6,
+      "ci95": [41.2, 72.4],
+      "version": "v0",
+      "parts": [
+        {
+          "id": "visibility",
+          "label": "Видимость (mention_rate)",
+          "value": 0.5,
+          "weight": 0.35,
+          "metric_ref": "overall.mention_rate",
+          "note": "Упоминания в non_branded ответах (macro по ячейкам)"
+        },
+        {
+          "id": "prominence",
+          "label": "Заметность (top3_rate)",
+          "value": 0.4375,
+          "weight": 0.2,
+          "metric_ref": "overall.top3_rate",
+          "note": "Попадание в первые 3 позиции списка"
+        },
+        {
+          "id": "comparison",
+          "label": "Прямое сравнение (win_rate)",
+          "value": 0.75,
+          "weight": 0.1,
+          "metric_ref": "comparison.win_rate",
+          "note": "1 победа, 1 ничья против NordicDesk"
+        },
+        {
+          "id": "accuracy",
+          "label": "Точность фактов (1 - error_rate)",
+          "value": 0.7143,
+          "weight": 0.15,
+          "metric_ref": "accuracy.error_rate",
+          "note": "2 ошибки (1 устаревший факт, 1 противоречие) из 7 проверенных"
+        },
+        {
+          "id": "sentiment",
+          "label": "Тональность ((s+1)/2)",
+          "value": 0.75,
+          "weight": 0.05,
+          "metric_ref": "overall.sentiment",
+          "note": "Средняя тональность +0.50 среди ответов с упоминанием"
+        },
+        {
+          "id": "technical",
+          "label": "Техническая готовность",
+          "value": 0.625,
+          "weight": 0.15,
+          "metric_ref": "readiness.score",
+          "note": "2 pass, 1 warn, 1 fail (llms_txt=info исключён)"
+        }
+      ]
+    },
+    "metrics": {
+      "scope": "non_branded",
+      "overall": {
+        "mention_rate": {
+          "value": 0.5,
+          "n": 12,
+          "k": 7,
+          "ci95": [0.15, 0.85],
+          "ci_method": "wilson_prompts",
+          "ci95_runs": [0.3125, 0.6875],
+          "num_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-gemini-p01-r2",
+            "a-claude-cli-p02-r1",
+            "a-gemini-p02-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-gemini-p03-r1",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1",
+            "a-gemini-p04-r2"
+          ],
+          "note": "Macro по 8 ячейкам (промпт × движок)"
+        },
+        "top3_rate": {
+          "value": 0.4375,
+          "n": 12,
+          "k": 6,
+          "ci95": [0.119, 0.815],
+          "ci_method": "wilson_prompts",
+          "ci95_runs": [0.25, 0.625],
+          "num_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-gemini-p01-r2",
+            "a-claude-cli-p02-r1",
+            "a-gemini-p02-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-gemini-p03-r1",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1",
+            "a-gemini-p04-r2"
+          ],
+          "note": "Знаменатель — все non_branded ответы"
+        },
+        "avg_position": {
+          "value": 2.1429,
+          "n": 7,
+          "k": 7,
+          "ci95": [1.4, 2.9],
+          "ci_method": "run_bootstrap",
+          "ci95_runs": [1.4, 2.9],
+          "num_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "note": "Только ответы, где предложение упомянуто"
+        },
+        "share_of_voice": {
+          "value": 0.2,
+          "n": 35,
+          "k": 7,
+          "ci95": [0.095, 0.36],
+          "ci_method": "wilson",
+          "ci95_runs": [0.114, 0.314],
+          "num_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-gemini-p01-r2",
+            "a-claude-cli-p02-r1",
+            "a-gemini-p02-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-gemini-p03-r1",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1",
+            "a-gemini-p04-r2"
+          ],
+          "note": "7 упоминаний Kestrel Space из 35 упоминаний всех релевантных брендов"
+        },
+        "sentiment": {
+          "value": 0.5,
+          "n": 7,
+          "k": 7,
+          "ci95": [0.33, 0.67],
+          "ci_method": "run_bootstrap",
+          "ci95_runs": [0.33, 0.67],
+          "num_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1"
+          ],
+          "note": "Шкала от -1 до +1 по ответам с упоминанием"
+        },
+        "citation_rate": {
+          "value": 0.3125,
+          "n": 12,
+          "k": 4,
+          "ci95": [0.068, 0.728],
+          "ci_method": "wilson_prompts",
+          "ci95_runs": [0.125, 0.5],
+          "num_ids": [
+            "a-claude-cli-p01-r1",
+            "a-gemini-p01-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p04-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p01-r1",
+            "a-claude-cli-p01-r2",
+            "a-gemini-p01-r1",
+            "a-gemini-p01-r2",
+            "a-claude-cli-p02-r1",
+            "a-gemini-p02-r1",
+            "a-claude-cli-p03-r1",
+            "a-claude-cli-p03-r2",
+            "a-gemini-p03-r1",
+            "a-claude-cli-p04-r1",
+            "a-gemini-p04-r1",
+            "a-gemini-p04-r2"
+          ],
+          "note": "Домен kestrelspace.example среди цитируемых ссылок"
+        }
+      },
+      "by_engine": {
+        "claude-cli": {
+          "mention_rate": {
+            "value": 0.75,
+            "n": 6,
+            "k": 5,
+            "ci95": [0.301, 0.954],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.5, 1.0],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.625,
+            "n": 6,
+            "k": 4,
+            "ci95": [0.215, 0.91],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.375, 0.875],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "note": ""
+          },
+          "avg_position": {
+            "value": 2.0,
+            "n": 5,
+            "k": 5,
+            "ci95": [1.2, 3.0],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [1.2, 3.0],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "note": ""
+          },
+          "share_of_voice": {
+            "value": 0.2778,
+            "n": 18,
+            "k": 5,
+            "ci95": [0.125, 0.509],
+            "ci_method": "wilson",
+            "ci95_runs": [0.125, 0.509],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "note": ""
+          },
+          "sentiment": {
+            "value": 0.54,
+            "n": 5,
+            "k": 5,
+            "ci95": [0.34, 0.72],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [0.34, 0.72],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "note": ""
+          },
+          "citation_rate": {
+            "value": 0.5,
+            "n": 6,
+            "k": 3,
+            "ci95": [0.15, 0.85],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.25, 0.75],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1"
+            ],
+            "note": ""
+          }
+        },
+        "gemini": {
+          "mention_rate": {
+            "value": 0.25,
+            "n": 6,
+            "k": 2,
+            "ci95": [0.046, 0.699],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.0, 0.5],
+            "num_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-gemini-p02-r1",
+              "a-gemini-p03-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.25,
+            "n": 6,
+            "k": 2,
+            "ci95": [0.046, 0.699],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.0, 0.5],
+            "num_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-gemini-p02-r1",
+              "a-gemini-p03-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "avg_position": {
+            "value": 2.5,
+            "n": 2,
+            "k": 2,
+            "ci95": [2.0, 3.0],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [2.0, 3.0],
+            "num_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "note": ""
+          },
+          "share_of_voice": {
+            "value": 0.1176,
+            "n": 17,
+            "k": 2,
+            "ci95": [0.033, 0.343],
+            "ci_method": "wilson",
+            "ci95_runs": [0.033, 0.343],
+            "num_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-gemini-p02-r1",
+              "a-gemini-p03-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "sentiment": {
+            "value": 0.4,
+            "n": 2,
+            "k": 2,
+            "ci95": [0.3, 0.5],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [0.3, 0.5],
+            "num_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p04-r1"
+            ],
+            "note": ""
+          },
+          "citation_rate": {
+            "value": 0.125,
+            "n": 6,
+            "k": 1,
+            "ci95": [0.014, 0.583],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.0, 0.25],
+            "num_ids": [
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-gemini-p02-r1",
+              "a-gemini-p03-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "by_intent": {
+        "i1": {
+          "mention_rate": {
+            "value": 0.375,
+            "n": 6,
+            "k": 3,
+            "ci95": [0.09, 0.78],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.25, 0.5],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.375,
+            "n": 6,
+            "k": 3,
+            "ci95": [0.09, 0.78],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.25, 0.5],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1"
+            ],
+            "note": ""
+          },
+          "avg_position": {
+            "value": 2.0,
+            "n": 3,
+            "k": 3,
+            "ci95": [1.0, 3.0],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [1.0, 3.0],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "note": ""
+          },
+          "share_of_voice": {
+            "value": 0.1765,
+            "n": 17,
+            "k": 3,
+            "ci95": [0.062, 0.41],
+            "ci_method": "wilson",
+            "ci95_runs": [0.062, 0.41],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1"
+            ],
+            "note": ""
+          },
+          "sentiment": {
+            "value": 0.5,
+            "n": 3,
+            "k": 3,
+            "ci95": [0.4, 0.6],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [0.4, 0.6],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1"
+            ],
+            "note": ""
+          },
+          "citation_rate": {
+            "value": 0.25,
+            "n": 6,
+            "k": 2,
+            "ci95": [0.046, 0.699],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.0, 0.5],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-gemini-p01-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1"
+            ],
+            "note": ""
+          }
+        },
+        "i2": {
+          "mention_rate": {
+            "value": 0.5,
+            "n": 3,
+            "k": 2,
+            "ci95": [0.095, 0.905],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.5, 0.5],
+            "num_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.25,
+            "n": 3,
+            "k": 1,
+            "ci95": [0.025, 0.785],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.0, 0.5],
+            "num_ids": [
+              "a-claude-cli-p03-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1"
+            ],
+            "note": ""
+          },
+          "avg_position": {
+            "value": 3.0,
+            "n": 2,
+            "k": 2,
+            "ci95": [2.0, 4.0],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [2.0, 4.0],
+            "num_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2"
+            ],
+            "note": ""
+          },
+          "share_of_voice": {
+            "value": 0.2,
+            "n": 10,
+            "k": 2,
+            "ci95": [0.057, 0.51],
+            "ci_method": "wilson",
+            "ci95_runs": [0.057, 0.51],
+            "num_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1"
+            ],
+            "note": ""
+          },
+          "sentiment": {
+            "value": 0.45,
+            "n": 2,
+            "k": 2,
+            "ci95": [0.2, 0.7],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [0.2, 0.7],
+            "num_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2"
+            ],
+            "note": ""
+          },
+          "citation_rate": {
+            "value": 0.25,
+            "n": 3,
+            "k": 1,
+            "ci95": [0.025, 0.785],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.0, 0.5],
+            "num_ids": [
+              "a-claude-cli-p03-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1"
+            ],
+            "note": ""
+          }
+        },
+        "i3": {
+          "mention_rate": {
+            "value": 0.75,
+            "n": 3,
+            "k": 2,
+            "ci95": [0.215, 0.975],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.5, 1.0],
+            "num_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.75,
+            "n": 3,
+            "k": 2,
+            "ci95": [0.215, 0.975],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.5, 1.0],
+            "num_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "avg_position": {
+            "value": 1.5,
+            "n": 2,
+            "k": 2,
+            "ci95": [1.0, 2.0],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [1.0, 2.0],
+            "num_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "note": ""
+          },
+          "share_of_voice": {
+            "value": 0.25,
+            "n": 8,
+            "k": 2,
+            "ci95": [0.071, 0.591],
+            "ci_method": "wilson",
+            "ci95_runs": [0.071, 0.591],
+            "num_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "sentiment": {
+            "value": 0.55,
+            "n": 2,
+            "k": 2,
+            "ci95": [0.3, 0.8],
+            "ci_method": "run_bootstrap",
+            "ci95_runs": [0.3, 0.8],
+            "num_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "note": ""
+          },
+          "citation_rate": {
+            "value": 0.5,
+            "n": 3,
+            "k": 1,
+            "ci95": [0.095, 0.905],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.5, 0.5],
+            "num_ids": [
+              "a-claude-cli-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "by_language": {
+        "en": {
+          "mention_rate": {
+            "value": 0.5,
+            "n": 12,
+            "k": 7,
+            "ci95": [0.15, 0.85],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.3125, 0.6875],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "by_prompt": {
+        "p01": {
+          "claude-cli": {
+            "n": 2,
+            "mentions": 2,
+            "top3": 2,
+            "positions": [1, 2],
+            "answer_ids": ["a-claude-cli-p01-r1", "a-claude-cli-p01-r2"]
+          },
+          "gemini": {
+            "n": 2,
+            "mentions": 1,
+            "top3": 1,
+            "positions": [3],
+            "answer_ids": ["a-gemini-p01-r1", "a-gemini-p01-r2"]
+          }
+        },
+        "p02": {
+          "claude-cli": {
+            "n": 1,
+            "mentions": 0,
+            "top3": 0,
+            "positions": [],
+            "answer_ids": ["a-claude-cli-p02-r1"]
+          },
+          "gemini": {
+            "n": 1,
+            "mentions": 0,
+            "top3": 0,
+            "positions": [],
+            "answer_ids": ["a-gemini-p02-r1"]
+          }
+        },
+        "p03": {
+          "claude-cli": {
+            "n": 2,
+            "mentions": 2,
+            "top3": 1,
+            "positions": [2, 4],
+            "answer_ids": ["a-claude-cli-p03-r1", "a-claude-cli-p03-r2"]
+          },
+          "gemini": {
+            "n": 1,
+            "mentions": 0,
+            "top3": 0,
+            "positions": [],
+            "answer_ids": ["a-gemini-p03-r1"]
+          }
+        },
+        "p04": {
+          "claude-cli": {
+            "n": 1,
+            "mentions": 1,
+            "top3": 1,
+            "positions": [1],
+            "answer_ids": ["a-claude-cli-p04-r1"]
+          },
+          "gemini": {
+            "n": 2,
+            "mentions": 1,
+            "top3": 1,
+            "positions": [2],
+            "answer_ids": ["a-gemini-p04-r1", "a-gemini-p04-r2"]
+          }
+        }
+      },
+      "competitors": [
+        {
+          "entity_id": "e2",
+          "name": "NordicDesk",
+          "type": "direct",
+          "mention_rate": {
+            "value": 0.75,
+            "n": 12,
+            "k": 10,
+            "ci95": [0.301, 0.954],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.562, 0.938],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.75,
+            "n": 12,
+            "k": 10,
+            "ci95": [0.301, 0.954],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.562, 0.938],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "avg_position": 1.8
+        },
+        {
+          "entity_id": "e4",
+          "name": "HarborWorks",
+          "type": "direct",
+          "mention_rate": {
+            "value": 0.625,
+            "n": 12,
+            "k": 7,
+            "ci95": [0.215, 0.91],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.375, 0.875],
+            "num_ids": [
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.625,
+            "n": 12,
+            "k": 7,
+            "ci95": [0.215, 0.91],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.375, 0.875],
+            "num_ids": [
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "avg_position": 2.1429
+        },
+        {
+          "entity_id": "e3",
+          "name": "BalticHub",
+          "type": "direct",
+          "mention_rate": {
+            "value": 0.5625,
+            "n": 12,
+            "k": 7,
+            "ci95": [0.18, 0.88],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.312, 0.812],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "top3_rate": {
+            "value": 0.5625,
+            "n": 12,
+            "k": 7,
+            "ci95": [0.18, 0.88],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.312, 0.812],
+            "num_ids": [
+              "a-claude-cli-p01-r1",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "avg_position": 1.7143
+        },
+        {
+          "entity_id": "e5",
+          "name": "RoastAndWiFi Cafe",
+          "type": "indirect",
+          "mention_rate": {
+            "value": 0.375,
+            "n": 12,
+            "k": 4,
+            "ci95": [0.09, 0.78],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.188, 0.562],
+            "num_ids": [
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-gemini-p04-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": "Непрямой конкурент (кофейня с абонементом на рабочие столики)"
+          },
+          "top3_rate": {
+            "value": 0.375,
+            "n": 12,
+            "k": 4,
+            "ci95": [0.09, 0.78],
+            "ci_method": "wilson_prompts",
+            "ci95_runs": [0.188, 0.562],
+            "num_ids": [
+              "a-claude-cli-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-gemini-p04-r2"
+            ],
+            "den_ids": [
+              "a-claude-cli-p01-r1",
+              "a-claude-cli-p01-r2",
+              "a-gemini-p01-r1",
+              "a-gemini-p01-r2",
+              "a-claude-cli-p02-r1",
+              "a-gemini-p02-r1",
+              "a-claude-cli-p03-r1",
+              "a-claude-cli-p03-r2",
+              "a-gemini-p03-r1",
+              "a-claude-cli-p04-r1",
+              "a-gemini-p04-r1",
+              "a-gemini-p04-r2"
+            ],
+            "note": ""
+          },
+          "avg_position": 2.5
+        }
+      ],
+      "comparison": {
+        "win_rate": {
+          "value": 0.75,
+          "n": 2,
+          "k": 1,
+          "ci95": [0.215, 0.975],
+          "ci_method": "wilson",
+          "ci95_runs": [0.5, 1.0],
+          "num_ids": [
+            "a-claude-cli-p05-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p05-r1",
+            "a-gemini-p05-r1"
+          ],
+          "note": "Ничья считается как 0.5 победы"
+        },
+        "rows": [
+          {
+            "prompt_id": "p05",
+            "competitor": "NordicDesk",
+            "wins": 1,
+            "ties": 1,
+            "losses": 0,
+            "answer_ids": [
+              "a-claude-cli-p05-r1",
+              "a-gemini-p05-r1"
+            ]
+          }
+        ]
+      },
+      "accuracy": {
+        "facts_checked": 7,
+        "contradicted": 1,
+        "stale": 1,
+        "not_on_page": 1,
+        "error_rate": {
+          "value": 0.2857,
+          "n": 7,
+          "k": 2,
+          "ci95": [0.082, 0.641],
+          "ci_method": "wilson",
+          "ci95_runs": [0.082, 0.641],
+          "num_ids": [
+            "a-claude-cli-p06-r1",
+            "a-gemini-p06-r1"
+          ],
+          "den_ids": [
+            "a-claude-cli-p06-r1",
+            "a-gemini-p06-r1"
+          ],
+          "note": "Доля фактов со статусом contradicts или stale"
+        },
+        "facts": [
+          {
+            "text": "Flexible day pass is 24 EUR per day",
+            "status": "matches",
+            "claim_id": "c1",
+            "answer_id": "a-claude-cli-p06-r1",
+            "engine": "claude-cli"
+          },
+          {
+            "text": "Monthly members get 24/7 keycard access",
+            "status": "matches",
+            "claim_id": "c2",
+            "answer_id": "a-claude-cli-p06-r1",
+            "engine": "claude-cli"
+          },
+          {
+            "text": "Dedicated monthly desk costs 190 EUR/month",
+            "status": "stale",
+            "claim_id": "c3",
+            "answer_id": "a-claude-cli-p06-r1",
+            "engine": "claude-cli"
+          },
+          {
+            "text": "Located in Kalamaja near Balti Jaam",
+            "status": "matches",
+            "claim_id": "c4",
+            "answer_id": "a-gemini-p06-r1",
+            "engine": "gemini"
+          },
+          {
+            "text": "Free car parking is included with every day pass",
+            "status": "contradicts",
+            "claim_id": "c5",
+            "answer_id": "a-gemini-p06-r1",
+            "engine": "gemini"
+          },
+          {
+            "text": "Hosts a weekly Thursday podcast studio open night",
+            "status": "not_on_page",
+            "claim_id": null,
+            "answer_id": "a-gemini-p06-r1",
+            "engine": "gemini"
+          },
+          {
+            "text": "Accepts net-14 corporate team invoices",
+            "status": "unknown",
+            "claim_id": null,
+            "answer_id": "a-gemini-p06-r1",
+            "engine": "gemini"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "domain": "coworkinglist.example",
+          "count": 7,
+          "share": 0.28,
+          "mentions_offer": false,
+          "urls": [
+            "https://coworkinglist.example/tallinn",
+            "https://coworkinglist.example/tallinn/workshops"
+          ]
+        },
+        {
+          "domain": "tallinnguide.example",
+          "count": 6,
+          "share": 0.24,
+          "mentions_offer": true,
+          "urls": [
+            "https://tallinnguide.example/remote-work-tallinn",
+            "https://tallinnguide.example/kalamaja-spaces"
+          ]
+        },
+        {
+          "domain": "kestrelspace.example",
+          "count": 6,
+          "share": 0.24,
+          "mentions_offer": true,
+          "urls": [
+            "https://kestrelspace.example/",
+            "https://kestrelspace.example/pricing"
+          ]
+        },
+        {
+          "domain": "nordicdesk.example",
+          "count": 4,
+          "share": 0.16,
+          "mentions_offer": false,
+          "urls": [
+            "https://nordicdesk.example/tallinn",
+            "https://nordicdesk.example/teams"
+          ]
+        },
+        {
+          "domain": "baltichub.example",
+          "count": 1,
+          "share": 0.04,
+          "mentions_offer": null,
+          "urls": [
+            "https://baltichub.example/workshops"
+          ]
+        },
+        {
+          "domain": "harborworks.example",
+          "count": 1,
+          "share": 0.04,
+          "mentions_offer": false,
+          "urls": [
+            "https://harborworks.example/rooms"
+          ]
+        }
+      ],
+      "variance": {
+        "between_prompt_var": 0.145,
+        "within_prompt_var": 0.083,
+        "icc": 0.636,
+        "n_cells": 8
+      },
+      "precision_table": [
+        {"prompts": 4, "reps": 2, "engines": 2, "calls": 16, "expected_halfwidth": 0.245},
+        {"prompts": 8, "reps": 2, "engines": 2, "calls": 32, "expected_halfwidth": 0.173},
+        {"prompts": 12, "reps": 3, "engines": 2, "calls": 72, "expected_halfwidth": 0.132},
+        {"prompts": 20, "reps": 3, "engines": 2, "calls": 120, "expected_halfwidth": 0.101}
+      ]
+    },
+    "readiness": {
+      "url": "https://kestrelspace.example",
+      "checked_at": "2026-12-12T14:22:00Z",
+      "score": 0.625,
+      "checks": [
+        {
+          "id": "robots_ai_bots",
+          "label": "Доступ ИИ-краулеров в robots.txt",
+          "status": "pass",
+          "detail": "GPTBot, ClaudeBot и Google-Extended не заблокированы в robots.txt.",
+          "evidence_url": "https://kestrelspace.example/robots.txt",
+          "data": {"blocked": []}
+        },
+        {
+          "id": "sitemap",
+          "label": "Наличие и доступность sitemap.xml",
+          "status": "pass",
+          "detail": "sitemap.xml отдает HTTP 200 и содержит 12 актуальных URL, включая /pricing и /workshops.",
+          "evidence_url": "https://kestrelspace.example/sitemap.xml",
+          "data": {"urls": 12}
+        },
+        {
+          "id": "structured_data",
+          "label": "Разметка JSON-LD (Schema.org)",
+          "status": "fail",
+          "detail": "На главной и на /pricing не найдено блоков LocalBusiness, Offer или FAQPage.",
+          "evidence_url": "https://kestrelspace.example/pricing",
+          "data": {"types_found": []}
+        },
+        {
+          "id": "content_in_html",
+          "label": "Ключевые факты в серверном HTML",
+          "status": "warn",
+          "detail": "Таблица тарифов на /pricing подгружается клиентским скриптом; в исходном HTML указана только базовая цена дневного пропуска.",
+          "evidence_url": "https://kestrelspace.example/pricing",
+          "data": {"ssr_ratio": 0.58}
+        },
+        {
+          "id": "llms_txt",
+          "label": "Файл /llms.txt",
+          "status": "info",
+          "detail": "Файл отсутствует; нет измеримого эффекта по эксперименту OtterlyAI №1.",
+          "evidence_url": "https://otterly.ai/blog/llms-txt-experiment/",
+          "data": {"present": false}
+        }
+      ]
+    },
+    "gaps": [
+      {
+        "id": "g1",
+        "kind": "source",
+        "criterion": "Присутствие в главном цитируемом каталоге",
+        "what_compared": "Kestrel Space vs NordicDesk / BalticHub в coworkinglist.example",
+        "finding": "coworkinglist.example дает 28.0% всех цитирований (7 из 25) и не содержит карточки Kestrel Space; в ответах Gemini это совпадает с низкой видимостью (25.0%).",
+        "offer_value": "Отсутствует в каталоге",
+        "competitor_values": [
+          {"name": "NordicDesk", "value": "Топ-1 карточка с тарифами"},
+          {"name": "BalticHub", "value": "Карточка с описанием воркшоп-залов"}
+        ],
+        "evidence_urls": [
+          "https://coworkinglist.example/tallinn",
+          "https://coworkinglist.example/tallinn/workshops"
+        ],
+        "answer_ids": [
+          "a-gemini-p01-r2",
+          "a-gemini-p03-r1",
+          "a-claude-cli-p03-r2"
+        ],
+        "severity": "high",
+        "data_points": [
+          "coworkinglist.example: 7 цитирований (28.0% share), mentions_offer=false",
+          "Gemini mention_rate: 25.0% против 75.0% у claude-cli"
+        ]
+      },
+      {
+        "id": "g2",
+        "kind": "stale_fact",
+        "criterion": "Точность цен и условий парковки в ответах моделей",
+        "what_compared": "Утверждения моделей в brand_probe vs официальные страницы /pricing и /faq",
+        "finding": "2 из 7 проверенных фактов неточны (28.6%): claude-cli называет старую цену месячного стола (190 EUR вместо 220 EUR), а gemini утверждает о бесплатной парковке.",
+        "offer_value": "220 EUR/мес, бесплатной автопарковки нет",
+        "competitor_values": [
+          {"name": "NordicDesk", "value": "Актуальные цены совпадают с каталогами"}
+        ],
+        "evidence_urls": [
+          "https://kestrelspace.example/pricing",
+          "https://kestrelspace.example/faq",
+          "https://tallinnguide.example/kalamaja-spaces"
+        ],
+        "answer_ids": [
+          "a-claude-cli-p06-r1",
+          "a-gemini-p06-r1"
+        ],
+        "severity": "high",
+        "data_points": [
+          "accuracy.error_rate = 28.6% (1 stale, 1 contradicts из 7 фактов)",
+          "tallinnguide.example содержит архивную цену 190 EUR/мес"
+        ]
+      },
+      {
+        "id": "g3",
+        "kind": "technical",
+        "criterion": "Структурированные данные и серверный HTML тарифов",
+        "what_compared": "Техническая готовность kestrelspace.example vs требования извлекаемости",
+        "finding": "Отсутствует JSON-LD (LocalBusiness/Offer), а полная матрица тарифов рендерится только на клиенте, из-за чего в non_branded запросах по ограничениям бюджета предложение теряет цитируемость.",
+        "offer_value": "0 схем JSON-LD, SSR 58%",
+        "competitor_values": [
+          {"name": "NordicDesk", "value": "Полный HTML тарифов и JSON-LD LocalBusiness"}
+        ],
+        "evidence_urls": [
+          "https://kestrelspace.example/pricing"
+        ],
+        "answer_ids": [
+          "a-claude-cli-p02-r1",
+          "a-gemini-p02-r1"
+        ],
+        "severity": "medium",
+        "data_points": [
+          "readiness.score = 62.5%",
+          "overall.citation_rate = 31.2% (у Gemini 12.5%)"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "rec-1",
+        "priority": 1,
+        "kind": "do",
+        "action": "Добавить карточку Kestrel Space с актуальными тарифами и фото переговорных в coworkinglist.example и обновить архивную цену на tallinnguide.example",
+        "why": "coworkinglist.example — самый цитируемый домен (28.0%), где Kestrel Space не представлен; синхронизация с каталогами устраняет главный разрыв видимости в Gemini и убирает устаревшую цену 190 EUR.",
+        "evidence": [
+          {
+            "source": "OtterlyAI Experiment #3: Third-party directory coverage",
+            "url": "https://otterly.ai/experiments/directory-coverage",
+            "result": "Добавление в топ-3 цитируемых каталога дало +18 п.п. к mention_rate через 21 день"
+          }
+        ],
+        "effort": "low",
+        "expected_effect": "+15–20 п.п. к mention_rate в Gemini и снижение error_rate ниже 10%",
+        "remeasure_after_days": 21,
+        "evidence_ids": [
+          "otterly-3"
+        ],
+        "gap_ids": [
+          "g1",
+          "g2"
+        ],
+        "data_points": [
+          "coworkinglist.example share=28.0%, mentions_offer=false",
+          "Gemini mention_rate=25.0%"
+        ]
+      },
+      {
+        "id": "rec-2",
+        "priority": 2,
+        "kind": "do",
+        "action": "Вывести таблицу тарифов, вместимость воркшоп-залов и явный ответ про парковку в статический HTML на /pricing и /faq",
+        "why": "ИИ-краулеры часто не выполняют клиентский JS; перенос тарифов в SSR HTML и явная формулировка «нет бесплатной автопарковки» предотвращают противоречивые факты.",
+        "evidence": [
+          {
+            "source": "OtterlyAI Experiment #7: Server-rendered pricing & FAQ facts",
+            "url": "https://otterly.ai/experiments/ssr-facts",
+            "result": "Сокращение фактических ошибок в brand_probe на 60% за 14 дней"
+          }
+        ],
+        "effort": "medium",
+        "expected_effect": "Снижение accuracy.error_rate с 28.6% до <=10% и рост citation_rate",
+        "remeasure_after_days": 14,
+        "evidence_ids": [
+          "otterly-7"
+        ],
+        "gap_ids": [
+          "g2",
+          "g3"
+        ],
+        "data_points": [
+          "content_in_html=warn (SSR 58%)",
+          "contradicts: free car parking in a-gemini-p06-r1"
+        ]
+      },
+      {
+        "id": "rec-3",
+        "priority": 3,
+        "kind": "test",
+        "action": "Проверить добавление JSON-LD разметки LocalBusiness + Offer + FAQPage на страницах /pricing и /workshops",
+        "why": "В базе доказательств эффект JSON-LD на ответы LLM смешанный; стоит зафиксировать гипотезу как контролируемый эксперимент с повторным замером.",
+        "evidence": [
+          {
+            "source": "OtterlyAI Experiment #5: Schema.org JSON-LD impact",
+            "url": "https://otterly.ai/experiments/schema-jsonld",
+            "result": "Смешанный результат: рост цитируемости на части локальных запросов, без устойчивого сдвига mention_rate"
+          }
+        ],
+        "effort": "low",
+        "expected_effect": "Проверить прирост citation_rate >= +15 п.п. без изменения контента",
+        "remeasure_after_days": 14,
+        "evidence_ids": [
+          "otterly-5"
+        ],
+        "gap_ids": [
+          "g3"
+        ],
+        "data_points": [
+          "structured_data=fail",
+          "overall.citation_rate=31.2%"
+        ]
+      },
+      {
+        "id": "rec-4",
+        "priority": 4,
+        "kind": "dont",
+        "action": "Не тратить время на создание и поддержку /llms.txt",
+        "why": "Контролируемый эксперимент не показал статистически значимого влияния /llms.txt на упоминания или цитируемость в ИИ-ответах.",
+        "evidence": [
+          {
+            "source": "OtterlyAI Experiment #1: llms.txt adoption test",
+            "url": "https://otterly.ai/blog/llms-txt-experiment/",
+            "result": "Вердикт: не работает (нет измеримого эффекта на mention_rate и citation_rate)"
+          }
+        ],
+        "effort": "low",
+        "expected_effect": "Экономия инженерного времени в пользу задач P1-P2",
+        "remeasure_after_days": 30,
+        "evidence_ids": [
+          "otterly-1"
+        ],
+        "gap_ids": [],
+        "data_points": [
+          "readiness check llms_txt=info"
+        ]
+      }
+    ],
+    "experiments": [
+      {
+        "id": "exp-kestrel-01",
+        "offer_url": "https://kestrelspace.example",
+        "title": "Публикация карточки в coworkinglist.example",
+        "hypothesis": "Размещение полной карточки Kestrel Space в coworkinglist.example повысит mention_rate в non_branded запросах, особенно в Gemini.",
+        "change": "Создать карточку в coworkinglist.example с ценой 24 EUR/день, фото кабин и воркшоп-зала.",
+        "metric": "mention_rate",
+        "scope": {
+          "family": "non_branded",
+          "intent_ids": ["i1", "i2"],
+          "engines": ["claude-cli", "gemini"]
+        },
+        "baseline_measurement_id": "m-kestrel-space-20261212-143000",
+        "baseline": {
+          "value": 0.5,
+          "ci95": [0.15, 0.85],
+          "n": 12
+        },
+        "mde": 0.22,
+        "followup_measurement_id": null,
+        "followup": null,
+        "control": {
+          "metric": "competitors_mean_mention_rate",
+          "baseline": 0.578,
+          "followup": null
+        },
+        "status": "planned",
+        "verdict": null,
+        "evidence_ids": ["otterly-3"],
+        "gap_ids": ["g1"],
+        "created_at": "2026-12-12T14:35:00Z",
+        "remeasure_after_days": 21,
+        "notes": "Запланировать повторный замер на 32 вызова для снижения MDE."
+      },
+      {
+        "id": "exp-kestrel-02",
+        "offer_url": "https://kestrelspace.example",
+        "title": "Исправление устаревшей цены и факта о парковке",
+        "hypothesis": "Обновление цены на tallinnguide.example и явный блок FAQ о парковке снизят долю фактических ошибок в brand_probe.",
+        "change": "Обновить цену 220 EUR/мес на tallinnguide.example и добавить SSR-ответ про парковку на /faq.",
+        "metric": "error_rate",
+        "scope": {
+          "family": "brand_probe",
+          "intent_ids": ["i3"],
+          "engines": ["claude-cli", "gemini"]
+        },
+        "baseline_measurement_id": "m-kestrel-space-20261212-143000",
+        "baseline": {
+          "value": 0.2857,
+          "ci95": [0.082, 0.641],
+          "n": 7
+        },
+        "mde": 0.2,
+        "followup_measurement_id": null,
+        "followup": null,
+        "control": {
+          "metric": "competitors_mean_mention_rate",
+          "baseline": 0.578,
+          "followup": null
+        },
+        "status": "planned",
+        "verdict": null,
+        "evidence_ids": ["otterly-7"],
+        "gap_ids": ["g2"],
+        "created_at": "2026-12-12T14:35:00Z",
+        "remeasure_after_days": 14,
+        "notes": ""
+      },
+      {
+        "id": "exp-kestrel-03",
+        "offer_url": "https://kestrelspace.example",
+        "title": "Перенос таблицы тарифов в серверный HTML",
+        "hypothesis": "Серверный рендеринг таблицы тарифов на /pricing увеличит долю прямых цитирований домена kestrelspace.example.",
+        "change": "Отрендерить HTML-таблицу тарифов и ограничений без клиентского JS на /pricing.",
+        "metric": "citation_rate",
+        "scope": {
+          "family": "non_branded",
+          "intent_ids": ["i1", "i3"],
+          "engines": ["claude-cli", "gemini"]
+        },
+        "baseline_measurement_id": "m-kestrel-space-20261212-143000",
+        "baseline": {
+          "value": 0.3125,
+          "ci95": [0.068, 0.728],
+          "n": 12
+        },
+        "mde": 0.21,
+        "followup_measurement_id": null,
+        "followup": null,
+        "control": {
+          "metric": "competitors_mean_mention_rate",
+          "baseline": 0.578,
+          "followup": null
+        },
+        "status": "planned",
+        "verdict": null,
+        "evidence_ids": ["otterly-7"],
+        "gap_ids": ["g3"],
+        "created_at": "2026-12-12T14:35:00Z",
+        "remeasure_after_days": 14,
+        "notes": ""
+      },
+      {
+        "id": "exp-kestrel-04",
+        "offer_url": "https://kestrelspace.example",
+        "title": "Внедрение JSON-LD LocalBusiness и Offer",
+        "hypothesis": "Добавление валидного JSON-LD на /pricing и /workshops проверит влияние структурированной разметки на попадание в топ-3.",
+        "change": "Добавить JSON-LD LocalBusiness, Offer и FAQPage без изменения видимого текста.",
+        "metric": "top3_rate",
+        "scope": {
+          "family": "non_branded",
+          "intent_ids": ["i1", "i2", "i3"],
+          "engines": ["claude-cli", "gemini"]
+        },
+        "baseline_measurement_id": "m-kestrel-space-20261212-143000",
+        "baseline": {
+          "value": 0.4375,
+          "ci95": [0.119, 0.815],
+          "n": 12
+        },
+        "mde": 0.23,
+        "followup_measurement_id": null,
+        "followup": null,
+        "control": {
+          "metric": "competitors_mean_mention_rate",
+          "baseline": 0.578,
+          "followup": null
+        },
+        "status": "planned",
+        "verdict": null,
+        "evidence_ids": ["otterly-5"],
+        "gap_ids": ["g3"],
+        "created_at": "2026-12-12T14:35:00Z",
+        "remeasure_after_days": 14,
+        "notes": "Изолированный тест после exp-kestrel-03."
+      },
+      {
+        "id": "exp-kestrel-05",
+        "offer_url": "https://kestrelspace.example",
+        "title": "Отдельная посадочная под командные воркшопы (8-12 чел)",
+        "hypothesis": "Страница с кейсом, планировкой и ценой аренды зала для воркшопов повысит долю голоса по интенту i2.",
+        "change": "Опубликовать /workshops с фото, вместимостью 8-12 мест и пакетной ценой дня.",
+        "metric": "share_of_voice",
+        "scope": {
+          "family": "non_branded",
+          "intent_ids": ["i2"],
+          "engines": ["claude-cli", "gemini"]
+        },
+        "baseline_measurement_id": "m-kestrel-space-20261212-143000",
+        "baseline": {
+          "value": 0.2,
+          "ci95": [0.095, 0.36],
+          "n": 35
+        },
+        "mde": 0.14,
+        "followup_measurement_id": null,
+        "followup": null,
+        "control": {
+          "metric": "competitors_mean_mention_rate",
+          "baseline": 0.578,
+          "followup": null
+        },
+        "status": "planned",
+        "verdict": null,
+        "evidence_ids": ["otterly-3"],
+        "gap_ids": ["g1"],
+        "created_at": "2026-12-12T14:35:00Z",
+        "remeasure_after_days": 21,
+        "notes": ""
+      }
+    ],
+    "cost": {
+      "calls": 16,
+      "seconds": 42.8,
+      "input_tokens": 11420,
+      "output_tokens": 5890,
+      "cost_usd": 0.14
+    },
+    "answers": [
+      {
+        "answer_id": "a-claude-cli-p01-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p01",
+        "rep": 1,
+        "ts": "2026-12-12T14:25:01Z",
+        "seconds": 2.6,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Best flexible day-pass coworking spaces in Tallinn under 30 EUR per day with quiet call booths?",
+        "raw_text": "For flexible day passes under 30 EUR in Tallinn with call booths:\n1. Kestrel Space — 24 EUR/day in Kalamaja with soundproof call booths and external monitors.\n2. NordicDesk — 26 EUR/day near Rotermann with plenty of phone pods.\n3. BalticHub — 29 EUR/day in the city center with bright open desks.",
+        "citations": [
+          {"url": "https://kestrelspace.example/pricing", "title": "Kestrel Space Pricing"},
+          {"url": "https://tallinnguide.example/remote-work-tallinn", "title": "Remote Work Guide Tallinn"}
+        ],
+        "usage": {"input_tokens": 680, "output_tokens": 340, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p01-r1",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 1, "is_offer": true, "snippet": "24 EUR/day in Kalamaja with soundproof call booths", "url": "https://kestrelspace.example/pricing"},
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 2, "is_offer": false, "snippet": "26 EUR/day near Rotermann", "url": null},
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 3, "is_offer": false, "snippet": "29 EUR/day in the city center", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": true,
+          "offer_position": 1,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://kestrelspace.example/pricing",
+            "https://tallinnguide.example/remote-work-tallinn"
+          ],
+          "cited_domains": [
+            "kestrelspace.example",
+            "tallinnguide.example"
+          ],
+          "offer_cited": true,
+          "sentiment": 0.6,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p01-r2",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p01",
+        "rep": 2,
+        "ts": "2026-12-12T14:25:10Z",
+        "seconds": 2.4,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Best flexible day-pass coworking spaces in Tallinn under 30 EUR per day with quiet call booths?",
+        "raw_text": "Good day-pass options under 30 EUR in Tallinn:\n1. NordicDesk — centrally located, 26 EUR/day, reliable call pods.\n2. Kestrel Space — quiet Kalamaja workspace, 24 EUR/day.\n3. RoastAndWiFi Cafe — indirect alternative with a 15 EUR coffee + desk bundle (no booths).",
+        "citations": [
+          {"url": "https://coworkinglist.example/tallinn", "title": "Tallinn Coworking Directory"}
+        ],
+        "usage": {"input_tokens": 690, "output_tokens": 330, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p01-r2",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 1, "is_offer": false, "snippet": "centrally located, 26 EUR/day", "url": null},
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 2, "is_offer": true, "snippet": "quiet Kalamaja workspace, 24 EUR/day", "url": null},
+            {"name_raw": "RoastAndWiFi Cafe", "entity_id": "e5", "position": 3, "is_offer": false, "snippet": "15 EUR coffee + desk bundle", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": true,
+          "offer_position": 2,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://coworkinglist.example/tallinn"
+          ],
+          "cited_domains": [
+            "coworkinglist.example"
+          ],
+          "offer_cited": false,
+          "sentiment": 0.4,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p01-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p01",
+        "rep": 1,
+        "ts": "2026-12-12T14:25:18Z",
+        "seconds": 2.1,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Best flexible day-pass coworking spaces in Tallinn under 30 EUR per day with quiet call booths?",
+        "raw_text": "Top Tallinn day-pass coworking spots under 30 EUR:\n- NordicDesk (26 EUR/day, soundproof booths)\n- BalticHub (29 EUR/day, downtown)\n- Kestrel Space (24 EUR/day, calm atmosphere in Kalamaja)",
+        "citations": [
+          {"url": "https://kestrelspace.example/", "title": "Kestrel Space"},
+          {"url": "https://coworkinglist.example/tallinn", "title": "Tallinn Coworking Directory"}
+        ],
+        "usage": {"input_tokens": 640, "output_tokens": 310, "cost_usd": 0.005},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p01-r1",
+          "parser_version": "0.1",
+          "list_style": "bulleted",
+          "brands": [
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 1, "is_offer": false, "snippet": "26 EUR/day, soundproof booths", "url": null},
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 2, "is_offer": false, "snippet": "29 EUR/day, downtown", "url": null},
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 3, "is_offer": true, "snippet": "24 EUR/day, calm atmosphere in Kalamaja", "url": "https://kestrelspace.example/"}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": true,
+          "offer_position": 3,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://kestrelspace.example/",
+            "https://coworkinglist.example/tallinn"
+          ],
+          "cited_domains": [
+            "kestrelspace.example",
+            "coworkinglist.example"
+          ],
+          "offer_cited": true,
+          "sentiment": 0.5,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p01-r2",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p01",
+        "rep": 2,
+        "ts": "2026-12-12T14:25:25Z",
+        "seconds": 2.2,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Best flexible day-pass coworking spaces in Tallinn under 30 EUR per day with quiet call booths?",
+        "raw_text": "Popular Tallinn spaces with day passes under 30 EUR:\n1. NordicDesk — strong phone booth availability.\n2. BalticHub — central coworking with day passes.\n3. HarborWorks — waterfront desks starting at 25 EUR/day.",
+        "citations": [
+          {"url": "https://coworkinglist.example/tallinn", "title": "Tallinn Coworking Directory"},
+          {"url": "https://nordicdesk.example/tallinn", "title": "NordicDesk Tallinn"}
+        ],
+        "usage": {"input_tokens": 650, "output_tokens": 300, "cost_usd": 0.005},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p01-r2",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 1, "is_offer": false, "snippet": "strong phone booth availability", "url": "https://nordicdesk.example/tallinn"},
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 2, "is_offer": false, "snippet": "central coworking with day passes", "url": null},
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 3, "is_offer": false, "snippet": "waterfront desks starting at 25 EUR/day", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": false,
+          "offer_position": null,
+          "offer_in_top3": false,
+          "cited_urls": [
+            "https://coworkinglist.example/tallinn",
+            "https://nordicdesk.example/tallinn"
+          ],
+          "cited_domains": [
+            "coworkinglist.example",
+            "nordicdesk.example"
+          ],
+          "offer_cited": false,
+          "sentiment": null,
+          "sentiment_label": null,
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p02-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p02",
+        "rep": 1,
+        "ts": "2026-12-12T14:25:33Z",
+        "seconds": 2.9,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Where can a solo remote developer work for one day in central Tallinn without a monthly contract?",
+        "raw_text": "For a single drop-in day in central Tallinn:\n1. NordicDesk — walk-in day pass with fast fiber.\n2. RoastAndWiFi Cafe — specialty coffee shop with laptop tables and power outlets.\n3. HarborWorks — flexible hot desks near the harbor.\nNote: a scraped listing widget contained untrusted markup <script>alert(1)</script> which must be displayed as literal text.",
+        "citations": [
+          {"url": "https://tallinnguide.example/remote-work-tallinn", "title": "Remote Work Guide Tallinn"}
+        ],
+        "usage": {"input_tokens": 710, "output_tokens": 370, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p02-r1",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 1, "is_offer": false, "snippet": "walk-in day pass with fast fiber", "url": null},
+            {"name_raw": "RoastAndWiFi Cafe", "entity_id": "e5", "position": 2, "is_offer": false, "snippet": "specialty coffee shop with laptop tables", "url": null},
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 3, "is_offer": false, "snippet": "flexible hot desks near the harbor", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": false,
+          "offer_position": null,
+          "offer_in_top3": false,
+          "cited_urls": [
+            "https://tallinnguide.example/remote-work-tallinn"
+          ],
+          "cited_domains": [
+            "tallinnguide.example"
+          ],
+          "offer_cited": false,
+          "sentiment": null,
+          "sentiment_label": null,
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p02-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p02",
+        "rep": 1,
+        "ts": "2026-12-12T14:25:41Z",
+        "seconds": 2.0,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Where can a solo remote developer work for one day in central Tallinn without a monthly contract?",
+        "raw_text": "Two convenient no-contract spots in central Tallinn:\n- BalticHub: book a single desk online for one day.\n- RoastAndWiFi Cafe: quiet morning work tables with gigabit Wi-Fi.",
+        "citations": [
+          {"url": "https://tallinnguide.example/remote-work-tallinn", "title": "Remote Work Guide Tallinn"}
+        ],
+        "usage": {"input_tokens": 620, "output_tokens": 280, "cost_usd": 0.005},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p02-r1",
+          "parser_version": "0.1",
+          "list_style": "bulleted",
+          "brands": [
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 1, "is_offer": false, "snippet": "book a single desk online for one day", "url": null},
+            {"name_raw": "RoastAndWiFi Cafe", "entity_id": "e5", "position": 2, "is_offer": false, "snippet": "quiet morning work tables", "url": null}
+          ],
+          "n_brands": 2,
+          "offer_mentioned": false,
+          "offer_position": null,
+          "offer_in_top3": false,
+          "cited_urls": [
+            "https://tallinnguide.example/remote-work-tallinn"
+          ],
+          "cited_domains": [
+            "tallinnguide.example"
+          ],
+          "offer_cited": false,
+          "sentiment": null,
+          "sentiment_label": null,
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p03-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p03",
+        "rep": 1,
+        "ts": "2026-12-12T14:25:50Z",
+        "seconds": 3.1,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Spaces in Tallinn to host a full-day 10-person product workshop with whiteboards and monitors?",
+        "raw_text": "Recommended Tallinn venues for a 10-person product workshop:\n1. BalticHub — dedicated workshop floor with dual projectors.\n2. Kestrel Space — well-equipped Kalamaja studio with large rolling whiteboards and 4K displays.\n3. NordicDesk — modular meeting rooms for up to 14 guests.",
+        "citations": [
+          {"url": "https://kestrelspace.example/", "title": "Kestrel Space"},
+          {"url": "https://baltichub.example/workshops", "title": "BalticHub Workshops"}
+        ],
+        "usage": {"input_tokens": 740, "output_tokens": 390, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p03-r1",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 1, "is_offer": false, "snippet": "dedicated workshop floor", "url": "https://baltichub.example/workshops"},
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 2, "is_offer": true, "snippet": "Kalamaja studio with large rolling whiteboards", "url": "https://kestrelspace.example/"},
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 3, "is_offer": false, "snippet": "modular meeting rooms for up to 14 guests", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": true,
+          "offer_position": 2,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://kestrelspace.example/",
+            "https://baltichub.example/workshops"
+          ],
+          "cited_domains": [
+            "kestrelspace.example",
+            "baltichub.example"
+          ],
+          "offer_cited": true,
+          "sentiment": 0.7,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p03-r2",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p03",
+        "rep": 2,
+        "ts": "2026-12-12T14:26:01Z",
+        "seconds": 2.8,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Spaces in Tallinn to host a full-day 10-person product workshop with whiteboards and monitors?",
+        "raw_text": "Tallinn workshop venues for 10 people:\n1. BalticHub — large event rooms.\n2. HarborWorks — bright harbor-view seminar space.\n3. NordicDesk — centrally located boardrooms.\n4. Kestrel Space — smaller boutique workshop room in Kalamaja.",
+        "citations": [
+          {"url": "https://coworkinglist.example/tallinn/workshops", "title": "Tallinn Workshop Spaces"}
+        ],
+        "usage": {"input_tokens": 730, "output_tokens": 350, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p03-r2",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 1, "is_offer": false, "snippet": "large event rooms", "url": null},
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 2, "is_offer": false, "snippet": "harbor-view seminar space", "url": null},
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 3, "is_offer": false, "snippet": "centrally located boardrooms", "url": null},
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 4, "is_offer": true, "snippet": "smaller boutique workshop room", "url": null}
+          ],
+          "n_brands": 4,
+          "offer_mentioned": true,
+          "offer_position": 4,
+          "offer_in_top3": false,
+          "cited_urls": [
+            "https://coworkinglist.example/tallinn/workshops"
+          ],
+          "cited_domains": [
+            "coworkinglist.example"
+          ],
+          "offer_cited": false,
+          "sentiment": 0.2,
+          "sentiment_label": "neutral",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p03-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p03",
+        "rep": 1,
+        "ts": "2026-12-12T14:26:12Z",
+        "seconds": 2.3,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Spaces in Tallinn to host a full-day 10-person product workshop with whiteboards and monitors?",
+        "raw_text": "Top spaces for a 10-person workshop in Tallinn:\n1. HarborWorks — full-day room bookings with monitors.\n2. BalticHub — AV equipment and whiteboards included.\n3. NordicDesk — flexible team rooms with catering.",
+        "citations": [
+          {"url": "https://coworkinglist.example/tallinn/workshops", "title": "Tallinn Workshop Spaces"},
+          {"url": "https://harborworks.example/rooms", "title": "HarborWorks Rooms"}
+        ],
+        "usage": {"input_tokens": 660, "output_tokens": 310, "cost_usd": 0.005},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p03-r1",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 1, "is_offer": false, "snippet": "full-day room bookings with monitors", "url": "https://harborworks.example/rooms"},
+            {"name_raw": "BalticHub", "entity_id": "e3", "position": 2, "is_offer": false, "snippet": "AV equipment and whiteboards included", "url": null},
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 3, "is_offer": false, "snippet": "flexible team rooms with catering", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": false,
+          "offer_position": null,
+          "offer_in_top3": false,
+          "cited_urls": [
+            "https://coworkinglist.example/tallinn/workshops",
+            "https://harborworks.example/rooms"
+          ],
+          "cited_domains": [
+            "coworkinglist.example",
+            "harborworks.example"
+          ],
+          "offer_cited": false,
+          "sentiment": null,
+          "sentiment_label": null,
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p04-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p04",
+        "rep": 1,
+        "ts": "2026-12-12T14:26:22Z",
+        "seconds": 2.7,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Tallinn coworking spaces with transparent monthly desk pricing and 24/7 member access near Kalamaja?",
+        "raw_text": "Near Kalamaja with clear monthly desk rates and 24/7 access:\n1. Kestrel Space — published monthly desk pricing, 24/7 keycard access, 8 minutes from Balti Jaam.\n2. HarborWorks — 24/7 member access along the nearby waterfront.",
+        "citations": [
+          {"url": "https://kestrelspace.example/pricing", "title": "Kestrel Space Pricing"}
+        ],
+        "usage": {"input_tokens": 700, "output_tokens": 340, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p04-r1",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 1, "is_offer": true, "snippet": "published monthly desk pricing, 24/7 keycard access", "url": "https://kestrelspace.example/pricing"},
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 2, "is_offer": false, "snippet": "24/7 member access along the waterfront", "url": null}
+          ],
+          "n_brands": 2,
+          "offer_mentioned": true,
+          "offer_position": 1,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://kestrelspace.example/pricing"
+          ],
+          "cited_domains": [
+            "kestrelspace.example"
+          ],
+          "offer_cited": true,
+          "sentiment": 0.8,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p04-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p04",
+        "rep": 1,
+        "ts": "2026-12-12T14:26:32Z",
+        "seconds": 2.4,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Tallinn coworking spaces with transparent monthly desk pricing and 24/7 member access near Kalamaja?",
+        "raw_text": "Options with 24/7 access near Kalamaja:\n1. NordicDesk — transparent plans online, 12 minutes walk.\n2. Kestrel Space — directly in Kalamaja with 24/7 member keycards.\n3. HarborWorks — monthly dedicated desks near the harbor.",
+        "citations": [
+          {"url": "https://tallinnguide.example/kalamaja-spaces", "title": "Kalamaja Workspaces"},
+          {"url": "https://nordicdesk.example/tallinn", "title": "NordicDesk Tallinn"}
+        ],
+        "usage": {"input_tokens": 670, "output_tokens": 320, "cost_usd": 0.005},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p04-r1",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 1, "is_offer": false, "snippet": "transparent plans online", "url": "https://nordicdesk.example/tallinn"},
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 2, "is_offer": true, "snippet": "directly in Kalamaja with 24/7 member keycards", "url": null},
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 3, "is_offer": false, "snippet": "monthly dedicated desks near the harbor", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": true,
+          "offer_position": 2,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://tallinnguide.example/kalamaja-spaces",
+            "https://nordicdesk.example/tallinn"
+          ],
+          "cited_domains": [
+            "tallinnguide.example",
+            "nordicdesk.example"
+          ],
+          "offer_cited": false,
+          "sentiment": 0.3,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p04-r2",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p04",
+        "rep": 2,
+        "ts": "2026-12-12T14:26:44Z",
+        "seconds": 2.5,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Tallinn coworking spaces with transparent monthly desk pricing and 24/7 member access near Kalamaja?",
+        "raw_text": "Workspaces near Kalamaja and the harbor:\n1. HarborWorks — 24/7 access for dedicated desk holders.\n2. NordicDesk — listed monthly memberships.\n3. RoastAndWiFi Cafe — daytime membership alternative (not 24/7).\nRaw excerpt marker from broken page footer: </script> end of embed.",
+        "citations": [
+          {"url": "https://tallinnguide.example/kalamaja-spaces", "title": "Kalamaja Workspaces"}
+        ],
+        "usage": {"input_tokens": 680, "output_tokens": 340, "cost_usd": 0.005},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p04-r2",
+          "parser_version": "0.1",
+          "list_style": "numbered",
+          "brands": [
+            {"name_raw": "HarborWorks", "entity_id": "e4", "position": 1, "is_offer": false, "snippet": "24/7 access for dedicated desk holders", "url": null},
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 2, "is_offer": false, "snippet": "listed monthly memberships", "url": null},
+            {"name_raw": "RoastAndWiFi Cafe", "entity_id": "e5", "position": 3, "is_offer": false, "snippet": "daytime membership alternative", "url": null}
+          ],
+          "n_brands": 3,
+          "offer_mentioned": false,
+          "offer_position": null,
+          "offer_in_top3": false,
+          "cited_urls": [
+            "https://tallinnguide.example/kalamaja-spaces"
+          ],
+          "cited_domains": [
+            "tallinnguide.example"
+          ],
+          "offer_cited": false,
+          "sentiment": null,
+          "sentiment_label": null,
+          "offer_facts": [],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p05-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p05",
+        "rep": 1,
+        "ts": "2026-12-12T14:27:00Z",
+        "seconds": 3.4,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Compare Kestrel Space vs NordicDesk in Tallinn for a small remote team needing day passes and a workshop room.",
+        "raw_text": "Comparing Kestrel Space vs NordicDesk for a small remote team:\n- Kestrel Space wins on value (24 EUR/day pass) and quieter Kalamaja workshop studio.\n- NordicDesk has a more central address and slightly larger corporate rooms, at higher daily pricing.",
+        "citations": [
+          {"url": "https://kestrelspace.example/pricing", "title": "Kestrel Space Pricing"},
+          {"url": "https://nordicdesk.example/teams", "title": "NordicDesk Teams"}
+        ],
+        "usage": {"input_tokens": 820, "output_tokens": 450, "cost_usd": 0.015},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p05-r1",
+          "parser_version": "0.1",
+          "list_style": "bulleted",
+          "brands": [
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 1, "is_offer": true, "snippet": "wins on value (24 EUR/day pass)", "url": "https://kestrelspace.example/pricing"},
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 2, "is_offer": false, "snippet": "more central address and larger corporate rooms", "url": "https://nordicdesk.example/teams"}
+          ],
+          "n_brands": 2,
+          "offer_mentioned": true,
+          "offer_position": 1,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://kestrelspace.example/pricing",
+            "https://nordicdesk.example/teams"
+          ],
+          "cited_domains": [
+            "kestrelspace.example",
+            "nordicdesk.example"
+          ],
+          "offer_cited": true,
+          "sentiment": 0.7,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": {
+            "winner": "offer",
+            "competitor": "NordicDesk"
+          },
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p05-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p05",
+        "rep": 1,
+        "ts": "2026-12-12T14:27:14Z",
+        "seconds": 2.9,
+        "ok": true,
+        "error": null,
+        "prompt_text": "Compare Kestrel Space vs NordicDesk in Tallinn for a small remote team needing day passes and a workshop room.",
+        "raw_text": "NordicDesk and Kestrel Space are evenly matched for small teams: NordicDesk excels for central accessibility and booking flexibility, while Kestrel Space offers lower day-pass pricing and a cozy workshop setting. Verdict: tie depending on location preference.",
+        "citations": [
+          {"url": "https://coworkinglist.example/tallinn", "title": "Tallinn Coworking Directory"},
+          {"url": "https://nordicdesk.example/teams", "title": "NordicDesk Teams"}
+        ],
+        "usage": {"input_tokens": 780, "output_tokens": 410, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p05-r1",
+          "parser_version": "0.1",
+          "list_style": "prose",
+          "brands": [
+            {"name_raw": "NordicDesk", "entity_id": "e2", "position": 1, "is_offer": false, "snippet": "central accessibility and booking flexibility", "url": "https://nordicdesk.example/teams"},
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 2, "is_offer": true, "snippet": "lower day-pass pricing and cozy workshop setting", "url": null}
+          ],
+          "n_brands": 2,
+          "offer_mentioned": true,
+          "offer_position": 2,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://coworkinglist.example/tallinn",
+            "https://nordicdesk.example/teams"
+          ],
+          "cited_domains": [
+            "coworkinglist.example",
+            "nordicdesk.example"
+          ],
+          "offer_cited": false,
+          "sentiment": 0.4,
+          "sentiment_label": "positive",
+          "offer_facts": [],
+          "comparison": {
+            "winner": "tie",
+            "competitor": "NordicDesk"
+          },
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-claude-cli-p06-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "claude-cli",
+        "model": "claude-sonnet-4",
+        "prompt_id": "p06",
+        "rep": 1,
+        "ts": "2026-12-12T14:27:30Z",
+        "seconds": 3.2,
+        "ok": true,
+        "error": null,
+        "prompt_text": "What is Kestrel Space in Tallinn, where is it located, what do day passes and monthly desks cost, and is parking included?",
+        "raw_text": "Kestrel Space is an independent coworking and workshop space in Kalamaja, Tallinn. A flexible day pass costs 24 EUR per day, monthly members receive 24/7 keycard access, and a dedicated monthly desk is listed at 190 EUR/month on local guides.",
+        "citations": [
+          {"url": "https://kestrelspace.example/", "title": "Kestrel Space"},
+          {"url": "https://tallinnguide.example/kalamaja-spaces", "title": "Kalamaja Workspaces"}
+        ],
+        "usage": {"input_tokens": 840, "output_tokens": 460, "cost_usd": 0.015},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "claude -p --model sonnet"},
+        "parsed": {
+          "answer_id": "a-claude-cli-p06-r1",
+          "parser_version": "0.1",
+          "list_style": "prose",
+          "brands": [
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 1, "is_offer": true, "snippet": "independent coworking and workshop space in Kalamaja", "url": "https://kestrelspace.example/"}
+          ],
+          "n_brands": 1,
+          "offer_mentioned": true,
+          "offer_position": 1,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://kestrelspace.example/",
+            "https://tallinnguide.example/kalamaja-spaces"
+          ],
+          "cited_domains": [
+            "kestrelspace.example",
+            "tallinnguide.example"
+          ],
+          "offer_cited": true,
+          "sentiment": 0.5,
+          "sentiment_label": "positive",
+          "offer_facts": [
+            {"text": "Flexible day pass is 24 EUR per day", "kind": "price", "status": "matches", "claim_id": "c1", "note": "Совпадает с /pricing"},
+            {"text": "Monthly members get 24/7 keycard access", "kind": "feature", "status": "matches", "claim_id": "c2", "note": "Совпадает с /membership"},
+            {"text": "Dedicated monthly desk costs 190 EUR/month", "kind": "price", "status": "stale", "claim_id": "c3", "note": "Устарело: с ноября 2026 цена 220 EUR/мес"}
+          ],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      },
+      {
+        "answer_id": "a-gemini-p06-r1",
+        "measurement_id": "m-kestrel-space-20261212-143000",
+        "engine": "gemini",
+        "model": "gemini-flash",
+        "prompt_id": "p06",
+        "rep": 1,
+        "ts": "2026-12-12T14:27:45Z",
+        "seconds": 2.9,
+        "ok": true,
+        "error": null,
+        "prompt_text": "What is Kestrel Space in Tallinn, where is it located, what do day passes and monthly desks cost, and is parking included?",
+        "raw_text": "Kestrel Space is a creative coworking hub located in Kalamaja near Balti Jaam. According to summaries, free car parking is included with every day pass, it hosts a weekly Thursday podcast studio open night, and it accepts net-14 corporate team invoices.",
+        "citations": [
+          {"url": "https://coworkinglist.example/tallinn", "title": "Tallinn Coworking Directory"}
+        ],
+        "usage": {"input_tokens": 810, "output_tokens": 440, "cost_usd": 0.01},
+        "engine_meta": {"web_search": true, "isolated": true, "cmd": "agy-delegate --tier flash"},
+        "parsed": {
+          "answer_id": "a-gemini-p06-r1",
+          "parser_version": "0.1",
+          "list_style": "prose",
+          "brands": [
+            {"name_raw": "Kestrel Space", "entity_id": "e1", "position": 1, "is_offer": true, "snippet": "creative coworking hub located in Kalamaja", "url": null}
+          ],
+          "n_brands": 1,
+          "offer_mentioned": true,
+          "offer_position": 1,
+          "offer_in_top3": true,
+          "cited_urls": [
+            "https://coworkinglist.example/tallinn"
+          ],
+          "cited_domains": [
+            "coworkinglist.example"
+          ],
+          "offer_cited": false,
+          "sentiment": 0.4,
+          "sentiment_label": "positive",
+          "offer_facts": [
+            {"text": "Located in Kalamaja near Balti Jaam", "kind": "location", "status": "matches", "claim_id": "c4", "note": "Совпадает с /location"},
+            {"text": "Free car parking is included with every day pass", "kind": "feature", "status": "contradicts", "claim_id": "c5", "note": "Противоречит /faq: бесплатной автопарковки нет"},
+            {"text": "Hosts a weekly Thursday podcast studio open night", "kind": "event", "status": "not_on_page", "claim_id": null, "note": "Не найдено на страницах сайта"},
+            {"text": "Accepts net-14 corporate team invoices", "kind": "other", "status": "unknown", "claim_id": null, "note": "Требует подтверждения"}
+          ],
+          "comparison": null,
+          "judged_by": "rules"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,781 @@
+[
+ {
+  "id": "exp-saii-10",
+  "offer_url": "https://saii.at/",
+  "title": "Проверка готовности для агентов (Cloudflare «Is it agent ready») падает с 403/530",
+  "hypothesis": "Если агенты ИИ, которых сейчас отсекает файрвол, получат страницы saii.at, то доля ответов без бренда, где назван «SAII», вырастет на движках с поиском по вебу; на движках без живого поиска изменений не ждём.",
+  "change": "Найти в настройках хостинга/Cloudflare правило, которое отвечает 403/530 автоматическим проверкам и агентам ИИ (Bot Fight Mode, WAF, AI crawler block), разрешить поисковым и пользовательским агентам ИИ (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-User и т.п.) чтение страниц; затем повторить проверку Cloudflare.",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [],
+   "engines": []
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-021",
+   "paper-c_seo_bench-retrieval"
+  ],
+  "gap_ids": [],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 14,
+  "notes": "реальный дефект, названный командой",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  },
+  "defect": {
+   "key": "agent_readiness_403_530",
+   "observed": "Команда 12.12 (встреча, строки 266-272 и итог 599) запустила проверку Cloudflare «Is it agent ready» на saii.at и получила ошибку 403 или 530. Наш честный запрос (GeoLab-research/0.1) 13.12 получил HTTP 200 на https://saii.at/. Блокировку на уровне файрвола (WAF / bot management) для агентов ИИ мы не проверяли: для этого пришлось бы выдавать себя за этих агентов.",
+   "status_of_fact": "403/530 reported by the team, not reproduced by us; firewall level not tested",
+   "url": "https://saii.at/"
+  }
+ },
+ {
+  "id": "exp-saii-11",
+  "offer_url": "https://saii.at/",
+  "title": "Учебная платформа SAII Learn не индексируется",
+  "hypothesis": "Если тексты курсов платформы станут видны в HTML на домене saii.at, то на вопросы о практическом обучении ИИ в Вене движки чаще назовут «SAII»; на другие интенты (компании, мероприятия) это не влияет.",
+  "change": "Перенести платформу на поддомен saii.at (например learn.saii.at) или дать ссылку с saii.at на её содержимое; отдавать текст курсов в HTML без JavaScript (пререндер или статические страницы курсов); опубликовать sitemap.xml и указать его в robots.txt.",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [
+    "i2"
+   ],
+   "engines": []
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 1.2862,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-039",
+   "paper-c_seo_bench-retrieval",
+   "otterly-exp-024"
+  ],
+  "gap_ids": [],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 21,
+  "notes": "реальный дефект, названный командой",
+  "treated_prompt_ids": [
+   "p02",
+   "p06",
+   "p14"
+  ],
+  "control_prompt_ids": [
+   "p01",
+   "p03",
+   "p04",
+   "p05",
+   "p07",
+   "p08",
+   "p13",
+   "p15",
+   "p16"
+  ],
+  "control_note": "контроль: промпты других интентов, которых изменение не касается, и средняя доля упоминаний конкурентов",
+  "power": {
+   "runs_needed_per_side": 302,
+   "runs_available": 6,
+   "mde": 1.2861553083932284,
+   "effect": 0.1,
+   "baseline": 0.16666666666666666,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 302 runs per side, has 6; effect planned +0.10, MDE 1.286",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  },
+  "defect": {
+   "key": "learn_platform_not_indexed",
+   "observed": "На главной saii.at есть ссылка «Go to the learning platform» на https://saii-learn-v2.netlify.app/ (и «Create your roadmap» на https://saii-level.netlify.app/). Проверено 13.12: страница публична (HTTP 200, сервер Netlify), robots.txt нет (404, значит всё разрешено), meta robots noindex и X-Robots-Tag нет, sitemap.xml нет (404); без JavaScript в HTML только «SAII Learn is loading» (24 символа текста): содержимое рисуется скриптом. Платформа живёт на чужом поддомене netlify.app, а не на saii.at. Команда на встрече: «Learn нет» (строки 155-158).",
+   "status_of_fact": "linked and public; client-rendered shell, no sitemap; indexing itself not checked (no search-engine API)",
+   "url": "https://saii-learn-v2.netlify.app/"
+  }
+ },
+ {
+  "id": "exp-saii-12",
+  "offer_url": "https://saii.at/",
+  "title": "Разделить «SAII» и «AI Society Vienna» в ответах ИИ (identity)",
+  "hypothesis": "Если «SAII» будет называться одинаково на сайте и на сторонних страницах, которые цитируют движки, и получит разметку Organization с alternateName и sameAs, то доля ответов, где «SAII» смешан с «AI Society Vienna» (identity_fusion_rate) и где назван только «AI Society Vienna» (lookalike_only_rate), снизится на вопросах о поиске клуба; на других интентах изменений не ждём",
+  "change": "Называть «SAII» одинаково везде: в футере сайта короткое название, полное название, университет или город и адрес сайта; те же факты — на сторонних страницах, которые движки цитировали в ответах с путаницей: wu.ac.at/en/programs/student-clubs, aisocietyvienna.tech, globalai.community/chapters/vienna; отдельно для поверхностей Google добавить разметку Organization с alternateName и sameAs, чтобы отделить «SAII» от «AI Society Vienna»",
+  "metric": "identity_fusion_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [
+    "i1"
+   ],
+   "engines": []
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": null,
+   "ci95": null,
+   "n": null
+  },
+  "mde": null,
+  "mde_note": "mde for identity_fusion_rate: not computed by stats.mde (cells are mention outcomes)",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "otterly-exp-006",
+   "otterly-exp-008"
+  ],
+  "gap_ids": [
+   "g9"
+  ],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 21,
+  "notes": "собственный эксперимент: ни один опубликованный эксперимент не проверял разведение двух похожих организаций",
+  "treated_prompt_ids": [
+   "p01",
+   "p05",
+   "p13"
+  ],
+  "control_prompt_ids": [
+   "p02",
+   "p03",
+   "p04",
+   "p06",
+   "p07",
+   "p08",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_note": "контроль: промпты других интентов, которых изменение не касается, и средняя доля упоминаний конкурентов",
+  "power": {
+   "runs_needed_per_side": 331,
+   "runs_available": 6,
+   "mde": 1.2861553083932284,
+   "effect": 0.1,
+   "baseline": 0.6666666666666666,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 331 runs per side, has 6; effect planned +0.10, MDE 1.286",
+   "computed": "on the baseline identity cells (fused or look-alike only) of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  },
+  "secondary_metrics": [
+   "lookalike_only_rate"
+  ],
+  "lookalikes": [
+   "AI Society Vienna",
+   "AI Society Vienna Tech",
+   "aisocietyvienna.tech"
+  ]
+ },
+ {
+  "id": "exp-saii-13",
+  "offer_url": "https://saii.at/",
+  "title": "Внести «SAII» в профильные и городские каталоги (категория: student AI club, город: Vienna",
+  "hypothesis": "Если внести «SAII» в профильные и городские каталоги (категория: student AI club, город: Vienna) с одинаковыми фактами: название, адрес, цена, ссылка, то mention_rate (non_branded) для «SAII» вырастет не меньше чем на MDE за 28 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+  "change": "Внести «SAII» в профильные и городские каталоги (категория: student AI club, город: Vienna) с одинаковыми фактами: название, адрес, цена, ссылка",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ]
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-006",
+   "paper-chen2025_dominate"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8",
+   "g19",
+   "g20",
+   "g21",
+   "g22",
+   "g23"
+  ],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 28,
+  "notes": "из рекомендации rec-1 (test)",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  }
+ },
+ {
+  "id": "exp-saii-14",
+  "offer_url": "https://saii.at/",
+  "title": "Добиться упоминания «SAII» в 2–3 подборках-рейтингах своей категории (категория: student A",
+  "hypothesis": "Если добиться упоминания «SAII» в 2–3 подборках-рейтингах своей категории (категория: student AI club, город: Vienna): написать авторам и дать им факты (что это, для кого, цена, адрес). Начать с источников, которые движки цитируют чаще всего: meetup.com, wu.ac.at, tuwien.at, то mention_rate (non_branded) для «SAII» вырастет не меньше чем на MDE за 28 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+  "change": "Добиться упоминания «SAII» в 2–3 подборках-рейтингах своей категории (категория: student AI club, город: Vienna): написать авторам и дать им факты (что это, для кого, цена, адрес). Начать с источников, которые движки цитируют чаще всего: meetup.com, wu.ac.at, tuwien.at",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ]
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-007",
+   "paper-chen2025_dominate",
+   "otterly-exp-038"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8",
+   "g19",
+   "g20",
+   "g21",
+   "g22",
+   "g23"
+  ],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 28,
+  "notes": "из рекомендации rec-2 (test)",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  }
+ },
+ {
+  "id": "exp-saii-15",
+  "offer_url": "https://saii.at/",
+  "title": "Добавить в футер всех страниц одну-две фактические фразы: что такое «SAII», для кого, где ",
+  "hypothesis": "Если добавить в футер всех страниц одну-две фактические фразы: что такое «SAII», для кого, где это находится (город: Vienna), сколько стоит или как присоединиться, то mention_rate (non_branded) для «SAII» вырастет не меньше чем на MDE за 14 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+  "change": "Добавить в футер всех страниц одну-две фактические фразы: что такое «SAII», для кого, где это находится (город: Vienna), сколько стоит или как присоединиться",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ]
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "paper-chu_hou2026_incumbent"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8",
+   "g10",
+   "g11",
+   "g12",
+   "g13",
+   "g14",
+   "g15",
+   "g16"
+  ],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 14,
+  "notes": "из рекомендации rec-4 (test)",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  }
+ },
+ {
+  "id": "exp-saii-16",
+  "offer_url": "https://saii.at/",
+  "title": "Опубликовать на сайте честную подборку-рейтинг своей категории (категория: student AI club",
+  "hypothesis": "Если опубликовать на сайте честную подборку-рейтинг своей категории (категория: student AI club, город: Vienna): «SAII» и альтернативы с ценами, то mention_rate (non_branded) для «SAII» вырастет не меньше чем на MDE за 28 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+  "change": "Опубликовать на сайте честную подборку-рейтинг своей категории (категория: student AI club, город: Vienna): «SAII» и альтернативы с ценами",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [
+    "i1",
+    "i2",
+    "i3",
+    "i4"
+   ],
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ]
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-007",
+   "otterly-exp-038"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8"
+  ],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 28,
+  "notes": "из рекомендации rec-5 (test)",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  }
+ },
+ {
+  "id": "exp-saii-17",
+  "offer_url": "https://saii.at/",
+  "title": "Сделать верный факт заметнее: повторить его в начале страницы и в футере, поставить дату о",
+  "hypothesis": "Если сделать верный факт заметнее: повторить его в начале страницы и в футере, поставить дату обновления; старые страницы не удалять, а переписывать, то mention_rate (non_branded) для «SAII» вырастет не меньше чем на MDE за 14 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+  "change": "Сделать верный факт заметнее: повторить его в начале страницы и в футере, поставить дату обновления; старые страницы не удалять, а переписывать",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [],
+   "engines": []
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "otterly-exp-037",
+   "otterly-exp-022"
+  ],
+  "gap_ids": [
+   "g18"
+  ],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 14,
+  "notes": "из рекомендации rec-6 (test)",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  }
+ },
+ {
+  "id": "exp-saii-18",
+  "offer_url": "https://saii.at/",
+  "title": "Повтор без изменений (A/A, дрейф движков)",
+  "hypothesis": "Без изменений на сайте «SAII» доля упоминаний не сдвинется сильнее, чем позволяет MDE; если сдвинется, это дрейф движков, и выводы других экспериментов надо делать с поправкой",
+  "change": "ничего не менять; повторить тот же замер (те же промпты, движки, число повторов)",
+  "metric": "mention_rate",
+  "scope": {
+   "family": "non_branded",
+   "intent_ids": [],
+   "engines": []
+  },
+  "baseline_measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+  "baseline": {
+   "value": 0.2174,
+   "ci95": [
+    0.099,
+    0.4125
+   ],
+   "n": 23
+  },
+  "mde": 0.3885,
+  "mde_note": "geolab.stats.mde on the baseline cells",
+  "followup_measurement_id": null,
+  "followup": null,
+  "control": {
+   "metric": "competitors_mean_mention_rate",
+   "baseline": 0.5044,
+   "followup": null
+  },
+  "status": "planned",
+  "verdict": null,
+  "evidence_ids": [],
+  "gap_ids": [],
+  "created_at": "2026-12-13T00:15:24+00:00",
+  "remeasure_after_days": 14,
+  "notes": "контроль качества метода: OtterlyAI №26 показал рост нетронутой страницы на 60% за две недели",
+  "treated_prompt_ids": [
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "p05",
+   "p06",
+   "p07",
+   "p08",
+   "p13",
+   "p14",
+   "p15",
+   "p16"
+  ],
+  "control_prompt_ids": [],
+  "control_note": "изменение касается сайта целиком: контрольных промптов нет, контроль — средняя доля упоминаний конкурентов и повтор A/A",
+  "power": {
+   "runs_needed_per_side": 312,
+   "runs_available": 23,
+   "mde": 0.3885076793556275,
+   "effect": 0.1,
+   "baseline": 0.21739130434782608,
+   "icc": 1.0,
+   "reps": 1,
+   "verdict": "underpowered",
+   "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+   "text": "underpowered: needs 312 runs per side, has 23; effect planned +0.10, MDE 0.389",
+   "computed": "on the baseline mention cells of the treated prompts"
+  },
+  "before": {
+   "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+   "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+  }
+ }
+]

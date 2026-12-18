@@ -1,0 +1,454 @@
+{
+ "answer_id": "a-claude-cli-p40-r2",
+ "prompt_id": "p40",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Studierendenclubs an der WU Wien",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Studierendenclubs an der WU Wien: Die Übersicht der WU Student Clubs nennt zum Beispiel ELSA WU Wien, den Debattierklub und das TU Wien Space Team. Einen KI-Club habe ich dort nicht gesehen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 147,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 176,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Übersicht der WU Student Clubs",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Studierendenclubs an der WU Wien: Die Übersicht der WU Student Clubs nennt zum Beispiel ELSA WU Wien, den Debattierklub und das TU Wien Space Team. Einen KI-Club habe ich dort nicht gesehen.",
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "source": "bulleted",
+   "offset": 191,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der WU Student Clubs",
+   "entity_id": "e143",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Übersicht der WU Student Clubs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 202,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Universität Wien: Es gibt einen Leitfaden zum Umgang mit KI im Studium. Außerdem gibt es das Angebot u:ai für Studierende.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 390,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort ist die Veranstaltung AI:Advanced angekündigt. Sie war für den 3. März 2026 geplant und ist kein Verein.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 647,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:Advanced",
+   "entity_id": "e70",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort ist die Veranstaltung AI:Advanced angekündigt. Sie war für den 3. März 2026 geplant und ist kein Verein.",
+   "url": "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "source": "bulleted",
+   "offset": 689,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Studie der FHWien und der WKW",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Studie zu KI an Schulen und Hochschulen: Die Studie der FHWien und der WKW zeigt, dass die meisten Schüler und Studierenden KI mehrmals pro Woche nutzen.",
+   "url": "https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html",
+   "source": "bulleted",
+   "offset": 897,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der FHWien",
+   "entity_id": "e385",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Studie der FHWien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 905,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studienangebote",
+   "entity_id": null,
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Studienangebote: Eine Liste von KI-Studiengängen in Wien gibt es auch.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1115,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1361,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI",
+   "entity_id": null,
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Such auf den Seiten der TU Wien, der Uni Wien oder der WU nach Studierendeninitiativen zu KI oder Machine Learning.",
+   "url": null,
+   "source": "prose",
+   "offset": 1527,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 147,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://zid.univie.ac.at/informationen-fuer-studierende",
+  "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+  "https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html",
+  "https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien",
+  "https://www.leadersnet.at/news/92311"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "studieren.univie.ac.at",
+  "zid.univie.ac.at",
+  "tuwien.at",
+  "leadersnet.at",
+  "studieren-studium.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Studentenverein",
+   16
+  ],
+  [
+   "Wien",
+   35
+  ],
+  [
+   "KI Studentenverein",
+   73
+  ],
+  [
+   "Die Suche",
+   100
+  ],
+  [
+   "Angebote",
+   128
+  ],
+  [
+   "Studierendenclubs",
+   151
+  ],
+  [
+   "WU Wien",
+   176
+  ],
+  [
+   "Die",
+   187
+  ],
+  [
+   "Übersicht der WU Student Clubs",
+   192
+  ],
+  [
+   "Beispiel ELSA WU Wien",
+   278
+  ],
+  [
+   "Debattierklub",
+   305
+  ],
+  [
+   "TU Wien Space Team",
+   327
+  ],
+  [
+   "Einen KI-Club",
+   347
+  ],
+  [
+   "Universität Wien",
+   394
+  ],
+  [
+   "Es",
+   414
+  ],
+  [
+   "Leitfaden",
+   429
+  ],
+  [
+   "Umgang",
+   443
+  ],
+  [
+   "KI",
+   454
+  ],
+  [
+   "Studium",
+   460
+  ],
+  [
+   "Außerdem",
+   537
+  ],
+  [
+   "Angebot",
+   558
+  ],
+  [
+   "Studierende",
+   576
+  ],
+  [
+   "TU Wien",
+   651
+  ],
+  [
+   "Dort",
+   662
+  ],
+  [
+   "Veranstaltung",
+   675
+  ],
+  [
+   "AI",
+   690
+  ],
+  [
+   "Advanced",
+   693
+  ],
+  [
+   "Sie",
+   788
+  ],
+  [
+   "März",
+   807
+  ],
+  [
+   "Verein",
+   838
+  ],
+  [
+   "Studie",
+   850
+  ],
+  [
+   "KI",
+   860
+  ],
+  [
+   "Schulen",
+   866
+  ],
+  [
+   "Hochschulen",
+   878
+  ],
+  [
+   "Die",
+   893
+  ],
+  [
+   "Studie der FHWien",
+   898
+  ],
+  [
+   "WKW",
+   924
+  ],
+  [
+   "Schüler",
+   1060
+  ],
+  [
+   "Studierenden KI",
+   1072
+  ],
+  [
+   "Woche",
+   1101
+  ],
+  [
+   "Studienangebote",
+   1119
+  ],
+  [
+   "Eine",
+   1138
+  ],
+  [
+   "Liste",
+   1144
+  ],
+  [
+   "KI-Studiengängen",
+   1154
+  ],
+  [
+   "Wien",
+   1174
+  ],
+  [
+   "Falls",
+   1278
+  ],
+  [
+   "Verein",
+   1304
+  ],
+  [
+   "Wege",
+   1333
+  ],
+  [
+   "Frag",
+   1348
+  ],
+  [
+   "ÖH",
+   1361
+  ],
+  [
+   "Uni",
+   1371
+  ],
+  [
+   "Fachschaften",
+   1396
+  ],
+  [
+   "Initiativen",
+   1413
+  ],
+  [
+   "Such",
+   1437
+  ],
+  [
+   "Seiten der TU Wien",
+   1450
+  ],
+  [
+   "Uni Wien",
+   1474
+  ],
+  [
+   "WU",
+   1492
+  ],
+  [
+   "Studierendeninitiativen",
+   1500
+  ],
+  [
+   "KI",
+   1527
+  ],
+  [
+   "Machine Learning",
+   1535
+  ],
+  [
+   "Was",
+   1554
+  ],
+  [
+   "Ich",
+   1575
+  ],
+  [
+   "Verein",
+   1633
+  ],
+  [
+   "Verein",
+   1687
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

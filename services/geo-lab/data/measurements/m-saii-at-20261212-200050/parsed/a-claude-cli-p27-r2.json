@@ -1,0 +1,686 @@
+{
+ "answer_id": "a-claude-cli-p27-r2",
+ "prompt_id": "p27",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "TÜV SÜD Akademie Österreich",
+   "entity_id": "e40",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie Österreich: Offenes Seminar zu Copilot und ChatGPT ab 750 € netto pro Person. Für 15 Personen wären das etwa 11.000 €. Ein Inhouse-Angebot gibt es separat, den Preis habe ich nicht ge",
+   "url": "https://akademie.tuv.com/weiterbildungen/praktischer-einsatz-von-microsoft-copilot-und-chatgpt-im-unternehmen-32160965",
+   "source": "bulleted",
+   "offset": 573,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖPWZ",
+   "entity_id": "e57",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ÖPWZ: „KI kompakt für Anwender:innen“ mit AI Act, DSGVO und Kennzeichnungspflichten.",
+   "url": "https://www.opwz.com/programme/AI612435.pdf",
+   "source": "bulleted",
+   "offset": 964,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz & EU AI Act",
+   "entity_id": "e166",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Datenschutz & EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1110,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e59",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Haufe Akademie: ChatGPT und Copilot als Inhouse-Format.",
+   "url": "https://www.haufe-akademie.de/36148?slt=true",
+   "source": "bulleted",
+   "offset": 1278,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Selbstständige Trainer:innen anfragen. Sie sind oft günstiger als größere Anbieter. Das ist meine Erfahrung und kein Ergebnis der Suche. Eine Anlaufstelle ist die WKO Wien, die auch Beratungs- und Tra",
+   "url": "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "source": "numbered",
+   "offset": 1891,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2081,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zum Thema Datenschutz",
+   "entity_id": "e394",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Zum Thema Datenschutz",
+   "url": null,
+   "source": "headings",
+   "offset": 2279,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Microsoft Copilot",
+   "entity_id": "e186",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Microsoft Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2350,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT Team",
+   "entity_id": "e482",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "ChatGPT Team",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2369,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2382,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2537,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2555,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TÜV",
+   "entity_id": "e161",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Die Pflicht zur KI-Kompetenz nach Art. 4 AI Act gilt seit 2. Februar 2025. Laut TÜV sind 2–4 Stunden Grundlagenschulung ein üblicher Richtwert. Ein Halbtag passt dazu. Ob die Pflicht inzwischen abgesc",
+   "url": "https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act",
+   "source": "bulleted",
+   "offset": 2601,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 86,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 296,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 311,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 320,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 332,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 18,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 573,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+  "https://akademie.tuv.com/weiterbildungen/praktischer-einsatz-von-microsoft-copilot-und-chatgpt-im-unternehmen-32160965",
+  "https://www.opwz.com/programme/AI612435.pdf",
+  "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+  "https://www.haufe-akademie.de/36148?slt=true",
+  "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+  "https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "timetoact-group.com",
+  "akademie.tuv.com",
+  "opwz.com",
+  "tuvsud.com",
+  "haufe-akademie.de",
+  "wko.at",
+  "consulting.tuv.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Wien",
+   12
+  ],
+  [
+   "Anbieter",
+   24
+  ],
+  [
+   "Inhouse-Workshop",
+   65
+  ],
+  [
+   "Datenschutz",
+   86
+  ],
+  [
+   "Die Preise",
+   136
+  ],
+  [
+   "Wiener Anbieter",
+   199
+  ],
+  [
+   "Preisangabe",
+   219
+  ],
+  [
+   "KI-Workshop",
+   296
+  ],
+  [
+   "Copilot",
+   311
+  ],
+  [
+   "ChatGPT",
+   320
+  ],
+  [
+   "Claude",
+   332
+  ],
+  [
+   "Ort",
+   358
+  ],
+  [
+   "Prompt-Engineering-Workshop",
+   510
+  ],
+  [
+   "Ort",
+   555
+  ],
+  [
+   "TÜV SÜD Akademie Österreich",
+   576
+  ],
+  [
+   "Offenes Seminar",
+   726
+  ],
+  [
+   "Copilot",
+   745
+  ],
+  [
+   "ChatGPT",
+   757
+  ],
+  [
+   "Person",
+   784
+  ],
+  [
+   "Für",
+   792
+  ],
+  [
+   "Personen",
+   799
+  ],
+  [
+   "Ein Inhouse-Angebot",
+   833
+  ],
+  [
+   "Preis",
+   874
+  ],
+  [
+   "Anbieter",
+   908
+  ],
+  [
+   "Datenschutz-Schwerpunkt",
+   921
+  ],
+  [
+   "Preis",
+   956
+  ],
+  [
+   "ÖPWZ",
+   967
+  ],
+  [
+   "KI",
+   1020
+  ],
+  [
+   "Anwender",
+   1035
+  ],
+  [
+   "AI Act",
+   1055
+  ],
+  [
+   "DSGVO",
+   1063
+  ],
+  [
+   "Kennzeichnungspflichten",
+   1073
+  ],
+  [
+   "TÜV SÜD",
+   1101
+  ],
+  [
+   "Datenschutz & EU AI Act",
+   1110
+  ],
+  [
+   "Inhouse-Angebot",
+   1261
+  ],
+  [
+   "Haufe Akademie",
+   1281
+  ],
+  [
+   "ChatGPT",
+   1344
+  ],
+  [
+   "Copilot",
+   1356
+  ],
+  [
+   "Inhouse-Format",
+   1368
+  ],
+  [
+   "Wie",
+   1387
+  ],
+  [
+   "Anfrage",
+   1425
+  ],
+  [
+   "Schreibt",
+   1453
+  ],
+  [
+   "Stunden",
+   1465
+  ],
+  [
+   "Personen",
+   1477
+  ],
+  [
+   "Ort",
+   1499
+  ],
+  [
+   "Modul",
+   1504
+  ],
+  [
+   "DSGVO",
+   1513
+  ],
+  [
+   "AI Act",
+   1523
+  ],
+  [
+   "Festpreis",
+   1559
+  ],
+  [
+   "Die",
+   1570
+  ],
+  [
+   "Ganztags",
+   1611
+  ],
+  [
+   "Standardformate",
+   1626
+  ],
+  [
+   "Ein",
+   1643
+  ],
+  [
+   "Format",
+   1657
+  ],
+  [
+   "Anbieter",
+   1700
+  ],
+  [
+   "Selbstständige Trainer",
+   1726
+  ],
+  [
+   "Sie",
+   1767
+  ],
+  [
+   "Anbieter",
+   1802
+  ],
+  [
+   "Das",
+   1812
+  ],
+  [
+   "Erfahrung",
+   1826
+  ],
+  [
+   "Ergebnis der Suche",
+   1845
+  ],
+  [
+   "Eine Anlaufstelle",
+   1865
+  ],
+  [
+   "WKO Wien",
+   1892
+  ],
+  [
+   "Beratungs",
+   1984
+  ],
+  [
+   "Trainingsangebote",
+   1999
+  ],
+  [
+   "KI",
+   2020
+  ],
+  [
+   "Zwei Teile",
+   2036
+  ],
+  [
+   "Ein Praxis-Workshop",
+   2058
+  ],
+  [
+   "KI-Tools",
+   2081
+  ],
+  [
+   "Datenschutz-Modul",
+   2106
+  ],
+  [
+   "Vortrag",
+   2134
+  ],
+  [
+   "Minuten",
+   2156
+  ],
+  [
+   "Datenschutzjuristin",
+   2175
+  ],
+  [
+   "Datenschutzjuristen",
+   2206
+  ],
+  [
+   "Rundum-Paket",
+   2264
+  ],
+  [
+   "Zum Thema Datenschutz",
+   2281
+  ],
+  [
+   "Klärt",
+   2307
+  ],
+  [
+   "Tools",
+   2327
+  ],
+  [
+   "B",
+   2347
+  ],
+  [
+   "Microsoft Copilot",
+   2350
+  ],
+  [
+   "ChatGPT Team",
+   2369
+  ],
+  [
+   "Enterprise",
+   2382
+  ],
+  [
+   "Der Workshop",
+   2395
+  ],
+  [
+   "Auftragsverarbeitung",
+   2438
+  ],
+  [
+   "Daten",
+   2467
+  ],
+  [
+   "Prompts",
+   2482
+  ],
+  [
+   "Richtlinie",
+   2507
+  ],
+  [
+   "Die Pflicht",
+   2521
+  ],
+  [
+   "KI-Kompetenz",
+   2537
+  ],
+  [
+   "Art",
+   2555
+  ],
+  [
+   "AI Act",
+   2562
+  ],
+  [
+   "Februar",
+   2582
+  ],
+  [
+   "Laut",
+   2596
+  ],
+  [
+   "TÜV",
+   2602
+  ],
+  [
+   "Stunden Grundlagenschulung",
+   2695
+  ],
+  [
+   "Richtwert",
+   2735
+  ],
+  [
+   "Ein Halbtag",
+   2746
+  ],
+  [
+   "Ob",
+   2770
+  ],
+  [
+   "Pflicht",
+   2777
+  ],
+  [
+   "Soll",
+   2842
+  ],
+  [
+   "Anfrage-Mail",
+   2856
+  ],
+  [
+   "Anbieter",
+   2876
+  ],
+  [
+   "Einzeltrainer",
+   2913
+  ],
+  [
+   "Wien",
+   2936
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

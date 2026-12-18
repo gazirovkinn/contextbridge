@@ -1,0 +1,744 @@
+{
+ "answer_id": "a-claude-cli-p06-r1",
+ "prompt_id": "p06",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Tinkerers Vienna",
+   "entity_id": "e14",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Tinkerers Vienna: Das ist ein Format für Fortgeschrittene mit Live-Demos echter Systeme und Code statt Sales-Folien. Die zuletzt gelisteten Termine (Februar, März und 1. Oktober 2026) sind vorbei. ",
+   "url": "https://vienna.aitinkerers.org/?tab=home",
+   "source": "bulleted",
+   "offset": 297,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Practical AI Academy",
+   "entity_id": "e58",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Practical AI Academy (Meetup): Praxisnahe Workshops mit konkretem Ergebnis, auch für Nicht-Entwickler. Einen bestätigten Termin habe ich nicht gefunden.",
+   "url": "https://www.meetup.com/practicalaiacademy/",
+   "source": "bulleted",
+   "offset": 595,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 768,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ai4all Vienna",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "ai4all Vienna, Vienna AI und AI Austria Vienna: Weitere Meetup-Gruppen, in denen du nach neuen Terminen schauen kannst.",
+   "url": "https://www.meetup.com/ai4all-vienna",
+   "source": "bulleted",
+   "offset": 800,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ai4all Vienna, Vienna AI und AI Austria Vienna: Weitere Meetup-Gruppen, in denen du nach neuen Terminen schauen kannst.",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 861,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Eventbrite: AI in Wien: Zeigt aktuelle Veranstaltungen gesammelt an.",
+   "url": "https://www.eventbrite.co.uk/d/austria--wien/artificial-intelligence/",
+   "source": "bulleted",
+   "offset": 1211,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "VHS Wien: Der Kurs „KI zum Ausprobieren für Frauen\" lief an zwei Abenden von 18 bis 20 Uhr und kostete 50 €. Er ist nur für Frauen und der Herbsttermin ist vorbei. Die VHS bietet auch „Einführung in d",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1386,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WIFI Wien: Es gibt eine KI-Kategorie im Kursangebot. Konkrete Termine habe ich nicht gefunden. Das WIFI bietet auch den KI-Führerschein an. Prüf auf wifiwien.at, ob es Abendtermine gibt.",
+   "url": "https://www.wko.at/wien/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+   "source": "bulleted",
+   "offset": 2025,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Veranstaltung „KI-Power im Unternehmen\" richtet sich an Unternehmen und behandelt ChatGPT im Arbeitsalltag.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2186,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Veranstaltung „KI-Power im Unternehmen",
+   "entity_id": "e244",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Veranstaltung „KI-Power im Unternehmen\" richtet sich an Unternehmen und behandelt ChatGPT im Arbeitsalltag.",
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "source": "bulleted",
+   "offset": 2206,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2393,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Experteach",
+   "entity_id": "e92",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Experteach: Der Kurs „KI-Tools und LLMs\" hat keine Voraussetzungen. Er dauert zwei Tage und ist kein Abendkurs.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2419,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools und LLMs",
+   "entity_id": "e245",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Experteach: Der Kurs „KI-Tools und LLMs\" hat keine Voraussetzungen. Er dauert zwei Tage und ist kein Abendkurs.",
+   "url": "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+   "source": "bulleted",
+   "offset": 2446,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Experteach: Der Kurs „KI-Tools und LLMs\" hat keine Voraussetzungen. Er dauert zwei Tage und ist kein Abendkurs.",
+   "url": null,
+   "source": "prose",
+   "offset": 2448,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Privatunterricht",
+   "entity_id": "e246",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Privatunterricht: Auf Superprof bietet eine Lehrkraft ChatGPT-Unterricht in Wien oder online an. Er gilt für Anfänger und Fortgeschrittene und kostet laut Verzeichnis etwa 60 €/h, die erste Stunde ist",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2626,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Beruf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3225,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 297,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://vienna.aitinkerers.org/?tab=home",
+  "https://www.meetup.com/practicalaiacademy/",
+  "https://www.meetup.com/ai4all-vienna",
+  "https://www.meetup.com/vienna-ai/",
+  "https://www.meetup.com/ai-austria-vienna/",
+  "https://www.meetup.com/vienna-n8n-meetup-group/events/313811147",
+  "https://www.eventbrite.co.uk/d/austria--wien/artificial-intelligence/",
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+  "https://www.ganz-wien.at/bildung/kursangebot-des-wifi-wien.html",
+  "https://www.wko.at/wien/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+  "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+  "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+  "https://www.superprof.de/chatgpt-wien-oder-online-arbeiten-lernen-und-alltag-mit-einfacher-automatisieren.html"
+ ],
+ "cited_domains": [
+  "vienna.aitinkerers.org",
+  "meetup.com",
+  "eventbrite.co.uk",
+  "weiterbildungsdatenbank.at",
+  "ganz-wien.at",
+  "wko.at",
+  "experteach.eu",
+  "superprof.de"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Anfang",
+   45
+  ],
+  [
+   "Die",
+   73
+  ],
+  [
+   "Termine",
+   85
+  ],
+  [
+   "Die",
+   139
+  ],
+  [
+   "Anbieter",
+   153
+  ],
+  [
+   "Anlaufstellen",
+   181
+  ],
+  [
+   "Angebote",
+   216
+  ],
+  [
+   "Community",
+   237
+  ],
+  [
+   "Meetups",
+   251
+  ],
+  [
+   "Deutsch",
+   274
+  ],
+  [
+   "Englisch",
+   287
+  ],
+  [
+   "AI Tinkerers Vienna",
+   302
+  ],
+  [
+   "Das",
+   368
+  ],
+  [
+   "Format",
+   380
+  ],
+  [
+   "Fortgeschrittene",
+   391
+  ],
+  [
+   "Live-Demos",
+   412
+  ],
+  [
+   "Systeme",
+   430
+  ],
+  [
+   "Code",
+   442
+  ],
+  [
+   "Sales-Folien",
+   453
+  ],
+  [
+   "Die",
+   467
+  ],
+  [
+   "Termine",
+   490
+  ],
+  [
+   "Februar",
+   499
+  ],
+  [
+   "März",
+   508
+  ],
+  [
+   "Oktober",
+   520
+  ],
+  [
+   "Neue Termine",
+   547
+  ],
+  [
+   "Practical AI Academy",
+   600
+  ],
+  [
+   "Meetup",
+   622
+  ],
+  [
+   "Praxisnahe Workshops",
+   678
+  ],
+  [
+   "Ergebnis",
+   713
+  ],
+  [
+   "Nicht-Entwickler",
+   732
+  ],
+  [
+   "Einen",
+   750
+  ],
+  [
+   "Termin",
+   768
+  ],
+  [
+   "Vienna",
+   812
+  ],
+  [
+   "Vienna AI",
+   864
+  ],
+  [
+   "AI Austria Vienna",
+   919
+  ],
+  [
+   "Weitere Meetup-Gruppen",
+   984
+  ],
+  [
+   "Terminen",
+   1031
+  ],
+  [
+   "Vienna",
+   1061
+  ],
+  [
+   "Meetup",
+   1072
+  ],
+  [
+   "Passt",
+   1148
+  ],
+  [
+   "KI-Workflows",
+   1163
+  ],
+  [
+   "Automatisierung",
+   1180
+  ],
+  [
+   "Eventbrite",
+   1216
+  ],
+  [
+   "AI",
+   1228
+  ],
+  [
+   "Wien",
+   1234
+  ],
+  [
+   "Zeigt",
+   1314
+  ],
+  [
+   "Veranstaltungen",
+   1329
+  ],
+  [
+   "Kurse",
+   1363
+  ],
+  [
+   "Einstieg",
+   1377
+  ],
+  [
+   "VHS Wien",
+   1390
+  ],
+  [
+   "Der Kurs",
+   1402
+  ],
+  [
+   "KI",
+   1413
+  ],
+  [
+   "Ausprobieren",
+   1420
+  ],
+  [
+   "Frauen",
+   1437
+  ],
+  [
+   "Abenden",
+   1517
+  ],
+  [
+   "Uhr",
+   1539
+  ],
+  [
+   "Er",
+   1561
+  ],
+  [
+   "Frauen",
+   1576
+  ],
+  [
+   "Herbsttermin",
+   1591
+  ],
+  [
+   "Die VHS",
+   1616
+  ],
+  [
+   "Einführung",
+   1638
+  ],
+  [
+   "Generieren",
+   1656
+  ],
+  [
+   "Bildern",
+   1671
+  ],
+  [
+   "KI",
+   1683
+  ],
+  [
+   "Deutsch",
+   1757
+  ],
+  [
+   "Englisch",
+   1769
+  ],
+  [
+   "Schau",
+   1784
+  ],
+  [
+   "VHS-Programm",
+   1793
+  ],
+  [
+   "Termine",
+   1818
+  ],
+  [
+   "WIFI Wien",
+   1836
+  ],
+  [
+   "Es",
+   1849
+  ],
+  [
+   "KI-Kategorie",
+   1862
+  ],
+  [
+   "Kursangebot",
+   1879
+  ],
+  [
+   "Konkrete Termine",
+   1958
+  ],
+  [
+   "Das WIFI",
+   2000
+  ],
+  [
+   "KI-Führerschein",
+   2026
+  ],
+  [
+   "Prüf",
+   2139
+  ],
+  [
+   "Abendtermine",
+   2167
+  ],
+  [
+   "WKO Wien",
+   2190
+  ],
+  [
+   "Die",
+   2202
+  ],
+  [
+   "Veranstaltung",
+   2207
+  ],
+  [
+   "KI-Power",
+   2222
+  ],
+  [
+   "Unternehmen",
+   2234
+  ],
+  [
+   "Unternehmen",
+   2367
+  ],
+  [
+   "ChatGPT",
+   2393
+  ],
+  [
+   "Arbeitsalltag",
+   2404
+  ],
+  [
+   "Experteach",
+   2423
+  ],
+  [
+   "Der Kurs",
+   2437
+  ],
+  [
+   "KI-Tools",
+   2448
+  ],
+  [
+   "LLMs",
+   2461
+  ],
+  [
+   "Voraussetzungen",
+   2565
+  ],
+  [
+   "Er",
+   2582
+  ],
+  [
+   "Tage",
+   2597
+  ],
+  [
+   "Abendkurs",
+   2615
+  ],
+  [
+   "Privatunterricht",
+   2630
+  ],
+  [
+   "Auf",
+   2650
+  ],
+  [
+   "Superprof",
+   2655
+  ],
+  [
+   "Lehrkraft ChatGPT-Unterricht",
+   2790
+  ],
+  [
+   "Wien",
+   2822
+  ],
+  [
+   "Er",
+   2843
+  ],
+  [
+   "Anfänger",
+   2855
+  ],
+  [
+   "Fortgeschrittene",
+   2868
+  ],
+  [
+   "Verzeichnis",
+   2901
+  ],
+  [
+   "Stunde",
+   2936
+  ],
+  [
+   "So",
+   2955
+  ],
+  [
+   "Uhrzeit",
+   2972
+  ],
+  [
+   "Tipp\nAls Anfänger",
+   2997
+  ],
+  [
+   "VHS",
+   3032
+  ],
+  [
+   "WIFI-Kurs",
+   3042
+  ],
+  [
+   "Grundlagen",
+   3060
+  ],
+  [
+   "Danach",
+   3082
+  ],
+  [
+   "Meetups",
+   3101
+  ],
+  [
+   "AI Tinkerers",
+   3113
+  ],
+  [
+   "Practical AI Academy",
+   3131
+  ],
+  [
+   "Praxisaustausch",
+   3160
+  ],
+  [
+   "Wenn",
+   3177
+  ],
+  [
+   "KI",
+   3207
+  ],
+  [
+   "Beruf",
+   3225
+  ],
+  [
+   "Programmieren",
+   3232
+  ],
+  [
+   "Bilder",
+   3247
+  ],
+  [
+   "Automatisierung",
+   3255
+  ],
+  [
+   "Angeboten",
+   3297
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

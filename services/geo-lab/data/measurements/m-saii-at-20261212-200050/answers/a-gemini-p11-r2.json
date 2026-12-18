@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p11-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p11",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:21:47+00:00",
+ "seconds": 88.092,
+ "ok": true,
+ "error": null,
+ "prompt_text": "What is SAII (saii.at) in Vienna, what does it offer, what does it cost and when is the next event?",
+ "raw_text": "**SAII** ([saii.at](https://saii.at) — **Solutions for AI Integration**) is the student-run artificial intelligence club at the **Vienna University of Economics and Business (WU Vienna)**. Its goal is to bridge academia and Austria’s AI ecosystem by testing new AI tools weekly, teaching practical AI skills to students regardless of technical background, and connecting AI-ready business talent with startups and companies.\n\n---\n\n### What it offers\n* **SAII Learn (Online Courses & Playground):** A modular, level-based learning platform featuring a quick initial skill assessment (~3 minutes, no account required for starter steps), 10-minute interactive lessons with an embedded AI tutor, a built-in interactive playground, and completion certificates (e.g., for LinkedIn). Its curriculum covers:\n  * **Levels 1–3 (Foundations):** User prompting for studying (Level 1), advanced assistants—such as custom assistants linked to calendars/Drive/university tools via MCP connectors and AI video creation (Level 2), and developer automations / \"vibe coding\" (Level 3).\n  * **Level 4 (Applied Integrations):** Field-specific workflows for Logistics, Consulting, Marketing, Finance, Entrepreneurship, and HR.\n  * **Level 5 (Cutting Edge):** Autonomous agents, company brains, and ontologies.\n* **Hands-On Campus Workshops:** Small-group sessions (typically 60–90 minutes) at WU Vienna where participants bring their laptops and build working setups (e.g., automated assistants, workflow pipelines) with guided troubleshooting.\n* **Events (*SAII Talks*):** Practitioner-led sessions at WU Vienna featuring AI founders, researchers, and industry speakers presenting real-world business use cases, followed by Q&A and structured networking.\n* **Corporate Services:** AI team onboarding, in-house workshops, and prototype sprints for companies.\n\n---\n\n### What it costs\n* **Learning & Events:** *SAII Learn* resources/level testing and community events like *SAII Talks* are **free** (events generally require advance registration via Luma because campus seating is limited).\n* **Corporate Workshops / Sprints:** Public pricing is not listed on the website; companies can book a **free intro call** or inquire via `solutionsaii@gmail.com`.\n\n---\n\n### When is the next event?\n* **No upcoming event is currently announced** (as of December 12, 2026).\n* Their most recent event, **SAII Talks: AI in Practice**, took place on **Thursday, December 3, 2026 (18:00–21:30 CET)** at WU Vienna (Library & Learning Center, Room LC.0.200 / Festsaal 2, Welthandelsplatz 1, 1020 Vienna).\n* New 2027 dates are typically posted on [saii.at](https://saii.at), their Luma event listings, Instagram (`@saii.wu`), and LinkedIn (`saii-wu`).",
+ "citations": [
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 47723,
+  "output_tokens": 5948,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 85.737696,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "brand_probe",
+ "intent_id": "i4",
+ "language": "en"
+}

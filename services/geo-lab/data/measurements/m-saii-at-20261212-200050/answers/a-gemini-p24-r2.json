@@ -1,0 +1,58 @@
+{
+ "answer_id": "a-gemini-p24-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p24",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:48:44+00:00",
+ "seconds": 114.639,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Any hands-on AI workshops for students in Vienna that I can also join online? I can only make one or two sessions a month, ideally on a weekday between lectures.",
+ "raw_text": "Finding workshops that hit **all four** constraints—**hands-on**, **student-focused**, **hybrid (in-person in Vienna + online)**, and **weekday daytime (between lectures)**—is a bit tricky because most Vienna student clubs and tech meetups run in the evening or strictly on campus. \n\nHowever, a few programs come close depending on whether you want technical/ML coding or practical AI literacy, and which university you are enrolled at:\n\n---\n\n### 1. Best Cross-University Fit: ASC / VSC & AI Factory Austria (`AI:AT`)\n* **Where to look:** [ASC + AI:AT Training Portal](https://events.asc.ac.at/category/4/) and [AI Factory Austria](https://ai-at.eu)\n* **Why it fits:**\n  * **Schedule & commitment:** Individual drop-in courses and webinars—easy to pick just 1–2 sessions a month—frequently scheduled on **weekdays during lecture hours** (e.g., 09:00–13:00, 10:00–11:30, or 13:00–17:00).\n  * **Eligibility & cost:** Free of charge for students and members of Austrian universities/public research institutes.\n  * **Hands-on format:** Technical workshops (such as *Introduction to Deep Learning*, *Explainable AI*, and *Foundations of LLM Mastery* covering prompting, RAG, and GPU fine-tuning, as well as automation/prototyping workshops like *n8n* or *Planning AI Prototypes*) often provide browser-based **JupyterHub / GPU accounts** for live coding labs.\n* **Caveat:** While some sessions are **true hybrid** (in-person in Vienna, e.g., at TU Wien or AI:AT, plus Zoom), many are **online-only via Zoom** rather than dual-mode hybrid, and some are lecture/webinar-style rather than hands-on labs. Check each listing on `events.asc.ac.at` before registering.\n\n---\n\n### 2. University-Specific Drop-In Workshops (Check Your Enrollment / Mitbelegung)\nIf you are enrolled at a Viennese public university (or can co-register via *Mitbelegung*):\n\n* **University of Vienna — `u:rise` (ZID & University Library `ub:skills`):** [urise.univie.ac.at](https://urise.univie.ac.at/)\n  * **What they offer:** Single-session student workshops and webinars on **AI Literacy** (*ub:skills* Workshop Weeks—e.g., January 18–22, 2027—covering effective prompting, AI literature-search tools, and legal/ethical use), *u:ai* onboarding, and ZID courses such as *Python mit AI*.\n  * **Format & timing:** Sessions run on weekdays with formats (online, on-site, or hybrid) and times listed per event on `u:rise`.\n  * **Caveat:** Requires a Uni Wien `u:account` to log in and register, and `ub:skills` leans toward study/research workflows rather than ML engineering.\n* **TU Wien — `i²c` & Student Councils (`HTU` / `fsinf`):** [events.htu.at](https://events.htu.at)\n  * **What they offer:** Occasional student-focused workshops (e.g., *Agentic AI* sessions via the TU Wien Innovation Incubation Center `i²c` or student-council tech tutorials). Format varies between in-person at Karlsplatz and hybrid/online.\n  * *(Note: TU Wien's `AI4All` program uses blended learning, but it is a semester-long ECTS course rather than a 1–2x/month drop-in.)*\n* **WU Vienna — `SkillsLAB`:** [wu.ac.at](https://www.wu.ac.at)\n  * Runs practical half-day weekday student workshops (e.g., *AI Skills – From Chatbot to Personal AI Coworker*, 09:00–13:00). **Caveat:** Typically **in-person only** at the WU Entrepreneurship Center and geared toward WU students.\n\n---\n\n### 3. Popular Vienna Options That *Mostly Don't* Fit Your Constraints\nJust so you know what to filter out when searching Meetup or Luma:\n* **AI Society Vienna (WU):** ([aisocietyvienna.tech](https://aisocietyvienna.tech)) Great for students and hands-on building with low commitment, **but** mostly **in-person** on campus and typically late afternoons or weekend hackathons.\n* **Tech Meetups (`Vienna AI`, `Vienna Data Science Group`, `PyData / Vienna Data Engineering`, `GDG Vienna`, `Women in AI Austria`):** Fine for 1–2x/month attendance and some host virtual/hybrid sessions (for example, AI Austria's virtual *Codeforce* at 17:00–18:30 or Women in AI Austria webinars), **but** they predominantly happen **in the evening (17:00–18:30+)** and lean toward talks/networking over daytime labs.\n* **AI Breakfast Vienna (AI Austria):** Runs on weekday mornings (~09:00), **but** is strictly **in-person** at Vienna cafés and purely conversational networking (no hands-on workshops).\n\n### Suggested Next Step\nBookmark **[events.asc.ac.at/category/4/](https://events.asc.ac.at/category/4/)** for open, weekday-daytime, hands-on AI/ML labs (filtering for Zoom/Hybrid), and check **`u:rise`** or **`events.htu.at`** depending on which university login you have. If you share which Vienna university you attend and whether you want **coding/ML** or **no-code/GenAI workflows**, I can narrow this down further.",
+ "citations": [
+  {
+   "url": "https://events.asc.ac.at/category/4/",
+   "title": "ASC + AI:AT Training Portal"
+  },
+  {
+   "url": "https://ai-at.eu",
+   "title": "AI Factory Austria"
+  },
+  {
+   "url": "https://urise.univie.ac.at/",
+   "title": "urise.univie.ac.at"
+  },
+  {
+   "url": "https://events.htu.at",
+   "title": "events.htu.at"
+  },
+  {
+   "url": "https://www.wu.ac.at",
+   "title": "wu.ac.at"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  }
+ ],
+ "usage": {
+  "input_tokens": 75820,
+  "output_tokens": 12448,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 112.594204,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

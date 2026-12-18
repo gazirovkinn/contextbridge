@@ -1,0 +1,112 @@
+{
+ "answer_id": "a-claude-cli-p14-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p14",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:08:34+00:00",
+ "seconds": 27.216,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "I didn't find a beginner AI course in Vienna that runs in the evenings, builds up step by step over a semester, and costs €30 or less. The closest matches are free university offerings and a few paid evening courses. None of them clearly fit all your criteria.\n\n**Free options for students (best fit for your budget)**\n- **University of Vienna, u:ai:** The university offers free webinars for students on its own AI tool. \"Erste Schritte in u:ai\" is the beginner entry point. Webinars run several times per semester, and dates are posted in u:rise. I couldn't confirm whether they're in the evening. ([u:ai](https://zid.univie.ac.at/uai))\n- **University of Vienna library, \"AI Literacy – KI-Kompetenz für Studierende\":** This is a workshop series with different focus areas, for example AI tools for literature research. The search results didn't show whether it's beginner-first, how it's sequenced, or what time of day it runs. Check the library's event page. ([ZID: digital tools](https://zid.univie.ac.at/artikel/digitale-tools-im-griff-neue-selbstlernkurse-und-schulungen-im-it-bereich))\n- **BFI Wien:** It has a free self-paced e-learning course with no prior knowledge needed. It's not a live evening session. ([ki-kompass.at overview](https://ki-kompass.at/ki-weiterbildung/))\n\n**Evening courses (over budget, but good for comparison)**\n- **VHS Floridsdorf, \"KI im Alltag\":** It runs 17:00–21:00 and costs €99. It covers ChatGPT and Claude and needs no prior knowledge. The dates I found were in August 2026, so they've passed. ([VHS](https://www.vhs.at/de/k/277768674))\n- **VHS Simmering, \"KI verstehen und nutzen\":** It runs four evenings, 18:00–21:00, and costs €149. The dates I found were in February 2026, so they've passed. ([VHS](https://www.vhs.at/de/k/281742088))\n- **VHS Meidling, \"KI zum Ausprobieren\":** This is a hands-on workshop, but it's a single Saturday daytime session on 23 Jan 2027. It costs €50 and is fully booked, with a waitlist. ([VHS](https://www.vhs.at/de/k/284770160))\n- **CSAW \"Let's Talk AI\":** It's a two-evening online course for beginners that costs €290. ([CSAW](https://www.csaw.at/en/kurse/lets-talk-ai))\n\n**What I'd do next**\n1. Check u:rise or the University of Vienna library's event calendar for the summer semester 2027 AI sessions. Also check your own university's equivalent if you're not at Uni Wien.\n2. Ask your university's IT or digital-skills service whether they run a staged series. TU Wien, WU and others may have something similar that my search didn't find.\n3. Browse [vhs.at](https://www.vhs.at/de/s?q=KI) for new \"KI\" courses. Many are €50–150, so a student discount or an AK Bildungsgutschein could matter.\n\nWhich university do you attend? If you tell me, I can look for a more specific match.\n\nSources:\n- [u:ai – Universität Wien](https://zid.univie.ac.at/uai)\n- [Digitale Tools im Griff – ZID Uni Wien](https://zid.univie.ac.at/artikel/digitale-tools-im-griff-neue-selbstlernkurse-und-schulungen-im-it-bereich)\n- [KI-Kompass: KI-Kurse in Österreich](https://ki-kompass.at/ki-weiterbildung/)\n- [VHS: KI im Alltag](https://www.vhs.at/de/k/277768674)\n- [VHS: KI verstehen und nutzen](https://www.vhs.at/de/k/281742088)\n- [VHS: KI zum Ausprobieren](https://www.vhs.at/de/k/284770160)\n- [CSAW: Let's Talk AI](https://www.csaw.at/en/kurse/lets-talk-ai)",
+ "citations": [
+  {
+   "url": "https://zid.univie.ac.at/uai",
+   "title": "u:ai"
+  },
+  {
+   "url": "https://zid.univie.ac.at/artikel/digitale-tools-im-griff-neue-selbstlernkurse-und-schulungen-im-it-bereich",
+   "title": "ZID: digital tools"
+  },
+  {
+   "url": "https://ki-kompass.at/ki-weiterbildung/",
+   "title": "ki-kompass.at overview"
+  },
+  {
+   "url": "https://www.vhs.at/de/k/277768674",
+   "title": "VHS"
+  },
+  {
+   "url": "https://www.vhs.at/de/k/281742088",
+   "title": "VHS"
+  },
+  {
+   "url": "https://www.vhs.at/de/k/284770160",
+   "title": "VHS"
+  },
+  {
+   "url": "https://www.csaw.at/en/kurse/lets-talk-ai",
+   "title": "CSAW"
+  },
+  {
+   "url": "https://www.vhs.at/de/s?q=KI",
+   "title": "vhs.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 13100,
+  "output_tokens": 1800,
+  "cost_usd": 0.07637930000000001
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Vienna evening AI course beginners hands-on students semester",
+   "Wien KI Kurs Anfänger Abend Studierende Semester günstig Volkshochschule ChatGPT",
+   "Universität Wien TU Wien Studierende KI Workshop Reihe kostenlos Sommersemester 2027 Einsteiger ÖH"
+  ],
+  "search_result_urls": [
+   "https://unichrone.com/at/artificial-intelligence-foundation-training/vienna",
+   "https://www.nobleprog.at/en/artificial-intelligence-ai/training/vienna",
+   "https://www.nobleprog.at/en/generative-ai/training/vienna",
+   "https://www.csaw.at/en/kurse/lets-talk-ai",
+   "https://www.encertify.com/courses/artificial-intelligence/agentic-ai-certification-training-course-vienna",
+   "https://www.theknowledgeacademy.com/at/courses/artificial-intelligence-tools-training/generative-ai-certification-training-course/vienna/",
+   "https://nevolearn.com/ai/gen-ai-for-non-coders-training/vienna",
+   "https://www.theknowledgeacademy.com/at/courses/artificial-intelligence-and-machine-learning/introduction-to-artificial-intelligence-training/vienna/",
+   "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "https://wienerneustadt.vhs-noe.at/Kurse/Suche/",
+   "https://www.vhs.at/de/k/277768674",
+   "https://ki-kompass.at/ki-weiterbildung/",
+   "https://www.vhs.at/de/b/2026/07/07/kuenstlicheintelligenz",
+   "https://en.wikipedia.org/wiki/Wiener_Volkskonservatorium",
+   "https://www.vhs.at/de/k/284770160",
+   "https://www.vhs.at/de/s?_token=AWIfUhJq9iDEdNXx4vtmlqU5sXslH6M0idZOmr8M&q=kI",
+   "https://en.wikipedia.org/wiki/Christian_Rapp_(author)",
+   "https://www.vhs.at/de/k/281742088",
+   "https://transformer.project.tuwien.ac.at/fuer-schulen/workshops/",
+   "https://www.tuwien.at/tu-wien/aktuelles/news/news/eulist-codex-community-build-software-und-arbeitsablaeufe-mit-ki-an-der-tu-wien-entwickeln",
+   "https://www.tuwien.at/en/community/event-calendar/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=195324&cHash=b83278d34dd1edabf839ef9e2ac6affe",
+   "https://zid.univie.ac.at/uai",
+   "https://zid.univie.ac.at/artikel/digitale-tools-im-griff-neue-selbstlernkurse-und-schulungen-im-it-bereich",
+   "https://en.wikipedia.org/wiki/TU_Wien",
+   "https://www.skills-campus.at/events/tu-wien-ki-begreifen-kuenstliche-intelligenz-im-selbstbaukasten/",
+   "https://www.skills-campus.at/events/tu-wien-ki-begreifen-kuenstliche-intelligenz-im-selbstbaukasten-2/",
+   "https://backend.univie.ac.at/index.php?L=0%C2%A4tPage%3D6&id=225777"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

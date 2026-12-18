@@ -1,0 +1,547 @@
+{
+ "answer_id": "a-gemini-p17-r2",
+ "prompt_id": "p17",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "numbered",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech) — *Best all-rounder & beginner-friendly*",
+   "url": null,
+   "source": "numbered",
+   "offset": 225,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Free for WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 370,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 399,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "GDG on Campus TU Wien (Google Developer Groups) — *Best for coding, LLMs & AI agents*",
+   "url": null,
+   "source": "numbered",
+   "offset": 1020,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Campus TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1039,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DevFest Vienna",
+   "entity_id": "e456",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "DevFest Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1311,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (TUWRC) (tuwrc.at) — *Best for serious hands-on ML/robotics projects*",
+   "url": null,
+   "source": "numbered",
+   "offset": 1557,
+   "alt_names": [
+    "TUWRC"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2237,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) (viennadatasciencegroup.at): City-wide ML/Data Science non-profit rather than a campus club, but popular with students for networking with local engineers and research",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2309,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe AI Austria",
+   "entity_id": "e12",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Safe AI Austria / Safe & Ethical AI Vienna (safeaiaustria.org): Vienna-based community focused on AI safety, alignment, and governance, with free entry to their regular meetups/socials (often listed o",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2609,
+   "alt_names": [
+    "Safe & Ethical AI Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BlueDot Impact",
+   "entity_id": "e625",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Safe AI Austria / Safe & Ethical AI Vienna (safeaiaustria.org): Vienna-based community focused on AI safety, alignment, and governance, with free entry to their regular meetups/socials (often listed o",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2970,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Safety",
+   "entity_id": "e206",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Safety Fundamentals",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2988,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Safety Camp",
+   "entity_id": "e626",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Safe AI Austria / Safe & Ethical AI Vienna (safeaiaustria.org): Vienna-based community focused on AI safety, alignment, and governance, with free entry to their regular meetups/socials (often listed o",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3017,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 225,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://tuwrc.at",
+  "https://viennadatasciencegroup.at",
+  "https://safeaiaustria.org"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "tuwrc.at",
+  "viennadatasciencegroup.at",
+  "safeaiaustria.org"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "AI",
+   58
+  ],
+  [
+   "Vienna",
+   71
+  ],
+  [
+   "Best Student-Run Options",
+   174
+  ],
+  [
+   "Meet People",
+   200
+  ],
+  [
+   "CV Value",
+   214
+  ],
+  [
+   "AI Society Vienna",
+   230
+  ],
+  [
+   "Best",
+   308
+  ],
+  [
+   "Cost",
+   353
+  ],
+  [
+   "Free for WU",
+   361
+  ],
+  [
+   "Luma",
+   399
+  ],
+  [
+   "Vienna",
+   535
+  ],
+  [
+   "Vibe",
+   562
+  ],
+  [
+   "A",
+   570
+  ],
+  [
+   "WU Vienna",
+   606
+  ],
+  [
+   "CV",
+   711
+  ],
+  [
+   "Beyond",
+   723
+  ],
+  [
+   "AI",
+   800
+  ],
+  [
+   "IT",
+   898
+  ],
+  [
+   "Events & Partnerships",
+   902
+  ],
+  [
+   "Marketing",
+   925
+  ],
+  [
+   "Finance",
+   936
+  ],
+  [
+   "Legal",
+   945
+  ],
+  [
+   "CV",
+   969
+  ],
+  [
+   "GDG",
+   1025
+  ],
+  [
+   "Campus TU Wien",
+   1032
+  ],
+  [
+   "Google Developer Groups",
+   1048
+  ],
+  [
+   "Best",
+   1078
+  ],
+  [
+   "LLMs & AI",
+   1095
+  ],
+  [
+   "Cost",
+   1120
+  ],
+  [
+   "Free",
+   1128
+  ],
+  [
+   "Vibe",
+   1167
+  ],
+  [
+   "Active",
+   1175
+  ],
+  [
+   "TU Wien",
+   1211
+  ],
+  [
+   "LLMs",
+   1270
+  ],
+  [
+   "AI",
+   1276
+  ],
+  [
+   "ML-based",
+   1287
+  ],
+  [
+   "DevFest Vienna",
+   1311
+  ],
+  [
+   "CV",
+   1334
+  ],
+  [
+   "Great",
+   1346
+  ],
+  [
+   "You",
+   1488
+  ],
+  [
+   "Google Developer Groups",
+   1509
+  ],
+  [
+   "Meetup",
+   1535
+  ],
+  [
+   "TU Wien Robotics Club",
+   1562
+  ],
+  [
+   "TUWRC",
+   1585
+  ],
+  [
+   "Best",
+   1628
+  ],
+  [
+   "ML",
+   1654
+  ],
+  [
+   "Cost",
+   1683
+  ],
+  [
+   "No",
+   1691
+  ],
+  [
+   "Vibe",
+   1858
+  ],
+  [
+   "A",
+   1866
+  ],
+  [
+   "TU Wien",
+   1898
+  ],
+  [
+   "AI",
+   1937
+  ],
+  [
+   "ML",
+   1940
+  ],
+  [
+   "CV",
+   2057
+  ],
+  [
+   "High",
+   2069
+  ],
+  [
+   "Best",
+   2172
+  ],
+  [
+   "Python",
+   2237
+  ],
+  [
+   "C++",
+   2247
+  ],
+  [
+   "Other Great Local Add-Ons Under",
+   2263
+  ],
+  [
+   "Semester",
+   2299
+  ],
+  [
+   "Vienna Data Science Group",
+   2313
+  ],
+  [
+   "VDSG",
+   2340
+  ],
+  [
+   "City-wide ML",
+   2414
+  ],
+  [
+   "Data Science",
+   2427
+  ],
+  [
+   "Student",
+   2557
+  ],
+  [
+   "Safe AI Austria",
+   2613
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   2631
+  ],
+  [
+   "Vienna-based",
+   2708
+  ],
+  [
+   "AI",
+   2742
+  ],
+  [
+   "Luma",
+   2850
+  ],
+  [
+   "If",
+   2857
+  ],
+  [
+   "CV",
+   2880
+  ],
+  [
+   "BlueDot Impact",
+   2972
+  ],
+  [
+   "AI Safety Fundamentals",
+   2988
+  ],
+  [
+   "AI Safety Camp",
+   3019
+  ],
+  [
+   "Which",
+   3040
+  ],
+  [
+   "If",
+   3059
+  ],
+  [
+   "CV",
+   3166
+  ],
+  [
+   "AI Society Vienna",
+   3183
+  ],
+  [
+   "GDG",
+   3209
+  ],
+  [
+   "Campus TU Wien",
+   3216
+  ],
+  [
+   "If",
+   3273
+  ],
+  [
+   "CV",
+   3346
+  ],
+  [
+   "TU Wien Robotics Club",
+   3361
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "1. AI Society Vienna (aisocietyvienna.tech) — *Best all-rounder & beginner-friendly*",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

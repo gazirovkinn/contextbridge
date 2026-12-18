@@ -1,0 +1,1520 @@
+{
+ "answer_id": "a-gemini-p18-r1",
+ "prompt_id": "p18",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna / SAII (Solutions for AI Integration) – *WU Wien (auch für andere Unis offen)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 406,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (Solutions for AI Integration) – *WU Wien (auch für andere Unis offen)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 406,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Beruf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 845,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 852,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 936,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e16",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria (Vienna Hub) – *Universitätsübergreifend*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1600,
+   "alt_names": [
+    "Vienna Hub"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1892,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2198,
+   "alt_names": []
+  },
+  {
+   "name_raw": "innovAIte",
+   "entity_id": "e24",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "innovAIte – *Wien (vereinsbasiert)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2570,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fintech & Innovation Club",
+   "entity_id": "e172",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "*(Thematisch angrenzend an der WU)* Fintech & Innovation Club (WU Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3152,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Instagram",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3404,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG): Gemeinnütziger Verein mit regelmäßigen Talks und Meetups über Meetup.com. Die Teilnahme an öffentlichen Meetups ist in der Regel kostenlos; eine optionale Studierende",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3654,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Meetup.com",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3756,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna: Interdisziplinäre Community (auf Luma), die sich mit KI-Risiken, Governance, Ethik und der Zukunft der Arbeit beschäftigt – gerade mit Wirtschafts-/Policy-Hintergrund sehr an",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3975,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Women in AI Austria: Gemeinnütziges Netzwerk mit offenen, kostenlosen lokalen Meetups und Workshops in Wien.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4229,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Netzwerk",
+   "entity_id": "e260",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Gemeinnütziges Netzwerk",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4271,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI Meetup",
+   "entity_id": "e26",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup / Vienna AI Engineering Meetup: Regelmäßige Abende zu GenAI, LLMs und Agentic AI (über Meetup.com, meist kostenlos mit Anmeldung).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4344,
+   "alt_names": [
+    "Vienna AI Engineering Meetup:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup / Vienna AI Engineering Meetup: Regelmäßige Abende zu GenAI, LLMs und Agentic AI (über Meetup.com, meist kostenlos mit Anmeldung).",
+   "url": null,
+   "source": "prose",
+   "offset": 4421,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup / Vienna AI Engineering Meetup: Regelmäßige Abende zu GenAI, LLMs und Agentic AI (über Meetup.com, meist kostenlos mit Anmeldung).",
+   "url": null,
+   "source": "prose",
+   "offset": 4437,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "AI Austria: Die offizielle Fördermitgliedschaft kostet 100 €/Jahr ohne eigenen Studententarif (wären genau 50 €/Semester). Tipp: Du musst dort nicht zwingend Mitglied werden – viele offene Formate wie",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4498,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4701,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "AI Austria: Die offizielle Fördermitgliedschaft kostet 100 €/Jahr ohne eigenen Studententarif (wären genau 50 €/Semester). Tipp: Du musst dort nicht zwingend Mitglied werden – viele offene Formate wie",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4717,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): Sehr aktiver Data-&-AI-Club über WU, TU und Uni Wien mit echten Unternehmensprojekten. Laut eigener Website liegt der erwartete Zeitaufwand für Mitglieder allerdings bei 6–10 St",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4997,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): Sehr aktiver Data-&-AI-Club über WU, TU und Uni Wien mit echten Unternehmensprojekten. Laut eigener Website liegt der erwartete Zeitaufwand für Mitglieder allerdings bei 6–10 St",
+   "url": null,
+   "source": "prose",
+   "offset": 5061,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU",
+   "entity_id": "e3",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): Sehr aktiver Data-&-AI-Club über WU, TU und Uni Wien mit echten Unternehmensprojekten. Laut eigener Website liegt der erwartete Zeitaufwand für Mitglieder allerdings bei 6–10 St",
+   "url": null,
+   "source": "prose",
+   "offset": 5065,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "START Vienna (start-vienna.com): Mit 15 €/Semester zwar sehr günstig und stark im Tech-/Startup-Umfeld vernetzt, verlangt für aktive Mitglieder aber ca. 7–15 Stunden pro Woche (Basiswert ca. 7 h/Woche",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5298,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU-nahe KI-Clubs",
+   "entity_id": "e627",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Für dein Profil (Wirtschaftsstudium, 2–4 Stunden/Woche, unter 50 € pro Semester) passen vor allem WU-nahe KI-Clubs (als allgemeines Mitglied) sowie offene Wiener KI-Meetups. Bei einigen bekannten Juni",
+   "url": null,
+   "source": "prose",
+   "offset": 102,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeitaufwand",
+   "entity_id": "e192",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Zeitaufwand",
+   "url": null,
+   "source": "known_entity",
+   "offset": 286,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 28,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 406,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://aisocietyvienna.tech"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is the central student AI club at WU Wien",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks are offered as events",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "No programming skills required",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Cost 0 EUR membership",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Site says talks and level test are free, but no membership claim.",
+   "source": "llm"
+  },
+  {
+   "text": "AI Society Vienna is the registered non-profit and SAII the brand behind it",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Profil",
+   9
+  ],
+  [
+   "Wirtschaftsstudium",
+   19
+  ],
+  [
+   "Stunden",
+   43
+  ],
+  [
+   "Woche",
+   51
+  ],
+  [
+   "Semester",
+   73
+  ],
+  [
+   "WU-nahe KI-Clubs",
+   104
+  ],
+  [
+   "Mitglied",
+   140
+  ],
+  [
+   "Wiener KI-Meetups",
+   165
+  ],
+  [
+   "Bei",
+   186
+  ],
+  [
+   "Junior-Enterprises",
+   208
+  ],
+  [
+   "Startup-Clubs",
+   232
+  ],
+  [
+   "Zeitaufwand",
+   286
+  ],
+  [
+   "Stunden",
+   319
+  ],
+  [
+   "Woche",
+   331
+  ],
+  [
+   "Studentische KI-Clubs",
+   357
+  ],
+  [
+   "AI Society Vienna",
+   410
+  ],
+  [
+   "SAII",
+   430
+  ],
+  [
+   "Solutions for AI Integration",
+   436
+  ],
+  [
+   "WU Wien",
+   471
+  ],
+  [
+   "Unis",
+   496
+  ],
+  [
+   "Was",
+   515
+  ],
+  [
+   "Der",
+   529
+  ],
+  [
+   "KI-Club",
+   555
+  ],
+  [
+   "WU Wien",
+   570
+  ],
+  [
+   "AI Society Vienna",
+   580
+  ],
+  [
+   "Verein",
+   634
+  ],
+  [
+   "SAII",
+   643
+  ],
+  [
+   "Club",
+   660
+  ],
+  [
+   "Lernmarke",
+   670
+  ],
+  [
+   "Warum",
+   696
+  ],
+  [
+   "Wirtschaftsstudierende",
+   709
+  ],
+  [
+   "Es",
+   741
+  ],
+  [
+   "Programmierkenntnisse",
+   770
+  ],
+  [
+   "Im Fokus",
+   801
+  ],
+  [
+   "Praxistools",
+   817
+  ],
+  [
+   "Studium",
+   833
+  ],
+  [
+   "Beruf",
+   845
+  ],
+  [
+   "Prompting",
+   852
+  ],
+  [
+   "Automatisierungen",
+   863
+  ],
+  [
+   "Vibe Coding",
+   883
+  ],
+  [
+   "Anwendungsfälle",
+   897
+  ],
+  [
+   "Marketing",
+   916
+  ],
+  [
+   "Finance",
+   927
+  ],
+  [
+   "HR",
+   936
+  ],
+  [
+   "Consulting",
+   944
+  ],
+  [
+   "Vorträge",
+   957
+  ],
+  [
+   "SAII Talks",
+   968
+  ],
+  [
+   "Hackathons",
+   985
+  ],
+  [
+   "Im Anmeldeformular",
+   997
+  ],
+  [
+   "Option",
+   1033
+  ],
+  [
+   "Other",
+   1042
+  ],
+  [
+   "WU",
+   1084
+  ],
+  [
+   "Kosten",
+   1104
+  ],
+  [
+   "Mitgliedschaft",
+   1123
+  ],
+  [
+   "Website",
+   1147
+  ],
+  [
+   "WU-Studierende",
+   1159
+  ],
+  [
+   "Studierende",
+   1197
+  ],
+  [
+   "Gebühr",
+   1244
+  ],
+  [
+   "Join-Formular",
+   1262
+  ],
+  [
+   "Zeitaufwand",
+   1291
+  ],
+  [
+   "Als",
+   1306
+  ],
+  [
+   "Community-Mitglied",
+   1320
+  ],
+  [
+   "Workshops",
+   1376
+  ],
+  [
+   "Talks",
+   1387
+  ],
+  [
+   "Hackathons",
+   1398
+  ],
+  [
+   "Woche",
+   1449
+  ],
+  [
+   "Nur",
+   1460
+  ],
+  [
+   "Core Team",
+   1476
+  ],
+  [
+   "Aufwand",
+   1504
+  ],
+  [
+   "Web",
+   1527
+  ],
+  [
+   "Young AI Leaders Austria",
+   1604
+  ],
+  [
+   "Vienna Hub",
+   1630
+  ],
+  [
+   "Universitätsübergreifend",
+   1647
+  ],
+  [
+   "Was",
+   1679
+  ],
+  [
+   "Der",
+   1693
+  ],
+  [
+   "Ableger",
+   1713
+  ],
+  [
+   "Young AI Leaders Community",
+   1735
+  ],
+  [
+   "AI for Good",
+   1778
+  ],
+  [
+   "ITU",
+   1792
+  ],
+  [
+   "Menschen",
+   1807
+  ],
+  [
+   "Jahren",
+   1835
+  ],
+  [
+   "Der Vienna Hub",
+   1843
+  ],
+  [
+   "Räumlichkeiten",
+   1864
+  ],
+  [
+   "AI",
+   1884
+  ],
+  [
+   "AT",
+   1887
+  ],
+  [
+   "AI Factory Austria",
+   1892
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1914
+  ],
+  [
+   "Wien",
+   1941
+  ],
+  [
+   "Warum",
+   1954
+  ],
+  [
+   "Interdisziplinäre Mischung",
+   1972
+  ],
+  [
+   "Studierenden",
+   2003
+  ],
+  [
+   "Talenten",
+   2027
+  ],
+  [
+   "Fokus",
+   2060
+  ],
+  [
+   "Projekte",
+   2077
+  ],
+  [
+   "Builder-Sessions",
+   2087
+  ],
+  [
+   "Community-Events",
+   2108
+  ],
+  [
+   "Kosten",
+   2132
+  ],
+  [
+   "Mitgliedsgebühr",
+   2157
+  ],
+  [
+   "Events",
+   2186
+  ],
+  [
+   "Luma",
+   2198
+  ],
+  [
+   "Plätze",
+   2246
+  ],
+  [
+   "Zeitaufwand",
+   2261
+  ],
+  [
+   "Bewerbungsbasiert",
+   2276
+  ],
+  [
+   "Aufnahme",
+   2295
+  ],
+  [
+   "Verfügbarkeit",
+   2309
+  ],
+  [
+   "Verlässlichkeit",
+   2327
+  ],
+  [
+   "Laut Website",
+   2345
+  ],
+  [
+   "Male",
+   2399
+  ],
+  [
+   "Jahr",
+   2408
+  ],
+  [
+   "Hub-Treffen",
+   2428
+  ],
+  [
+   "Beteiligung",
+   2465
+  ],
+  [
+   "Mitglied",
+   2492
+  ],
+  [
+   "Woche",
+   2517
+  ],
+  [
+   "Web",
+   2542
+  ],
+  [
+   "AIte",
+   2579
+  ],
+  [
+   "Wien",
+   2589
+  ],
+  [
+   "Was",
+   2618
+  ],
+  [
+   "Ein",
+   2632
+  ],
+  [
+   "Verein",
+   2665
+  ],
+  [
+   "Wien",
+   2675
+  ],
+  [
+   "Initiative",
+   2682
+  ],
+  [
+   "Intelligenz",
+   2708
+  ],
+  [
+   "Innovation",
+   2733
+  ],
+  [
+   "Studierenden",
+   2748
+  ],
+  [
+   "Events",
+   2768
+  ],
+  [
+   "Projekte",
+   2776
+  ],
+  [
+   "Kooperationen",
+   2789
+  ],
+  [
+   "KI",
+   2811
+  ],
+  [
+   "Digitalisierung",
+   2818
+  ],
+  [
+   "Kosten & Aufwand",
+   2853
+  ],
+  [
+   "Zu",
+   2873
+  ],
+  [
+   "Mitgliedsbeiträgen",
+   2886
+  ],
+  [
+   "Stundenvorgaben",
+   2909
+  ],
+  [
+   "Angaben",
+   2959
+  ],
+  [
+   "E-Mail",
+   2988
+  ],
+  [
+   "Semesterprogramm",
+   3063
+  ],
+  [
+   "Web",
+   3091
+  ],
+  [
+   "Thematisch",
+   3118
+  ],
+  [
+   "WU",
+   3147
+  ],
+  [
+   "Fintech & Innovation Club",
+   3154
+  ],
+  [
+   "WU Wien",
+   3181
+  ],
+  [
+   "Behandelt",
+   3196
+  ],
+  [
+   "KI",
+   3212
+  ],
+  [
+   "Finanzsektor",
+   3218
+  ],
+  [
+   "Digital Banking",
+   3232
+  ],
+  [
+   "Blockchain",
+   3252
+  ],
+  [
+   "Workshops",
+   3268
+  ],
+  [
+   "Projekte",
+   3282
+  ],
+  [
+   "Über",
+   3292
+  ],
+  [
+   "Aufnahmebedingungen",
+   3324
+  ],
+  [
+   "Beiträge",
+   3349
+  ],
+  [
+   "Semesterbeginn",
+   3385
+  ],
+  [
+   "Instagram",
+   3404
+  ],
+  [
+   "LinkedIn",
+   3414
+  ],
+  [
+   "Offene Communitys & Meetups",
+   3437
+  ],
+  [
+   "Wien",
+   3468
+  ],
+  [
+   "Semester",
+   3499
+  ],
+  [
+   "Wenn",
+   3510
+  ],
+  [
+   "Stunden",
+   3528
+  ],
+  [
+   "Vereinsverpflichtung",
+   3548
+  ],
+  [
+   "Workshops",
+   3572
+  ],
+  [
+   "Vorträge",
+   3583
+  ],
+  [
+   "Networking",
+   3596
+  ],
+  [
+   "Wiener Gruppen",
+   3631
+  ],
+  [
+   "Vienna Data Science Group",
+   3658
+  ],
+  [
+   "VDSG",
+   3685
+  ],
+  [
+   "Gemeinnütziger Verein",
+   3694
+  ],
+  [
+   "Talks",
+   3733
+  ],
+  [
+   "Meetups",
+   3743
+  ],
+  [
+   "Meetup.com",
+   3756
+  ],
+  [
+   "Die Teilnahme",
+   3768
+  ],
+  [
+   "Meetups",
+   3798
+  ],
+  [
+   "Regel",
+   3817
+  ],
+  [
+   "Studierendenmitgliedschaft",
+   3855
+  ],
+  [
+   "Jahr",
+   3894
+  ],
+  [
+   "Semester",
+   3914
+  ],
+  [
+   "Rabattcode",
+   3930
+  ],
+  [
+   "VDSG-Events",
+   3953
+  ],
+  [
+   "Ort",
+   3969
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   3979
+  ],
+  [
+   "Interdisziplinäre Community",
+   4007
+  ],
+  [
+   "Luma",
+   4040
+  ],
+  [
+   "KI-Risiken",
+   4060
+  ],
+  [
+   "Governance",
+   4072
+  ],
+  [
+   "Ethik",
+   4084
+  ],
+  [
+   "Zukunft der Arbeit",
+   4098
+  ],
+  [
+   "Wirtschafts",
+   4142
+  ],
+  [
+   "Policy-Hintergrund",
+   4155
+  ],
+  [
+   "Teilnahme",
+   4195
+  ],
+  [
+   "Regel",
+   4212
+  ],
+  [
+   "Women",
+   4233
+  ],
+  [
+   "AI Austria",
+   4242
+  ],
+  [
+   "Gemeinnütziges Netzwerk",
+   4256
+  ],
+  [
+   "Meetups",
+   4313
+  ],
+  [
+   "Workshops",
+   4325
+  ],
+  [
+   "Wien",
+   4338
+  ],
+  [
+   "Vienna AI Meetup",
+   4348
+  ],
+  [
+   "Vienna AI Engineering Meetup",
+   4367
+  ],
+  [
+   "Regelmäßige Abende",
+   4399
+  ],
+  [
+   "GenAI",
+   4421
+  ],
+  [
+   "LLMs",
+   4428
+  ],
+  [
+   "Agentic AI",
+   4437
+  ],
+  [
+   "Meetup.com",
+   4454
+  ],
+  [
+   "Anmeldung",
+   4486
+  ],
+  [
+   "AI Austria",
+   4502
+  ],
+  [
+   "Die",
+   4516
+  ],
+  [
+   "Fördermitgliedschaft",
+   4531
+  ],
+  [
+   "Jahr",
+   4567
+  ],
+  [
+   "Studententarif",
+   4587
+  ],
+  [
+   "Semester",
+   4620
+  ],
+  [
+   "Tipp",
+   4633
+  ],
+  [
+   "Du",
+   4641
+  ],
+  [
+   "Mitglied",
+   4670
+  ],
+  [
+   "Formate",
+   4701
+  ],
+  [
+   "AI Afterwork",
+   4719
+  ],
+  [
+   "Community-Meetups",
+   4739
+  ],
+  [
+   "Mitgliedschaft",
+   4781
+  ],
+  [
+   "Bekannte Clubs",
+   4821
+  ],
+  [
+   "Woche",
+   4867
+  ],
+  [
+   "Diese",
+   4881
+  ],
+  [
+   "Namen",
+   4894
+  ],
+  [
+   "Wien",
+   4911
+  ],
+  [
+   "Mitglied",
+   4952
+  ],
+  [
+   "Zeitbudget",
+   4984
+  ],
+  [
+   "Lumos",
+   5001
+  ],
+  [
+   "Sehr",
+   5028
+  ],
+  [
+   "Data-&-AI-Club",
+   5041
+  ],
+  [
+   "WU",
+   5061
+  ],
+  [
+   "TU",
+   5065
+  ],
+  [
+   "Uni Wien",
+   5072
+  ],
+  [
+   "Unternehmensprojekten",
+   5092
+  ],
+  [
+   "Laut",
+   5115
+  ],
+  [
+   "Website",
+   5128
+  ],
+  [
+   "Zeitaufwand",
+   5156
+  ],
+  [
+   "Mitglieder",
+   5172
+  ],
+  [
+   "Stunden",
+   5205
+  ],
+  [
+   "Woche",
+   5217
+  ],
+  [
+   "Alternative",
+   5228
+  ],
+  [
+   "Events",
+   5258
+  ],
+  [
+   "Tech Talks",
+   5265
+  ],
+  [
+   "Luma",
+   5281
+  ],
+  [
+   "START Vienna",
+   5302
+  ],
+  [
+   "Mit",
+   5339
+  ],
+  [
+   "Semester",
+   5350
+  ],
+  [
+   "Tech",
+   5392
+  ],
+  [
+   "Startup-Umfeld",
+   5398
+  ],
+  [
+   "Mitglieder",
+   5443
+  ],
+  [
+   "Stunden",
+   5470
+  ],
+  [
+   "Woche",
+   5482
+  ],
+  [
+   "Basiswert",
+   5491
+  ],
+  [
+   "Woche",
+   5509
+  ],
+  [
+   "Konkrete Empfehlung",
+   5527
+  ],
+  [
+   "Start",
+   5555
+  ],
+  [
+   "Melde",
+   5564
+  ],
+  [
+   "AI Society Vienna",
+   5591
+  ],
+  [
+   "SAII",
+   5611
+  ],
+  [
+   "Einstiegshürde",
+   5632
+  ],
+  [
+   "Wirtschaftsstudent",
+   5651
+  ],
+  [
+   "Praxisbezug",
+   5671
+  ],
+  [
+   "Bewirb",
+   5693
+  ],
+  [
+   "Young AI Leaders Vienna",
+   5722
+  ],
+  [
+   "Lust",
+   5758
+  ],
+  [
+   "Netzwerk",
+   5795
+  ],
+  [
+   "Uni",
+   5818
+  ],
+  [
+   "Ergänze",
+   5831
+  ],
+  [
+   "Ganze",
+   5843
+  ],
+  [
+   "Abenden",
+   5871
+  ],
+  [
+   "Monat",
+   5883
+  ],
+  [
+   "Vienna AI Meetup",
+   5897
+  ],
+  [
+   "VDSG",
+   5921
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   5933
+  ],
+  [
+   "Semester",
+   6006
+  ],
+  [
+   "Stunden",
+   6044
+  ],
+  [
+   "Woche",
+   6056
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna / SAII (Solutions for AI Integration) – WU Wien (auch für andere Unis offen)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

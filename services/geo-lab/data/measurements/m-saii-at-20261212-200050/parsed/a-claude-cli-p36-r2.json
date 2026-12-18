@@ -1,0 +1,573 @@
+{
+ "answer_id": "a-claude-cli-p36-r2",
+ "prompt_id": "p36",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "KI Café der FH Wien",
+   "entity_id": "e451",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "KI Café der FH Wien am 22.12.2026, 13–14 Uhr, online über MS Teams:",
+   "url": "https://www.fh-wien.ac.at/veranstaltungen/%E2%98%95%F0%9F%A4%96%E2%9C%A8-ki-cafe-impuls-austausch-peer-clinic",
+   "source": "bulleted",
+   "offset": 326,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zielgruppe",
+   "entity_id": "e315",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 517,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vibe Code Wednesday",
+   "entity_id": "e63",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Vibe Code Wednesday am 20.1.2027, 17:30–21:00, bei weXelerate in Wien:",
+   "url": "https://allai.events/event/vibe-code-wednesday-building-session-6",
+   "source": "bulleted",
+   "offset": 856,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Prototyping Workshop",
+   "entity_id": "e452",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Prototyping Workshop am 14. und 15.1.2027 in Wien: Er ist für Nicht-Techniker gedacht und braucht keinen Code. Einen Preis und eine Zielgruppe für Studierende nennt die Quelle nicht. Es ist wohl ei",
+   "url": "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "source": "bulleted",
+   "offset": 1250,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gratis-KI-Workshops in Wien",
+   "entity_id": "e453",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Gratis-KI-Workshops in Wien: Sie richten sich an Erwachsene ab 18 Jahren und brauchen keine Vorkenntnisse. Die Anmeldung läuft über die Plattform von Digital Austria. Konkrete Termine habe ich dort ni",
+   "url": "https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/",
+   "source": "bulleted",
+   "offset": 1544,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Austria",
+   "entity_id": "e20",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Digital Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1786,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Events in Österreich",
+   "entity_id": "e454",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KI-Events in Österreich (AI:AT) und AI Events in Wien: Hier kannst du selbst nach weiteren Terminen suchen.",
+   "url": "https://ai-at.eu/en/events/",
+   "source": "bulleted",
+   "offset": 1850,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Events in Wien",
+   "entity_id": "e159",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI-Events in Österreich (AI:AT) und AI Events in Wien: Hier kannst du selbst nach weiteren Terminen suchen.",
+   "url": "https://allai.events/events/city/wien",
+   "source": "bulleted",
+   "offset": 1923,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Mein Vorschlag",
+   "entity_id": "e134",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2043,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU",
+   "entity_id": "e3",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag: Das KI Café der FH Wien ist am einfachsten, weil es für Studierende ist und keine Anmeldung braucht. Es ist aber kein Einsteigerkurs. Für einen echten Einstieg passt Vibe Code Wednesda",
+   "url": null,
+   "source": "prose",
+   "offset": 2365,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag: Das KI Café der FH Wien ist am einfachsten, weil es für Studierende ist und keine Anmeldung braucht. Es ist aber kein Einsteigerkurs. Für einen echten Einstieg passt Vibe Code Wednesda",
+   "url": null,
+   "source": "prose",
+   "offset": 2373,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 91,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Sprache",
+   "entity_id": "e212",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Sprache",
+   "url": null,
+   "source": "known_entity",
+   "offset": 183,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 326,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.fh-wien.ac.at/veranstaltungen/%E2%98%95%F0%9F%A4%96%E2%9C%A8-ki-cafe-impuls-austausch-peer-clinic",
+  "https://allai.events/event/vibe-code-wednesday-building-session-6",
+  "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+  "https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/",
+  "https://ai-at.eu/en/events/",
+  "https://allai.events/events/city/wien"
+ ],
+ "cited_domains": [
+  "fh-wien.ac.at",
+  "allai.events",
+  "freshvanroot.com",
+  "wienerbezirksblatt.at",
+  "ai-at.eu"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Veranstaltung",
+   15
+  ],
+  [
+   "Bedingungen",
+   48
+  ],
+  [
+   "Studierende",
+   73
+  ],
+  [
+   "Vorkenntnisse",
+   91
+  ],
+  [
+   "Wien",
+   109
+  ],
+  [
+   "Zukunft",
+   130
+  ],
+  [
+   "Bei",
+   139
+  ],
+  [
+   "Veranstaltungen",
+   154
+  ],
+  [
+   "Sprache",
+   183
+  ],
+  [
+   "Die Angaben",
+   211
+  ],
+  [
+   "Suchergebnissen",
+   241
+  ],
+  [
+   "Veranstaltungsseiten",
+   275
+  ],
+  [
+   "Am",
+   307
+  ],
+  [
+   "KI Café der FH Wien",
+   331
+  ],
+  [
+   "Uhr",
+   486
+  ],
+  [
+   "MS Teams",
+   503
+  ],
+  [
+   "Zielgruppe",
+   517
+  ],
+  [
+   "Bachelor",
+   533
+  ],
+  [
+   "Master-Studierende",
+   547
+  ],
+  [
+   "Laut Seite",
+   571
+  ],
+  [
+   "Anmeldung",
+   592
+  ],
+  [
+   "Den Zugang",
+   609
+  ],
+  [
+   "Academic Writing Guide der FH Wien",
+   634
+  ],
+  [
+   "Es",
+   674
+  ],
+  [
+   "Umgang",
+   710
+  ],
+  [
+   "KI",
+   721
+  ],
+  [
+   "Studium",
+   727
+  ],
+  [
+   "Grundlagen",
+   745
+  ],
+  [
+   "Die Sprache",
+   761
+  ],
+  [
+   "Die Seite",
+   793
+  ],
+  [
+   "Deutsch",
+   811
+  ],
+  [
+   "Deutsch",
+   832
+  ],
+  [
+   "Vibe Code Wednesday",
+   861
+  ],
+  [
+   "Xelerate",
+   984
+  ],
+  [
+   "Wien",
+   996
+  ],
+  [
+   "Die Veranstaltung",
+   1006
+  ],
+  [
+   "Programmierkenntnisse",
+   1054
+  ],
+  [
+   "Sie",
+   1087
+  ],
+  [
+   "Studierende",
+   1122
+  ],
+  [
+   "Sprache",
+   1139
+  ],
+  [
+   "Anmeldeweg",
+   1151
+  ],
+  [
+   "Beides",
+   1187
+  ],
+  [
+   "Eventseite",
+   1209
+  ],
+  [
+   "Weitere Optionen",
+   1231
+  ],
+  [
+   "AI Prototyping Workshop",
+   1255
+  ],
+  [
+   "Wien",
+   1364
+  ],
+  [
+   "Er",
+   1370
+  ],
+  [
+   "Nicht-Techniker",
+   1381
+  ],
+  [
+   "Code",
+   1424
+  ],
+  [
+   "Einen Preis",
+   1430
+  ],
+  [
+   "Zielgruppe",
+   1451
+  ],
+  [
+   "Studierende",
+   1466
+  ],
+  [
+   "Quelle",
+   1488
+  ],
+  [
+   "Es",
+   1502
+  ],
+  [
+   "Angebot",
+   1518
+  ],
+  [
+   "Berufstätige",
+   1530
+  ],
+  [
+   "Gratis-KI-Workshops",
+   1549
+  ],
+  [
+   "Wien",
+   1572
+  ],
+  [
+   "Sie",
+   1665
+  ],
+  [
+   "Erwachsene",
+   1685
+  ],
+  [
+   "Jahren",
+   1702
+  ],
+  [
+   "Vorkenntnisse",
+   1728
+  ],
+  [
+   "Die Anmeldung",
+   1743
+  ],
+  [
+   "Plattform",
+   1772
+  ],
+  [
+   "Digital Austria",
+   1786
+  ],
+  [
+   "Konkrete Termine",
+   1803
+  ],
+  [
+   "KI-Events",
+   1855
+  ],
+  [
+   "Österreich",
+   1868
+  ],
+  [
+   "AI",
+   1880
+  ],
+  [
+   "AT",
+   1883
+  ],
+  [
+   "AI Events",
+   1926
+  ],
+  [
+   "Wien",
+   1939
+  ],
+  [
+   "Hier",
+   1987
+  ],
+  [
+   "Terminen",
+   2023
+  ],
+  [
+   "Mein Vorschlag",
+   2043
+  ],
+  [
+   "Das KI Café der FH Wien",
+   2061
+  ],
+  [
+   "Studierende",
+   2117
+  ],
+  [
+   "Anmeldung",
+   2143
+  ],
+  [
+   "Es",
+   2162
+  ],
+  [
+   "Einsteigerkurs",
+   2179
+  ],
+  [
+   "Für",
+   2195
+  ],
+  [
+   "Einstieg",
+   2212
+  ],
+  [
+   "Vibe Code Wednesday",
+   2227
+  ],
+  [
+   "Prüfe",
+   2255
+  ],
+  [
+   "Anmeldung Sprache",
+   2274
+  ],
+  [
+   "Ablauf",
+   2296
+  ],
+  [
+   "Falls",
+   2304
+  ],
+  [
+   "Hochschule",
+   2333
+  ],
+  [
+   "Uni Wien",
+   2355
+  ],
+  [
+   "TU",
+   2365
+  ],
+  [
+   "WU",
+   2373
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

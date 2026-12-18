@@ -1,0 +1,1682 @@
+{
+ "answer_id": "a-gemini-p07-r1",
+ "prompt_id": "p07",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Karma Marketing",
+   "entity_id": "e118",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Karma Marketing (karmamarketing.io) – halbtägiger KI-Workshop für Unternehmen inklusive Roadmap für 1.490 € netto.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1023,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1081,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e51",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lumetria (lumetria.at) – KI-Impuls-Workshop / Strategie-Assessment ab 1.490 € netto (vollständige Potenzialanalyse ab 2.490 € netto) sowie ein *KI-Kompetenz-Paket nach EU AI Act* als Inhouse-Halbtag a",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1150,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI·PRACT",
+   "entity_id": "e62",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI·PRACT – Florian Bartl (aipract.at) – kompaktes Beratungs- und Workshop-Paket (1 Std. Bedarfsanalyse, 4 Std. Präsenz-Workshop, Nachgespräch und Support-Zeitraum) zum Festpreis von 1.530 € netto.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1377,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Nenaj",
+   "entity_id": "e518",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Nenaj (nenaj.at) – Inhouse-KI-Workshops für Teams (inkl. ChatGPT-Schulung und KI-Kompetenz nach Art. 4 EU AI Act) ab 1.900 €.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1586,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT-Schulung",
+   "entity_id": "e519",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Nenaj (nenaj.at) – Inhouse-KI-Workshops für Teams (inkl. ChatGPT-Schulung und KI-Kompetenz nach Art. 4 EU AI Act) ab 1.900 €.",
+   "url": null,
+   "source": "prose",
+   "offset": 1651,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Nenaj (nenaj.at) – Inhouse-KI-Workshops für Teams (inkl. ChatGPT-Schulung und KI-Kompetenz nach Art. 4 EU AI Act) ab 1.900 €.",
+   "url": null,
+   "source": "prose",
+   "offset": 1672,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Institutionelle Inhouse-Angebote",
+   "entity_id": "e520",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Institutionelle Inhouse-Angebote (Preis auf Anfrage): Das WIFI Wien (wifiwien.at) und der APA-Campus (apa-campus.at) konzipieren ebenfalls maßgeschneiderte Firmenseminare; bei der Anfrage empfiehlt si",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1724,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "APA-Campus",
+   "entity_id": "e101",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Institutionelle Inhouse-Angebote (Preis auf Anfrage): Das WIFI Wien (wifiwien.at) und der APA-Campus (apa-campus.at) konzipieren ebenfalls maßgeschneiderte Firmenseminare; bei der Anfrage empfiehlt si",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1826,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "DSGVO & EU AI Act",
+   "entity_id": "e521",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "DSGVO & EU AI Act: Seit Artikel 4 des EU AI Act greift, ist ein dokumentierter Nachweis über die KI-Kompetenz der Mitarbeitenden sinnvoll – mehrere der oben genannten Anbieter stellen ein entsprechend",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2240,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Nachweis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2325,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WKO Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2536,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2673,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Wirtschaftsagentur Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2960,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwarzes Brett der ÖH",
+   "entity_id": "e522",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Schwarzes Brett der ÖH (schwarzesbrett.oeh.ac.at): Kostenlos und österreichweit die größte Anlaufstelle quer über alle Wiener Unis und FHs für Werkstudentenjobs, Praktika und Projektmitarbeit.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3411,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wiener Unis",
+   "entity_id": "e523",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Schwarzes Brett der ÖH (schwarzesbrett.oeh.ac.at): Kostenlos und österreichweit die größte Anlaufstelle quer über alle Wiener Unis und FHs für Werkstudentenjobs, Praktika und Projektmitarbeit.",
+   "url": null,
+   "source": "prose",
+   "offset": 3542,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FHs",
+   "entity_id": "e524",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Schwarzes Brett der ÖH (schwarzesbrett.oeh.ac.at): Kostenlos und österreichweit die größte Anlaufstelle quer über alle Wiener Unis und FHs für Werkstudentenjobs, Praktika und Projektmitarbeit.",
+   "url": null,
+   "source": "prose",
+   "offset": 3558,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Career Center",
+   "entity_id": "e119",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "TU Career Center (tucareer.com) & Job-Boards der Informatik-Fakultäten (TU Wien & Uni Wien): Ideal für technisch starke Studierende (Software, Automatisierung, Data Science, KI).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3616,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI",
+   "entity_id": null,
+   "position": 19,
+   "is_offer": false,
+   "snippet": "TU Career Center (tucareer.com) & Job-Boards der Informatik-Fakultäten (TU Wien & Uni Wien): Ideal für technisch starke Studierende (Software, Automatisierung, Data Science, KI).",
+   "url": null,
+   "source": "prose",
+   "offset": 3802,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU ZBP Career Center",
+   "entity_id": "e67",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "WU ZBP Career Center (zbp.at / my.zbp.at): Erste Adresse für wirtschaftsnahe Rollen (Prozessmanagement, Marketing, Controlling, Wirtschaftsinformatik).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3807,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Uni Wien Career Center",
+   "entity_id": "e525",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Uni Wien Career Center / u:rise: Breite Zielgruppe über alle Studienrichtungen (über JobTeaser).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3969,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zielgruppe",
+   "entity_id": "e315",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Breite Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4015,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fachhochschulen in Wien",
+   "entity_id": "e526",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Fachhochschulen in Wien: Besonders die FH Technikum Wien (u. a. Studiengang *Artificial Intelligence & Data Science*, eigenes Jobportal), die FHWien der WKW (Management & Kommunikation) und die FH Cam",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4072,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Fachhochschulen in Wien: Besonders die FH Technikum Wien (u. a. Studiengang *Artificial Intelligence & Data Science*, eigenes Jobportal), die FHWien der WKW (Management & Kommunikation) und die FH Cam",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4117,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Artificial Intelligence &",
+   "entity_id": "e347",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Artificial Intelligence & Data Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4159,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FHWien der WKW",
+   "entity_id": "e42",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Fachhochschulen in Wien: Besonders die FH Technikum Wien (u. a. Studiengang *Artificial Intelligence & Data Science*, eigenes Jobportal), die FHWien der WKW (Management & Kommunikation) und die FH Cam",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4224,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Pflichtpraktika und Praxisprojekte",
+   "entity_id": "e527",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Fachhochschulen in Wien: Besonders die FH Technikum Wien (u. a. Studiengang *Artificial Intelligence & Data Science*, eigenes Jobportal), die FHWien der WKW (Management & Kommunikation) und die FH Cam",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4321,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Abschlussarbeiten &",
+   "entity_id": "e270",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Abschlussarbeiten & Communities",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4466,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU",
+   "entity_id": "e3",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Praxisprojekte & Bachelor-/Masterarbeiten anbieten: Viele Studiengänge an FHs (z. B. FH Technikum) sowie Studierende an TU, WU und Uni Wien suchen reale Unternehmenspartner für Projekte (z. B. „Aufbau",
+   "url": null,
+   "source": "prose",
+   "offset": 4626,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Praxisprojekte & Bachelor-/Masterarbeiten anbieten: Viele Studiengänge an FHs (z. B. FH Technikum) sowie Studierende an TU, WU und Uni Wien suchen reale Unternehmenspartner für Projekte (z. B. „Aufbau",
+   "url": null,
+   "source": "prose",
+   "offset": 4630,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Innovation Office",
+   "entity_id": "e97",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Innovation Office",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4896,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fachschaften/Studienvertretungen",
+   "entity_id": "e528",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Praxisprojekte & Bachelor-/Masterarbeiten anbieten: Viele Studiengänge an FHs (z. B. FH Technikum) sowie Studierende an TU, WU und Uni Wien suchen reale Unternehmenspartner für Projekte (z. B. „Aufbau",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4932,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HTU",
+   "entity_id": "e37",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Praxisprojekte & Bachelor-/Masterarbeiten anbieten: Viele Studiengänge an FHs (z. B. FH Technikum) sowie Studierende an TU, WU und Uni Wien suchen reale Unternehmenspartner für Projekte (z. B. „Aufbau",
+   "url": null,
+   "source": "prose",
+   "offset": 4970,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH WU",
+   "entity_id": "e180",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Praxisprojekte & Bachelor-/Masterarbeiten anbieten: Viele Studiengänge an FHs (z. B. FH Technikum) sowie Studierende an TU, WU und Uni Wien suchen reale Unternehmenspartner für Projekte (z. B. „Aufbau",
+   "url": null,
+   "source": "prose",
+   "offset": 4975,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fachschaft Informatik",
+   "entity_id": "e100",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "Praxisprojekte & Bachelor-/Masterarbeiten anbieten: Viele Studiengänge an FHs (z. B. FH Technikum) sowie Studierende an TU, WU und Uni Wien suchen reale Unternehmenspartner für Projekte (z. B. „Aufbau",
+   "url": null,
+   "source": "prose",
+   "offset": 4982,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Anfragen",
+   "entity_id": "e263",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "Anfragen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5033,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 37,
+   "is_offer": false,
+   "snippet": "Social Media",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5084,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wiener KI-Studenteninitiativen & Hackathons",
+   "entity_id": "e529",
+   "position": 38,
+   "is_offer": false,
+   "snippet": "Wiener KI-Studenteninitiativen & Hackathons: In Wien gibt es aktive Initiativen wie die AI Society Vienna oder den Verein AIM (AI Impact Mission) (ai-mission.eu), die regelmäßig Events und Hackathons ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5098,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 39,
+   "is_offer": false,
+   "snippet": "Wiener KI-Studenteninitiativen & Hackathons: In Wien gibt es aktive Initiativen wie die AI Society Vienna oder den Verein AIM (AI Impact Mission) (ai-mission.eu), die regelmäßig Events und Hackathons ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5192,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "AIM",
+   "entity_id": "e78",
+   "position": 40,
+   "is_offer": false,
+   "snippet": "Wiener KI-Studenteninitiativen & Hackathons: In Wien gibt es aktive Initiativen wie die AI Society Vienna oder den Verein AIM (AI Impact Mission) (ai-mission.eu), die regelmäßig Events und Hackathons ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5230,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "10–20 Stunden/Woche",
+   "entity_id": "e530",
+   "position": 41,
+   "is_offer": false,
+   "snippet": "Geben Sie transparente Rahmenbedingungen an (z. B. 10–20 Stunden/Woche, flexible Einteilung in Prüfungsphasen, Homeoffice-Möglichkeit und die gesetzlich verpflichtende KV-Mindestgehaltsangabe bzw. gep",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5613,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lern- und Gestaltungsfaktor",
+   "entity_id": "e531",
+   "position": 42,
+   "is_offer": false,
+   "snippet": "Stellen Sie den Lern- und Gestaltungsfaktor in den Vordergrund: Ein kleines Unternehmen, in dem ein/e Werkstudent/in gemeinsam mit dem Team echte KI-Workflows aufbauen darf, ist für motivierte Studier",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5804,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 43,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 256,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 44,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 913,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 45,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 983,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 45,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1023,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Unternehmen",
+   16
+  ],
+  [
+   "Wien",
+   31
+  ],
+  [
+   "Ein",
+   74
+  ],
+  [
+   "Inhouse-Workshop",
+   88
+  ],
+  [
+   "Ihr Team",
+   112
+  ],
+  [
+   "Stand",
+   151
+  ],
+  [
+   "Wiener Hochschulnetzwerke",
+   167
+  ],
+  [
+   "Sie Studierende",
+   200
+  ],
+  [
+   "KI-Anwendungsfälle",
+   234
+  ],
+  [
+   "Alltag",
+   256
+  ],
+  [
+   "KI-Workshops",
+   297
+  ],
+  [
+   "Ort",
+   314
+  ],
+  [
+   "Wien",
+   321
+  ],
+  [
+   "In Wien",
+   341
+  ],
+  [
+   "Inhouse-Workshops",
+   369
+  ],
+  [
+   "Stunden",
+   396
+  ],
+  [
+   "Tages-Workshops",
+   461
+  ],
+  [
+   "KMU-Beratern",
+   499
+  ],
+  [
+   "Beratungen",
+   564
+  ],
+  [
+   "Ganztagestrainings",
+   587
+  ],
+  [
+   "Bei Anbietern",
+   637
+  ],
+  [
+   "Wien",
+   655
+  ],
+  [
+   "Stadtgebiet",
+   670
+  ],
+  [
+   "Regel",
+   689
+  ],
+  [
+   "Reisekosten",
+   701
+  ],
+  [
+   "Konkrete Anbieter",
+   720
+  ],
+  [
+   "Einstiegspreisen",
+   763
+  ],
+  [
+   "KI Agentur",
+   815
+  ],
+  [
+   "Inhouse-Workshops",
+   864
+  ],
+  [
+   "KMU",
+   886
+  ],
+  [
+   "Ort",
+   894
+  ],
+  [
+   "Wien",
+   901
+  ],
+  [
+   "B",
+   910
+  ],
+  [
+   "ChatGPT",
+   913
+  ],
+  [
+   "Claude-Setup",
+   922
+  ],
+  [
+   "Prozessworkshops",
+   936
+  ],
+  [
+   "Schulungsnachweis",
+   960
+  ],
+  [
+   "Art",
+   983
+  ],
+  [
+   "EU AI Act",
+   990
+  ],
+  [
+   "Karma Marketing",
+   1027
+  ],
+  [
+   "KI-Workshop",
+   1081
+  ],
+  [
+   "Unternehmen",
+   1097
+  ],
+  [
+   "Roadmap",
+   1119
+  ],
+  [
+   "Lumetria",
+   1154
+  ],
+  [
+   "KI-Impuls-Workshop",
+   1183
+  ],
+  [
+   "Strategie-Assessment",
+   1204
+  ],
+  [
+   "Potenzialanalyse",
+   1260
+  ],
+  [
+   "KI-Kompetenz-Paket",
+   1306
+  ],
+  [
+   "EU AI Act",
+   1330
+  ],
+  [
+   "Inhouse-Halbtag",
+   1345
+  ],
+  [
+   "AI",
+   1381
+  ],
+  [
+   "PRACT",
+   1384
+  ],
+  [
+   "Florian Bartl",
+   1392
+  ],
+  [
+   "Beratungs",
+   1435
+  ],
+  [
+   "Workshop-Paket",
+   1450
+  ],
+  [
+   "Std",
+   1468
+  ],
+  [
+   "Bedarfsanalyse",
+   1473
+  ],
+  [
+   "Std",
+   1491
+  ],
+  [
+   "Präsenz-Workshop",
+   1496
+  ],
+  [
+   "Nachgespräch",
+   1514
+  ],
+  [
+   "Support-Zeitraum",
+   1531
+  ],
+  [
+   "Festpreis",
+   1553
+  ],
+  [
+   "Nenaj",
+   1590
+  ],
+  [
+   "Inhouse-KI-Workshops",
+   1613
+  ],
+  [
+   "Teams",
+   1638
+  ],
+  [
+   "ChatGPT-Schulung",
+   1651
+  ],
+  [
+   "KI-Kompetenz",
+   1672
+  ],
+  [
+   "Art",
+   1690
+  ],
+  [
+   "EU AI Act",
+   1697
+  ],
+  [
+   "Institutionelle Inhouse-Angebote",
+   1728
+  ],
+  [
+   "Preis",
+   1762
+  ],
+  [
+   "Anfrage",
+   1772
+  ],
+  [
+   "Das",
+   1784
+  ],
+  [
+   "WIFI Wien",
+   1790
+  ],
+  [
+   "APA-Campus",
+   1828
+  ],
+  [
+   "Firmenseminare",
+   1898
+  ],
+  [
+   "Anfrage",
+   1922
+  ],
+  [
+   "Vorgabe",
+   1955
+  ],
+  [
+   "Budgets",
+   1969
+  ],
+  [
+   "Worauf Sie",
+   2010
+  ],
+  [
+   "Anfrage",
+   2029
+  ],
+  [
+   "Praxis",
+   2059
+  ],
+  [
+   "Theorie",
+   2072
+  ],
+  [
+   "Fragen Sie",
+   2083
+  ],
+  [
+   "Hands-on-Übungen",
+   2107
+  ],
+  [
+   "Ihrer",
+   2131
+  ],
+  [
+   "Arbeitsabläufe",
+   2144
+  ],
+  [
+   "B",
+   2163
+  ],
+  [
+   "Angebote",
+   2166
+  ],
+  [
+   "E-Mails",
+   2176
+  ],
+  [
+   "Doku",
+   2185
+  ],
+  [
+   "Wissenssuche",
+   2191
+  ],
+  [
+   "Gruppen",
+   2209
+  ],
+  [
+   "Personen",
+   2230
+  ],
+  [
+   "DSGVO & EU AI Act",
+   2244
+  ],
+  [
+   "Seit Artikel",
+   2265
+  ],
+  [
+   "EU AI Act",
+   2284
+  ],
+  [
+   "Nachweis",
+   2325
+  ],
+  [
+   "KI-Kompetenz der Mitarbeitenden",
+   2343
+  ],
+  [
+   "Anbieter",
+   2413
+  ],
+  [
+   "Zertifikat",
+   2449
+  ],
+  [
+   "Kostenlose",
+   2480
+  ],
+  [
+   "Ergänzung & Förderung",
+   2500
+  ],
+  [
+   "Über",
+   2529
+  ],
+  [
+   "WKO Wien",
+   2536
+  ],
+  [
+   "KI Österreich",
+   2547
+  ],
+  [
+   "Impulsformate",
+   2596
+  ],
+  [
+   "KI Business Frühstücke",
+   2612
+  ],
+  [
+   "Branchenworkshops",
+   2637
+  ],
+  [
+   "Hinweis",
+   2662
+  ],
+  [
+   "KMU.DIGITAL",
+   2673
+  ],
+  [
+   "Das Bundesprogramm",
+   2687
+  ],
+  [
+   "In Wien",
+   2738
+  ],
+  [
+   "Ausrichtung",
+   2761
+  ],
+  [
+   "B",
+   2800
+  ],
+  [
+   "Bildungskonto",
+   2804
+  ],
+  [
+   "Digi-Winner",
+   2822
+  ],
+  [
+   "Beschäftigte",
+   2839
+  ],
+  [
+   "Anbietern",
+   2868
+  ],
+  [
+   "Digitalisierungsprojekten",
+   2899
+  ],
+  [
+   "Projektvolumen",
+   2937
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   2960
+  ],
+  [
+   "Förderung Digitalisierung",
+   2985
+  ],
+  [
+   "Antrag",
+   3039
+  ],
+  [
+   "Beauftragung",
+   3058
+  ],
+  [
+   "Wie Sie",
+   3094
+  ],
+  [
+   "Wien",
+   3105
+  ],
+  [
+   "Studierende",
+   3124
+  ],
+  [
+   "Besonders",
+   3144
+  ],
+  [
+   "Studierende",
+   3165
+  ],
+  [
+   "Sie",
+   3187
+  ],
+  [
+   "Erfahrungen",
+   3233
+  ],
+  [
+   "Jobportale",
+   3280
+  ],
+  [
+   "Fachhochschulen",
+   3310
+  ],
+  [
+   "Fachschaften",
+   3327
+  ],
+  [
+   "KI-Communities",
+   3344
+  ],
+  [
+   "Hochschul-Jobbörsen & Career Center",
+   3366
+  ],
+  [
+   "Wien",
+   3403
+  ],
+  [
+   "Schwarzes Brett der ÖH",
+   3415
+  ],
+  [
+   "Kostenlos",
+   3472
+  ],
+  [
+   "Anlaufstelle",
+   3514
+  ],
+  [
+   "Wiener Unis",
+   3542
+  ],
+  [
+   "FHs",
+   3558
+  ],
+  [
+   "Werkstudentenjobs",
+   3566
+  ],
+  [
+   "Praktika",
+   3585
+  ],
+  [
+   "Projektmitarbeit",
+   3598
+  ],
+  [
+   "TU Career Center",
+   3620
+  ],
+  [
+   "Job-Boards",
+   3658
+  ],
+  [
+   "Informatik-Fakultäten",
+   3675
+  ],
+  [
+   "TU Wien & Uni Wien",
+   3698
+  ],
+  [
+   "Ideal",
+   3721
+  ],
+  [
+   "Studierende",
+   3748
+  ],
+  [
+   "Software",
+   3761
+  ],
+  [
+   "Automatisierung",
+   3771
+  ],
+  [
+   "Data Science",
+   3788
+  ],
+  [
+   "KI",
+   3802
+  ],
+  [
+   "WU ZBP Career Center",
+   3811
+  ],
+  [
+   "Erste Adresse",
+   3860
+  ],
+  [
+   "Rollen",
+   3894
+  ],
+  [
+   "Prozessmanagement",
+   3902
+  ],
+  [
+   "Marketing",
+   3921
+  ],
+  [
+   "Controlling",
+   3932
+  ],
+  [
+   "Wirtschaftsinformatik",
+   3945
+  ],
+  [
+   "Uni Wien Career Center",
+   3973
+  ],
+  [
+   "Breite Zielgruppe",
+   4008
+  ],
+  [
+   "Studienrichtungen",
+   4036
+  ],
+  [
+   "JobTeaser",
+   4060
+  ],
+  [
+   "Fachhochschulen",
+   4076
+  ],
+  [
+   "Wien",
+   4095
+  ],
+  [
+   "Besonders",
+   4103
+  ],
+  [
+   "FH Technikum Wien",
+   4119
+  ],
+  [
+   "Studiengang",
+   4146
+  ],
+  [
+   "Artificial Intelligence & Data Science",
+   4159
+  ],
+  [
+   "Jobportal",
+   4208
+  ],
+  [
+   "FHWien der WKW",
+   4226
+  ],
+  [
+   "Management & Kommunikation",
+   4244
+  ],
+  [
+   "FH Campus Wien",
+   4282
+  ],
+  [
+   "FH-Studierende",
+   4300
+  ],
+  [
+   "Pflichtpraktika",
+   4323
+  ],
+  [
+   "Praxisprojekte",
+   4343
+  ],
+  [
+   "Curriculum",
+   4367
+  ],
+  [
+   "Umsetzungsmotivation",
+   4410
+  ],
+  [
+   "Direkt",
+   4438
+  ],
+  [
+   "Praxisprojekte",
+   4450
+  ],
+  [
+   "Abschlussarbeiten & Communities",
+   4466
+  ],
+  [
+   "Praxisprojekte & Bachelor",
+   4504
+  ],
+  [
+   "Masterarbeiten",
+   4531
+  ],
+  [
+   "Viele Studiengänge",
+   4558
+  ],
+  [
+   "FHs",
+   4580
+  ],
+  [
+   "B",
+   4588
+  ],
+  [
+   "FH Technikum",
+   4591
+  ],
+  [
+   "Studierende",
+   4611
+  ],
+  [
+   "TU",
+   4626
+  ],
+  [
+   "WU",
+   4630
+  ],
+  [
+   "Uni Wien",
+   4637
+  ],
+  [
+   "Unternehmenspartner",
+   4659
+  ],
+  [
+   "Projekte",
+   4683
+  ],
+  [
+   "B",
+   4696
+  ],
+  [
+   "Aufbau",
+   4700
+  ],
+  [
+   "KI-Assistenten",
+   4722
+  ],
+  [
+   "Automatisierung",
+   4744
+  ],
+  [
+   "Dokumentenprozessen",
+   4764
+  ],
+  [
+   "Kontaktieren Sie",
+   4787
+  ],
+  [
+   "Studiengangsleitungen",
+   4834
+  ],
+  [
+   "Transfer",
+   4859
+  ],
+  [
+   "Innovationsstellen",
+   4869
+  ],
+  [
+   "B",
+   4892
+  ],
+  [
+   "Innovation Office",
+   4896
+  ],
+  [
+   "WU",
+   4919
+  ],
+  [
+   "Fachschaften",
+   4934
+  ],
+  [
+   "Studienvertretungen",
+   4947
+  ],
+  [
+   "HTU",
+   4970
+  ],
+  [
+   "ÖH WU",
+   4975
+  ],
+  [
+   "Fachschaft Informatik",
+   4982
+  ],
+  [
+   "Anfragen",
+   5033
+  ],
+  [
+   "Newslettern",
+   5063
+  ],
+  [
+   "Social Media",
+   5084
+  ],
+  [
+   "Wiener KI-Studenteninitiativen & Hackathons",
+   5102
+  ],
+  [
+   "In Wien",
+   5149
+  ],
+  [
+   "Initiativen",
+   5172
+  ],
+  [
+   "AI Society Vienna",
+   5194
+  ],
+  [
+   "Verein",
+   5223
+  ],
+  [
+   "AIM",
+   5232
+  ],
+  [
+   "AI Impact Mission",
+   5237
+  ],
+  [
+   "Events",
+   5292
+  ],
+  [
+   "Hackathons",
+   5303
+  ],
+  [
+   "Studierenden",
+   5318
+  ],
+  [
+   "TU",
+   5335
+  ],
+  [
+   "WU",
+   5339
+  ],
+  [
+   "Uni Wien",
+   5343
+  ],
+  [
+   "FHs",
+   5356
+  ],
+  [
+   "Wer",
+   5374
+  ],
+  [
+   "Praxispartner",
+   5387
+  ],
+  [
+   "Kontakte",
+   5415
+  ],
+  [
+   "Studierende",
+   5483
+  ],
+  [
+   "Was Ihre Ausschreibung",
+   5502
+  ],
+  [
+   "Studierende",
+   5529
+  ],
+  [
+   "Geben Sie",
+   5562
+  ],
+  [
+   "Rahmenbedingungen",
+   5585
+  ],
+  [
+   "B",
+   5610
+  ],
+  [
+   "Stunden",
+   5621
+  ],
+  [
+   "Woche",
+   5629
+  ],
+  [
+   "Einteilung",
+   5647
+  ],
+  [
+   "Prüfungsphasen",
+   5661
+  ],
+  [
+   "Homeoffice-Möglichkeit",
+   5677
+  ],
+  [
+   "KV-Mindestgehaltsangabe",
+   5734
+  ],
+  [
+   "Überzahlung",
+   5772
+  ],
+  [
+   "Stellen Sie",
+   5788
+  ],
+  [
+   "Lern",
+   5806
+  ],
+  [
+   "Gestaltungsfaktor",
+   5816
+  ],
+  [
+   "Vordergrund",
+   5843
+  ],
+  [
+   "Ein",
+   5856
+  ],
+  [
+   "Unternehmen",
+   5868
+  ],
+  [
+   "Werkstudent",
+   5894
+  ],
+  [
+   "Team",
+   5927
+  ],
+  [
+   "KI-Workflows",
+   5938
+  ],
+  [
+   "Studierende",
+   5985
+  ],
+  [
+   "Zuarbeit",
+   6031
+  ],
+  [
+   "Großkonzern",
+   6049
+  ],
+  [
+   "Sinnvoller",
+   6070
+  ],
+  [
+   "Schritt",
+   6090
+  ],
+  [
+   "Definieren Sie",
+   6101
+  ],
+  [
+   "Aufgabenbereiche",
+   6135
+  ],
+  [
+   "Ihrem Unternehmen",
+   6155
+  ],
+  [
+   "KI",
+   6183
+  ],
+  [
+   "B",
+   6209
+  ],
+  [
+   "Kundenkommunikation",
+   6212
+  ],
+  [
+   "Angebotserstellung",
+   6233
+  ],
+  [
+   "Recherche",
+   6253
+  ],
+  [
+   "Doku",
+   6272
+  ],
+  [
+   "Damit",
+   6279
+  ],
+  [
+   "Sie",
+   6294
+  ],
+  [
+   "Workshop",
+   6303
+  ],
+  [
+   "Angebot",
+   6335
+  ],
+  [
+   "Projektbeschreibung",
+   6394
+  ],
+  [
+   "Werkstudentenstelle",
+   6423
+  ],
+  [
+   "FH-Praxisprojekt",
+   6452
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* Wiener KI-Studenteninitiativen & Hackathons: In Wien gibt es aktive Initiativen wie die AI Society Vienna oder den Verein AIM (AI Impact Mission) (ai-mission.eu), die regelmäßig Events und Hackathons mit Studierenden von TU, WU, Uni Wien ",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,613 @@
+{
+ "answer_id": "a-gemini-p14-r1",
+ "prompt_id": "p14",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1769,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1913,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gap",
+   "entity_id": "e594",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Gap",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2195,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2295,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Digital Überall (digitalaustria.gv.at) – Coordinated by OeAD, this initiative offers free 3-unit (~3-hour) beginner hands-on AI workshops in Vienna (e.g., *Prompt it right!*, *Kompass KI*), including ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2608,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e58",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "NoCrastination",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3093,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3111,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Vienna beginner AI meetups (e.g., NoCrastination on Eventbrite / Luma) – Ad-hoc free evening workshops in Vienna (often at venues like District Living or Jaz in the City) where beginners bring a lapto",
+   "url": null,
+   "source": "prose",
+   "offset": 3200,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vienna beginner AI meetups (e.g., NoCrastination on Eventbrite / Luma) – Ad-hoc free evening workshops in Vienna (often at venues like District Living or Jaz in the City) where beginners bring a lapto",
+   "url": null,
+   "source": "prose",
+   "offset": 3219,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at) – Offers beginner sessions such as *Was ist Künstliche Intelligenz? Eine Einführung* (~€37, 3 units) and *KI zum Ausprobieren* (~€50, 4 units, hands-on).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3435,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Künstliche Intelligenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3525,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS Science Card",
+   "entity_id": "e195",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "VHS Science Card",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3710,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mobilpass",
+   "entity_id": "e595",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Mobilpass",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3849,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK Bildungsgutschein",
+   "entity_id": "e36",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AK Bildungsgutschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3949,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BFI",
+   "entity_id": "e39",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "BFI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 391,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1030,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1389,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1769,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://www.digitalaustria.gv.at",
+  "https://www.vhs.at"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "digitalaustria.gv.at",
+  "vhs.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [
+  {
+   "text": "AI Society Vienna (founded at WU Vienna) offers free hands-on workshops with no technical background required",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "SAII is not named; answer refers to AI Society Vienna only",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "There",
+   0
+  ],
+  [
+   "Vienna",
+   72
+  ],
+  [
+   "AI",
+   200
+  ],
+  [
+   "Most",
+   280
+  ],
+  [
+   "Vienna",
+   321
+  ],
+  [
+   "VHS Wien",
+   337
+  ],
+  [
+   "KI",
+   349
+  ],
+  [
+   "WIFI",
+   386
+  ],
+  [
+   "BFI",
+   391
+  ],
+  [
+   "Depending",
+   561
+  ],
+  [
+   "Vienna",
+   655
+  ],
+  [
+   "Best",
+   671
+  ],
+  [
+   "Uni Wien",
+   744
+  ],
+  [
+   "University of Vienna",
+   758
+  ],
+  [
+   "Studienstart Plus",
+   782
+  ],
+  [
+   "Courses",
+   848
+  ],
+  [
+   "VU KI",
+   867
+  ],
+  [
+   "Studium",
+   883
+  ],
+  [
+   "I",
+   898
+  ],
+  [
+   "Grundlagen",
+   902
+  ],
+  [
+   "VU KI",
+   934
+  ],
+  [
+   "Studium",
+   950
+  ],
+  [
+   "II",
+   965
+  ],
+  [
+   "Anwendungsfälle",
+   970
+  ],
+  [
+   "Format",
+   994
+  ],
+  [
+   "Starts",
+   1018
+  ],
+  [
+   "LLM",
+   1030
+  ],
+  [
+   "AI",
+   1179
+  ],
+  [
+   "Part I",
+   1188
+  ],
+  [
+   "Wednesdays",
+   1220
+  ],
+  [
+   "Cost",
+   1341
+  ],
+  [
+   "ÖH",
+   1389
+  ],
+  [
+   "EU",
+   1434
+  ],
+  [
+   "EEA",
+   1437
+  ],
+  [
+   "Swiss",
+   1441
+  ],
+  [
+   "Uni Wien",
+   1566
+  ],
+  [
+   "Free",
+   1710
+  ],
+  [
+   "AI Society Vienna",
+   1773
+  ],
+  [
+   "Format",
+   1854
+  ],
+  [
+   "A",
+   1864
+  ],
+  [
+   "WU Vienna",
+   1913
+  ],
+  [
+   "Their",
+   2003
+  ],
+  [
+   "AI",
+   2095
+  ],
+  [
+   "Cost",
+   2147
+  ],
+  [
+   "Gap",
+   2195
+  ],
+  [
+   "Events",
+   2220
+  ],
+  [
+   "Member Portal",
+   2277
+  ],
+  [
+   "Luma",
+   2295
+  ],
+  [
+   "Free",
+   2465
+  ],
+  [
+   "If",
+   2516
+  ],
+  [
+   "Digital Überall",
+   2612
+  ],
+  [
+   "Coordinated",
+   2691
+  ],
+  [
+   "OeAD",
+   2706
+  ],
+  [
+   "AI",
+   2779
+  ],
+  [
+   "Vienna",
+   2795
+  ],
+  [
+   "Prompt",
+   2810
+  ],
+  [
+   "Kompass KI",
+   2830
+  ],
+  [
+   "These",
+   2969
+  ],
+  [
+   "Vienna",
+   3059
+  ],
+  [
+   "AI",
+   3075
+  ],
+  [
+   "NoCrastination",
+   3093
+  ],
+  [
+   "Eventbrite",
+   3111
+  ],
+  [
+   "Luma",
+   3124
+  ],
+  [
+   "Ad-hoc",
+   3134
+  ],
+  [
+   "Vienna",
+   3171
+  ],
+  [
+   "District Living",
+   3200
+  ],
+  [
+   "Jaz",
+   3219
+  ],
+  [
+   "City",
+   3230
+  ],
+  [
+   "AI",
+   3275
+  ],
+  [
+   "Again",
+   3298
+  ],
+  [
+   "Low-cost",
+   3378
+  ],
+  [
+   "Vienna",
+   3418
+  ],
+  [
+   "VHS Wien",
+   3439
+  ],
+  [
+   "Offers",
+   3483
+  ],
+  [
+   "Was",
+   3517
+  ],
+  [
+   "Künstliche Intelligenz",
+   3525
+  ],
+  [
+   "Eine Einführung",
+   3549
+  ],
+  [
+   "KI",
+   3587
+  ],
+  [
+   "Ausprobieren",
+   3594
+  ],
+  [
+   "Cost",
+   3641
+  ],
+  [
+   "There",
+   3654
+  ],
+  [
+   "VHS Science Card",
+   3710
+  ],
+  [
+   "IT",
+   3803
+  ],
+  [
+   "However",
+   3817
+  ],
+  [
+   "Vienna",
+   3840
+  ],
+  [
+   "Mobilpass",
+   3849
+  ],
+  [
+   "AK Bildungsgutschein",
+   3949
+  ],
+  [
+   "AK Digi-Bonus",
+   3972
+  ],
+  [
+   "Arbeiterkammer Wien",
+   3989
+  ],
+  [
+   "VHS",
+   4025
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

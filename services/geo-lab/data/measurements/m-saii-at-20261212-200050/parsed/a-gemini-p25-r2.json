@@ -1,0 +1,1359 @@
+{
+ "answer_id": "a-gemini-p25-r2",
+ "prompt_id": "p25",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Österreichische Nationalbibliothek",
+   "entity_id": "e684",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Österreichische Nationalbibliothek (ÖNB): „KI-Tools in der Recherche“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 414,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 461,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 609,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e313",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Inhalt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 679,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 878,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Universitätsbibliothek Wien",
+   "entity_id": "e160",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek Wien – „ub:skills Workshop Weeks“ (urise.univie.ac.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 887,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1023,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Literaturrecherche",
+   "entity_id": "e681",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI-Literaturrecherche Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1045,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Elicit",
+   "entity_id": "e467",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Elicit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1076,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Semantic Scholar",
+   "entity_id": "e382",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Semantic Scholar",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1118,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Initiative „Digital Überall",
+   "entity_id": "e685",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Initiative „Digital Überall“ (digitalaustria.gv.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1489,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Digital Überall",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1505,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1697,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1741,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "VHS Wien (regulär teils > 30 €, mit AK-Förderung oft 0 €)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1845,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Künstliche Intelligenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2008,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK-Bildungsgutschein",
+   "entity_id": "e36",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AK-Bildungsgutschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2229,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Universität Wien (UB Wien, ZID & CTL):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2555,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ZID &",
+   "entity_id": "e669",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "ZID & CTL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2586,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3056,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "WU Wien:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3159,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "TU Wien:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3397,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Data Literacy & AI Essentials",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3467,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Academic AI",
+   "entity_id": "e656",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Academic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3613,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MedUni Wien",
+   "entity_id": "e74",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "MedUni Wien:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3639,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "BOKU / FH Campus Wien / FHWien der WKW:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3827,
+   "alt_names": [
+    "FH Campus Wien",
+    "FHWien der WKW:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Café",
+   "entity_id": "e103",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "KI Café",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4130,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Software-Webinare",
+   "entity_id": "e686",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Software-Webinare (0 €): Für qualitative Datenanalyse bietet z. B. die MAXQDA Academy regelmäßig kostenlose Live-Webinare an (auch zu integrierten KI-Funktionen wie *AI Assist*).",
+   "url": null,
+   "source": "numbered",
+   "offset": 4429,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MAXQDA Academy",
+   "entity_id": "e687",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Software-Webinare (0 €): Für qualitative Datenanalyse bietet z. B. die MAXQDA Academy regelmäßig kostenlose Live-Webinare an (auch zu integrierten KI-Funktionen wie *AI Assist*).",
+   "url": null,
+   "source": "numbered",
+   "offset": 4507,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "ÖH / Studienrichtungsvertretungen (0 € oder kleiner Unkostenbeitrag): Viele Fachschaften veranstalten pro Semester eigene Crashkurse zu R, Python oder SPSS – schau auf den Kanälen deiner ÖH/Studienric",
+   "url": null,
+   "source": "numbered",
+   "offset": 4619,
+   "alt_names": [
+    "Studienrichtungsvertretungen"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-gestützter Datenanalyse",
+   "entity_id": "e683",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Ja – in Wien gibt es mehrere praxisnahe Workshops für Studierende, die kostenlos (0 €) oder deutlich unter 30 € sind. Besonders für Literaturrecherche und wissenschaftliches Arbeiten mit KI ist das An",
+   "url": null,
+   "source": "prose",
+   "offset": 232,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 31,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 414,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   8
+  ],
+  [
+   "Workshops",
+   40
+  ],
+  [
+   "Studierende",
+   54
+  ],
+  [
+   "Besonders",
+   126
+  ],
+  [
+   "Literaturrecherche",
+   142
+  ],
+  [
+   "Arbeiten",
+   184
+  ],
+  [
+   "KI",
+   197
+  ],
+  [
+   "Angebot",
+   210
+  ],
+  [
+   "KI-gestützter Datenanalyse",
+   234
+  ],
+  [
+   "Hochschul",
+   293
+  ],
+  [
+   "Software-Angebote",
+   309
+  ],
+  [
+   "Hochschulübergreifend",
+   347
+  ],
+  [
+   "Wien",
+   382
+  ],
+  [
+   "Österreichische Nationalbibliothek",
+   418
+  ],
+  [
+   "ÖNB",
+   454
+  ],
+  [
+   "KI-Tools",
+   461
+  ],
+  [
+   "Recherche",
+   477
+  ],
+  [
+   "Preis",
+   496
+  ],
+  [
+   "Studierende",
+   520
+  ],
+  [
+   "Jahre",
+   540
+  ],
+  [
+   "Online-Teilnahme",
+   557
+  ],
+  [
+   "Präsenz",
+   583
+  ],
+  [
+   "Formate",
+   609
+  ],
+  [
+   "Rahmen",
+   620
+  ],
+  [
+   "ÖNB Wissensbissen",
+   632
+  ],
+  [
+   "Inhalt",
+   679
+  ],
+  [
+   "Praxisnaher Überblick",
+   689
+  ],
+  [
+   "KI-Tools",
+   725
+  ],
+  [
+   "KI-gestützte Systeme",
+   738
+  ],
+  [
+   "Recherche",
+   767
+  ],
+  [
+   "Mehrwert",
+   787
+  ],
+  [
+   "Grenzen",
+   797
+  ],
+  [
+   "Risiken",
+   809
+  ],
+  [
+   "Anmeldung",
+   818
+  ],
+  [
+   "ÖNB-Ticketshop",
+   837
+  ],
+  [
+   "Tage",
+   865
+  ],
+  [
+   "Termin",
+   878
+  ],
+  [
+   "Universitätsbibliothek Wien",
+   891
+  ],
+  [
+   "Workshop Weeks",
+   932
+  ],
+  [
+   "Preis",
+   979
+  ],
+  [
+   "Inhalt",
+   1002
+  ],
+  [
+   "Module",
+   1012
+  ],
+  [
+   "AI Literacy",
+   1023
+  ],
+  [
+   "B",
+   1040
+  ],
+  [
+   "KI-Literaturrecherche Tools",
+   1045
+  ],
+  [
+   "Elicit",
+   1076
+  ],
+  [
+   "ResearchRabbit",
+   1084
+  ],
+  [
+   "Connected Papers",
+   1100
+  ],
+  [
+   "Semantic Scholar",
+   1118
+  ],
+  [
+   "KI",
+   1139
+  ],
+  [
+   "Effektiv",
+   1154
+  ],
+  [
+   "Zotero",
+   1194
+  ],
+  [
+   "Quellenprüfung",
+   1202
+  ],
+  [
+   "Halluzinationen",
+   1218
+  ],
+  [
+   "Zitieren",
+   1248
+  ],
+  [
+   "Für Externe",
+   1264
+  ],
+  [
+   "Über",
+   1279
+  ],
+  [
+   "Plattform",
+   1288
+  ],
+  [
+   "Gastkonto",
+   1330
+  ],
+  [
+   "Kurse",
+   1378
+  ],
+  [
+   "Plätze",
+   1395
+  ],
+  [
+   "Externe",
+   1406
+  ],
+  [
+   "Auslastung",
+   1429
+  ],
+  [
+   "Rückfragen",
+   1444
+  ],
+  [
+   "Initiative",
+   1493
+  ],
+  [
+   "Digital Überall",
+   1505
+  ],
+  [
+   "Preis",
+   1555
+  ],
+  [
+   "Präsenz-Workshops",
+   1590
+  ],
+  [
+   "Wiener Bezirken",
+   1625
+  ],
+  [
+   "Inhalt",
+   1648
+  ],
+  [
+   "Ca",
+   1658
+  ],
+  [
+   "Einsteiger-Workshops",
+   1673
+  ],
+  [
+   "Prompting",
+   1697
+  ],
+  [
+   "Recherche",
+   1708
+  ],
+  [
+   "Text",
+   1719
+  ],
+  [
+   "Bildanalyse",
+   1725
+  ],
+  [
+   "Datenschutz",
+   1741
+  ],
+  [
+   "Gut",
+   1754
+  ],
+  [
+   "KI-Praxis",
+   1773
+  ],
+  [
+   "Zitieren",
+   1821
+  ],
+  [
+   "VHS Wien",
+   1849
+  ],
+  [
+   "AK-Förderung",
+   1885
+  ],
+  [
+   "Preis",
+   1915
+  ],
+  [
+   "Kompakte Einstiegskurse",
+   1924
+  ],
+  [
+   "Limit",
+   1985
+  ],
+  [
+   "B",
+   1995
+  ],
+  [
+   "Was",
+   2000
+  ],
+  [
+   "Künstliche Intelligenz",
+   2008
+  ],
+  [
+   "Eine Einführung",
+   2032
+  ],
+  [
+   "KI",
+   2066
+  ],
+  [
+   "Ausprobieren",
+   2073
+  ],
+  [
+   "Formate",
+   2115
+  ],
+  [
+   "Spartipp",
+   2147
+  ],
+  [
+   "Wenn",
+   2159
+  ],
+  [
+   "Studium",
+   2177
+  ],
+  [
+   "AK-Mitglied",
+   2199
+  ],
+  [
+   "AK-Bildungsgutschein",
+   2229
+  ],
+  [
+   "AK Digi-Bonus",
+   2252
+  ],
+  [
+   "Kurskosten",
+   2300
+  ],
+  [
+   "Direkt",
+   2344
+  ],
+  [
+   "Wiener Hochschule",
+   2361
+  ],
+  [
+   "Inskribierte",
+   2384
+  ],
+  [
+   "Wenn",
+   2409
+  ],
+  [
+   "Hochschulen",
+   2440
+  ],
+  [
+   "Workshops",
+   2495
+  ],
+  [
+   "Bachelorarbeit",
+   2513
+  ],
+  [
+   "Datenanalyse",
+   2540
+  ],
+  [
+   "Universität Wien",
+   2559
+  ],
+  [
+   "UB Wien",
+   2577
+  ],
+  [
+   "ZID & CTL",
+   2586
+  ],
+  [
+   "Literatur & Schreiben",
+   2605
+  ],
+  [
+   "KI-Recherche & Zotero",
+   2644
+  ],
+  [
+   "Center for Teaching",
+   2679
+  ],
+  [
+   "Learning",
+   2703
+  ],
+  [
+   "CTL",
+   2713
+  ],
+  [
+   "Kick-Off-Workshops",
+   2721
+  ],
+  [
+   "Bachelorarbeiten",
+   2744
+  ],
+  [
+   "Schreibmentoring",
+   2762
+  ],
+  [
+   "Einzelberatung",
+   2783
+  ],
+  [
+   "KI-Einsatz",
+   2818
+  ],
+  [
+   "Datenanalyse",
+   2836
+  ],
+  [
+   "Über",
+   2851
+  ],
+  [
+   "ZID",
+   2877
+  ],
+  [
+   "Webinare",
+   2902
+  ],
+  [
+   "Uni-KI",
+   2936
+  ],
+  [
+   "Zugänge",
+   2953
+  ],
+  [
+   "Selbstlernkursen",
+   2964
+  ],
+  [
+   "MAXQDA",
+   2987
+  ],
+  [
+   "Übungen",
+   3016
+  ],
+  [
+   "Datenanalyse",
+   3030
+  ],
+  [
+   "R",
+   3047
+  ],
+  [
+   "Python",
+   3056
+  ],
+  [
+   "Zudem",
+   3064
+  ],
+  [
+   "Uni Wien Leitfäden",
+   3081
+  ],
+  [
+   "KI-Transkription",
+   3103
+  ],
+  [
+   "B",
+   3124
+  ],
+  [
+   "Whisper",
+   3127
+  ],
+  [
+   "Auswertung",
+   3140
+  ],
+  [
+   "WU Wien",
+   3163
+  ],
+  [
+   "Fit4Research",
+   3179
+  ],
+  [
+   "Bibliothekskurse",
+   3197
+  ],
+  [
+   "B",
+   3218
+  ],
+  [
+   "Vom Thema",
+   3223
+  ],
+  [
+   "Literatur",
+   3237
+  ],
+  [
+   "Suchstrategien",
+   3249
+  ],
+  [
+   "Quellen",
+   3265
+  ],
+  [
+   "KI",
+   3277
+  ],
+  [
+   "Zotero",
+   3283
+  ],
+  [
+   "Formate",
+   3297
+  ],
+  [
+   "Bachelorarbeit & Schreibwerkstatt",
+   3311
+  ],
+  [
+   "Texte",
+   3356
+  ],
+  [
+   "KI",
+   3390
+  ],
+  [
+   "TU Wien",
+   3401
+  ],
+  [
+   "Schulungen der TU Wien Bibliothek",
+   3416
+  ],
+  [
+   "Initiativen",
+   3451
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   3467
+  ],
+  [
+   "TUdiscovery",
+   3505
+  ],
+  [
+   "Ansprechstelle",
+   3519
+  ],
+  [
+   "Forschungsdatenmanagement",
+   3538
+  ],
+  [
+   "Zugang",
+   3601
+  ],
+  [
+   "Academic AI",
+   3613
+  ],
+  [
+   "TU.it",
+   3632
+  ],
+  [
+   "MedUni Wien",
+   3643
+  ],
+  [
+   "Bibliotheksworkshops",
+   3662
+  ],
+  [
+   "Scientific Writing Hacks",
+   3689
+  ],
+  [
+   "Wissenschaftlich Schreiben",
+   3715
+  ],
+  [
+   "KI",
+   3746
+  ],
+  [
+   "KI-Literatursuche",
+   3752
+  ],
+  [
+   "Vermeidung",
+   3771
+  ],
+  [
+   "Halluzinationen",
+   3786
+  ],
+  [
+   "Bias",
+   3802
+  ],
+  [
+   "Zotero",
+   3808
+  ],
+  [
+   "Zitieren",
+   3816
+  ],
+  [
+   "BOKU",
+   3831
+  ],
+  [
+   "FH Campus Wien",
+   3838
+  ],
+  [
+   "FHWien der WKW",
+   3855
+  ],
+  [
+   "BOKU-Bibliothek",
+   3877
+  ],
+  [
+   "Datenbank-Workshops",
+   3911
+  ],
+  [
+   "Zugang",
+   3936
+  ],
+  [
+   "Scopus AI",
+   3947
+  ],
+  [
+   "Statista AI",
+   3961
+  ],
+  [
+   "FH Campus Wien",
+   3980
+  ],
+  [
+   "Schreibzentrum",
+   4008
+  ],
+  [
+   "ZEWISS",
+   4024
+  ],
+  [
+   "Kurse",
+   4032
+  ],
+  [
+   "KI",
+   4044
+  ],
+  [
+   "Arbeitsprozess",
+   4069
+  ],
+  [
+   "FHWien der WKW",
+   4091
+  ],
+  [
+   "Formate",
+   4113
+  ],
+  [
+   "KI Café",
+   4130
+  ],
+  [
+   "Moodle-Module",
+   4151
+  ],
+  [
+   "Speziell",
+   4179
+  ],
+  [
+   "Datenanalyse",
+   4192
+  ],
+  [
+   "KI",
+   4209
+  ],
+  [
+   "Ergänzung",
+   4222
+  ],
+  [
+   "Kommerzielle Seminare",
+   4234
+  ],
+  [
+   "Wien",
+   4259
+  ],
+  [
+   "Thema",
+   4268
+  ],
+  [
+   "KI-gestützte Datenanalyse",
+   4275
+  ],
+  [
+   "Berufstätige",
+   4324
+  ],
+  [
+   "Als Student",
+   4372
+  ],
+  [
+   "Ziel",
+   4423
+  ],
+  [
+   "Software-Webinare",
+   4434
+  ],
+  [
+   "Für",
+   4461
+  ],
+  [
+   "Datenanalyse",
+   4477
+  ],
+  [
+   "B",
+   4500
+  ],
+  [
+   "MAXQDA Academy",
+   4509
+  ],
+  [
+   "Live-Webinare",
+   4548
+  ],
+  [
+   "KI-Funktionen",
+   4587
+  ],
+  [
+   "AI Assist",
+   4606
+  ],
+  [
+   "ÖH",
+   4624
+  ],
+  [
+   "Studienrichtungsvertretungen",
+   4629
+  ],
+  [
+   "Unkostenbeitrag",
+   4676
+  ],
+  [
+   "Viele Fachschaften",
+   4696
+  ],
+  [
+   "Semester",
+   4732
+  ],
+  [
+   "Crashkurse",
+   4748
+  ],
+  [
+   "R",
+   4764
+  ],
+  [
+   "Python",
+   4767
+  ],
+  [
+   "SPSS",
+   4779
+  ],
+  [
+   "Kanälen",
+   4802
+  ],
+  [
+   "ÖH",
+   4817
+  ],
+  [
+   "Studienrichtungsvertretung",
+   4820
+  ],
+  [
+   "Kurzer Praxis-Tipp",
+   4856
+  ],
+  [
+   "Bachelorarbeit",
+   4883
+  ],
+  [
+   "Kläre",
+   4901
+  ],
+  [
+   "Nutzung",
+   4915
+  ],
+  [
+   "Betreuungsperson",
+   4934
+  ],
+  [
+   "KI-Tools",
+   4962
+  ],
+  [
+   "Hilfsmittelverzeichnis",
+   4999
+  ],
+  [
+   "Lade",
+   5050
+  ],
+  [
+   "Rohdaten",
+   5071
+  ],
+  [
+   "B",
+   5084
+  ],
+  [
+   "Interview-Transkripte",
+   5087
+  ],
+  [
+   "KI-Konten",
+   5135
+  ],
+  [
+   "KI-Umgebung",
+   5195
+  ],
+  [
+   "Hochschule",
+   5214
+  ],
+  [
+   "Uni Wien",
+   5244
+  ],
+  [
+   "Academic AI",
+   5259
+  ],
+  [
+   "TU Wien",
+   5279
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

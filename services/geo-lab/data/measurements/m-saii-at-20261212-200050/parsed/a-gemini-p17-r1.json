@@ -1,0 +1,498 @@
+{
+ "answer_id": "a-gemini-p17-r1",
+ "prompt_id": "p17",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. Best all-round student AI club: AI Society Vienna",
+   "url": null,
+   "source": "headings",
+   "offset": 171,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 271,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "2. Best for hands-on technical projects: TU Wien Robotics Club (TUWRC) & GDG on Campus TU Wien",
+   "url": "https://tuwrc.at",
+   "source": "headings",
+   "offset": 792,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "2. Best for hands-on technical projects: TU Wien Robotics Club (TUWRC) & GDG on Campus TU Wien",
+   "url": null,
+   "source": "headings",
+   "offset": 828,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Campus TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 844,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DevFest Vienna",
+   "entity_id": "e456",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "DevFest Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1465,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e16",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "3. Best for AI policy, governance & interdisciplinary work: Young AI Leaders Austria (Vienna Hub)",
+   "url": null,
+   "source": "headings",
+   "offset": 1566,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1909,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG): Not strictly a university club, but a large local ML/AI community running workshops, meetups, and hackathons. Their student membership is €24/year (~€12/semester; req",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2092,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna (Safe AI Austria): Regular casual meetups, lightning talks, and workshops on AI safety, alignment, and governance — safeaiaustria.org (events are also posted on Luma).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2429,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2650,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TUWRC / GDG on Campus",
+   "entity_id": "e624",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Quick tip: If your main goal is meeting peers + building a CV line right away, start by applying to AI Society Vienna (broad and beginner-friendly) or TUWRC / GDG on Campus (more engineering-heavy), a",
+   "url": null,
+   "source": "prose",
+   "offset": 2821,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 171,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://tuwrc.at",
+  "https://youngaileaders.at",
+  "https://viennadatasciencegroup.at",
+  "https://safeaiaustria.org"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "tuwrc.at",
+  "youngaileaders.at",
+  "viennadatasciencegroup.at",
+  "safeaiaustria.org"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "AI",
+   29
+  ],
+  [
+   "Vienna",
+   42
+  ],
+  [
+   "Best",
+   139
+  ],
+  [
+   "AI",
+   162
+  ],
+  [
+   "AI Society Vienna",
+   173
+  ],
+  [
+   "Cost",
+   197
+  ],
+  [
+   "Free",
+   207
+  ],
+  [
+   "Who",
+   244
+  ],
+  [
+   "Founded",
+   260
+  ],
+  [
+   "WU Vienna",
+   271
+  ],
+  [
+   "ML",
+   359
+  ],
+  [
+   "Why",
+   397
+  ],
+  [
+   "CV",
+   420
+  ],
+  [
+   "They",
+   436
+  ],
+  [
+   "AI",
+   454
+  ],
+  [
+   "They",
+   537
+  ],
+  [
+   "CV",
+   667
+  ],
+  [
+   "Where",
+   675
+  ],
+  [
+   "Best",
+   754
+  ],
+  [
+   "TU Wien Robotics Club",
+   794
+  ],
+  [
+   "TUWRC",
+   817
+  ],
+  [
+   "GDG",
+   830
+  ],
+  [
+   "Campus TU Wien",
+   837
+  ],
+  [
+   "TU Wien Robotics Club",
+   858
+  ],
+  [
+   "Focuses",
+   914
+  ],
+  [
+   "AI",
+   934
+  ],
+  [
+   "ETH Robotics Club",
+   1034
+  ],
+  [
+   "No",
+   1054
+  ],
+  [
+   "Strong",
+   1186
+  ],
+  [
+   "CV",
+   1250
+  ],
+  [
+   "GDG",
+   1258
+  ],
+  [
+   "Campus TU Wien",
+   1265
+  ],
+  [
+   "Google Developer Group",
+   1283
+  ],
+  [
+   "Free",
+   1328
+  ],
+  [
+   "AI",
+   1392
+  ],
+  [
+   "ML",
+   1403
+  ],
+  [
+   "GDG Vienna",
+   1452
+  ],
+  [
+   "DevFest Vienna",
+   1465
+  ],
+  [
+   "Best for AI",
+   1509
+  ],
+  [
+   "Young AI Leaders Austria",
+   1568
+  ],
+  [
+   "Vienna Hub",
+   1594
+  ],
+  [
+   "Cost",
+   1612
+  ],
+  [
+   "No",
+   1622
+  ],
+  [
+   "Who",
+   1687
+  ],
+  [
+   "Students",
+   1703
+  ],
+  [
+   "Vienna",
+   1756
+  ],
+  [
+   "Connected",
+   1842
+  ],
+  [
+   "AI for Good",
+   1867
+  ],
+  [
+   "AI Factory Austria",
+   1909
+  ],
+  [
+   "AI",
+   1929
+  ],
+  [
+   "AT",
+   1932
+  ],
+  [
+   "Where",
+   1961
+  ],
+  [
+   "Bonus",
+   2034
+  ],
+  [
+   "Vienna Data Science Group",
+   2096
+  ],
+  [
+   "VDSG",
+   2123
+  ],
+  [
+   "Not",
+   2132
+  ],
+  [
+   "ML",
+   2182
+  ],
+  [
+   "AI",
+   2185
+  ],
+  [
+   "Their",
+   2242
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   2433
+  ],
+  [
+   "Safe AI Austria",
+   2459
+  ],
+  [
+   "Regular",
+   2479
+  ],
+  [
+   "AI",
+   2537
+  ],
+  [
+   "Luma",
+   2650
+  ],
+  [
+   "Quick",
+   2660
+  ],
+  [
+   "If",
+   2673
+  ],
+  [
+   "CV",
+   2723
+  ],
+  [
+   "AI Society Vienna",
+   2768
+  ],
+  [
+   "TUWRC",
+   2823
+  ],
+  [
+   "GDG",
+   2831
+  ],
+  [
+   "Campus",
+   2838
+  ],
+  [
+   "VDSG",
+   2891
+  ],
+  [
+   "Safe & Ethical AI",
+   2903
+  ],
+  [
+   "Vienna",
+   2952
+  ],
+  [
+   "AI",
+   2967
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "### 1. Best all-round student AI club: AI Society Vienna",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

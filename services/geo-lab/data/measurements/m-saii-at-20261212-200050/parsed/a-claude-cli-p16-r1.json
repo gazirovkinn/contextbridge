@@ -1,0 +1,604 @@
+{
+ "answer_id": "a-claude-cli-p16-r1",
+ "prompt_id": "p16",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "UB MedUni Wien",
+   "entity_id": "e308",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Workshop „Wissenschaftlich Schreiben mit KI“ (MedUni Wien), Di 15.12., 16–20 Uhr, in Präsenz: Er richtet sich an Studierende und behandelt vor allem Abschlussarbeiten. Es gibt einen Anmeldelink, aber ",
+   "url": "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "source": "bulleted",
+   "offset": 754,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zielgruppe",
+   "entity_id": "e315",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1025,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna, December Social, 14.12.: Das ist ein informelles Treffen. Zu Uhrzeit, Preis und Zielgruppe habe ich nichts gefunden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1049,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "December Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1088,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna, 18.12.: Ob Studierende teilnehmen können, steht nicht dabei.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1198,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:AT „Kode",
+   "entity_id": "e309",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI:AT „Kode, Keks & Build“, 16. und 18.12.: Es sind praxisnahe Workshops (z. B. n8n-Workflows). Eine Listung nennt für den 16.12. den Beginn um 9:30 Uhr. Das passt also nicht zum späten Nachmittag. Pr",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1290,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Kode",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1301,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI:AT Events",
+   "entity_id": "e146",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI:AT „Kode, Keks & Build“, 16. und 18.12.: Es sind praxisnahe Workshops (z. B. n8n-Workflows). Eine Listung nennt für den 16.12. den Beginn um 9:30 Uhr. Das passt also nicht zum späten Nachmittag. Pr",
+   "url": "https://ai-at.eu/en/events/",
+   "source": "bulleted",
+   "offset": 1536,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1639,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 10,
+   "is_offer": true,
+   "snippet": "- Der AI-Society-Vienna-Hackathon an der WU (11.12.) und die SAII Talks an der WU (3.12.) waren studierendenfreundlich, aber sie liegen vor heute. Wenn WU-Studierende solche Events regelmäßig veransta",
+   "url": null,
+   "source": "mention",
+   "offset": 1659,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Weitersuchen",
+   "entity_id": "e310",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Weitersuchen",
+   "url": null,
+   "source": "headings",
+   "offset": 1852,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 16,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "MedUni Wien",
+   "entity_id": "e74",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "MedUni Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 380,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Di",
+   "entity_id": "e768",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Di",
+   "url": null,
+   "source": "known_entity",
+   "offset": 394,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Abschlussarbeiten",
+   "entity_id": "e270",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Abschlussarbeiten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 485,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 754,
+ "offer_position": 10,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://ub.meduniwien.ac.at/blog/?p=50541",
+  "https://ub.meduniwien.ac.at/en/services/plagiarism-review/veranstaltungen-hochschulschriften-erfolgreich-verfassen-1/",
+  "https://ai-at.eu/en/events/",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://www.hackevents.net/at/for/students"
+ ],
+ "cited_domains": [
+  "ub.meduniwien.ac.at",
+  "ai-at.eu",
+  "allai.events",
+  "hackevents.net"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.1,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks at WU took place on 3 December and is already past",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Date matches; correctly presented as past",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks at WU were student-friendly",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Termin",
+   16
+  ],
+  [
+   "Kriterien",
+   42
+  ],
+  [
+   "Nachmittagszeit",
+   74
+  ],
+  [
+   "Anmeldelink",
+   91
+  ],
+  [
+   "Studierende",
+   124
+  ],
+  [
+   "Die Angaben",
+   138
+  ],
+  [
+   "Veranstaltungsportalen",
+   162
+  ],
+  [
+   "Einige Seiten",
+   186
+  ],
+  [
+   "Datum",
+   256
+  ],
+  [
+   "Uhrzeit",
+   266
+  ],
+  [
+   "Seite",
+   293
+  ],
+  [
+   "Passt",
+   303
+  ],
+  [
+   "Workshop",
+   334
+  ],
+  [
+   "Wissenschaftlich Schreiben",
+   344
+  ],
+  [
+   "KI",
+   375
+  ],
+  [
+   "MedUni Wien",
+   380
+  ],
+  [
+   "Di",
+   394
+  ],
+  [
+   "Uhr",
+   411
+  ],
+  [
+   "Präsenz",
+   419
+  ],
+  [
+   "Er",
+   430
+  ],
+  [
+   "Studierende",
+   449
+  ],
+  [
+   "Abschlussarbeiten",
+   485
+  ],
+  [
+   "Es",
+   504
+  ],
+  [
+   "Anmeldelink",
+   518
+  ],
+  [
+   "Preis",
+   552
+  ],
+  [
+   "Die",
+   568
+  ],
+  [
+   "Seite",
+   582
+  ],
+  [
+   "Dezember",
+   607
+  ],
+  [
+   "Ob der Workshop",
+   630
+  ],
+  [
+   "MedUni-Studierende",
+   654
+  ],
+  [
+   "Frag",
+   700
+  ],
+  [
+   "Bibliothek",
+   728
+  ],
+  [
+   "Quellen",
+   745
+  ],
+  [
+   "UB MedUni Wien",
+   755
+  ],
+  [
+   "Blog",
+   771
+  ],
+  [
+   "UB MedUni Wien",
+   823
+  ],
+  [
+   "Weitere Möglichkeiten",
+   972
+  ],
+  [
+   "Uhrzeit",
+   1005
+  ],
+  [
+   "Preis",
+   1014
+  ],
+  [
+   "Zielgruppe",
+   1025
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   1053
+  ],
+  [
+   "December Social",
+   1079
+  ],
+  [
+   "Das",
+   1106
+  ],
+  [
+   "Treffen",
+   1130
+  ],
+  [
+   "Zu Uhrzeit",
+   1139
+  ],
+  [
+   "Preis",
+   1151
+  ],
+  [
+   "Zielgruppe",
+   1161
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   1202
+  ],
+  [
+   "Ob Studierende",
+   1237
+  ],
+  [
+   "AI",
+   1294
+  ],
+  [
+   "AT",
+   1297
+  ],
+  [
+   "Kode",
+   1301
+  ],
+  [
+   "Keks & Build",
+   1307
+  ],
+  [
+   "Es",
+   1340
+  ],
+  [
+   "Workshops",
+   1359
+  ],
+  [
+   "B",
+   1373
+  ],
+  [
+   "Workflows",
+   1380
+  ],
+  [
+   "Eine Listung",
+   1392
+  ],
+  [
+   "Beginn",
+   1430
+  ],
+  [
+   "Uhr",
+   1445
+  ],
+  [
+   "Das",
+   1450
+  ],
+  [
+   "Nachmittag",
+   1482
+  ],
+  [
+   "Preis",
+   1494
+  ],
+  [
+   "Zielgruppe",
+   1504
+  ],
+  [
+   "Quelle",
+   1528
+  ],
+  [
+   "AI",
+   1537
+  ],
+  [
+   "AT Events",
+   1540
+  ],
+  [
+   "Schon",
+   1583
+  ],
+  [
+   "Der AI-Society-Vienna-Hackathon",
+   1600
+  ],
+  [
+   "WU",
+   1639
+  ],
+  [
+   "SAII Talks",
+   1659
+  ],
+  [
+   "WU",
+   1677
+  ],
+  [
+   "Wenn WU-Studierende",
+   1745
+  ],
+  [
+   "Events",
+   1772
+  ],
+  [
+   "Blick",
+   1819
+  ],
+  [
+   "Semester",
+   1841
+  ],
+  [
+   "Weitersuchen",
+   1854
+  ],
+  [
+   "Wien",
+   1886
+  ],
+  [
+   "KI-Events",
+   1951
+  ],
+  [
+   "Wien",
+   1964
+  ],
+  [
+   "Tech-Events",
+   2047
+  ],
+  [
+   "Studierende",
+   2063
+  ],
+  [
+   "Die Seiten der Hochschulgruppen",
+   2122
+  ],
+  [
+   "Bibliotheken",
+   2158
+  ],
+  [
+   "Uni",
+   2181
+  ],
+  [
+   "Weihnachtsferien",
+   2209
+  ],
+  [
+   "Wenn",
+   2228
+  ],
+  [
+   "Uni",
+   2246
+  ],
+  [
+   "Fach",
+   2258
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

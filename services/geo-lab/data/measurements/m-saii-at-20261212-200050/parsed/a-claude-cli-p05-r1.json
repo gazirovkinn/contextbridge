@@ -1,0 +1,626 @@
+{
+ "answer_id": "a-claude-cli-p05-r1",
+ "prompt_id": "p05",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. AI Society Vienna (WU)",
+   "url": null,
+   "source": "headings",
+   "offset": 157,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "BWL",
+   "entity_id": "e241",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Sie richtet sich ausdrücklich auch an Studierende aus BWL, VWL und Recht, nicht nur an Informatiker:innen.",
+   "url": null,
+   "source": "prose",
+   "offset": 425,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VWL",
+   "entity_id": "e242",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Sie richtet sich ausdrücklich auch an Studierende aus BWL, VWL und Recht, nicht nur an Informatiker:innen.",
+   "url": null,
+   "source": "prose",
+   "offset": 430,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos Consulting",
+   "entity_id": "e126",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "2. Lumos Consulting",
+   "url": null,
+   "source": "headings",
+   "offset": 724,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Das ist ein Studierendenclub für Data und KI mit über 30 Mitgliedern von TU Wien, WU, Uni Wien und anderen Hochschulen.",
+   "url": null,
+   "source": "prose",
+   "offset": 823,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Das ist ein Studierendenclub für Data und KI mit über 30 Mitgliedern von TU Wien, WU, Uni Wien und anderen Hochschulen.",
+   "url": null,
+   "source": "prose",
+   "offset": 832,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "3. TU Wien Robotics Club",
+   "url": null,
+   "source": "headings",
+   "offset": 1092,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1489,
+   "alt_names": []
+  },
+  {
+   "name_raw": "der ÖH",
+   "entity_id": "e32",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Club-Verzeichnis der ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1532,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Global AI Community Vienna",
+   "entity_id": "e71",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Die Global AI Community Vienna hat ein Chapter in Wien. Ich habe es nicht näher geprüft, solche Meetups sind aber meist günstig oder kostenlos.",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 1545,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Chapter",
+   "entity_id": "e21",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Chapter",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1633,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Festival",
+   "entity_id": "e364",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Festival",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1745,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Lumos",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2063,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 157,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://globalai.community/chapters/vienna/",
+  "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.aisocietyvienna.tech/news/build-the-future-of-learning",
+  "https://lumostech.org/",
+  "https://www.tuwrc.at/"
+ ],
+ "cited_domains": [
+  "globalai.community",
+  "informatics.tuwien.ac.at",
+  "wu.ac.at",
+  "aisocietyvienna.tech",
+  "lumostech.org",
+  "tuwrc.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Möglichkeiten",
+   20
+  ],
+  [
+   "Die Suchergebnisse",
+   35
+  ],
+  [
+   "Preise",
+   77
+  ],
+  [
+   "Details",
+   97
+  ],
+  [
+   "Gruppen",
+   140
+  ],
+  [
+   "AI Society Vienna",
+   162
+  ],
+  [
+   "WU",
+   181
+  ],
+  [
+   "Das",
+   189
+  ],
+  [
+   "Studierendengruppe",
+   202
+  ],
+  [
+   "KI",
+   225
+  ],
+  [
+   "Workshops",
+   232
+  ],
+  [
+   "Speaker Nights",
+   243
+  ],
+  [
+   "Hackathons",
+   259
+  ],
+  [
+   "Community-Projekten",
+   274
+  ],
+  [
+   "Laut",
+   297
+  ],
+  [
+   "Seite",
+   310
+  ],
+  [
+   "Mitgliedschaft",
+   324
+  ],
+  [
+   "WU-Studierende",
+   343
+  ],
+  [
+   "Sie",
+   371
+  ],
+  [
+   "Studierende",
+   409
+  ],
+  [
+   "BWL",
+   425
+  ],
+  [
+   "VWL",
+   430
+  ],
+  [
+   "Recht",
+   438
+  ],
+  [
+   "Informatiker",
+   458
+  ],
+  [
+   "Für",
+   480
+  ],
+  [
+   "Lebenslauf",
+   488
+  ],
+  [
+   "Hackathons",
+   511
+  ],
+  [
+   "Projekte",
+   523
+  ],
+  [
+   "Workshops",
+   543
+  ],
+  [
+   "Am",
+   557
+  ],
+  [
+   "Dezember",
+   564
+  ],
+  [
+   "Hackathon",
+   586
+  ],
+  [
+   "Lovable",
+   600
+  ],
+  [
+   "Ob",
+   621
+  ],
+  [
+   "Studierende",
+   629
+  ],
+  [
+   "Unis",
+   649
+  ],
+  [
+   "Das",
+   697
+  ],
+  [
+   "Lumos Consulting",
+   729
+  ],
+  [
+   "Das",
+   750
+  ],
+  [
+   "Studierendenclub",
+   762
+  ],
+  [
+   "Data",
+   783
+  ],
+  [
+   "KI",
+   792
+  ],
+  [
+   "Mitgliedern",
+   807
+  ],
+  [
+   "TU Wien",
+   823
+  ],
+  [
+   "WU",
+   832
+  ],
+  [
+   "Uni Wien",
+   836
+  ],
+  [
+   "Hochschulen",
+   857
+  ],
+  [
+   "Er",
+   872
+  ],
+  [
+   "Uni",
+   898
+  ],
+  [
+   "Problem",
+   924
+  ],
+  [
+   "Uni",
+   963
+  ],
+  [
+   "Consulting-Projekte",
+   980
+  ],
+  [
+   "Lebenslauf",
+   1015
+  ],
+  [
+   "Zu Kosten",
+   1033
+  ],
+  [
+   "Aufnahmeverfahren",
+   1047
+  ],
+  [
+   "TU Wien Robotics Club",
+   1097
+  ],
+  [
+   "Der Club",
+   1123
+  ],
+  [
+   "KI",
+   1181
+  ],
+  [
+   "ML",
+   1184
+  ],
+  [
+   "Robotik",
+   1188
+  ],
+  [
+   "Hardware",
+   1200
+  ],
+  [
+   "Er",
+   1212
+  ],
+  [
+   "Auch",
+   1274
+  ],
+  [
+   "Preise",
+   1299
+  ],
+  [
+   "Weitere Tipps",
+   1319
+  ],
+  [
+   "Für TU Wien",
+   1337
+  ],
+  [
+   "Uni Wien",
+   1353
+  ],
+  [
+   "KI-Studierendengruppe",
+   1383
+  ],
+  [
+   "Das",
+   1415
+  ],
+  [
+   "Frag",
+   1452
+  ],
+  [
+   "Studienvertretung",
+   1465
+  ],
+  [
+   "StV",
+   1484
+  ],
+  [
+   "Informatik",
+   1489
+  ],
+  [
+   "KI",
+   1505
+  ],
+  [
+   "Club-Verzeichnis der ÖH",
+   1515
+  ],
+  [
+   "Die",
+   1547
+  ],
+  [
+   "Global AI Community Vienna",
+   1552
+  ],
+  [
+   "Chapter",
+   1633
+  ],
+  [
+   "Wien",
+   1644
+  ],
+  [
+   "Ich",
+   1650
+  ],
+  [
+   "Meetups",
+   1690
+  ],
+  [
+   "Das",
+   1740
+  ],
+  [
+   "AI Festival",
+   1745
+  ],
+  [
+   "TU Wien",
+   1761
+  ],
+  [
+   "CAIML",
+   1773
+  ],
+  [
+   "Dezember",
+   1860
+  ],
+  [
+   "Solche Veranstaltungen",
+   1875
+  ],
+  [
+   "Netzwerken",
+   1914
+  ],
+  [
+   "Mein Rat",
+   1929
+  ],
+  [
+   "Wenn",
+   1941
+  ],
+  [
+   "WU",
+   1956
+  ],
+  [
+   "AI Society Vienna",
+   1978
+  ],
+  [
+   "Einstieg",
+   2015
+  ],
+  [
+   "Sonst",
+   2049
+  ],
+  [
+   "Lumos",
+   2063
+  ],
+  [
+   "Robotics Club",
+   2077
+  ],
+  [
+   "Kosten",
+   2108
+  ],
+  [
+   "Aufnahme",
+   2119
+  ],
+  [
+   "Die Grenze",
+   2129
+  ],
+  [
+   "Semester",
+   2153
+  ],
+  [
+   "Clubs",
+   2187
+  ],
+  [
+   "Wenn",
+   2220
+  ],
+  [
+   "Uni",
+   2238
+  ],
+  [
+   "Studium",
+   2251
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "1. AI Society Vienna (WU)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

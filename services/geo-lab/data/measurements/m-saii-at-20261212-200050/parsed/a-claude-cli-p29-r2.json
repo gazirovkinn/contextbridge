@@ -1,0 +1,691 @@
+{
+ "answer_id": "a-claude-cli-p29-r2",
+ "prompt_id": "p29",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e30",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Blck Alpaca (Wien) | 1–2 Tage, bis 20 Personen, bei Ihnen oder an einem Ort Ihrer Wahl. Auf Deutsch, Englisch oder Spanisch. Am Ende steht eine Roadmap für das Team. | ab 5.000 € netto",
+   "url": null,
+   "source": "table",
+   "offset": 303,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Next Level Consulting",
+   "entity_id": "e409",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Next Level Consulting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 686,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DataNorth",
+   "entity_id": "e410",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "DataNorth | Inhouse-Workshops in Europa. Ob und zu welchem Preis es sie in Wien gibt, ist nicht angegeben. | nicht veröffentlicht",
+   "url": null,
+   "source": "table",
+   "offset": 843,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien (Academy for Continuing Education): Für Gruppen und Firmen gibt es einen eintägigen Crash Course zu KI, generativer KI, Foundation Models und KI-Agenten. Dazu kommt ein zweitägiger Deep Dive. ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 999,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien (Academy for Continuing Education): Für Gruppen und Firmen gibt es einen eintägigen Crash Course zu KI, generativer KI, Foundation Models und KI-Agenten. Dazu kommt ein zweitägiger Deep Dive. ",
+   "url": null,
+   "source": "prose",
+   "offset": 1129,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Foundation Models",
+   "entity_id": "e165",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien (Academy for Continuing Education): Für Gruppen und Firmen gibt es einen eintägigen Crash Course zu KI, generativer KI, Foundation Models und KI-Agenten. Dazu kommt ein zweitägiger Deep Dive. ",
+   "url": null,
+   "source": "prose",
+   "offset": 1133,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien (Academy for Continuing Education): Für Gruppen und Firmen gibt es einen eintägigen Crash Course zu KI, generativer KI, Foundation Models und KI-Agenten. Dazu kommt ein zweitägiger Deep Dive. ",
+   "url": null,
+   "source": "prose",
+   "offset": 1155,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Executive Academy",
+   "entity_id": "e48",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU Executive Academy: Das Programm „AI Manager“ kostet 3.790 €. Es ist aber ein offenes Zertifikatsprogramm mit Start im Februar 2027, also kein Teamworkshop für Anfang Januar.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1333,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e15",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1451,
+   "alt_names": []
+  },
+  {
+   "name_raw": "der WKO Wien",
+   "entity_id": "e6",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Die KI-Workshops der WKO Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1551,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Anfang Januar",
+   "entity_id": "e412",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Anfang Januar ist kurzfristig, und die Feiertage (6. Jänner) und Ferien verengen das Zeitfenster. Fragen Sie am besten diese Woche bei 2–3 Anbietern an. Nennen Sie dabei Teamgröße, Vorkenntnisse, Engl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1913,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1968,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2096,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Förderungen",
+   "entity_id": "e427",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Förderungen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2198,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 303,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/en/services/ai-workshop",
+  "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+  "https://datanorth.ai/training-workshop",
+  "https://www.tuwien.at/en/mwbw/im/pim/continuing-education-courses/course-for-groups-companies",
+  "https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business",
+  "https://www.nextlevelconsulting.com/en/training/ai-for-managers/",
+  "https://www.nextlevelconsulting.com/en/training/ai-basic-training/",
+  "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+  "https://www.wko.at/wien/veranstaltungen/ki-im-business"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "timetoact-group.com",
+  "datanorth.ai",
+  "tuwien.at",
+  "executiveacademy.at",
+  "nextlevelconsulting.com",
+  "wko.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Eines",
+   0
+  ],
+  [
+   "Eines der Suchergebnisse",
+   13
+  ],
+  [
+   "Anweisung",
+   65
+  ],
+  [
+   "Quellenangabe",
+   79
+  ],
+  [
+   "Sie",
+   94
+  ],
+  [
+   "Ihnen",
+   115
+  ],
+  [
+   "Quellen",
+   158
+  ],
+  [
+   "Anbieter",
+   219
+  ],
+  [
+   "Inhouse-Workshops",
+   232
+  ],
+  [
+   "Wien",
+   253
+  ],
+  [
+   "Anbieter",
+   261
+  ],
+  [
+   "Format",
+   272
+  ],
+  [
+   "Preis",
+   281
+  ],
+  [
+   "Blck Alpaca",
+   307
+  ],
+  [
+   "Wien",
+   322
+  ],
+  [
+   "Tage",
+   334
+  ],
+  [
+   "Personen",
+   347
+  ],
+  [
+   "Ihnen",
+   361
+  ],
+  [
+   "Ort Ihrer Wahl",
+   381
+  ],
+  [
+   "Auf Deutsch",
+   397
+  ],
+  [
+   "Englisch",
+   410
+  ],
+  [
+   "Spanisch",
+   424
+  ],
+  [
+   "Am Ende",
+   434
+  ],
+  [
+   "Roadmap",
+   453
+  ],
+  [
+   "Team",
+   469
+  ],
+  [
+   "Ganztägiger Workshop",
+   514
+  ],
+  [
+   "Grundlagen der KI",
+   536
+  ],
+  [
+   "Unternehmen",
+   558
+  ],
+  [
+   "Ort",
+   588
+  ],
+  [
+   "Ihnen",
+   596
+  ],
+  [
+   "Wiener Büro",
+   610
+  ],
+  [
+   "Ob",
+   623
+  ],
+  [
+   "Englisch",
+   633
+  ],
+  [
+   "Next Level Consulting",
+   686
+  ],
+  [
+   "Inhouse-Workshops",
+   712
+  ],
+  [
+   "AI for Managers",
+   731
+  ],
+  [
+   "AI Basic Training",
+   753
+  ],
+  [
+   "Das",
+   773
+  ],
+  [
+   "Beratungsunternehmen",
+   794
+  ],
+  [
+   "Uni",
+   822
+  ],
+  [
+   "Anfrage",
+   833
+  ],
+  [
+   "DataNorth",
+   847
+  ],
+  [
+   "Inhouse-Workshops",
+   861
+  ],
+  [
+   "Europa",
+   882
+  ],
+  [
+   "Ob",
+   890
+  ],
+  [
+   "Preis",
+   908
+  ],
+  [
+   "Wien",
+   924
+  ],
+  [
+   "Universitäten",
+   985
+  ],
+  [
+   "TU Wien",
+   1003
+  ],
+  [
+   "Academy for Continuing Education",
+   1012
+  ],
+  [
+   "Für Gruppen",
+   1049
+  ],
+  [
+   "Firmen",
+   1065
+  ],
+  [
+   "Crash Course",
+   1097
+  ],
+  [
+   "KI",
+   1113
+  ],
+  [
+   "KI",
+   1129
+  ],
+  [
+   "Foundation Models",
+   1133
+  ],
+  [
+   "KI-Agenten",
+   1155
+  ],
+  [
+   "Dazu",
+   1167
+  ],
+  [
+   "Deep Dive",
+   1194
+  ],
+  [
+   "Preise",
+   1205
+  ],
+  [
+   "Ob der Kurs",
+   1233
+  ],
+  [
+   "Englisch",
+   1249
+  ],
+  [
+   "Uni-Räumen",
+   1283
+  ],
+  [
+   "Sie",
+   1319
+  ],
+  [
+   "WU Executive Academy",
+   1337
+  ],
+  [
+   "Das Programm",
+   1361
+  ],
+  [
+   "AI Manager",
+   1375
+  ],
+  [
+   "Es",
+   1403
+  ],
+  [
+   "Zertifikatsprogramm",
+   1427
+  ],
+  [
+   "Start",
+   1451
+  ],
+  [
+   "Februar",
+   1460
+  ],
+  [
+   "Teamworkshop",
+   1484
+  ],
+  [
+   "Anfang Januar",
+   1501
+  ],
+  [
+   "Nicht",
+   1520
+  ],
+  [
+   "Die KI-Workshops der WKO Wien",
+   1534
+  ],
+  [
+   "Veranstaltungen",
+   1576
+  ],
+  [
+   "Anmeldungen",
+   1622
+  ],
+  [
+   "Für",
+   1641
+  ],
+  [
+   "Team",
+   1663
+  ],
+  [
+   "Einschätzung",
+   1695
+  ],
+  [
+   "Für",
+   1710
+  ],
+  [
+   "Inhouse-Workshop",
+   1732
+  ],
+  [
+   "Sie",
+   1757
+  ],
+  [
+   "Der Preis",
+   1806
+  ],
+  [
+   "Gruppe",
+   1825
+  ],
+  [
+   "Person",
+   1843
+  ],
+  [
+   "Das",
+   1851
+  ],
+  [
+   "Schätzung",
+   1864
+  ],
+  [
+   "Preisen",
+   1904
+  ],
+  [
+   "Anfang Januar",
+   1915
+  ],
+  [
+   "Feiertage",
+   1954
+  ],
+  [
+   "Jänner",
+   1968
+  ],
+  [
+   "Ferien",
+   1980
+  ],
+  [
+   "Zeitfenster",
+   2000
+  ],
+  [
+   "Fragen Sie",
+   2013
+  ],
+  [
+   "Woche",
+   2040
+  ],
+  [
+   "Anbietern",
+   2054
+  ],
+  [
+   "Nennen Sie",
+   2068
+  ],
+  [
+   "Teamgröße",
+   2085
+  ],
+  [
+   "Vorkenntnisse",
+   2096
+  ],
+  [
+   "Englisch",
+   2111
+  ],
+  [
+   "Wunsch",
+   2128
+  ],
+  [
+   "Uni-Räumen",
+   2140
+  ],
+  [
+   "Für Weiterbildung",
+   2154
+  ],
+  [
+   "Wien",
+   2183
+  ],
+  [
+   "Förderungen",
+   2198
+  ],
+  [
+   "Wiener ArbeitnehmerInnen Förderungsfonds",
+   2220
+  ],
+  [
+   "TU Wien",
+   2269
+  ],
+  [
+   "Programm",
+   2319
+  ],
+  [
+   "Prüfen Sie",
+   2329
+  ],
+  [
+   "Ihr Fall",
+   2344
+  ],
+  [
+   "Ich",
+   2375
+  ],
+  [
+   "Ihnen",
+   2384
+  ],
+  [
+   "Anfrage",
+   2406
+  ],
+  [
+   "Deutsch",
+   2415
+  ],
+  [
+   "Englisch",
+   2428
+  ],
+  [
+   "Sie",
+   2455
+  ],
+  [
+   "Anbieter",
+   2466
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

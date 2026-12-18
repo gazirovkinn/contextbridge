@@ -1,0 +1,31 @@
+{
+ "name": "ru_numbered_guillemets",
+ "class": "numbered",
+ "language": "ru",
+ "offer": "saii",
+ "answer": {
+  "answer_id": "a-test-ru_numbered_guillemets",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Вот несколько студенческих AI-сообществ в Вене:\n\n1. **SAII** — студенческая инициатива, проводит хакатоны.\n2. **AI Society Vienna Tech** — большое сообщество с техническим фокусом.\n3. «Data Science Club» — встречи для студентов.\n\nИтог: SAII подходит для новичков.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "SAII",
+   "AI Society Vienna Tech",
+   "Data Science Club"
+  ],
+  "list_style": "numbered",
+  "offer_mentioned": true,
+  "offer_position": 1,
+  "offer_cited": false
+ }
+}

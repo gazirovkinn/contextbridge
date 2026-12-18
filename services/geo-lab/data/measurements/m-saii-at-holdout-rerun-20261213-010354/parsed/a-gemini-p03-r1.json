@@ -1,0 +1,835 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "prompt_id": "p03",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "15 participants",
+   "entity_id": "e122",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "A €2,000 budget (especially if €2,000 net, before Austria’s 20% VAT) is realistic for a half-day on-site AI workshop in Vienna, though many flat-rate packages cap at 10–12 people—so you should confirm",
+   "url": null,
+   "source": "prose",
+   "offset": 226,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 566,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EU AI Act",
+   "entity_id": "e25",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e123",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Lumetria (Vienna)",
+   "url": "https://lumetria.at",
+   "source": "numbered",
+   "offset": 862,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gabriel Bachmann",
+   "entity_id": "e124",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "datastan.at (Gabriel Bachmann, Vienna)",
+   "url": null,
+   "source": "prose",
+   "offset": 1336,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Karma Marketing",
+   "entity_id": "e125",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Karma Marketing (Vienna)",
+   "url": "https://karmamarketing.io",
+   "source": "numbered",
+   "offset": 2165,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "English and German",
+   "entity_id": "e126",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Akademie für KI / WunderMind (1010 Vienna): Offer tailored in-house workshops in English and German covering practical AI use alongside GDPR (DSGVO), EU AI Act, copyright, and internal guidelines. Pri",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2663,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "English",
+   "entity_id": "e12",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Akademie für KI / WunderMind (1010 Vienna): Offer tailored in-house workshops in English and German covering practical AI use alongside GDPR (DSGVO), EU AI Act, copyright, and internal guidelines. Pri",
+   "url": null,
+   "source": "prose",
+   "offset": 2665,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "German",
+   "entity_id": "e13",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Akademie für KI / WunderMind (1010 Vienna): Offer tailored in-house workshops in English and German covering practical AI use alongside GDPR (DSGVO), EU AI Act, copyright, and internal guidelines. Pri",
+   "url": null,
+   "source": "prose",
+   "offset": 2677,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GDPR",
+   "entity_id": "e24",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Akademie für KI / WunderMind (1010 Vienna): Offer tailored in-house workshops in English and German covering practical AI use alongside GDPR (DSGVO), EU AI Act, copyright, and internal guidelines. Pri",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2722,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ARS Akademie",
+   "entity_id": "e127",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "ARS Akademie & WIFI Wien: Traditional Austrian training providers offering custom in-house seminars specifically focused on AI & Data Protection / GDPR (including DPIAs / *Datenschutz-Folgenabschätzun",
+   "url": "https://ars.at",
+   "source": "bulleted",
+   "offset": 2895,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Data Protection / GDPR",
+   "entity_id": "e128",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "ARS Akademie & WIFI Wien: Traditional Austrian training providers offering custom in-house seminars specifically focused on AI & Data Protection / GDPR (including DPIAs / *Datenschutz-Folgenabschätzun",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3070,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e35",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "*Options likely above your €2,000 budget for 15 people:* Blck Alpaca (blckalpaca.at, which partners with Vienna law firm PHH) starts at €5,000 excl. VAT (1–2 days); Value Design (valuedesign.ventures)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3237,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Value Design",
+   "entity_id": "e129",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "*Options likely above your €2,000 budget for 15 people:* Blck Alpaca (blckalpaca.at, which partners with Vienna law firm PHH) starts at €5,000 excl. VAT (1–2 days); Value Design (valuedesign.ventures)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3351,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act Art",
+   "entity_id": "e130",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "EU AI Act Art. 4 Proof: Ask for individual participation certificates (*Schulungsbestätigung*), which agencies like *deine KI Agentur* and *Lumetria* include.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3934,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Language & Stack",
+   "entity_id": "e131",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Language & Stack: Specify if the session must be in English and mention which tools your team actually has access to (e.g., Microsoft 365 Copilot, ChatGPT Business/Enterprise, Claude).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4103,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e15",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Language & Stack: Specify if the session must be in English and mention which tools your team actually has access to (e.g., Microsoft 365 Copilot, ChatGPT Business/Enterprise, Claude).",
+   "url": null,
+   "source": "prose",
+   "offset": 4251,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT Business",
+   "entity_id": "e132",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Language & Stack: Specify if the session must be in English and mention which tools your team actually has access to (e.g., Microsoft 365 Copilot, ChatGPT Business/Enterprise, Claude).",
+   "url": null,
+   "source": "prose",
+   "offset": 4260,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e133",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Language & Stack: Specify if the session must be in English and mention which tools your team actually has access to (e.g., Microsoft 365 Copilot, ChatGPT Business/Enterprise, Claude).",
+   "url": null,
+   "source": "prose",
+   "offset": 4277,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e7",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Language & Stack: Specify if the session must be in English and mention which tools your team actually has access to (e.g., Microsoft 365 Copilot, ChatGPT Business/Enterprise, Claude).",
+   "url": null,
+   "source": "prose",
+   "offset": 4289,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Potential Funding",
+   "entity_id": "e134",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Potential Funding: Depending on your company size and eligibility, Vienna companies can sometimes offset training/digitalization costs via the Wirtschaftsagentur Wien, waff, or FFG Skills Schecks.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4298,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e39",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Potential Funding: Depending on your company size and eligibility, Vienna companies can sometimes offset training/digitalization costs via the Wirtschaftsagentur Wien, waff, or FFG Skills Schecks.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4447,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FFG Skills Schecks",
+   "entity_id": "e135",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Potential Funding: Depending on your company size and eligibility, Vienna companies can sometimes offset training/digitalization costs via the Wirtschaftsagentur Wien, waff, or FFG Skills Schecks.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4489,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://deinekiagentur.com",
+  "https://lumetria.at",
+  "https://datastan.at",
+  "https://ex-nihilo.ai",
+  "https://karmamarketing.io",
+  "https://akademie-ki.com",
+  "https://wunder-mind.com",
+  "https://ars.at",
+  "https://wifiwien.at"
+ ],
+ "cited_domains": [
+  "deinekiagentur.com",
+  "lumetria.at",
+  "datastan.at",
+  "ex-nihilo.ai",
+  "karmamarketing.io",
+  "akademie-ki.com",
+  "wunder-mind.com",
+  "ars.at",
+  "wifiwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "A",
+   0
+  ],
+  [
+   "Austria",
+   58
+  ],
+  [
+   "VAT",
+   72
+  ],
+  [
+   "AI",
+   115
+  ],
+  [
+   "Vienna",
+   130
+  ],
+  [
+   "Best-Fit Providers",
+   284
+  ],
+  [
+   "Vienna",
+   306
+  ],
+  [
+   "KI Agentur",
+   349
+  ],
+  [
+   "Vienna",
+   392
+  ],
+  [
+   "Price & Fit",
+   407
+  ],
+  [
+   "From",
+   424
+  ],
+  [
+   "Vienna",
+   480
+  ],
+  [
+   "Their",
+   497
+  ],
+  [
+   "Impulsworkshop",
+   504
+  ],
+  [
+   "ChatGPT",
+   566
+  ],
+  [
+   "Claude Setup Workshop",
+   574
+  ],
+  [
+   "Data Protection",
+   694
+  ],
+  [
+   "Covers",
+   713
+  ],
+  [
+   "GDPR",
+   730
+  ],
+  [
+   "EU AI Act",
+   795
+  ],
+  [
+   "Art",
+   806
+  ],
+  [
+   "Schulungsnachweis",
+   840
+  ],
+  [
+   "Lumetria",
+   868
+  ],
+  [
+   "Vienna",
+   902
+  ],
+  [
+   "Price & Fit",
+   917
+  ],
+  [
+   "From",
+   934
+  ],
+  [
+   "AI Literacy Package",
+   963
+  ],
+  [
+   "EU AI Act Art",
+   984
+  ],
+  [
+   "Data Protection",
+   1084
+  ],
+  [
+   "Focused",
+   1103
+  ],
+  [
+   "AI",
+   1144
+  ],
+  [
+   "Art",
+   1260
+  ],
+  [
+   "Gabriel Bachmann",
+   1336
+  ],
+  [
+   "Vienna",
+   1354
+  ],
+  [
+   "Price & Fit",
+   1369
+  ],
+  [
+   "From",
+   1386
+  ],
+  [
+   "Available",
+   1418
+  ],
+  [
+   "English",
+   1433
+  ],
+  [
+   "German",
+   1444
+  ],
+  [
+   "Vienna",
+   1464
+  ],
+  [
+   "Data Protection",
+   1546
+  ],
+  [
+   "Covers",
+   1565
+  ],
+  [
+   "ChatGPT",
+   1626
+  ],
+  [
+   "Microsoft Copilot",
+   1635
+  ],
+  [
+   "Note",
+   1709
+  ],
+  [
+   "They",
+   1715
+  ],
+  [
+   "AI",
+   1798
+  ],
+  [
+   "GDPR",
+   1801
+  ],
+  [
+   "GmbH",
+   1832
+  ],
+  [
+   "Vienna",
+   1863
+  ],
+  [
+   "Price & Fit",
+   1878
+  ],
+  [
+   "Vienna",
+   1958
+  ],
+  [
+   "Data Protection",
+   1991
+  ],
+  [
+   "More",
+   2010
+  ],
+  [
+   "AI",
+   2067
+  ],
+  [
+   "Karma Marketing",
+   2171
+  ],
+  [
+   "Vienna",
+   2218
+  ],
+  [
+   "Price & Fit",
+   2233
+  ],
+  [
+   "From",
+   2250
+  ],
+  [
+   "Vienna",
+   2305
+  ],
+  [
+   "Data Protection",
+   2320
+  ],
+  [
+   "Geared",
+   2339
+  ],
+  [
+   "GDPR",
+   2395
+  ],
+  [
+   "EU",
+   2401
+  ],
+  [
+   "EU AI Act",
+   2436
+  ],
+  [
+   "Custom-Quote & Legal-Heavy Alternatives",
+   2472
+  ],
+  [
+   "Vienna",
+   2515
+  ],
+  [
+   "Akademie",
+   2527
+  ],
+  [
+   "KI",
+   2540
+  ],
+  [
+   "WunderMind",
+   2572
+  ],
+  [
+   "Vienna",
+   2617
+  ],
+  [
+   "Offer",
+   2626
+  ],
+  [
+   "English",
+   2665
+  ],
+  [
+   "German",
+   2677
+  ],
+  [
+   "AI",
+   2705
+  ],
+  [
+   "GDPR",
+   2724
+  ],
+  [
+   "DSGVO",
+   2730
+  ],
+  [
+   "EU AI Act",
+   2740
+  ],
+  [
+   "Pricing",
+   2787
+  ],
+  [
+   "ARS Akademie",
+   2900
+  ],
+  [
+   "WIFI Wien",
+   2937
+  ],
+  [
+   "Traditional Austrian",
+   2972
+  ],
+  [
+   "AI & Data Protection",
+   3072
+  ],
+  [
+   "GDPR",
+   3095
+  ],
+  [
+   "DPIAs",
+   3113
+  ],
+  [
+   "Datenschutz-Folgenabschätzung",
+   3122
+  ],
+  [
+   "Pricing",
+   3155
+  ],
+  [
+   "Options",
+   3181
+  ],
+  [
+   "Blck Alpaca",
+   3239
+  ],
+  [
+   "Vienna",
+   3291
+  ],
+  [
+   "PHH",
+   3307
+  ],
+  [
+   "VAT",
+   3335
+  ],
+  [
+   "Value Design",
+   3353
+  ],
+  [
+   "Checklist Before Reaching Out",
+   3499
+  ],
+  [
+   "Net",
+   3533
+  ],
+  [
+   "Gross",
+   3541
+  ],
+  [
+   "Clarify",
+   3550
+  ],
+  [
+   "VAT",
+   3598
+  ],
+  [
+   "Practical Rules",
+   3631
+  ],
+  [
+   "Legal Advice",
+   3651
+  ],
+  [
+   "Most AI",
+   3667
+  ],
+  [
+   "GDPR",
+   3704
+  ],
+  [
+   "AI",
+   3790
+  ],
+  [
+   "DPIA",
+   3843
+  ],
+  [
+   "If",
+   3849
+  ],
+  [
+   "ARS Akademie",
+   3888
+  ],
+  [
+   "IT",
+   3907
+  ],
+  [
+   "EU AI Act Art",
+   3938
+  ],
+  [
+   "Proof",
+   3955
+  ],
+  [
+   "Ask",
+   3964
+  ],
+  [
+   "Schulungsbestätigung",
+   4016
+  ],
+  [
+   "KI Agentur",
+   4067
+  ],
+  [
+   "Lumetria",
+   4084
+  ],
+  [
+   "Language & Stack",
+   4107
+  ],
+  [
+   "Specify",
+   4127
+  ],
+  [
+   "English",
+   4163
+  ],
+  [
+   "Microsoft",
+   4237
+  ],
+  [
+   "Copilot",
+   4251
+  ],
+  [
+   "ChatGPT Business",
+   4260
+  ],
+  [
+   "Enterprise",
+   4277
+  ],
+  [
+   "Claude",
+   4289
+  ],
+  [
+   "Potential Funding",
+   4302
+  ],
+  [
+   "Depending",
+   4323
+  ],
+  [
+   "Vienna",
+   4371
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   4449
+  ],
+  [
+   "FFG Skills Schecks",
+   4491
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

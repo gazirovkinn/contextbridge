@@ -1,0 +1,789 @@
+{
+ "answer_id": "a-gemini-p03-r2",
+ "prompt_id": "p03",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "numbered",
+ "brands": [
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e51",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Lumetria *(1130 Vienna)*",
+   "url": "https://lumetria.at",
+   "source": "numbered",
+   "offset": 404,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Protection",
+   "entity_id": "e780",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Data Protection Coverage",
+   "url": null,
+   "source": "known_entity",
+   "offset": 651,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "EU AI Act Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1166,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wimmer Webservices",
+   "entity_id": "e112",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Wimmer Webservices *(1210 Vienna)*",
+   "url": "https://wimmer-webservices.com",
+   "source": "numbered",
+   "offset": 1397,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI·PRACT",
+   "entity_id": "e62",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI·PRACT *(Vienna & Lower Austria)* & MYDEA *(Vienna)*",
+   "url": "https://aipract.at",
+   "source": "numbered",
+   "offset": 2353,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MYDEA",
+   "entity_id": "e65",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI·PRACT *(Vienna & Lower Austria)* & MYDEA *(Vienna)*",
+   "url": "https://mydea.at",
+   "source": "numbered",
+   "offset": 2420,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FIT",
+   "entity_id": "e593",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "FIT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3079,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Data Protection Impact Assessments",
+   "entity_id": "e480",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WIFI Wien – Firmen-Intern-Training (FIT): Custom in-house corporate training on AI competency, GDPR, Data Protection Impact Assessments (DPIA/DSFA), and EU AI Act compliance (price on request).",
+   "url": null,
+   "source": "prose",
+   "offset": 3172,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Research Institute",
+   "entity_id": "e177",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Research Institute or Privacy Center *(Vienna)*: Specialized IT-law and privacy institutes offering custom in-house workshops on AI, GDPR, and AI governance (often aimed at compliance, legal, or DPO t",
+   "url": "https://www.researchinstitute.at",
+   "source": "bulleted",
+   "offset": 3265,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Privacy Center",
+   "entity_id": "e481",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Research Institute or Privacy Center *(Vienna)*: Specialized IT-law and privacy institutes offering custom in-house workshops on AI, GDPR, and AI governance (often aimed at compliance, legal, or DPO t",
+   "url": "https://privacycenter.at",
+   "source": "bulleted",
+   "offset": 3329,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Research Institute or Privacy Center *(Vienna)*: Specialized IT-law and privacy institutes offering custom in-house workshops on AI, GDPR, and AI governance (often aimed at compliance, legal, or DPO t",
+   "url": null,
+   "source": "prose",
+   "offset": 3468,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Language",
+   "entity_id": "e179",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Language",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3649,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Tools you use: Tell them your stack (e.g., Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet) so the data-protection rules match what your staff actually open on Monday.",
+   "url": null,
+   "source": "prose",
+   "offset": 4144,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT Team",
+   "entity_id": "e482",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Tools you use: Tell them your stack (e.g., Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet) so the data-protection rules match what your staff actually open on Monday.",
+   "url": null,
+   "source": "prose",
+   "offset": 4153,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Tools you use: Tell them your stack (e.g., Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet) so the data-protection rules match what your staff actually open on Monday.",
+   "url": null,
+   "source": "prose",
+   "offset": 4166,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Tools you use: Tell them your stack (e.g., Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet) so the data-protection rules match what your staff actually open on Monday.",
+   "url": null,
+   "source": "prose",
+   "offset": 4178,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Grants",
+   "entity_id": "e484",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Grants: If you are a Vienna-based SME, check whether programs like KMU.DIGITAL or Wirtschaftsagentur Wien / FFG can subsidize part of the training cost.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4278,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4353,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien / FFG",
+   "entity_id": "e31",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Grants: If you are a Vienna-based SME, check whether programs like KMU.DIGITAL or Wirtschaftsagentur Wien / FFG can subsidize part of the training cost.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4370,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "15 people",
+   "entity_id": "e479",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "A €2,000 budget (especially if €2,000 net, excl. 20% VAT) is realistic for a half-day (3–4 hour) in-house AI workshop in Vienna. Most local providers price half-day team sessions between €800 and €1,9",
+   "url": null,
+   "source": "prose",
+   "offset": 284,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 404,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://lumetria.at",
+  "https://deinekiagentur.com",
+  "https://wimmer-webservices.com",
+  "https://www.akademie-ki.com",
+  "https://wunder-mind.com",
+  "https://aipract.at",
+  "https://mydea.at",
+  "https://www.wifiwien.at",
+  "https://www.researchinstitute.at",
+  "https://privacycenter.at"
+ ],
+ "cited_domains": [
+  "lumetria.at",
+  "deinekiagentur.com",
+  "wimmer-webservices.com",
+  "akademie-ki.com",
+  "wunder-mind.com",
+  "aipract.at",
+  "mydea.at",
+  "wifiwien.at",
+  "researchinstitute.at",
+  "privacycenter.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "A",
+   0
+  ],
+  [
+   "VAT",
+   61
+  ],
+  [
+   "AI",
+   114
+  ],
+  [
+   "Vienna",
+   129
+  ],
+  [
+   "Most",
+   137
+  ],
+  [
+   "Strong Vienna-Based Options",
+   359
+  ],
+  [
+   "Range",
+   396
+  ],
+  [
+   "Lumetria",
+   410
+  ],
+  [
+   "Vienna",
+   450
+  ],
+  [
+   "Formats & Pricing",
+   466
+  ],
+  [
+   "Half-day",
+   487
+  ],
+  [
+   "KI-Kompetenz-Paket",
+   506
+  ],
+  [
+   "KI-Impuls-Workshops",
+   569
+  ],
+  [
+   "Free",
+   617
+  ],
+  [
+   "Data Protection Coverage",
+   651
+  ],
+  [
+   "Covers GDPR",
+   679
+  ],
+  [
+   "AVV",
+   756
+  ],
+  [
+   "EU AI Act",
+   835
+  ],
+  [
+   "KI Agentur",
+   868
+  ],
+  [
+   "Vienna",
+   917
+  ],
+  [
+   "Formats & Pricing",
+   933
+  ],
+  [
+   "Half-day",
+   954
+  ],
+  [
+   "Vienna",
+   1040
+  ],
+  [
+   "Data Protection Coverage",
+   1084
+  ],
+  [
+   "Issues",
+   1112
+  ],
+  [
+   "EU AI Act Art",
+   1156
+  ],
+  [
+   "AI",
+   1176
+  ],
+  [
+   "GDPR-compliant",
+   1212
+  ],
+  [
+   "Note",
+   1241
+  ],
+  [
+   "They",
+   1263
+  ],
+  [
+   "Wimmer Webservices",
+   1403
+  ],
+  [
+   "Vienna",
+   1464
+  ],
+  [
+   "Formats & Pricing",
+   1480
+  ],
+  [
+   "Half-day",
+   1501
+  ],
+  [
+   "AI",
+   1515
+  ],
+  [
+   "VAT-exempt",
+   1559
+  ],
+  [
+   "Austrian",
+   1576
+  ],
+  [
+   "Kleinunternehmerregelung",
+   1609
+  ],
+  [
+   "Data Protection Coverage",
+   1697
+  ],
+  [
+   "Explicitly",
+   1725
+  ],
+  [
+   "GDPR",
+   1743
+  ],
+  [
+   "EU AI Act Art",
+   1817
+  ],
+  [
+   "AI",
+   1866
+  ],
+  [
+   "Offers",
+   1880
+  ],
+  [
+   "English",
+   1902
+  ],
+  [
+   "German",
+   1914
+  ],
+  [
+   "Akademie",
+   1931
+  ],
+  [
+   "KI",
+   1944
+  ],
+  [
+   "WunderMind",
+   1980
+  ],
+  [
+   "Vienna",
+   2026
+  ],
+  [
+   "Formats & Pricing",
+   2042
+  ],
+  [
+   "Custom-quoted",
+   2063
+  ],
+  [
+   "Can",
+   2139
+  ],
+  [
+   "Data Protection Coverage",
+   2205
+  ],
+  [
+   "Covers GDPR",
+   2233
+  ],
+  [
+   "EU AI Act",
+   2246
+  ],
+  [
+   "AI",
+   2277
+  ],
+  [
+   "Art",
+   2334
+  ],
+  [
+   "EU AI Act",
+   2341
+  ],
+  [
+   "AI",
+   2359
+  ],
+  [
+   "PRACT",
+   2362
+  ],
+  [
+   "Vienna & Lower Austria",
+   2393
+  ],
+  [
+   "MYDEA",
+   2423
+  ],
+  [
+   "Vienna",
+   2452
+  ],
+  [
+   "Both",
+   2466
+  ],
+  [
+   "Vienna",
+   2506
+  ],
+  [
+   "GDPR",
+   2579
+  ],
+  [
+   "EU AI Act",
+   2608
+  ],
+  [
+   "AI",
+   2650
+  ],
+  [
+   "PRACT",
+   2653
+  ],
+  [
+   "Vienna",
+   2688
+  ],
+  [
+   "If You Need Deeper Legal",
+   2707
+  ],
+  [
+   "Privacy Rigor\nStandard AI",
+   2734
+  ],
+  [
+   "Business",
+   2816
+  ],
+  [
+   "Enterprise",
+   2825
+  ],
+  [
+   "AI",
+   2898
+  ],
+  [
+   "If",
+   2944
+  ],
+  [
+   "DPIA",
+   3006
+  ],
+  [
+   "WIFI Wien",
+   3043
+  ],
+  [
+   "Firmen-Intern-Training",
+   3055
+  ],
+  [
+   "FIT",
+   3079
+  ],
+  [
+   "Custom",
+   3113
+  ],
+  [
+   "AI",
+   3151
+  ],
+  [
+   "GDPR",
+   3166
+  ],
+  [
+   "Data Protection Impact Assessments",
+   3172
+  ],
+  [
+   "DPIA",
+   3208
+  ],
+  [
+   "DSFA",
+   3213
+  ],
+  [
+   "EU AI Act",
+   3224
+  ],
+  [
+   "Research Institute",
+   3270
+  ],
+  [
+   "Privacy Center",
+   3332
+  ],
+  [
+   "Vienna",
+   3378
+  ],
+  [
+   "Specialized IT-law",
+   3388
+  ],
+  [
+   "AI",
+   3468
+  ],
+  [
+   "GDPR",
+   3472
+  ],
+  [
+   "AI",
+   3482
+  ],
+  [
+   "DPO",
+   3534
+  ],
+  [
+   "Quick Checklist Before You Request",
+   3603
+  ],
+  [
+   "Quotes",
+   3638
+  ],
+  [
+   "Language",
+   3649
+  ],
+  [
+   "Specify",
+   3661
+  ],
+  [
+   "English",
+   3704
+  ],
+  [
+   "German",
+   3715
+  ],
+  [
+   "English",
+   3750
+  ],
+  [
+   "Group",
+   3809
+  ],
+  [
+   "Mention",
+   3823
+  ],
+  [
+   "Compliance",
+   3938
+  ],
+  [
+   "Ask",
+   3958
+  ],
+  [
+   "EU AI Act Art",
+   3979
+  ],
+  [
+   "AI",
+   4052
+  ],
+  [
+   "Tools",
+   4085
+  ],
+  [
+   "Tell",
+   4102
+  ],
+  [
+   "Microsoft",
+   4130
+  ],
+  [
+   "Copilot",
+   4144
+  ],
+  [
+   "ChatGPT Team",
+   4153
+  ],
+  [
+   "Enterprise",
+   4166
+  ],
+  [
+   "Claude",
+   4178
+  ],
+  [
+   "Monday",
+   4270
+  ],
+  [
+   "Grants",
+   4282
+  ],
+  [
+   "If",
+   4292
+  ],
+  [
+   "Vienna-based SME",
+   4305
+  ],
+  [
+   "KMU.DIGITAL",
+   4353
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   4372
+  ],
+  [
+   "FFG",
+   4398
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

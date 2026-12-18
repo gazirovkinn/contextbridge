@@ -1,0 +1,709 @@
+{
+ "answer_id": "a-gemini-p09-r2",
+ "prompt_id": "p09",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "For a WU business student whose goal is specifically learning AI tools hands-on, SAII (Solutions for AI Integration) is generally the much better starting point—though they serve completely different ",
+   "url": null,
+   "source": "prose",
+   "offset": 85,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "What it is | Student-led AI club based right at WU Vienna | Public technical university (Computer Science / Informatics & interdisciplinary programs)",
+   "url": null,
+   "source": "table",
+   "offset": 431,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Computer Science",
+   "entity_id": "e210",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Computer Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 494,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Credits / Recognition",
+   "entity_id": "e545",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Credits / Recognition | Workshop skill certificates; no university ECTS | Official ECTS (can often count toward WU free electives if pre-approved)",
+   "url": null,
+   "source": "table",
+   "offset": 1108,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Official ECTS",
+   "entity_id": "e546",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Credits / Recognition | Workshop skill certificates; no university ECTS | Official ECTS (can often count toward WU free electives if pre-approved)",
+   "url": null,
+   "source": "table",
+   "offset": 1163,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "ECTS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1183,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cost & Admin",
+   "entity_id": "e547",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Cost & Admin | Free / student club access, zero bureaucracy | €0 extra tuition (just your WU ÖH fee), but requires WU & TU admin steps",
+   "url": null,
+   "source": "table",
+   "offset": 1271,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU & TU",
+   "entity_id": "e665",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU & TU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1392,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "*(Note: TU Wien Academy also offers short executive AI courses like \"Certified AI Manager\" or \"AI Advanced,\" but those are paid continuing-education programs aimed at working professionals and manager",
+   "url": null,
+   "source": "prose",
+   "offset": 1423,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Certified AI Manager",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1488,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Advanced",
+   "entity_id": "e70",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Advanced",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1514,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Co-registering (*Mitbelegung*) at TU Wien is worth it if by \"hands-on\" you mean building and coding AI systems (Python, ML models, data pipelines) or earning ECTS:",
+   "url": null,
+   "source": "prose",
+   "offset": 2546,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI4All",
+   "entity_id": "e3",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Best entry point for non-CS students: Look at TU Wien's AI4All module (specifically *The Essentials of AI* in the winter semester), which is designed as an enabling-tech track for non-IT students and ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2664,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Caveats",
+   "entity_id": "e151",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Caveats for WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2917,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Add TU Wien",
+   "entity_id": "e549",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Add TU Wien (*Mitbelegung*) only if you also want academic ECTS credits and want to go under the hood into programming, data science, and machine learning fundamentals (and if you go this route, check",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3591,
+   "alt_names": [
+    "*Mitbelegung*"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI Society Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 297,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 431,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is a student-led AI club at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks: AI in Practice brings founders and practitioners to campus",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Free student club access with no ECTS credits",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Hackathons and project teams are offered",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Workshops focus on prompting up to custom assistants and automations",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "Partial match to the roadmap levels",
+   "source": "llm"
+  }
+ ],
+ "comparison": {
+  "winner": "offer",
+  "competitor": "TU Wien"
+ },
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "WU",
+   6
+  ],
+  [
+   "AI",
+   64
+  ],
+  [
+   "SAII",
+   87
+  ],
+  [
+   "Solutions for AI Integration",
+   93
+  ],
+  [
+   "Quick Comparison",
+   267
+  ],
+  [
+   "SAII",
+   291
+  ],
+  [
+   "AI Society Vienna",
+   297
+  ],
+  [
+   "TU Wien",
+   322
+  ],
+  [
+   "Mitbelegung",
+   336
+  ],
+  [
+   "Co-registration",
+   351
+  ],
+  [
+   "What",
+   399
+  ],
+  [
+   "Student-led AI",
+   414
+  ],
+  [
+   "WU Vienna",
+   451
+  ],
+  [
+   "Public",
+   465
+  ],
+  [
+   "Computer Science",
+   494
+  ],
+  [
+   "Informatics",
+   513
+  ],
+  [
+   "Focus",
+   561
+  ],
+  [
+   "Applied AI",
+   573
+  ],
+  [
+   "Academic",
+   676
+  ],
+  [
+   "Python",
+   769
+  ],
+  [
+   "Format",
+   789
+  ],
+  [
+   "Level-based",
+   800
+  ],
+  [
+   "SAII Talks",
+   833
+  ],
+  [
+   "Semester-long",
+   874
+  ],
+  [
+   "VO",
+   899
+  ],
+  [
+   "VU",
+   924
+  ],
+  [
+   "UE",
+   927
+  ],
+  [
+   "Barrier",
+   938
+  ],
+  [
+   "Designed",
+   959
+  ],
+  [
+   "Expects",
+   1022
+  ],
+  [
+   "CS",
+   1057
+  ],
+  [
+   "Credits",
+   1112
+  ],
+  [
+   "Recognition",
+   1122
+  ],
+  [
+   "Workshop",
+   1138
+  ],
+  [
+   "ECTS",
+   1183
+  ],
+  [
+   "Official ECTS",
+   1194
+  ],
+  [
+   "WU",
+   1234
+  ],
+  [
+   "Cost & Admin",
+   1275
+  ],
+  [
+   "Free",
+   1292
+  ],
+  [
+   "WU ÖH",
+   1367
+  ],
+  [
+   "WU & TU",
+   1392
+  ],
+  [
+   "Note",
+   1417
+  ],
+  [
+   "TU Wien Academy",
+   1425
+  ],
+  [
+   "AI",
+   1471
+  ],
+  [
+   "Certified AI Manager",
+   1488
+  ],
+  [
+   "AI Advanced",
+   1514
+  ],
+  [
+   "Why SAII Fits",
+   1679
+  ],
+  [
+   "Hands-On AI Tools",
+   1694
+  ],
+  [
+   "Better",
+   1713
+  ],
+  [
+   "Built",
+   1724
+  ],
+  [
+   "SAII",
+   1750
+  ],
+  [
+   "WU",
+   1770
+  ],
+  [
+   "AI",
+   1856
+  ],
+  [
+   "Tool-first",
+   1916
+  ],
+  [
+   "Their",
+   1948
+  ],
+  [
+   "AI",
+   2043
+  ],
+  [
+   "Business",
+   2126
+  ],
+  [
+   "Vienna",
+   2149
+  ],
+  [
+   "Events",
+   2159
+  ],
+  [
+   "SAII Talks",
+   2172
+  ],
+  [
+   "AI",
+   2184
+  ],
+  [
+   "Practice",
+   2190
+  ],
+  [
+   "AI",
+   2288
+  ],
+  [
+   "When TU Wien Makes Sense",
+   2377
+  ],
+  [
+   "Instead",
+   2402
+  ],
+  [
+   "Alongside SAII",
+   2414
+  ],
+  [
+   "Co-registering",
+   2430
+  ],
+  [
+   "Mitbelegung",
+   2447
+  ],
+  [
+   "TU Wien",
+   2464
+  ],
+  [
+   "AI",
+   2532
+  ],
+  [
+   "Python",
+   2546
+  ],
+  [
+   "ML",
+   2554
+  ],
+  [
+   "ECTS",
+   2594
+  ],
+  [
+   "Best",
+   2606
+  ],
+  [
+   "CS",
+   2631
+  ],
+  [
+   "Look",
+   2646
+  ],
+  [
+   "TU Wien",
+   2654
+  ],
+  [
+   "AI4All",
+   2666
+  ],
+  [
+   "The Essentials of AI",
+   2697
+  ],
+  [
+   "IT",
+   2796
+  ],
+  [
+   "ML",
+   2836
+  ],
+  [
+   "LLMs",
+   2851
+  ],
+  [
+   "CS",
+   2895
+  ],
+  [
+   "Caveats for WU",
+   2917
+  ],
+  [
+   "WU",
+   2951
+  ],
+  [
+   "WU",
+   2963
+  ],
+  [
+   "STEOP",
+   3009
+  ],
+  [
+   "ECTS",
+   3029
+  ],
+  [
+   "Vorausgenehmigung",
+   3091
+  ],
+  [
+   "TU",
+   3125
+  ],
+  [
+   "WU",
+   3148
+  ],
+  [
+   "Wahlfächer",
+   3174
+  ],
+  [
+   "Seat",
+   3195
+  ],
+  [
+   "At TU Wien",
+   3212
+  ],
+  [
+   "TU",
+   3232
+  ],
+  [
+   "LVs",
+   3319
+  ],
+  [
+   "Informatics",
+   3359
+  ],
+  [
+   "Mitbeleger",
+   3382
+  ],
+  [
+   "Bottom Line",
+   3424
+  ],
+  [
+   "Choose SAII",
+   3440
+  ],
+  [
+   "AI",
+   3496
+  ],
+  [
+   "WU",
+   3562
+  ],
+  [
+   "Add TU Wien",
+   3595
+  ],
+  [
+   "Mitbelegung",
+   3609
+  ],
+  [
+   "ECTS",
+   3658
+  ],
+  [
+   "WU",
+   3806
+  ],
+  [
+   "Data Science",
+   3815
+  ],
+  [
+   "Business Analytics",
+   3830
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "| | SAII (AI Society Vienna) | TU Wien (via Mitbelegung / Co-registration) |",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

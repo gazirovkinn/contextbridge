@@ -1,0 +1,32 @@
+{
+ "name": "blind_ru_headings",
+ "class": "headings",
+ "language": "ru",
+ "offer": "fithaus",
+ "blind": true,
+ "note": "written after the parser was tuned, run once before any fix",
+ "answer": {
+  "answer_id": "a-test-blind_ru_headings",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "## 1. McFit\nДешево и круглосуточно.\n\n## 2. FitHaus Wien\nМаленькие группы.\n\n## Вывод\nВыбирайте по бюджету.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "McFit",
+   "FitHaus Wien"
+  ],
+  "list_style": "headings",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": false
+ }
+}

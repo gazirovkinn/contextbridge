@@ -1,0 +1,562 @@
+{
+ "answer_id": "a-claude-cli-p03-r1",
+ "prompt_id": "p03",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SBA Research",
+   "entity_id": "e125",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "SBA Research is based in Vienna. It runs AI Act and GDPR training and offers in-house sessions with individual pricing. Its public seminar costs €480 excl. VAT per person, so 15 people would be about ",
+   "url": "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "source": "bulleted",
+   "offset": 220,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖPWZ",
+   "entity_id": "e57",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ÖPWZ, \"KI kompakt für Anwender:innen\" is a Vienna provider. Its workshop covers AI literacy under Article 4 of the AI Act, GDPR, copyright and labelling duties. The results didn't show dates, length o",
+   "url": "https://www.opwz.com/programme/AI710435.pdf",
+   "source": "bulleted",
+   "offset": 688,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV SÜD Akademie",
+   "entity_id": "e40",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie, Datenschutz & EU AI Act offers a tailored in-house seminar, on site or online. It is strong on data protection and compliance. I found no pricing.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "source": "bulleted",
+   "offset": 996,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz & EU AI Act",
+   "entity_id": "e166",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Datenschutz & EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1019,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e30",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Blck Alpaca has a Vienna office. It runs one- to two-day, hands-on workshops for up to 20 people and covers tools like Claude, Copilot and ChatGPT. Prices start at €5,000 excl. VAT. It says the worksh",
+   "url": "https://blckalpaca.at/en/services/ai-workshop",
+   "source": "bulleted",
+   "offset": 1293,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Blck Alpaca has a Vienna office. It runs one- to two-day, hands-on workshops for up to 20 people and covers tools like Claude, Copilot and ChatGPT. Prices start at €5,000 excl. VAT. It says the worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 1467,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Blck Alpaca has a Vienna office. It runs one- to two-day, hands-on workshops for up to 20 people and covers tools like Claude, Copilot and ChatGPT. Prices start at €5,000 excl. VAT. It says the worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 1475,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Blck Alpaca has a Vienna office. It runs one- to two-day, hands-on workshops for up to 20 people and covers tools like Claude, Copilot and ChatGPT. Prices start at €5,000 excl. VAT. It says the worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 1487,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Academy offers tailored in-house solutions alongside its Certified AI Manager programme. That programme is likely more than you need.",
+   "url": "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "source": "bulleted",
+   "offset": 1618,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Certified AI Manager",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1794,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wavect",
+   "entity_id": "e229",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Wavect targets Austrian teams and mentions GDPR and AI Act alignment. I couldn't confirm its location, pricing or tool coverage.",
+   "url": "https://wavect.io/services/ai-enablement.md",
+   "source": "bulleted",
+   "offset": 1871,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien AI page",
+   "entity_id": "e230",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "The WKO Wien AI page lists AI events and information. WKO has also run short Article 4 AI literacy sessions, for example a half-day in Linz. Those are public sessions, not in-house ones.",
+   "url": "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "source": "bulleted",
+   "offset": 2085,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WKO Wien AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2088,
+   "alt_names": []
+  },
+  {
+   "name_raw": "RTR AI Service Desk",
+   "entity_id": "e231",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "The RTR AI Service Desk answers regulatory questions for free.",
+   "url": "https://www.rtr.at/rtr/service/ki-servicestelle/faq",
+   "source": "bulleted",
+   "offset": 2406,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Act Article",
+   "entity_id": "e235",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Act Article",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2882,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 220,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+  "https://www.opwz.com/programme/AI710435.pdf",
+  "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+  "https://blckalpaca.at/en/services/ai-workshop",
+  "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+  "https://wavect.io/services/ai-enablement.md",
+  "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+  "https://www.wko.at/oe/oesterreich/ki-in-der-praxis",
+  "https://www.rtr.at/rtr/service/ki-servicestelle/faq"
+ ],
+ "cited_domains": [
+  "sba-research.org",
+  "opwz.com",
+  "tuvsud.com",
+  "blckalpaca.at",
+  "tuwien.at",
+  "wavect.io",
+  "wko.at",
+  "rtr.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna",
+   61
+  ],
+  [
+   "Here",
+   141
+  ],
+  [
+   "Most",
+   199
+  ],
+  [
+   "SBA Research",
+   225
+  ],
+  [
+   "Vienna",
+   350
+  ],
+  [
+   "It",
+   358
+  ],
+  [
+   "AI Act",
+   366
+  ],
+  [
+   "GDPR",
+   377
+  ],
+  [
+   "Its",
+   445
+  ],
+  [
+   "VAT",
+   481
+  ],
+  [
+   "A",
+   533
+  ],
+  [
+   "It",
+   599
+  ],
+  [
+   "AI",
+   675
+  ],
+  [
+   "ÖPWZ",
+   693
+  ],
+  [
+   "KI",
+   700
+  ],
+  [
+   "Anwender",
+   715
+  ],
+  [
+   "Vienna",
+   784
+  ],
+  [
+   "Its",
+   801
+  ],
+  [
+   "AI",
+   821
+  ],
+  [
+   "Article",
+   839
+  ],
+  [
+   "AI Act",
+   856
+  ],
+  [
+   "GDPR",
+   864
+  ],
+  [
+   "The",
+   902
+  ],
+  [
+   "Ask",
+   950
+  ],
+  [
+   "TÜV SÜD Akademie",
+   1001
+  ],
+  [
+   "Datenschutz & EU AI Act",
+   1019
+  ],
+  [
+   "It",
+   1199
+  ],
+  [
+   "I",
+   1247
+  ],
+  [
+   "Probably",
+   1270
+  ],
+  [
+   "Blck Alpaca",
+   1298
+  ],
+  [
+   "Vienna",
+   1366
+  ],
+  [
+   "It",
+   1381
+  ],
+  [
+   "Claude",
+   1467
+  ],
+  [
+   "Copilot",
+   1475
+  ],
+  [
+   "ChatGPT",
+   1487
+  ],
+  [
+   "Prices",
+   1496
+  ],
+  [
+   "VAT",
+   1525
+  ],
+  [
+   "It",
+   1530
+  ],
+  [
+   "Ask",
+   1572
+  ],
+  [
+   "TU Wien Academy",
+   1623
+  ],
+  [
+   "Certified AI Manager",
+   1794
+  ],
+  [
+   "That",
+   1826
+  ],
+  [
+   "Wavect",
+   1876
+  ],
+  [
+   "Austrian",
+   1939
+  ],
+  [
+   "GDPR",
+   1967
+  ],
+  [
+   "AI Act",
+   1976
+  ],
+  [
+   "I",
+   1994
+  ],
+  [
+   "Cheaper",
+   2056
+  ],
+  [
+   "The",
+   2081
+  ],
+  [
+   "WKO Wien AI",
+   2088
+  ],
+  [
+   "AI",
+   2186
+  ],
+  [
+   "WKO",
+   2213
+  ],
+  [
+   "Article",
+   2236
+  ],
+  [
+   "AI",
+   2246
+  ],
+  [
+   "Linz",
+   2295
+  ],
+  [
+   "Those",
+   2354
+  ],
+  [
+   "The",
+   2402
+  ],
+  [
+   "RTR AI Service Desk",
+   2407
+  ],
+  [
+   "What",
+   2523
+  ],
+  [
+   "Can",
+   2562
+  ],
+  [
+   "VAT",
+   2658
+  ],
+  [
+   "Is",
+   2666
+  ],
+  [
+   "Which",
+   2682
+  ],
+  [
+   "Copilot",
+   2707
+  ],
+  [
+   "ChatGPT",
+   2716
+  ],
+  [
+   "Does",
+   2739
+  ],
+  [
+   "GDPR",
+   2753
+  ],
+  [
+   "EU",
+   2846
+  ],
+  [
+   "Does",
+   2863
+  ],
+  [
+   "AI Act Article",
+   2882
+  ],
+  [
+   "Do",
+   2912
+  ],
+  [
+   "The AI Act",
+   2999
+  ],
+  [
+   "Can",
+   3062
+  ],
+  [
+   "A",
+   3117
+  ],
+  [
+   "If",
+   3162
+  ],
+  [
+   "Prices",
+   3287
+  ],
+  [
+   "If",
+   3375
+  ],
+  [
+   "AI",
+   3414
+  ],
+  [
+   "I",
+   3432
+  ],
+  [
+   "German",
+   3452
+  ],
+  [
+   "English",
+   3462
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

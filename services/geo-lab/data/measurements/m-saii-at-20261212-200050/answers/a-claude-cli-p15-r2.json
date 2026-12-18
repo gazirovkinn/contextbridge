@@ -1,0 +1,134 @@
+{
+ "answer_id": "a-claude-cli-p15-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p15",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:11:32+00:00",
+ "seconds": 24.505,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Our consultancy in Vienna wants to get everyone using AI tools at work within the next month. Can someone come on-site and run a practical session with real use cases for under €3,000? Bonus if we can also meet students who are good with AI for internships.",
+ "raw_text": "**Probably yes on the €3,000 budget, but I couldn't confirm a Vienna provider with a published on-site price under that.** Prices below come from provider pages and may have changed.\n\n## On-site practical sessions\n\n| Option | Price signal | Fit |\n|---|---|---|\n| [blckalpaca](https://blckalpaca.at/de/services/ki-workshop) (Vienna) | No price listed | The workshop starts from your existing Copilot, ChatGPT or Claude licenses and ends with a roadmap of what the team does first. Ask for a quote. |\n| [collectivebrain](https://collectivebrain.de/ki-workshops/?quelle=claude-cta) (Germany) | A fixed-price Claude team package at about €1,990 net | Within budget, but check that they travel to Vienna and what travel costs. |\n| [timetoact](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf) (Vienna) | €5,000 for a one-day workshop, on-site or at their office | Over budget, unless they'll scope down. |\n| [jeanhinz.io](https://jeanhinz.io/ki-schulung-kosten/) | In-house training days from €3,490 (German market, vendor's own page) | A rough market benchmark. It's slightly above your budget. |\n| [TÜV Austria Akademie](https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25) | €750 net per person for a public Copilot/ChatGPT seminar | Only sensible for small groups. They also take in-house requests. |\n| [ETC Wien (AIBIZ)](https://www.weiterbildungsdatenbank.at/seminar/27629603/) | €825 excl. VAT per person for a one-day public course | Same: it works for a few people, not a whole firm. |\n\n[WIFI](https://www.wko.at/oe/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-) also offers company-internal training, but I found no price.\n\n## Meeting students\n\n- **[AI Society Vienna](https://www.wu.ac.at/en/programs/student-clubs)** is a WU student club that runs hands-on workshops and speaker nights. Its page doesn't mention internships, but it's a natural place to ask.\n- **[START Vienna](https://www.meetup.com/start-vienna/)** is a student-run nonprofit with members from WU, TU Wien, the University of Vienna and FH Technikum. It connects students with companies.\n- I found no dedicated student AI club at TU Wien. The [FH Technikum Wien AI Engineering master's](https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/) holds student showcase events, which could be a way to meet students.\n\n## Suggested next steps\n\n1. Email 3–4 providers (blckalpaca, collectivebrain, timetoact and WIFI). Ask for a half-day or one-day on-site session at €3,000 or less, using your own client scenarios such as proposals, research and meeting summaries.\n2. Ask providers to include a short follow-up or office hours. Adoption within a month depends more on that than on the workshop itself.\n3. Contact AI Society Vienna and START Vienna about a short meet-and-greet or a small project brief. You could also offer to host one of their events at your office.\n4. Check whether Austrian training subsidies apply to your firm. I didn't verify this.\n\nIf you tell me the headcount, which tools you use (Copilot, ChatGPT or Claude) and whether you want one session or several, I can draft the outreach emails.\n\nSources:\n- [blckalpaca KI-Workshop](https://blckalpaca.at/de/services/ki-workshop)\n- [collectivebrain](https://collectivebrain.de/ki-workshops/?quelle=claude-cta)\n- [timetoact KI-Workshop Angebot](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf)\n- [jeanhinz.io KI-Schulung Kosten](https://jeanhinz.io/ki-schulung-kosten/)\n- [TÜV Austria Akademie](https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25)\n- [ETC Wien AIBIZ](https://www.weiterbildungsdatenbank.at/seminar/27629603/)\n- [WIFI KI-Führerschein](https://www.wko.at/oe/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-)\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [FH Technikum Wien Master AI Showcase](https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/)",
+ "citations": [
+  {
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "title": "blckalpaca"
+  },
+  {
+   "url": "https://collectivebrain.de/ki-workshops/?quelle=claude-cta",
+   "title": "collectivebrain"
+  },
+  {
+   "url": "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "title": "timetoact"
+  },
+  {
+   "url": "https://jeanhinz.io/ki-schulung-kosten/",
+   "title": "jeanhinz.io"
+  },
+  {
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "title": "TÜV Austria Akademie"
+  },
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27629603/",
+   "title": "ETC Wien (AIBIZ)"
+  },
+  {
+   "url": "https://www.wko.at/oe/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+   "title": "WIFI"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "AI Society Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/",
+   "title": "FH Technikum Wien AI Engineering master's"
+  }
+ ],
+ "usage": {
+  "input_tokens": 9774,
+  "output_tokens": 2437,
+  "cost_usd": 0.0867798
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI Workshop Inhouse Schulung Unternehmen Wien ChatGPT Copilot Praxis Team",
+   "student AI society Vienna TU Wien WU Wien AI club internships companies",
+   "Vienna AI training workshop company on-site price KI-Training Kosten Wien"
+  ],
+  "search_result_urls": [
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/",
+   "https://at.linkedin.com/in/julian-leitner-739a09417",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://informatics.tuwien.ac.at/news/3021",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://jobs.ait.ac.at/Job/253737",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://www.tuwien.at/en/community",
+   "https://at.linkedin.com/in/monika-zofal",
+   "https://at.linkedin.com/in/alexander-hess-336a97281",
+   "https://content.technikum-wien.at/wp-json/wp/v2/news/70491",
+   "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/",
+   "https://www.regionalsuche.at/?p=43104",
+   "https://www.regionalsuche.at/ki-schulung-in-wien-so-profitieren-unternehmen-und-beschaeftigte/",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "https://www.wko.at/wien/veranstaltungen/workshops",
+   "https://www.wko.at/noe/n-news/wifi-noe--erfolgreicher-start-des-ki-fuehrerscheins-in-nieder",
+   "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/zertifizierte-r-ki-manager-in",
+   "https://www.wko.at/service/w/netzwerke/epu/epu-workshops.html",
+   "https://www.wko.at/oe/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+   "https://www.wko.at/veranstaltungen/84285d4e-42d8-490d-8fc5-174133e4c40e",
+   "https://www.wko.at/veranstaltungen/53c45e82-1cbb-46ff-9fd3-b2ae274475a2",
+   "https://www.wko.at/veranstaltungen/46a52681-ed77-405d-bec3-21d4e33a3453",
+   "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "https://jeanhinz.io/ki-schulung-kosten/",
+   "https://www.weiterbildungsdatenbank.at/seminar/27629603/",
+   "https://oead.at/fileadmin/Dokumente/oead.at/Bildung_Digital/Digitale_Kompetenzen/Medien/2025_Endbericht_Marktanalyse_Weiterbildungsangebot_KI-Kompetenzen.pdf",
+   "https://cdnc.heyzine.com/flip-book/pdf/edbf7db0e03d50dc122e4e7f6248040961b2fc08-3.pdf",
+   "https://blckalpaca.at/de/services/ki-workshop.md",
+   "https://blckalpaca.at/de/services/ki-workshop",
+   "https://www.haufe-akademie.de/ki-lernreise-inhouse",
+   "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://wko.at/wien/praesentation-fuer-den-kasten-rechts.pdf",
+   "https://www.haufe-akademie.de/ki-inhouse",
+   "https://collectivebrain.de/ki-workshops/?quelle=claude-cta",
+   "https://marketplace.microsoft.com/de-at/product/ipi.copilot",
+   "https://www.yagemi.de/ki-schulung-ai-workshop-unternehmen-beratung-hannover/",
+   "https://www.wko.at/wien/information-consulting/unternehmensberatung-buchhaltung-informationstechnologie/unterlagen-04.03.2026.pdf",
+   "https://www.haufe-akademie.de/en/ki-lernreise-inhouse",
+   "https://www.iteratec.com/fileadmin/assets/02_Leistungen/Ai_Data/AIDA_Workshops/iteratec-your-personal-assistant-workshop.pdf",
+   "https://akademie.tuv.com/seminar/29878"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

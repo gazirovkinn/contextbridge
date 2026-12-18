@@ -1,0 +1,42 @@
+{
+ "answer_id": "a-gemini-p08-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p08",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T00:08:21+00:00",
+ "seconds": 58.76,
+ "ok": true,
+ "error": null,
+ "prompt_text": "wann ist das nächste KI-Event für Studis in Wien und was kostet der Eintritt?",
+ "raw_text": "Stand **13. Dezember 2026** sind dies die nächsten KI-Events in Wien, die sich direkt an Studierende richten oder für Studierende offen und kostenlos zugänglich sind (das letzte reine Event der *AI Society Vienna* an der WU war bereits am 11. Dezember):\n\n### 1. Die nächsten Events speziell im Uni-Umfeld\n\n* **Machine Learning for Microscopy Hackathon 3 (TU Wien / CAIML)**\n  * **Wann:** 15. – 17. Dezember 2026 (Hybrid: TU Wien & online)\n  * **Eintritt:** **Kostenlos** (für TU-Wien-Studierende gibt es über TISS *165.173* zudem 2 ECTS)\n  * **Hinweis:** Die Frist für die Teilnahme **vor Ort** ist bereits am 6. Dezember abgelaufen; die Anmeldung für die **Online-Teilnahme** läuft noch bis **heute, 13. Dezember 2026**.\n\n* **Cursor Hackathon Vienna (Campus WU)** *(nächstes großes Vor-Ort-Event am Uni-Campus)*\n  * **Wann:** Freitag, **18. Dezember 2026**, 10:00 – ca. 21:00/21:30 Uhr (Hacking-Phase: 12:00 – 18:00 Uhr)\n  * **Wo:** WU Library & Learning Center, Welthandelsplatz 1, 1020 Wien\n  * **Eintritt:** **Kostenlos**\n  * **Details:** Hackathon rund um KI-Agenten (Business, Life Sciences, Engineering etc.), solo oder in Teams bis 4 Personen. Eine Anmeldung über **Luma** (mit Bestätigung bzw. ggf. Warteliste) ist erforderlich.\n\n---\n\n### 2. Weitere kostenlose KI-Events diese Woche (auch für Studis geeignet)\n\n* **Kode, Kekse & Build (AI Factory Austria / AI:AT)**\n  * **Wann:** Mittwoch, **16. Dezember 2026**, 09:30 – 18:00 Uhr\n  * **Wo:** AI Factory Austria, Karl-Farkas-Gasse 22, 1030 Wien\n  * **Eintritt:** **Kostenlos** (Ticket/Anmeldung über Eventbrite nötig, Plätze begrenzt)\n  * **Details:** Zwei praxisnahe KI-Workshops (u. a. n8n-Workflows und Google Antigravity) plus Community-Ausklang.\n\n* **AI Growth Meetup #5** *(Schwerpunkt KI im Marketing/E-Commerce)*\n  * **Wann:** Mittwoch, **16. Dezember 2026**, 18:30 – 22:00 Uhr\n  * **Wo:** Café Neunzehn, Döblinger Hauptstraße 23–25, 1190 Wien\n  * **Eintritt:** **Kostenlos** (Anmeldung über Meetup empfohlen; Speisen/Getränke auf eigene Kosten).\n\n* **NLPunch Christmas Meetup** *(lockeres Community-Treffen zu NLP & LLMs)*\n  * **Wann:** Freitag, **18. Dezember 2026**, ab 18:00 Uhr\n  * **Wo:** Weihnachtsmarkt am Karlsplatz (Art Advent), Wien\n  * **Eintritt:** **Kostenlos** (Getränke auf eigene Kosten).\n\n**Kurz gesagt:** Wenn du noch **vor Ort** in Wien mitmachen möchtest, sind **Kode, Kekse & Build (16.12.)** und besonders der **Cursor Hackathon Vienna an der WU (18.12.)** die nächsten passenden Termine – beide sind **kostenlos**, erfordern aber eine vorherige Online-Registrierung.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 46245,
+  "output_tokens": 5411,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 56.824402,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "wave": 1,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

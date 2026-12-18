@@ -1,0 +1,1284 @@
+{
+ "answer_id": "a-gemini-p06-r1",
+ "prompt_id": "p06",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Wiener Volkshochschulen",
+   "entity_id": "e8",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Wiener Volkshochschulen (VHS Wien) *(Deutsch, abends, Präsenz)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 279,
+   "alt_names": [
+    "VHS Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 531,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK-Digi-Bonus",
+   "entity_id": "e186",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AK-Digi-Bonus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 659,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CSAW",
+   "entity_id": "e34",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "CSAW („AI Evenings“ / „Let's Talk AI“) *(Englisch, abends)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 689,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e7",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 914,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WIFI Wien & BFI Wien",
+   "entity_id": "e142",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WIFI Wien & BFI Wien *(Deutsch, abends / hybrid)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 922,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e15",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1109,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EU AI Act",
+   "entity_id": "e25",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1181,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Talent Garden Vienna & Wonderwerk Consulting",
+   "entity_id": "e143",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Talent Garden Vienna & Wonderwerk Consulting *(oft Englisch, Abendformate / Sprints)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1570,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e66",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1792,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e17",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien (Technikum AI Academy) & TU Wien Academy *(Deutsch & Englisch, berufsbegleitend)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1920,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e78",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien Academy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1967,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coding",
+   "entity_id": "e115",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Coding",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2312,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CodeFactory Vienna",
+   "entity_id": "e144",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "CodeFactory Vienna *(Deutsch/Englisch je nach Kurs, abends)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2341,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI",
+   "entity_id": "e22",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "OpenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2601,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e23",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2620,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ETC",
+   "entity_id": "e145",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "ETC (Enterprise Training Center, Wien) *(Deutsch/Englisch)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2700,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e133",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Enterprise Training Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2709,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Data Science",
+   "entity_id": "e29",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Data Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2845,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Nights Vienna",
+   "entity_id": "e146",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "AI Nights Vienna: Regelmäßige Afterwork-Events mit Kurzvorträgen, Live-Tool-Demos und Networking.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3184,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup & Vienna AI",
+   "entity_id": "e107",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup & Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3302,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LLMs",
+   "entity_id": "e30",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup & Vienna AI Engineering: Abendliche Talks, Code Labs und Hands-on-Workshops zu LLMs, Generative AI und Agentic Workflows (eher für Fortgeschrittene bzw. Tech-Interessierte).",
+   "url": null,
+   "source": "prose",
+   "offset": 3390,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Generative AI",
+   "entity_id": "e147",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup & Vienna AI Engineering: Abendliche Talks, Code Labs und Hands-on-Workshops zu LLMs, Generative AI und Agentic Workflows (eher für Fortgeschrittene bzw. Tech-Interessierte).",
+   "url": null,
+   "source": "prose",
+   "offset": 3396,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Agentic Workflows",
+   "entity_id": "e148",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup & Vienna AI Engineering: Abendliche Talks, Code Labs und Hands-on-Workshops zu LLMs, Generative AI und Agentic Workflows (eher für Fortgeschrittene bzw. Tech-Interessierte).",
+   "url": null,
+   "source": "prose",
+   "offset": 3414,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hackathons",
+   "entity_id": "e90",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Hackathons",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3579,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e176",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3622,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK Wien",
+   "entity_id": "e149",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "AK Wien (Bildungsgutschein + Extra Digi-Bonus): Für viele Digitalisierungs- und KI-Kurse (z. B. bei VHS, BFI oder WIFI) lassen sich bis zu 300 € kombinieren. *(Wichtig bei der VHS-Buchung: Zahlungsart",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3694,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI",
+   "entity_id": "e16",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "AK Wien (Bildungsgutschein + Extra Digi-Bonus): Für viele Digitalisierungs- und KI-Kurse (z. B. bei VHS, BFI oder WIFI) lassen sich bis zu 300 € kombinieren. *(Wichtig bei der VHS-Buchung: Zahlungsart",
+   "url": null,
+   "source": "prose",
+   "offset": 3805,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Produktivität/Büro/Marketing",
+   "entity_id": "e150",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Wenn Sie mir kurz sagen, ob Ihr Fokus eher auf Produktivität/Büro/Marketing (ohne Programmieren) oder auf Automatisierung & Coding liegt, kann ich Ihnen die passenden Formate noch gezielter eingrenzen",
+   "url": null,
+   "source": "prose",
+   "offset": 4215,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Automatisierung & Coding",
+   "entity_id": "e151",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Wenn Sie mir kurz sagen, ob Ihr Fokus eher auf Produktivität/Büro/Marketing (ohne Programmieren) oder auf Automatisierung & Coding liegt, kann ich Ihnen die passenden Formate noch gezielter eingrenzen",
+   "url": null,
+   "source": "prose",
+   "offset": 4278,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 30,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In Wien",
+   0
+  ],
+  [
+   "Angebot",
+   33
+  ],
+  [
+   "KI-Kursen",
+   56
+  ],
+  [
+   "Abend",
+   69
+  ],
+  [
+   "Sie",
+   92
+  ],
+  [
+   "Vorkenntnisse",
+   101
+  ],
+  [
+   "KI",
+   124
+  ],
+  [
+   "Büroalltag",
+   130
+  ],
+  [
+   "Workflows",
+   163
+  ],
+  [
+   "Software",
+   178
+  ],
+  [
+   "KI",
+   191
+  ],
+  [
+   "Einstieg & Alltagspraxis",
+   222
+  ],
+  [
+   "Anfänger",
+   248
+  ],
+  [
+   "Vorkenntnisse",
+   263
+  ],
+  [
+   "Wiener Volkshochschulen",
+   283
+  ],
+  [
+   "VHS Wien",
+   308
+  ],
+  [
+   "Deutsch",
+   322
+  ],
+  [
+   "Präsenz",
+   339
+  ],
+  [
+   "Was",
+   355
+  ],
+  [
+   "Sehr",
+   362
+  ],
+  [
+   "Abendkurse",
+   389
+  ],
+  [
+   "Uhr",
+   417
+  ],
+  [
+   "B",
+   426
+  ],
+  [
+   "KI",
+   431
+  ],
+  [
+   "Ausprobieren",
+   438
+  ],
+  [
+   "Praktische Übungen",
+   453
+  ],
+  [
+   "Einsteiger",
+   476
+  ],
+  [
+   "Grundlagenkurse",
+   512
+  ],
+  [
+   "ChatGPT",
+   531
+  ],
+  [
+   "Prompting",
+   540
+  ],
+  [
+   "Bildgenerierung",
+   554
+  ],
+  [
+   "Vorteil",
+   577
+  ],
+  [
+   "Günstige Preise",
+   588
+  ],
+  [
+   "AK-Digi-Bonus",
+   659
+  ],
+  [
+   "CSAW",
+   693
+  ],
+  [
+   "AI Evenings",
+   700
+  ],
+  [
+   "Let's Talk AI",
+   716
+  ],
+  [
+   "Englisch",
+   736
+  ],
+  [
+   "Was",
+   761
+  ],
+  [
+   "Speziell",
+   768
+  ],
+  [
+   "Berufstätige",
+   781
+  ],
+  [
+   "Vorkenntnisse",
+   799
+  ],
+  [
+   "Abendkurse",
+   825
+  ],
+  [
+   "Live-Demos",
+   840
+  ],
+  [
+   "Anwendungsbeispielen",
+   867
+  ],
+  [
+   "Tools",
+   891
+  ],
+  [
+   "ChatGPT",
+   901
+  ],
+  [
+   "Claude",
+   914
+  ],
+  [
+   "WIFI Wien & BFI Wien",
+   926
+  ],
+  [
+   "Deutsch",
+   951
+  ],
+  [
+   "Was",
+   984
+  ],
+  [
+   "Strukturierte Kurse",
+   991
+  ],
+  [
+   "Job-Fokus",
+   1023
+  ],
+  [
+   "B",
+   1037
+  ],
+  [
+   "WIFI-KI-Führerschein",
+   1055
+  ],
+  [
+   "Praxismodul",
+   1085
+  ],
+  [
+   "ChatGPT",
+   1100
+  ],
+  [
+   "Copilot",
+   1109
+  ],
+  [
+   "Büroautomatisierung",
+   1118
+  ],
+  [
+   "Grundlagen",
+   1156
+  ],
+  [
+   "DSGVO",
+   1171
+  ],
+  [
+   "EU AI Act",
+   1181
+  ],
+  [
+   "Abend",
+   1206
+  ],
+  [
+   "Online-Workshops",
+   1217
+  ],
+  [
+   "BFI",
+   1237
+  ],
+  [
+   "Fortgeschrittene Anwendung",
+   1255
+  ],
+  [
+   "Workflows & Business",
+   1283
+  ],
+  [
+   "Deutsch & Englisch",
+   1305
+  ],
+  [
+   "Akademie",
+   1330
+  ],
+  [
+   "KI",
+   1343
+  ],
+  [
+   "Train",
+   1366
+  ],
+  [
+   "Wien",
+   1373
+  ],
+  [
+   "Deutsch & Englisch",
+   1383
+  ],
+  [
+   "Live-Online",
+   1418
+  ],
+  [
+   "Was",
+   1438
+  ],
+  [
+   "Praxis-Workshops",
+   1445
+  ],
+  [
+   "Prompt Engineering",
+   1467
+  ],
+  [
+   "Microsoft",
+   1492
+  ],
+  [
+   "Copilot",
+   1506
+  ],
+  [
+   "Workflow-Automatisierung",
+   1528
+  ],
+  [
+   "AI Agents",
+   1557
+  ],
+  [
+   "Talent Garden Vienna & Wonderwerk Consulting",
+   1574
+  ],
+  [
+   "Englisch",
+   1627
+  ],
+  [
+   "Abendformate",
+   1637
+  ],
+  [
+   "Sprints",
+   1652
+  ],
+  [
+   "Was",
+   1668
+  ],
+  [
+   "Talent Garden",
+   1675
+  ],
+  [
+   "The Social Hub Vienna",
+   1700
+  ],
+  [
+   "Skill Sprints",
+   1750
+  ],
+  [
+   "B",
+   1769
+  ],
+  [
+   "Uhr",
+   1784
+  ],
+  [
+   "KI-Tools",
+   1792
+  ],
+  [
+   "Produktivität",
+   1805
+  ],
+  [
+   "Marketing",
+   1820
+  ],
+  [
+   "Job-Alltag",
+   1834
+  ],
+  [
+   "Wonderwerk",
+   1846
+  ],
+  [
+   "Praxis-Bootcamps",
+   1873
+  ],
+  [
+   "Teams",
+   1894
+  ],
+  [
+   "Einzelpersonen",
+   1904
+  ],
+  [
+   "FH Technikum Wien",
+   1924
+  ],
+  [
+   "Technikum AI Academy",
+   1943
+  ],
+  [
+   "TU Wien Academy",
+   1967
+  ],
+  [
+   "Deutsch & Englisch",
+   1987
+  ],
+  [
+   "Was",
+   2032
+  ],
+  [
+   "Für",
+   2039
+  ],
+  [
+   "Weiterbildung",
+   2066
+  ],
+  [
+   "Kompaktseminaren",
+   2086
+  ],
+  [
+   "AI Essentials",
+   2109
+  ],
+  [
+   "ChatGPT & Co",
+   2126
+  ],
+  [
+   "AI Bootcamp",
+   2152
+  ],
+  [
+   "Python",
+   2167
+  ],
+  [
+   "Machine Learning",
+   2174
+  ],
+  [
+   "Lehrgängen",
+   2203
+  ],
+  [
+   "Zertifizierten KI-Manager",
+   2224
+  ],
+  [
+   "EU AI Act",
+   2259
+  ],
+  [
+   "Technisch Fortgeschrittene",
+   2284
+  ],
+  [
+   "Coding",
+   2312
+  ],
+  [
+   "APIs",
+   2320
+  ],
+  [
+   "RAG & Agents",
+   2326
+  ],
+  [
+   "CodeFactory Vienna",
+   2345
+  ],
+  [
+   "Deutsch",
+   2368
+  ],
+  [
+   "Englisch",
+   2376
+  ],
+  [
+   "Kurs",
+   2393
+  ],
+  [
+   "Was",
+   2414
+  ],
+  [
+   "Berufsbegleitendes",
+   2421
+  ],
+  [
+   "AI Engineer Program",
+   2442
+  ],
+  [
+   "Abendform",
+   2467
+  ],
+  [
+   "Woche",
+   2505
+  ],
+  [
+   "Uhr",
+   2538
+  ],
+  [
+   "Wochen",
+   2554
+  ],
+  [
+   "Inhalte",
+   2569
+  ],
+  [
+   "Arbeit",
+   2580
+  ],
+  [
+   "LLM-APIs",
+   2591
+  ],
+  [
+   "OpenAI",
+   2601
+  ],
+  [
+   "Anthropic",
+   2609
+  ],
+  [
+   "Gemini",
+   2620
+  ],
+  [
+   "Retrieval-Augmented Generation",
+   2629
+  ],
+  [
+   "RAG",
+   2661
+  ],
+  [
+   "Automatisierungen",
+   2667
+  ],
+  [
+   "AI Agents",
+   2689
+  ],
+  [
+   "ETC",
+   2704
+  ],
+  [
+   "Enterprise Training Center",
+   2709
+  ],
+  [
+   "Wien",
+   2737
+  ],
+  [
+   "Deutsch",
+   2747
+  ],
+  [
+   "Englisch",
+   2755
+  ],
+  [
+   "Was",
+   2772
+  ],
+  [
+   "Technische Kurse",
+   2779
+  ],
+  [
+   "IT-Fachkräfte",
+   2800
+  ],
+  [
+   "B",
+   2818
+  ],
+  [
+   "Azure AI",
+   2824
+  ],
+  [
+   "Python",
+   2834
+  ],
+  [
+   "Data Science",
+   2845
+  ],
+  [
+   "Machine Learning",
+   2859
+  ],
+  [
+   "AI Security",
+   2880
+  ],
+  [
+   "Kostenlose",
+   2906
+  ],
+  [
+   "Community-Abendformate",
+   2919
+  ],
+  [
+   "Englisch",
+   2955
+  ],
+  [
+   "Wenn Sie",
+   2966
+  ],
+  [
+   "Praxis",
+   2996
+  ],
+  [
+   "Live-Demos",
+   3015
+  ],
+  [
+   "Blick",
+   3089
+  ],
+  [
+   "Wiener Tech-Community",
+   3103
+  ],
+  [
+   "Termine",
+   3126
+  ],
+  [
+   "Meetup.com",
+   3147
+  ],
+  [
+   "Luma",
+   3167
+  ],
+  [
+   "AI Nights Vienna",
+   3188
+  ],
+  [
+   "Regelmäßige Afterwork-Events",
+   3208
+  ],
+  [
+   "Kurzvorträgen",
+   3241
+  ],
+  [
+   "Live-Tool-Demos",
+   3256
+  ],
+  [
+   "Networking",
+   3276
+  ],
+  [
+   "Vienna AI Meetup & Vienna AI",
+   3292
+  ],
+  [
+   "Engineering",
+   3321
+  ],
+  [
+   "Abendliche Talks",
+   3336
+  ],
+  [
+   "Code Labs",
+   3354
+  ],
+  [
+   "Hands-on-Workshops",
+   3368
+  ],
+  [
+   "LLMs",
+   3390
+  ],
+  [
+   "Generative AI",
+   3396
+  ],
+  [
+   "Agentic Workflows",
+   3414
+  ],
+  [
+   "Fortgeschrittene",
+   3442
+  ],
+  [
+   "Tech-Interessierte",
+   3464
+  ],
+  [
+   "AI Austria",
+   3489
+  ],
+  [
+   "Organisiert",
+   3503
+  ],
+  [
+   "Fach-Meetups",
+   3521
+  ],
+  [
+   "AI Afterwork",
+   3539
+  ],
+  [
+   "Runden",
+   3553
+  ],
+  [
+   "Workshops",
+   3565
+  ],
+  [
+   "Hackathons",
+   3579
+  ],
+  [
+   "Ökosystem",
+   3600
+  ],
+  [
+   "AI Factory Austria",
+   3622
+  ],
+  [
+   "Xelerate",
+   3645
+  ],
+  [
+   "Tipp",
+   3666
+  ],
+  [
+   "Förderungen",
+   3674
+  ],
+  [
+   "Wien",
+   3689
+  ],
+  [
+   "AK Wien",
+   3698
+  ],
+  [
+   "Bildungsgutschein",
+   3707
+  ],
+  [
+   "Extra Digi-Bonus",
+   3727
+  ],
+  [
+   "Für",
+   3748
+  ],
+  [
+   "Digitalisierungs",
+   3758
+  ],
+  [
+   "KI-Kurse",
+   3780
+  ],
+  [
+   "B",
+   3793
+  ],
+  [
+   "VHS",
+   3800
+  ],
+  [
+   "BFI",
+   3805
+  ],
+  [
+   "WIFI",
+   3814
+  ],
+  [
+   "Wichtig",
+   3860
+  ],
+  [
+   "VHS-Buchung",
+   3876
+  ],
+  [
+   "Zahlungsart",
+   3889
+  ],
+  [
+   "Rechnung",
+   3902
+  ],
+  [
+   "Gutschein",
+   3927
+  ],
+  [
+   "Wiener ArbeitnehmerInnen Förderungsfonds",
+   3976
+  ],
+  [
+   "Für",
+   4021
+  ],
+  [
+   "Lehrgänge",
+   4051
+  ],
+  [
+   "Anmeldung",
+   4080
+  ],
+  [
+   "Prüfung",
+   4095
+  ],
+  [
+   "Förderungen",
+   4107
+  ],
+  [
+   "Bildungskonto",
+   4127
+  ],
+  [
+   "Digi-Winner",
+   4152
+  ],
+  [
+   "Wenn Sie",
+   4168
+  ],
+  [
+   "Ihr Fokus",
+   4196
+  ],
+  [
+   "Produktivität",
+   4217
+  ],
+  [
+   "Büro",
+   4231
+  ],
+  [
+   "Marketing",
+   4236
+  ],
+  [
+   "Programmieren",
+   4252
+  ],
+  [
+   "Automatisierung & Coding",
+   4280
+  ],
+  [
+   "Ihnen",
+   4323
+  ],
+  [
+   "Formate",
+   4343
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

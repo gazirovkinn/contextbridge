@@ -1,0 +1,488 @@
+{
+ "answer_id": "a-claude-cli-p12-r2",
+ "prompt_id": "p12",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Was SAII wahrscheinlich ist",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Was SAII wahrscheinlich ist",
+   "url": null,
+   "source": "headings",
+   "offset": 102,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Studierenden-KI-Club der WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 299,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nächster Termin",
+   "entity_id": "e292",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Nächster Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 810,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1004,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Aktuelle Termine",
+   "entity_id": "e252",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Aktuelle Termine",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1036,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Instagram",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1118,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sai CookArt",
+   "entity_id": "e96",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Sai CookArt, ein vietnamesisches Restaurant im 12. Bezirk.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1307,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Das Sathya Sai Zentrum im 4",
+   "entity_id": "e293",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Das Sathya Sai Zentrum im 4. Bezirk.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1368,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Das Sathya Sai Zentrum",
+   "entity_id": "e283",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Das Sathya Sai Zentrum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1370,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Social Media",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1507,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 102,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://allai.events/events/city/wien",
+  "https://sai-cookart.at/",
+  "https://www.yelp.com/biz/sathya-sai-zentrum-wien",
+  "https://www.evi.gv.at/f/502322i"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "sai-cookart.at",
+  "yelp.com",
+  "evi.gv.at"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.1,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII appears to be the student AI club of WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "Hedged but consistent",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks: AI in Practice is an evening about applying AI in business, aimed at WU students",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Event name matches",
+   "source": "llm"
+  },
+  {
+   "text": "Entry to the event was free with limited seats",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "Free, 70 seats",
+   "source": "llm"
+  },
+  {
+   "text": "The event took place on 3 December 2026, 18:00-21:30, on site at WU",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Date matches; the answer correctly treats it as already past. End time 21:30 is not on the page.",
+   "source": "llm"
+  },
+  {
+   "text": "The event ran 18:00 to 21:30",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": "c5",
+   "note": "Site gives 18:00 doors and 18:30 start, no end time",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Kurz",
+   2
+  ],
+  [
+   "Eine",
+   17
+  ],
+  [
+   "Antwort",
+   33
+  ],
+  [
+   "Eine",
+   76
+  ],
+  [
+   "Seite",
+   92
+  ],
+  [
+   "Suche",
+   124
+  ],
+  [
+   "Die Angaben",
+   135
+  ],
+  [
+   "Veranstaltungsportal",
+   171
+  ],
+  [
+   "Hinweis",
+   217
+  ],
+  [
+   "Was SAII",
+   229
+  ],
+  [
+   "SAII",
+   261
+  ],
+  [
+   "Studierenden-KI-Club der WU Wien",
+   278
+  ],
+  [
+   "Das",
+   320
+  ],
+  [
+   "Eintrag",
+   347
+  ],
+  [
+   "Eventportal",
+   365
+  ],
+  [
+   "Dass",
+   378
+  ],
+  [
+   "Website",
+   398
+  ],
+  [
+   "Der",
+   442
+  ],
+  [
+   "Treffer",
+   454
+  ],
+  [
+   "SAII Talks",
+   469
+  ],
+  [
+   "AI",
+   481
+  ],
+  [
+   "Practice",
+   487
+  ],
+  [
+   "Das",
+   500
+  ],
+  [
+   "Vortrags",
+   512
+  ],
+  [
+   "Seminarabend",
+   526
+  ],
+  [
+   "KI",
+   553
+  ],
+  [
+   "Geschäftsalltag",
+   559
+  ],
+  [
+   "Er",
+   585
+  ],
+  [
+   "WU-Studierende",
+   614
+  ],
+  [
+   "Kosten",
+   633
+  ],
+  [
+   "Der Eintritt",
+   644
+  ],
+  [
+   "Event",
+   667
+  ],
+  [
+   "Eintrag",
+   682
+  ],
+  [
+   "Die Plätze",
+   696
+  ],
+  [
+   "Zu",
+   725
+  ],
+  [
+   "Mitgliedschaft",
+   734
+  ],
+  [
+   "Angeboten",
+   765
+  ],
+  [
+   "Preise",
+   790
+  ],
+  [
+   "Nächster Termin",
+   810
+  ],
+  [
+   "Das",
+   830
+  ],
+  [
+   "Event",
+   844
+  ],
+  [
+   "Dezember",
+   863
+  ],
+  [
+   "Uhr",
+   892
+  ],
+  [
+   "Ort",
+   901
+  ],
+  [
+   "WU",
+   912
+  ],
+  [
+   "Es",
+   923
+  ],
+  [
+   "Dezember",
+   972
+  ],
+  [
+   "Einen",
+   989
+  ],
+  [
+   "Termin",
+   1004
+  ],
+  [
+   "Aktuelle Termine",
+   1036
+  ],
+  [
+   "SAII-Kanälen",
+   1079
+  ],
+  [
+   "Instagram",
+   1118
+  ],
+  [
+   "LinkedIn",
+   1133
+  ],
+  [
+   "Auch",
+   1143
+  ],
+  [
+   "WU-Seiten",
+   1152
+  ],
+  [
+   "Studierendeninitiativen",
+   1166
+  ],
+  [
+   "Andere Treffer",
+   1208
+  ],
+  [
+   "Namen",
+   1237
+  ],
+  [
+   "Diese Treffer",
+   1245
+  ],
+  [
+   "Sai CookArt",
+   1309
+  ],
+  [
+   "Restaurant",
+   1342
+  ],
+  [
+   "Bezirk",
+   1360
+  ],
+  [
+   "Das Sathya Sai Zentrum",
+   1370
+  ],
+  [
+   "Bezirk",
+   1399
+  ],
+  [
+   "Die SAI Immobilien Investment GmbH",
+   1409
+  ],
+  [
+   "Bezirk",
+   1450
+  ],
+  [
+   "Wenn",
+   1459
+  ],
+  [
+   "SAII",
+   1487
+  ],
+  [
+   "Flyer",
+   1500
+  ],
+  [
+   "Social Media",
+   1507
+  ],
+  [
+   "Uni",
+   1521
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

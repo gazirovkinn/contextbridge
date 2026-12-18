@@ -1,0 +1,626 @@
+{
+ "answer_id": "a-claude-cli-p43-r1",
+ "prompt_id": "p43",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Machine Learning for Microscopy Hackathon",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Machine Learning for Microscopy Hackathon (TU Wien): 15–17 Dec 2026. It's open to students, researchers and AI enthusiasts, and uses ML on real scientific microscopy data. It's the nearest student-fri",
+   "url": null,
+   "source": "bulleted",
+   "offset": 74,
+   "alt_names": [
+    "TU Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna: early January 2027, with about 200 attendees expected. The sources disagree on the date: one says 6 Jan and another says 12 Jan. Confirm with the organizer.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 301,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 432,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI-Supported Data Analysis seminar",
+   "entity_id": null,
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI-Supported Data Analysis seminar: 25–26 Jan 2027. It's in German and needs no coding experience.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 489,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NOW Agentic AI 2027",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "NOW Agentic AI 2027: 26–27 Jan. It's a conference on AI agents in marketing, so it's less student-oriented.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 594,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "NOW Agentic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 602,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HackerX Vienna",
+   "entity_id": "e5",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "HackerX Vienna (AI): 21 Jan 2027. It's a recruiting event for developers, and I believe it's invite-only. You'd need an invitation.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 708,
+   "alt_names": [
+    "AI"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 8,
+   "is_offer": true,
+   "snippet": "SAII, the student AI club at WU Vienna. It runs the \"SAII Talks: AI in Practice\" series.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1084,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1119,
+   "alt_names": []
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "START Vienna, a student-run non-profit. Its Meetup page lists START Hack Vienna '26, but I couldn't find a date.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1179,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Hack Vienna '26",
+   "entity_id": null,
+   "position": 11,
+   "is_offer": false,
+   "snippet": "START Vienna, a student-run non-profit. Its Meetup page lists START Hack Vienna '26, but I couldn't find a date.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1247,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Hack Vienna",
+   "entity_id": "e430",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "START Hack Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1249,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Tinkerers Vienna",
+   "entity_id": "e14",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Tinkerers Vienna, a builder meetup with live demos. Its last listed event was 1 Oct.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1302,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Meetup",
+   "entity_id": "e26",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup and AI & Coffee, both on Meetup.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1396,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Agentics Meetup",
+   "entity_id": null,
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Vienna Agentics Meetup and Safe & Ethical AI Vienna. Both appear on the allai.events listing.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1456,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Vienna Agentics Meetup and Safe & Ethical AI Vienna. Both appear on the allai.events listing.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1489,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hack-Nation Global AI Hackathon",
+   "entity_id": null,
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Hack-Nation Global AI Hackathon, Vienna Hub (3–4 Oct)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1600,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI",
+   "entity_id": "e71",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Hack-Nation Global AI Hackathon",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1614,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Hub",
+   "entity_id": "e16",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Hack-Nation Global AI Hackathon, Vienna Hub (3–4 Oct)",
+   "url": null,
+   "source": "prose",
+   "offset": 1635,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HACK_002",
+   "entity_id": "e413",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "HACK_002",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1658,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EULiST Codex Community Build",
+   "entity_id": "e157",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "EULiST Codex Community Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1698,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nov",
+   "entity_id": "e429",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Nov",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1742,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 45,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 74,
+ "offer_position": 8,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allai.events/events/city/wien",
+  "https://ai-at.eu/en/events/",
+  "https://www.hackevents.net/at/for/students",
+  "https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch",
+  "https://allai.events/event/ki-gesttzte-datenanalyse-seminar-mit-praxisbungen",
+  "https://allai.events/event/jetzt-agentic-ai-2027",
+  "https://www.meetup.com/start-vienna/",
+  "https://vienna.aitinkerers.org/?tab=home",
+  "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+  "https://www.tuwien.at/en/all-news/news/maschinelles-lernen-trifft-auf-mikroskopie-nehmen-sie-am-hackathon-der-tu-wien-teil",
+  "https://luma.com/37954ppi",
+  "https://luma.com/1ka4b1nm",
+  "https://www.meetup.com/vienna-ai/"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "ai-at.eu",
+  "hackevents.net",
+  "eventbrite.com",
+  "meetup.com",
+  "vienna.aitinkerers.org",
+  "tuwien.at",
+  "luma.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "AI",
+   2
+  ],
+  [
+   "Vienna",
+   28
+  ],
+  [
+   "Dec",
+   45
+  ],
+  [
+   "Coming",
+   59
+  ],
+  [
+   "Machine Learning for Microscopy Hackathon",
+   78
+  ],
+  [
+   "TU Wien",
+   121
+  ],
+  [
+   "Dec",
+   139
+  ],
+  [
+   "It",
+   149
+  ],
+  [
+   "AI",
+   188
+  ],
+  [
+   "ML",
+   213
+  ],
+  [
+   "It",
+   252
+  ],
+  [
+   "I",
+   292
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   305
+  ],
+  [
+   "January",
+   338
+  ],
+  [
+   "The",
+   387
+  ],
+  [
+   "Jan",
+   432
+  ],
+  [
+   "Jan",
+   456
+  ],
+  [
+   "Confirm",
+   461
+  ],
+  [
+   "AI-Supported Data Analysis",
+   493
+  ],
+  [
+   "Jan",
+   537
+  ],
+  [
+   "It",
+   547
+  ],
+  [
+   "German",
+   555
+  ],
+  [
+   "NOW Agentic AI",
+   598
+  ],
+  [
+   "Jan",
+   627
+  ],
+  [
+   "It",
+   632
+  ],
+  [
+   "AI",
+   653
+  ],
+  [
+   "HackerX Vienna",
+   712
+  ],
+  [
+   "AI",
+   728
+  ],
+  [
+   "Jan",
+   738
+  ],
+  [
+   "It",
+   748
+  ],
+  [
+   "I",
+   792
+  ],
+  [
+   "You'd",
+   820
+  ],
+  [
+   "Jan",
+   866
+  ],
+  [
+   "AI Lab",
+   878
+  ],
+  [
+   "AI",
+   888
+  ],
+  [
+   "Jan",
+   906
+  ],
+  [
+   "AI",
+   933
+  ],
+  [
+   "AT",
+   936
+  ],
+  [
+   "The",
+   940
+  ],
+  [
+   "Communities",
+   988
+  ],
+  [
+   "I",
+   1022
+  ],
+  [
+   "SAII",
+   1088
+  ],
+  [
+   "AI",
+   1108
+  ],
+  [
+   "WU Vienna",
+   1119
+  ],
+  [
+   "It",
+   1130
+  ],
+  [
+   "SAII Talks",
+   1143
+  ],
+  [
+   "AI",
+   1155
+  ],
+  [
+   "Practice",
+   1161
+  ],
+  [
+   "START Vienna",
+   1183
+  ],
+  [
+   "Its Meetup",
+   1225
+  ],
+  [
+   "START Hack Vienna",
+   1249
+  ],
+  [
+   "I",
+   1278
+  ],
+  [
+   "AI Tinkerers Vienna",
+   1306
+  ],
+  [
+   "Its",
+   1363
+  ],
+  [
+   "Oct",
+   1391
+  ],
+  [
+   "Vienna AI Meetup",
+   1400
+  ],
+  [
+   "AI & Coffee",
+   1425
+  ],
+  [
+   "Meetup",
+   1448
+  ],
+  [
+   "Vienna Agentics Meetup",
+   1460
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   1491
+  ],
+  [
+   "Both",
+   1519
+  ],
+  [
+   "Already",
+   1564
+  ],
+  [
+   "Hack-Nation Global AI Hackathon",
+   1602
+  ],
+  [
+   "Vienna Hub",
+   1635
+  ],
+  [
+   "Oct",
+   1651
+  ],
+  [
+   "HACK_002",
+   1658
+  ],
+  [
+   "AI Hackathon",
+   1671
+  ],
+  [
+   "Sep",
+   1691
+  ],
+  [
+   "EULiST Codex Community Build",
+   1698
+  ],
+  [
+   "TU Wien",
+   1730
+  ],
+  [
+   "Nov",
+   1742
+  ],
+  [
+   "I",
+   1748
+  ],
+  [
+   "I",
+   1860
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

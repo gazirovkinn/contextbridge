@@ -1,0 +1,101 @@
+{
+ "answer_id": "a-claude-cli-p23-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p23",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:45:52+00:00",
+ "seconds": 22.248,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich bin KI-Anfänger und höre ständig von Chatbots und anderen Tools, weiß aber nicht, welche sich fürs Studium lohnen. Wo kann ich das in Wien mit anderen Studierenden praktisch ausprobieren, am liebsten kostenlos?",
+ "raw_text": "Ich habe kein kostenloses Einsteiger-Angebot gefunden, das sich ausdrücklich an Studierende in Wien richtet. Die folgenden Möglichkeiten sind Anhaltspunkte, keine geprüfte Liste. Termine und Preise solltest du vor dem Hingehen selbst nachsehen.\n\n**Zum Ausprobieren (kostenlos)**\n- **u:ai der Uni Wien:** Das ist eine KI-Plattform der Universität mit Zugang zu verschiedenen Modellen. Sie gilt als datenschutzkonform, falls du an der Uni Wien studierst. Auf der [Seite der Uni Wien](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien) steht auch, wie du darauf zugreifst. Die Seite [Umgang mit KI im Studium](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium) erklärt, was bei Prüfungen und Hausarbeiten erlaubt ist. Das solltest du als Anfänger früh klären.\n\n**Zum Ausprobieren mit anderen**\n- **TU Wien:** Dort läuft ein [AI Festival](https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/ai-festival). Es ist laut Eintrag öffentlich und kostenlos, du musst dich aber anmelden. Das Datum konnte ich nicht erkennen. Das kostenpflichtige [AI:Advanced](https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist) der TU Wien Academy ist eher für Berufstätige gedacht.\n- **Meetups:** Auf meetup.com gibt es in Wien eine Gruppe [AI Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/), die sich persönlich trifft. Außerdem gibt es [AI Austria](https://www.meetup.com/ai-austria/events/260116913), mit einem Termin an der FH Technikum Wien. Diese Treffen sind eher locker und nicht auf Studierende zugeschnitten. Kosten und Termine musst du auf der jeweiligen Seite prüfen.\n\n**Was ich nicht gefunden habe**\n- Die WKO-Workshops richten sich an Unternehmen und Berufstätige.\n- Der KI-Workshop der Uni-Bibliothek Wien ist für Schüler:innen gedacht.\n\n**Weitere Anlaufstellen**\n- Frag bei deiner **ÖH** und deiner **Studienvertretung** nach, ob es KI-Einsteigerabende oder Workshops gibt. Solche Angebote stehen oft nur dort oder in Newslettern.\n- Schau in die Veranstaltungskalender von **Uni Wien, TU Wien, WU und deiner Bibliothek**. Bibliotheken bieten oft Schulungen zu KI-Tools für wissenschaftliches Arbeiten an.\n- Viele Chatbots wie ChatGPT, Claude oder Gemini haben kostenlose Basisversionen. Probiere dieselbe Aufgabe, etwa eine Zusammenfassung eines Skripts oder Lernfragen, in zwei oder drei Tools aus und vergleiche die Ergebnisse. Prüfe die Antworten immer nach, denn Chatbots erfinden manchmal Quellen.\n\nWenn du mir sagst, an welcher Uni oder FH du bist und was du damit machen willst (Lernen, Schreiben, Programmieren), kann ich gezielter suchen.\n\nSources:\n- [u:ai – Das KI-Tool der Universität Wien](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien)\n- [Umgang mit KI im Studium (Uni Wien)](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium)\n- [TU Wien AI Festival](https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/ai-festival)\n- [AI:Advanced 2026 (TU Wien)](https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist)\n- [AI Coffee Vienna (Meetup)](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/)\n- [AI Austria (Meetup)](https://www.meetup.com/ai-austria/events/260116913)",
+ "citations": [
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+   "title": "Seite der Uni Wien"
+  },
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "title": "Umgang mit KI im Studium"
+  },
+  {
+   "url": "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/ai-festival",
+   "title": "AI Festival"
+  },
+  {
+   "url": "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+   "title": "AI:Advanced"
+  },
+  {
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+   "title": "AI Coffee"
+  },
+  {
+   "url": "https://www.meetup.com/ai-austria/events/260116913",
+   "title": "AI Austria"
+  }
+ ],
+ "usage": {
+  "input_tokens": 8442,
+  "output_tokens": 2091,
+  "cost_usd": 0.0671687
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Studierende Wien kostenlos Anfänger ChatGPT",
+   "AI Community Meetup Wien Studierende kostenlos Uni Wien TU Wien WU KI Angebote Studium"
+  ],
+  "search_result_urls": [
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://www.uni-mannheim.de/en/news/ai-playground-ki-tools-fuer-studium-und-forschung/",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://bibliothek.univie.ac.at/edutube-schulungen/files/KI%20braucht%20dich_SEK-1-120%20Min_SEK-2_180%20Min.pdf",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://www.uni-mannheim.de/news/ai-playground-ki-tools-fuer-studium-und-forschung",
+   "https://www.bfi-ooe.at/de/kurssuche/2025l-l-175601.pdf",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+   "https://bfi-ooe.at/de/kurssuche/2024srsr175601.pdf",
+   "https://ub.tu-dortmund.de/en/newsdetail/campus-ki-workshop-fuer-studierende-50688/",
+   "https://www.bwl.uni-mannheim.de/news/ai-literacy-fuer-euer-studium/",
+   "https://lehren-und-lernen-mit-ki.uni-graz.at/de/fuer-lehrende/weiterbildungsangebote",
+   "https://www.uni-erfurt.de/to/KCdaN2MJWDtlV8ym",
+   "https://www.bwl.uni-mannheim.de/news/workshopreihe-ki-kompass/",
+   "https://bibliothek.univie.ac.at/edutube-schulungen/files/WS-6_KI%20braucht%20dich_SEK-2.pdf",
+   "https://www.sobi.uni-passau.de/en/news/detail/ai-workshop-with-ai-tutors",
+   "https://www.uni-mannheim.de/news/ai-literacy-fuer-euer-studium-1/",
+   "https://www.tuwien.at/etit/tc/event-detail/blickpunkt-forschung-2024-ki-in-der-anwendung-tu-wien/",
+   "https://www.studium.at/events/48705420-der-mensch-im-zeitalter-der-ki",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda_Nov52026.pdf",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda.pdf",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://www.akbild.ac.at/en/resolveuid/69ee7f58bf90479ca61cd9c9a1e12fc8",
+   "https://www.akbild.ac.at/en/resolveuid/4c980234d37c471b8760270995b2c915",
+   "https://www.akbild.ac.at/en/resolveuid/f725ed694348488b9c70f3ced7449fa6",
+   "https://www.tuwien.at/alle-news/news/save-the-date-aiadvanced-332026",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+   "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+   "https://af.net/de/news/announcing-the-ai-for-developing-countries-forum-aifod-vienna-meetup/",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/evening-lecture-2025-ki-strategie-der-tu-wien",
+   "https://www.b-tu.de/weiterbildung/weiterbildungsangebote/externe-weiterbildung/fuer-fach-fuehrungskraefte/kuenstliche-intelligenz/ki-stammtisch",
+   "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/ai-festival",
+   "https://www.meetup.com/ai-austria/events/260116913",
+   "https://www.meetup.com/vienna-data-science-group-meetup/events/296373395/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de"
+}

@@ -1,0 +1,912 @@
+{
+ "answer_id": "a-gemini-p35-r1",
+ "prompt_id": "p35",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Grok Build Hackathon Vienna",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Grok Build Hackathon Vienna (also listed in local calendars as Cursor Hackathon Vienna)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 535,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 602,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Vienna Library & Learning Center",
+   "entity_id": "e66",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Vienna Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 737,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 774,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cost & Language",
+   "entity_id": "e775",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Cost & Language",
+   "url": null,
+   "source": "known_entity",
+   "offset": 846,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna – December Social",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1180,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "December Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1220,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "District Living",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1726,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Donau-City-Straße",
+   "entity_id": "e492",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Donau-City-Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1743,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1877,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vibe Code Wednesday",
+   "entity_id": "e63",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Vibe Code Wednesday (Building Session)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2058,
+   "alt_names": [
+    "Building Session"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2184,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Plaza",
+   "entity_id": "e776",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Xelerate Plaza",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2245,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Praterstraße",
+   "entity_id": "e777",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Praterstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2252,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Cowork",
+   "entity_id": "e771",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Cowork, Build & Talk AI",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2536,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Jaz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2644,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "*(Note: Kode, Kekse & Build on Dec 16 at AI Factory Austria in the 3rd district is also free and within 20 minutes of the centre, though listings don't confirm whether the workshops are exclusively in",
+   "url": null,
+   "source": "prose",
+   "offset": 2902,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "*(Note: Kode, Kekse & Build on Dec 16 at AI Factory Austria in the 3rd district is also free and within 20 minutes of the centre, though listings don't confirm whether the workshops are exclusively in",
+   "url": null,
+   "source": "prose",
+   "offset": 2910,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2939,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Luma (search *Vienna AI*) and AI Austria (ai-at.eu), where most local English-speaking meetups (like *AI Afterwork* on Jan 12 and *Vienna Data Science Group* on Jan 19) are posted.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3442,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Luma (search *Vienna AI*) and AI Austria (ai-at.eu), where most local English-speaking meetups (like *AI Afterwork* on Jan 12 and *Vienna Data Science Group* on Jan 19) are posted.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3478,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "AI Afterwork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3556,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3573,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3585,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "There is no dedicated “students-only” AI meetup publicly scheduled in Vienna during the next three weeks (December 13, 2026 – January 3, 2027)—Vienna’s main student AI club, AI Society Vienna (based a",
+   "url": null,
+   "source": "prose",
+   "offset": 182,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 214,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 535,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "There",
+   0
+  ],
+  [
+   "AI",
+   40
+  ],
+  [
+   "Vienna",
+   74
+  ],
+  [
+   "December",
+   112
+  ],
+  [
+   "January",
+   132
+  ],
+  [
+   "Vienna",
+   151
+  ],
+  [
+   "AI",
+   173
+  ],
+  [
+   "AI Society Vienna",
+   184
+  ],
+  [
+   "WU Vienna",
+   214
+  ],
+  [
+   "December",
+   240
+  ],
+  [
+   "December",
+   262
+  ],
+  [
+   "However",
+   331
+  ],
+  [
+   "English-friendly",
+   356
+  ],
+  [
+   "AI",
+   392
+  ],
+  [
+   "Stephansplatz",
+   458
+  ],
+  [
+   "Best Campus",
+   507
+  ],
+  [
+   "Builder Match",
+   521
+  ],
+  [
+   "Grok Build Hackathon Vienna",
+   539
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   602
+  ],
+  [
+   "When",
+   635
+  ],
+  [
+   "Friday",
+   643
+  ],
+  [
+   "December",
+   651
+  ],
+  [
+   "AM",
+   676
+  ],
+  [
+   "PM",
+   686
+  ],
+  [
+   "PM",
+   718
+  ],
+  [
+   "Where",
+   728
+  ],
+  [
+   "WU Vienna Library & Learning Center",
+   737
+  ],
+  [
+   "Welthandelsplatz",
+   774
+  ],
+  [
+   "Wien",
+   799
+  ],
+  [
+   "U1",
+   833
+  ],
+  [
+   "U2",
+   836
+  ],
+  [
+   "Cost & Language",
+   846
+  ],
+  [
+   "Free",
+   865
+  ],
+  [
+   "RSVP",
+   871
+  ],
+  [
+   "Luma",
+   879
+  ],
+  [
+   "English",
+   886
+  ],
+  [
+   "Why",
+   900
+  ],
+  [
+   "Held",
+   915
+  ],
+  [
+   "AI-agent",
+   1007
+  ],
+  [
+   "More",
+   1023
+  ],
+  [
+   "Casual Meetups & Workshops",
+   1134
+  ],
+  [
+   "Open",
+   1162
+  ],
+  [
+   "Students",
+   1170
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   1184
+  ],
+  [
+   "December Social",
+   1211
+  ],
+  [
+   "When",
+   1235
+  ],
+  [
+   "Monday",
+   1243
+  ],
+  [
+   "December",
+   1251
+  ],
+  [
+   "PM",
+   1275
+  ],
+  [
+   "PM",
+   1286
+  ],
+  [
+   "Where",
+   1295
+  ],
+  [
+   "Vienna-Hernals",
+   1304
+  ],
+  [
+   "Wien",
+   1325
+  ],
+  [
+   "RSVP",
+   1356
+  ],
+  [
+   "Luma",
+   1364
+  ],
+  [
+   "Safe AI Austria",
+   1371
+  ],
+  [
+   "Cost & Language",
+   1422
+  ],
+  [
+   "Free",
+   1441
+  ],
+  [
+   "English",
+   1447
+  ],
+  [
+   "Format",
+   1461
+  ],
+  [
+   "Informal",
+   1471
+  ],
+  [
+   "AI",
+   1576
+  ],
+  [
+   "AI Workshop for Beginners",
+   1598
+  ],
+  [
+   "Try AI",
+   1625
+  ],
+  [
+   "Your Own Work",
+   1635
+  ],
+  [
+   "When",
+   1657
+  ],
+  [
+   "Tuesday",
+   1665
+  ],
+  [
+   "December",
+   1674
+  ],
+  [
+   "PM",
+   1698
+  ],
+  [
+   "PM",
+   1708
+  ],
+  [
+   "Where",
+   1717
+  ],
+  [
+   "District Living",
+   1726
+  ],
+  [
+   "Donau-City-Straße",
+   1743
+  ],
+  [
+   "Wien",
+   1769
+  ],
+  [
+   "Stephansplatz",
+   1788
+  ],
+  [
+   "U1",
+   1809
+  ],
+  [
+   "Cost & Language",
+   1819
+  ],
+  [
+   "Free",
+   1838
+  ],
+  [
+   "AllEvents",
+   1877
+  ],
+  [
+   "English",
+   1889
+  ],
+  [
+   "Format",
+   1964
+  ],
+  [
+   "Hands-on",
+   1974
+  ],
+  [
+   "AI",
+   2033
+  ],
+  [
+   "Vibe Code Wednesday",
+   2062
+  ],
+  [
+   "Building Session",
+   2083
+  ],
+  [
+   "When",
+   2109
+  ],
+  [
+   "Wednesday",
+   2117
+  ],
+  [
+   "December",
+   2128
+  ],
+  [
+   "PM",
+   2152
+  ],
+  [
+   "PM",
+   2167
+  ],
+  [
+   "Dec",
+   2184
+  ],
+  [
+   "Dec",
+   2193
+  ],
+  [
+   "Where",
+   2225
+  ],
+  [
+   "Xelerate Plaza",
+   2236
+  ],
+  [
+   "Praterstraße",
+   2252
+  ],
+  [
+   "Wien",
+   2273
+  ],
+  [
+   "U1",
+   2294
+  ],
+  [
+   "Schwedenplatz",
+   2302
+  ],
+  [
+   "Stephansplatz",
+   2316
+  ],
+  [
+   "Cost & Language",
+   2337
+  ],
+  [
+   "Free",
+   2356
+  ],
+  [
+   "English",
+   2400
+  ],
+  [
+   "German",
+   2408
+  ],
+  [
+   "Format",
+   2427
+  ],
+  [
+   "Bring",
+   2437
+  ],
+  [
+   "AI Cowork",
+   2540
+  ],
+  [
+   "Build & Talk AI",
+   2551
+  ],
+  [
+   "When",
+   2575
+  ],
+  [
+   "Tuesday",
+   2583
+  ],
+  [
+   "December",
+   2592
+  ],
+  [
+   "PM",
+   2616
+  ],
+  [
+   "PM",
+   2626
+  ],
+  [
+   "Where",
+   2635
+  ],
+  [
+   "Jaz",
+   2644
+  ],
+  [
+   "City",
+   2655
+  ],
+  [
+   "Windmühlgasse",
+   2683
+  ],
+  [
+   "Wien",
+   2706
+  ],
+  [
+   "Cost & Language",
+   2746
+  ],
+  [
+   "Free",
+   2765
+  ],
+  [
+   "English",
+   2854
+  ],
+  [
+   "German",
+   2862
+  ],
+  [
+   "Note",
+   2896
+  ],
+  [
+   "Kode",
+   2904
+  ],
+  [
+   "Kekse & Build",
+   2910
+  ],
+  [
+   "Dec",
+   2929
+  ],
+  [
+   "AI Factory Austria",
+   2939
+  ],
+  [
+   "English",
+   3099
+  ],
+  [
+   "German",
+   3116
+  ],
+  [
+   "English",
+   3123
+  ],
+  [
+   "For Student-Specific Events",
+   3139
+  ],
+  [
+   "January\nActivity",
+   3170
+  ],
+  [
+   "December",
+   3206
+  ],
+  [
+   "January",
+   3228
+  ],
+  [
+   "To",
+   3267
+  ],
+  [
+   "AI Society Vienna",
+   3339
+  ],
+  [
+   "Luma",
+   3446
+  ],
+  [
+   "Vienna AI",
+   3462
+  ],
+  [
+   "AI Austria",
+   3480
+  ],
+  [
+   "English-speaking",
+   3524
+  ],
+  [
+   "AI Afterwork",
+   3556
+  ],
+  [
+   "Jan",
+   3573
+  ],
+  [
+   "Vienna Data Science Group",
+   3585
+  ],
+  [
+   "Jan",
+   3615
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "There is no dedicated “students-only” AI meetup publicly scheduled in Vienna during the next three weeks (December 13, 2026 – January 3, 2027)—Vienna’s main student AI club, AI Society Vienna (based at WU Vienna), just held its December hac",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

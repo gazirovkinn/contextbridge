@@ -1,0 +1,87 @@
+{
+ "answer_id": "a-claude-cli-p34-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p34",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:57:46+00:00",
+ "seconds": 19.132,
+ "ok": true,
+ "error": null,
+ "prompt_text": "nächster KI-Workshop für Studierende in Wien diesen Monat, Eintritt frei, in der Nähe vom Campus im 2. Bezirk?",
+ "raw_text": "Ich habe keinen kostenlosen KI-Workshop für Studierende gefunden, der diesen Monat noch bevorsteht und sicher im 2. Bezirk stattfindet. Ich gehe davon aus, dass du den WU-Campus meinst.\n\n**Schon vorbei**\n- Der [AI Society Vienna x Lovable Hackathon](https://luma.com/qa3gdhhk) war am 11.12. auf dem WU-Campus. Er war kostenlos und für Studierende gedacht, ist aber vorbei.\n- Auch der [SAII-Talk \"AI in Practice\"](https://allai.events/event/saii-talks-ai-in-practice) der WU-Studierendeninitiative am 3.12. ist vorbei.\n\n**Noch offen, aber nicht bestätigt**\n- **\"Kode, Keks & Build\" (AI Factory Austria), 15.12.:** Das sind praktische KI-Workshops in Wien, in denen man Workflows mit n8n baut. Preis und Ort habe ich nicht bestätigt gefunden, und ob es am WU-Campus ist, weiß ich nicht. Du findest den Eintrag in der [Wiener KI-Eventliste](https://allai.events/events/city/wien).\n- **MedUni Wien, 15.12., 16–20 Uhr:** Dort gibt es einen [Workshop zum wissenschaftlichen Schreiben mit KI](https://ub.meduniwien.ac.at/blog/?p=50541). Er findet in der Universitätsbibliothek im AKH statt und damit im 9. Bezirk, nicht im 2. Auf der Seite steht kein Preis. Außerdem sind die Terminangaben der MedUni widersprüchlich, also frag am besten direkt nach.\n- **KI Café, 3.12.:** Das [KI Café](https://ki-cafe.at/) ist im 3. Bezirk, ohne Anmeldung und nicht speziell für Studierende. Der Termin ist vorbei, falls er sich nicht auf einen späteren Dezembertermin bezieht.\n\n**Weitere Suche**\n- Auf [hackevents.net](https://www.hackevents.net/at/cities/vienna/topics/ai-ml) und [allai.events](https://allai.events/events/austria/vienna) kannst du nach Datum und Ort filtern.\n- Der WU-Veranstaltungskalender und die Seite von AI Society Vienna oder SAII zeigen oft kurzfristig neue Termine.\n\nAb Mitte Dezember ist die Vorlesungszeit fast vorbei, daher gibt es wahrscheinlich wenig Neues. Im Januar kommen meist wieder mehr Angebote. Soll ich gezielt nach Terminen im Januar suchen?\n\nSources:\n- https://luma.com/qa3gdhhk\n- https://allai.events/event/saii-talks-ai-in-practice\n- https://allai.events/events/city/wien\n- https://ub.meduniwien.ac.at/blog/?p=50541\n- https://ki-cafe.at/\n- https://www.hackevents.net/at/cities/vienna/topics/ai-ml\n- https://allai.events/events/austria/vienna",
+ "citations": [
+  {
+   "url": "https://luma.com/qa3gdhhk",
+   "title": "AI Society Vienna x Lovable Hackathon"
+  },
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "SAII-Talk \"AI in Practice\""
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "Wiener KI-Eventliste"
+  },
+  {
+   "url": "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "title": "Workshop zum wissenschaftlichen Schreiben mit KI"
+  },
+  {
+   "url": "https://ki-cafe.at/",
+   "title": "KI Café"
+  },
+  {
+   "url": "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "title": "hackevents.net"
+  },
+  {
+   "url": "https://allai.events/events/austria/vienna",
+   "title": "allai.events"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6889,
+  "output_tokens": 1568,
+  "cost_usd": 0.0548714
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Studierende Wien Dezember 2026 kostenlos Leopoldstadt",
+   "AI workshop students Vienna December 2026 free WU Campus"
+  ],
+  "search_result_urls": [
+   "https://luma.com/qa3gdhhk",
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "https://www.hackevents.net/at/for/students",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://allai.events/events/city/wien",
+   "https://foundercal.com/events/fair-ai-impact-summit-wu-wien-317379969",
+   "https://allai.events/events/austria/vienna",
+   "https://ai-at.eu/en/events/",
+   "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "https://www.opwz.com/kurse-lehrgaenge/kuenstliche-intelligenz-ki-artificial-intelligence-ai.html",
+   "https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/",
+   "https://ki-cafe.at/",
+   "https://ai-at.eu/training/ki-praxis-mit-academicai-fuer-die-verwaltung-von-forschungseinrichtungen-2/",
+   "https://ub.meduniwien.ac.at/en/services/plagiarism-review/veranstaltungen-hochschulschriften-erfolgreich-verfassen-1/",
+   "https://www.heute.at/s/1000-gratis-ki-kurse-fuer-oesterreicher-starten-120289409"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

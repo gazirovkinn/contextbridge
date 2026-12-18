@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:04:14+00:00",
+ "seconds": 86.775,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+ "raw_text": "A **€2,000 budget (excluding 20% VAT)** is realistic for a **half-day (3–4 hour) in-house AI workshop in Vienna**—standard Austrian market rates for tailored team half-days sit around **€1,400–€2,500 net**.\n\nOne practical catch to flag upfront: many trainers cap hands-on laptop workshops at **10–12 people**, so confirm whether **15 participants** fits their standard package or carries a small surcharge. Also clarify whether you need the workshop in **English** or **German**, as some Vienna boutiques primarily teach in German.\n\n---\n\n### 1. Practical Team Workshops (Best Fit for ~€2,000)\n\n* **MYDEA** (`mydea.at`) — *Vienna (1230)*\n  * **Fit:** Explicitly offers a **half-day workshop format** with hands-on exercises on your real daily tasks, with **GDPR (DSGVO) and the EU AI Act** built into the agenda.\n  * **Pricing:** Custom quote after a free 20-minute intro call.\n* **KORU.wien** (`koru.wien`) — *Vienna*\n  * **Fit:** Runs tailored ~4-hour team workshops covering prompting and practical workflows, with **data protection and handling sensitive content** as an explicit core topic.\n  * **Pricing:** Custom quote via free initial consultation.\n* **ex-nihilo** (`ex-nihilo.ai`) — *Vienna*\n  * **Fit:** Fixed-price **half-day on-site workshop** (*\"KI-Workshop: Ihr erster Anwendungsfall\"*) focused on analyzing your workflows, data situation, and GDPR/risk guardrails to scope a concrete AI use case. Less focused on general prompting for 15 people, best if you want a structured use-case/compliance scoping session.\n  * **Pricing:** Listed at **€900–€1,500** fixed price (travel included).\n* **Cillian Studio** (`cillianstudio.com`)\n  * **Fit:** Offers an on-site *AI Kickoff for Businesses* covering practical daily office tasks, **EU AI Act Art. 4 (AI literacy)**, and corporate data protection, with a written roadmap.\n  * **Pricing:** Starts from **€1,900 net** (typically framed as a working day—check if they adapt it to a half-day for 15 people).\n* **ki-schulung.at** (`ki-schulung.at`) — *Salzburg (delivers across Austria)*\n  * **Fit:** 4-hour in-house practical workshop that includes an **EU AI Act documentation/proof pack**.\n  * **Pricing:** Listed at **€1,690 net** for up to **12 people**—close enough to €2,000 that it's worth asking what 15 people + Vienna travel would cost.\n\n---\n\n### 2. Best Options if You Need English Delivery\n\n* **Akademie für KI und Digitalisierung** (`akademie-ki.com`) — *Vienna*\n  * **Fit:** Explicitly delivers corporate workshops **on-site in Vienna in English or German** (70%+ hands-on across ChatGPT, Claude, Copilot, Gemini) and covers **GDPR, EU AI Act, and governance** modules.\n  * **Pricing:** Custom quote—ask for a half-day rate for 15.\n* **Blck Alpaca** (`blckalpaca.at`) — *Vienna*\n  * **Fit:** Handles groups up to **20 participants** in **English, German, or Spanish**, with strong technical GDPR depth (Art. 28 DPAs/AVVs, DPIAs, PII handling). Standard listings focus on 1–2 day formats, so check if they will scope a half-day within €2,000.\n\n---\n\n### 3. Best Options if \"Data Protection\" Means Heavy Legal / Governance Depth\n\nIf you want less focus on prompt-writing and more on **internal AI policy, DPO-level GDPR/EU AI Act compliance, or management governance**:\n\n* **CDR Austria** (`cdr-austria.com`) — Offers **half-day** governance workshops and 1–3 hour **AI Literacy (EU AI Act Art. 4)** staff sessions covering GDPR and corporate digital responsibility (custom quote via 30-min scoping call).\n* **Research Institute (RIAC)** (`researchinstitute.at`) — *Vienna (1080)* — Research center and academy specializing in **GDPR, EU AI Act, and technical privacy** (e.g., anonymization, DPO recertification). Worth inquiring for compliance-heavy briefs, though legal/specialist rates may stretch a €2,000 budget.\n* **WIFI Wien** (`wifiwien.at`) / **ARS Akademie** (`ars.at`) — Established Austrian institutions offering in-house versions of their *KI-Kompetenz und Datenschutz* / *GDPR & EU AI Act* seminars. Custom in-house quotes from large institutions often run higher than €2,000, though certified providers can sometimes be paired with Austrian funding (see below).\n\n---\n\n### Quick Checklist Before You Request Quotes\n1. **Define \"data protection\" for the trainer:** Do you want **practical employee guardrails** (what not to paste into public LLMs, EU AI Act Art. 4 literacy, safe Copilot/Enterprise usage) or **legal compliance** (DPIAs, Art. 28 AVVs, internal policy drafting)?\n2. **Name your tool stack:** Tell them whether your team already uses **Microsoft 365 Copilot**, **ChatGPT Team/Enterprise**, **Claude**, or nothing yet.\n3. **Check subsidies before booking:** Austrian companies in Vienna can sometimes get up to **50% support** via programs like the **Wirtschaftsagentur Wien** (digitalization grants) or the **FFG Skills Scheck** (for eligible external training providers)—both require applying **before** the workshop starts or is invoiced.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 56599,
+  "output_tokens": 6173,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 84.083704,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

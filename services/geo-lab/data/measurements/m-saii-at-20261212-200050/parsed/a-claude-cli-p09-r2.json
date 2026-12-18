@@ -1,0 +1,365 @@
+{
+ "answer_id": "a-claude-cli-p09-r2",
+ "prompt_id": "p09",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "SAII and TU Wien aren't the same kind of thing, so it's not a straight either/or. I'm also working from thin information on SAII.",
+   "url": null,
+   "source": "prose",
+   "offset": 0,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "SAII and TU Wien aren't the same kind of thing, so it's not a straight either/or. I'm also working from thin information on SAII.",
+   "url": "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "source": "prose",
+   "offset": 9,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUna",
+   "entity_id": "e46",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TUna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 894,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "GenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1096,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien CAIML",
+   "entity_id": "e138",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien is a university, not a club. It has a lot of AI activity, including a student-built AI assistant called TUna (TU Wien) and a generative AI group with a student \"Builder initiative\" that has ru",
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "source": "bulleted",
+   "offset": 1113,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU also has a Applied AI Network with events, though it's mainly a research network.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1203,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU also has a Applied AI Network with events, though it's mainly a research network.",
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "source": "bulleted",
+   "offset": 1223,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": null,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://theprint.in/ani-press-releases/saii-brings-ai-learning-to-students-from-all-academic-backgrounds/2631324/",
+  "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+  "https://wu.ac.at/applied-ai-network/events/past-events"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "theprint.in",
+  "tuwien.at",
+  "caiml.dbai.tuwien.ac.at",
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.5,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII appears to be a student AI club at WU",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII hosted SAII Talks: AI in Practice on 3 December 2026",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "The SAII Talks event was free",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "The SAII Talks event was held at WU",
+   "kind": "location",
+   "status": "matches",
+   "claim_id": "c4",
+   "note": "Venue given only as WU, not the specific hall.",
+   "source": "llm"
+  }
+ ],
+ "comparison": {
+  "winner": "offer",
+  "competitor": "TU Wien"
+ },
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "SAII",
+   0
+  ],
+  [
+   "TU Wien",
+   9
+  ],
+  [
+   "I'm",
+   82
+  ],
+  [
+   "SAII",
+   124
+  ],
+  [
+   "What I",
+   133
+  ],
+  [
+   "SAII",
+   152
+  ],
+  [
+   "AI",
+   183
+  ],
+  [
+   "WU",
+   194
+  ],
+  [
+   "A",
+   198
+  ],
+  [
+   "SAII Talks",
+   225
+  ],
+  [
+   "AI",
+   237
+  ],
+  [
+   "Practice",
+   243
+  ],
+  [
+   "WU",
+   256
+  ],
+  [
+   "December",
+   264
+  ],
+  [
+   "It",
+   279
+  ],
+  [
+   "AI",
+   331
+  ],
+  [
+   "I",
+   423
+  ],
+  [
+   "There",
+   559
+  ],
+  [
+   "Symbiosis AI Institute",
+   586
+  ],
+  [
+   "India",
+   612
+  ],
+  [
+   "TU Wien",
+   780
+  ],
+  [
+   "It",
+   819
+  ],
+  [
+   "AI",
+   835
+  ],
+  [
+   "AI",
+   874
+  ],
+  [
+   "TUna",
+   894
+  ],
+  [
+   "TU Wien",
+   901
+  ],
+  [
+   "AI",
+   1038
+  ],
+  [
+   "Builder",
+   1063
+  ],
+  [
+   "GenAI",
+   1096
+  ],
+  [
+   "TU Wien CAIML",
+   1114
+  ],
+  [
+   "WU",
+   1207
+  ],
+  [
+   "Applied AI Network",
+   1224
+  ],
+  [
+   "How I'd",
+   1355
+  ],
+  [
+   "SAII",
+   1386
+  ],
+  [
+   "It",
+   1430
+  ],
+  [
+   "AI",
+   1530
+  ],
+  [
+   "It",
+   1540
+  ],
+  [
+   "The",
+   1589
+  ],
+  [
+   "TU Wien",
+   1641
+  ],
+  [
+   "Its",
+   1725
+  ],
+  [
+   "As",
+   1792
+  ],
+  [
+   "WU",
+   1797
+  ],
+  [
+   "WU",
+   1904
+  ],
+  [
+   "Doing",
+   1945
+  ],
+  [
+   "Join SAII",
+   1972
+  ],
+  [
+   "TU Wien",
+   2027
+  ],
+  [
+   "If",
+   2083
+  ],
+  [
+   "LLMs",
+   2133
+  ],
+  [
+   "I",
+   2192
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

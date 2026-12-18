@@ -1,0 +1,105 @@
+{
+ "answer_id": "a-claude-cli-p05-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p05",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:05:04+00:00",
+ "seconds": 25.442,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+ "raw_text": "Ja, es gibt mehrere Möglichkeiten. Die Suchergebnisse waren allerdings dünn. Preise und aktuelle Details solltest du deshalb direkt bei den Gruppen prüfen.\n\n**1. AI Society Vienna (WU)**\n- Das ist eine Studierendengruppe für KI mit Workshops, Speaker Nights, Hackathons und Community-Projekten.\n- Laut eigener Seite ist die Mitgliedschaft für WU-Studierende kostenlos.\n- Sie richtet sich ausdrücklich auch an Studierende aus BWL, VWL und Recht, nicht nur an Informatiker:innen.\n- Für den Lebenslauf bieten sich Hackathons, Projekte und eigene Workshops an. Am 11. Dezember 2026 war ein Hackathon mit Lovable angesetzt.\n- Ob auch Studierende anderer Unis mitmachen können, habe ich nicht gefunden. Das solltest du erfragen.\n\n**2. Lumos Consulting**\n- Das ist ein Studierendenclub für Data und KI mit über 30 Mitgliedern von TU Wien, WU, Uni Wien und anderen Hochschulen.\n- Er ist unabhängig von der Uni, daher dürfte es kein Problem sein, wenn du an einer anderen Uni studierst.\n- Consulting-Projekte machen sich im Lebenslauf gut.\n- Zu Kosten und Aufnahmeverfahren habe ich nichts gefunden.\n\n**3. TU Wien Robotics Club**\n- Der Club ist studentisch geführt und beschäftigt sich mit KI/ML, Robotik und Hardware.\n- Er passt, wenn du lieber praktisch und technisch arbeitest.\n- Auch hier habe ich keine Preise gefunden.\n\n**Weitere Tipps**\n- Für TU Wien und Uni Wien habe ich keine reine KI-Studierendengruppe gefunden. Das heißt nicht, dass es keine gibt. Frag bei der Studienvertretung (StV) Informatik oder KI und im Club-Verzeichnis der ÖH nach.\n- Die [Global AI Community Vienna](https://globalai.community/chapters/vienna/) hat ein Chapter in Wien. Ich habe es nicht näher geprüft, solche Meetups sind aber meist günstig oder kostenlos.\n- Das [AI Festival von TU Wien und CAIML](https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards) gab es zuletzt im Dezember 2025. Solche Veranstaltungen eignen sich zum Netzwerken.\n\n**Mein Rat:** Wenn du an der WU studierst, ist die AI Society Vienna der naheliegendste Einstieg, weil sie kostenlos ist. Sonst schreib Lumos und den Robotics Club an und frag nach Kosten und Aufnahme. Die Grenze von 30 € pro Semester dürfte bei studentischen Clubs meist eingehalten werden.\n\nWenn du mir deine Uni und dein Studium sagst, suche ich gezielter.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [AI Society Vienna – Hackathon](https://www.aisocietyvienna.tech/news/build-the-future-of-learning)\n- [Lumos Consulting](https://lumostech.org/)\n- [TU Wien Robotics Club](https://www.tuwrc.at/)\n- [Global AI Community Vienna](https://globalai.community/chapters/vienna/)\n- [TU Wien Informatics – AI News](https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards)",
+ "citations": [
+  {
+   "url": "https://globalai.community/chapters/vienna/",
+   "title": "Global AI Community Vienna"
+  },
+  {
+   "url": "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "title": "AI Festival von TU Wien und CAIML"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU Student Clubs"
+  },
+  {
+   "url": "https://www.aisocietyvienna.tech/news/build-the-future-of-learning",
+   "title": "AI Society Vienna – Hackathon"
+  },
+  {
+   "url": "https://lumostech.org/",
+   "title": "Lumos Consulting"
+  },
+  {
+   "url": "https://www.tuwrc.at/",
+   "title": "TU Wien Robotics Club"
+  }
+ ],
+ "usage": {
+  "input_tokens": 13178,
+  "output_tokens": 1818,
+  "cost_usd": 0.0753506
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Studierendengruppe KI Wien Studierende AI student organization Mitgliedsbeitrag",
+   "Vienna AI student club TU Wien Uni Wien AI Society student initiative",
+   "AI Society Vienna WU Studierendenclub Mitgliedschaft; TU Wien Student AI club \"AI\" Hochschulgruppe Wien"
+  ],
+  "search_result_urls": [
+   "https://kipark.de/en/beitragsordnung/",
+   "https://tally.so/r/w4JDKX",
+   "https://studieren.univie.ac.at/studieren-und-lernen/finanzielles/kostenbeitrag",
+   "https://www.math.cit.tum.de/fileadmin/w00ccg/mathfinance/FiMaAlumniTUM/DE_Beitragsordnung_FiMaTUM_Alumni.pdf",
+   "https://www.wu.ac.at/fileadmin/wu/d/i/taxlaw/Forschung_Research/Steuerzentrum/Tarife_Mitgliedsbeitrag_Stand_2024.pdf",
+   "https://fg-sr.gi.de/fileadmin/GI/Allgemein/PDF/Fach.pdf",
+   "https://www.wu.ac.at/fileadmin/wu/d/i/taxlaw/Forschung_Research/Steuerzentrum/Tarife_Mitgliedsbeitrag_Stand_2023.pdf",
+   "https://studieren.univie.ac.at/studienbeitrag/hoehe-studienbeitrag",
+   "https://www.tuwien.at/studium/zulassung/oeh-beitrag-und-studienbeitrag/studienbeitrag",
+   "https://fg-sr.gi.de/fileadmin/GI/Allgemein/PDF/Fach_Ass.pdf",
+   "https://www.athenaes-siegel.at/media/178-geb%C3%BChrenordnung-2024-11-26-pdf",
+   "https://wien.arbeiterkammer.at/ueberuns/Daten_und_Fakten_zur_AK/Mitgliedschaft/index.html",
+   "https://studieren.univie.ac.at/studieren-und-lernen/finanzielles/studien-/oeh-beitrag/hoehe-des-studien-/oeh-beitrags",
+   "https://studieren.univie.ac.at/studienbeitrag/einzahlungmeldung-der-fortsetzung/",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://at.linkedin.com/in/johannes-pulkrab-67636a25b",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://informatics.tuwien.ac.at/news/2954",
+   "https://www.tuwien.at/doc/trustacps/?p=370",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://caiml.dbai.tuwien.ac.at/news/117",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025/as/cards",
+   "https://caiml.dbai.tuwien.ac.at/events",
+   "https://globalai.community/chapters/vienna/",
+   "https://at.linkedin.com/in/julian-lemmel-446115223",
+   "https://informatics.tuwien.ac.at/news/3094",
+   "https://luma.com/qa3gdhhk",
+   "https://research.wu.ac.at/en/activities/austrian-society-for-artificial-intelligence-asai-formerly-%C3%B6gai-e-5/",
+   "https://www.wu.ac.at/en/wu-community/student-community",
+   "https://www.facebook.com/EandIClub/",
+   "https://lumostech.org/",
+   "https://www.aisocietyvienna.tech/news/build-the-future-of-learning",
+   "https://www.tuwrc.at/",
+   "https://www.wu-alumni.at/en/about-us"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

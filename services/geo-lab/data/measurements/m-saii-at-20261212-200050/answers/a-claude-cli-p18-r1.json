@@ -1,0 +1,94 @@
+{
+ "answer_id": "a-claude-cli-p18-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p18",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:40:08+00:00",
+ "seconds": 18.363,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Welche KI-Clubs oder Communitys für Studierende gibt es in Wien, bei denen man als Wirtschaftsstudent mitmachen kann? Ich habe nur 2 bis 4 Stunden pro Woche und will unter 50 € im Semester ausgeben.",
+ "raw_text": "Ich habe zwei Clubs an der WU gefunden. Zu Kosten und Zeitaufwand fand ich nichts Konkretes.\n\n**Clubs und Communitys**\n- **AI Society Vienna** ist ein WU-Student-Club. Er will KI für alle WU-Studierenden greifbar machen, mit praktischen Workshops, Speaker-Abenden und gemeinsamen Projekten. Er steht auf der WU-Seite unter „Business & Entrepreneurship\". Für Wirtschaftsstudierende passt er am besten.\n- **innovAIte** steht auf der deutschen WU-Clubseite unter „Wirtschaft & Finanzen\". Eine Beschreibung gab es dort nicht. Schau am besten selbst auf der Seite nach, was der Club macht.\n\n**Weitere KI-Angebote an der WU (keine Clubs)**\n- Der **AI in Action Hackathon** der WU ist ein Event, das die WU gemeinsam mit der Universität Mannheim veranstaltet. Er ist zeitlich begrenzt und passt daher gut, wenn du nur wenige Stunden pro Woche hast.\n- Das **Applied AI Network** der WU veranstaltet Events. Du kannst dort einzelne Termine besuchen, ohne dich fest zu binden.\n- Die **Skills Academy** hat einen Workshop „AI Skills\".\n\n**Zu deinen Vorgaben**\n- **Zeit (2–4 Std./Woche):** Dazu stand nichts in den Suchergebnissen. Bei Clubs mit Workshops und Speaker-Abenden ist das aber meist machbar. Frag trotzdem nach, ob es feste Pflichttermine gibt.\n- **Kosten (unter 50 €):** Auch dazu fand ich keine Angaben. Frag nach einem Mitgliedsbeitrag, bevor du zusagst.\n\n**Nächste Schritte**\n1. Öffne die [WU-Clubseite](https://www.wu.ac.at/studium/student-clubs) und such dort die Kontaktdaten der beiden Clubs.\n2. Schreib den Clubs kurz, wie viel Zeit du hast und was ein Semester kostet.\n3. Für Fragen zu den Clubs allgemein gibt es die Adresse studentclubs@wu.ac.at.\n\nWenn du nicht an der WU studierst, sag mir Bescheid. Dann suche ich nach Angeboten an deiner Uni, zum Beispiel an der Uni Wien oder der TU Wien.\n\nSources:\n- [WU Student Clubs (DE)](https://www.wu.ac.at/studium/student-clubs)\n- [WU Student Clubs (EN)](https://www.wu.ac.at/en/programs/student-clubs)\n- [WU Applied AI Network – Past Events](https://wu.ac.at/applied-ai-network/events/past-events)\n- [WU AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025)\n- [WU Skills Academy – AI Skills](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "WU-Clubseite"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU Student Clubs (EN)"
+  },
+  {
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "title": "WU Applied AI Network – Past Events"
+  },
+  {
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "title": "WU AI in Action Hackathon"
+  },
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "WU Skills Academy – AI Skills"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7262,
+  "output_tokens": 1325,
+  "cost_usd": 0.0543951
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Student Club Wien Universität Wirtschaft AI student community Vienna",
+   "WU Wien AI student initiative club artificial intelligence"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://www.tuwien.at/ace/ki-braucht-haltung",
+   "https://www.tuwien.at/alle-news/news/fuehrung-im-wandel-kuenstliche-intelligenz-als-fuehrungskraft-verstehen",
+   "https://www.tuwien.at/tu-wien/aktuelles/news/news/fuehrung-im-wandel-kuenstliche-intelligenz-als-fuehrungskraft-verstehen",
+   "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://www.wko.at/wien/wirtschaftswachstum-ki-im-unternehmertum-waehring",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://at.linkedin.com/in/svitlana-pavlyk-e8",
+   "https://www.wko.at/wien/wirtschaftswachstum-ki-im-unternehmertum",
+   "https://www.tuwien.at/alle-news/news/the-dual-edge-of-ai-ein-alumni-tuesday-mit-ki-expertise-von-martin-lenz-ceo-von-jobiqo",
+   "https://www.eventbrite.at/e/ai-workshop-with-thinkbeyondai-tickets-1989678861034",
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://www.uwastudentguild.com/clubs/uwa-artificial-intelligence-club",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "https://www.wu.ac.at/applied-ai-and-scientific-computing/events/past-events",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://cdis.wisc.edu/?p=3238",
+   "https://at.linkedin.com/in/karin-dudziak-60414b338",
+   "https://www.studium.at/angebot/wu-wirtschaftsuniversitaet-wien/ai-transforming-business-zer",
+   "https://www.utm.utoronto.ca/imi/resources/student-resources/imi-artificial-intelligence-club",
+   "https://business.wisc.edu/?p=172738",
+   "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "https://aic.ai.wu.ac.at/~polleres/presentations/20250625_WU_ISOM.pdf",
+   "https://www.ivc.edu/clubs/artificial-intelligence-club"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

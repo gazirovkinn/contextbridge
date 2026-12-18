@@ -1,0 +1,508 @@
+{
+ "answer_id": "a-claude-cli-p05-r1",
+ "prompt_id": "p05",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU): Sie steht bei den WU Student Clubs. Die Gruppe bietet Workshops, Speaker Nights und Community-Projekte für WU-Studierende. Eine Gebühr stand nicht dabei. Student Clubs sind mei",
+   "url": null,
+   "source": "bulleted",
+   "offset": 182,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 205,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Student Clubs",
+   "entity_id": "e60",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU): Sie steht bei den WU Student Clubs. Die Gruppe bietet Workshops, Speaker Nights und Community-Projekte für WU-Studierende. Eine Gebühr stand nicht dabei. Student Clubs sind mei",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "bulleted",
+   "offset": 230,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna School of AI",
+   "entity_id": "e28",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Vienna School of AI: Das ist eine kostenlose, offene Meetup-Gruppe. Die Treffen organisieren Freiwillige, und die Gruppe will KI-Bildung gratis anbieten. Das passt gut zu deinem Budget, aber wenig zum",
+   "url": null,
+   "source": "bulleted",
+   "offset": 513,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hephaestus AI",
+   "entity_id": "e61",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Hephaestus AI: Die Gruppe nimmt Bachelor- und Master-Studierende auf und verlangt echtes Interesse an KI und Zeit zum Mitarbeiten. Das klingt nach Projektarbeit, die man im Lebenslauf angeben kann. St",
+   "url": null,
+   "source": "bulleted",
+   "offset": 905,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1276,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Umgang mit KI im Studium",
+   "entity_id": "e62",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Nicht gefunden: Für die Uni Wien und die TU Wien habe ich keine eigene studentische KI-Gruppe gefunden. Die Suche lieferte nur offizielle Seiten, etwa zum Umgang mit KI im Studium und zum Uni-Tool u:a",
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "source": "prose",
+   "offset": 1390,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Science",
+   "entity_id": "e29",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Frag bei der ÖH oder der Studienvertretung deines Fachs (Informatik, KI, Data Science) nach studentischen Initiativen. Das ist meist der schnellste Weg.",
+   "url": null,
+   "source": "prose",
+   "offset": 1772,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+  "https://sites.google.com/view/hephaestusai/join-us",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "sites.google.com",
+  "studieren.univie.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   15
+  ],
+  [
+   "Anlaufstellen",
+   28
+  ],
+  [
+   "Preise",
+   43
+  ],
+  [
+   "Details",
+   54
+  ],
+  [
+   "Gruppen",
+   112
+  ],
+  [
+   "Wien",
+   142
+  ],
+  [
+   "Was",
+   158
+  ],
+  [
+   "AI Society Vienna",
+   186
+  ],
+  [
+   "WU",
+   205
+  ],
+  [
+   "Sie",
+   212
+  ],
+  [
+   "WU Student Clubs",
+   231
+  ],
+  [
+   "Die Gruppe",
+   298
+  ],
+  [
+   "Workshops",
+   316
+  ],
+  [
+   "Speaker Nights",
+   327
+  ],
+  [
+   "Community-Projekte",
+   346
+  ],
+  [
+   "WU-Studierende",
+   369
+  ],
+  [
+   "Eine Gebühr",
+   385
+  ],
+  [
+   "Student Clubs",
+   416
+  ],
+  [
+   "Erfahrung",
+   485
+  ],
+  [
+   "Vienna School of AI",
+   517
+  ],
+  [
+   "Das",
+   540
+  ],
+  [
+   "Meetup-Gruppe",
+   572
+  ],
+  [
+   "Die Treffen",
+   587
+  ],
+  [
+   "Freiwillige",
+   612
+  ],
+  [
+   "Gruppe",
+   633
+  ],
+  [
+   "KI-Bildung",
+   645
+  ],
+  [
+   "Das",
+   673
+  ],
+  [
+   "Budget",
+   697
+  ],
+  [
+   "Lebenslauf",
+   720
+  ],
+  [
+   "Du",
+   732
+  ],
+  [
+   "Meetup",
+   753
+  ],
+  [
+   "Link",
+   833
+  ],
+  [
+   "Event",
+   850
+  ],
+  [
+   "Prüfe",
+   863
+  ],
+  [
+   "Gruppe",
+   882
+  ],
+  [
+   "Hephaestus AI",
+   909
+  ],
+  [
+   "Die Gruppe",
+   926
+  ],
+  [
+   "Bachelor",
+   943
+  ],
+  [
+   "Master-Studierende",
+   957
+  ],
+  [
+   "Interesse",
+   1000
+  ],
+  [
+   "KI",
+   1013
+  ],
+  [
+   "Zeit",
+   1020
+  ],
+  [
+   "Mitarbeiten",
+   1029
+  ],
+  [
+   "Das",
+   1042
+  ],
+  [
+   "Projektarbeit",
+   1058
+  ],
+  [
+   "Lebenslauf",
+   1084
+  ],
+  [
+   "Standort",
+   1109
+  ],
+  [
+   "Kosten",
+   1122
+  ],
+  [
+   "Infos",
+   1142
+  ],
+  [
+   "Join-Seite",
+   1165
+  ],
+  [
+   "Nicht",
+   1233
+  ],
+  [
+   "Für",
+   1251
+  ],
+  [
+   "Uni Wien",
+   1259
+  ],
+  [
+   "TU Wien",
+   1276
+  ],
+  [
+   "KI-Gruppe",
+   1319
+  ],
+  [
+   "Die Suche",
+   1339
+  ],
+  [
+   "Seiten",
+   1373
+  ],
+  [
+   "Umgang",
+   1391
+  ],
+  [
+   "KI",
+   1402
+  ],
+  [
+   "Studium",
+   1408
+  ],
+  [
+   "Uni-Tool",
+   1492
+  ],
+  [
+   "Solche Gruppen",
+   1614
+  ],
+  [
+   "Tipps",
+   1688
+  ],
+  [
+   "Frag",
+   1699
+  ],
+  [
+   "ÖH",
+   1712
+  ],
+  [
+   "Studienvertretung",
+   1724
+  ],
+  [
+   "Fachs",
+   1749
+  ],
+  [
+   "Informatik",
+   1756
+  ],
+  [
+   "KI",
+   1768
+  ],
+  [
+   "Data Science",
+   1772
+  ],
+  [
+   "Initiativen",
+   1805
+  ],
+  [
+   "Das",
+   1818
+  ],
+  [
+   "Weg",
+   1847
+  ],
+  [
+   "Schau",
+   1855
+  ],
+  [
+   "Instagram",
+   1865
+  ],
+  [
+   "LinkedIn",
+   1876
+  ],
+  [
+   "Discord",
+   1889
+  ],
+  [
+   "AI Vienna",
+   1903
+  ],
+  [
+   "Viele Gruppen",
+   1923
+  ],
+  [
+   "Für",
+   1961
+  ],
+  [
+   "Lebenslauf",
+   1969
+  ],
+  [
+   "Konkretes",
+   2011
+  ],
+  [
+   "Projekt",
+   2033
+  ],
+  [
+   "Workshop",
+   2046
+  ],
+  [
+   "Rolle",
+   2082
+  ],
+  [
+   "Orga-Team",
+   2091
+  ],
+  [
+   "Reines Mitglied",
+   2102
+  ],
+  [
+   "Sag",
+   2138
+  ],
+  [
+   "Uni",
+   2158
+  ],
+  [
+   "Dann",
+   2192
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna (WU): Sie steht bei den WU Student Clubs. Die Gruppe bietet Workshops, Speaker Nights und Community-Projekte für WU-Studierende. Eine Gebühr stand nicht dabei. Student Clubs sind meist günstig oder gratis, das ist aber n",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

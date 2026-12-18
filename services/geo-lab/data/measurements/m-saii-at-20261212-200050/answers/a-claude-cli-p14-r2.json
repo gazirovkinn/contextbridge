@@ -1,0 +1,102 @@
+{
+ "answer_id": "a-claude-cli-p14-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p14",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:10:16+00:00",
+ "seconds": 18.813,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "I didn't find a Vienna evening series for students that teaches AI tools step by step and costs €30 or less per semester. These are the closest options, and I haven't confirmed dates or prices for any of them.\n\n**Most promising**\n- **BOKU BASE:academy, ChatGPT basics and prompting.** It's a beginner workshop that is free for students. The listing gives no dates, so check whether any sessions run in the evening. [BOKU BASE](https://base.boku.ac.at/?p=3843)\n- **WU Skills Academy, AI skills.** It's a hands-on workshop in English where you bring your own laptop or tablet. The listing doesn't give a price or time. [WU Skills Academy](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)\n- **Digital Everywhere.** It offers free workshops for digital beginners, including an introduction to AI and ChatGPT. It runs across Austria, so look for Vienna dates. [Digital Everywhere](https://www.vhsktn.at/en/k/23062)\n\n**Possible, but older or less suitable**\n- **Future Learning Lab, \"KI-Entdeckungsreise\" (1100 Wien).** It's for people with no prior knowledge and covers chatbots such as ChatGPT and Claude, plus image generators. The schedule I found is from 2024, so ask whether it still runs. [PDF](https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf)\n- **VHS Wien, \"KI zum Ausprobieren für Frauen\".** It's a beginner course with hands-on practice, but it's women-only and the dates I found have already passed. It suggests that VHS Wien runs similar courses. [Listing](https://www.weiterbildungsdatenbank.at/seminar/27661152/)\n- **WKO Wien workshops.** They're aimed at entrepreneurs and the dates have passed, so they probably aren't a fit. [Example](https://www.wko.at/wien/veranstaltungen/effizienter-arbeiten-mit-ki-tools-fuer-solo-selbststaendige)\n\n**What I'd do next**\n1. Check the **VHS Wien** and **WIFI Wien** programmes for the summer semester 2027. Their evening courses are usually inexpensive, and a beginner AI course may be listed.\n2. Ask your own university's career service or digital-skills office. Many offer free or low-cost AI workshops to enrolled students.\n3. Tell me your university and whether you'd accept English-language courses. I can then search more specifically.",
+ "citations": [
+  {
+   "url": "https://base.boku.ac.at/?p=3843",
+   "title": "BOKU BASE"
+  },
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "WU Skills Academy"
+  },
+  {
+   "url": "https://www.vhsktn.at/en/k/23062",
+   "title": "Digital Everywhere"
+  },
+  {
+   "url": "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+   "title": "PDF"
+  },
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "title": "Listing"
+  },
+  {
+   "url": "https://www.wko.at/wien/veranstaltungen/effizienter-arbeiten-mit-ki-tools-fuer-solo-selbststaendige",
+   "title": "Example"
+  }
+ ],
+ "usage": {
+  "input_tokens": 8106,
+  "output_tokens": 1438,
+  "cost_usd": 0.0581925
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Wien Abendkurs KI Tools für Anfänger Studierende Workshop hands-on Semester",
+   "Vienna university students AI workshop series beginners evening ChatGPT hands-on free"
+  ],
+  "search_result_urls": [
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/de-chatgpt-fuer-lehrende",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/de-chatgpt-fuer-lehrende-1-2",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27015-1",
+   "https://indico.global/event/15225/",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-26895-1-3-2-2",
+   "https://www.tuwien.at/en/tu-wien/news/events/news/de-chatgpt-fuer-lehrende-1-1",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27318",
+   "https://www.vu.lt/en/news-events/news/teaching-ai-supported-academic-writing-practical-workshop-for-educators",
+   "https://www.vu.lt/en/news-events/news/teaching-ai-supported-academic-writing",
+   "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/de-chatgpt-fuer-lehrende-1-1",
+   "https://www.jura.uni-leipzig.de/en/newsdetail-1/event/ai-empowered-research-exploring-benefits-and-limitations-of-using-ai-in-the-research-process",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/idx-26895-1-3-2-1-1",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://base.boku.ac.at/?p=3843",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://www.eventbrite.com/e/1998267081633/",
+   "https://lehre.uni-graz.at/en/events/implications-of-artificial-intelligence-for-teaching-academic-writing-2",
+   "https://www.vhsktn.at/en/k/23062",
+   "https://indico.cern.ch/event/1449064",
+   "https://www.wko.at/wien/veranstaltungen/effizienter-arbeiten-mit-ki-tools-fuer-solo-selbststaendige",
+   "https://www.wko.at/veranstaltungen/78b69743-643a-4303-9b42-b722db3100f4",
+   "https://www.wko.at/wien/gewerbe-handwerk/gewerbliche-dienstleister/personaldienstleister/veranstaltungen-personaldienstleister-rueckblick-2025",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://www.wko.at/veranstaltungen/048a5295-0f01-430c-b663-af0dca7440f1",
+   "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/12/Q1_25_Workshops-Bildungsgraetzel.pdf",
+   "https://www.wko.at/veranstaltungen/c07a4c20-d298-4ca0-9ea5-2621aa17bb87",
+   "https://bfi-ooe.at/de/kurssuche/2025l-l-175801.pdf",
+   "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+   "https://www.wko.at/veranstaltungen/73daf668-5702-4d7f-bd46-4a21567551f2",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "https://www.regionalsuche.at/ki-schulung-in-wien-so-profitieren-unternehmen-und-beschaeftigte/",
+   "https://bfi-ooe.at/de/kurssuche/2025srsr175801.pdf",
+   "https://www.wko.at/veranstaltungen/6b9bf080-aa0a-4cd5-a35f-f6665b99789e",
+   "https://www.wko.at/veranstaltungen/4972b57d-25df-493b-a60d-393f31704f1b",
+   "https://www.wko.at/veranstaltungen/a61a4edf-26d7-4851-b501-3a24d8ccf233"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

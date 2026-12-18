@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "written_by": "D3b 13.12",
+ "source": "EXPERT_GEO finding 6",
+ "flags": [
+  {
+   "prompt_id": "p04",
+   "leading": true,
+   "reason": "«near WU campus» names the client's own campus: the question steers the engine towards WU clubs and SAII; it measures recall under a hint, not unaided discovery"
+  },
+  {
+   "prompt_id": "p34",
+   "leading": true,
+   "paraphrase_of": "p04",
+   "reason": "«in der Nähe vom Campus im 2. Bezirk» is the WU campus address (Welthandelsplatz, 1020 Wien): the same hint as p04 in German"
+  }
+ ],
+ "use": "report the headline with and without leading prompts; do not drop them from the frozen set (comparability across waves)"
+}

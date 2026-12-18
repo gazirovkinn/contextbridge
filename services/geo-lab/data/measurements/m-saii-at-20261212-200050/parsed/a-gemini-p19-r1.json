@@ -1,0 +1,852 @@
+{
+ "answer_id": "a-gemini-p19-r1",
+ "prompt_id": "p19",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech / luma.com/aisocietyvienna)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 220,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 581,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 634,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Messe-Prater",
+   "entity_id": "e149",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Messe-Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 671,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Krieau",
+   "entity_id": "e150",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Krieau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 689,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (TUWRC) (tuwrc.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 715,
+   "alt_names": [
+    "TUWRC"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 998,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Karlsplatz",
+   "entity_id": "e774",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Karlsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1029,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) (viennadatasciencegroup.at / Meetup)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1581,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU the Sky",
+   "entity_id": "e204",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TU the Sky",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1934,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CEU",
+   "entity_id": "e64",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "CEU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1995,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI Engineering &",
+   "entity_id": "e14",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering & AI Tinkerers",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2126,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe AI Austria",
+   "entity_id": "e12",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Safe AI Austria (Safe & Ethical AI Vienna) & Effective Altruism Austria (safeaiaustria.org / ea-austria.org)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2563,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Women in AI Austria (womeninai.at / Meetup)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3075,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee Vienna",
+   "entity_id": "e5",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI & Coffee Vienna",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3441,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Upcoming",
+   "entity_id": "e563",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Check Upcoming Dates",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3587,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Luma (lu.ma): Search for *AI Society Vienna*, *AI Tinkerers Vienna*, *Safe & Ethical AI Vienna*, or *Vienna AI*—most newer student and builder events publish RSVPs here.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3602,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Meetup.com: Best for *Vienna Data Science Group*, *Vienna AI Engineering*, *AI Austria*, *Women in AI Austria*, and *AI & Coffee*. *(Always check each event page before heading out, as German-language",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3780,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 18,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 220,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://luma.com/aisocietyvienna",
+  "https://tuwrc.at",
+  "https://caiml.org",
+  "https://viennadatasciencegroup.at",
+  "https://www.meetup.com/Vienna-Data-Science-Group/",
+  "https://safeaiaustria.org",
+  "https://ea-austria.org",
+  "https://womeninai.at",
+  "https://www.meetup.com/women-in-ai-austria/"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "luma.com",
+  "tuwrc.at",
+  "caiml.org",
+  "viennadatasciencegroup.at",
+  "meetup.com",
+  "safeaiaustria.org",
+  "ea-austria.org",
+  "womeninai.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "Vienna’s AI",
+   4
+  ],
+  [
+   "English",
+   53
+  ],
+  [
+   "U-Bahn",
+   153
+  ],
+  [
+   "Student-Led & Campus-Based Communities",
+   180
+  ],
+  [
+   "AI Society Vienna",
+   224
+  ],
+  [
+   "Focus",
+   368
+  ],
+  [
+   "Hands-on AI",
+   377
+  ],
+  [
+   "Their",
+   503
+  ],
+  [
+   "WU",
+   581
+  ],
+  [
+   "Campus & U-Bahn",
+   591
+  ],
+  [
+   "Based",
+   610
+  ],
+  [
+   "WU Vienna",
+   621
+  ],
+  [
+   "Welthandelsplatz",
+   634
+  ],
+  [
+   "U2",
+   664
+  ],
+  [
+   "Messe-Prater",
+   671
+  ],
+  [
+   "Krieau",
+   689
+  ],
+  [
+   "TU Wien Robotics Club",
+   719
+  ],
+  [
+   "TUWRC",
+   742
+  ],
+  [
+   "Focus",
+   788
+  ],
+  [
+   "Student-led",
+   797
+  ],
+  [
+   "AI",
+   843
+  ],
+  [
+   "ML",
+   846
+  ],
+  [
+   "English-friendly",
+   913
+  ],
+  [
+   "German",
+   953
+  ],
+  [
+   "Campus & U-Bahn",
+   968
+  ],
+  [
+   "Based",
+   987
+  ],
+  [
+   "TU Wien",
+   998
+  ],
+  [
+   "U1",
+   1012
+  ],
+  [
+   "U2",
+   1017
+  ],
+  [
+   "U4",
+   1022
+  ],
+  [
+   "Karlsplatz",
+   1029
+  ],
+  [
+   "University Research Events",
+   1047
+  ],
+  [
+   "CAIML & Data Science",
+   1075
+  ],
+  [
+   "AI Days",
+   1098
+  ],
+  [
+   "TU Wien",
+   1113
+  ],
+  [
+   "CAIML",
+   1125
+  ],
+  [
+   "University of Vienna",
+   1176
+  ],
+  [
+   "English-language",
+   1221
+  ],
+  [
+   "AI",
+   1268
+  ],
+  [
+   "Open English-Language AI Meetups",
+   1352
+  ],
+  [
+   "Student-Friendly",
+   1386
+  ],
+  [
+   "Most",
+   1405
+  ],
+  [
+   "U-Bahn",
+   1489
+  ],
+  [
+   "RSVP",
+   1515
+  ],
+  [
+   "Vienna Data Science Group",
+   1585
+  ],
+  [
+   "VDSG",
+   1612
+  ],
+  [
+   "Meetup",
+   1687
+  ],
+  [
+   "Primarily",
+   1751
+  ],
+  [
+   "English",
+   1763
+  ],
+  [
+   "Frequent",
+   1894
+  ],
+  [
+   "U-Bahn",
+   1912
+  ],
+  [
+   "TU Wien",
+   1924
+  ],
+  [
+   "TU the Sky",
+   1934
+  ],
+  [
+   "Getreidemarkt",
+   1948
+  ],
+  [
+   "U2",
+   1968
+  ],
+  [
+   "U4",
+   1973
+  ],
+  [
+   "Karlsplatz",
+   1979
+  ],
+  [
+   "CEU",
+   1995
+  ],
+  [
+   "Quellenstraße",
+   2002
+  ],
+  [
+   "U1",
+   2023
+  ],
+  [
+   "Troststraße",
+   2029
+  ],
+  [
+   "Altes Landgut",
+   2046
+  ],
+  [
+   "Vienna",
+   2072
+  ],
+  [
+   "Muthgasse",
+   2082
+  ],
+  [
+   "U4",
+   2099
+  ],
+  [
+   "Heiligenstadt",
+   2105
+  ],
+  [
+   "Vienna AI Engineering & AI Tinkerers",
+   2126
+  ],
+  [
+   "Vienna",
+   2163
+  ],
+  [
+   "English",
+   2178
+  ],
+  [
+   "LLMs",
+   2224
+  ],
+  [
+   "MLOps",
+   2238
+  ],
+  [
+   "Frequent",
+   2326
+  ],
+  [
+   "U-Bahn",
+   2344
+  ],
+  [
+   "TU Wien",
+   2356
+  ],
+  [
+   "U1",
+   2369
+  ],
+  [
+   "U2",
+   2374
+  ],
+  [
+   "U4",
+   2379
+  ],
+  [
+   "Karlsplatz",
+   2385
+  ],
+  [
+   "The Icon Vienna",
+   2401
+  ],
+  [
+   "Dynatrace",
+   2419
+  ],
+  [
+   "U1",
+   2434
+  ],
+  [
+   "Wien Hauptbahnhof",
+   2440
+  ],
+  [
+   "Tech Gate",
+   2463
+  ],
+  [
+   "Oracle",
+   2475
+  ],
+  [
+   "U1",
+   2487
+  ],
+  [
+   "Kaisermühlen-VIC",
+   2493
+  ],
+  [
+   "Xelerate",
+   2521
+  ],
+  [
+   "U1",
+   2535
+  ],
+  [
+   "U4",
+   2540
+  ],
+  [
+   "Schwedenplatz",
+   2546
+  ],
+  [
+   "Safe AI Austria",
+   2567
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   2584
+  ],
+  [
+   "Effective Altruism Austria",
+   2612
+  ],
+  [
+   "English",
+   2739
+  ],
+  [
+   "AI",
+   2774
+  ],
+  [
+   "Frequent",
+   2880
+  ],
+  [
+   "U-Bahn",
+   2898
+  ],
+  [
+   "Rotating",
+   2908
+  ],
+  [
+   "U2",
+   2949
+  ],
+  [
+   "Schottentor",
+   2956
+  ],
+  [
+   "Rathaus",
+   2972
+  ],
+  [
+   "U3",
+   2988
+  ],
+  [
+   "U4",
+   2993
+  ],
+  [
+   "Luma",
+   3046
+  ],
+  [
+   "EA Forum",
+   3051
+  ],
+  [
+   "Women",
+   3079
+  ],
+  [
+   "AI Austria",
+   3088
+  ],
+  [
+   "Meetup",
+   3142
+  ],
+  [
+   "Panels",
+   3200
+  ],
+  [
+   "English",
+   3305
+  ],
+  [
+   "VDSG",
+   3334
+  ],
+  [
+   "Vienna",
+   3350
+  ],
+  [
+   "U4",
+   3362
+  ],
+  [
+   "Heiligenstadt",
+   3368
+  ],
+  [
+   "Hochschule Campus Wien",
+   3390
+  ],
+  [
+   "U1",
+   3418
+  ],
+  [
+   "Altes Landgut",
+   3424
+  ],
+  [
+   "AI & Coffee Vienna",
+   3445
+  ],
+  [
+   "Casual",
+   3470
+  ],
+  [
+   "English",
+   3490
+  ],
+  [
+   "Where",
+   3572
+  ],
+  [
+   "Check Upcoming Dates",
+   3581
+  ],
+  [
+   "Luma",
+   3606
+  ],
+  [
+   "Search",
+   3624
+  ],
+  [
+   "AI Society Vienna",
+   3636
+  ],
+  [
+   "AI Tinkerers Vienna",
+   3657
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   3680
+  ],
+  [
+   "Vienna AI",
+   3711
+  ],
+  [
+   "RSVPs",
+   3768
+  ],
+  [
+   "Meetup.com",
+   3784
+  ],
+  [
+   "Best",
+   3798
+  ],
+  [
+   "Vienna Data Science Group",
+   3808
+  ],
+  [
+   "Vienna AI Engineering",
+   3837
+  ],
+  [
+   "AI Austria",
+   3862
+  ],
+  [
+   "Women",
+   3876
+  ],
+  [
+   "AI Austria",
+   3885
+  ],
+  [
+   "AI & Coffee",
+   3903
+  ],
+  [
+   "Always",
+   3919
+  ],
+  [
+   "German-language",
+   3971
+  ],
+  [
+   "English",
+   4032
+  ],
+  [
+   "English",
+   4053
+  ],
+  [
+   "If",
+   4077
+  ],
+  [
+   "AI",
+   4207
+  ],
+  [
+   "I",
+   4218
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech / luma.com/aisocietyvienna)",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,806 @@
+{
+ "answer_id": "a-gemini-p02-r2",
+ "prompt_id": "p02",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 220,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 410,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU SkillsLAB",
+   "entity_id": "e79",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU SkillsLAB (WU Entrepreneurship Center)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 741,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Structured",
+   "entity_id": "e592",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Structured",
+   "url": null,
+   "source": "known_entity",
+   "offset": 807,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien's Innovation Incubation Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1040,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Agentic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1086,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BOKU:BASE",
+   "entity_id": "e98",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "BOKU:BASE (BASE:academy)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1232,
+   "alt_names": [
+    "`BASE:academy`"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "BOKU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1236,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1303,
+   "alt_names": []
+  },
+  {
+   "name_raw": "42 Vienna & Central European University",
+   "entity_id": "e64",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "42 Vienna & Central European University (CEU)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1468,
+   "alt_names": [
+    "CEU"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "University-Specific Portals & Library Support",
+   "entity_id": "e464",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "University-Specific Portals & Library Support",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1812,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Your ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2345,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG): Austria's largest nonprofit data/AI community; hosts English talks, *Data Science Cafés*, and student-friendly jamborees (often at CEU, 42 Vienna, or TU Wien).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2601,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Austria (aiaustria.com / ai-at.eu): Keeps an up-to-date Vienna AI event calendar and hosts casual AI Afterwork meetups.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2801,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Austria (aiaustria.com / ai-at.eu): Keeps an up-to-date Vienna AI event calendar and hosts casual AI Afterwork meetups.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2912,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Luma, Meetup.com & Eventbrite: Search for *\"AI workshop Vienna English\"* to find free, laptop-based beginner sessions (frequently hosted at coworking spaces like Impact Hub Vienna or District Living).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2938,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com &",
+   "entity_id": "e175",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Meetup.com & Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2948,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e465",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Luma, Meetup.com & Eventbrite: Search for *\"AI workshop Vienna English\"* to find free, laptop-based beginner sessions (frequently hosted at coworking spaces like Impact Hub Vienna or District Living).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3106,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Luma, Meetup.com & Eventbrite: Search for *\"AI workshop Vienna English\"* to find free, laptop-based beginner sessions (frequently hosted at coworking spaces like Impact Hub Vienna or District Living).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3131,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Which AI Tools",
+   "entity_id": "e466",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "3. Which AI Tools Are Actually Worth It for Uni (as a Beginner)?",
+   "url": null,
+   "source": "headings",
+   "offset": 3159,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "One general chatbot for studying & explaining concepts: ChatGPT, Claude, or Gemini (or u:ai if you're at Uni Wien). Use them as a tutor to break down difficult lecture slides, quiz yourself before exa",
+   "url": null,
+   "source": "numbered",
+   "offset": 3398,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "One general chatbot for studying & explaining concepts: ChatGPT, Claude, or Gemini (or u:ai if you're at Uni Wien). Use them as a tutor to break down difficult lecture slides, quiz yourself before exa",
+   "url": null,
+   "source": "numbered",
+   "offset": 3411,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "One general chatbot for studying & explaining concepts: ChatGPT, Claude, or Gemini (or u:ai if you're at Uni Wien). Use them as a tutor to break down difficult lecture slides, quiz yourself before exa",
+   "url": null,
+   "source": "numbered",
+   "offset": 3426,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Elicit",
+   "entity_id": "e467",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Tools built for academic PDFs & papers: Rather than copy-pasting long readings into a basic chat, look at research/reading tools like Elicit (for finding and summarizing papers) or ChatPDF (for asking",
+   "url": null,
+   "source": "numbered",
+   "offset": 3733,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatPDF",
+   "entity_id": "e468",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Tools built for academic PDFs & papers: Rather than copy-pasting long readings into a basic chat, look at research/reading tools like Elicit (for finding and summarizing papers) or ChatPDF (for asking",
+   "url": null,
+   "source": "numbered",
+   "offset": 3784,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "PDF",
+   "entity_id": "e129",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "PDF",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3835,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 220,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Vienna",
+   0
+  ],
+  [
+   "AI",
+   71
+  ],
+  [
+   "English",
+   105
+  ],
+  [
+   "Best Student Communities & Campus Workshops",
+   158
+  ],
+  [
+   "Free & English",
+   203
+  ],
+  [
+   "AI Society Vienna",
+   224
+  ],
+  [
+   "Best",
+   305
+  ],
+  [
+   "Meeting",
+   317
+  ],
+  [
+   "A",
+   368
+  ],
+  [
+   "WU Wien",
+   410
+  ],
+  [
+   "They",
+   490
+  ],
+  [
+   "Luma",
+   613
+  ],
+  [
+   "ChatGPT",
+   704
+  ],
+  [
+   "Claude",
+   713
+  ],
+  [
+   "Cursor",
+   721
+  ],
+  [
+   "Lovable",
+   732
+  ],
+  [
+   "WU SkillsLAB",
+   745
+  ],
+  [
+   "WU Entrepreneurship Center",
+   759
+  ],
+  [
+   "Best",
+   795
+  ],
+  [
+   "Structured",
+   807
+  ],
+  [
+   "Free",
+   863
+  ],
+  [
+   "English",
+   937
+  ],
+  [
+   "EN",
+   948
+  ],
+  [
+   "AI Skills",
+   965
+  ],
+  [
+   "From Chatbot",
+   977
+  ],
+  [
+   "Personal AI Coworker",
+   993
+  ],
+  [
+   "TU Wien's Innovation Incubation Center",
+   1040
+  ],
+  [
+   "Agentic AI",
+   1086
+  ],
+  [
+   "Shaping the Future of Work",
+   1099
+  ],
+  [
+   "Student Life",
+   1130
+  ],
+  [
+   "TU",
+   1145
+  ],
+  [
+   "Spots",
+   1151
+  ],
+  [
+   "WU SkillsLAB",
+   1184
+  ],
+  [
+   "BOKU",
+   1236
+  ],
+  [
+   "BASE",
+   1241
+  ],
+  [
+   "BASE",
+   1248
+  ],
+  [
+   "Best",
+   1271
+  ],
+  [
+   "Intro",
+   1283
+  ],
+  [
+   "LLM",
+   1303
+  ],
+  [
+   "BOKU",
+   1319
+  ],
+  [
+   "ChatGPT & LLM Prompting",
+   1389
+  ],
+  [
+   "English",
+   1459
+  ],
+  [
+   "Vienna & Central European University",
+   1475
+  ],
+  [
+   "CEU",
+   1513
+  ],
+  [
+   "Vienna",
+   1529
+  ],
+  [
+   "Muthgasse",
+   1539
+  ],
+  [
+   "English-first",
+   1572
+  ],
+  [
+   "AI",
+   1651
+  ],
+  [
+   "CEU",
+   1669
+  ],
+  [
+   "English",
+   1703
+  ],
+  [
+   "AI",
+   1728
+  ],
+  [
+   "CEU-FOCUS",
+   1799
+  ],
+  [
+   "University-Specific Portals & Library Support",
+   1816
+  ],
+  [
+   "University of Vienna",
+   1870
+  ],
+  [
+   "Gives",
+   1894
+  ],
+  [
+   "EU",
+   1915
+  ],
+  [
+   "ChatGPT",
+   1958
+  ],
+  [
+   "AI",
+   2095
+  ],
+  [
+   "English-taught",
+   2123
+  ],
+  [
+   "TU Wien",
+   2165
+  ],
+  [
+   "Offers",
+   2176
+  ],
+  [
+   "AI4all",
+   2207
+  ],
+  [
+   "TU Wien Bibliothek",
+   2230
+  ],
+  [
+   "English",
+   2308
+  ],
+  [
+   "Your ÖH",
+   2340
+  ],
+  [
+   "Students",
+   2349
+  ],
+  [
+   "Union",
+   2359
+  ],
+  [
+   "Check",
+   2369
+  ],
+  [
+   "ÖH",
+   2386
+  ],
+  [
+   "Off-Campus Meetups & Event Calendars",
+   2496
+  ],
+  [
+   "English",
+   2534
+  ],
+  [
+   "If",
+   2544
+  ],
+  [
+   "Vienna Data Science Group",
+   2605
+  ],
+  [
+   "VDSG",
+   2632
+  ],
+  [
+   "Austria",
+   2641
+  ],
+  [
+   "AI",
+   2674
+  ],
+  [
+   "English",
+   2694
+  ],
+  [
+   "Data Science Cafés",
+   2710
+  ],
+  [
+   "CEU",
+   2772
+  ],
+  [
+   "Vienna",
+   2780
+  ],
+  [
+   "TU Wien",
+   2791
+  ],
+  [
+   "AI Austria",
+   2805
+  ],
+  [
+   "Keeps",
+   2850
+  ],
+  [
+   "Vienna AI",
+   2870
+  ],
+  [
+   "AI Afterwork",
+   2914
+  ],
+  [
+   "Luma",
+   2942
+  ],
+  [
+   "Meetup.com & Eventbrite",
+   2948
+  ],
+  [
+   "Search",
+   2975
+  ],
+  [
+   "AI",
+   2988
+  ],
+  [
+   "Vienna English",
+   3000
+  ],
+  [
+   "Impact Hub Vienna",
+   3108
+  ],
+  [
+   "District Living",
+   3133
+  ],
+  [
+   "Which AI Tools Are Actually",
+   3166
+  ],
+  [
+   "Worth It for Uni",
+   3194
+  ],
+  [
+   "Beginner",
+   3217
+  ],
+  [
+   "Don't",
+   3229
+  ],
+  [
+   "One",
+   3340
+  ],
+  [
+   "ChatGPT",
+   3400
+  ],
+  [
+   "Claude",
+   3413
+  ],
+  [
+   "Gemini",
+   3428
+  ],
+  [
+   "Uni Wien",
+   3463
+  ],
+  [
+   "Use",
+   3474
+  ],
+  [
+   "Tools",
+   3597
+  ],
+  [
+   "PDFs",
+   3622
+  ],
+  [
+   "Rather",
+   3639
+  ],
+  [
+   "Elicit",
+   3735
+  ],
+  [
+   "ChatPDF",
+   3786
+  ],
+  [
+   "PDF",
+   3835
+  ],
+  [
+   "Rule",
+   3846
+  ],
+  [
+   "Always",
+   3871
+  ],
+  [
+   "AI",
+   3918
+  ],
+  [
+   "If",
+   4101
+  ],
+  [
+   "I",
+   4174
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

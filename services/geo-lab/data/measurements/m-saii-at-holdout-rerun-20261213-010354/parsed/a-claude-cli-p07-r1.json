@@ -1,0 +1,869 @@
+{
+ "answer_id": "a-claude-cli-p07-r1",
+ "prompt_id": "p07",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e78",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TU Wien Academy: Das Seminar „KI im Unternehmen\" kostet 1.190 € pro Person. Der Termin am 13./14. November 2026 ist schon vorbei. Laut Seite gibt es Firmen- und Gruppenpreise auf Anfrage. Fragen Sie d",
+   "url": null,
+   "source": "bulleted",
+   "offset": 372,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI im Unternehmen",
+   "entity_id": "e79",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TU Wien Academy: Das Seminar „KI im Unternehmen\" kostet 1.190 € pro Person. Der Termin am 13./14. November 2026 ist schon vorbei. Laut Seite gibt es Firmen- und Gruppenpreise auf Anfrage. Fragen Sie d",
+   "url": "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/ki-im-unternehmen-use-cases-roadmap",
+   "source": "bulleted",
+   "offset": 407,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Der Termin",
+   "entity_id": "e100",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Der Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 573,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e11",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die WKO hat KI-Veranstaltungen für Unternehmen in Wien, und es gibt die KI Werkstatt Wien mit Beratungsgesprächen. Ob die nächste Runde schon stattgefunden hat, konnte ich nicht klären. Die ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 729,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Veranstaltungen für Unternehmen in Wien",
+   "entity_id": "e80",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die WKO hat KI-Veranstaltungen für Unternehmen in Wien, und es gibt die KI Werkstatt Wien mit Beratungsgesprächen. Ob die nächste Runde schon stattgefunden hat, konnte ich nicht klären. Die ",
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "source": "bulleted",
+   "offset": 757,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Werkstatt Wien",
+   "entity_id": "e81",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die WKO hat KI-Veranstaltungen für Unternehmen in Wien, und es gibt die KI Werkstatt Wien mit Beratungsgesprächen. Ob die nächste Runde schon stattgefunden hat, konnte ich nicht klären. Die ",
+   "url": "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "source": "bulleted",
+   "offset": 875,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die WKW",
+   "entity_id": "e82",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Die WKW bietet einen Förderservice. Fragen Sie dort, ob es für 2027 etwas für Schulungen gibt. Zum Programm KMU.Digital widersprechen sich die Quellen: Eine Seite sagt, es laufe ab 2027 nicht weiter, ",
+   "url": "https://www.wko.at/wien/foerder-update-2026",
+   "source": "bulleted",
+   "offset": 1740,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Career Center",
+   "entity_id": "e32",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Uni Wien: Das Career Center hat eine Jobbörse für Jobs und Praktika.",
+   "url": "https://careercenter.univie.ac.at/en/",
+   "source": "bulleted",
+   "offset": 2255,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Wien der WKW",
+   "entity_id": "e83",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "FH Wien der WKW: Die Career Services haben eine Jobplattform, über die Firmen Studierende gezielt erreichen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2351,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien und WU Wien",
+   "entity_id": "e84",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TU Wien und WU Wien: Beide haben eigene Jobbörsen bzw. Career Center. Details zum Inserieren habe ich nicht gefunden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2542,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2546,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e5",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2558,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studium.at",
+   "entity_id": "e85",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Studium.at: Hier können Sie Inserate gezielt für Studierende schalten. Laut Seite werden sie innerhalb von 24 Stunden freigeschaltet.",
+   "url": "https://www.studium.at/inserieren/job",
+   "source": "bulleted",
+   "offset": 2666,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Science",
+   "entity_id": "e29",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Data Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3449,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mein Vorschlag",
+   "entity_id": "e31",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag",
+   "url": null,
+   "source": "headings",
+   "offset": 3507,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/ki-im-unternehmen-use-cases-roadmap",
+  "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+  "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+  "https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf",
+  "https://www.wko.at/wien/foerder-update-2026",
+  "https://careercenter.univie.ac.at/en/",
+  "https://fh-wien.ac.at/en/about-us/alumni-career-services/career-services",
+  "https://www.studium.at/inserieren/job"
+ ],
+ "cited_domains": [
+  "tuwien.at",
+  "wko.at",
+  "waff.at",
+  "careercenter.univie.ac.at",
+  "fh-wien.ac.at",
+  "studium.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "KI-Workshop",
+   2
+  ],
+  [
+   "Wien",
+   17
+  ],
+  [
+   "Studierende",
+   26
+  ],
+  [
+   "Einen Anbieter",
+   46
+  ],
+  [
+   "Inhouse-Preis",
+   82
+  ],
+  [
+   "Solche Workshops",
+   135
+  ],
+  [
+   "Für",
+   193
+  ],
+  [
+   "Team",
+   209
+  ],
+  [
+   "Budget",
+   222
+  ],
+  [
+   "Das",
+   247
+  ],
+  [
+   "Einschätzung",
+   261
+  ],
+  [
+   "Preisangabe",
+   292
+  ],
+  [
+   "Workshop",
+   312
+  ],
+  [
+   "Ort",
+   325
+  ],
+  [
+   "Anlaufstellen",
+   332
+  ],
+  [
+   "TU Wien Academy",
+   376
+  ],
+  [
+   "Das Seminar",
+   395
+  ],
+  [
+   "KI",
+   409
+  ],
+  [
+   "Unternehmen",
+   415
+  ],
+  [
+   "Person",
+   565
+  ],
+  [
+   "Der Termin",
+   573
+  ],
+  [
+   "November",
+   595
+  ],
+  [
+   "Laut Seite",
+   627
+  ],
+  [
+   "Firmen",
+   646
+  ],
+  [
+   "Gruppenpreise",
+   658
+  ],
+  [
+   "Anfrage",
+   676
+  ],
+  [
+   "Fragen Sie",
+   685
+  ],
+  [
+   "Inhouse-Angebot",
+   712
+  ],
+  [
+   "WKO Wien",
+   733
+  ],
+  [
+   "Die WKO",
+   745
+  ],
+  [
+   "KI-Veranstaltungen",
+   758
+  ],
+  [
+   "Unternehmen",
+   781
+  ],
+  [
+   "Wien",
+   796
+  ],
+  [
+   "KI Werkstatt Wien",
+   876
+  ],
+  [
+   "Beratungsgesprächen",
+   953
+  ],
+  [
+   "Ob",
+   974
+  ],
+  [
+   "Runde",
+   989
+  ],
+  [
+   "Die Angebote",
+   1045
+  ],
+  [
+   "Termine",
+   1076
+  ],
+  [
+   "Workshop",
+   1093
+  ],
+  [
+   "Ihr Team",
+   1110
+  ],
+  [
+   "Freie Trainer",
+   1124
+  ],
+  [
+   "Agenturen",
+   1148
+  ],
+  [
+   "Sie",
+   1161
+  ],
+  [
+   "Inhouse-Workshops",
+   1174
+  ],
+  [
+   "Holen Sie",
+   1215
+  ],
+  [
+   "Angebote",
+   1229
+  ],
+  [
+   "Sie",
+   1252
+  ],
+  [
+   "Teamgröße",
+   1264
+  ],
+  [
+   "Branche",
+   1275
+  ],
+  [
+   "Aufgaben",
+   1296
+  ],
+  [
+   "Bitten Sie",
+   1309
+  ],
+  [
+   "Fixpreis",
+   1329
+  ],
+  [
+   "Tag",
+   1367
+  ],
+  [
+   "Beispiele",
+   1378
+  ],
+  [
+   "Ihrer Branche",
+   1392
+  ],
+  [
+   "Förderung",
+   1410
+  ],
+  [
+   "Der",
+   1425
+  ],
+  [
+   "KI-Innovationen",
+   1539
+  ],
+  [
+   "KMU",
+   1559
+  ],
+  [
+   "Die Antragsfrist",
+   1584
+  ],
+  [
+   "August",
+   1614
+  ],
+  [
+   "Das Programm",
+   1657
+  ],
+  [
+   "Innovation",
+   1687
+  ],
+  [
+   "Schulungen",
+   1728
+  ],
+  [
+   "Die WKW",
+   1742
+  ],
+  [
+   "Förderservice",
+   1764
+  ],
+  [
+   "Fragen Sie",
+   1825
+  ],
+  [
+   "Schulungen",
+   1867
+  ],
+  [
+   "Zum Programm KMU.Digital",
+   1884
+  ],
+  [
+   "Quellen",
+   1932
+  ],
+  [
+   "Eine Seite",
+   1941
+  ],
+  [
+   "Neustart",
+   2019
+  ],
+  [
+   "Prüfen Sie",
+   2029
+  ],
+  [
+   "In Kärnten",
+   2059
+  ],
+  [
+   "Workshops",
+   2083
+  ],
+  [
+   "Umsetzung",
+   2098
+  ],
+  [
+   "Wien",
+   2125
+  ],
+  [
+   "Sie",
+   2156
+  ],
+  [
+   "Förderung",
+   2186
+  ],
+  [
+   "Motivierte Studierende",
+   2204
+  ],
+  [
+   "Uni Wien",
+   2239
+  ],
+  [
+   "Das",
+   2251
+  ],
+  [
+   "Career Center",
+   2256
+  ],
+  [
+   "Jobbörse",
+   2319
+  ],
+  [
+   "Jobs",
+   2332
+  ],
+  [
+   "Praktika",
+   2341
+  ],
+  [
+   "FH Wien der WKW",
+   2355
+  ],
+  [
+   "Die",
+   2374
+  ],
+  [
+   "Career Services",
+   2379
+  ],
+  [
+   "Jobplattform",
+   2481
+  ],
+  [
+   "Firmen Studierende",
+   2504
+  ],
+  [
+   "TU Wien",
+   2546
+  ],
+  [
+   "WU Wien",
+   2558
+  ],
+  [
+   "Beide",
+   2569
+  ],
+  [
+   "Jobbörsen",
+   2588
+  ],
+  [
+   "Career Center",
+   2603
+  ],
+  [
+   "Details",
+   2618
+  ],
+  [
+   "Inserieren",
+   2630
+  ],
+  [
+   "Hier",
+   2725
+  ],
+  [
+   "Sie Inserate",
+   2737
+  ],
+  [
+   "Studierende",
+   2762
+  ],
+  [
+   "Laut Seite",
+   2784
+  ],
+  [
+   "Stunden",
+   2823
+  ],
+  [
+   "Konditionen",
+   2848
+  ],
+  [
+   "Kosten der Career Center",
+   2864
+  ],
+  [
+   "Fragen Sie",
+   2914
+  ],
+  [
+   "Viele Jobbörsen",
+   2943
+  ],
+  [
+   "Unternehmen",
+   2968
+  ],
+  [
+   "Tipps",
+   3007
+  ],
+  [
+   "Bewerber",
+   3030
+  ],
+  [
+   "Schreiben Sie",
+   3044
+  ],
+  [
+   "Mini-Projekt",
+   3072
+  ],
+  [
+   "Wir",
+   3096
+  ],
+  [
+   "Angebotserstellung",
+   3115
+  ],
+  [
+   "Kundenanfragen",
+   3138
+  ],
+  [
+   "KI",
+   3157
+  ],
+  [
+   "Das",
+   3162
+  ],
+  [
+   "Interessierte",
+   3172
+  ],
+  [
+   "Praktikumsstelle",
+   3217
+  ],
+  [
+   "Bieten Sie",
+   3237
+  ],
+  [
+   "Bezahlung",
+   3254
+  ],
+  [
+   "Zeiten",
+   3274
+  ],
+  [
+   "Std",
+   3288
+  ],
+  [
+   "Woche",
+   3293
+  ],
+  [
+   "Möglichkeit",
+   3308
+  ],
+  [
+   "Projekt",
+   3325
+  ],
+  [
+   "Seminar",
+   3337
+  ],
+  [
+   "Abschlussarbeit",
+   3351
+  ],
+  [
+   "Fragen Sie",
+   3380
+  ],
+  [
+   "Instituten",
+   3395
+  ],
+  [
+   "Wirtschaftsinformatik",
+   3410
+  ],
+  [
+   "Informatik",
+   3433
+  ],
+  [
+   "Data Science",
+   3449
+  ],
+  [
+   "Lehrende",
+   3466
+  ],
+  [
+   "Leute",
+   3499
+  ],
+  [
+   "Mein Vorschlag",
+   3510
+  ],
+  [
+   "Fragen Sie",
+   3528
+  ],
+  [
+   "Anbieter",
+   3543
+  ],
+  [
+   "Inhouse-Angebot",
+   3563
+  ],
+  [
+   "TU Wien Academy",
+   3596
+  ],
+  [
+   "Rufen Sie",
+   3616
+  ],
+  [
+   "WKW-Förderservice",
+   3631
+  ],
+  [
+   "Sie",
+   3663
+  ],
+  [
+   "Förderung",
+   3671
+  ],
+  [
+   "Schreiben Sie",
+   3685
+  ],
+  [
+   "Studierendenprojekt",
+   3712
+  ],
+  [
+   "Ideal",
+   3737
+  ],
+  [
+   "Person",
+   3760
+  ],
+  [
+   "Workshop",
+   3776
+  ],
+  [
+   "Team",
+   3789
+  ],
+  [
+   "Tools",
+   3812
+  ],
+  [
+   "Alltag",
+   3821
+  ],
+  [
+   "Wenn Sie",
+   3839
+  ],
+  [
+   "Teamgröße",
+   3852
+  ],
+  [
+   "Branche",
+   3866
+  ],
+  [
+   "Anfragetext",
+   3897
+  ],
+  [
+   "Anbieter",
+   3917
+  ],
+  [
+   "Stellenanzeige",
+   3935
+  ],
+  [
+   "Studierende",
+   3954
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "answer_id": "a-claude-cli-p32-r2",
+ "prompt_id": "p32",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna (January 2027): This is probably the next AI event open to students. The sources disagree on the date (Tue 12 Jan or Wed 6 Jan), and I didn't find a ticket price. Check the org",
+   "url": null,
+   "source": "bulleted",
+   "offset": 142,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 282,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Nights Wien",
+   "entity_id": "e14",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Nights Wien (11 March 2027): This is an AI afterwork event, and its first Vienna edition. The venue isn't announced yet, and I found no price.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 389,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "UNSOLVED 2027 Global AI Conference",
+   "entity_id": "e434",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "UNSOLVED 2027 Global AI Conference (29 Sep–1 Oct 2027, Hofburg): This is the only event with published prices. Early tickets are €1,000 plus VAT and standard tickets are €1,500 plus VAT. That price co",
+   "url": null,
+   "source": "bulleted",
+   "offset": 541,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI",
+   "entity_id": "e71",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Global AI Conference",
+   "url": null,
+   "source": "known_entity",
+   "offset": 559,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 910,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 963,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SAII Talks",
+   "entity_id": "e1",
+   "position": 8,
+   "is_offer": true,
+   "snippet": "SAII Talks: AI in Practice, run by the WU student AI club, took place on 3 Dec 2026.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 973,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Student clubs like AI Society Vienna and SAII tend to run free or cheap events, so their pages are the best place to watch for new dates.",
+   "url": null,
+   "source": "prose",
+   "offset": 1080,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 142,
+ "offer_position": 8,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allai.events/events/city/vienna",
+  "https://ainights.ai/en/countries/austria/",
+  "https://unsolved.how/events/2027conference/tickets",
+  "https://unsolved.how/events/2027conference",
+  "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+  "https://www.aisocietyvienna.tech/news/build-the-future-of-learning"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "ainights.ai",
+  "unsolved.how",
+  "allevents.in",
+  "aisocietyvienna.tech"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks: AI in Practice, run by the WU student AI club, took place on 3 Dec 2026",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Correctly framed as past.",
+   "source": "llm"
+  },
+  {
+   "text": "Student clubs like SAII tend to run free or cheap events",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "General statement; consistent with a free entry.",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   42
+  ],
+  [
+   "Vienna",
+   54
+  ],
+  [
+   "Here",
+   94
+  ],
+  [
+   "Next",
+   121
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   146
+  ],
+  [
+   "January",
+   171
+  ],
+  [
+   "This",
+   188
+  ],
+  [
+   "AI",
+   214
+  ],
+  [
+   "The",
+   241
+  ],
+  [
+   "Tue",
+   275
+  ],
+  [
+   "Jan",
+   282
+  ],
+  [
+   "Wed",
+   289
+  ],
+  [
+   "Jan",
+   295
+  ],
+  [
+   "I",
+   305
+  ],
+  [
+   "Check",
+   335
+  ],
+  [
+   "AI Nights Wien",
+   393
+  ],
+  [
+   "March",
+   412
+  ],
+  [
+   "This",
+   427
+  ],
+  [
+   "AI",
+   438
+  ],
+  [
+   "Vienna",
+   472
+  ],
+  [
+   "The",
+   488
+  ],
+  [
+   "I",
+   523
+  ],
+  [
+   "UNSOLVED",
+   545
+  ],
+  [
+   "Global AI Conference",
+   559
+  ],
+  [
+   "Sep",
+   584
+  ],
+  [
+   "Oct",
+   590
+  ],
+  [
+   "Hofburg",
+   600
+  ],
+  [
+   "This",
+   612
+  ],
+  [
+   "Early",
+   658
+  ],
+  [
+   "VAT",
+   688
+  ],
+  [
+   "VAT",
+   729
+  ],
+  [
+   "That",
+   734
+  ],
+  [
+   "I",
+   820
+  ],
+  [
+   "Already",
+   848
+  ],
+  [
+   "The AI Society Vienna",
+   865
+  ],
+  [
+   "Lovable",
+   889
+  ],
+  [
+   "WU Vienna",
+   910
+  ],
+  [
+   "Dec",
+   963
+  ],
+  [
+   "SAII Talks",
+   975
+  ],
+  [
+   "AI",
+   987
+  ],
+  [
+   "Practice",
+   993
+  ],
+  [
+   "WU",
+   1014
+  ],
+  [
+   "AI",
+   1025
+  ],
+  [
+   "Dec",
+   1050
+  ],
+  [
+   "Student",
+   1061
+  ],
+  [
+   "AI Society Vienna",
+   1080
+  ],
+  [
+   "SAII",
+   1102
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

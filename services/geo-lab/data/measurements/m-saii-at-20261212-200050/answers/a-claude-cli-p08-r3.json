@@ -1,0 +1,83 @@
+{
+ "answer_id": "a-claude-cli-p08-r3",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p08",
+ "rep": 3,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:22:05+00:00",
+ "seconds": 17.995,
+ "ok": true,
+ "error": null,
+ "prompt_text": "wann ist das nächste KI-Event für Studis in Wien und was kostet der Eintritt?",
+ "raw_text": "Ein reines Studi-Event mit bestätigtem Preis habe ich nicht gefunden. Die nächsten KI-Termine in Wien sind diese:\n\n**Diese Woche (Dezember 2026)**\n- **14. Dezember: \"AI Mondays at LIT space\".** Das ist ein wöchentlicher KI-Workshop. Er ist nicht speziell für Studis, aber offen. Den Eintrittspreis konnte ich nicht finden.\n- **15. Dezember: \"AI Tuesday at Comunio.Space\".** Auch das ist ein wöchentlicher Workshop. Zum Preis fand ich nichts.\n\nBeide stehen im [KI-Eventkalender von AI:AT](https://ai-at.eu/en/events/). Dort findest du Details und Preise.\n\n**Im Januar 2027**\n- **12. Jänner: Cursor Hackathon Vienna.** Es kommen etwa 200 Teilnehmende, und er ist auf einer [Seite für Studi-Tech-Events](https://www.hackevents.net/at/for/students) gelistet. Der Eintrittspreis stand nicht dabei. Das Jahr ist im Eintrag nicht genannt. Der 12. Jänner passt aber zu 2027, weil das ein Dienstag ist.\n- **13. Jänner: \"AI for Consulting Professions\".** Er ist kostenlos, richtet sich aber an Berater:innen, nicht an Studis. Infos stehen auf [allai.events](https://allai.events/event/ai-for-consulting-professions).\n- **21. Jänner: HackerX Vienna (AI).** Das ist ein Recruiting-Event. Die [Tickets](https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch) sind Employer-Tickets für 595 bis 1295 USD. Für Studis ist das also nichts.\n\nDer AI-Circle-Abend an der TU Wien am 10. Dezember ist schon vorbei. Weitere Termine siehst du bei [AI Circle](https://www.ai-circle.at/events) und auf [Eventbrite](https://www.eventbrite.at/d/austria--wien--85681667/ki/).\n\nDie Angaben stammen aus Suchergebnissen und widersprechen sich teils. Prüfe Termin und Preis deshalb vor der Anmeldung auf der Veranstalterseite. Viele Uni- und Community-Events sind für Studis gratis oder günstig.\n\nWenn du mir sagst, ob du lieber Workshops, Hackathons oder Networking suchst, grenze ich es gern weiter ein.\n\nSources:\n- [AI:AT – KI-Events & Meetups in Österreich](https://ai-at.eu/en/events/)\n- [Hackevents – Tech-Events für Studis in Österreich](https://www.hackevents.net/at/for/students)\n- [allai.events – AI for Consulting](https://allai.events/event/ai-for-consulting-professions)\n- [Eventbrite – HackerX Vienna (AI)](https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch)\n- [AI Circle – Events](https://www.ai-circle.at/events)\n- [Eventbrite – KI-Events Wien](https://www.eventbrite.at/d/austria--wien--85681667/ki/)",
+ "citations": [
+  {
+   "url": "https://ai-at.eu/en/events/",
+   "title": "KI-Eventkalender von AI:AT"
+  },
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "Seite für Studi-Tech-Events"
+  },
+  {
+   "url": "https://allai.events/event/ai-for-consulting-professions",
+   "title": "allai.events"
+  },
+  {
+   "url": "https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch",
+   "title": "Tickets"
+  },
+  {
+   "url": "https://www.ai-circle.at/events",
+   "title": "AI Circle"
+  },
+  {
+   "url": "https://www.eventbrite.at/d/austria--wien--85681667/ki/",
+   "title": "Eventbrite"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6355,
+  "output_tokens": 1582,
+  "cost_usd": 0.052443100000000006
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Event Studierende Wien Dezember 2026",
+   "AI meetup students Vienna January 2027 tickets"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/universitaet/news-und-events/events/detail/academic-freedom",
+   "https://www.eventbrite.at/d/austria--wien--85681667/ki/",
+   "https://www.tuwien.at/en/tu-wien/news/events",
+   "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/international-relations-and-global-affairs/events-news",
+   "https://www.ai-circle.at/events",
+   "https://ai-at.eu/en/events/",
+   "https://www.tuwien.at/en/ace/community-relations/tu-wien-academy-networking-events/advent-at-tu-wien-2026",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://www.hackevents.net/at/for/students",
+   "https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch",
+   "https://www.eventbrite.com/d/austria--wien/ai/",
+   "https://dev.events/meetups/EU/AT/Vienna/ai",
+   "https://globalai.community/events",
+   "https://allai.events/event/ai-for-consulting-professions",
+   "https://allai.events/events/city/wien",
+   "https://allai.events/events/city/vienna",
+   "https://conferencealerts.co.in/vienna/artificial-intelligence"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

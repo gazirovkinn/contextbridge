@@ -1,0 +1,641 @@
+{
+ "answer_id": "a-claude-cli-p18-r2",
+ "prompt_id": "p18",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna ist ein Studierendenclub der WU. Er steht unter „Business & Entrepreneurship“ auf der WU-Clubseite. Laut Beschreibung macht er KI mit Workshops, Speaker Nights und studentischen Proj",
+   "url": null,
+   "source": "bulleted",
+   "offset": 181,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "der WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Studierendenclub der WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 230,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU-Clubseite",
+   "entity_id": "e148",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Society Vienna ist ein Studierendenclub der WU. Er steht unter „Business & Entrepreneurship“ auf der WU-Clubseite. Laut Beschreibung macht er KI mit Workshops, Speaker Nights und studentischen Proj",
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "source": "bulleted",
+   "offset": 291,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI in Action Hackathon: Das Innovation Office der WU veranstaltet ihn zu KI in der Arbeitswelt. Teilnehmende kamen von der WU, der Uni Mannheim und weiteren Hochschulen (Infos). Er ist ein einzelnes E",
+   "url": null,
+   "source": "bulleted",
+   "offset": 515,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Das Innovation Office",
+   "entity_id": "e97",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Das Innovation Office der WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 545,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 882,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Applied AI Network der WU",
+   "entity_id": "e326",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Applied AI Network der WU: Es veranstaltet Events und Vorträge zu KI-Themen. Die vergangenen Events zeigen, was dich dort erwartet.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 895,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Meetup",
+   "entity_id": "e26",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 1157,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Tools",
+   "entity_id": "e86",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Tools",
+   "url": "https://www.meetup.com/vienna-data-science-tools/",
+   "source": "bulleted",
+   "offset": 1213,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI Community",
+   "entity_id": "e71",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Global AI Community, Chapter Vienna",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 1294,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Chapter Vienna",
+   "entity_id": "e21",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Chapter Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1318,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien\n\nDie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1635,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Builder Initiative",
+   "entity_id": "e327",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Die Builder Initiative der TU Wien CAIML Generative-AI-Gruppe ist für Studierende gedacht, die mit generativer KI etwas bauen wollen. Auf der Seite steht nicht, wie man beitritt. Du müsstest die Koord",
+   "url": null,
+   "source": "prose",
+   "offset": 1648,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien CAIML Generative-AI-Gruppe",
+   "entity_id": "e328",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Die Builder Initiative der TU Wien CAIML Generative-AI-Gruppe ist für Studierende gedacht, die mit generativer KI etwas bauen wollen. Auf der Seite steht nicht, wie man beitritt. Du müsstest die Koord",
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "source": "prose",
+   "offset": 1675,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Bei Projektteams",
+   "entity_id": "e329",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Bei Projektteams oder Orga-Rollen ist der Aufwand meist höher als bei bloßer Teilnahme an Events.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2407,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Orga-Rollen",
+   "entity_id": "e330",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Bei Projektteams oder Orga-Rollen ist der Aufwand meist höher als bei bloßer Teilnahme an Events.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2408,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeitaufwand",
+   "entity_id": "e192",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Zeitaufwand",
+   "url": null,
+   "source": "known_entity",
+   "offset": 68,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 181,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+  "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+  "https://www.meetup.com/vienna-ai/",
+  "https://www.meetup.com/vienna-data-science-tools/",
+  "https://globalai.community/chapters/vienna/",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "globalai.community",
+  "caiml.dbai.tuwien.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Treffer",
+   24
+  ],
+  [
+   "Zu Mitgliedsbeiträgen",
+   42
+  ],
+  [
+   "Zeitaufwand",
+   68
+  ],
+  [
+   "Angaben",
+   95
+  ],
+  [
+   "Das",
+   113
+  ],
+  [
+   "Clubs",
+   134
+  ],
+  [
+   "Für WU-Studierende",
+   161
+  ],
+  [
+   "AI Society Vienna",
+   185
+  ],
+  [
+   "Studierendenclub der WU",
+   213
+  ],
+  [
+   "Er",
+   238
+  ],
+  [
+   "Business & Entrepreneurship",
+   254
+  ],
+  [
+   "WU-Clubseite",
+   292
+  ],
+  [
+   "Laut Beschreibung",
+   351
+  ],
+  [
+   "KI",
+   378
+  ],
+  [
+   "Workshops",
+   385
+  ],
+  [
+   "Speaker Nights",
+   396
+  ],
+  [
+   "Projekten",
+   429
+  ],
+  [
+   "Er",
+   449
+  ],
+  [
+   "WU-Studierenden",
+   471
+  ],
+  [
+   "AI",
+   519
+  ],
+  [
+   "Action Hackathon",
+   525
+  ],
+  [
+   "Das Innovation Office der WU",
+   545
+  ],
+  [
+   "KI",
+   594
+  ],
+  [
+   "Arbeitswelt",
+   604
+  ],
+  [
+   "Teilnehmende",
+   617
+  ],
+  [
+   "WU",
+   644
+  ],
+  [
+   "Uni Mannheim",
+   652
+  ],
+  [
+   "Hochschulen",
+   678
+  ],
+  [
+   "Infos",
+   692
+  ],
+  [
+   "Er",
+   804
+  ],
+  [
+   "Event",
+   825
+  ],
+  [
+   "Club",
+   847
+  ],
+  [
+   "Zeit",
+   882
+  ],
+  [
+   "Applied AI Network der WU",
+   899
+  ],
+  [
+   "Es",
+   928
+  ],
+  [
+   "Events",
+   944
+  ],
+  [
+   "Vorträge",
+   955
+  ],
+  [
+   "KI-Themen",
+   967
+  ],
+  [
+   "Die",
+   978
+  ],
+  [
+   "Events",
+   995
+  ],
+  [
+   "Offene Communitys",
+   1102
+  ],
+  [
+   "Wien",
+   1123
+  ],
+  [
+   "Studierende",
+   1143
+  ],
+  [
+   "Vienna AI Meetup",
+   1160
+  ],
+  [
+   "Vienna Data Science Tools",
+   1216
+  ],
+  [
+   "Global AI Community",
+   1297
+  ],
+  [
+   "Chapter Vienna",
+   1318
+  ],
+  [
+   "Ein Vienna-AI-Engineering-Meetup",
+   1381
+  ],
+  [
+   "WU-Bibliothek",
+   1432
+  ],
+  [
+   "Es",
+   1453
+  ],
+  [
+   "Meetups",
+   1495
+  ],
+  [
+   "Verpflichtung",
+   1539
+  ],
+  [
+   "Du",
+   1554
+  ],
+  [
+   "Terminen",
+   1576
+  ],
+  [
+   "Eher",
+   1612
+  ],
+  [
+   "TU Wien\n\nDie",
+   1635
+  ],
+  [
+   "Builder Initiative",
+   1650
+  ],
+  [
+   "TU Wien CAIML Generative-AI-Gruppe",
+   1676
+  ],
+  [
+   "Studierende",
+   1792
+  ],
+  [
+   "KI",
+   1833
+  ],
+  [
+   "Auf der Seite",
+   1856
+  ],
+  [
+   "Du",
+   1901
+  ],
+  [
+   "Koordinatoren",
+   1917
+  ],
+  [
+   "Für Wirtschaftsstudierende",
+   1944
+  ],
+  [
+   "Programmierkenntnisse",
+   2013
+  ],
+  [
+   "Zu",
+   2041
+  ],
+  [
+   "Club",
+   2050
+  ],
+  [
+   "Uni Wien",
+   2062
+  ],
+  [
+   "Zu",
+   2101
+  ],
+  [
+   "Zeit",
+   2111
+  ],
+  [
+   "Kostenrahmen",
+   2121
+  ],
+  [
+   "Starte",
+   2137
+  ],
+  [
+   "AI Society Vienna",
+   2148
+  ],
+  [
+   "Meetup",
+   2176
+  ],
+  [
+   "Das",
+   2184
+  ],
+  [
+   "Stunden",
+   2206
+  ],
+  [
+   "Woche",
+   2218
+  ],
+  [
+   "Semester",
+   2242
+  ],
+  [
+   "Frag",
+   2254
+  ],
+  [
+   "Club",
+   2264
+  ],
+  [
+   "Beitrag",
+   2281
+  ],
+  [
+   "Zeitaufwand",
+   2293
+  ],
+  [
+   "Sag",
+   2306
+  ],
+  [
+   "Stunden",
+   2333
+  ],
+  [
+   "Woche",
+   2345
+  ],
+  [
+   "Manche Clubs",
+   2357
+  ],
+  [
+   "Mitarbeit",
+   2391
+  ],
+  [
+   "Bei Projektteams",
+   2409
+  ],
+  [
+   "Orga-Rollen",
+   2431
+  ],
+  [
+   "Aufwand",
+   2451
+  ],
+  [
+   "Teilnahme",
+   2486
+  ],
+  [
+   "Events",
+   2499
+  ],
+  [
+   "Wenn",
+   2508
+  ],
+  [
+   "Business-Anwendungen",
+   2538
+  ],
+  [
+   "Networking",
+   2560
+  ],
+  [
+   "Technik",
+   2576
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna ist ein Studierendenclub der WU. Er steht unter „Business & Entrepreneurship“ auf der WU-Clubseite. Laut Beschreibung macht er KI mit Workshops, Speaker Nights und studentischen Projekten greifbar. Er ist offen für alle ",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

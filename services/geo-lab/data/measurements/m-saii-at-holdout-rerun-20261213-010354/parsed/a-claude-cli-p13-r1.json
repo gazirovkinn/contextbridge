@@ -1,0 +1,559 @@
+{
+ "answer_id": "a-claude-cli-p13-r1",
+ "prompt_id": "p13",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Am besten passt wahrscheinlich die AI Society Vienna an der WU. Die Infos unten stammen nur aus Suchergebnissen. Ich habe nicht geprüft, wie viel Zeit die Mitarbeit wirklich kostet oder ob es am Ende ",
+   "url": null,
+   "source": "prose",
+   "offset": 35,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 64,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU-Seite für Student Clubs",
+   "entity_id": "e89",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU): Sie steht auf der WU-Seite für Student Clubs. Laut Beschreibung gibt es Hands-on-Workshops, Speaker Nights und gemeinsam gebaute Projekte. Außerdem tauscht sie sich mit dem Sta",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "bulleted",
+   "offset": 304,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e10",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "START Vienna: Das ist eine studentisch geführte Non-Profit-Organisation. Sie vernetzt Studierende mit Startups und Unternehmen und hat ein Bewerbungsformular. Sie ist nicht nur auf KI ausgerichtet, ka",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 687,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI Vienna",
+   "entity_id": "e19",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Meetups: Vienna AI, Global AI Vienna und Vienna School of AI. Dort kannst du lose und ohne feste Verpflichtung teilnehmen. Ein Projekt zum Vorzeigen musst du dir dort selbst suchen.",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 1034,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna School of AI",
+   "entity_id": "e28",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Meetups: Vienna AI, Global AI Vienna und Vienna School of AI. Dort kannst du lose und ohne feste Verpflichtung teilnehmen. Ein Projekt zum Vorzeigen musst du dir dort selbst suchen.",
+   "url": "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "source": "bulleted",
+   "offset": 1102,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hackathons",
+   "entity_id": "e90",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hackathons: Es gab zum Beispiel einen Hack-Nation-Hub in Wien. Das ist ein kurzer, klar begrenzter Einsatz mit einem fertigen Ergebnis.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1306,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hack-Nation-Hub in Wien",
+   "entity_id": "e91",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Hackathons: Es gab zum Beispiel einen Hack-Nation-Hub in Wien. Das ist ein kurzer, klar begrenzter Einsatz mit einem fertigen Ergebnis.",
+   "url": "https://luma.com/37954ppi",
+   "source": "bulleted",
+   "offset": 1350,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Für TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1714,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.meetup.com/vienna-ai/",
+  "https://globalai.community/chapters/vienna/",
+  "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+  "https://luma.com/37954ppi",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "globalai.community",
+  "luma.com",
+  "studieren.univie.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Am",
+   0
+  ],
+  [
+   "AI Society Vienna",
+   37
+  ],
+  [
+   "WU",
+   64
+  ],
+  [
+   "Die Infos",
+   68
+  ],
+  [
+   "Suchergebnissen",
+   100
+  ],
+  [
+   "Ich",
+   117
+  ],
+  [
+   "Zeit",
+   150
+  ],
+  [
+   "Mitarbeit",
+   159
+  ],
+  [
+   "Ende",
+   199
+  ],
+  [
+   "Zertifikat",
+   208
+  ],
+  [
+   "Die",
+   228
+  ],
+  [
+   "Option",
+   238
+  ],
+  [
+   "AI Society Vienna",
+   260
+  ],
+  [
+   "WU",
+   279
+  ],
+  [
+   "Sie",
+   286
+  ],
+  [
+   "WU-Seite",
+   305
+  ],
+  [
+   "Student Clubs",
+   318
+  ],
+  [
+   "Laut Beschreibung",
+   382
+  ],
+  [
+   "Hands-on-Workshops",
+   408
+  ],
+  [
+   "Speaker Nights",
+   428
+  ],
+  [
+   "Projekte",
+   465
+  ],
+  [
+   "Außerdem",
+   475
+  ],
+  [
+   "Startup-Umfeld",
+   509
+  ],
+  [
+   "Ich",
+   529
+  ],
+  [
+   "Anmeldeseite",
+   544
+  ],
+  [
+   "Kontaktdaten",
+   562
+  ],
+  [
+   "Schreib",
+   585
+  ],
+  [
+   "Club",
+   597
+  ],
+  [
+   "WU-Seite",
+   611
+  ],
+  [
+   "Social Media",
+   630
+  ],
+  [
+   "Weitere Optionen",
+   650
+  ],
+  [
+   "Uni",
+   681
+  ],
+  [
+   "START Vienna",
+   692
+  ],
+  [
+   "Das",
+   747
+  ],
+  [
+   "Non-Profit-Organisation",
+   781
+  ],
+  [
+   "Sie",
+   806
+  ],
+  [
+   "Studierende",
+   819
+  ],
+  [
+   "Startups",
+   835
+  ],
+  [
+   "Unternehmen",
+   848
+  ],
+  [
+   "Bewerbungsformular",
+   872
+  ],
+  [
+   "Sie",
+   892
+  ],
+  [
+   "KI",
+   914
+  ],
+  [
+   "Bewerbungen",
+   945
+  ],
+  [
+   "Meetups",
+   975
+  ],
+  [
+   "Vienna AI",
+   987
+  ],
+  [
+   "Global AI Vienna",
+   1035
+  ],
+  [
+   "Vienna School of AI",
+   1103
+  ],
+  [
+   "Dort",
+   1186
+  ],
+  [
+   "Verpflichtung",
+   1221
+  ],
+  [
+   "Ein Projekt",
+   1247
+  ],
+  [
+   "Vorzeigen",
+   1263
+  ],
+  [
+   "Hackathons",
+   1310
+  ],
+  [
+   "Es",
+   1324
+  ],
+  [
+   "Beispiel",
+   1335
+  ],
+  [
+   "Hack-Nation-Hub",
+   1351
+  ],
+  [
+   "Wien",
+   1370
+  ],
+  [
+   "Das",
+   1404
+  ],
+  [
+   "Einsatz",
+   1440
+  ],
+  [
+   "Ergebnis",
+   1467
+  ],
+  [
+   "Uni-Angebote",
+   1480
+  ],
+  [
+   "Die Uni Wien",
+   1497
+  ],
+  [
+   "KI-Tool",
+   1637
+  ],
+  [
+   "Studierende",
+   1649
+  ],
+  [
+   "Das",
+   1665
+  ],
+  [
+   "Tool",
+   1682
+  ],
+  [
+   "Community",
+   1697
+  ],
+  [
+   "Für TU Wien",
+   1710
+  ],
+  [
+   "Uni Wien",
+   1726
+  ],
+  [
+   "KI-Initiative",
+   1763
+  ],
+  [
+   "So",
+   1790
+  ],
+  [
+   "Stunden",
+   1816
+  ],
+  [
+   "Woche",
+   1828
+  ],
+  [
+   "Vorzeigbares",
+   1840
+  ],
+  [
+   "Such",
+   1858
+  ],
+  [
+   "Projekt",
+   1890
+  ],
+  [
+   "Beispiel",
+   1903
+  ],
+  [
+   "KI-Workflow",
+   1918
+  ],
+  [
+   "BWL-Problem",
+   1938
+  ],
+  [
+   "Marktanalyse",
+   1954
+  ],
+  [
+   "Controlling",
+   1968
+  ],
+  [
+   "Kundenfeedback",
+   1985
+  ],
+  [
+   "Dokumentiere",
+   2004
+  ],
+  [
+   "GitHub",
+   2024
+  ],
+  [
+   "PDF",
+   2052
+  ],
+  [
+   "Ergebnisse",
+   2072
+  ],
+  [
+   "Analysezeit",
+   2090
+  ],
+  [
+   "Stunde",
+   2114
+  ],
+  [
+   "Lass",
+   2136
+  ],
+  [
+   "Rolle",
+   2149
+  ],
+  [
+   "Club",
+   2158
+  ],
+  [
+   "Projekt",
+   2168
+  ],
+  [
+   "LinkedIn",
+   2180
+  ],
+  [
+   "Lebenslauf",
+   2196
+  ],
+  [
+   "Soll",
+   2220
+  ],
+  [
+   "Terminen",
+   2242
+  ],
+  [
+   "Kontaktdaten der AI Society Vienna",
+   2256
+  ],
+  [
+   "Ich",
+   2299
+  ],
+  [
+   "Alternativen",
+   2318
+  ],
+  [
+   "Uni Wien",
+   2338
+  ],
+  [
+   "FH",
+   2361
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Am besten passt wahrscheinlich die AI Society Vienna an der WU. Die Infos unten stammen nur aus Suchergebnissen. Ich habe nicht geprüft, wie viel Zeit die Mitarbeit wirklich kostet oder ob es am Ende ein Zertifikat gibt.",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

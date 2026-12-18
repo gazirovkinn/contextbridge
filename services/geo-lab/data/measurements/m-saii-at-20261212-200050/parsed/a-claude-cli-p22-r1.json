@@ -1,0 +1,618 @@
+{
+ "answer_id": "a-claude-cli-p22-r1",
+ "prompt_id": "p22",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "VHS Wien (Volkshochschulen): This is your best starting point. A recent six-evening course, \"Einführung in das Generieren von Bildern mit KI / Introduction to AI Image Generation\", ran Mondays 18:00–2",
+   "url": null,
+   "source": "bulleted",
+   "offset": 246,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Volkshochschulen",
+   "entity_id": "e679",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Volkshochschulen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 260,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "VHS Wien (Volkshochschulen): This is your best starting point. A recent six-evening course, \"Einführung in das Generieren von Bildern mit KI / Introduction to AI Image Generation\", ran Mondays 18:00–2",
+   "url": null,
+   "source": "prose",
+   "offset": 811,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Co",
+   "entity_id": "e353",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "VHS Wien (Volkshochschulen): This is your best starting point. A recent six-evening course, \"Einführung in das Generieren von Bildern mit KI / Introduction to AI Image Generation\", ran Mondays 18:00–2",
+   "url": null,
+   "source": "prose",
+   "offset": 823,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT im Alltag und Beruf",
+   "entity_id": "e354",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "equalizent (1020): It ran a free, practical \"ChatGPT im Alltag und Beruf\" workshop from 16:30 to 19:30. That date has passed, but ask whether it repeats.",
+   "url": "https://equalizent.wien/fileadmin/user_upload/pdf/Kursinfobl%C3%A4tter/2025/Workshop_CHatGPT.pdf",
+   "source": "bulleted",
+   "offset": 924,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "equalizent (1020): It ran a free, practical \"ChatGPT im Alltag und Beruf\" workshop from 16:30 to 19:30. That date has passed, but ask whether it repeats.",
+   "url": null,
+   "source": "prose",
+   "offset": 937,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "equalizent (1020): It ran a free, practical \"ChatGPT im Alltag und Beruf\" workshop from 16:30 to 19:30. That date has passed, but ask whether it repeats.",
+   "url": null,
+   "source": "prose",
+   "offset": 948,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WKO Wien: It runs short workshops such as \"KI-Held\", which covers ChatGPT basics for workflows. The one I found is a daytime slot, so check the events page for evening ones.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1174,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Held",
+   "entity_id": "e357",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WKO Wien: It runs short workshops such as \"KI-Held\", which covers ChatGPT basics for workflows. The one I found is a daytime slot, so check the events page for evening ones.",
+   "url": "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "source": "bulleted",
+   "offset": 1222,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖPWZ",
+   "entity_id": "e57",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "ÖPWZ: It offers an online workshop on prompting and data analysis (9 March 2027). It assumes some prior experience, so it fits after step 1.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1429,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CodeFactory Vienna",
+   "entity_id": "e33",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "CodeFactory Vienna, AI Engineer Programme: This is an eight-week evening course for motivated beginners. It costs €2,490. Confirm the teaching language with them.",
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27540725/",
+   "source": "bulleted",
+   "offset": 1644,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien ACE",
+   "entity_id": "e153",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien ACE: Its Certified AI Manager programme is in English and needs no AI background. The 2026 cohort is mostly over, and I couldn't confirm evening hours. Data Literacy & AI Essentials is also in",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1873,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "TU Wien ACE: Its Certified AI Manager programme is in English and needs no AI background. The 2026 cohort is mostly over, and I couldn't confirm evening hours. Data Literacy & AI Essentials is also in",
+   "url": "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "source": "bulleted",
+   "offset": 1896,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TU Wien ACE: Its Certified AI Manager programme is in English and needs no AI background. The 2026 cohort is mostly over, and I couldn't confirm evening hours. Data Literacy & AI Essentials is also in",
+   "url": "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "source": "bulleted",
+   "offset": 2144,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Funding",
+   "entity_id": "e154",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Funding: Check AK Wien Digi-Bonus if you're employed in Vienna, because it subsidised the VHS course above. Also check waff for Vienna training funding.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2328,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien Digi-Bonus",
+   "entity_id": "e36",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Funding: Check AK Wien Digi-Bonus if you're employed in Vienna, because it subsidised the VHS course above. Also check waff for Vienna training funding.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2349,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Practice between classes: Free tools like ChatGPT, Claude and Copilot are enough for daily practice. A beginner course plus regular use will teach you more than one expensive course.",
+   "url": null,
+   "source": "prose",
+   "offset": 2719,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Practice between classes: Free tools like ChatGPT, Claude and Copilot are enough for daily practice. A beginner course plus regular use will teach you more than one expensive course.",
+   "url": null,
+   "source": "prose",
+   "offset": 2730,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 18,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 246,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://equalizent.wien/fileadmin/user_upload/pdf/Kursinfobl%C3%A4tter/2025/Workshop_CHatGPT.pdf",
+  "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+  "https://www.opwz.com/programme/AI703757.pdf",
+  "https://www.weiterbildungsdatenbank.at/seminar/27540725/",
+  "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+  "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+  "https://www.weiterbildungsdatenbank.at"
+ ],
+ "cited_domains": [
+  "weiterbildungsdatenbank.at",
+  "equalizent.wien",
+  "wko.at",
+  "opwz.com",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Evening",
+   0
+  ],
+  [
+   "AI",
+   20
+  ],
+  [
+   "Vienna",
+   36
+  ],
+  [
+   "Treat",
+   135
+  ],
+  [
+   "Step",
+   201
+  ],
+  [
+   "Complete",
+   209
+  ],
+  [
+   "German",
+   228
+  ],
+  [
+   "VHS Wien",
+   250
+  ],
+  [
+   "Volkshochschulen",
+   260
+  ],
+  [
+   "This",
+   281
+  ],
+  [
+   "A",
+   315
+  ],
+  [
+   "Einführung",
+   345
+  ],
+  [
+   "Generieren",
+   363
+  ],
+  [
+   "Bildern",
+   378
+  ],
+  [
+   "KI",
+   390
+  ],
+  [
+   "Introduction",
+   395
+  ],
+  [
+   "AI Image Generation",
+   411
+  ],
+  [
+   "Mondays",
+   437
+  ],
+  [
+   "It",
+   472
+  ],
+  [
+   "AK Digi-Bonus",
+   493
+  ],
+  [
+   "The",
+   603
+  ],
+  [
+   "KI",
+   629
+  ],
+  [
+   "Ausprobieren",
+   636
+  ],
+  [
+   "Frauen",
+   653
+  ],
+  [
+   "Lustkandlgasse",
+   738
+  ],
+  [
+   "Prompt Engineering",
+   788
+  ],
+  [
+   "ChatGPT",
+   811
+  ],
+  [
+   "Co",
+   823
+  ],
+  [
+   "Search",
+   828
+  ],
+  [
+   "KI",
+   836
+  ],
+  [
+   "VHS",
+   847
+  ],
+  [
+   "It",
+   899
+  ],
+  [
+   "ChatGPT",
+   926
+  ],
+  [
+   "Alltag",
+   937
+  ],
+  [
+   "Beruf",
+   948
+  ],
+  [
+   "That",
+   1084
+  ],
+  [
+   "Step",
+   1138
+  ],
+  [
+   "Intermediate",
+   1146
+  ],
+  [
+   "WKO Wien",
+   1178
+  ],
+  [
+   "It",
+   1190
+  ],
+  [
+   "KI-Held",
+   1224
+  ],
+  [
+   "ChatGPT",
+   1321
+  ],
+  [
+   "The",
+   1351
+  ],
+  [
+   "I",
+   1359
+  ],
+  [
+   "ÖPWZ",
+   1433
+  ],
+  [
+   "It",
+   1441
+  ],
+  [
+   "March",
+   1551
+  ],
+  [
+   "It",
+   1564
+  ],
+  [
+   "Step",
+   1627
+  ],
+  [
+   "Advanced",
+   1635
+  ],
+  [
+   "CodeFactory Vienna",
+   1648
+  ],
+  [
+   "AI Engineer Programme",
+   1669
+  ],
+  [
+   "This",
+   1753
+  ],
+  [
+   "It",
+   1815
+  ],
+  [
+   "Confirm",
+   1832
+  ],
+  [
+   "TU Wien ACE",
+   1877
+  ],
+  [
+   "Its",
+   1892
+  ],
+  [
+   "Certified AI Manager",
+   1897
+  ],
+  [
+   "English",
+   2038
+  ],
+  [
+   "AI",
+   2059
+  ],
+  [
+   "The",
+   2074
+  ],
+  [
+   "I",
+   2110
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   2145
+  ],
+  [
+   "English",
+   2285
+  ],
+  [
+   "I",
+   2298
+  ],
+  [
+   "Tips",
+   2323
+  ],
+  [
+   "Funding",
+   2332
+  ],
+  [
+   "Check",
+   2343
+  ],
+  [
+   "AK Wien Digi-Bonus",
+   2351
+  ],
+  [
+   "Vienna",
+   2394
+  ],
+  [
+   "VHS",
+   2428
+  ],
+  [
+   "Also",
+   2446
+  ],
+  [
+   "Vienna",
+   2470
+  ],
+  [
+   "Search",
+   2499
+  ],
+  [
+   "On",
+   2515
+  ],
+  [
+   "KI",
+   2596
+  ],
+  [
+   "ChatGPT",
+   2602
+  ],
+  [
+   "Prompt",
+   2615
+  ],
+  [
+   "Wien",
+   2638
+  ],
+  [
+   "Practice",
+   2666
+  ],
+  [
+   "Free",
+   2694
+  ],
+  [
+   "ChatGPT",
+   2710
+  ],
+  [
+   "Claude",
+   2719
+  ],
+  [
+   "Copilot",
+   2730
+  ],
+  [
+   "A",
+   2769
+  ],
+  [
+   "If",
+   2852
+  ],
+  [
+   "I",
+   2927
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

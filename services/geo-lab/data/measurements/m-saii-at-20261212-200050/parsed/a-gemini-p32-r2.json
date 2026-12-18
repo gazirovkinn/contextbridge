@@ -1,0 +1,651 @@
+{
+ "answer_id": "a-gemini-p32-r2",
+ "prompt_id": "p32",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Machine Learning for Microscopy Hackathon 3",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Machine Learning for Microscopy Hackathon 3 (TU Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 202,
+   "alt_names": [
+    "TU Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ECTS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 346,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Grok Build Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Grok Build Hackathon Vienna / Cursor Hackathon Vienna (WU Campus)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 493,
+   "alt_names": [
+    "Cursor Hackathon Vienna",
+    "WU Campus"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU Campus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 552,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 667,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 697,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 808,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (the WU student AI society) just ran its *Build the Future of Learning* hackathon on December 11, 2026, and has not yet posted its January/February 2027 semester schedule on aisociet",
+   "url": null,
+   "source": "bulleted",
+   "offset": 959,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Urban Research to Practice",
+   "entity_id": "e761",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Urban Research to Practice: Science for Policy Hackathon (Uni Wien) runs January 12–13, 2027 (final pitches January 19, 2027), tied to a Master's course.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1190,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Even Sooner AI Events in Vienna",
+   "entity_id": "e762",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "2. Even Sooner AI Events in Vienna (Open to Students)",
+   "url": null,
+   "source": "headings",
+   "offset": 1360,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1497,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AT AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1587,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna December",
+   "entity_id": "e763",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Monday, Dec 14, 2026 (19:00–22:00): *Safe & Ethical AI Vienna December Social* (Wien-Hernals) — Free (RSVP via Luma / safeaiaustria.org).",
+   "url": null,
+   "source": "prose",
+   "offset": 1719,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Monday, Dec 14, 2026 (19:00–22:00): *Safe & Ethical AI Vienna December Social* (Wien-Hernals) — Free (RSVP via Luma / safeaiaustria.org).",
+   "url": null,
+   "source": "prose",
+   "offset": 1753,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Wednesday, Dec 16, 2026 (09:30–18:00): *Kode, Kekse & Build* at AI:AT AI Factory Austria (hands-on AI workshops + networking) — Free (Eventbrite registration required).",
+   "url": null,
+   "source": "prose",
+   "offset": 1872,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Wednesday, Dec 16, 2026 (09:30–18:00): *Kode, Kekse & Build* at AI:AT AI Factory Austria (hands-on AI workshops + networking) — Free (Eventbrite registration required).",
+   "url": null,
+   "source": "prose",
+   "offset": 1878,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1970,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vibe Code Wednesday",
+   "entity_id": "e63",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Vibe Code Wednesday",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2051,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Plaza",
+   "entity_id": "e776",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Xelerate Plaza",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2086,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Praterstraße",
+   "entity_id": "e777",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Praterstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2093,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 202,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "The",
+   0
+  ],
+  [
+   "AI",
+   18
+  ],
+  [
+   "Vienna",
+   31
+  ],
+  [
+   "December",
+   121
+  ],
+  [
+   "Next Student-Focused",
+   151
+  ],
+  [
+   "University-Hosted AI Events",
+   174
+  ],
+  [
+   "Machine Learning for Microscopy Hackathon",
+   206
+  ],
+  [
+   "TU Wien",
+   251
+  ],
+  [
+   "When",
+   268
+  ],
+  [
+   "December",
+   276
+  ],
+  [
+   "Cost",
+   303
+  ],
+  [
+   "Free",
+   313
+  ],
+  [
+   "ECTS",
+   346
+  ],
+  [
+   "Note",
+   358
+  ],
+  [
+   "In-person",
+   366
+  ],
+  [
+   "TU Wien",
+   392
+  ],
+  [
+   "December",
+   410
+  ],
+  [
+   "December",
+   472
+  ],
+  [
+   "Grok Build Hackathon Vienna",
+   497
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   527
+  ],
+  [
+   "WU Campus",
+   552
+  ],
+  [
+   "When",
+   571
+  ],
+  [
+   "Friday",
+   581
+  ],
+  [
+   "December",
+   589
+  ],
+  [
+   "Where",
+   658
+  ],
+  [
+   "WU Library & Learning Center",
+   667
+  ],
+  [
+   "Welthandelsplatz",
+   697
+  ],
+  [
+   "Wien",
+   722
+  ],
+  [
+   "Cost",
+   734
+  ],
+  [
+   "Free",
+   744
+  ],
+  [
+   "Hacker",
+   790
+  ],
+  [
+   "Luma",
+   808
+  ],
+  [
+   "Looking",
+   923
+  ],
+  [
+   "AI Society Vienna",
+   963
+  ],
+  [
+   "WU",
+   988
+  ],
+  [
+   "AI",
+   999
+  ],
+  [
+   "Build the Future of Learning",
+   1025
+  ],
+  [
+   "December",
+   1068
+  ],
+  [
+   "January",
+   1114
+  ],
+  [
+   "February",
+   1122
+  ],
+  [
+   "Luma",
+   1182
+  ],
+  [
+   "Urban Research",
+   1194
+  ],
+  [
+   "Practice",
+   1212
+  ],
+  [
+   "Science for Policy Hackathon",
+   1222
+  ],
+  [
+   "Uni Wien",
+   1252
+  ],
+  [
+   "January",
+   1271
+  ],
+  [
+   "January",
+   1308
+  ],
+  [
+   "Master",
+   1337
+  ],
+  [
+   "Even Sooner AI Events",
+   1367
+  ],
+  [
+   "Vienna",
+   1392
+  ],
+  [
+   "Open",
+   1400
+  ],
+  [
+   "Students",
+   1408
+  ],
+  [
+   "If",
+   1418
+  ],
+  [
+   "AI",
+   1452
+  ],
+  [
+   "Monday",
+   1489
+  ],
+  [
+   "Dec",
+   1497
+  ],
+  [
+   "Test & Scale Performance Marketing",
+   1528
+  ],
+  [
+   "AI",
+   1581
+  ],
+  [
+   "AT AI Factory Austria",
+   1584
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1607
+  ],
+  [
+   "Wien",
+   1634
+  ],
+  [
+   "Free",
+   1644
+  ],
+  [
+   "Monday",
+   1680
+  ],
+  [
+   "Dec",
+   1688
+  ],
+  [
+   "Safe & Ethical AI Vienna December",
+   1719
+  ],
+  [
+   "Social",
+   1753
+  ],
+  [
+   "Wien-Hernals",
+   1762
+  ],
+  [
+   "Free",
+   1780
+  ],
+  [
+   "RSVP",
+   1788
+  ],
+  [
+   "Luma",
+   1797
+  ],
+  [
+   "Wednesday",
+   1830
+  ],
+  [
+   "Dec",
+   1841
+  ],
+  [
+   "Kode",
+   1872
+  ],
+  [
+   "Kekse & Build",
+   1878
+  ],
+  [
+   "AI",
+   1896
+  ],
+  [
+   "AT AI Factory Austria",
+   1899
+  ],
+  [
+   "AI",
+   1931
+  ],
+  [
+   "Free",
+   1962
+  ],
+  [
+   "Eventbrite",
+   1970
+  ],
+  [
+   "Wednesday",
+   2009
+  ],
+  [
+   "Dec",
+   2020
+  ],
+  [
+   "Vibe Code Wednesday",
+   2051
+  ],
+  [
+   "Xelerate Plaza",
+   2077
+  ],
+  [
+   "Praterstraße",
+   2093
+  ],
+  [
+   "Wien",
+   2114
+  ],
+  [
+   "Free",
+   2124
+  ],
+  [
+   "Luma",
+   2132
+  ],
+  [
+   "In",
+   2153
+  ],
+  [
+   "AI",
+   2208
+  ],
+  [
+   "Grok Build",
+   2297
+  ],
+  [
+   "Cursor Hackathon",
+   2310
+  ],
+  [
+   "WU",
+   2330
+  ],
+  [
+   "December",
+   2336
+  ],
+  [
+   "Luma",
+   2388
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (the WU student AI society) just ran its *Build the Future of Learning* hackathon on December 11, 2026, and has not yet posted its January/February 2027 semester schedule on aisocietyvienna.tech / Luma.",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

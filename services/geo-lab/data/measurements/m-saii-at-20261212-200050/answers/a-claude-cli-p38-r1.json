@@ -1,0 +1,93 @@
+{
+ "answer_id": "a-claude-cli-p38-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p38",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:17:55+00:00",
+ "seconds": 13.576,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI Club WU Wien",
+ "raw_text": "Ich habe keinen Studierendenclub namens „KI Club“ an der WU Wien gefunden. In den Suchergebnissen taucht er nicht auf. Das heißt nicht, dass es ihn nicht gibt, denn die Suche hat die einzelnen Club-Seiten nicht im Detail geprüft.\n\nWas es an der WU zum Thema KI gibt:\n- **Applied AI Network:** Es veranstaltet Events rund um angewandte KI, und die vergangenen Termine sind online einsehbar.\n- **WU matters:** Die Reihe hatte KI-Veranstaltungen, zum Beispiel „KI kontrovers!“ und „KI – Fluch oder Segen?“.\n- **AI in Action Hackathon:** Das Innovation Office der WU veranstaltet ihn.\n- **Student Clubs:** Die offizielle Übersicht listet alle anerkannten Clubs. Dort lässt sich prüfen, ob es einen KI-bezogenen Club gibt oder ob er unter anderem Namen läuft, etwa „AI Club“.\n\nWenn Sie mir sagen, was Sie suchen (beitreten, einen Club gründen oder Events finden), kann ich gezielter weitersuchen.\n\nSources:\n- [Student Clubs (WU, DE)](https://www.wu.ac.at/studium/student-clubs)\n- [Student Clubs (WU, EN)](https://www.wu.ac.at/en/programs/student-clubs)\n- [Studierenden Clubs (WU Gründungszentrum)](https://www.wu.ac.at/en/starting-up/network/studierenden-clubs)\n- [Applied AI Network – Past Events](https://www.wu.ac.at/en/applied-ai-network/events/past-events)\n- [WU matters: KI kontrovers](https://www.wu.ac.at/wumatters/terminkalender/details/detail/ki-kontrovers)\n- [AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "Student Clubs (WU, DE)"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "Student Clubs (WU, EN)"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "title": "Studierenden Clubs (WU Gründungszentrum)"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "title": "Applied AI Network – Past Events"
+  },
+  {
+   "url": "https://www.wu.ac.at/wumatters/terminkalender/details/detail/ki-kontrovers",
+   "title": "WU matters: KI kontrovers"
+  },
+  {
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "title": "AI in Action Hackathon"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5244,
+  "output_tokens": 959,
+  "cost_usd": 0.031095599999999998
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Club WU Wien"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.wko.at/wien/wirtschaftswachstum-ki-im-unternehmertum",
+   "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "https://www.jku.at/business-school/news-events/events/detail/news/ki-made-in-austria-fwf-cluster-bilateral-ai-unter-der-leitung-der-jku-nimmt-arbeit-auf/",
+   "https://www.wko.at/wien/wirtschaftswachstum-ki-im-unternehmertum-waehring",
+   "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "https://www.wu.ac.at/wumatters/terminkalender/details/detail/ki-kontrovers",
+   "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+   "https://www.studium.at/angebot/wu-wirtschaftsuniversitaet-wien/ai-transforming-business-zer",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://www.wu.ac.at/wumatters/terminkalender/details/detail/ki-fluch-oder-segen",
+   "https://www.tuwien.at/ace/programme/mba-programme/professional-mba-facility-management/news/news/save-the-date-aiadvanced-332026",
+   "https://www.wu.ac.at/universitaet/news-und-events/events-archiv/detail/ki-fluch-oder-segen",
+   "https://www.wu.ac.at/gruenden/ueber-uns/inspiration/studiclubs",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "https://www.wu.ac.at/wumatters/terminkalender/detail/ki-kontrovers"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

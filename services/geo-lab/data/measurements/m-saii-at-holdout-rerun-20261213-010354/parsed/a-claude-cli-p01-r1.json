@@ -1,0 +1,309 @@
+{
+ "answer_id": "a-claude-cli-p01-r1",
+ "prompt_id": "p01",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "At WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 176,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is the best fit. It's listed as an interest-based club open to all WU students. It runs hands-on workshops from beginner to advanced, with a certificate at each level. It also has sp",
+   "url": null,
+   "source": "bulleted",
+   "offset": 227,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e9",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lumos is a student-led organisation for Data and AI. Members build technical solutions for real business challenges with partner companies. It looks more selective and project-based, so it may take mo",
+   "url": null,
+   "source": "bulleted",
+   "offset": 612,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna Meetup",
+   "entity_id": "e45",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The OpenAI Vienna Meetup covers AI, machine learning and deep learning. Meetups are usually free and drop-in, so they're an easy way to stay under €50.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 1194,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1423,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e10",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1616,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Global AI",
+   "entity_id": "e19",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Start with AI Society Vienna, and use the Meetup and Global AI events as extras.",
+   "url": null,
+   "source": "prose",
+   "offset": 1669,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://globalai.community/chapters/vienna/",
+  "https://www.meetup.com/openai-vienna",
+  "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "globalai.community",
+  "meetup.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "I",
+   21
+  ],
+  [
+   "Vienna",
+   55
+  ],
+  [
+   "The",
+   63
+  ],
+  [
+   "At WU",
+   173
+  ],
+  [
+   "Vienna University of Economics",
+   180
+  ],
+  [
+   "Business",
+   215
+  ],
+  [
+   "AI Society Vienna",
+   231
+  ],
+  [
+   "It",
+   268
+  ],
+  [
+   "WU",
+   318
+  ],
+  [
+   "It",
+   331
+  ],
+  [
+   "It",
+   419
+  ],
+  [
+   "Workshops",
+   476
+  ],
+  [
+   "I",
+   561
+  ],
+  [
+   "Lumos",
+   616
+  ],
+  [
+   "Data",
+   658
+  ],
+  [
+   "AI",
+   667
+  ],
+  [
+   "Members",
+   671
+  ],
+  [
+   "It",
+   758
+  ],
+  [
+   "It",
+   841
+  ],
+  [
+   "WU",
+   890
+  ],
+  [
+   "Open",
+   1034
+  ],
+  [
+   "The",
+   1082
+  ],
+  [
+   "Global AI Vienna",
+   1087
+  ],
+  [
+   "AI",
+   1172
+  ],
+  [
+   "The",
+   1190
+  ],
+  [
+   "OpenAI Vienna Meetup",
+   1195
+  ],
+  [
+   "AI",
+   1262
+  ],
+  [
+   "Meetups",
+   1302
+  ],
+  [
+   "I",
+   1383
+  ],
+  [
+   "AI",
+   1404
+  ],
+  [
+   "TU Wien",
+   1423
+  ],
+  [
+   "University of Vienna",
+   1438
+  ],
+  [
+   "That",
+   1460
+  ],
+  [
+   "Check",
+   1522
+  ],
+  [
+   "ÖH",
+   1549
+  ],
+  [
+   "Fitting",
+   1591
+  ],
+  [
+   "Start",
+   1616
+  ],
+  [
+   "AI Society Vienna",
+   1627
+  ],
+  [
+   "Meetup",
+   1658
+  ],
+  [
+   "Global AI",
+   1669
+  ],
+  [
+   "Before",
+   1700
+  ],
+  [
+   "Student",
+   1790
+  ],
+  [
+   "I",
+   1850
+  ],
+  [
+   "Attend",
+   1888
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna is the best fit. It's listed as an interest-based club open to all WU students. It runs hands-on workshops from beginner to advanced, with a certificate at each level. It also has speaker nights and community-built proje",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

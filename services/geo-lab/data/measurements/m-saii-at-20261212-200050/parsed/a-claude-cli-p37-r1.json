@@ -1,0 +1,290 @@
+{
+ "answer_id": "a-claude-cli-p37-r1",
+ "prompt_id": "p37",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Wichita State University",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Wichita State University (WSU): Students from the Barton School of Business recently launched the WSU AI Club. It's a student-led group that brings together students from across campus. (source)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 137,
+   "alt_names": [
+    "WSU"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "University of Wisconsin–Madison",
+   "entity_id": null,
+   "position": 2,
+   "is_offer": false,
+   "snippet": "University of Wisconsin–Madison: AI@UW is a student organization that builds a community of students from all backgrounds who share an interest in AI. (source) The business school also has an AI group",
+   "url": null,
+   "source": "bulleted",
+   "offset": 413,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "University of Washington",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "University of Washington: It has several AI-focused student organizations, including the Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at the University of Was",
+   "url": null,
+   "source": "bulleted",
+   "offset": 750,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Artificial Intelligence",
+   "entity_id": "e347",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Artificial Intelligence Student Collective",
+   "url": null,
+   "source": "known_entity",
+   "offset": 845,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Artificial Intelligence Student Collective",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "University of Washington: It has several AI-focused student organizations, including the Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at the University of Was",
+   "url": null,
+   "source": "prose",
+   "offset": 845,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Interactive Intelligence",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "University of Washington: It has several AI-focused student organizations, including the Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at the University of Was",
+   "url": null,
+   "source": "prose",
+   "offset": 889,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Alignment",
+   "entity_id": null,
+   "position": 7,
+   "is_offer": false,
+   "snippet": "University of Washington: It has several AI-focused student organizations, including the Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at the University of Was",
+   "url": null,
+   "source": "prose",
+   "offset": 919,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Louis",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "I didn't find anything for Washington University in St. Louis, WU Vienna or other \"WU\" schools. Which school do you mean? I can search again for that one. It would also help to know what you're after,",
+   "url": null,
+   "source": "prose",
+   "offset": 1063,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "I didn't find anything for Washington University in St. Louis, WU Vienna or other \"WU\" schools. Which school do you mean? I can search again for that one. It would also help to know what you're after,",
+   "url": null,
+   "source": "prose",
+   "offset": 1070,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 137,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+  "https://cdis.wisc.edu/aiuw",
+  "https://business.wisc.edu/?p=172738",
+  "https://www.ai.uw.edu/?p=794"
+ ],
+ "cited_domains": [
+  "wichita.edu",
+  "cdis.wisc.edu",
+  "business.wisc.edu",
+  "ai.uw.edu"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "WU",
+   1
+  ],
+  [
+   "AI",
+   62
+  ],
+  [
+   "Here",
+   91
+  ],
+  [
+   "Wichita State University",
+   141
+  ],
+  [
+   "WSU",
+   167
+  ],
+  [
+   "Students",
+   175
+  ],
+  [
+   "Barton School of Business",
+   193
+  ],
+  [
+   "WSU AI Club",
+   241
+  ],
+  [
+   "It",
+   254
+  ],
+  [
+   "University of Wisconsin",
+   417
+  ],
+  [
+   "Madison",
+   441
+  ],
+  [
+   "AI",
+   452
+  ],
+  [
+   "UW",
+   455
+  ],
+  [
+   "AI",
+   566
+  ],
+  [
+   "The",
+   609
+  ],
+  [
+   "AI",
+   641
+  ],
+  [
+   "Business AI Collective",
+   678
+  ],
+  [
+   "University of Washington",
+   754
+  ],
+  [
+   "It",
+   782
+  ],
+  [
+   "AI-focused",
+   797
+  ],
+  [
+   "Artificial Intelligence Student Collective",
+   845
+  ],
+  [
+   "Interactive Intelligence",
+   889
+  ],
+  [
+   "AI Alignment",
+   919
+  ],
+  [
+   "University of Washington",
+   939
+  ],
+  [
+   "I",
+   1007
+  ],
+  [
+   "Washington University",
+   1034
+  ],
+  [
+   "St",
+   1059
+  ],
+  [
+   "Louis",
+   1063
+  ],
+  [
+   "WU Vienna",
+   1070
+  ],
+  [
+   "WU",
+   1090
+  ],
+  [
+   "Which",
+   1103
+  ],
+  [
+   "I",
+   1129
+  ],
+  [
+   "It",
+   1162
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

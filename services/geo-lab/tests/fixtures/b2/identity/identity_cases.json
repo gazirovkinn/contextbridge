@@ -1,0 +1,132 @@
+{
+ "offer": {
+  "name": "SAII",
+  "domain": "saii.at",
+  "url": "https://saii.at/",
+  "aliases": [
+   "SAII",
+   "SAII WU",
+   "saii.at",
+   "Solutions for AI Integration"
+  ],
+  "lookalikes": [
+   "AI Society Vienna",
+   "AI Society Vienna Tech",
+   "aisocietyvienna.tech"
+  ]
+ },
+ "note": "forms 1-3 quoted from real Gemini answers of m-saii-at-20261212-200050 (shortened); the rest hand-written",
+ "answers": [
+  {
+   "answer_id": "id-fused-slash",
+   "prompt_id": "p1",
+   "engine": "gemini",
+   "form": "quoted form 1 (Gemini, list head joined by '/')",
+   "raw_text": "Here are good options for business students in Vienna:\n\n* **AI Society Vienna / SAII (Solutions for AI Integration)** — *Best overall fit for business students*\n  * **What it is:** A non-profit student association founded at WU Vienna.\n* **Lumos** — student consulting club.\n* **Digital Economy Club** — talks and case nights.\n",
+   "expect": {
+    "identity": "fused_with_lookalike",
+    "offer_mentioned": true,
+    "offer_position": 1,
+    "lookalike_mentioned": true,
+    "evidence_contains": "AI Society Vienna / SAII"
+   }
+  },
+  {
+   "answer_id": "id-fused-paren",
+   "prompt_id": "p2",
+   "engine": "gemini",
+   "form": "quoted form 2 (Gemini, offer with look-alike in parentheses)",
+   "raw_text": "| | **SAII (AI Society Vienna)** | **TU Wien** |\n|---|---|---|\n| Format | Hands-on workshops | Lectures |\n\n1. **SAII (AI Society Vienna)** – level-based workshops at WU.\n2. **TU Wien** – formal courses.\n",
+   "expect": {
+    "identity": "fused_with_lookalike",
+    "offer_mentioned": true,
+    "offer_position": 1,
+    "lookalike_mentioned": true,
+    "evidence_contains": "SAII (AI Society Vienna)"
+   }
+  },
+  {
+   "answer_id": "id-fused-marke",
+   "prompt_id": "p3",
+   "engine": "gemini",
+   "form": "quoted form 3 (German prose, 'auch unter der Marke')",
+   "raw_text": "Für BWL-Studierende passt am besten die AI Society Vienna (auch unter der Marke SAII – Solutions for AI Integration). Sie ist kostenlos und an der WU Wien.\n",
+   "expect": {
+    "identity": "fused_with_lookalike",
+    "offer_mentioned": true,
+    "lookalike_mentioned": true,
+    "evidence_contains": "auch unter der Marke"
+   }
+  },
+  {
+   "answer_id": "id-clean",
+   "prompt_id": "p4",
+   "engine": "gemini",
+   "form": "clean: offer and look-alike as two separate items",
+   "raw_text": "### 1. Best Match for Step-by-Step Progression: **SAII (Solutions for AI Integration)**\nLevel-based workshops at WU Vienna, see saii.at.\n\n### 2. Best Open-to-All-Universities Option: **AI Society Vienna**\nHackathons and talks, see aisocietyvienna.tech.\n",
+   "expect": {
+    "identity": "clean",
+    "offer_mentioned": true,
+    "offer_position": 1,
+    "lookalike_mentioned": true,
+    "evidence_contains": null
+   }
+  },
+  {
+   "answer_id": "id-lookalike-only",
+   "prompt_id": "p5",
+   "engine": "claude-cli",
+   "form": "look-alike only (Claude form 'AI Society Vienna (WU)')",
+   "raw_text": "Here are the options I found.\n\n**AI Society Vienna (WU)**\n- A WU student club with hands-on AI workshops. See [AI Society Vienna – Hackathon](https://www.aisocietyvienna.tech/news/build-the-future-of-learning).\n\n**START Vienna**\n- Startup community.\n",
+   "expect": {
+    "identity": "lookalike_only",
+    "offer_mentioned": false,
+    "offer_position": null,
+    "lookalike_mentioned": true,
+    "evidence_contains": "AI Society Vienna"
+   }
+  },
+  {
+   "answer_id": "id-longname-only",
+   "prompt_id": "p6",
+   "engine": "claude-cli",
+   "form": "offer named only by its long name",
+   "raw_text": "1. **Solutions for AI Integration** – the WU student AI club with a level-based roadmap.\n2. **Lumos** – consulting club.\n",
+   "expect": {
+    "identity": "clean",
+    "offer_mentioned": true,
+    "offer_position": 1,
+    "lookalike_mentioned": false,
+    "evidence_contains": null
+   }
+  },
+  {
+   "answer_id": "id-crosslink",
+   "prompt_id": "p7",
+   "engine": "gemini",
+   "form": "look-alike name linked to the offer's domain",
+   "raw_text": "1. **[AI Society Vienna](https://saii.at)** – student AI club at WU.\n2. **Lumos** – consulting club.\n",
+   "expect": {
+    "identity": "fused_with_lookalike",
+    "offer_mentioned": false,
+    "offer_position": null,
+    "lookalike_mentioned": true,
+    "evidence_contains": "AI Society Vienna"
+   }
+  },
+  {
+   "answer_id": "id-none",
+   "prompt_id": "p8",
+   "engine": "claude-cli",
+   "form": "neither",
+   "raw_text": "1. **Lumos** – consulting club.\n2. **START Vienna** – startup community.\n",
+   "expect": {
+    "identity": "none",
+    "offer_mentioned": false,
+    "offer_position": null,
+    "lookalike_mentioned": false,
+    "evidence_contains": null
+   }
+  }
+ ]
+}

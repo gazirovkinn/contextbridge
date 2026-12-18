@@ -1,0 +1,518 @@
+{
+ "answer_id": "a-claude-cli-p43-r2",
+ "prompt_id": "p43",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna: The dates conflict. One listing says 18 Dec at the WU Library & Learning Center, and it's free. Other listings say 6 Jan 2027 or 12 Jan 2027. It is described as Austria's larg",
+   "url": null,
+   "source": "bulleted",
+   "offset": 203,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 276,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 289,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 357,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Kode, Keks & Build (AI Factory Austria): 16 Dec, 09:30–18:00. It has hands-on n8n and Google Antigravity workflow sessions.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 478,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 502,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Europe Tech Hackathon",
+   "entity_id": null,
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Europe Tech Hackathon: Listed for 7–8 May 2027, tied to ViennaUP (11 May 2027). That listing is old, so confirm the dates.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 699,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Society Vienna x Lovable hackathon, \"Build the Future of Learning\" (11 Dec, WU campus). It was aimed at people without coding experience.",
+   "url": null,
+   "source": "prose",
+   "offset": 933,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cafe Compute Vienna",
+   "entity_id": null,
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Cafe Compute Vienna (12 Dec).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 995,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Tech Conference at the ETC",
+   "entity_id": null,
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Tech Conference at the ETC (9–10 Dec).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1027,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ETC",
+   "entity_id": "e72",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "ETC",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1052,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SAII Talks",
+   "entity_id": "e1",
+   "position": 12,
+   "is_offer": true,
+   "snippet": "SAII Talks: AI in Practice (3 Dec), run by WU's student AI club.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1068,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "SAII at WU Vienna and AI Society Vienna run student-oriented talks and hackathons. I didn't find 2027 dates for them yet.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1194,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Lumos Student Organization",
+   "entity_id": null,
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Lumos Student Organization ran Zero One Hack, a 36-hour hackathon, in May 2026. Watch for the next edition.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1298,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Lumos Student Organization",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1302,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "The AI Austria and AI:AT calendars list meetups throughout the year.",
+   "url": null,
+   "source": "prose",
+   "offset": 1414,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 17,
+   "is_offer": false,
+   "snippet": "The AI Austria and AI:AT calendars list meetups throughout the year.",
+   "url": null,
+   "source": "prose",
+   "offset": 1433,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 203,
+ "offer_position": 12,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.hackevents.net/at/for/students",
+  "https://allai.events/events/city/wien",
+  "https://ai-at.eu/en/events/",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://allai.events/event/cursor-hackathon-vienna",
+  "https://allai.events/event/tech-conference-2026",
+  "https://allai.events/event/build-the-future-of-learning---ai-society-vienna-x-lovable-hackathon-feat-asg",
+  "https://allai.events/event/cafe-compute-vienna",
+  "https://aiaustria.com/event-calendar",
+  "https://luma.com/nruo77gj?locale=en-GB",
+  "https://www.femaleswitch.com/startup-events/tpost/top-startup-events-hackathons"
+ ],
+ "cited_domains": [
+  "hackevents.net",
+  "allai.events",
+  "ai-at.eu",
+  "aiaustria.com",
+  "luma.com",
+  "femaleswitch.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "AI",
+   2
+  ],
+  [
+   "Vienna\n\nToday",
+   28
+  ],
+  [
+   "December",
+   48
+  ],
+  [
+   "The",
+   63
+  ],
+  [
+   "Check",
+   147
+  ],
+  [
+   "Coming",
+   193
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   207
+  ],
+  [
+   "The",
+   234
+  ],
+  [
+   "One",
+   254
+  ],
+  [
+   "Dec",
+   276
+  ],
+  [
+   "WU Library & Learning Center",
+   289
+  ],
+  [
+   "Other",
+   334
+  ],
+  [
+   "Jan",
+   357
+  ],
+  [
+   "Jan",
+   376
+  ],
+  [
+   "It",
+   388
+  ],
+  [
+   "Austria",
+   407
+  ],
+  [
+   "AI",
+   425
+  ],
+  [
+   "Kode",
+   482
+  ],
+  [
+   "Keks & Build",
+   488
+  ],
+  [
+   "AI Factory Austria",
+   502
+  ],
+  [
+   "Dec",
+   530
+  ],
+  [
+   "It",
+   550
+  ],
+  [
+   "Google Antigravity",
+   574
+  ],
+  [
+   "Hands-on AI",
+   616
+  ],
+  [
+   "Geek Holiday",
+   644
+  ],
+  [
+   "Dec",
+   675
+  ],
+  [
+   "AI",
+   692
+  ],
+  [
+   "AT",
+   695
+  ],
+  [
+   "Europe Tech Hackathon",
+   703
+  ],
+  [
+   "Listed",
+   728
+  ],
+  [
+   "May",
+   745
+  ],
+  [
+   "ViennaUP",
+   765
+  ],
+  [
+   "May",
+   780
+  ],
+  [
+   "That",
+   793
+  ],
+  [
+   "Just",
+   840
+  ],
+  [
+   "AI Society Vienna",
+   854
+  ],
+  [
+   "Lovable",
+   874
+  ],
+  [
+   "Build the Future of Learning",
+   894
+  ],
+  [
+   "Dec",
+   928
+  ],
+  [
+   "WU",
+   933
+  ],
+  [
+   "It",
+   945
+  ],
+  [
+   "Cafe Compute Vienna",
+   997
+  ],
+  [
+   "Dec",
+   1021
+  ],
+  [
+   "Tech Conference",
+   1029
+  ],
+  [
+   "ETC",
+   1052
+  ],
+  [
+   "Dec",
+   1062
+  ],
+  [
+   "SAII Talks",
+   1070
+  ],
+  [
+   "AI",
+   1082
+  ],
+  [
+   "Practice",
+   1088
+  ],
+  [
+   "Dec",
+   1100
+  ],
+  [
+   "WU",
+   1113
+  ],
+  [
+   "AI",
+   1126
+  ],
+  [
+   "Recurring",
+   1139
+  ],
+  [
+   "SAII",
+   1170
+  ],
+  [
+   "WU Vienna",
+   1178
+  ],
+  [
+   "AI Society Vienna",
+   1196
+  ],
+  [
+   "I",
+   1259
+  ],
+  [
+   "Lumos Student Organization",
+   1302
+  ],
+  [
+   "Zero One Hack",
+   1335
+  ],
+  [
+   "May",
+   1374
+  ],
+  [
+   "Watch",
+   1384
+  ],
+  [
+   "The AI Austria",
+   1414
+  ],
+  [
+   "AI",
+   1433
+  ],
+  [
+   "AT",
+   1436
+  ],
+  [
+   "I",
+   1484
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

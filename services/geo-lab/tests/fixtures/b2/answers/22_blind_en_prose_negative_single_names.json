@@ -1,0 +1,34 @@
+{
+ "name": "blind_en_prose_negative_single_names",
+ "class": "hard_negative",
+ "language": "en",
+ "offer": "mueller",
+ "blind": true,
+ "note": "written after the parser was tuned, run once before any fix",
+ "answer": {
+  "answer_id": "a-test-blind_en_prose_negative_single_names",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Unlike **Talent Garden**, Müller Coworking has no event space, so I would avoid it for workshops. For events, Impact Hub Vienna is the better choice.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Talent Garden",
+   "Müller Coworking",
+   "Impact Hub Vienna"
+  ],
+  "list_style": "prose",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": false
+ },
+ "known_miss": "a single proper name in prose (Impact Hub Vienna, not in an enumeration, not bold) is not extracted; a rule for it was tried and added false brands on the real answers (addresses, districts such as 'Wien Mitte', 'Spittelauer Lände', 'Innere Stadt') and was rejected. entities.apply recovers such names when another answer lists them."
+}

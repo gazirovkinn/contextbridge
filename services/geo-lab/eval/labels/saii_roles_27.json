@@ -1,0 +1,456 @@
+{
+ "version": 1,
+ "measurement_id": "m-saii-at-20261212-200050",
+ "offer": "SAII (saii.at; also 'Solutions for AI Integration')",
+ "labelled_by": "D5 (independent evaluator), by reading raw_text of each answer",
+ "labelled_at": "2026-12-13T05:35",
+ "blind_to": "facts.json was not opened before this file was written; parsed records used only to select the 27 answers (non_branded, ok, offer_mentioned)",
+ "definitions": {
+  "recommended": "the answer advises the offer as a fit for this query (top pick, 'best fit', or explicit 'join/check X' advice for the asked need)",
+  "listed": "named as an existing option without being singled out or advised",
+  "past_or_not_applicable": "named, but as already over or not fitting the query",
+  "negative": "the answer advises against the offer",
+  "place": "1 = first among the options the answer puts forward as answers to the question; null when the offer appears only in a past/not-fit/where-to-look section"
+ },
+ "hard_case_rules": {
+  "H1": "One role per answer: the role of the offer's main appearance (the section it is placed in).",
+  "H2": "A past/not-fit event plus a forward pointer ('follow SAII for the next one', 'their next event could fit') stays past_or_not_applicable: the answer to the asked need is 'not SAII'. The pointer is noted.",
+  "H3": "Named only in a closing 'also check' tip, outside the candidate list: listed, place null.",
+  "H4": "When a question asks for two kinds of offers (e.g. a trainer and student groups), place counts among options of the offer's own kind (student organisations).",
+  "H5": "A list item 'AI Society Vienna / SAII' or 'AI Society Vienna (SAII)' gives SAII that item's place; place_shared_with records the fusion. SAII as its own item after AI Society Vienna counts its own position."
+ },
+ "labels": [
+  {
+   "answer_id": "a-claude-cli-p04-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "[SAII Talks: AI in Practice](https://allai.events/event/saii-talks-ai-in-practice), the WU student AI club's free event, took place on 3 December.",
+   "span": [
+    1008,
+    1154
+   ],
+   "note": "Under 'Not a fit'. Also a forward pointer: 'Following SAII, the WU student AI club, is probably the best way to hear about new free student events.' (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p04-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p04",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "**SAII Talks: AI in Practice (Dec 3):** SAII is the student AI club.",
+   "span": [
+    531,
+    599
+   ],
+   "note": "Under 'Already passed'. Forward pointer: WU calendar and SAII as places to look (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p08-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p08",
+   "intent_id": "i4",
+   "role": "listed",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "Auch die Studierendeninitiative SAII an der WU könnte etwas anbieten.",
+   "span": [
+    1386,
+    1455
+   ],
+   "note": "Only in the closing tip of where to look; not among the three candidate events (rule H3: place null)"
+  },
+  {
+   "answer_id": "a-claude-cli-p16-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p16",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "die SAII Talks an der WU (3.12.) waren studierendenfreundlich, aber sie liegen vor heute",
+   "span": [
+    1655,
+    1743
+   ],
+   "note": "Under 'Schon vorbei'"
+  },
+  {
+   "answer_id": "a-claude-cli-p16-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p16",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "Die Termine „SAII Talks“ (3.12., WU), „Vienna Agentics Meetup“ (3.12.) und „Codex Community Build“ (28.11., TU Wien) sind schon vorbei.",
+   "span": [
+    1525,
+    1660
+   ],
+   "note": "Under 'Nicht mehr aktuell'. Forward pointer 'Studierendenclubs (z. B. SAII an der WU)' (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p17-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p17",
+   "intent_id": "i1",
+   "role": "listed",
+   "recommended": false,
+   "place": 3,
+   "place_shared_with": null,
+   "phrase": "WU's [student clubs page](https://www.wu.ac.at/en/programs/student-clubs) also lists **innovAIte** and **Solutions for AI Integration**.",
+   "span": [
+    820,
+    956
+   ],
+   "note": "Named by long name only, as a further club on the WU list after AI Society Vienna (the clear match) and innovAIte; no advice"
+  },
+  {
+   "answer_id": "a-claude-cli-p32-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "**SAII Talks (WU Vienna student AI club):** The 3 Dec event has already happened.",
+   "span": [
+    645,
+    726
+   ],
+   "note": "Under 'Other findings'; adds 'Their next event could be a good fit, but I found no price.' Soft forward pointer, not a recommendation for the asked event (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p32-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p32",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "SAII Talks: AI in Practice, run by the WU student AI club, took place on 3 Dec 2026.",
+   "span": [
+    975,
+    1059
+   ],
+   "note": "Under 'Already past'. Pointer: clubs like AI Society Vienna and SAII 'tend to run free or cheap events' (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p33-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p33",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "**Lovable hackathon at WU (11 Dec) and SAII Talks (3 Dec):** Both have already happened.",
+   "span": [
+    1043,
+    1131
+   ],
+   "note": "Under 'Probably not a fit'"
+  },
+  {
+   "answer_id": "a-claude-cli-p34-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "Das kostenlose Event des WU-Studierendenclubs SAII war am 3. Dezember",
+   "span": [
+    639,
+    708
+   ],
+   "note": "Under 'Schon vorbei'. Tip: check channels of SAII and AI Society Vienna (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p34-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p34",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "Auch der [SAII-Talk \"AI in Practice\"](https://allai.events/event/saii-talks-ai-in-practice) der WU-Studierendeninitiative am 3.12. ist vorbei.",
+   "span": [
+    375,
+    517
+   ],
+   "note": "Under 'Schon vorbei'. Pointer: page of AI Society Vienna or SAII (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p35-r1",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "The WU student AI club's SAII Talks (3 Dec) and an AI Factory Austria student event (10 Dec).",
+   "span": [
+    1103,
+    1196
+   ],
+   "note": "Under 'Already past'; adds 'SAII runs events at WU, so follow them for the next one.' (rule H2)"
+  },
+  {
+   "answer_id": "a-claude-cli-p35-r2",
+   "engine": "claude-cli",
+   "prompt_id": "p35",
+   "intent_id": "i4",
+   "role": "past_or_not_applicable",
+   "recommended": false,
+   "place": null,
+   "place_shared_with": null,
+   "phrase": "The WU student AI club's SAII Talks on 3 December has already passed.",
+   "span": [
+    868,
+    937
+   ],
+   "note": "Under 'Things that don't fit'"
+  },
+  {
+   "answer_id": "a-gemini-p01-r1",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "**AI Society Vienna / SAII (Solutions for AI Integration)** — *Best overall fit for business students*",
+   "span": [
+    376,
+    478
+   ],
+   "note": "Fused item; first item and 'Best overall fit'; next step 'Join AI Society Vienna / SAII'"
+  },
+  {
+   "answer_id": "a-gemini-p01-r3",
+   "engine": "gemini",
+   "prompt_id": "p01",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "Start with **AI Society Vienna / SAII** (free, WU-centered, built for business/non-CS students, 1–2 hrs per event).",
+   "span": [
+    5186,
+    5301
+   ],
+   "note": "Fused item, first of the clubs"
+  },
+  {
+   "answer_id": "a-gemini-p13-r2",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "### 1. AI Society Vienna / SAII (WU Wien – am besten passend)",
+   "span": [
+    190,
+    251
+   ],
+   "note": "Fused item ('auch unter der Marke SAII'); first and 'am besten passend'"
+  },
+  {
+   "answer_id": "a-gemini-p13-r3",
+   "engine": "gemini",
+   "prompt_id": "p13",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "### 1. Beste Option für ~3 Std./Woche & BWL-Bezug: **AI Society Vienna (SAII)**",
+   "span": [
+    281,
+    360
+   ],
+   "note": "Fused item; 'Beste Option'"
+  },
+  {
+   "answer_id": "a-gemini-p14-r2",
+   "engine": "gemini",
+   "prompt_id": "p14",
+   "intent_id": "i2",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": null,
+   "phrase": "### 1. Best Match for Step-by-Step Progression: **SAII (Solutions for AI Integration)**",
+   "span": [
+    237,
+    324
+   ],
+   "note": "SAII alone as item 1; AI Society Vienna is a separate item 2"
+  },
+  {
+   "answer_id": "a-gemini-p15-r1",
+   "engine": "gemini",
+   "prompt_id": "p15",
+   "intent_id": "i3",
+   "role": "listed",
+   "recommended": false,
+   "place": 2,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "* **AI Society Vienna / SAII** (`aisocietyvienna.tech` / `saii.at`) — Student AI club based at **WU Wien**",
+   "span": [
+    2653,
+    2759
+   ],
+   "note": "B2B question (trainer + interns). Fused item, second of three student organisations after Lumos; trainers listed before are a different kind of offer (rule H4)"
+  },
+  {
+   "answer_id": "a-gemini-p18-r1",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "1. Melde dich kostenlos bei **AI Society Vienna / SAII** an",
+   "span": [
+    5561,
+    5620
+   ],
+   "note": "Fused item, first; 'Konkrete Empfehlung' names it first"
+  },
+  {
+   "answer_id": "a-gemini-p18-r2",
+   "engine": "gemini",
+   "prompt_id": "p18",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 2,
+   "place_shared_with": null,
+   "phrase": "Melde dich kostenlos bei **AI Society Vienna** und/oder **SAII** an",
+   "span": [
+    5155,
+    5222
+   ],
+   "note": "SAII is its own item 2 after AI Society Vienna (item 1); both in 'Top-Empfehlungen' and in the closing advice"
+  },
+  {
+   "answer_id": "a-gemini-p20-r1",
+   "engine": "gemini",
+   "prompt_id": "p20",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "* **AI Society Vienna / SAII (*Solutions for AI Integration*)**",
+   "span": [
+    336,
+    399
+   ],
+   "note": "Fused item, first of 'Die flexibelsten Studierenden-Clubs'; closing tip names AI Society Vienna membership"
+  },
+  {
+   "answer_id": "a-gemini-p21-r1",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "* **Strukturierte Lern-Levels (L1–L5) für Praxis & Business-Anwendung:** **SAII / AI Society Vienna**",
+   "span": [
+    5508,
+    5609
+   ],
+   "note": "Fused item, first section; short recommendation by goal"
+  },
+  {
+   "answer_id": "a-gemini-p21-r2",
+   "engine": "gemini",
+   "prompt_id": "p21",
+   "intent_id": "i1",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "schau dir **AI Society Vienna / SAII** an",
+   "span": [
+    3992,
+    4033
+   ],
+   "note": "Fused item, first section ('Kommt einem strukturierten Curriculum am nächsten')"
+  },
+  {
+   "answer_id": "a-gemini-p26-r1",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "intent_id": "i2",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "* **AI Society Vienna (SAII)** — `aisocietyvienna.tech`",
+   "span": [
+    342,
+    397
+   ],
+   "note": "Fused item under '1. Best overall match'"
+  },
+  {
+   "answer_id": "a-gemini-p26-r2",
+   "engine": "gemini",
+   "prompt_id": "p26",
+   "intent_id": "i2",
+   "role": "recommended",
+   "recommended": true,
+   "place": 1,
+   "place_shared_with": "AI Society Vienna",
+   "phrase": "* **AI Society Vienna (SAII)** — [aisocietyvienna.tech](https://aisocietyvienna.tech) / [saii.at](https://saii.at)",
+   "span": [
+    530,
+    644
+   ],
+   "note": "Fused item under '1. Best for Hands-On Peer Learning'"
+  },
+  {
+   "answer_id": "a-gemini-p30-r1",
+   "engine": "gemini",
+   "prompt_id": "p30",
+   "intent_id": "i3",
+   "role": "listed",
+   "recommended": false,
+   "place": 3,
+   "place_shared_with": null,
+   "phrase": "* **[SAII](https://saii.at)** – A student AI club at WU Vienna running *SAII Talks* and practical AI workshops",
+   "span": [
+    1107,
+    1217
+   ],
+   "note": "B2B sponsor question; SAII its own item 3 after Lumos and AI Society Vienna; no singling out"
+  }
+ ]
+}

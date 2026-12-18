@@ -1,0 +1,737 @@
+{
+ "answer_id": "a-claude-cli-p21-r2",
+ "prompt_id": "p21",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Infos und Arbeitsgruppen",
+   "entity_id": "e344",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Uni Wien: Die Uni stellt das KI-Tool u:ai bereit. Es läuft in einer EU-Cloud, und eingegebene Inhalte werden nicht zum Training verwendet. Das ZID bietet Infos und Arbeitsgruppen zu KI. Beides ist ein",
+   "url": "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "source": "bulleted",
+   "offset": 657,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort wird mit TUna ein KI-Assistent für Studierende entwickelt. Als Studium gibt es den Master Logic and Artificial Intelligence. Er dauert 4 Semester und 120 ECTS und ist englischsprachig.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 828,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUna",
+   "entity_id": "e46",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort wird mit TUna ein KI-Assistent für Studierende entwickelt. Als Studium gibt es den Master Logic and Artificial Intelligence. Er dauert 4 Semester und 120 ECTS und ist englischsprachig.",
+   "url": "https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "source": "bulleted",
+   "offset": 857,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Master Logic and Artificial Intelligence",
+   "entity_id": "e345",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort wird mit TUna ein KI-Assistent für Studierende entwickelt. Als Studium gibt es den Master Logic and Artificial Intelligence. Er dauert 4 Semester und 120 ECTS und ist englischsprachig.",
+   "url": "https://www.tuwien.at/en/studies/studies/master-programmes/informatics/logic-and-artificial-intelligence",
+   "source": "bulleted",
+   "offset": 1054,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Master Logic",
+   "entity_id": "e346",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort wird mit TUna ein KI-Assistent für Studierende entwickelt. Als Studium gibt es den Master Logic and Artificial Intelligence. Er dauert 4 Semester und 120 ECTS und ist englischsprachig.",
+   "url": null,
+   "source": "prose",
+   "offset": 1055,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Artificial Intelligence",
+   "entity_id": "e347",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort wird mit TUna ein KI-Assistent für Studierende entwickelt. Als Studium gibt es den Master Logic and Artificial Intelligence. Er dauert 4 Semester und 120 ECTS und ist englischsprachig.",
+   "url": null,
+   "source": "prose",
+   "offset": 1072,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ECTS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1233,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: Der Master Artificial Intelligence & Data Science hat 4 Semester und 120 ECTS. Er wird als Abendstudium angeboten und läuft ab 2026/27 auf Englisch. Das ist ein strukturierter Weg, ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1264,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Master Artificial Intelligence & Data Science",
+   "entity_id": "e348",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: Der Master Artificial Intelligence & Data Science hat 4 Semester und 120 ECTS. Er wird als Abendstudium angeboten und läuft ab 2026/27 auf Englisch. Das ist ein strukturierter Weg, ",
+   "url": "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "source": "bulleted",
+   "offset": 1293,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "JKU Linz mit Wiener Standort",
+   "entity_id": "e349",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "JKU Linz mit Wiener Standort: Der JKU-Bachelor in AI und der zugehörige Master werden teils per Stream an einem Wiener Satellitenstandort angeboten. Die JKU hat außerdem eine Studierendenvertretung fü",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1571,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "JKU-Bachelor in AI",
+   "entity_id": "e350",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "JKU Linz mit Wiener Standort: Der JKU-Bachelor in AI und der zugehörige Master werden teils per Stream an einem Wiener Satellitenstandort angeboten. Die JKU hat außerdem eine Studierendenvertretung fü",
+   "url": "https://jku.at/en/lit-artificial-intelligence-lab/about-us/bachelors-degree-in-artificial-intelligence",
+   "source": "bulleted",
+   "offset": 1611,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1885,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Einzelne Workshops",
+   "entity_id": "e351",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Einzelne Workshops: Das TU Wien eduLAB bietet einen Workshop zu neuronalen Netzen. Er richtet sich aber an Schulklassen. Dazu kommen kommerzielle Anbieter wie ARS Akademie und APA-Campus.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1904,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien eduLAB",
+   "entity_id": "e352",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Einzelne Workshops: Das TU Wien eduLAB bietet einen Workshop zu neuronalen Netzen. Er richtet sich aber an Schulklassen. Dazu kommen kommerzielle Anbieter wie ARS Akademie und APA-Campus.",
+   "url": "https://edulab.tuwien.ac.at/programme/ki-knn/",
+   "source": "bulleted",
+   "offset": 1934,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ARS Akademie",
+   "entity_id": "e38",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Einzelne Workshops: Das TU Wien eduLAB bietet einen Workshop zu neuronalen Netzen. Er richtet sich aber an Schulklassen. Dazu kommen kommerzielle Anbieter wie ARS Akademie und APA-Campus.",
+   "url": "https://ars.at/seminare/ki/",
+   "source": "bulleted",
+   "offset": 2118,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "APA-Campus",
+   "entity_id": "e101",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Einzelne Workshops: Das TU Wien eduLAB bietet einen Workshop zu neuronalen Netzen. Er richtet sich aber an Schulklassen. Dazu kommen kommerzielle Anbieter wie ARS Akademie und APA-Campus.",
+   "url": "https://www.apa-campus.at/de/t/ai",
+   "source": "bulleted",
+   "offset": 2166,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2347,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HTU",
+   "entity_id": "e37",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "HTU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2355,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2465,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EU-Cloud",
+   "entity_id": "e455",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "EU-Cloud",
+   "url": null,
+   "source": "known_entity",
+   "offset": 571,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Das ZID",
+   "entity_id": "e669",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Das ZID",
+   "url": null,
+   "source": "known_entity",
+   "offset": 642,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 657,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/",
+  "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+  "https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+  "https://www.tuwien.at/en/studies/studies/master-programmes/informatics/logic-and-artificial-intelligence",
+  "https://technikum-wien.at/en/programs/master-ai-engineering",
+  "https://jku.at/en/lit-artificial-intelligence-lab/about-us/bachelors-degree-in-artificial-intelligence",
+  "https://edulab.tuwien.ac.at/programme/ki-knn/",
+  "https://ars.at/seminare/ki/",
+  "https://www.apa-campus.at/de/t/ai"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "zid.univie.ac.at",
+  "tuwien.at",
+  "technikum-wien.at",
+  "jku.at",
+  "edulab.tuwien.ac.at",
+  "ars.at",
+  "apa-campus.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Studierendenverein",
+   20
+  ],
+  [
+   "Wien",
+   45
+  ],
+  [
+   "Semester",
+   76
+  ],
+  [
+   "Lernweg",
+   98
+  ],
+  [
+   "Drei Suchläufe",
+   135
+  ],
+  [
+   "Angebote der Hochschulen",
+   160
+  ],
+  [
+   "Einzelworkshops",
+   193
+  ],
+  [
+   "Kurse",
+   226
+  ],
+  [
+   "Dass",
+   243
+  ],
+  [
+   "Verein",
+   266
+  ],
+  [
+   "Kleine Studierendeninitiativen",
+   299
+  ],
+  [
+   "Was",
+   370
+  ],
+  [
+   "Suche",
+   378
+  ],
+  [
+   "Uni Wien",
+   403
+  ],
+  [
+   "Die Uni",
+   415
+  ],
+  [
+   "KI-Tool",
+   434
+  ],
+  [
+   "Es",
+   553
+  ],
+  [
+   "EU-Cloud",
+   571
+  ],
+  [
+   "Inhalte",
+   597
+  ],
+  [
+   "Training",
+   622
+  ],
+  [
+   "Das ZID",
+   642
+  ],
+  [
+   "Infos",
+   658
+  ],
+  [
+   "Arbeitsgruppen",
+   668
+  ],
+  [
+   "KI",
+   759
+  ],
+  [
+   "Beides",
+   763
+  ],
+  [
+   "Werkzeug",
+   778
+  ],
+  [
+   "Beratungsangebot",
+   792
+  ],
+  [
+   "Lernpfad",
+   818
+  ],
+  [
+   "TU Wien",
+   832
+  ],
+  [
+   "Dort",
+   843
+  ],
+  [
+   "TUna",
+   858
+  ],
+  [
+   "KI-Assistent",
+   989
+  ],
+  [
+   "Studierende",
+   1006
+  ],
+  [
+   "Als Studium",
+   1030
+  ],
+  [
+   "Master Logic",
+   1055
+  ],
+  [
+   "Artificial Intelligence",
+   1072
+  ],
+  [
+   "Er",
+   1204
+  ],
+  [
+   "Semester",
+   1216
+  ],
+  [
+   "ECTS",
+   1233
+  ],
+  [
+   "FH Technikum Wien",
+   1268
+  ],
+  [
+   "Der",
+   1289
+  ],
+  [
+   "Master Artificial Intelligence & Data Science",
+   1294
+  ],
+  [
+   "Semester",
+   1408
+  ],
+  [
+   "ECTS",
+   1425
+  ],
+  [
+   "Er",
+   1431
+  ],
+  [
+   "Abendstudium",
+   1443
+  ],
+  [
+   "Englisch",
+   1491
+  ],
+  [
+   "Das",
+   1501
+  ],
+  [
+   "Weg",
+   1528
+  ],
+  [
+   "Studiengang",
+   1542
+  ],
+  [
+   "Verein",
+   1563
+  ],
+  [
+   "JKU Linz",
+   1575
+  ],
+  [
+   "Wiener Standort",
+   1588
+  ],
+  [
+   "Der",
+   1607
+  ],
+  [
+   "JKU-Bachelor",
+   1612
+  ],
+  [
+   "AI",
+   1628
+  ],
+  [
+   "Master",
+   1755
+  ],
+  [
+   "Stream",
+   1779
+  ],
+  [
+   "Wiener Satellitenstandort",
+   1795
+  ],
+  [
+   "Die JKU",
+   1832
+  ],
+  [
+   "Studierendenvertretung",
+   1858
+  ],
+  [
+   "Informatik",
+   1885
+  ],
+  [
+   "KI",
+   1900
+  ],
+  [
+   "Einzelne Workshops",
+   1908
+  ],
+  [
+   "Das",
+   1930
+  ],
+  [
+   "TU Wien",
+   1935
+  ],
+  [
+   "LAB",
+   1946
+  ],
+  [
+   "Workshop",
+   2011
+  ],
+  [
+   "Netzen",
+   2034
+  ],
+  [
+   "Er",
+   2042
+  ],
+  [
+   "Schulklassen",
+   2066
+  ],
+  [
+   "Dazu",
+   2080
+  ],
+  [
+   "Anbieter",
+   2105
+  ],
+  [
+   "ARS Akademie",
+   2119
+  ],
+  [
+   "APA-Campus",
+   2167
+  ],
+  [
+   "Wo",
+   2218
+  ],
+  [
+   "Frag",
+   2250
+  ],
+  [
+   "Studienvertretung Informatik",
+   2263
+  ],
+  [
+   "TU Wien",
+   2299
+  ],
+  [
+   "Uni Wien",
+   2318
+  ],
+  [
+   "ÖH",
+   2347
+  ],
+  [
+   "HTU",
+   2355
+  ],
+  [
+   "Dort",
+   2360
+  ],
+  [
+   "Fachgruppen",
+   2388
+  ],
+  [
+   "Initiativen",
+   2404
+  ],
+  [
+   "Schau",
+   2438
+  ],
+  [
+   "Meetup",
+   2448
+  ],
+  [
+   "Discord",
+   2456
+  ],
+  [
+   "LinkedIn",
+   2465
+  ],
+  [
+   "Instagram",
+   2478
+  ],
+  [
+   "Gruppen",
+   2493
+  ],
+  [
+   "AI Student Club Vienna",
+   2506
+  ],
+  [
+   "Solche Gruppen",
+   2531
+  ],
+  [
+   "Website",
+   2569
+  ],
+  [
+   "Prüf",
+   2581
+  ],
+  [
+   "Hochschulgruppen",
+   2597
+  ],
+  [
+   "Vereinsverzeichnis",
+   2620
+  ],
+  [
+   "Uni",
+   2646
+  ],
+  [
+   "Sag",
+   2657
+  ],
+  [
+   "Hochschule",
+   2682
+  ],
+  [
+   "Englisch",
+   2753
+  ],
+  [
+   "Ordnung",
+   2765
+  ],
+  [
+   "Dann",
+   2778
+  ],
+  [
+   "Wenn",
+   2804
+  ],
+  [
+   "Namen",
+   2816
+  ],
+  [
+   "Vereins",
+   2828
+  ],
+  [
+   "Kopf",
+   2839
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

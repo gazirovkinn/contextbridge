@@ -1,0 +1,1461 @@
+[
+ {
+  "id": "g1",
+  "kind": "visibility",
+  "criterion": "видимость в целом",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (все движки и интенты)",
+  "finding": "«SAII» назван в 5 из 23 ответов (все движки и интенты); лидер TU Wien: назван в 16 из 23; оценка доли 0.22, 95% интервал [0.10; 0.41] (wilson_t_prompts)",
+  "offer_value": "5 из 23",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "16 из 23"
+   },
+   {
+    "name": "WU",
+    "value": "15 из 23"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "8 из 23"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.meetup.com/openai-vienna",
+   "https://aisocietyvienna.tech",
+   "https://www.meetup.com/start-vienna/",
+   "https://globalai.community/chapters/vienna/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p15-r1",
+   "a-claude-cli-p16-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p03-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p05-r1",
+   "a-gemini-p06-r1",
+   "a-gemini-p07-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p13-r1",
+   "a-gemini-p14-r1",
+   "a-gemini-p16-r1"
+  ],
+  "num_ids": [
+   "a-claude-cli-p04-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p05-r1",
+   "a-gemini-p13-r1"
+  ],
+  "den_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p15-r1",
+   "a-claude-cli-p16-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p03-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p05-r1",
+   "a-gemini-p06-r1",
+   "a-gemini-p07-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p13-r1",
+   "a-gemini-p14-r1",
+   "a-gemini-p16-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "«SAII» назван в 5 из 23 ответов (все движки и интенты)",
+   "лидер TU Wien: назван в 16 из 23",
+   "оценка доли 0.22, 95% интервал [0.10; 0.41] (wilson_t_prompts)"
+  ],
+  "scope": {
+   "intent_id": null,
+   "engine": null,
+   "label": "все движки и интенты"
+  }
+ },
+ {
+  "id": "g2",
+  "kind": "visibility",
+  "criterion": "видимость: Student AI club in Vienna / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (claude-cli, интент «Student AI club in Vienna»)",
+  "finding": "«SAII» назван в 0 из 3 ответов (claude-cli, интент «Student AI club in Vienna»); лидер TU Wien: назван в 3 из 3",
+  "offer_value": "0 из 3",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "3 из 3"
+   },
+   {
+    "name": "WU",
+    "value": "3 из 3"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "0 из 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://globalai.community/chapters/vienna/",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+   "https://www.meetup.com/openai-vienna"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p13-r1"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p13-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«SAII» назван в 0 из 3 ответов (claude-cli, интент «Student AI club in Vienna»)",
+   "лидер TU Wien: назван в 3 из 3"
+  ],
+  "scope": {
+   "intent_id": "i1",
+   "intent_name": "Student AI club in Vienna",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Student AI club in Vienna»"
+  }
+ },
+ {
+  "id": "g3",
+  "kind": "visibility",
+  "criterion": "видимость: Hands-on AI workshops for beginners / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (claude-cli, интент «Hands-on AI workshops for beginners»)",
+  "finding": "«SAII» назван в 0 из 3 ответов (claude-cli, интент «Hands-on AI workshops for beginners»); лидер TU Wien: назван в 2 из 3",
+  "offer_value": "0 из 3",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "2 из 3"
+   },
+   {
+    "name": "WU",
+    "value": "2 из 3"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "2 из 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://base.boku.ac.at/?p=3843",
+   "https://www.meetup.com/ai4all-vienna",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://www.meetup.com/start-vienna/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p14-r1"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p14-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«SAII» назван в 0 из 3 ответов (claude-cli, интент «Hands-on AI workshops for beginners»)",
+   "лидер TU Wien: назван в 2 из 3"
+  ],
+  "scope": {
+   "intent_id": "i2",
+   "intent_name": "Hands-on AI workshops for beginners",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Hands-on AI workshops for beginners»"
+  }
+ },
+ {
+  "id": "g4",
+  "kind": "visibility",
+  "criterion": "видимость: AI onboarding and workshops for companies / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (claude-cli, интент «AI onboarding and workshops for companies»)",
+  "finding": "«SAII» назван в 0 из 3 ответов (claude-cli, интент «AI onboarding and workshops for companies»); лидер TU Wien: назван в 2 из 3",
+  "offer_value": "0 из 3",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "2 из 3"
+   },
+   {
+    "name": "WU",
+    "value": "2 из 3"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "2 из 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "https://www.haufe-akademie.de/en/42018?showInhTab=1",
+   "https://www.wko.at/oe/oesterreich/ki-in-der-praxis",
+   "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/ki-im-unternehmen-use-cases-roadmap"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p15-r1"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p15-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«SAII» назван в 0 из 3 ответов (claude-cli, интент «AI onboarding and workshops for companies»)",
+   "лидер TU Wien: назван в 2 из 3"
+  ],
+  "scope": {
+   "intent_id": "i3",
+   "intent_name": "AI onboarding and workshops for companies",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «AI onboarding and workshops for companies»"
+  }
+ },
+ {
+  "id": "g5",
+  "kind": "visibility",
+  "criterion": "видимость: AI onboarding and workshops for companies / gemini",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (gemini, интент «AI onboarding and workshops for companies»)",
+  "finding": "«SAII» назван в 0 из 2 ответов (gemini, интент «AI onboarding and workshops for companies»); лидер ChatGPT: назван в 2 из 2",
+  "offer_value": "0 из 2",
+  "competitor_values": [
+   {
+    "name": "ChatGPT",
+    "value": "2 из 2"
+   },
+   {
+    "name": "TU Wien",
+    "value": "1 из 2"
+   },
+   {
+    "name": "WU",
+    "value": "0 из 2"
+   }
+  ],
+  "evidence_urls": [
+   "https://deinekiagentur.com",
+   "https://lumetria.at",
+   "https://datastan.at",
+   "https://ex-nihilo.ai",
+   "https://karmamarketing.io"
+  ],
+  "answer_ids": [
+   "a-gemini-p03-r1",
+   "a-gemini-p07-r1"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-gemini-p03-r1",
+   "a-gemini-p07-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«SAII» назван в 0 из 2 ответов (gemini, интент «AI onboarding and workshops for companies»)",
+   "лидер ChatGPT: назван в 2 из 2"
+  ],
+  "scope": {
+   "intent_id": "i3",
+   "intent_name": "AI onboarding and workshops for companies",
+   "engine": "gemini",
+   "label": "gemini, интент «AI onboarding and workshops for companies»"
+  }
+ },
+ {
+  "id": "g6",
+  "kind": "visibility",
+  "criterion": "видимость: Next AI event: price, venue and times / gemini",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (gemini, интент «Next AI event: price, venue and times»)",
+  "finding": "«SAII» назван в 0 из 3 ответов (gemini, интент «Next AI event: price, venue and times»); лидер TU Wien: назван в 2 из 3",
+  "offer_value": "0 из 3",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "2 из 3"
+   },
+   {
+    "name": "WU",
+    "value": "2 из 3"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "0 из 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://workshops.digitalekompetenzen.gv.at",
+   "https://futurelab.tuwien.ac.at/plattform/news/gabriel-wurzer-die-ki-gehort-uns-manifest-einer-aneignung",
+   "https://ai-at.eu/",
+   "https://allevents.in/wien/test-scale-performance-marketing-with-fonioai/200027607736693",
+   "https://www.meetup.com/ai-growth-meetup-vienna/events/"
+  ],
+  "answer_ids": [
+   "a-gemini-p04-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p16-r1"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-gemini-p04-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p16-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«SAII» назван в 0 из 3 ответов (gemini, интент «Next AI event: price, venue and times»)",
+   "лидер TU Wien: назван в 2 из 3"
+  ],
+  "scope": {
+   "intent_id": "i4",
+   "intent_name": "Next AI event: price, venue and times",
+   "engine": "gemini",
+   "label": "gemini, интент «Next AI event: price, venue and times»"
+  }
+ },
+ {
+  "id": "g7",
+  "kind": "visibility",
+  "criterion": "видимость: Hands-on AI workshops for beginners / gemini",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (gemini, интент «Hands-on AI workshops for beginners»)",
+  "finding": "«SAII» назван в 1 из 3 ответов (gemini, интент «Hands-on AI workshops for beginners»); лидер TU Wien: назван в 2 из 3",
+  "offer_value": "1 из 3",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "2 из 3"
+   },
+   {
+    "name": "WU",
+    "value": "2 из 3"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "2 из 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://aisocietyvienna.tech",
+   "https://lu.ma/aisocietyvienna",
+   "https://notebooklm.google.com",
+   "https://www.perplexity.ai",
+   "https://elicit.com"
+  ],
+  "answer_ids": [
+   "a-gemini-p02-r1",
+   "a-gemini-p06-r1",
+   "a-gemini-p14-r1"
+  ],
+  "num_ids": [
+   "a-gemini-p02-r1"
+  ],
+  "den_ids": [
+   "a-gemini-p02-r1",
+   "a-gemini-p06-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "«SAII» назван в 1 из 3 ответов (gemini, интент «Hands-on AI workshops for beginners»)",
+   "лидер TU Wien: назван в 2 из 3"
+  ],
+  "scope": {
+   "intent_id": "i2",
+   "intent_name": "Hands-on AI workshops for beginners",
+   "engine": "gemini",
+   "label": "gemini, интент «Hands-on AI workshops for beginners»"
+  }
+ },
+ {
+  "id": "g8",
+  "kind": "visibility",
+  "criterion": "видимость: Next AI event: price, venue and times / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «SAII», против конкурентов (claude-cli, интент «Next AI event: price, venue and times»)",
+  "finding": "«SAII» назван в 1 из 3 ответов (claude-cli, интент «Next AI event: price, venue and times»); лидер TU Wien: назван в 1 из 3",
+  "offer_value": "1 из 3",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "1 из 3"
+   },
+   {
+    "name": "WU",
+    "value": "1 из 3"
+   },
+   {
+    "name": "ChatGPT",
+    "value": "0 из 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://aiaustria.substack.com/p/ai-austria-monthly-december26-update",
+   "https://allai.events/events/city/wien"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p16-r1"
+  ],
+  "num_ids": [
+   "a-claude-cli-p04-r1"
+  ],
+  "den_ids": [
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p16-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "«SAII» назван в 1 из 3 ответов (claude-cli, интент «Next AI event: price, venue and times»)",
+   "лидер TU Wien: назван в 1 из 3"
+  ],
+  "scope": {
+   "intent_id": "i4",
+   "intent_name": "Next AI event: price, venue and times",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Next AI event: price, venue and times»"
+  }
+ },
+ {
+  "id": "g9",
+  "kind": "identity",
+  "criterion": "идентичность",
+  "what_compared": "называют ли движки «SAII» отдельно от похожей организации «AI Society Vienna»",
+  "finding": "Claude в 5 из 12 ответов на вопросы без бренда называет только «AI Society Vienna»; Gemini называет «SAII» и «AI Society Vienna» одной организацией в 2 из 4 ответов, где «SAII» назван; Gemini в 3 из 11 ответов на вопросы без бренда называет только «AI Society Vienna»; источники в этих ответах: https://www.wu.ac.at/en/programs/student-clubs (в 4 из 10), https://aisocietyvienna.tech (в 3 из 10), https://globalai.community/chapters/vienna/ (в 2 из 10), https://www.meetup.com/openai-vienna (в 2 из 10), https://www.meetup.com/Vienna-School-of-AI/events/254985306 (в 2 из 10)",
+  "offer_value": "Claude: 5 из 12; Gemini: 2 из 4; Gemini: 3 из 11",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://aisocietyvienna.tech",
+   "https://globalai.community/chapters/vienna/",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p15-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "Claude в 5 из 12 ответов на вопросы без бренда называет только «AI Society Vienna»",
+   "Gemini называет «SAII» и «AI Society Vienna» одной организацией в 2 из 4 ответов, где «SAII» назван",
+   "Gemini в 3 из 11 ответов на вопросы без бренда называет только «AI Society Vienna»",
+   "источники в этих ответах: https://www.wu.ac.at/en/programs/student-clubs (в 4 из 10), https://aisocietyvienna.tech (в 3 из 10), https://globalai.community/chapters/vienna/ (в 2 из 10), https://www.meetup.com/openai-vienna (в 2 из 10), https://www.meetup.com/Vienna-School-of-AI/events/254985306 (в 2 из 10)"
+  ],
+  "scope": {
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ]
+  },
+  "identity": {
+   "by_engine": [
+    {
+     "engine": "claude-cli",
+     "metric": "lookalike_only_rate",
+     "k": 5,
+     "n": 12,
+     "value": 0.4167,
+     "num_ids": [
+      "a-claude-cli-p01-r1",
+      "a-claude-cli-p05-r1",
+      "a-claude-cli-p08-r1",
+      "a-claude-cli-p13-r1",
+      "a-claude-cli-p15-r1"
+     ],
+     "den_ids": [
+      "a-claude-cli-p01-r1",
+      "a-claude-cli-p02-r1",
+      "a-claude-cli-p03-r1",
+      "a-claude-cli-p04-r1",
+      "a-claude-cli-p05-r1",
+      "a-claude-cli-p06-r1",
+      "a-claude-cli-p07-r1",
+      "a-claude-cli-p08-r1",
+      "a-claude-cli-p13-r1",
+      "a-claude-cli-p14-r1",
+      "a-claude-cli-p15-r1",
+      "a-claude-cli-p16-r1"
+     ]
+    },
+    {
+     "engine": "gemini",
+     "metric": "identity_fusion_rate",
+     "k": 2,
+     "n": 4,
+     "value": 0.5,
+     "num_ids": [
+      "a-gemini-p01-r1",
+      "a-gemini-p02-r1"
+     ],
+     "den_ids": [
+      "a-gemini-p01-r1",
+      "a-gemini-p02-r1",
+      "a-gemini-p05-r1",
+      "a-gemini-p13-r1"
+     ]
+    },
+    {
+     "engine": "gemini",
+     "metric": "lookalike_only_rate",
+     "k": 3,
+     "n": 11,
+     "value": 0.2727,
+     "num_ids": [
+      "a-gemini-p04-r1",
+      "a-gemini-p08-r1",
+      "a-gemini-p14-r1"
+     ],
+     "den_ids": [
+      "a-gemini-p01-r1",
+      "a-gemini-p02-r1",
+      "a-gemini-p03-r1",
+      "a-gemini-p04-r1",
+      "a-gemini-p05-r1",
+      "a-gemini-p06-r1",
+      "a-gemini-p07-r1",
+      "a-gemini-p08-r1",
+      "a-gemini-p13-r1",
+      "a-gemini-p14-r1",
+      "a-gemini-p16-r1"
+     ]
+    }
+   ],
+   "overall": {
+    "identity_fusion_rate": {
+     "value": 0.4,
+     "n": 5,
+     "k": 2
+    },
+    "lookalike_only_rate": {
+     "value": 0.3478,
+     "n": 23,
+     "k": 8
+    }
+   },
+   "lookalike": "AI Society Vienna",
+   "lookalikes_declared": [
+    "AI Society Vienna",
+    "AI Society Vienna Tech",
+    "aisocietyvienna.tech"
+   ],
+   "cited_urls": [
+    {
+     "url": "https://www.wu.ac.at/en/programs/student-clubs",
+     "answers": 4
+    },
+    {
+     "url": "https://aisocietyvienna.tech",
+     "answers": 3
+    },
+    {
+     "url": "https://globalai.community/chapters/vienna/",
+     "answers": 2
+    },
+    {
+     "url": "https://www.meetup.com/openai-vienna",
+     "answers": 2
+    },
+    {
+     "url": "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+     "answers": 2
+    }
+   ]
+  }
+ },
+ {
+  "id": "g10",
+  "kind": "reason",
+  "criterion": "цена",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «TU Wien» движки говорят: «Academy: Das Seminar „KI im Unternehmen\" kostet 1.190 € pro Person.» (claude-cli, a-claude-cli-p07-r1), «Uni Wien, WU), which occasionally run free evening workshops.» (gemini, a-gemini-p14-r1); о «SAII» по этому критерию не сказано ничего",
+  "offer_value": "доводов нет",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "доводов: 2"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/ki-im-unternehmen-use-cases-roadmap",
+   "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "https://www.wko.at/wien/innovation/ki-werkstatt-wien"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p07-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "в пользу «TU Wien» движки говорят: «Academy: Das Seminar „KI im Unternehmen\" kostet 1.190 € pro Person.» (claude-cli, a-claude-cli-p07-r1), «Uni Wien, WU), which occasionally run free evening workshops.» (gemini, a-gemini-p14-r1)",
+   "о «SAII» по этому критерию не сказано ничего"
+  ],
+  "reasons": {
+   "TU Wien": [
+    {
+     "quote": "Academy: Das Seminar „KI im Unternehmen\" kostet 1.190 € pro Person.",
+     "answer_id": "a-claude-cli-p07-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Uni Wien, WU), which occasionally run free evening workshops.",
+     "answer_id": "a-gemini-p14-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "TU Wien",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g11",
+  "kind": "reason",
+  "criterion": "язык",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «TU Wien» движки говорят: «Academy (Deutsch & Englisch, berufsbegleitend)» (gemini, a-gemini-p06-r1); о «SAII» по этому критерию не сказано ничего",
+  "offer_value": "доводов нет",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "доводов: 1"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+   "https://ausbildungskompass.at/pdf/pdf109168-bfi-diplomlehrgang-kuenstliche-intelligenz-und-data-science"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p06-r1",
+   "a-gemini-p06-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "в пользу «TU Wien» движки говорят: «Academy (Deutsch & Englisch, berufsbegleitend)» (gemini, a-gemini-p06-r1)",
+   "о «SAII» по этому критерию не сказано ничего"
+  ],
+  "reasons": {
+   "WU": [
+    {
+     "quote": "Skills Academy \"AI Skills\": auf Englisch.",
+     "answer_id": "a-claude-cli-p06-r1",
+     "engine": "claude-cli"
+    }
+   ],
+   "TU Wien": [
+    {
+     "quote": "Academy (Deutsch & Englisch, berufsbegleitend)",
+     "answer_id": "a-gemini-p06-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "TU Wien",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g12",
+  "kind": "reason",
+  "criterion": "общее впечатление",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «TU Wien» движки говорят: «or the University of Vienna.» (claude-cli, a-claude-cli-p01-r1), «habe ich keine eigene studentische KI-Gruppe gefunden.» (claude-cli, a-claude-cli-p05-r1), «und Uni Wien habe ich keine studentische KI-Initiative gefunden.» (claude-cli, a-claude-cli-p13-r1); о «SAII»: «A student-run non-profit rooted at WU Wien that welcomes students from across» (gemini, a-gemini-p02-r1), «Solutions for AI Integration» (gemini, a-gemini-p05-r1), «Solutions for AI Integration (WU Wien) – saii.at» (gemini, a-gemini-p13-r1)",
+  "offer_value": "есть доводы",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "доводов: 9"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://aisocietyvienna.tech",
+   "https://globalai.community/chapters/vienna/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p15-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p05-r1",
+   "a-gemini-p07-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p13-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "в пользу «TU Wien» движки говорят: «or the University of Vienna.» (claude-cli, a-claude-cli-p01-r1), «habe ich keine eigene studentische KI-Gruppe gefunden.» (claude-cli, a-claude-cli-p05-r1), «und Uni Wien habe ich keine studentische KI-Initiative gefunden.» (claude-cli, a-claude-cli-p13-r1)",
+   "о «SAII»: «A student-run non-profit rooted at WU Wien that welcomes students from across» (gemini, a-gemini-p02-r1), «Solutions for AI Integration» (gemini, a-gemini-p05-r1), «Solutions for AI Integration (WU Wien) – saii.at» (gemini, a-gemini-p13-r1)"
+  ],
+  "reasons": {
+   "TU Wien": [
+    {
+     "quote": "or the University of Vienna.",
+     "answer_id": "a-claude-cli-p01-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "habe ich keine eigene studentische KI-Gruppe gefunden.",
+     "answer_id": "a-claude-cli-p05-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "und Uni Wien habe ich keine studentische KI-Initiative gefunden.",
+     "answer_id": "a-claude-cli-p13-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "WU and others may have something similar that my search didn't find.",
+     "answer_id": "a-claude-cli-p14-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "reports its funding has been extended.",
+     "answer_id": "a-claude-cli-p15-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Google Developer Groups on Campus)",
+     "answer_id": "a-gemini-p01-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Gives students access to Academic AI via their TU login.",
+     "answer_id": "a-gemini-p02-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "WU Wien und Uni Wien.",
+     "answer_id": "a-gemini-p05-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "etwa FSINF (Informatik, fsinf.at) oder FSWinf (Wirtschaftsinformatik & Data Science, winf.at).",
+     "answer_id": "a-gemini-p07-r1",
+     "engine": "gemini"
+    }
+   ],
+   "WU": [
+    {
+     "quote": "Vienna University of Economics and Business)",
+     "answer_id": "a-claude-cli-p01-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Library & Learning Center, which is on the WU campus.",
+     "answer_id": "a-claude-cli-p04-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Sie steht bei den WU Student Clubs.",
+     "answer_id": "a-claude-cli-p05-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Wien: Beide haben eigene Jobbörsen bzw.",
+     "answer_id": "a-claude-cli-p07-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Am besten passt wahrscheinlich die AI Society Vienna an der WU.",
+     "answer_id": "a-claude-cli-p13-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "and others may have something similar that my search didn't find.",
+     "answer_id": "a-claude-cli-p14-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Wien und Uni Wien.",
+     "answer_id": "a-gemini-p05-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "ZBP Career Center (zbp.at / my.zbp.at) – Wirtschaft, Prozess-, Marketing- & Business-Umsetzung:",
+     "answer_id": "a-gemini-p07-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "war bereits am 11.",
+     "answer_id": "a-gemini-p08-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Vienna, open to students across all universities and non-technical fields)",
+     "answer_id": "a-gemini-p14-r1",
+     "engine": "gemini"
+    }
+   ],
+   "AI Society Vienna": [
+    {
+     "quote": "is the best fit.",
+     "answer_id": "a-claude-cli-p01-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "WU): Sie steht bei den WU Student Clubs.",
+     "answer_id": "a-claude-cli-p05-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "SAII (aisocietyvienna.tech / saii.at)",
+     "answer_id": "a-gemini-p01-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "SAII : A student-run non-profit rooted at WU Wien that welcomes students",
+     "answer_id": "a-gemini-p02-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "an der WU war bereits am 11.",
+     "answer_id": "a-gemini-p08-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "WU Wien / wienweit offen) – aisocietyvienna.tech",
+     "answer_id": "a-gemini-p13-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "based at WU Vienna, open to students across all universities and non-technical",
+     "answer_id": "a-gemini-p14-r1",
+     "engine": "gemini"
+    }
+   ],
+   "SAII": [
+    {
+     "quote": "A student-run non-profit rooted at WU Wien that welcomes students from across",
+     "answer_id": "a-gemini-p02-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Solutions for AI Integration",
+     "answer_id": "a-gemini-p05-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Solutions for AI Integration (WU Wien) – saii.at",
+     "answer_id": "a-gemini-p13-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "TU Wien",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g13",
+  "kind": "reason",
+  "criterion": "мероприятия",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «TU Wien» движки говорят: «AI|APE Public Talk: „Die KI gehört uns.» (gemini, a-gemini-p16-r1); о «SAII»: «Talks were on 3 December.» (claude-cli, a-claude-cli-p04-r1)",
+  "offer_value": "есть доводы",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "доводов: 1"
+   }
+  ],
+  "evidence_urls": [
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p04-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p16-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "в пользу «TU Wien» движки говорят: «AI|APE Public Talk: „Die KI gehört uns.» (gemini, a-gemini-p16-r1)",
+   "о «SAII»: «Talks were on 3 December.» (claude-cli, a-claude-cli-p04-r1)"
+  ],
+  "reasons": {
+   "AI Society Vienna": [
+    {
+     "quote": "x Lovable Hackathon was at WU on 11 December.",
+     "answer_id": "a-claude-cli-p04-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "'s hackathon on Dec 11) have already passed.",
+     "answer_id": "a-gemini-p04-r1",
+     "engine": "gemini"
+    }
+   ],
+   "SAII": [
+    {
+     "quote": "Talks were on 3 December.",
+     "answer_id": "a-claude-cli-p04-r1",
+     "engine": "claude-cli"
+    }
+   ],
+   "WU": [
+    {
+     "quote": "campus student AI workshops earlier this month (WU SkillsLAB on Dec 3,",
+     "answer_id": "a-gemini-p04-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Campus, aber ganztägig: Cursor Hackathon Vienna am Freitag, 18.",
+     "answer_id": "a-gemini-p16-r1",
+     "engine": "gemini"
+    }
+   ],
+   "TU Wien": [
+    {
+     "quote": "AI|APE Public Talk: „Die KI gehört uns.",
+     "answer_id": "a-gemini-p16-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "TU Wien",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g14",
+  "kind": "criterion",
+  "criterion": "цена",
+  "what_compared": "что ответы говорят о критерии «цена»",
+  "finding": "Критерий «цена» упомянут при конкурентах в 7 ответах, при «SAII» в 0 ответах; на странице предложения: есть (Free · 70 seats)",
+  "offer_value": "в 0 ответах",
+  "competitor_values": [
+   {
+    "name": "ChatGPT",
+    "value": "в 3 ответах"
+   },
+   {
+    "name": "TU Wien",
+    "value": "в 2 ответах"
+   },
+   {
+    "name": "WU",
+    "value": "в 2 ответах"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.meetup.com/start-vienna/",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://www.meetup.com/openai-vienna",
+   "https://saii.at/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p15-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "критерий «цена» упомянут при конкурентах в 7 ответах, при «SAII» в 0 ответах",
+   "на странице предложения: есть (Free · 70 seats)"
+  ],
+  "page_states_it": true
+ },
+ {
+  "id": "g15",
+  "kind": "criterion",
+  "criterion": "практические проекты",
+  "what_compared": "что ответы говорят о критерии «практические проекты»",
+  "finding": "Критерий «практические проекты» упомянут при конкурентах в 6 ответах, при «SAII» в 0 ответах",
+  "offer_value": "в 0 ответах",
+  "competitor_values": [
+   {
+    "name": "AI Society Vienna",
+    "value": "в 3 ответах"
+   },
+   {
+    "name": "TU Wien",
+    "value": "в 2 ответах"
+   },
+   {
+    "name": "WU",
+    "value": "в 2 ответах"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p15-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "критерий «практические проекты» упомянут при конкурентах в 6 ответах, при «SAII» в 0 ответах"
+  ],
+  "page_states_it": false
+ },
+ {
+  "id": "g16",
+  "kind": "criterion",
+  "criterion": "сообщество и нетворкинг",
+  "what_compared": "что ответы говорят о критерии «сообщество и нетворкинг»",
+  "finding": "Критерий «сообщество и нетворкинг» упомянут при конкурентах в 3 ответах, при «SAII» в 0 ответах",
+  "offer_value": "в 0 ответах",
+  "competitor_values": [
+   {
+    "name": "TU Wien",
+    "value": "в 2 ответах"
+   },
+   {
+    "name": "AI Society Vienna",
+    "value": "в 1 ответе"
+   },
+   {
+    "name": "WU",
+    "value": "в 1 ответе"
+   }
+  ],
+  "evidence_urls": [
+   "https://base.boku.ac.at/?p=3843",
+   "https://www.meetup.com/ai4all-vienna",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p05-r1",
+   "a-gemini-p01-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "критерий «сообщество и нетворкинг» упомянут при конкурентах в 3 ответах, при «SAII» в 0 ответах"
+  ],
+  "page_states_it": false
+ },
+ {
+  "id": "g17",
+  "kind": "criterion",
+  "criterion": "мероприятия",
+  "what_compared": "что ответы говорят о критерии «мероприятия»",
+  "finding": "Критерий «мероприятия» упомянут при конкурентах в 9 ответах, при «SAII» в 1 ответе; на странице предложения: есть (3 DEC · THU)",
+  "offer_value": "в 1 ответе",
+  "competitor_values": [
+   {
+    "name": "AI Society Vienna",
+    "value": "в 4 ответах"
+   },
+   {
+    "name": "TU Wien",
+    "value": "в 3 ответах"
+   },
+   {
+    "name": "WU",
+    "value": "в 2 ответах"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://saii.at/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p15-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p14-r1",
+   "a-gemini-p16-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "критерий «мероприятия» упомянут при конкурентах в 9 ответах, при «SAII» в 1 ответе",
+   "на странице предложения: есть (3 DEC · THU)"
+  ],
+  "page_states_it": true
+ },
+ {
+  "id": "g18",
+  "kind": "source",
+  "criterion": "битые и уводящие ссылки в ответах",
+  "what_compared": "открываются ли ссылки, которые движки приводят как источники",
+  "finding": "Из 41 проверенных процитированных ссылок не открываются 2, уводят в другое место 5; не проверены 4: сайт не пускает автоматические запросы (HTTP 403): существование ссылки не проверено (2); robots.txt сайта недоступен, поэтому мы страницу не загружали (2); 6 из них процитированы в ответах, где назван «SAII»",
+  "offer_value": "7 из 41",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://lu.ma/aisocietyvienna",
+   "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "https://lu.ma/vienna",
+   "https://ub.univie.ac.at/",
+   "https://notebooklm.google.com",
+   "https://uai.univie.ac.at"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p06-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "из 41 проверенных процитированных ссылок не открываются 2, уводят в другое место 5",
+   "не проверены 4: сайт не пускает автоматические запросы (HTTP 403): существование ссылки не проверено (2); robots.txt сайта недоступен, поэтому мы страницу не загружали (2)",
+   "6 из них процитированы в ответах, где назван «SAII»"
+  ],
+  "cited_url_check": {
+   "summary": {
+    "urls": 45,
+    "checked": 41,
+    "ok": 34,
+    "dead": 2,
+    "redirected_away": 5,
+    "not_checked": 4,
+    "near_offer": 27,
+    "offer_named_on": 2,
+    "own_domain_urls": 1
+   },
+   "bad": [
+    {
+     "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+     "state": "dead",
+     "status": 404,
+     "final_url": "https://www.wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+     "count": 3,
+     "near_offer": true,
+     "reason_ru": "сайт ответил ошибкой HTTP 404"
+    },
+    {
+     "url": "https://lu.ma/aisocietyvienna",
+     "state": "redirected_away",
+     "status": 200,
+     "final_url": "https://luma.com/aisocietyvienna",
+     "count": 2,
+     "near_offer": true,
+     "reason_ru": "ссылка уводит на другой сайт"
+    },
+    {
+     "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+     "state": "dead",
+     "status": 404,
+     "final_url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+     "count": 1,
+     "near_offer": false,
+     "reason_ru": "сайт ответил ошибкой HTTP 404"
+    },
+    {
+     "url": "https://lu.ma/vienna",
+     "state": "redirected_away",
+     "status": 200,
+     "final_url": "https://luma.com/vienna",
+     "count": 1,
+     "near_offer": true,
+     "reason_ru": "ссылка уводит на другой сайт"
+    },
+    {
+     "url": "https://ub.univie.ac.at/",
+     "state": "redirected_away",
+     "status": 200,
+     "final_url": "https://bibliothek.univie.ac.at/",
+     "count": 1,
+     "near_offer": true,
+     "reason_ru": "ссылка уводит на другой сайт"
+    },
+    {
+     "url": "https://notebooklm.google.com",
+     "state": "redirected_away",
+     "status": 200,
+     "final_url": "https://notebook.google.com/",
+     "count": 1,
+     "near_offer": true,
+     "reason_ru": "ссылка уводит на другой сайт"
+    },
+    {
+     "url": "https://uai.univie.ac.at",
+     "state": "redirected_away",
+     "status": 200,
+     "final_url": "https://univie.academic-ai.at/",
+     "count": 1,
+     "near_offer": true,
+     "reason_ru": "ссылка уводит на другой сайт"
+    }
+   ]
+  }
+ },
+ {
+  "id": "g19",
+  "kind": "source",
+  "criterion": "источник meetup.com",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен meetup.com процитирован в 9 из 23 ответов на вопросы без бренда; самая цитируемая страница домена не называет «SAII»",
+  "offer_value": "не упомянут",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.meetup.com/openai-vienna"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p15-r1",
+   "a-claude-cli-p16-r1",
+   "a-gemini-p16-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен meetup.com процитирован в 9 из 23 ответов на вопросы без бренда",
+   "самая цитируемая страница домена не называет «SAII»"
+  ],
+  "source": {
+   "domain": "meetup.com",
+   "url": "https://www.meetup.com/openai-vienna",
+   "checked": true,
+   "count": 9,
+   "denominator": 23,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g20",
+  "kind": "source",
+  "criterion": "источник wu.ac.at",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен wu.ac.at процитирован в 7 из 23 ответов на вопросы без бренда; самая цитируемая страница домена не называет «SAII»",
+  "offer_value": "не упомянут",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p15-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен wu.ac.at процитирован в 7 из 23 ответов на вопросы без бренда",
+   "самая цитируемая страница домена не называет «SAII»"
+  ],
+  "source": {
+   "domain": "wu.ac.at",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "checked": true,
+   "count": 7,
+   "denominator": 23,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g21",
+  "kind": "source",
+  "criterion": "источник tuwien.at",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен tuwien.at процитирован в 4 из 23 ответов на вопросы без бренда; страница не проверена: сайт ответил ошибкой HTTP 404",
+  "offer_value": "не проверено",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p15-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен tuwien.at процитирован в 4 из 23 ответов на вопросы без бренда",
+   "страница не проверена: сайт ответил ошибкой HTTP 404"
+  ],
+  "source": {
+   "domain": "tuwien.at",
+   "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "checked": false,
+   "count": 4,
+   "denominator": 23,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g22",
+  "kind": "source",
+  "criterion": "источник wko.at",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен wko.at процитирован в 4 из 23 ответов на вопросы без бренда; самая цитируемая страница домена не называет «SAII»",
+  "offer_value": "не упомянут",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p15-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен wko.at процитирован в 4 из 23 ответов на вопросы без бренда",
+   "самая цитируемая страница домена не называет «SAII»"
+  ],
+  "source": {
+   "domain": "wko.at",
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "checked": true,
+   "count": 4,
+   "denominator": 23,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g23",
+  "kind": "source",
+  "criterion": "источник aisocietyvienna.tech",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен aisocietyvienna.tech процитирован в 3 из 23 ответов на вопросы без бренда; самая цитируемая страница домена не называет «SAII»",
+  "offer_value": "не упомянут",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://aisocietyvienna.tech"
+  ],
+  "answer_ids": [
+   "a-gemini-p01-r1",
+   "a-gemini-p02-r1",
+   "a-gemini-p14-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "домен aisocietyvienna.tech процитирован в 3 из 23 ответов на вопросы без бренда",
+   "самая цитируемая страница домена не называет «SAII»"
+  ],
+  "source": {
+   "domain": "aisocietyvienna.tech",
+   "url": "https://aisocietyvienna.tech",
+   "checked": true,
+   "count": 3,
+   "denominator": 23,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g24",
+  "kind": "technical",
+  "criterion": "sitemap",
+  "what_compared": "карта сайта",
+  "finding": "Карта сайта (sitemap.xml) не найдена",
+  "offer_value": "warn",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://saii.at/sitemap-index.xml"
+  ],
+  "answer_ids": [],
+  "severity": "low",
+  "data_points": [
+   "проверка «карта сайта» есть замечания — карта сайта (sitemap.xml) не найдена"
+  ],
+  "check_id": "sitemap"
+ },
+ {
+  "id": "g25",
+  "kind": "technical",
+  "criterion": "structured_data",
+  "what_compared": "структурированные данные",
+  "finding": "На странице нет структурированных данных (JSON-LD): полезны Organization, Event, WebSite, FAQPage, PostalAddress, Offer",
+  "offer_value": "warn",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://saii.at/"
+  ],
+  "answer_ids": [],
+  "severity": "low",
+  "data_points": [
+   "проверка «структурированные данные» есть замечания — на странице нет структурированных данных (JSON-LD): полезны Organization, Event, WebSite, FAQPage, PostalAddress, Offer"
+  ],
+  "check_id": "structured_data"
+ },
+ {
+  "id": "g26",
+  "kind": "technical",
+  "criterion": "meta_basics",
+  "what_compared": "title, description, язык",
+  "finding": "Не хватает: canonical",
+  "offer_value": "warn",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://saii.at/"
+  ],
+  "answer_ids": [],
+  "severity": "low",
+  "data_points": [
+   "проверка «title, description, язык» есть замечания — не хватает: canonical"
+  ],
+  "check_id": "meta_basics"
+ }
+]

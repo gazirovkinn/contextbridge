@@ -1,0 +1,46 @@
+{
+ "answer_id": "a-gemini-p36-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p36",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T00:03:53+00:00",
+ "seconds": 133.085,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien demnächst eine KI-Veranstaltung für Studierende, bei der man ohne Vorkenntnisse mitmachen kann? Ich möchte vorher wissen, in welcher Sprache sie stattfindet und wie man sich anmeldet.",
+ "raw_text": "Ja, in Wien gibt es sowohl **ganz kurzfristig** einen offenen Einsteiger-Workshop als auch **im Jänner 2027** mehrere speziell auf Studierende zugeschnittene KI-Workshops ohne Vorkenntnisse:\n\n---\n\n### 1. Sehr zeitnah (offen für Studierende & Einsteiger*innen): *AI Workshop for Beginners in Vienna: try AI on your own work*\nEin praxisnaher Abend-Workshop des *NoCrastination Club*, der ausdrücklich ohne technisches Vorwissen und Fachjargon auskommt (eigenen Laptop mit WLAN/Ladegerät und eine konkrete Aufgabe aus Studium, Arbeit oder Alltag mitbringen).\n\n* **Wann:** Dienstag, **15. Dezember 2026**, 18:00–21:00 Uhr\n* **Wo:** Jaz in the City Vienna, Windmühlgasse 28, 1060 Wien\n* **Kosten:** Kostenlos\n* **Sprache:** **Englisch**\n* **Anmeldung:** Vorab online über **Luma**, **Eventbrite**, **AllEvents** oder direkt über `nocrastination.app` (Suche nach *„AI Workshop for Beginners in Vienna: try AI on your own work“*).\n\n---\n\n### 2. Speziell für Studierende (Universität Wien / *u:rise* & *ub:skills*)\nIm Rahmen der *ub:skills Workshop Weeks* (18.–22. Jänner 2027) und des *AI Literacy*-Programms der Universität Wien finden am **20. Jänner 2027** mehrere Einführungs- und Grundlagenworkshops für Studierende aller Fachrichtungen statt:\n\n| Veranstaltung | Datum & Uhrzeit | Format / Ort | Sprache |\n| :--- | :--- | :--- | :--- |\n| **AI in Your Studies: Focus on Data Protection, Law & Ethics** | 20.01.2027, 10:30–12:30 Uhr | Vor Ort (FB Biologie) | **Englisch** |\n| **KI im Studium, aber richtig! Rechtliche Grundlagen und Zitierregeln** | 20.01.2027, 12:00–14:00 Uhr | Vor Ort (FB Kunstgeschichte Teaching Library) | **Deutsch** |\n| **Erste Schritte in u:ai** *(Einführung in die Uni-Wien-KI-Plattform)* | 20.01.2027, 14:00–15:30 Uhr | Online | **Deutsch** |\n| **KI im Studienalltag: Datenschutz, Recht & Ethik im Fokus** | 20.01.2027, 14:30–16:30 Uhr | Vor Ort (FB Biologie) | **Deutsch** |\n\n* **Vorkenntnisse:** Für diese Einstiegs- und Grundlagenformate sind keine besonderen KI-Vorkenntnisse nötig.\n* **Anmeldung:** Über das Portal **[u:rise](https://urise.univie.ac.at/)**.\n  * **Studierende der Universität Wien** melden sich mit ihrem **u:account** an (für *„Erste Schritte in u:ai“* ist ein aktiver u:account erforderlich).\n  * **Studierende anderer Hochschulen / Externe:** Auf u:rise lässt sich ein **Gastkonto** erstellen, über das ausgewählte Angebote je nach Zielgruppe und Verfügbarkeit buchbar sind – prüfe beim gewünschten Termin im Kurs-Eintrag, ob er für Gastkonten freigeschaltet ist.\n\n---\n\n### 3. Weitere laufende Anlaufstellen in Wien (ohne Vorkenntnisse)\n* **Kostenlose „Digital Überall“-KI-Workshops (Bund / OeAD):** In Wien laufen im Zeitraum 2026/2027 regelmäßig ca. 3-stündige, kostenlose Einsteiger-Workshops (z. B. zu KI im Alltag und Prompting, auch spezielle *„She goes AI“*-Termine). Termine und direkte Anmeldung findest du unter **[workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at/)** (Filter: *Wien* + *Künstliche Intelligenz*).\n* **AI Society Vienna (studentische Initiative an der WU Wien):** Organisiert regelmäßig kostenlose, anfängerfreundliche Workshops (auch ohne Programmierkenntnisse) und Speaker Nights für Studierende aller Studienrichtungen. Neue Termine und Luma-Anmeldelinks werden auf **[aisocietyvienna.tech](https://aisocietyvienna.tech)** veröffentlicht.\n\n*(Hinweis zum **Cursor Hackathon Vienna** am 18. Dezember 2026 im WU Library & Learning Center, auf Englisch, Anmeldung über Luma: Dieser richtet sich zwar auch an Studierende, ist als 6-stündiger Build-Hackathon für KI-Agenten aber eher für Teilnehmende gedacht, die im Team direkt programmieren/bauen möchten, und kein reiner Anfängerkurs.)*",
+ "citations": [
+  {
+   "url": "https://urise.univie.ac.at/",
+   "title": "u:rise"
+  },
+  {
+   "url": "https://workshops.digitalekompetenzen.gv.at/",
+   "title": "workshops.digitalekompetenzen.gv.at"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  }
+ ],
+ "usage": {
+  "input_tokens": 76003,
+  "output_tokens": 10458,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 131.048665,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

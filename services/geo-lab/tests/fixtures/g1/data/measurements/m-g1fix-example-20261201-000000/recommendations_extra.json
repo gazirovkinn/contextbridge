@@ -1,0 +1,30 @@
+{
+ "dont_first": [
+  {
+   "rank": 1,
+   "action": "Do not spend time on llms.txt",
+   "rec_id": "rec-2",
+   "expected_effect": "no measurable effect expected",
+   "experiments": [
+    {
+     "source": "Published experiment B",
+     "url": "https://example.org/b",
+     "result": "No measurable effect"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "action": "Do not make separate .md copies of pages for AI",
+   "rec_id": null,
+   "expected_effect": "no measurable effect expected",
+   "experiments": [
+    {
+     "source": "Published experiment C",
+     "url": "https://example.org/c",
+     "result": "No measurable effect"
+    }
+   ]
+  }
+ ]
+}

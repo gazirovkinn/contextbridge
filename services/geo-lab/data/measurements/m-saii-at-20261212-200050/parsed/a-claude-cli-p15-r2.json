@@ -1,0 +1,494 @@
+{
+ "answer_id": "a-claude-cli-p15-r2",
+ "prompt_id": "p15",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "TÜV Austria Akademie",
+   "entity_id": "e305",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TÜV Austria Akademie | €750 net per person for a public Copilot/ChatGPT seminar | Only sensible for small groups. They also take in-house requests.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "source": "table",
+   "offset": 1141,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ETC Wien",
+   "entity_id": "e72",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ETC Wien (AIBIZ) | €825 excl. VAT per person for a one-day public course | Same: it works for a few people, not a whole firm.",
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27629603/",
+   "source": "table",
+   "offset": 1404,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is a WU student club that runs hands-on workshops and speaker nights. Its page doesn't mention internships, but it's a natural place to ask.",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "bulleted",
+   "offset": 1775,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run nonprofit with members from WU, TU Wien, the University of Vienna and FH Technikum. It connects students with companies.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 1990,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run nonprofit with members from WU, TU Wien, the University of Vienna and FH Technikum. It connects students with companies.",
+   "url": null,
+   "source": "prose",
+   "offset": 2094,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run nonprofit with members from WU, TU Wien, the University of Vienna and FH Technikum. It connects students with companies.",
+   "url": null,
+   "source": "prose",
+   "offset": 2098,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum",
+   "entity_id": "e7",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run nonprofit with members from WU, TU Wien, the University of Vienna and FH Technikum. It connects students with companies.",
+   "url": null,
+   "source": "prose",
+   "offset": 2136,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien AI Engineering master's",
+   "entity_id": "e306",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "I found no dedicated student AI club at TU Wien. The FH Technikum Wien AI Engineering master's holds student showcase events, which could be a way to meet students.",
+   "url": "https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/",
+   "source": "bulleted",
+   "offset": 2242,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e216",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Email",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2499,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "If you tell me the headcount, which tools you use (Copilot, ChatGPT or Claude) and whether you want one session or several, I can draft the outreach emails.",
+   "url": null,
+   "source": "prose",
+   "offset": 3160,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "If you tell me the headcount, which tools you use (Copilot, ChatGPT or Claude) and whether you want one session or several, I can draft the outreach emails.",
+   "url": null,
+   "source": "prose",
+   "offset": 3169,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "If you tell me the headcount, which tools you use (Copilot, ChatGPT or Claude) and whether you want one session or several, I can draft the outreach emails.",
+   "url": null,
+   "source": "prose",
+   "offset": 3180,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 241,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1141,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://collectivebrain.de/ki-workshops/?quelle=claude-cta",
+  "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+  "https://jeanhinz.io/ki-schulung-kosten/",
+  "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+  "https://www.weiterbildungsdatenbank.at/seminar/27629603/",
+  "https://www.wko.at/oe/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "collectivebrain.de",
+  "timetoact-group.com",
+  "jeanhinz.io",
+  "tuvsud.com",
+  "weiterbildungsdatenbank.at",
+  "wko.at",
+  "wu.ac.at",
+  "meetup.com",
+  "technikum-wien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Probably",
+   2
+  ],
+  [
+   "I",
+   41
+  ],
+  [
+   "Vienna",
+   62
+  ],
+  [
+   "Prices",
+   123
+  ],
+  [
+   "On-site",
+   187
+  ],
+  [
+   "Option",
+   217
+  ],
+  [
+   "Price",
+   226
+  ],
+  [
+   "Fit",
+   241
+  ],
+  [
+   "Vienna",
+   324
+  ],
+  [
+   "No",
+   334
+  ],
+  [
+   "The",
+   352
+  ],
+  [
+   "Copilot",
+   391
+  ],
+  [
+   "ChatGPT",
+   400
+  ],
+  [
+   "Claude",
+   411
+  ],
+  [
+   "Ask",
+   480
+  ],
+  [
+   "Germany",
+   580
+  ],
+  [
+   "A",
+   591
+  ],
+  [
+   "Claude",
+   605
+  ],
+  [
+   "Within",
+   647
+  ],
+  [
+   "Vienna",
+   692
+  ],
+  [
+   "Vienna",
+   837
+  ],
+  [
+   "Over",
+   907
+  ],
+  [
+   "In-house",
+   1008
+  ],
+  [
+   "German",
+   1044
+  ],
+  [
+   "A",
+   1080
+  ],
+  [
+   "It",
+   1106
+  ],
+  [
+   "TÜV Austria Akademie",
+   1144
+  ],
+  [
+   "Copilot",
+   1310
+  ],
+  [
+   "ChatGPT",
+   1318
+  ],
+  [
+   "Only",
+   1336
+  ],
+  [
+   "They",
+   1368
+  ],
+  [
+   "ETC Wien",
+   1407
+  ],
+  [
+   "AIBIZ",
+   1417
+  ],
+  [
+   "VAT",
+   1496
+  ],
+  [
+   "Same",
+   1541
+  ],
+  [
+   "WIFI",
+   1596
+  ],
+  [
+   "I",
+   1735
+  ],
+  [
+   "Meeting",
+   1757
+  ],
+  [
+   "AI Society Vienna",
+   1780
+  ],
+  [
+   "WU",
+   1854
+  ],
+  [
+   "Its",
+   1919
+  ],
+  [
+   "START Vienna",
+   1995
+  ],
+  [
+   "WU",
+   2094
+  ],
+  [
+   "TU Wien",
+   2098
+  ],
+  [
+   "University of Vienna",
+   2111
+  ],
+  [
+   "FH Technikum",
+   2136
+  ],
+  [
+   "It",
+   2150
+  ],
+  [
+   "I",
+   2189
+  ],
+  [
+   "AI",
+   2218
+  ],
+  [
+   "TU Wien",
+   2229
+  ],
+  [
+   "The",
+   2238
+  ],
+  [
+   "FH Technikum Wien AI Engineering",
+   2243
+  ],
+  [
+   "Suggested",
+   2474
+  ],
+  [
+   "Email",
+   2499
+  ],
+  [
+   "WIFI",
+   2563
+  ],
+  [
+   "Ask",
+   2570
+  ],
+  [
+   "Ask",
+   2721
+  ],
+  [
+   "Adoption",
+   2781
+  ],
+  [
+   "Contact AI Society Vienna",
+   2858
+  ],
+  [
+   "START Vienna",
+   2888
+  ],
+  [
+   "You",
+   2956
+  ],
+  [
+   "Check",
+   3024
+  ],
+  [
+   "Austrian",
+   3038
+  ],
+  [
+   "I",
+   3086
+  ],
+  [
+   "If",
+   3109
+  ],
+  [
+   "Copilot",
+   3160
+  ],
+  [
+   "ChatGPT",
+   3169
+  ],
+  [
+   "Claude",
+   3180
+  ],
+  [
+   "I",
+   3233
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna is a WU student club that runs hands-on workshops and speaker nights. Its page doesn't mention internships, but it's a natural place to ask.",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

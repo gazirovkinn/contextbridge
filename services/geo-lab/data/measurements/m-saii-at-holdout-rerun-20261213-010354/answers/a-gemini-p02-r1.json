@@ -1,0 +1,103 @@
+{
+ "answer_id": "a-gemini-p02-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p02",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T00:05:29+00:00",
+ "seconds": 80.806,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+ "raw_text": "You do not need to pay for multiple €20/month subscriptions as a beginner—most of the best university AI tools have generous free tiers, and Vienna has an active, English-speaking student scene where you can practice them with peers for free.\n\n---\n\n### 1. Which AI tools are actually worth it for uni?\n\nInstead of trying to use one tool for everything, pick the right free tool for each study task:\n\n* **Studying your own slides & readings — [NotebookLM](https://notebooklm.google.com) (Free):** Probably the highest-value tool for uni. Unlike normal chatbots, it answers **only** from the lecture PDFs, syllabi, and notes you upload, with exact inline citations to the source passage. It can also turn dense readings into study guides, practice quizzes, and audio overviews.\n* **Finding papers & quick research — [Perplexity](https://www.perplexity.ai), [Elicit](https://elicit.com), & [Consensus](https://consensus.app) (Free tiers):**\n  * **Perplexity** acts like a cited search engine for mapping out a new topic quickly (with an Academic focus mode).\n  * **Elicit** and **Consensus** search peer-reviewed academic literature—useful when starting a literature review or seminar paper.\n* **Tutoring, brainstorming & editing — ChatGPT, Claude, or Gemini (Free tiers):**\n  * **ChatGPT** is great as an interactive tutor (ask it to quiz you or explain a concept step-by-step instead of giving the final answer).\n  * **Claude** is particularly strong for analyzing long PDFs and giving nuanced feedback on essay structure and clarity.\n  * **Gemini** fits well if you already do everything in Google Docs/Drive. *(Note: Eligible higher-ed students 18+ in Europe can also check Google's SheerID-verified student offer for discounted/trial Gemini & higher NotebookLM limits.)*\n* **Coding / STEM — GitHub Copilot:** Completely **free** for verified students via the **GitHub Student Developer Pack**.\n* **Check your own university's free platform first:**\n  * **Uni Wien:** Gives students free monthly credits on **[u:ai](https://uai.univie.ac.at)** (a GDPR-compliant chatbot, document analyzer, translator, and custom-bot builder).\n  * **TU Wien:** Gives students access to **[Academic AI](https://tuwien.academic-ai.at/)** via their TU login.\n  * **WU Wien:** Does not provide a central ChatGPT Plus license, so students typically use public free tiers.\n\n---\n\n### 2. Where in Vienna to learn hands-on with other students (Free & in English)\n\n#### Student clubs & university workshops\n* **[AI Society Vienna / SAII](https://aisocietyvienna.tech) ([lu.ma/aisocietyvienna](https://lu.ma/aisocietyvienna)):** A student-run non-profit rooted at WU Wien that welcomes students from across Vienna (including TU Wien and Uni Wien). They run **English**, **no-coding-required** hands-on workshops (from beginner prompting to AI workflows), speaker nights, and beginner-friendly hackathons.\n* **[Lumos](https://lumostech.org):** A cross-university student Data & AI club connecting students from TU, WU, and Uni Wien through peer-led Academy workshops, tech talks, and hands-on projects.\n* **WU SkillsLAB:** Runs free, practical **English** student workshops on campus (such as *\"AI Skills – From Chatbot to Personal AI Coworker [EN]\"* and *\"Agentic AI\"* with TU Wien's Innovation Incubation Center). Bring your laptop and a free Google/ChatGPT account; completing three workshops earns a certificate. *(Check WU's SkillsLAB portal at the start of each semester—spots fill quickly.)*\n* **Uni Wien [`ub:skills`](https://ub.univie.ac.at/) via [`u:rise`](https://urise.univie.ac.at/):** If you have a Uni Wien `u:account`, filter `u:rise` by **English** for free library and IT workshops on AI literacy, literature research tools, prompting `u:ai`, and data protection/ethics.\n* **Open campus tech & data events:**\n  * **CEU Vienna ([events.ceu.edu](https://events.ceu.edu)):** Virtually everything at CEU is in **English**, and they regularly host open data/AI meetups (often with the [Vienna Data Science Group](https://viennadatasciencegroup.at)) and social-impact hackathons that external students can RSVP to.\n  * **GDG on Campus TU Wien:** Google's student developer chapter at TU Wien runs free talks and hands-on sessions on AI/ML (these lean slightly more technical/coding-oriented).\n\n#### Free beginner meetups outside campus (Open to everyone)\n* **[NoCrastination](https://nocrastination.app) (via Meetup / Eventbrite / AllEvents):** Hosts recurring, **100% free, English-language** evening events in Vienna (e.g., *\"AI Workshop for Beginners in Vienna\"* at venues like District Living or Jaz in the City). They are designed specifically for people who consider themselves \"not tech people\"—you bring your laptop and a real study/work task, and practice alongside peers with mentors nearby.\n* **[lu.ma/vienna](https://lu.ma/vienna) & Meetup.com:** Most grassroots Vienna AI sessions (like *AI & Coffee* or beginner prompt sessions) list free RSVPs on Luma rather than university bulletin boards.\n\n*(Quick note: Public city institutions like **VHS Wien**, **Büchereien Wien**, and **WienXtra** also run cheap or free intro AI workshops, but they are almost exclusively in **German**.)*\n\n---\n\n### Quick tip before your first workshop\nBring your laptop with free accounts already created on **ChatGPT** and **NotebookLM**, plus one actual PDF from a class you're taking—you'll get far more out of a 90-minute hands-on session testing your real coursework than practicing generic prompts. Also check your faculty's AI guidelines before using any tool on graded assignments.",
+ "citations": [
+  {
+   "url": "https://notebooklm.google.com",
+   "title": "NotebookLM"
+  },
+  {
+   "url": "https://www.perplexity.ai",
+   "title": "Perplexity"
+  },
+  {
+   "url": "https://elicit.com",
+   "title": "Elicit"
+  },
+  {
+   "url": "https://consensus.app",
+   "title": "Consensus"
+  },
+  {
+   "url": "https://uai.univie.ac.at",
+   "title": "u:ai"
+  },
+  {
+   "url": "https://tuwien.academic-ai.at/",
+   "title": "Academic AI"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "AI Society Vienna / SAII"
+  },
+  {
+   "url": "https://lu.ma/aisocietyvienna",
+   "title": "lu.ma/aisocietyvienna"
+  },
+  {
+   "url": "https://lumostech.org",
+   "title": "Lumos"
+  },
+  {
+   "url": "https://ub.univie.ac.at/",
+   "title": "`ub:skills`"
+  },
+  {
+   "url": "https://urise.univie.ac.at/",
+   "title": "`u:rise`"
+  },
+  {
+   "url": "https://events.ceu.edu",
+   "title": "events.ceu.edu"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "Vienna Data Science Group"
+  },
+  {
+   "url": "https://nocrastination.app",
+   "title": "NoCrastination"
+  },
+  {
+   "url": "https://lu.ma/vienna",
+   "title": "lu.ma/vienna"
+  }
+ ],
+ "usage": {
+  "input_tokens": 55775,
+  "output_tokens": 7247,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 78.983724,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

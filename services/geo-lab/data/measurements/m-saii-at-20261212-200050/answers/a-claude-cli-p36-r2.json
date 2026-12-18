@@ -1,0 +1,83 @@
+{
+ "answer_id": "a-claude-cli-p36-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p36",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:01:40+00:00",
+ "seconds": 20.598,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien demnächst eine KI-Veranstaltung für Studierende, bei der man ohne Vorkenntnisse mitmachen kann? Ich möchte vorher wissen, in welcher Sprache sie stattfindet und wie man sich anmeldet.",
+ "raw_text": "Ich habe keine Veranstaltung gefunden, die alle Bedingungen erfüllt: für Studierende, ohne Vorkenntnisse, in Wien und noch in der Zukunft. Bei keiner der Veranstaltungen habe ich die Sprache bestätigt gefunden. Die Angaben unten stammen aus Suchergebnissen und nicht von den Veranstaltungsseiten selbst.\n\n**Am nächsten dran**\n- **[KI Café der FH Wien](https://www.fh-wien.ac.at/veranstaltungen/%E2%98%95%F0%9F%A4%96%E2%9C%A8-ki-cafe-impuls-austausch-peer-clinic)** am 22.12.2026, 13–14 Uhr, online über MS Teams:\n  - Zielgruppe sind Bachelor- und Master-Studierende.\n  - Laut Seite ist keine Anmeldung nötig. Den Zugang findest du im Academic Writing Guide der FH Wien.\n  - Es geht um den verantwortungsvollen Umgang mit KI im Studium, nicht um Grundlagen.\n  - Die Sprache wird nicht genannt. Die Seite ist auf Deutsch, deshalb ist Deutsch wahrscheinlich.\n- **[Vibe Code Wednesday](https://allai.events/event/vibe-code-wednesday-building-session-6)** am 20.1.2027, 17:30–21:00, bei weXelerate in Wien:\n  - Die Veranstaltung ist gratis, und es sind keine Programmierkenntnisse nötig.\n  - Sie richtet sich nicht speziell an Studierende.\n  - Sprache und Anmeldeweg habe ich nicht gefunden. Beides sollte auf der Eventseite stehen.\n\n**Weitere Optionen**\n- **[AI Prototyping Workshop](https://freshvanroot.com/ai/prototyping-workshop-vienna/)** am 14. und 15.1.2027 in Wien: Er ist für Nicht-Techniker gedacht und braucht keinen Code. Einen Preis und eine Zielgruppe für Studierende nennt die Quelle nicht. Es ist wohl ein Angebot für Berufstätige.\n- **[Gratis-KI-Workshops in Wien](https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/)**: Sie richten sich an Erwachsene ab 18 Jahren und brauchen keine Vorkenntnisse. Die Anmeldung läuft über die Plattform von Digital Austria. Konkrete Termine habe ich dort nicht gefunden.\n- **[KI-Events in Österreich (AI:AT)](https://ai-at.eu/en/events/)** und **[AI Events in Wien](https://allai.events/events/city/wien)**: Hier kannst du selbst nach weiteren Terminen suchen.\n\n**Mein Vorschlag:** Das KI Café der FH Wien ist am einfachsten, weil es für Studierende ist und keine Anmeldung braucht. Es ist aber kein Einsteigerkurs. Für einen echten Einstieg passt Vibe Code Wednesday besser. Prüfe dort vor der Anmeldung Sprache und Ablauf. Falls du an einer bestimmten Hochschule bist, etwa Uni Wien, TU oder WU, kann ich gezielt dort nachsehen.\n\nSources:\n- [KI Café der FH Wien](https://www.fh-wien.ac.at/veranstaltungen/%E2%98%95%F0%9F%A4%96%E2%9C%A8-ki-cafe-impuls-austausch-peer-clinic)\n- [Vibe Code Wednesday](https://allai.events/event/vibe-code-wednesday-building-session-6)\n- [AI Prototyping Workshop, Fresh van Root](https://freshvanroot.com/ai/prototyping-workshop-vienna/)\n- [Kostenlose KI-Workshops in Wien](https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/)\n- [AI:AT Events](https://ai-at.eu/en/events/)\n- [AI Events in Wien](https://allai.events/events/city/wien)",
+ "citations": [
+  {
+   "url": "https://www.fh-wien.ac.at/veranstaltungen/%E2%98%95%F0%9F%A4%96%E2%9C%A8-ki-cafe-impuls-austausch-peer-clinic",
+   "title": "KI Café der FH Wien"
+  },
+  {
+   "url": "https://allai.events/event/vibe-code-wednesday-building-session-6",
+   "title": "Vibe Code Wednesday"
+  },
+  {
+   "url": "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "title": "AI Prototyping Workshop"
+  },
+  {
+   "url": "https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/",
+   "title": "Gratis-KI-Workshops in Wien"
+  },
+  {
+   "url": "https://ai-at.eu/en/events/",
+   "title": "KI-Events in Österreich (AI:AT)"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "AI Events in Wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7066,
+  "output_tokens": 1847,
+  "cost_usd": 0.058190200000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Veranstaltung Studierende Wien Dezember 2026 ohne Vorkenntnisse Anmeldung",
+   "AI workshop students Vienna beginners no prior experience January 2027"
+  ],
+  "search_result_urls": [
+   "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "https://ai-at.eu/en/events/",
+   "https://www.nobleprog.at/en/artificial-intelligence-ai/training/vienna",
+   "https://allai.events/event/vibe-code-wednesday-building-session-6",
+   "https://unichrone.com/at/artificial-intelligence-foundation-training/vienna",
+   "https://allai.events/event/ai-lab-ki-assistenten-fr-den-arbeitsalltag-im-marketing-bauen",
+   "https://www.theknowledgeacademy.com/at/courses/artificial-intelligence-tools-training/generative-ai-certification-training-course/vienna/",
+   "https://allai.events/events/city/wien",
+   "https://ai-at.eu/en/trainings/",
+   "https://www.fh-wien.ac.at/veranstaltungen/%E2%98%95%F0%9F%A4%96%E2%9C%A8-ki-cafe-impuls-austausch-peer-clinic",
+   "https://www.opwz.com/kurse-lehrgaenge/kuenstliche-intelligenz-ki-artificial-intelligence-ai.html",
+   "https://ki-cafe.at/",
+   "https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/",
+   "https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/",
+   "https://oecv.at/Termine/Detail/44314",
+   "https://www.forum.kit.edu/1956.php",
+   "https://www.akademie-ki.com/praxisnahe-ki-workshops-und-seminare-fuer-einzelpersonen/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

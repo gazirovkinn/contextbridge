@@ -1,0 +1,241 @@
+{
+ "answer_id": "a-claude-cli-p41-r2",
+ "prompt_id": "p41",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Yes. WU's student clubs page lists AI Society Vienna. Its description says it makes AI tangible for every WU student through hands-on workshops, speaker nights with top voices, and community-built pro",
+   "url": null,
+   "source": "prose",
+   "offset": 35,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Student Clubs page",
+   "entity_id": "e124",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "I couldn't find the club's own website, contact details or membership process in my search. To join, check the WU Student Clubs page. It should link to the club or show how to reach it. Because I coul",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "prose",
+   "offset": 323,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Student Clubs",
+   "entity_id": "e143",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Student Clubs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU runs its own AI offerings, which are not student-led. These include the AI Skills workshops and the Applied AI Network events.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 568,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Skills workshops",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WU runs its own AI offerings, which are not student-led. These include the AI Skills workshops and the Applied AI Network events.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 645,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Applied AI Network",
+   "url": null,
+   "source": "known_entity",
+   "offset": 763,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Artificial Intelligence",
+   "entity_id": "e347",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "StV Artificial Intelligence",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1158,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://wu.ac.at/applied-ai-network/events/past-events",
+  "https://www.wu.ac.at/studium/student-clubs"
+ ],
+ "cited_domains": [
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "WU",
+   5
+  ],
+  [
+   "AI Society Vienna",
+   37
+  ],
+  [
+   "Its",
+   58
+  ],
+  [
+   "AI",
+   88
+  ],
+  [
+   "WU",
+   110
+  ],
+  [
+   "I",
+   212
+  ],
+  [
+   "To",
+   304
+  ],
+  [
+   "WU Student Clubs",
+   324
+  ],
+  [
+   "It",
+   396
+  ],
+  [
+   "Because I",
+   448
+  ],
+  [
+   "Other",
+   551
+  ],
+  [
+   "WU",
+   570
+  ],
+  [
+   "AI",
+   586
+  ],
+  [
+   "These",
+   627
+  ],
+  [
+   "AI Skills",
+   646
+  ],
+  [
+   "Applied AI Network",
+   763
+  ],
+  [
+   "If",
+   849
+  ],
+  [
+   "You",
+   911
+  ],
+  [
+   "WU",
+   933
+  ],
+  [
+   "Student Club Info",
+   966
+  ],
+  [
+   "Code of Conduct",
+   999
+  ],
+  [
+   "This",
+   1054
+  ],
+  [
+   "WU Student Clubs",
+   1080
+  ],
+  [
+   "The",
+   1149
+  ],
+  [
+   "StV Artificial Intelligence",
+   1154
+  ],
+  [
+   "JKU Linz",
+   1225
+  ],
+  [
+   "WU",
+   1239
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Yes. WU's student clubs page lists AI Society Vienna. Its description says it makes AI tangible for every WU student through hands-on workshops, speaker nights with top voices, and community-built projects.",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

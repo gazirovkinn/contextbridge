@@ -1,0 +1,581 @@
+{
+ "answer_id": "a-gemini-p04-r1",
+ "prompt_id": "p04",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "District Living",
+   "url": null,
+   "source": "known_entity",
+   "offset": 534,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Donau-City-Straße",
+   "entity_id": "e492",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Donau-City-Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 551,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 650,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 663,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna (Grok Build / AI Agent Hackathon)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1036,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1212,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1249,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1354,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Kode, Keks & Build (AI Factory Austria / AI:AT)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1721,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1745,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Summary recommendation: If you want a true beginner workshop next, go to District Living on Dec 15; if you specifically want on-campus at WU and are open to building in a group/hackathon setting, appl",
+   "url": null,
+   "source": "prose",
+   "offset": 2532,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 33,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 135,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 385,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "As",
+   0
+  ],
+  [
+   "December",
+   8
+  ],
+  [
+   "WU",
+   33
+  ],
+  [
+   "AI",
+   49
+  ],
+  [
+   "IB Club’s KI",
+   98
+  ],
+  [
+   "Microsoft Office",
+   114
+  ],
+  [
+   "Dec",
+   135
+  ],
+  [
+   "AI Society Vienna’s Build the Future",
+   147
+  ],
+  [
+   "Learning",
+   187
+  ],
+  [
+   "Dec",
+   200
+  ],
+  [
+   "For",
+   210
+  ],
+  [
+   "December",
+   228
+  ],
+  [
+   "WU",
+   292
+  ],
+  [
+   "Vienna",
+   308
+  ],
+  [
+   "Next",
+   329
+  ],
+  [
+   "Danube",
+   377
+  ],
+  [
+   "AI Workshop for Beginners",
+   389
+  ],
+  [
+   "Vienna",
+   418
+  ],
+  [
+   "AI",
+   430
+  ],
+  [
+   "When",
+   465
+  ],
+  [
+   "Tuesday",
+   473
+  ],
+  [
+   "December",
+   482
+  ],
+  [
+   "CET",
+   515
+  ],
+  [
+   "Where",
+   525
+  ],
+  [
+   "District Living",
+   534
+  ],
+  [
+   "Donau-City-Straße",
+   551
+  ],
+  [
+   "Vienna",
+   577
+  ],
+  [
+   "U1 Kaisermühlen",
+   590
+  ],
+  [
+   "VIC",
+   608
+  ],
+  [
+   "Cost",
+   619
+  ],
+  [
+   "Free",
+   627
+  ],
+  [
+   "RSVP",
+   633
+  ],
+  [
+   "Eventbrite",
+   650
+  ],
+  [
+   "AllEvents",
+   663
+  ],
+  [
+   "Format",
+   680
+  ],
+  [
+   "Held",
+   696
+  ],
+  [
+   "English",
+   704
+  ],
+  [
+   "Starts",
+   778
+  ],
+  [
+   "AI",
+   841
+  ],
+  [
+   "Note",
+   915
+  ],
+  [
+   "Directly",
+   995
+  ],
+  [
+   "WU",
+   1007
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   1040
+  ],
+  [
+   "Grok Build",
+   1065
+  ],
+  [
+   "AI Agent Hackathon",
+   1078
+  ],
+  [
+   "When",
+   1106
+  ],
+  [
+   "Friday",
+   1114
+  ],
+  [
+   "December",
+   1122
+  ],
+  [
+   "CET",
+   1155
+  ],
+  [
+   "Where",
+   1201
+  ],
+  [
+   "WU Library & Learning Center",
+   1212
+  ],
+  [
+   "LC",
+   1242
+  ],
+  [
+   "Welthandelsplatz",
+   1249
+  ],
+  [
+   "Vienna",
+   1274
+  ],
+  [
+   "Cost",
+   1299
+  ],
+  [
+   "Free",
+   1307
+  ],
+  [
+   "Luma",
+   1354
+  ],
+  [
+   "Format",
+   1390
+  ],
+  [
+   "Student",
+   1406
+  ],
+  [
+   "AI",
+   1476
+  ],
+  [
+   "Note",
+   1566
+  ],
+  [
+   "Another",
+   1666
+  ],
+  [
+   "AI",
+   1688
+  ],
+  [
+   "Vienna",
+   1713
+  ],
+  [
+   "Kode",
+   1725
+  ],
+  [
+   "Keks & Build",
+   1731
+  ],
+  [
+   "AI Factory Austria",
+   1745
+  ],
+  [
+   "AI",
+   1766
+  ],
+  [
+   "AT",
+   1769
+  ],
+  [
+   "When",
+   1781
+  ],
+  [
+   "Wednesday",
+   1789
+  ],
+  [
+   "December",
+   1800
+  ],
+  [
+   "CET",
+   1833
+  ],
+  [
+   "Where",
+   1843
+  ],
+  [
+   "AI",
+   1852
+  ],
+  [
+   "AT",
+   1855
+  ],
+  [
+   "AI Factory Austria",
+   1859
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1880
+  ],
+  [
+   "Vienna",
+   1907
+  ],
+  [
+   "Donaukanal",
+   1926
+  ],
+  [
+   "Cost",
+   1944
+  ],
+  [
+   "Free",
+   1952
+  ],
+  [
+   "Eventbrite",
+   1958
+  ],
+  [
+   "Format",
+   2013
+  ],
+  [
+   "Practical AI",
+   2029
+  ],
+  [
+   "Google",
+   2087
+  ],
+  [
+   "Best",
+   2154
+  ],
+  [
+   "Summary",
+   2221
+  ],
+  [
+   "If",
+   2247
+  ],
+  [
+   "District Living",
+   2302
+  ],
+  [
+   "Dec",
+   2321
+  ],
+  [
+   "WU",
+   2371
+  ],
+  [
+   "Cursor Hackathon",
+   2447
+  ],
+  [
+   "WU Library & Learning Center",
+   2471
+  ],
+  [
+   "Dec",
+   2503
+  ],
+  [
+   "You",
+   2513
+  ],
+  [
+   "AI Society Vienna",
+   2534
+  ],
+  [
+   "WU",
+   2594
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "As of December 12, 2026, two WU student-club AI sessions already happened earlier this week (*IB Club’s KI in Microsoft Office* on Dec 10 and *AI Society Vienna’s Build the Future of Learning* on Dec 11).",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

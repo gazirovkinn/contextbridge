@@ -1,0 +1,607 @@
+{
+ "answer_id": "a-claude-cli-p13-r1",
+ "prompt_id": "p13",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. AI Society Vienna (WU)",
+   "url": null,
+   "source": "headings",
+   "offset": 123,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "BWL",
+   "entity_id": "e241",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "BWL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 371,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 388,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Student Clubs",
+   "entity_id": "e143",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Einen Beitrittslink und Kontaktdaten habe ich nicht gefunden. Die findest du auf der Seite der WU Student Clubs.",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "bulleted",
+   "offset": 585,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "2. START Vienna",
+   "url": null,
+   "source": "headings",
+   "offset": 711,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wiener Unis",
+   "entity_id": "e523",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Wiener Unis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 874,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Das ist eine studentische Non-Profit-Organisation, die Studierende mit Startups und Unternehmen vernetzt. Die Mitglieder kommen von mehreren Wiener Unis, darunter WU und TU Wien.",
+   "url": null,
+   "source": "prose",
+   "offset": 896,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Das ist eine studentische Non-Profit-Organisation, die Studierende mit Startups und Unternehmen vernetzt. Die Mitglieder kommen von mehreren Wiener Unis, darunter WU und TU Wien.",
+   "url": null,
+   "source": "prose",
+   "offset": 903,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna auf Meetup",
+   "entity_id": "e294",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Mehr Infos gibt es bei START Vienna auf Meetup.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 1093,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU \"AI in Action\" Hackathon",
+   "entity_id": "e44",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WU \"AI in Action\" Hackathon: Hier arbeitest du im Team an einem konkreten Ergebnis. Das ist für Bewerbungen gut vorzeigbar. Infos gibt es beim WU Innovation Office. Ob und wann es eine neue Runde gibt",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1185,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Innovation Office",
+   "entity_id": "e97",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU \"AI in Action\" Hackathon: Hier arbeitest du im Team an einem konkreten Ergebnis. Das ist für Bewerbungen gut vorzeigbar. Infos gibt es beim WU Innovation Office. Ob und wann es eine neue Runde gibt",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+   "source": "bulleted",
+   "offset": 1334,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eigene Initiative",
+   "entity_id": "e295",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Eigene Initiative: Die WU bietet auch die Möglichkeit, einen eigenen Student Club zu gründen. Das ist aber mehr Aufwand als 3 Stunden pro Woche.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1769,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der Zeitaufwand",
+   "entity_id": "e192",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Ob der Zeitaufwand",
+   "url": null,
+   "source": "known_entity",
+   "offset": 54,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 123,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+  "https://www.tuwien.at/mwbw/im/pim/projekte/ai4all"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Anlaufstellen",
+   36
+  ],
+  [
+   "Ob der Zeitaufwand",
+   51
+  ],
+  [
+   "Zertifikat",
+   78
+  ],
+  [
+   "AI Society Vienna",
+   128
+  ],
+  [
+   "WU",
+   147
+  ],
+  [
+   "Sie",
+   155
+  ],
+  [
+   "Liste der WU-Student-Clubs",
+   173
+  ],
+  [
+   "WU-Studierenden",
+   216
+  ],
+  [
+   "Laut Beschreibung",
+   241
+  ],
+  [
+   "Workshops",
+   278
+  ],
+  [
+   "Speaker-Abende",
+   289
+  ],
+  [
+   "Projekte",
+   308
+  ],
+  [
+   "Community",
+   326
+  ],
+  [
+   "Das",
+   354
+  ],
+  [
+   "BWL",
+   371
+  ],
+  [
+   "Zeit",
+   388
+  ],
+  [
+   "Mit",
+   394
+  ],
+  [
+   "Stunden",
+   400
+  ],
+  [
+   "Woche",
+   412
+  ],
+  [
+   "Workshops",
+   432
+  ],
+  [
+   "Projekten",
+   454
+  ],
+  [
+   "Einen Beitrittslink",
+   490
+  ],
+  [
+   "Kontaktdaten",
+   514
+  ],
+  [
+   "Die",
+   552
+  ],
+  [
+   "Seite",
+   575
+  ],
+  [
+   "WU Student Clubs",
+   586
+  ],
+  [
+   "Prüfe",
+   655
+  ],
+  [
+   "Beitritt",
+   669
+  ],
+  [
+   "Club",
+   686
+  ],
+  [
+   "START Vienna",
+   716
+  ],
+  [
+   "Das",
+   733
+  ],
+  [
+   "Non-Profit-Organisation",
+   759
+  ],
+  [
+   "Studierende",
+   788
+  ],
+  [
+   "Startups",
+   804
+  ],
+  [
+   "Unternehmen",
+   817
+  ],
+  [
+   "Die Mitglieder",
+   839
+  ],
+  [
+   "Wiener Unis",
+   874
+  ],
+  [
+   "WU",
+   896
+  ],
+  [
+   "TU Wien",
+   903
+  ],
+  [
+   "Die Projekte",
+   914
+  ],
+  [
+   "Unternehmensaufgaben",
+   948
+  ],
+  [
+   "Das",
+   970
+  ],
+  [
+   "Lebenslauf",
+   988
+  ],
+  [
+   "Fokus",
+   1026
+  ],
+  [
+   "Startups",
+   1041
+  ],
+  [
+   "KI",
+   1058
+  ],
+  [
+   "Mehr Infos",
+   1070
+  ],
+  [
+   "START Vienna",
+   1094
+  ],
+  [
+   "Meetup",
+   1111
+  ],
+  [
+   "Weitere Möglichkeiten",
+   1161
+  ],
+  [
+   "WU",
+   1189
+  ],
+  [
+   "AI",
+   1193
+  ],
+  [
+   "Action",
+   1199
+  ],
+  [
+   "Hackathon",
+   1207
+  ],
+  [
+   "Hier",
+   1220
+  ],
+  [
+   "Team",
+   1241
+  ],
+  [
+   "Ergebnis",
+   1265
+  ],
+  [
+   "Das",
+   1275
+  ],
+  [
+   "Bewerbungen",
+   1287
+  ],
+  [
+   "Infos",
+   1315
+  ],
+  [
+   "WU Innovation Office",
+   1335
+  ],
+  [
+   "Ob",
+   1461
+  ],
+  [
+   "Runde",
+   1486
+  ],
+  [
+   "AI4All",
+   1526
+  ],
+  [
+   "TU Wien",
+   1534
+  ],
+  [
+   "Das",
+   1546
+  ],
+  [
+   "Angebot",
+   1558
+  ],
+  [
+   "Studierende",
+   1575
+  ],
+  [
+   "Fächer",
+   1593
+  ],
+  [
+   "KI-Qualifikation",
+   1605
+  ],
+  [
+   "Es",
+   1639
+  ],
+  [
+   "Kurs",
+   1660
+  ],
+  [
+   "Community",
+   1674
+  ],
+  [
+   "Infos",
+   1685
+  ],
+  [
+   "Seite",
+   1700
+  ],
+  [
+   "AI4All",
+   1709
+  ],
+  [
+   "Eigene Initiative",
+   1773
+  ],
+  [
+   "Die WU",
+   1794
+  ],
+  [
+   "Möglichkeit",
+   1817
+  ],
+  [
+   "Student Club",
+   1844
+  ],
+  [
+   "Das",
+   1869
+  ],
+  [
+   "Aufwand",
+   1887
+  ],
+  [
+   "Stunden",
+   1901
+  ],
+  [
+   "Woche",
+   1913
+  ],
+  [
+   "Was",
+   1923
+  ],
+  [
+   "Mit",
+   1949
+  ],
+  [
+   "Zeitbudget",
+   1957
+  ],
+  [
+   "Projekt",
+   1994
+  ],
+  [
+   "Beispiel",
+   2017
+  ],
+  [
+   "KI-Anwendungsfall",
+   2032
+  ],
+  [
+   "Unternehmen",
+   2058
+  ],
+  [
+   "Hackathon-Beitrag",
+   2081
+  ],
+  [
+   "Schreib",
+   2100
+  ],
+  [
+   "Club-Organisatoren",
+   2112
+  ],
+  [
+   "Aufgaben",
+   2155
+  ],
+  [
+   "Zeitaufwand",
+   2165
+  ],
+  [
+   "Teilnahmebestätigung",
+   2187
+  ],
+  [
+   "Ich",
+   2210
+  ],
+  [
+   "Anfrage-Mail",
+   2239
+  ],
+  [
+   "AI Society Vienna",
+   2255
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "1. AI Society Vienna (WU)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

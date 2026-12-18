@@ -1,0 +1,46 @@
+{
+ "answer_id": "a-gemini-p12-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p12",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:20:19+00:00",
+ "seconds": 81.357,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was ist SAII (saii.at) in Wien, was bieten die an, was kostet es und wann ist der nächste Termin?",
+ "raw_text": "**SAII** (**Solutions for AI Integration**) ist ein studentischer KI-Club bzw. eine Initiative an der **Wirtschaftsuniversität Wien (WU Wien)** ([saii.at](https://saii.at), Social Media: `@saii.wu`). Ziel des Clubs ist es, Studierenden – auch ohne technischen Hintergrund – den praktischen Umgang mit Künstlicher Intelligenz für Studium und Beruf zu vermitteln und eine Brücke zu Unternehmen im österreichischen KI-Ökosystem zu schlagen.\n\n---\n\n### 1. Was bietet SAII an?\n* **SAII Learn (Lernplattform & Roadmap):**\n  * **Einstufungstest:** Ein ca. 3-minütiger Test (*„Find your level“*, 8 kurze Aufgaben ohne vorherige Kontoerstellung).\n  * **5-stufiges Kursprogramm mit Zertifizierung** (verifizierbare Zertifikate, z. B. für LinkedIn):\n    * **L1 User:** Prompting und KI für Studium & Alltag\n    * **L2 Advanced:** Assistenten und KI-Medien\n    * **L3 Developer:** Automatisierungen, Apps und Agents („Vibe Coding“)\n    * **L4 Applied Integrations:** Spezialisierte Karriere-Tracks (Logistik, Consulting, Marketing, Finance, Entrepreneurship, HR)\n    * **L5 Cutting Edge:** Company Brains, Agents und Ontologien\n* **Hands-on Campus-Workshops:** Regelmäßige Kleingruppen-Workshops am WU-Campus (typischerweise 60–90 Minuten), bei denen Teilnehmende mit eigenem Laptop und konkreten Fragestellungen praktische Tools und Workflows erarbeiten (inkl. wöchentlicher Tool-Tests).\n* **SAII Talks & Networking:** Event-Reihen wie *SAII Talks: AI in Practice* mit Praxisvorträgen von Anwender:innen, Gründer:innen und Expert:innen, Q&A sowie Networking.\n* **Angebote für Unternehmen:** Inhouse-Workshops, AI-Onboarding für Teams sowie gemeinsame Events und Projekte zwischen Unternehmen und Studierenden.\n\n---\n\n### 2. Was kostet es?\n* **Für Studierende:** Die Kernangebote – also die Kurse auf *SAII Learn*, die studentischen Campus-Workshops und Events wie die *SAII Talks* – sind im Regelfall **kostenlos**. Aufgrund begrenzter Plätze ist bei Veranstaltungen meist eine Anmeldung (ggf. mit Warteliste) nötig.\n* **Für Unternehmen:** Zu Preisen für Inhouse-Workshops oder Unternehmenskooperationen sind auf den öffentlich indexierten Seiten keine konkreten Beträge ausgewiesen; diese werden bei Bedarf direkt über [saii.at](https://saii.at) angefragt.\n\n---\n\n### 3. Wann ist der nächste Termin?\n* In den öffentlich auffindbaren Event-Einträgen ist aktuell **kein konkreter kommender Termin** nach dem **3. Dezember 2026** (*SAII Talks: AI in Practice* im Festsaal 2 des Library & Learning Center an der WU Wien) gelistet.\n* Da der Club neue Termine meist laufend und orientiert am Semesterbetrieb der WU ankündigt, findest du die jeweils nächsten Workshops und Events direkt hier:\n  * **Event-Kalender auf Luma:** [lu.ma/saii](https://lu.ma/saii)\n  * **Website:** [saii.at](https://saii.at) (bzw. [saii-wu.netlify.app](https://saii-wu.netlify.app))\n  * **Instagram / LinkedIn:** `@saii.wu`",
+ "citations": [
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  },
+  {
+   "url": "https://lu.ma/saii",
+   "title": "lu.ma/saii"
+  },
+  {
+   "url": "https://saii-wu.netlify.app",
+   "title": "saii-wu.netlify.app"
+  }
+ ],
+ "usage": {
+  "input_tokens": 44795,
+  "output_tokens": 6476,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 78.951636,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "brand_probe",
+ "intent_id": "i4",
+ "language": "de"
+}

@@ -1,0 +1,321 @@
+{
+ "answer_id": "a-claude-cli-p17-r2",
+ "prompt_id": "p17",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club is robotics rather than AI, but it overlaps with machine learning and is project-based, which looks good on a CV.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 491,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUna",
+   "entity_id": "e46",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TUna, TU Wien's AI study assistant is an official university project with paid student positions, not a club. It could be worth a look if you study at TU Wien.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 633,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien's AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 643,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Ask your own university's student union (ÖH or HTU) or your computer science Fachschaft. Many smaller AI or ML groups only show up there.",
+   "url": null,
+   "source": "prose",
+   "offset": 1199,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HTU",
+   "entity_id": "e37",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Ask your own university's student union (ÖH or HTU) or your computer science Fachschaft. Many smaller AI or ML groups only show up there.",
+   "url": null,
+   "source": "prose",
+   "offset": 1205,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Ask your own university's student union (ÖH or HTU) or your computer science Fachschaft. Many smaller AI or ML groups only show up there.",
+   "url": null,
+   "source": "prose",
+   "offset": 1260,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1465,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Society Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 116,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "intro": true
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 135,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 491,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.meetup.com/start-vienna/",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+  "https://www.tuwien.at/studium/student-support/news/news/ehrenamt-mit-herzblut"
+ ],
+ "cited_domains": [
+  "meetup.com",
+  "wu.ac.at",
+  "trendingtopics.eu",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "I",
+   27
+  ],
+  [
+   "Best",
+   104
+  ],
+  [
+   "AI Society Vienna",
+   116
+  ],
+  [
+   "WU",
+   135
+  ],
+  [
+   "WU",
+   142
+  ],
+  [
+   "That",
+   269
+  ],
+  [
+   "CV",
+   338
+  ],
+  [
+   "It",
+   342
+  ],
+  [
+   "WU",
+   359
+  ],
+  [
+   "I",
+   366
+  ],
+  [
+   "I",
+   430
+  ],
+  [
+   "Other",
+   466
+  ],
+  [
+   "I",
+   480
+  ],
+  [
+   "TU Wien Robotics Club",
+   495
+  ],
+  [
+   "AI",
+   543
+  ],
+  [
+   "CV",
+   629
+  ],
+  [
+   "TUna",
+   637
+  ],
+  [
+   "TU Wien's AI",
+   643
+  ],
+  [
+   "It",
+   749
+  ],
+  [
+   "TU Wien",
+   790
+  ],
+  [
+   "Meetup",
+   803
+  ],
+  [
+   "They",
+   907
+  ],
+  [
+   "What I'd",
+   975
+  ],
+  [
+   "Message AI Society Vienna",
+   998
+  ],
+  [
+   "WU",
+   1044
+  ],
+  [
+   "Student",
+   1095
+  ],
+  [
+   "Ask",
+   1158
+  ],
+  [
+   "ÖH",
+   1199
+  ],
+  [
+   "HTU",
+   1205
+  ],
+  [
+   "Fachschaft",
+   1235
+  ],
+  [
+   "Many",
+   1247
+  ],
+  [
+   "AI",
+   1260
+  ],
+  [
+   "ML",
+   1266
+  ],
+  [
+   "Ask",
+   1299
+  ],
+  [
+   "That",
+   1385
+  ],
+  [
+   "CV",
+   1413
+  ],
+  [
+   "I",
+   1432
+  ],
+  [
+   "Vienna AI",
+   1465
+  ],
+  [
+   "Which",
+   1515
+  ],
+  [
+   "I",
+   1544
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Best match: AI Society Vienna (WU). WU's student club listing describes it as a group that offers hands-on workshops, speaker nights and community-built projects. That fits both meeting people and having something concrete for your CV. It's",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

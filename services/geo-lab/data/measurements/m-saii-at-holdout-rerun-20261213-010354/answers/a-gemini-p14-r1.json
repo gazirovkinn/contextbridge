@@ -1,0 +1,75 @@
+{
+ "answer_id": "a-gemini-p14-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p14",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T00:10:11+00:00",
+ "seconds": 110.149,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "There is **no single structured, step-by-step semester-long evening program in Vienna** open to students that teaches hands-on AI tools progressively from basics upward for **≤ €30 per semester**. Existing Vienna options each miss at least one constraint—either they are standalone events rather than a progressive curriculum, run mostly during the day, or cost more than €30.\n\nThe closest matches in Vienna—and how you can combine them for **€0–€30/semester**—are below:\n\n---\n\n### 1. Best Student-Run Option (Free, Hands-On, Evening/Late Afternoon)\n* **AI Society Vienna** (based at WU Vienna, open to students across all universities and non-technical fields)\n  * **Cost:** **€0** (membership is free via [aisocietyvienna.tech](https://aisocietyvienna.tech)).\n  * **Format & Timing:** Hosts hands-on AI tool workshops (no-code/low-code, LLM workflows, productivity tools for studying and research) alongside hackathons and speaker nights, often starting late afternoon or early evening (e.g., 16:00/17:00+) with sign-ups on [lu.ma/aisocietyvienna](https://lu.ma/aisocietyvienna).\n  * **Gap:** Events are announced individually throughout the semester rather than as a fixed, progressive week-by-week syllabus.\n\n---\n\n### 2. Free Public Hands-On Workshops (Standalone, Limited Evening Slots)\n* **Digital Überall / KIPPPUNKT Workshops** (Austrian Digital Skills Initiative / OeAD)\n  * **Cost:** **€0**.\n  * **Format & Timing:** ~3-hour beginner workshops in Vienna (run with partners like BFI Wien, ABZ\\*AUSTRIA, and ibis acam) where adults (18+) with zero prior experience bring their own laptop/phone to practice prompting, text/image generation, and safe AI use. Search and filter for Vienna at [workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at/).\n  * **Gap:** Most are one-off intro sessions rather than a multi-week progression, and many run in the afternoon (evening slots exist depending on the host provider, so you need to filter for them).\n* **NoCrastination – Beginner AI Evenings** ([nocrastination.app](https://www.nocrastination.app))\n  * **Cost:** **€0** for the introductory evening session (*\"AI Workshop for Beginners in Vienna: try AI on your own work\"*, typically starting ~18:00 with a 90-minute BYO-laptop hands-on block).\n  * **Gap:** Only the beginner intro is free. Follow-up *Build Nights* cost ~€45 per single session (sometimes ~€30 with community discount codes like `MU30`), so taking multiple progressive sessions exceeds €30/semester.\n\n---\n\n### 3. University-Internal & Community Add-Ons (If Applicable)\n* **If you are enrolled at Uni Wien:** The **u:rise** portal ([urise.univie.ac.at](https://urise.univie.ac.at)) offers free workshops on AI literacy and `u:ai` (Uni Wien's AI platform, which gives students free monthly usage credit), though ZID/u:rise sessions mostly run during daytime hours (e.g., 09:00–15:30). Also check your **ÖH / Fakultätsvertretung** channels (e.g., TU Wien, Uni Wien, WU), which occasionally run free evening workshops.\n* **Community evening meetups (free, non-progressive):** Groups like **Vienna AI** (Meetup) and **GDG Vienna** ([gdg.community.dev/gdg-vienna](https://gdg.community.dev/gdg-vienna/)) host free evening talks and occasional hands-on labs, though they skew developer-focused rather than beginner-step-by-step.\n* **If you are open to learning Python coding instead of general AI tools:** **PyLadies Vienna** ([pyladies.at](https://pyladies.at)) runs a free, beginner-friendly **semester-long weekly evening course** (e.g., Tuesdays 18:00–20:00) for women and underrepresented genders.\n\n---\n\n### 4. Why Structured Evening Courses Exceed €30\n* **VHS Wien** ([vhs.at](https://www.vhs.at)) runs the closest formal evening progressive course (*„KI verstehen und nutzen – von den Grundlagen bis zur kreativen Anwendung“*, 4 evenings), as well as shorter evening intros (*„Was ist Künstliche Intelligenz?“* and *„KI zum Ausprobieren“*), **but** prices start around **€37** (1–2 evenings), **€50**, and **€149** (4 evenings), and VHS does not offer a general student discount. *(Note: if you work alongside studying and are an Arbeiterkammer Wien member, check whether an **AK-Bildungsgutschein** or **AK Digi-Bonus** covers the fee.)*\n* **WIFI Wien / BFI Wien** evening courses and certificates run in the hundreds to thousands of euros (aside from free self-paced online intros or single *Digital Überall* workshops).\n\n### Suggested Next Step\nIf you want to stay strictly under **€30/semester** in the evenings, your best path is a **€0 DIY stack**:\n1. Join **AI Society Vienna** and watch [lu.ma/aisocietyvienna](https://lu.ma/aisocietyvienna) for their semester workshops.\n2. Attend one free **NoCrastination** beginner evening or **Digital Überall** evening workshop to get started hands-on.\n3. Let me know which university you're at (or if you have AK membership / a specific AI focus like prompting, study workflows, or coding), and I can narrow down exact upcoming channels or courses for you.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://lu.ma/aisocietyvienna",
+   "title": "lu.ma/aisocietyvienna"
+  },
+  {
+   "url": "https://workshops.digitalekompetenzen.gv.at/",
+   "title": "workshops.digitalekompetenzen.gv.at"
+  },
+  {
+   "url": "https://www.nocrastination.app",
+   "title": "nocrastination.app"
+  },
+  {
+   "url": "https://urise.univie.ac.at",
+   "title": "urise.univie.ac.at"
+  },
+  {
+   "url": "https://gdg.community.dev/gdg-vienna/",
+   "title": "gdg.community.dev/gdg-vienna"
+  },
+  {
+   "url": "https://pyladies.at",
+   "title": "pyladies.at"
+  },
+  {
+   "url": "https://www.vhs.at",
+   "title": "vhs.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 69662,
+  "output_tokens": 8244,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 107.911107,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "answer_id": "a-claude-cli-p03-r1",
+ "measurement_id": "fixture-real-20261212",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T18:32:11+00:00",
+ "seconds": 19.087,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Cheapest place in Vienna to work on a laptop for a day, under 30 euros?",
+ "raw_text": "For a day under €30, a library or a café is the cheapest option. A paid coworking day pass only just fits the budget.\n\n**Cheapest (€0 to about €10)**\n- **Hauptbücherei Wien** (Urban-Loritz-Platz 2a) is the city's main public library. A local listing says it has about 160 study and lounge seats, and it's open roughly Mon–Fri 11:00–19:00 and Sat 11:00–17:00. Check the hours on the official site first. I couldn't confirm that it has Wi-Fi for your own laptop, so check that too. Library membership is cheap if you need it.\n- **University of Vienna libraries** have free Wi-Fi. If you're not a student, you can get a temporary Wi-Fi voucher by showing photo ID. Their [guest services page](https://bibliothek.univie.ac.at/en/gaeste.html) has details.\n- **Café with Wi-Fi:** In a classic Viennese coffeehouse, one coffee at about €4–6 buys you a long stay. This is from general knowledge, not from my search. Many places are fine with laptops, but some discourage them at peak times or on weekends.\n- **Free city Wi-Fi** (StadtWien-PublicWLAN) is available at many public spots. See the [Vienna WLAN info](https://www.wien.info/en/travel-info/faqs/wlan-366210). It's fine for light work, but I wouldn't use it for sensitive work without a VPN.\n\n**Paid coworking (about €29 a day)**\n- [Regus](https://www.regus.com/en/at/wien/vienna/coworking) lists day coworking from €29 per person. Spaces lists the same price on its [Vienna page](https://www.spacesworks.com/en/at/wien/coworking). Confirm whether VAT is included, because one aggregator showed Regus Westbahnhof at both €30 and €59.\n- [OneCoworking](https://www.onecoworking.com/cities/vienna/day-pass) says passes start at €20, but its listings vary and some look wrong. Verify before you book.\n- [Zoku's rooftop](https://livezoku.com/vienna/cowork/) costs €38 with lunch, so it's over your budget.\n\n**My pick:** Use a library for the main work session and a café for a few hours. That costs under €10 for the day. If you need reliable desks, outlets and quiet for calls, a €29 day pass is the cheapest real coworking space, and it leaves almost no margin.\n\nSources:\n- [Regus Vienna](https://www.regus.com/en/at/wien/vienna/coworking)\n- [Spaces Vienna](https://www.spacesworks.com/en/at/wien/coworking)\n- [OneCoworking day pass](https://www.onecoworking.com/cities/vienna/day-pass)\n- [Zoku Vienna](https://livezoku.com/vienna/cowork/)\n- [Uni Wien library guests](https://bibliothek.univie.ac.at/en/gaeste.html)\n- [Hauptbücherei info](https://www.ganz-wien.at/bildung/hauptbuecherei-wien.html)\n- [Vienna WLAN](https://www.wien.info/en/travel-info/faqs/wlan-366210)",
+ "citations": [
+  {
+   "url": "https://bibliothek.univie.ac.at/en/gaeste.html",
+   "title": "guest services page"
+  },
+  {
+   "url": "https://www.wien.info/en/travel-info/faqs/wlan-366210",
+   "title": "Vienna WLAN info"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/coworking",
+   "title": "Regus"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/coworking",
+   "title": "Vienna page"
+  },
+  {
+   "url": "https://www.onecoworking.com/cities/vienna/day-pass",
+   "title": "OneCoworking"
+  },
+  {
+   "url": "https://livezoku.com/vienna/cowork/",
+   "title": "Zoku's rooftop"
+  },
+  {
+   "url": "https://www.ganz-wien.at/bildung/hauptbuecherei-wien.html",
+   "title": "Hauptbücherei info"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7036,
+  "output_tokens": 1335,
+  "cost_usd": 0.0542408
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "cheap coworking day pass Vienna price per day",
+   "Vienna free places to work on laptop Büchereien Wien library Hauptbücherei WiFi"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/en/at/wien/vienna/coworking",
+   "https://www.regus.com/offices/austria/vienna/coworking-space",
+   "https://www.regus.com/en-us/austria/vienna/coworking",
+   "https://www.regus.com/en-gb/austria/vienna/coworking",
+   "https://www.regus.com/en/at/wien/coworking",
+   "https://livezoku.com/vienna/?p=11818",
+   "https://livezoku.com/vienna/cowork/",
+   "https://viennaairport.com/en/coworking",
+   "https://book.workin.space/en/austria/vienna/day-pass",
+   "https://www.spacesworks.com/en/at/wien/coworking",
+   "https://www.onecoworking.com/cities/vienna/day-pass",
+   "https://www.onecoworking.com/cities/vienna",
+   "https://www.viennaairport.com/en/coworking/packages",
+   "https://hubblehq.com/en-us/coworking/vienna",
+   "https://www.onecoworking.com/cities/vienna?page=2",
+   "https://www.onecoworking.com/cities/vienna/hot-desks",
+   "https://www.onecoworking.com/venues/the-social-hub-coworking-vienna",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/coworking",
+   "https://www.ganz-wien.at/bildung/hauptbuecherei-wien.html",
+   "https://bibliothek.univie.ac.at/en/wlan.html",
+   "https://bibliothek.univie.ac.at/fb-bsvl/en/technische_infrastruktur.html",
+   "https://www.wien.info/de/kunst-kultur/architektur/hauptbibliothek-347568",
+   "https://www.wien.gv.at/bildung/buechereien/",
+   "https://bibliothek.univie.ac.at/en/gaeste.html",
+   "https://www.wien.info/de/sightseeing/architektur-design/hauptbibliothek-347568",
+   "https://webarchiv.onb.ac.at/web/20160903105643/http:/www.onb.ac.at/ev/use/internet.htm",
+   "https://m.buechereien.wien.at/Portals/0/Files/AGBs0522_2s.pdf",
+   "https://www.wien.gv.at/english/administration/ict/wlan/",
+   "https://webarchiv.onb.ac.at/web/20100416170036/http://onb.ac.at/ev/use/internet.htm",
+   "https://www.wien.info/en/travel-info/faqs/wlan-366210",
+   "https://bibliothek.univie.ac.at/hauptbibliothek/en/lesesaele.html",
+   "https://www.wien.gv.at/english/administration/ict/wlan/wlan-multimedia-stations.html",
+   "https://www.wien.info/en/travel-info/tourist-info/wlan-366210",
+   "https://wien.arbeiterkammer.at/service/bibliothek/bibliothek_nutzen/Ausstattung_der_Bibliothek.html"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "isolation": {
+   "tools": [
+    "WebSearch"
+   ],
+   "mcp_servers": [],
+   "slash_commands": [],
+   "skills": [],
+   "plugins": [
+    {
+     "name": "claude-video-editor",
+     "path": "~/Developer/claude-video-editor",
+     "source": "claude-video-editor@claude-video-editor",
+     "version": "0.2.0"
+    },
+    {
+     "name": "unslop",
+     "path": "~/.claude/plugins/cache/heydamir/unslop/620163eedb35",
+     "source": "unslop@heydamir"
+    },
+    {
+     "name": "antigravity",
+     "path": "~/.claude/plugins/cache/antigravity-for-claude-code/antigravity/0.32.3",
+     "source": "antigravity@antigravity-for-claude-code",
+     "version": "0.32.3"
+    },
+    {
+     "name": "cc-plugin-agents-md",
+     "path": "builtin",
+     "source": "cc-plugin-agents-md@builtin"
+    },
+    {
+     "name": "cc-plugin-telemetry",
+     "path": "builtin",
+     "source": "cc-plugin-telemetry@builtin"
+    },
+    {
+     "name": "cc-plugin-privacy",
+     "path": "builtin",
+     "source": "cc-plugin-privacy@builtin"
+    },
+    {
+     "name": "cc-plugin-plugin-authoring",
+     "path": "builtin",
+     "source": "cc-plugin-plugin-authoring@builtin"
+    },
+    {
+     "name": "cc-plugin-verbs",
+     "path": "builtin",
+     "source": "cc-plugin-verbs@builtin"
+    },
+    {
+     "name": "cc-plugin-easel",
+     "path": "builtin",
+     "source": "cc-plugin-easel@builtin"
+    }
+   ]
+  },
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1,
+  "cmd": "claude -p --model sonnet --output-format stream-json --safe-mode --strict-mcp-config --disable-slash-commands --no-session-persistence --system-prompt \"<neutral system prompt>\" --tools WebSearch --permission-mode dontAsk --permission-prompts none --allowedTools WebSearch --verbose  < prompt on stdin"
+ },
+ "family": "non_branded",
+ "language": "en"
+}

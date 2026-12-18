@@ -1,0 +1,474 @@
+{
+ "answer_id": "a-claude-cli-p08-r1",
+ "prompt_id": "p08",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e176",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 369,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e86",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Jänner | Cursor Hackathon in Wien | nicht bestätigt",
+   "url": null,
+   "source": "table",
+   "offset": 500,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon",
+   "entity_id": "e18",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon",
+   "url": null,
+   "source": "known_entity",
+   "offset": 515,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zeitraum",
+   "entity_id": "e87",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Zeitraum: Die Daten stammen aus einer Übersichtsseite für Studierende. Dort stehen weder Themen noch Preise, und die Angaben könnten ungenau sein.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 561,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Breakfast Vienna",
+   "entity_id": "e33",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Breakfast Vienna: Das ist ein regelmäßiges Treffen von AI Austria, bei dem der Eintritt bisher gratis war. Du zahlst nur dein Frühstück selbst. Es richtet sich eher an Berufstätige als an Studis. D",
+   "url": null,
+   "source": "bulleted",
+   "offset": 831,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e100",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1049,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Circle",
+   "entity_id": "e88",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Circle: Der Abend „Die Chancen der KI\" an der TU Wien war am 10. Dezember und ist damit vorbei.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1085,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1140,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Der AI-Society-Vienna",
+   "entity_id": "e2",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Der AI-Society-Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1212,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.hackevents.net/at/for/students",
+  "https://vienna.aitinkerers.org/",
+  "https://www.meetup.com/ai-austria/events/317270387/",
+  "https://www.ai-circle.at/events",
+  "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/seite/1",
+  "https://ai-at.eu/en/events/",
+  "https://allai.events/events/austria/vienna"
+ ],
+ "cited_domains": [
+  "hackevents.net",
+  "vienna.aitinkerers.org",
+  "meetup.com",
+  "ai-circle.at",
+  "tuwien.at",
+  "ai-at.eu",
+  "allai.events"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Event",
+   14
+  ],
+  [
+   "Studis",
+   27
+  ],
+  [
+   "Wien",
+   37
+  ],
+  [
+   "Datum",
+   60
+  ],
+  [
+   "Eintrittspreis",
+   70
+  ],
+  [
+   "Das",
+   110
+  ],
+  [
+   "Termine",
+   132
+  ],
+  [
+   "Datum",
+   144
+  ],
+  [
+   "Event",
+   152
+  ],
+  [
+   "Eintritt",
+   160
+  ],
+  [
+   "Dezember",
+   193
+  ],
+  [
+   "AI-Factory-Austria-Session",
+   215
+  ],
+  [
+   "Wien",
+   245
+  ],
+  [
+   "Studi-Eventliste",
+   256
+  ],
+  [
+   "Events",
+   304
+  ],
+  [
+   "Dezember",
+   338
+  ],
+  [
+   "Uhr",
+   355
+  ],
+  [
+   "AI",
+   361
+  ],
+  [
+   "AT",
+   364
+  ],
+  [
+   "AI Factory Austria",
+   369
+  ],
+  [
+   "Wien",
+   391
+  ],
+  [
+   "Dezember",
+   443
+  ],
+  [
+   "Dynatrace-Event",
+   456
+  ],
+  [
+   "Wien",
+   475
+  ],
+  [
+   "Jänner",
+   504
+  ],
+  [
+   "Cursor Hackathon",
+   515
+  ],
+  [
+   "Wien",
+   535
+  ],
+  [
+   "Zeitraum",
+   565
+  ],
+  [
+   "Die Daten",
+   577
+  ],
+  [
+   "Übersichtsseite",
+   605
+  ],
+  [
+   "Studierende",
+   625
+  ],
+  [
+   "Dort",
+   638
+  ],
+  [
+   "Themen",
+   656
+  ],
+  [
+   "Preise",
+   668
+  ],
+  [
+   "Angaben",
+   684
+  ],
+  [
+   "Preis",
+   718
+  ],
+  [
+   "Die Seite",
+   727
+  ],
+  [
+   "Events",
+   749
+  ],
+  [
+   "Für",
+   777
+  ],
+  [
+   "Termine",
+   795
+  ],
+  [
+   "Preisangabe",
+   818
+  ],
+  [
+   "AI Breakfast Vienna",
+   835
+  ],
+  [
+   "Das",
+   858
+  ],
+  [
+   "Treffen",
+   883
+  ],
+  [
+   "AI Austria",
+   895
+  ],
+  [
+   "Eintritt",
+   919
+  ],
+  [
+   "Du",
+   947
+  ],
+  [
+   "Frühstück",
+   966
+  ],
+  [
+   "Es",
+   984
+  ],
+  [
+   "Berufstätige",
+   1008
+  ],
+  [
+   "Studis",
+   1028
+  ],
+  [
+   "Den",
+   1036
+  ],
+  [
+   "Termin",
+   1049
+  ],
+  [
+   "AI Circle",
+   1089
+  ],
+  [
+   "Der Abend",
+   1102
+  ],
+  [
+   "Die Chancen der KI",
+   1113
+  ],
+  [
+   "TU Wien",
+   1140
+  ],
+  [
+   "Dezember",
+   1159
+  ],
+  [
+   "Bereits",
+   1194
+  ],
+  [
+   "Der AI-Society-Vienna",
+   1212
+  ],
+  [
+   "×-Lovable-Hackathon",
+   1234
+  ],
+  [
+   "Dezember",
+   1259
+  ],
+  [
+   "AI Builders Vienna",
+   1273
+  ],
+  [
+   "November",
+   1297
+  ],
+  [
+   "Wenn",
+   1309
+  ],
+  [
+   "Event",
+   1321
+  ],
+  [
+   "Auge",
+   1330
+  ],
+  [
+   "Datum",
+   1346
+  ],
+  [
+   "Preis",
+   1356
+  ],
+  [
+   "Seite",
+   1377
+  ],
+  [
+   "Veranstalters",
+   1387
+  ],
+  [
+   "Wenn",
+   1427
+  ],
+  [
+   "Fach",
+   1444
+  ],
+  [
+   "Level",
+   1459
+  ],
+  [
+   "B",
+   1475
+  ],
+  [
+   "Workshop",
+   1478
+  ],
+  [
+   "Vortrag",
+   1488
+  ],
+  [
+   "Hackathon",
+   1501
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- Bereits vorbei: Der AI-Society-Vienna-×-Lovable-Hackathon (11. Dezember) und AI Builders Vienna (26. November).",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

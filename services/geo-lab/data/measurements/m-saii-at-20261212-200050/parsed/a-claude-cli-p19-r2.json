@@ -1,0 +1,570 @@
+{
+ "answer_id": "a-claude-cli-p19-r2",
+ "prompt_id": "p19",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run non-profit. Its members come from WU, TU Wien, the University of Vienna, FH Technikum and others, and its events are listed in English. Its hackathon, START Hack Vienna '",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 217,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run non-profit. Its members come from WU, TU Wien, the University of Vienna, FH Technikum and others, and its events are listed in English. Its hackathon, START Hack Vienna '",
+   "url": null,
+   "source": "prose",
+   "offset": 323,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run non-profit. Its members come from WU, TU Wien, the University of Vienna, FH Technikum and others, and its events are listed in English. Its hackathon, START Hack Vienna '",
+   "url": null,
+   "source": "prose",
+   "offset": 327,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum",
+   "entity_id": "e7",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run non-profit. Its members come from WU, TU Wien, the University of Vienna, FH Technikum and others, and its events are listed in English. Its hackathon, START Hack Vienna '",
+   "url": null,
+   "source": "prose",
+   "offset": 362,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Hack Vienna",
+   "entity_id": "e430",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "START Hack Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 440,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e5",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI & Coffee is an informal, in-person group that welcomes students. A session was listed at weXelerate in the 2nd district. You only pay for your own drink.",
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "source": "bulleted",
+   "offset": 533,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna",
+   "entity_id": "e53",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna is an open meetup for anyone interested in AI, machine learning and deep learning, and it says it suits students who want to learn.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 765,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Engineering",
+   "entity_id": "e14",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering runs builder meetups. One was hosted at WU's Library & Learning Center.",
+   "url": "https://luma.com/vienna-ai-engineering",
+   "source": "bulleted",
+   "offset": 953,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU's Library & Learning Center",
+   "entity_id": "e66",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU's Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1059,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Global AI Vienna",
+   "entity_id": "e71",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Global AI Vienna held an AI Community Day that was mainly in English.",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 1091,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Applied AI Meetup",
+   "entity_id": "e331",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Vienna Applied AI Meetup (AI Austria) is aimed at practitioners and is often in German.",
+   "url": "https://www.meetup.com/Vienna-Applied-AI-Meetup-presented-by-AI-Austria",
+   "source": "bulleted",
+   "offset": 1662,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Deep Learning Meetup",
+   "entity_id": "e47",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Vienna Deep Learning Meetup is aimed at an intermediate to advanced level.",
+   "url": "https://www.meetup.com/Vienna-Deep-Learning-Meetup/events/255602334",
+   "source": "bulleted",
+   "offset": 1827,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Caveats",
+   "entity_id": "e151",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Caveats",
+   "url": null,
+   "source": "headings",
+   "offset": 1976,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2194,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Messe-Prater",
+   "entity_id": "e149",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "For transit, WU is on the U2 (Messe-Prater and Krieau). TU Wien's main site at Karlsplatz is served by U1, U2 and U4. Home of Innovation is near Hauptbahnhof, so you may need a short tram or S-Bahn ri",
+   "url": null,
+   "source": "prose",
+   "offset": 2266,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Krieau",
+   "entity_id": "e150",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "For transit, WU is on the U2 (Messe-Prater and Krieau). TU Wien's main site at Karlsplatz is served by U1, U2 and U4. Home of Innovation is near Hauptbahnhof, so you may need a short tram or S-Bahn ri",
+   "url": null,
+   "source": "prose",
+   "offset": 2283,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Karlsplatz",
+   "entity_id": "e774",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Karlsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2315,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WienMobil",
+   "entity_id": "e332",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "For transit, WU is on the U2 (Messe-Prater and Krieau). TU Wien's main site at Karlsplatz is served by U1, U2 and U4. Home of Innovation is near Hauptbahnhof, so you may need a short tram or S-Bahn ri",
+   "url": null,
+   "source": "prose",
+   "offset": 2499,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖBB",
+   "entity_id": "e333",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "For transit, WU is on the U2 (Messe-Prater and Krieau). TU Wien's main site at Karlsplatz is served by U1, U2 and U4. Home of Innovation is near Hauptbahnhof, so you may need a short tram or S-Bahn ri",
+   "url": null,
+   "source": "prose",
+   "offset": 2512,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 19,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 217,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.meetup.com/start-vienna/",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+  "https://www.meetup.com/openai-vienna",
+  "https://luma.com/vienna-ai-engineering",
+  "https://globalai.community/chapters/vienna/",
+  "https://www.tuwien.at/en/ace/events/detail/news/expert-insight-artificial-intelligence-entrepreneurship-1",
+  "https://www.tuwien.at/en/ace/alumni-relations/ace-community-talks/community-talk-responsible-ai-between-innovation-regulation-and-ethical-impact",
+  "https://www.meetup.com/Vienna-Applied-AI-Meetup-presented-by-AI-Austria",
+  "https://www.meetup.com/Vienna-Deep-Learning-Meetup/events/255602334"
+ ],
+ "cited_domains": [
+  "meetup.com",
+  "luma.com",
+  "globalai.community",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "English-language",
+   23
+  ],
+  [
+   "You",
+   49
+  ],
+  [
+   "I",
+   91
+  ],
+  [
+   "U-Bahn",
+   111
+  ],
+  [
+   "Ask",
+   125
+  ],
+  [
+   "I'll",
+   159
+  ],
+  [
+   "Student-led",
+   183
+  ],
+  [
+   "START Vienna",
+   220
+  ],
+  [
+   "Its",
+   301
+  ],
+  [
+   "WU",
+   323
+  ],
+  [
+   "TU Wien",
+   327
+  ],
+  [
+   "University of Vienna",
+   340
+  ],
+  [
+   "FH Technikum",
+   362
+  ],
+  [
+   "English",
+   416
+  ],
+  [
+   "Its",
+   425
+  ],
+  [
+   "START Hack Vienna",
+   440
+  ],
+  [
+   "Home of Innovation",
+   494
+  ],
+  [
+   "Arsenalstraße",
+   514
+  ],
+  [
+   "AI & Coffee",
+   536
+  ],
+  [
+   "A",
+   676
+  ],
+  [
+   "Xelerate",
+   702
+  ],
+  [
+   "You",
+   732
+  ],
+  [
+   "OpenAI Vienna",
+   768
+  ],
+  [
+   "AI",
+   864
+  ],
+  [
+   "Vienna AI Engineering",
+   956
+  ],
+  [
+   "One",
+   1041
+  ],
+  [
+   "WU's Library & Learning Center",
+   1059
+  ],
+  [
+   "Global AI Vienna",
+   1094
+  ],
+  [
+   "AI Community Day",
+   1165
+  ],
+  [
+   "English",
+   1201
+  ],
+  [
+   "Events",
+   1213
+  ],
+  [
+   "TU Wien",
+   1225
+  ],
+  [
+   "TU Wien Academy",
+   1238
+  ],
+  [
+   "ACE",
+   1255
+  ],
+  [
+   "English-language AI",
+   1374
+  ],
+  [
+   "AI",
+   1412
+  ],
+  [
+   "Q&A",
+   1436
+  ],
+  [
+   "It",
+   1441
+  ],
+  [
+   "AI",
+   1487
+  ],
+  [
+   "Probably",
+   1641
+  ],
+  [
+   "Vienna Applied AI Meetup",
+   1665
+  ],
+  [
+   "AI Austria",
+   1691
+  ],
+  [
+   "German",
+   1819
+  ],
+  [
+   "Vienna Deep Learning Meetup",
+   1830
+  ],
+  [
+   "Caveats",
+   1978
+  ],
+  [
+   "Some",
+   1990
+  ],
+  [
+   "I",
+   2011
+  ],
+  [
+   "I",
+   2116
+  ],
+  [
+   "TU Wien",
+   2142
+  ],
+  [
+   "AI",
+   2158
+  ],
+  [
+   "Your",
+   2174
+  ],
+  [
+   "ÖH",
+   2194
+  ],
+  [
+   "For",
+   2236
+  ],
+  [
+   "WU",
+   2249
+  ],
+  [
+   "U2",
+   2262
+  ],
+  [
+   "Messe-Prater",
+   2266
+  ],
+  [
+   "Krieau",
+   2283
+  ],
+  [
+   "TU Wien",
+   2292
+  ],
+  [
+   "Karlsplatz",
+   2315
+  ],
+  [
+   "U1",
+   2339
+  ],
+  [
+   "U2",
+   2343
+  ],
+  [
+   "U4",
+   2350
+  ],
+  [
+   "Home of Innovation",
+   2354
+  ],
+  [
+   "Hauptbahnhof",
+   2381
+  ],
+  [
+   "S-Bahn",
+   2427
+  ],
+  [
+   "I",
+   2440
+  ],
+  [
+   "WienMobil",
+   2499
+  ],
+  [
+   "ÖBB",
+   2512
+  ],
+  [
+   "Which",
+   2522
+  ],
+  [
+   "Once I",
+   2551
+  ],
+  [
+   "I",
+   2564
+  ],
+  [
+   "U-Bahn",
+   2615
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

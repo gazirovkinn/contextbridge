@@ -1,0 +1,72 @@
+{
+ "source": "m-saii-at-20261212-200050",
+ "rerun": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_ids": [
+  "p01",
+  "p02",
+  "p03",
+  "p04",
+  "p05",
+  "p06",
+  "p07",
+  "p08",
+  "p13",
+  "p14",
+  "p15",
+  "p16"
+ ],
+ "source_dates": [
+  "2026-12-12",
+  "2026-12-12"
+ ],
+ "rerun_dates": [
+  "2026-12-13",
+  "2026-12-13"
+ ],
+ "source_answers": 58,
+ "rerun_answers": 23,
+ "rows": [
+  {
+   "engine": "claude-cli",
+   "source_value": 0.1944,
+   "source_ci95": [
+    0.0552,
+    0.4992
+   ],
+   "source_ci95_runs": [
+    0.0446,
+    0.3443
+   ],
+   "source_n": 25,
+   "rerun_value": 0.0833,
+   "rerun_ci95": [
+    0.0146,
+    0.3587
+   ],
+   "rerun_n": 12,
+   "covered": true
+  },
+  {
+   "engine": "gemini",
+   "source_value": 0.1667,
+   "source_ci95": [
+    0.0608,
+    0.382
+   ],
+   "source_ci95_runs": [
+    0.0297,
+    0.3036
+   ],
+   "source_n": 33,
+   "rerun_value": 0.3636,
+   "rerun_ci95": [
+    0.129,
+    0.688
+   ],
+   "rerun_n": 11,
+   "covered": true
+  }
+ ],
+ "question": "does the 95% interval of the source measurement cover the rate of the re-run?",
+ "note": "same prompts and engines; source side uses only the answers to these prompts; metric code and parser identical on both sides"
+}

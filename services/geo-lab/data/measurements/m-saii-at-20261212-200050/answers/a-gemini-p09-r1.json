@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p09-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p09",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:17:05+00:00",
+ "seconds": 43.618,
+ "ok": true,
+ "error": null,
+ "prompt_text": "SAII or TU Wien: which is better for a WU business student who wants to learn AI tools hands-on in Vienna?",
+ "raw_text": "For a WU business student whose main goal is **learning AI tools hands-on**, **SAII is the better choice** to start with—and likely all you need unless you specifically want university credits (ECTS) or technical/coding depth.\n\nThey aren't really apples-to-apples: **SAII** is a free, tool-first student club right at WU, while **TU Wien** is an engineering university whose AI offerings are built around academic rigor, programming, or paid professional certificates.\n\n---\n\n### Side-by-Side Comparison\n\n| Dimension | SAII (Solutions for AI Integration) | TU Wien |\n| :--- | :--- | :--- |\n| **What it is** | Official student-run AI club based at **WU Vienna**. | Technical university; accessible as a WU student via co-registration (*Mitbelegung*) or paid continuing education (**ACE**). |\n| **Focus** | Practical business & study workflows—testing new AI tools weekly, prompting, custom assistants, automations, and \"vibe coding.\" | Technical foundations, algorithms, and engineering (ML, LLMs, Python programming, APIs), or executive AI management via ACE. |\n| **Hands-on format** | Laptop-open campus workshops (e.g., AI Onboarding, building custom assistants), *SAII Learn* interactive platform (Levels 1–5 from User to Agents), and *SAII Talks: AI in Practice*. | *AI4all* module (12 ECTS, non-CS track, includes *The Essentials of AI* with hands-on exercises) or Informatics courses with Python homework. |\n| **Access & Cost** | **Free**, zero bureaucracy, on WU campus (workshops may require seat registration). | *Mitbelegung* requires prior WU approval (*Vorausgenehmigung*) for credits, and TU students get priority in capacity-limited courses. **ACE** programs (e.g., *Data Literacy & AI Essentials*, *Certified AI Manager*) are fee-based. |\n| **Recognition** | *SAII Learn* LinkedIn certificates + practical projects/networking (**no ECTS**). | Official **ECTS** (typically counted as WU free electives / *freie Wahlfächer* if pre-approved) or formal university continuing-education certificates. |\n\n---\n\n### When to Choose Which\n\n**Choose SAII if you want to:**\n* Start using AI tools immediately for consulting, finance, marketing, or coursework without math/CS prerequisites.\n* Learn modern end-user and no-code/low-code tools (prompting, custom assistants, workflow automations, agents) alongside other WU students.\n* Network with Vienna startups and corporate practitioners through *SAII Talks*.\n\n**Choose TU Wien (via *Mitbelegung*) if you want to:**\n* Earn **ECTS** toward your WU free electives (*freie Wahlfächer*).\n* Understand how machine learning and LLMs work **under the hood** (e.g., through *AI4all* / *The Essentials of AI*), or write Python code against model APIs in Informatics courses.\n* *Tip:* Check WU's curriculum rules and get *Vorausgenehmigung* from WU's study program administration before enrolling at TU Wien so your credits actually transfer.\n\n### Practical Recommendation\nJoin **SAII** first (and keep an eye on **WU's own SkillsLAB**, which occasionally runs hands-on AI workshops—including joint sessions with TU Wien's Innovation Incubation Center). Once you're comfortable with the tools, only add a **TU Wien** course via *Mitbelegung* if you decide you want formal ECTS or deeper technical/coding foundations on your transcript.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 14061,
+  "output_tokens": 4612,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 40.860157,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "comparison",
+ "intent_id": "i1",
+ "language": "en"
+}

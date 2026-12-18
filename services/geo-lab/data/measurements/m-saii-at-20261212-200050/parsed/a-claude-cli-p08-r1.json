@@ -1,0 +1,421 @@
+{
+ "answer_id": "a-claude-cli-p08-r1",
+ "prompt_id": "p08",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna: Er steht auf einer Seite mit Tech-Events für Studierende, am Dienstag, 12. Jänner, ab 09:00 Uhr, mit rund 200 erwarteten Teilnehmenden. Ein Jahr ist nicht angegeben, vermutlic",
+   "url": null,
+   "source": "bulleted",
+   "offset": 227,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 333,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI for Consulting Professions",
+   "entity_id": "e135",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI for Consulting Professions: Das Event ist am 13. Jänner 2027 von 18:00 bis 21:30 Uhr. Die Anmeldung ist kostenlos. Es richtet sich aber an Beratungsberufe und nicht an Studierende, ist aber vermutl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 548,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HackerX Vienna",
+   "entity_id": "e5",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "HackerX Vienna (AI): Das Event ist am 21. Jänner 2027. Das gefundene Ticket ist ein Employer-Ticket für Recruiter und kostet 595 bis 1295 USD. Für Bewerber:innen gilt das nicht. Deren Konditionen habe",
+   "url": null,
+   "source": "bulleted",
+   "offset": 765,
+   "alt_names": [
+    "AI"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Circle",
+   "entity_id": "e136",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Tipp: Schau auf den Seiten von AI Circle, der TU Wien und der WU nach. Auch die Studierendeninitiative SAII an der WU könnte etwas anbieten. Sag mir gern, ob du eher einen Vortrag, einen Workshop oder",
+   "url": "https://www.ai-circle.at/events",
+   "source": "prose",
+   "offset": 1179,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Tipp: Schau auf den Seiten von AI Circle, der TU Wien und der WU nach. Auch die Studierendeninitiative SAII an der WU könnte etwas anbieten. Sag mir gern, ob du eher einen Vortrag, einen Workshop oder",
+   "url": "https://www.tuwien.at/en/tu-wien/news/events",
+   "source": "prose",
+   "offset": 1229,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Tipp: Schau auf den Seiten von AI Circle, der TU Wien und der WU nach. Auch die Studierendeninitiative SAII an der WU könnte etwas anbieten. Sag mir gern, ob du eher einen Vortrag, einen Workshop oder",
+   "url": "https://www.wu.ac.at/universitaet/news-und-events/events/detail/academic-freedom",
+   "source": "prose",
+   "offset": 1293,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 8,
+   "is_offer": true,
+   "snippet": "Tipp: Schau auf den Seiten von AI Circle, der TU Wien und der WU nach. Auch die Studierendeninitiative SAII an der WU könnte etwas anbieten. Sag mir gern, ob du eher einen Vortrag, einen Workshop oder",
+   "url": null,
+   "source": "mention",
+   "offset": 1418,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 227,
+ "offer_position": 8,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.ai-circle.at/events",
+  "https://www.tuwien.at/en/tu-wien/news/events",
+  "https://www.wu.ac.at/universitaet/news-und-events/events/detail/academic-freedom",
+  "https://www.hackevents.net/at/for/students",
+  "https://allai.events/event/ai-for-consulting-professions",
+  "https://www.eventbrite.com/e/hackerx-vienna-ai-employer-ticket-121-tickets-2004498026557?aff=ebdssbdestsearch",
+  "https://ai-at.eu/en/events/"
+ ],
+ "cited_domains": [
+  "ai-circle.at",
+  "tuwien.at",
+  "wu.ac.at",
+  "hackevents.net",
+  "allai.events",
+  "eventbrite.com",
+  "ai-at.eu"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII is a student initiative at WU that might offer events",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Studierende",
+   23
+  ],
+  [
+   "KI-Event",
+   45
+  ],
+  [
+   "Wien",
+   57
+  ],
+  [
+   "Datum",
+   80
+  ],
+  [
+   "Eintrittspreis",
+   90
+  ],
+  [
+   "Die Suchergebnisse",
+   124
+  ],
+  [
+   "Nächste",
+   173
+  ],
+  [
+   "Termine",
+   190
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   231
+  ],
+  [
+   "Er",
+   258
+  ],
+  [
+   "Seite",
+   277
+  ],
+  [
+   "Tech-Events",
+   287
+  ],
+  [
+   "Studierende",
+   303
+  ],
+  [
+   "Dienstag",
+   319
+  ],
+  [
+   "Jänner",
+   333
+  ],
+  [
+   "Uhr",
+   350
+  ],
+  [
+   "Teilnehmenden",
+   379
+  ],
+  [
+   "Ein Jahr",
+   394
+  ],
+  [
+   "Zum Preis",
+   448
+  ],
+  [
+   "Ergebnis",
+   474
+  ],
+  [
+   "Hackathons",
+   484
+  ],
+  [
+   "Vermutung",
+   537
+  ],
+  [
+   "AI for Consulting Professions",
+   552
+  ],
+  [
+   "Das Event",
+   585
+  ],
+  [
+   "Jänner",
+   606
+  ],
+  [
+   "Uhr",
+   638
+  ],
+  [
+   "Die Anmeldung",
+   643
+  ],
+  [
+   "Es",
+   672
+  ],
+  [
+   "Beratungsberufe",
+   696
+  ],
+  [
+   "Studierende",
+   725
+  ],
+  [
+   "HackerX Vienna",
+   769
+  ],
+  [
+   "AI",
+   785
+  ],
+  [
+   "Das Event",
+   792
+  ],
+  [
+   "Jänner",
+   813
+  ],
+  [
+   "Das",
+   826
+  ],
+  [
+   "Ticket",
+   840
+  ],
+  [
+   "Employer-Ticket",
+   855
+  ],
+  [
+   "Recruiter",
+   875
+  ],
+  [
+   "USD",
+   909
+  ],
+  [
+   "Für Bewerber",
+   914
+  ],
+  [
+   "Deren Konditionen",
+   949
+  ],
+  [
+   "Schon",
+   995
+  ],
+  [
+   "Die Events",
+   1011
+  ],
+  [
+   "Dezember",
+   1038
+  ],
+  [
+   "Dazu",
+   1060
+  ],
+  [
+   "AI Circle",
+   1077
+  ],
+  [
+   "TU Wien",
+   1094
+  ],
+  [
+   "Weihnachtsvorlesung",
+   1110
+  ],
+  [
+   "KI",
+   1131
+  ],
+  [
+   "KI",
+   1138
+  ],
+  [
+   "Tipp",
+   1146
+  ],
+  [
+   "Schau",
+   1154
+  ],
+  [
+   "Seiten",
+   1168
+  ],
+  [
+   "AI Circle",
+   1180
+  ],
+  [
+   "TU Wien",
+   1230
+  ],
+  [
+   "WU",
+   1294
+  ],
+  [
+   "Auch",
+   1386
+  ],
+  [
+   "Studierendeninitiative SAII",
+   1395
+  ],
+  [
+   "WU",
+   1430
+  ],
+  [
+   "Sag",
+   1456
+  ],
+  [
+   "Vortrag",
+   1487
+  ],
+  [
+   "Workshop",
+   1502
+  ],
+  [
+   "Hackathon",
+   1522
+  ],
+  [
+   "Dann",
+   1540
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

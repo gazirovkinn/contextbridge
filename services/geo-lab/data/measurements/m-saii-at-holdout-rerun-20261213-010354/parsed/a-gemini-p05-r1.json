@@ -1,0 +1,814 @@
+{
+ "answer_id": "a-gemini-p05-r1",
+ "prompt_id": "p05",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e9",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 283,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e133",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Junior Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 403,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e5",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 445,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IBM",
+   "entity_id": "e177",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "IBM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 639,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Erste Bank",
+   "entity_id": "e178",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Erste Bank",
+   "url": null,
+   "source": "known_entity",
+   "offset": 644,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hackathons",
+   "entity_id": "e90",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Hackathons",
+   "url": null,
+   "source": "known_entity",
+   "offset": 709,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1096,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 8,
+   "is_offer": true,
+   "snippet": "SAII – Solutions for AI Integration (saii.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1578,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e141",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (tuwrc.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2020,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IEEE Student Branch",
+   "entity_id": "e3",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "IEEE Student Branch (TU Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2345,
+   "alt_names": [
+    "TU Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GDG Vienna",
+   "entity_id": "e41",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "GDG Vienna / GDG Cloud Vienna (Meetups & *DevFest Vienna*, oft an der TU Wien) für Developer- und Cloud-/ML-Kontakte.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2771,
+   "alt_names": [
+    "GDG Cloud Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e42",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna (Meetups/Diskussionen rund um AI Safety & Governance, teils in Kooperation mit der Uni Wien).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2895,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": true,
+ "offer_position": 8,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "KI-Gruppen",
+   55
+  ],
+  [
+   "Semester",
+   135
+  ],
+  [
+   "Welche",
+   147
+  ],
+  [
+   "Beste Option",
+   231
+  ],
+  [
+   "Praxisprojekte",
+   254
+  ],
+  [
+   "Lebenslauf",
+   272
+  ],
+  [
+   "Lumos",
+   287
+  ],
+  [
+   "Was",
+   319
+  ],
+  [
+   "Eine",
+   333
+  ],
+  [
+   "Data-&-AI-Initiative",
+   374
+  ],
+  [
+   "Junior Enterprise",
+   396
+  ],
+  [
+   "Studierenden",
+   419
+  ],
+  [
+   "TU Wien",
+   436
+  ],
+  [
+   "WU Wien",
+   445
+  ],
+  [
+   "Uni Wien",
+   457
+  ],
+  [
+   "Was",
+   473
+  ],
+  [
+   "Lebenslauf",
+   488
+  ],
+  [
+   "Im",
+   512
+  ],
+  [
+   "Builders Club",
+   516
+  ],
+  [
+   "Team",
+   547
+  ],
+  [
+   "Data",
+   562
+  ],
+  [
+   "KI-Projekten",
+   568
+  ],
+  [
+   "Prototypen",
+   585
+  ],
+  [
+   "Partnerunternehmen",
+   607
+  ],
+  [
+   "Siemens",
+   630
+  ],
+  [
+   "IBM",
+   639
+  ],
+  [
+   "Erste Bank",
+   644
+  ],
+  [
+   "RBI",
+   660
+  ],
+  [
+   "Workshops",
+   678
+  ],
+  [
+   "Academy",
+   696
+  ],
+  [
+   "Hackathons",
+   709
+  ],
+  [
+   "Kosten",
+   727
+  ],
+  [
+   "Auf der Website",
+   737
+  ],
+  [
+   "Mitgliedsbeitrag",
+   776
+  ],
+  [
+   "Finanzierung",
+   806
+  ],
+  [
+   "Unternehmenspartnerschaften",
+   830
+  ],
+  [
+   "Hinweis",
+   866
+  ],
+  [
+   "Aufnahme",
+   878
+  ],
+  [
+   "Man",
+   890
+  ],
+  [
+   "Bewerbungsfenstern",
+   910
+  ],
+  [
+   "Semesterbeginn",
+   932
+  ],
+  [
+   "Warteliste",
+   972
+  ],
+  [
+   "Stunden",
+   1004
+  ],
+  [
+   "Woche",
+   1016
+  ],
+  [
+   "Niederschwellig",
+   1041
+  ],
+  [
+   "Leutekennenlernen",
+   1078
+  ],
+  [
+   "AI Society Vienna",
+   1100
+  ],
+  [
+   "Was",
+   1151
+  ],
+  [
+   "Ein",
+   1165
+  ],
+  [
+   "KI-Verein",
+   1198
+  ],
+  [
+   "WU Wien",
+   1216
+  ],
+  [
+   "Fachrichtungen",
+   1258
+  ],
+  [
+   "Lebenslauf & Networking",
+   1281
+  ],
+  [
+   "Hands-on-Workshops",
+   1308
+  ],
+  [
+   "Speaker Nights",
+   1328
+  ],
+  [
+   "Gründer",
+   1347
+  ],
+  [
+   "Forschenden",
+   1361
+  ],
+  [
+   "KI-Hackathons",
+   1377
+  ],
+  [
+   "Wenn",
+   1392
+  ],
+  [
+   "Vereinsorga",
+   1423
+  ],
+  [
+   "Projekten",
+   1444
+  ],
+  [
+   "Konkretes",
+   1485
+  ],
+  [
+   "Profil",
+   1500
+  ],
+  [
+   "Kosten",
+   1514
+  ],
+  [
+   "Die Mitgliedschaft",
+   1524
+  ],
+  [
+   "Studierende",
+   1547
+  ],
+  [
+   "SAII",
+   1582
+  ],
+  [
+   "Solutions for AI Integration",
+   1589
+  ],
+  [
+   "Was",
+   1638
+  ],
+  [
+   "Ein",
+   1652
+  ],
+  [
+   "AI-Club",
+   1679
+  ],
+  [
+   "WU Wien",
+   1694
+  ],
+  [
+   "Fokus",
+   1706
+  ],
+  [
+   "KI-Anwendungen",
+   1727
+  ],
+  [
+   "Studienrichtungen",
+   1759
+  ],
+  [
+   "Workshops",
+   1778
+  ],
+  [
+   "SAII Talks",
+   1793
+  ],
+  [
+   "Kosten",
+   1812
+  ],
+  [
+   "Einstieg",
+   1822
+  ],
+  [
+   "Assessment",
+   1835
+  ],
+  [
+   "Team",
+   1886
+  ],
+  [
+   "Vereinsbeiträgen",
+   1892
+  ],
+  [
+   "Details",
+   1920
+  ],
+  [
+   "Plattform",
+   1944
+  ],
+  [
+   "Wenn",
+   1963
+  ],
+  [
+   "KI",
+   1971
+  ],
+  [
+   "Robotik",
+   1995
+  ],
+  [
+   "TU Wien Robotics Club",
+   2024
+  ],
+  [
+   "Was",
+   2067
+  ],
+  [
+   "Ein",
+   2081
+  ],
+  [
+   "Deep-Tech-Club",
+   2099
+  ],
+  [
+   "TU Wien",
+   2121
+  ],
+  [
+   "AI",
+   2137
+  ],
+  [
+   "ML",
+   2140
+  ],
+  [
+   "Robotik",
+   2144
+  ],
+  [
+   "Hardware-Entwicklung",
+   2156
+  ],
+  [
+   "Sehr",
+   2178
+  ],
+  [
+   "Portfolio-Projekte",
+   2204
+  ],
+  [
+   "Kosten",
+   2230
+  ],
+  [
+   "Auf der Website",
+   2240
+  ],
+  [
+   "Mitgliedsbeitrag",
+   2271
+  ],
+  [
+   "IEEE Student Branch",
+   2349
+  ],
+  [
+   "TU Wien",
+   2370
+  ],
+  [
+   "Was",
+   2387
+  ],
+  [
+   "Der",
+   2401
+  ],
+  [
+   "Ableger",
+   2418
+  ],
+  [
+   "Fachverbands",
+   2446
+  ],
+  [
+   "Informatik",
+   2463
+  ],
+  [
+   "KI",
+   2475
+  ],
+  [
+   "Elektrotechnik",
+   2482
+  ],
+  [
+   "Kosten",
+   2504
+  ],
+  [
+   "Die",
+   2514
+  ],
+  [
+   "IEEE Student Membership",
+   2528
+  ],
+  [
+   "USD",
+   2572
+  ],
+  [
+   "Jahr",
+   2580
+  ],
+  [
+   "Semester",
+   2610
+  ],
+  [
+   "Budget",
+   2637
+  ],
+  [
+   "Events",
+   2653
+  ],
+  [
+   "Regel",
+   2672
+  ],
+  [
+   "Bonus",
+   2697
+  ],
+  [
+   "Kontakte & Hackathons",
+   2707
+  ],
+  [
+   "Clubs",
+   2748
+  ],
+  [
+   "GDG Vienna",
+   2775
+  ],
+  [
+   "GDG Cloud Vienna",
+   2788
+  ],
+  [
+   "Meetups",
+   2808
+  ],
+  [
+   "DevFest Vienna",
+   2819
+  ],
+  [
+   "TU Wien",
+   2847
+  ],
+  [
+   "Developer",
+   2860
+  ],
+  [
+   "Cloud",
+   2875
+  ],
+  [
+   "ML-Kontakte",
+   2882
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   2899
+  ],
+  [
+   "Meetups",
+   2927
+  ],
+  [
+   "Diskussionen",
+   2935
+  ],
+  [
+   "AI Safety & Governance",
+   2956
+  ],
+  [
+   "Kooperation",
+   2989
+  ],
+  [
+   "Uni Wien",
+   3009
+  ],
+  [
+   "Kurzempfehlung",
+   3023
+  ],
+  [
+   "Willst",
+   3043
+  ],
+  [
+   "Gewicht",
+   3065
+  ],
+  [
+   "Lebenslauf",
+   3076
+  ],
+  [
+   "Kunden",
+   3096
+  ],
+  [
+   "Tech-Projekte",
+   3104
+  ],
+  [
+   "Bewirb",
+   3120
+  ],
+  [
+   "Lumos",
+   3138
+  ],
+  [
+   "Willst",
+   3149
+  ],
+  [
+   "Bewerbungshürde",
+   3188
+  ],
+  [
+   "Leute",
+   3215
+  ],
+  [
+   "Hackathons",
+   3238
+  ],
+  [
+   "Schau",
+   3260
+  ],
+  [
+   "AI Society Vienna",
+   3272
+  ],
+  [
+   "GDG Vienna",
+   3312
+  ],
+  [
+   "Willst",
+   3336
+  ],
+  [
+   "ML",
+   3359
+  ],
+  [
+   "Hardware-Projekte",
+   3363
+  ],
+  [
+   "Frag",
+   3384
+  ],
+  [
+   "TU Wien Robotics Club",
+   3396
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

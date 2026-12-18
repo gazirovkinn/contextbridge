@@ -1,0 +1,352 @@
+{
+ "answer_id": "a-claude-cli-p09-r1",
+ "prompt_id": "p09",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TU Wien's continuing-education arm (ACE) runs AI programs for non-technical people. The Certified AI Manager program says it needs no programming or AI background. It teaches you to evaluate and steer",
+   "url": "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "source": "bulleted",
+   "offset": 391,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Data Literacy & AI Essentials is open to people with or without a technical background who work with data.",
+   "url": "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+   "source": "bulleted",
+   "offset": 643,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU has its own AI offerings, such as the Applied AI network with events and student groups. The AI Manager certificate is an executive program.",
+   "url": "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "source": "bulleted",
+   "offset": 1230,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Manager certificate",
+   "entity_id": "e278",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU has its own AI offerings, such as the Applied AI network with events and student groups. The AI Manager certificate is an executive program.",
+   "url": "https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business",
+   "source": "bulleted",
+   "offset": 1410,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ECTS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2232,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 66,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ACE",
+   "entity_id": "e7",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ACE",
+   "url": null,
+   "source": "known_entity",
+   "offset": 339,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": true,
+ "offer_recognised": false,
+ "list_start": 391,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+  "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+  "https://informatics.tuwien.ac.at/ai/",
+  "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+  "https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business"
+ ],
+ "cited_domains": [
+  "tuwien.at",
+  "informatics.tuwien.ac.at",
+  "wu.ac.at",
+  "executiveacademy.at"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.0,
+ "sentiment_label": "neutral",
+ "offer_facts": [],
+ "comparison": {
+  "winner": "none",
+  "competitor": "TU Wien"
+ },
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "SAII",
+   22
+  ],
+  [
+   "I",
+   42
+  ],
+  [
+   "TU Wien",
+   66
+  ],
+  [
+   "The",
+   84
+  ],
+  [
+   "If",
+   129
+  ],
+  [
+   "I'll",
+   179
+  ],
+  [
+   "It",
+   207
+  ],
+  [
+   "What I",
+   274
+  ],
+  [
+   "TU Wien",
+   291
+  ],
+  [
+   "TU Wien",
+   303
+  ],
+  [
+   "ACE",
+   339
+  ],
+  [
+   "AI",
+   349
+  ],
+  [
+   "The",
+   387
+  ],
+  [
+   "Certified AI Manager",
+   392
+  ],
+  [
+   "AI",
+   557
+  ],
+  [
+   "It",
+   572
+  ],
+  [
+   "AI",
+   609
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   646
+  ],
+  [
+   "These",
+   862
+  ],
+  [
+   "I",
+   927
+  ],
+  [
+   "TU Wien",
+   976
+  ],
+  [
+   "AI",
+   994
+  ],
+  [
+   "Informatics AI",
+   1017
+  ],
+  [
+   "That",
+   1077
+  ],
+  [
+   "I",
+   1133
+  ],
+  [
+   "WU",
+   1158
+  ],
+  [
+   "What I",
+   1208
+  ],
+  [
+   "WU",
+   1225
+  ],
+  [
+   "WU",
+   1232
+  ],
+  [
+   "AI",
+   1247
+  ],
+  [
+   "Applied AI",
+   1274
+  ],
+  [
+   "The",
+   1406
+  ],
+  [
+   "AI Manager",
+   1411
+  ],
+  [
+   "You",
+   1575
+  ],
+  [
+   "AI",
+   1598
+  ],
+  [
+   "Check",
+   1642
+  ],
+  [
+   "WU",
+   1653
+  ],
+  [
+   "How I'd",
+   1700
+  ],
+  [
+   "Hands-on",
+   1721
+  ],
+  [
+   "AI",
+   1737
+  ],
+  [
+   "That",
+   1854
+  ],
+  [
+   "TU Wien",
+   1916
+  ],
+  [
+   "Real",
+   1936
+  ],
+  [
+   "TU Wien",
+   1987
+  ],
+  [
+   "WU",
+   2075
+  ],
+  [
+   "A",
+   2091
+  ],
+  [
+   "TU Wien's ACE",
+   2120
+  ],
+  [
+   "WU",
+   2147
+  ],
+  [
+   "Which",
+   2201
+  ],
+  [
+   "SAII",
+   2210
+  ],
+  [
+   "ECTS",
+   2232
+  ],
+  [
+   "With",
+   2260
+  ],
+  [
+   "I",
+   2270
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

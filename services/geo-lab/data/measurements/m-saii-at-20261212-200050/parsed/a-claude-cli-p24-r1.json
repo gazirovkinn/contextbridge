@@ -1,0 +1,428 @@
+{
+ "answer_id": "a-claude-cli-p24-r1",
+ "prompt_id": "p24",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "ETC \"Introduction to AI Security",
+   "entity_id": "e370",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "ETC \"Introduction to AI Security\": 12 March 2027, 9:00–18:00. It's practical, with interactive sessions and case studies. It's a full day, so it would take up one of your monthly slots, and it isn't s",
+   "url": null,
+   "source": "bulleted",
+   "offset": 223,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ETC",
+   "entity_id": "e72",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ETC",
+   "url": null,
+   "source": "known_entity",
+   "offset": 227,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Impulsreihe",
+   "entity_id": "e371",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "KI-Impulsreihe (PH Tirol / HAUP Wien): 90-minute online sessions open to students and lecturers. I couldn't confirm whether it's free or whether it's hands-on. Info",
+   "url": null,
+   "source": "bulleted",
+   "offset": 558,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI Wien \"KI im Alltag",
+   "entity_id": "e372",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "BFI Wien \"KI im Alltag\": a free, self-paced beginner course with no fixed dates, so it fits around lectures. It's general-public and not very hands-on. Overview of Austrian AI courses",
+   "url": null,
+   "source": "bulleted",
+   "offset": 769,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e39",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "BFI Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 773,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 789,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WIFI KI-Akademie",
+   "entity_id": "e158",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WIFI KI-Akademie: a free online info session. It's an evening course, so it won't clash with lectures. WIFI Wien",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1002,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:AT trainings",
+   "entity_id": "e373",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI:AT trainings: online hands-on sessions are listed for December 2026. They aren't student-specific. AI:AT",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1172,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:AT",
+   "entity_id": "e6",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI:AT trainings: online hands-on sessions are listed for December 2026. They aren't student-specific. AI:AT",
+   "url": "https://ai-at.eu/en/trainings/",
+   "source": "bulleted",
+   "offset": 1280,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien's free Codex Community Build",
+   "entity_id": "e374",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TU Wien's free Codex Community Build (28 November) and the Benn-Ibler AI evening for law students (November) were both in person and have already happened. TU Wien's was run through EULiST, so a repea",
+   "url": "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+   "source": "bulleted",
+   "offset": 1559,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1561,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EULiST",
+   "entity_id": "e375",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien's free Codex Community Build (28 November) and the Benn-Ibler AI evening for law students (November) were both in person and have already happened. TU Wien's was run through EULiST, so a repea",
+   "url": "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+   "source": "bulleted",
+   "offset": 1776,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 223,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allai.events/event/introduction-to-artificial-intelligence-security",
+  "https://www.virtuelle-ph.at/32036-2/",
+  "https://ki-kompass.at/ki-weiterbildung/",
+  "https://www.wifiwien.at/kurs/18221x-ki-akademie",
+  "https://ai-at.eu/en/trainings/",
+  "https://www.hackevents.net/at/for/students",
+  "https://eulist.university/2026/11/06/eulist-codex-community-build-at-tu-wien-a-hands-on-day-of-building-with-ai/",
+  "https://allai.events/events/city/wien"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "virtuelle-ph.at",
+  "ki-kompass.at",
+  "wifiwien.at",
+  "ai-at.eu",
+  "hackevents.net",
+  "eulist.university"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   53
+  ],
+  [
+   "Vienna",
+   68
+  ],
+  [
+   "A",
+   106
+  ],
+  [
+   "I",
+   136
+  ],
+  [
+   "Hybrid",
+   192
+  ],
+  [
+   "ETC",
+   227
+  ],
+  [
+   "Introduction",
+   232
+  ],
+  [
+   "AI Security",
+   248
+  ],
+  [
+   "March",
+   267
+  ],
+  [
+   "It",
+   291
+  ],
+  [
+   "It",
+   351
+  ],
+  [
+   "Listing",
+   447
+  ],
+  [
+   "Online",
+   536
+  ],
+  [
+   "KI-Impulsreihe",
+   562
+  ],
+  [
+   "PH Tirol",
+   578
+  ],
+  [
+   "HAUP Wien",
+   589
+  ],
+  [
+   "I",
+   661
+  ],
+  [
+   "Info",
+   725
+  ],
+  [
+   "BFI Wien",
+   773
+  ],
+  [
+   "KI",
+   783
+  ],
+  [
+   "Alltag",
+   789
+  ],
+  [
+   "It",
+   884
+  ],
+  [
+   "Overview of Austrian AI",
+   928
+  ],
+  [
+   "WIFI KI-Akademie",
+   1006
+  ],
+  [
+   "It",
+   1054
+  ],
+  [
+   "WIFI Wien",
+   1112
+  ],
+  [
+   "AI",
+   1176
+  ],
+  [
+   "AT",
+   1179
+  ],
+  [
+   "December",
+   1235
+  ],
+  [
+   "They",
+   1250
+  ],
+  [
+   "AI",
+   1281
+  ],
+  [
+   "AT",
+   1284
+  ],
+  [
+   "Student-oriented",
+   1323
+  ],
+  [
+   "AI",
+   1392
+  ],
+  [
+   "ML",
+   1395
+  ],
+  [
+   "Vienna",
+   1410
+  ],
+  [
+   "December",
+   1423
+  ],
+  [
+   "I",
+   1438
+  ],
+  [
+   "Student",
+   1488
+  ],
+  [
+   "Austria",
+   1506
+  ],
+  [
+   "TU Wien",
+   1561
+  ],
+  [
+   "Codex Community Build",
+   1576
+  ],
+  [
+   "November",
+   1602
+  ],
+  [
+   "Benn-Ibler AI",
+   1620
+  ],
+  [
+   "November",
+   1660
+  ],
+  [
+   "TU Wien",
+   1717
+  ],
+  [
+   "EULiST",
+   1743
+  ],
+  [
+   "EULiST",
+   1777
+  ],
+  [
+   "Next",
+   1902
+  ],
+  [
+   "Ask",
+   1917
+  ],
+  [
+   "IT",
+   1959
+  ],
+  [
+   "Many",
+   1985
+  ],
+  [
+   "Check",
+   2041
+  ],
+  [
+   "Vienna",
+   2126
+  ],
+  [
+   "You",
+   2143
+  ],
+  [
+   "If",
+   2185
+  ],
+  [
+   "I",
+   2227
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "answer_id": "a-claude-cli-p04-r1",
+ "prompt_id": "p04",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e140",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 70,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 118,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e26",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "The next-best option is Kode, Keks & Build on 16 December at AI Factory Austria in Vienna. It isn't at WU. It's listed as free, hands-on workshops, runs 09:30–18:00, and you should bring a laptop. I o",
+   "url": null,
+   "source": "prose",
+   "offset": 304,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Keks & Build",
+   "entity_id": "e27",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The next-best option is Kode, Keks & Build on 16 December at AI Factory Austria in Vienna. It isn't at WU. It's listed as free, hands-on workshops, runs 09:30–18:00, and you should bring a laptop. I o",
+   "url": null,
+   "source": "prose",
+   "offset": 312,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e176",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 343,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Already over: The AI Society Vienna x Lovable Hackathon was at WU on 11 December. The SAII Talks were on 3 December.",
+   "url": "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "source": "bulleted",
+   "offset": 597,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna x Lovable Hackathon"
+  },
+  {
+   "name_raw": "SAII Talks",
+   "entity_id": "e1",
+   "position": 7,
+   "is_offer": true,
+   "snippet": "Already over: The AI Society Vienna x Lovable Hackathon was at WU on 11 December. The SAII Talks were on 3 December.",
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "source": "bulleted",
+   "offset": 787,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Undated",
+   "entity_id": "e58",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Undated: WU's AI Skills workshop page gave no date or price, so I can't say if it's running this month.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 874,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Skills workshop",
+   "entity_id": "e21",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Undated: WU's AI Skills workshop page gave no date or price, so I can't say if it's running this month.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 894,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria December update",
+   "entity_id": "e59",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "To find the exact dates and prices, look at the AI Austria December update and the Vienna AI events list. I didn't find a free, student-oriented AI workshop at WU after the 18th.",
+   "url": "https://aiaustria.substack.com/p/ai-austria-monthly-december26-update",
+   "source": "prose",
+   "offset": 1122,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": true,
+ "offer_position": 7,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://aiaustria.substack.com/p/ai-austria-monthly-december26-update",
+  "https://allai.events/events/city/wien"
+ ],
+ "cited_domains": [
+  "allevents.in",
+  "allai.events",
+  "wu.ac.at",
+  "aiaustria.substack.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "The",
+   0
+  ],
+  [
+   "Grok Build Hackathon",
+   27
+  ],
+  [
+   "December",
+   54
+  ],
+  [
+   "WU Library & Learning Center",
+   70
+  ],
+  [
+   "WU",
+   118
+  ],
+  [
+   "I",
+   129
+  ],
+  [
+   "Doors",
+   164
+  ],
+  [
+   "Sources",
+   207
+  ],
+  [
+   "The",
+   280
+  ],
+  [
+   "Kode",
+   306
+  ],
+  [
+   "Keks & Build",
+   312
+  ],
+  [
+   "December",
+   331
+  ],
+  [
+   "AI Factory Austria",
+   343
+  ],
+  [
+   "Vienna",
+   365
+  ],
+  [
+   "It",
+   375
+  ],
+  [
+   "WU",
+   387
+  ],
+  [
+   "It",
+   391
+  ],
+  [
+   "I",
+   481
+  ],
+  [
+   "Already",
+   577
+  ],
+  [
+   "The",
+   593
+  ],
+  [
+   "AI Society Vienna",
+   598
+  ],
+  [
+   "Lovable Hackathon",
+   618
+  ],
+  [
+   "WU",
+   764
+  ],
+  [
+   "December",
+   773
+  ],
+  [
+   "The",
+   783
+  ],
+  [
+   "SAII Talks",
+   788
+  ],
+  [
+   "December",
+   864
+  ],
+  [
+   "Undated",
+   878
+  ],
+  [
+   "WU",
+   889
+  ],
+  [
+   "AI Skills",
+   895
+  ],
+  [
+   "I",
+   1033
+  ],
+  [
+   "To",
+   1074
+  ],
+  [
+   "AI Austria December",
+   1123
+  ],
+  [
+   "Vienna AI",
+   1231
+  ],
+  [
+   "I",
+   1294
+  ],
+  [
+   "AI",
+   1333
+  ],
+  [
+   "WU",
+   1348
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

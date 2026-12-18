@@ -1,0 +1,114 @@
+{
+ "answer_id": "a-claude-cli-p42-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p42",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:19:10+00:00",
+ "seconds": 26.042,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es an der WU einen Verein, in dem man KI praktisch lernt?",
+ "raw_text": "Einen reinen „KI-Verein“ an der WU habe ich nicht eindeutig gefunden. Es gibt aber ein paar Anlaufstellen, die dem nahekommen.\n\n**Studentische Clubs**\n- **Data Science Society:** Laut einem LinkedIn-Profil haben fünf WU-Studierende sie im September 2017 gegründet. Sie will Data Science fördern und die Nutzung der Technologie ausbauen. Das ist die nächstliegende Option. Die Quelle ist aber nur ein persönliches Profil, prüfe also bitte, ob der Club noch aktiv ist.\n- **Lumos:** Der Club bietet laut WU-Seite Data-Science-Beratung an, wird dort als studentisch geführt beschrieben und ist praxisnah. Ob er offiziell zur WU gehört, konnte ich nicht bestätigen.\n- **Übersicht aller Clubs:** Auf der Seite [WU Student Clubs](https://www.wu.ac.at/studium/student-clubs) findest du alle akkreditierten Clubs. Die Clubs sind als Verein organisiert und bieten laut WU Workshops und Talks. Dort kannst du auch nach neueren KI-Clubs suchen, die ich nicht gefunden habe.\n\n**Angebote der WU selbst (kein Verein)**\n- **[AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026):** Du probierst KI-Tools aus und baust in wenigen Stunden Prototypen. Das Innovation Office der WU veranstaltet ihn.\n- **[Skills Academy: AI Skills](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills):** Dort gibt es Workshops, zum Beispiel zur OpenAI-API und zu Natural Language Processing.\n- **[Applied AI Network](https://www.wu.ac.at/en/applied-ai-network/events/past-events):** Es veranstaltet Events rund um angewandte KI.\n\n**Außerhalb der WU**\n- Die [Vienna Data Science Group](https://www.meetup.com/Vienna-Data-Science-Group-Meetup) ist ein gemeinnütziger Verein mit Talks, Workshops und Hackathons. Er ist offen für alle und kein Studierendenclub.\n\nIch kann gezielt nach der aktuellen Aktivität der Data Science Society suchen, wenn du das möchtest.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/studium/student-clubs)\n- [AI in Action Hackathon 2026](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026)\n- [WU Skills Academy – AI Skills](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)\n- [WU Applied AI Network – Events](https://www.wu.ac.at/en/applied-ai-network/events/past-events)\n- [Werner Neuwirth (LinkedIn)](https://at.linkedin.com/in/wernerneuwirth)\n- [Vienna Data Science Group Meetup](https://www.meetup.com/Vienna-Data-Science-Group-Meetup)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "WU Student Clubs"
+  },
+  {
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "title": "AI in Action Hackathon"
+  },
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "Skills Academy: AI Skills"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "title": "Applied AI Network"
+  },
+  {
+   "url": "https://www.meetup.com/Vienna-Data-Science-Group-Meetup",
+   "title": "Vienna Data Science Group"
+  },
+  {
+   "url": "https://at.linkedin.com/in/wernerneuwirth",
+   "title": "Werner Neuwirth (LinkedIn)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 12298,
+  "output_tokens": 1598,
+  "cost_usd": 0.0599677
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "WU Wien Studierendenverein KI AI Student Initiative praktisch lernen",
+   "WU Wien Students Club AI Data Science Club Verein Studierende Machine Learning Workshops"
+  ],
+  "search_result_urls": [
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "https://www.tuwien.at/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://www.tuwien.at/tu-wien/aktuelles/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+   "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence",
+   "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Press-Release-–-Use-of-AI-in-Education.pdf",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "https://www.schwaebische.de/regional/bodensee/friedrichshafen/studenten-wollen-angste-im-umgang-mit-ki-abbaue-4242607",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/ki-im-studium-was-ist-erlaubt",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://datascience.univie.ac.at/news-jobs/news-detail/news/data-science-initiative-workshop-deep-learning",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://weiterbildungsdatenbank.at/seminar/25958740",
+   "https://at.linkedin.com/in/wernerneuwirth",
+   "https://www.eventbrite.at/e/ai-workshop-with-thinkbeyondai-tickets-1989678861034",
+   "https://www.meetup.com/en-AU/vienna-data-science-group-meetup/",
+   "https://www.meetup.com/en-au/vienna-data-science-group-meetup/",
+   "https://hub.datascience.wisc.edu/communities/mlx",
+   "https://www.meetup.com/Vienna-Data-Science-Group-Meetup",
+   "https://www.meetup.com/vienna-data-science-tools/",
+   "https://www.tuwien.at/en/mwbw/im/pim/continuing-education-courses/course-for-groups-companies",
+   "https://dtk.elte.hu/data-science-club/",
+   "https://www.meetup.com/de-DE/Vienna-Data-Science-Group-Meetup/",
+   "https://www.tuwien.at/forschung/events/externe-veranstaltungen/news/idx-27354",
+   "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

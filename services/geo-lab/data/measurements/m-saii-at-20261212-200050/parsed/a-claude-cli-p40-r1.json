@@ -1,0 +1,362 @@
+{
+ "answer_id": "a-claude-cli-p40-r1",
+ "prompt_id": "p40",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Universität Wien: Sie hat Hinweise zum Umgang mit KI im Studium. Mit u:ai bietet sie außerdem eine eigene KI-Anwendung für Studierende.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 172,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien: Auf der Seite Student Clubs sind die Clubs aufgelistet. In den Suchergebnissen war kein KI-Club dabei, auf der Seite selbst kann einer stehen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 442,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien: Sie kündigt die Veranstaltung AI:Advanced an.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 646,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:Advanced",
+   "entity_id": "e70",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien: Sie kündigt die Veranstaltung AI:Advanced an.",
+   "url": "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "source": "bulleted",
+   "offset": 691,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Sommerschule",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Sommerschule: In Wien findet die größte KI-Sommerschule Europas statt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 781,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Hochschulgruppe Wien",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "„KI Hochschulgruppe Wien“",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1014,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1078,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 172,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://zid.univie.ac.at/informationen-fuer-studierende",
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+  "https://www.vol.at/groesste-ki-sommerschule-europas-startet-in-wien/10303394"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "zid.univie.ac.at",
+  "wu.ac.at",
+  "tuwien.at",
+  "vol.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Studentenverein",
+   16
+  ],
+  [
+   "KI-Schwerpunkt",
+   36
+  ],
+  [
+   "Wien",
+   54
+  ],
+  [
+   "Keiner der Treffer",
+   69
+  ],
+  [
+   "Verein",
+   108
+  ],
+  [
+   "Es",
+   116
+  ],
+  [
+   "Angebote",
+   139
+  ],
+  [
+   "Wiener Hochschulen",
+   151
+  ],
+  [
+   "Universität Wien",
+   176
+  ],
+  [
+   "Sie",
+   196
+  ],
+  [
+   "Hinweise",
+   205
+  ],
+  [
+   "Umgang",
+   218
+  ],
+  [
+   "KI",
+   229
+  ],
+  [
+   "Studium",
+   235
+  ],
+  [
+   "Mit",
+   312
+  ],
+  [
+   "KI-Anwendung",
+   412
+  ],
+  [
+   "Studierende",
+   429
+  ],
+  [
+   "WU Wien",
+   446
+  ],
+  [
+   "Auf der Seite",
+   457
+  ],
+  [
+   "Student Clubs",
+   472
+  ],
+  [
+   "Clubs",
+   540
+  ],
+  [
+   "In",
+   559
+  ],
+  [
+   "Suchergebnissen",
+   566
+  ],
+  [
+   "KI-Club",
+   591
+  ],
+  [
+   "Seite",
+   614
+  ],
+  [
+   "TU Wien",
+   650
+  ],
+  [
+   "Sie",
+   661
+  ],
+  [
+   "Veranstaltung",
+   677
+  ],
+  [
+   "AI",
+   692
+  ],
+  [
+   "Advanced",
+   695
+  ],
+  [
+   "Sommerschule",
+   785
+  ],
+  [
+   "In Wien",
+   801
+  ],
+  [
+   "KI-Sommerschule Europas",
+   828
+  ],
+  [
+   "Falls",
+   939
+  ],
+  [
+   "Verein",
+   965
+  ],
+  [
+   "Suchbegriffe",
+   993
+  ],
+  [
+   "KI Hochschulgruppe Wien",
+   1017
+  ],
+  [
+   "AI",
+   1045
+  ],
+  [
+   "Vienna",
+   1053
+  ],
+  [
+   "ÖH",
+   1078
+  ],
+  [
+   "Uni\n\nWenn",
+   1096
+  ],
+  [
+   "Das",
+   1162
+  ],
+  [
+   "Verein",
+   1175
+  ],
+  [
+   "Mitmachen",
+   1186
+  ],
+  [
+   "Studiengang",
+   1206
+  ],
+  [
+   "Veranstaltungen",
+   1223
+  ],
+  [
+   "Auch",
+   1240
+  ],
+  [
+   "Uni",
+   1249
+  ],
+  [
+   "Verein",
+   1262
+  ],
+  [
+   "Die Suchergebnisse",
+   1297
+  ],
+  [
+   "Anweisung",
+   1341
+  ],
+  [
+   "Quellen",
+   1352
+  ],
+  [
+   "Sie",
+   1373
+  ],
+  [
+   "Ich",
+   1399
+  ],
+  [
+   "Quellen",
+   1412
+  ],
+  [
+   "Vorgaben",
+   1462
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

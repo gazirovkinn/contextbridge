@@ -1,0 +1,1149 @@
+{
+ "answer_id": "a-gemini-p16-r1",
+ "prompt_id": "p16",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Event-Seite der Uni Wien",
+   "entity_id": "e617",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Info & Anmeldung: Event-Seite der Uni Wien *(bei Fragen zur Platzreservierung/Anmeldung: public.powi@univie.ac.at)*",
+   "url": "https://politikwissenschaft.univie.ac.at/aktuelles/details/news/cescos-id-law-talk-welcome-to-the-new-era-of-digital-health-power-politics-and-the-fight-for-justice-in-the-age-of-ai/",
+   "source": "bulleted",
+   "offset": 1011,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1388,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GTM",
+   "entity_id": "e200",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Thema: Praxis-Einblicke aus der Reihe *„GTM, First Hand“*, wie das Wiener KI-Sprachagenten-Startup fonio.ai sein Performance Marketing getestet und skaliert hat (offen für Tech-/Startup-Interessierte ",
+   "url": null,
+   "source": "prose",
+   "offset": 1587,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "First Hand",
+   "entity_id": "e201",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Thema: Praxis-Einblicke aus der Reihe *„GTM, First Hand“*, wie das Wiener KI-Sprachagenten-Startup fonio.ai sein Performance Marketing getestet und skaliert hat (offen für Tech-/Startup-Interessierte ",
+   "url": null,
+   "source": "prose",
+   "offset": 1592,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Event- & Anmeldeseite",
+   "entity_id": "e618",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Event- & Anmeldeseite: Event-Seite auf ai-at.eu *(die Registrierung läuft von dort über Luma)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1791,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1959,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Abend-Meetup mit Vortrag",
+   "entity_id": null,
+   "position": 7,
+   "is_offer": false,
+   "snippet": "3. Abend-Meetup mit Vortrag: *AI Growth Meetup #5*",
+   "url": null,
+   "source": "headings",
+   "offset": 1972,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Growth Meetup",
+   "entity_id": "e121",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Growth Meetup",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2006,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Growth Meetup Vienna auf Meetup.com",
+   "entity_id": "e619",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Anmeldung: AI Growth Meetup Vienna auf Meetup.com",
+   "url": "https://www.meetup.com/ai-growth-meetup-vienna/events/",
+   "source": "bulleted",
+   "offset": 2450,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Meetup.com",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2479,
+   "alt_names": []
+  },
+  {
+   "name_raw": "der TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Online-Alternative der TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2579,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bereich Digitalisierung",
+   "entity_id": "e620",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Thema: Vortrag von George Metakides über Europas digitale Souveränität im Bereich Digitalisierung und KI.",
+   "url": null,
+   "source": "prose",
+   "offset": 2887,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI",
+   "entity_id": null,
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Thema: Vortrag von George Metakides über Europas digitale Souveränität im Bereich Digitalisierung und KI.",
+   "url": null,
+   "source": "prose",
+   "offset": 2915,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Infos & Zugang",
+   "entity_id": "e621",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Infos & Zugang: CAIML Digital Humanism / Digital Humanism Initiative sowie Direkt-Zoom-Link (Passcode laut Ankündigung: wmYZPH0r)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2971,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CAIML Digital Humanism",
+   "entity_id": "e622",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Infos & Zugang: CAIML Digital Humanism / Digital Humanism Initiative sowie Direkt-Zoom-Link (Passcode laut Ankündigung: wmYZPH0r)",
+   "url": "https://caiml.org/dighum/",
+   "source": "bulleted",
+   "offset": 2993,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Humanism Initiative",
+   "entity_id": "e623",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Infos & Zugang: CAIML Digital Humanism / Digital Humanism Initiative sowie Direkt-Zoom-Link (Passcode laut Ankündigung: wmYZPH0r)",
+   "url": "https://digitalhumanism.at/",
+   "source": "bulleted",
+   "offset": 3047,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3280,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build (AI Factory Austria): Mittwoch, 16. Dezember 2026, 09:30 – 18:00 Uhr, Karl-Farkas-Gasse 22, 1030 Wien – praxisnahe KI-Workflow-Workshops (u. a. mit n8n) und Community-Ausklang. Kos",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3323,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Kekse & Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3333,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3561,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Grok Build",
+   "entity_id": "e11",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Grok Build / Cursor Hackathon Vienna (WU Campus): Freitag, 18. Dezember 2026, 10:00 – 21:00 Uhr, WU Library & Learning Center (Welthandelsplatz 1, 1020 Wien) – Bau funktionaler KI-Agenten in Teams, of",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3642,
+   "alt_names": [
+    "Cursor Hackathon Vienna",
+    "WU Campus"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "WU Campus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3684,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3753,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3783,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3833,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Digital Überall",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4012,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Info & Anmeldung",
+   "entity_id": "e616",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Info & Anmeldung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 991,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1011,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://politikwissenschaft.univie.ac.at/aktuelles/details/news/cescos-id-law-talk-welcome-to-the-new-era-of-digital-health-power-politics-and-the-fight-for-justice-in-the-age-of-ai/",
+  "https://ai-at.eu/events/test-scale-performance-marketing-com-fonio-ai/",
+  "https://www.meetup.com/ai-growth-meetup-vienna/events/",
+  "https://caiml.org/dighum/",
+  "https://digitalhumanism.at/",
+  "https://tuwien.zoom.us/j/61381758480?pwd=tyN7oXDmwnCqslF2dJ8taqcBrKmXQV.1",
+  "https://www.eventbrite.com/e/kode-kekse-build-tickets-1192658709519",
+  "https://luma.com/spacexai-vienna",
+  "https://www.digitalekompetenzen.gv.at"
+ ],
+ "cited_domains": [
+  "politikwissenschaft.univie.ac.at",
+  "ai-at.eu",
+  "meetup.com",
+  "caiml.org",
+  "digitalhumanism.at",
+  "tuwien.zoom.us",
+  "eventbrite.com",
+  "luma.com",
+  "digitalekompetenzen.gv.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In",
+   0
+  ],
+  [
+   "Wochen",
+   21
+  ],
+  [
+   "Dezember",
+   39
+  ],
+  [
+   "Präsenz-Termine",
+   83
+  ],
+  [
+   "Woche",
+   106
+  ],
+  [
+   "Weihnachten",
+   116
+  ],
+  [
+   "Dezember",
+   139
+  ],
+  [
+   "Dezember",
+   166
+  ],
+  [
+   "Veranstaltungen",
+   203
+  ],
+  [
+   "Hier",
+   233
+  ],
+  [
+   "KI-Vorträge",
+   270
+  ],
+  [
+   "Workshops",
+   287
+  ],
+  [
+   "Meetups",
+   297
+  ],
+  [
+   "Wien",
+   308
+  ],
+  [
+   "Nachmittag",
+   323
+  ],
+  [
+   "Limits",
+   376
+  ],
+  [
+   "Link",
+   397
+  ],
+  [
+   "Vortrag",
+   416
+  ],
+  [
+   "Campus",
+   432
+  ],
+  [
+   "Studierende",
+   453
+  ],
+  [
+   "Welcome",
+   468
+  ],
+  [
+   "New Era of Digital Health",
+   483
+  ],
+  [
+   "Uni Wien",
+   511
+  ],
+  [
+   "Wann",
+   525
+  ],
+  [
+   "Dienstag",
+   533
+  ],
+  [
+   "Dezember",
+   549
+  ],
+  [
+   "Uhr",
+   582
+  ],
+  [
+   "Wo",
+   592
+  ],
+  [
+   "Universität Wien",
+   598
+  ],
+  [
+   "Institut",
+   616
+  ],
+  [
+   "Politikwissenschaft",
+   629
+  ],
+  [
+   "Konferenzraum",
+   650
+  ],
+  [
+   "Stock",
+   668
+  ],
+  [
+   "Universitätsstraße",
+   676
+  ],
+  [
+   "Wien",
+   703
+  ],
+  [
+   "Thema",
+   712
+  ],
+  [
+   "CeSCoS & ID Law Talk",
+   721
+  ],
+  [
+   "Dr",
+   746
+  ],
+  [
+   "Nicole Gross",
+   750
+  ],
+  [
+   "National College of Ireland",
+   764
+  ],
+  [
+   "Macht",
+   796
+  ],
+  [
+   "Politik",
+   803
+  ],
+  [
+   "Gerechtigkeit",
+   815
+  ],
+  [
+   "Bereich Digital Health",
+   832
+  ],
+  [
+   "Zeitalter",
+   858
+  ],
+  [
+   "KI",
+   872
+  ],
+  [
+   "Eintritt",
+   880
+  ],
+  [
+   "Kostenlos",
+   892
+  ],
+  [
+   "Institutsvortrag",
+   916
+  ],
+  [
+   "Studierende",
+   958
+  ],
+  [
+   "Forschende",
+   974
+  ],
+  [
+   "Info & Anmeldung",
+   991
+  ],
+  [
+   "Event-Seite der Uni Wien",
+   1012
+  ],
+  [
+   "Fragen",
+   1228
+  ],
+  [
+   "Platzreservierung",
+   1239
+  ],
+  [
+   "Anmeldung",
+   1257
+  ],
+  [
+   "Praxis-Talk",
+   1310
+  ],
+  [
+   "Uni",
+   1331
+  ],
+  [
+   "Test & Scale Performance Marketing",
+   1337
+  ],
+  [
+   "AI Factory Austria",
+   1388
+  ],
+  [
+   "Wann",
+   1412
+  ],
+  [
+   "Montag",
+   1420
+  ],
+  [
+   "Dezember",
+   1434
+  ],
+  [
+   "Uhr",
+   1467
+  ],
+  [
+   "Wo",
+   1477
+  ],
+  [
+   "AI",
+   1483
+  ],
+  [
+   "AT AI Factory Austria",
+   1486
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1509
+  ],
+  [
+   "Wien",
+   1536
+  ],
+  [
+   "Thema",
+   1545
+  ],
+  [
+   "Praxis-Einblicke",
+   1554
+  ],
+  [
+   "Reihe",
+   1579
+  ],
+  [
+   "GTM",
+   1587
+  ],
+  [
+   "First Hand",
+   1592
+  ],
+  [
+   "Wiener KI-Sprachagenten-Startup",
+   1614
+  ],
+  [
+   "Performance Marketing",
+   1660
+  ],
+  [
+   "Tech",
+   1719
+  ],
+  [
+   "Startup-Interessierte",
+   1725
+  ],
+  [
+   "Studierende",
+   1751
+  ],
+  [
+   "Eintritt",
+   1769
+  ],
+  [
+   "Kostenlos",
+   1781
+  ],
+  [
+   "Event",
+   1795
+  ],
+  [
+   "Anmeldeseite",
+   1804
+  ],
+  [
+   "Event-Seite",
+   1821
+  ],
+  [
+   "Registrierung",
+   1925
+  ],
+  [
+   "Luma",
+   1959
+  ],
+  [
+   "Abend-Meetup",
+   1979
+  ],
+  [
+   "Vortrag",
+   1996
+  ],
+  [
+   "AI Growth Meetup",
+   2006
+  ],
+  [
+   "Wann",
+   2031
+  ],
+  [
+   "Mittwoch",
+   2039
+  ],
+  [
+   "Dezember",
+   2055
+  ],
+  [
+   "Uhr",
+   2088
+  ],
+  [
+   "Wo",
+   2098
+  ],
+  [
+   "Café Neunzehn",
+   2104
+  ],
+  [
+   "Döblinger Hauptstraße",
+   2119
+  ],
+  [
+   "Top",
+   2147
+  ],
+  [
+   "Wien",
+   2159
+  ],
+  [
+   "Thema",
+   2168
+  ],
+  [
+   "Vortrag",
+   2177
+  ],
+  [
+   "Stephan Orth",
+   2189
+  ],
+  [
+   "TrueClicks",
+   2203
+  ],
+  [
+   "KI",
+   2228
+  ],
+  [
+   "Arbeit",
+   2235
+  ],
+  [
+   "Bereich Paid Search",
+   2245
+  ],
+  [
+   "Online Marketing",
+   2267
+  ],
+  [
+   "Networking",
+   2310
+  ],
+  [
+   "Studierende",
+   2332
+  ],
+  [
+   "Berufstätige",
+   2348
+  ],
+  [
+   "Eintritt",
+   2367
+  ],
+  [
+   "Kostenlos",
+   2379
+  ],
+  [
+   "RSVP",
+   2390
+  ],
+  [
+   "Plätze",
+   2412
+  ],
+  [
+   "Anmeldung",
+   2437
+  ],
+  [
+   "AI Growth Meetup Vienna",
+   2451
+  ],
+  [
+   "Meetup.com",
+   2479
+  ],
+  [
+   "Online-Alternative der TU Wien",
+   2560
+  ],
+  [
+   "Uni",
+   2600
+  ],
+  [
+   "DigHum Lecture",
+   2606
+  ],
+  [
+   "A European Alternative",
+   2624
+  ],
+  [
+   "Wann",
+   2653
+  ],
+  [
+   "Dienstag",
+   2661
+  ],
+  [
+   "Dezember",
+   2677
+  ],
+  [
+   "Uhr",
+   2710
+  ],
+  [
+   "Wo",
+   2720
+  ],
+  [
+   "Online",
+   2726
+  ],
+  [
+   "Zoom",
+   2734
+  ],
+  [
+   "Livestream",
+   2741
+  ],
+  [
+   "Rahmen der TU Wien Digital Humanism",
+   2755
+  ],
+  [
+   "Lecture Series",
+   2791
+  ],
+  [
+   "Thema",
+   2811
+  ],
+  [
+   "Vortrag",
+   2820
+  ],
+  [
+   "George Metakides",
+   2832
+  ],
+  [
+   "Europas",
+   2854
+  ],
+  [
+   "Souveränität",
+   2871
+  ],
+  [
+   "Bereich Digitalisierung",
+   2887
+  ],
+  [
+   "KI",
+   2915
+  ],
+  [
+   "Eintritt",
+   2923
+  ],
+  [
+   "Kostenlos",
+   2935
+  ],
+  [
+   "Voranmeldung",
+   2952
+  ],
+  [
+   "Infos & Zugang",
+   2975
+  ],
+  [
+   "CAIML Digital Humanism",
+   2994
+  ],
+  [
+   "Digital Humanism Initiative",
+   3048
+  ],
+  [
+   "Direkt-Zoom-Link",
+   3113
+  ],
+  [
+   "Passcode",
+   3207
+  ],
+  [
+   "Ankündigung",
+   3221
+  ],
+  [
+   "YZPH0r",
+   3237
+  ],
+  [
+   "Falls",
+   3256
+  ],
+  [
+   "Zeit",
+   3280
+  ],
+  [
+   "Hands-on-Workshops & Hackathon",
+   3291
+  ],
+  [
+   "Kode",
+   3327
+  ],
+  [
+   "Kekse & Build",
+   3333
+  ],
+  [
+   "AI Factory Austria",
+   3348
+  ],
+  [
+   "Mittwoch",
+   3371
+  ],
+  [
+   "Dezember",
+   3387
+  ],
+  [
+   "Uhr",
+   3420
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   3427
+  ],
+  [
+   "Wien",
+   3454
+  ],
+  [
+   "KI-Workflow-Workshops",
+   3472
+  ],
+  [
+   "Community-Ausklang",
+   3514
+  ],
+  [
+   "Kostenlos",
+   3534
+  ],
+  [
+   "Anmeldung",
+   3546
+  ],
+  [
+   "Eventbrite",
+   3561
+  ],
+  [
+   "Grok Build",
+   3646
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   3659
+  ],
+  [
+   "WU Campus",
+   3684
+  ],
+  [
+   "Freitag",
+   3698
+  ],
+  [
+   "Dezember",
+   3713
+  ],
+  [
+   "Uhr",
+   3746
+  ],
+  [
+   "WU Library & Learning Center",
+   3753
+  ],
+  [
+   "Welthandelsplatz",
+   3783
+  ],
+  [
+   "Wien",
+   3808
+  ],
+  [
+   "Bau",
+   3816
+  ],
+  [
+   "KI-Agenten",
+   3833
+  ],
+  [
+   "Teams",
+   3847
+  ],
+  [
+   "Studierende",
+   3864
+  ],
+  [
+   "Kostenlos",
+   3877
+  ],
+  [
+   "Bewerbung",
+   3892
+  ],
+  [
+   "Freigabe",
+   3902
+  ],
+  [
+   "Anmeldung",
+   3914
+  ],
+  [
+   "Luma",
+   3929
+  ],
+  [
+   "Weitere",
+   3973
+  ],
+  [
+   "KI-Basisworkshops",
+   3992
+  ],
+  [
+   "Digital Überall",
+   4012
+  ],
+  [
+   "Über",
+   4033
+  ],
+  [
+   "Plattform",
+   4042
+  ],
+  [
+   "Kursfinder",
+   4132
+  ],
+  [
+   "Wiener KI-Workshops",
+   4168
+  ],
+  [
+   "Dezember",
+   4191
+  ],
+  [
+   "Uhrzeit",
+   4204
+  ],
+  [
+   "Uhr",
+   4227
+  ],
+  [
+   "VHS-Workshops",
+   4242
+  ],
+  [
+   "Floridsdorf",
+   4269
+  ],
+  [
+   "Budget",
+   4335
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

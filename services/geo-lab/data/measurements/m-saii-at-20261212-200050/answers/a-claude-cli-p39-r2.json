@@ -1,0 +1,97 @@
+{
+ "answer_id": "a-claude-cli-p39-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p39",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:18:11+00:00",
+ "seconds": 15.139,
+ "ok": true,
+ "error": null,
+ "prompt_text": "student AI club Vienna",
+ "raw_text": "Here are the student-oriented AI groups in Vienna that my search turned up:\n\n- **AI Society Vienna (WU, Vienna University of Economics and Business):** This looks like the closest match. It runs hands-on workshops, speaker nights and community projects for WU students. It's listed among the [WU student clubs](https://www.wu.ac.at/en/programs/student-clubs).\n- **Digital Innovators Club (Modul University Vienna):** It covers data science, IT, AI and blockchain. It's listed among the [Modul student clubs](https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-affairs/student-clubs).\n- **TU Wien Robotics Club:** This is a newer deep-tech club that started in 2026. It builds robotics projects and belongs to the European Student Robotics Association. Read more in [this Trending Topics article](https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/).\n- **START Vienna:** This is a student-run non-profit. It connects ambitious students with startups and companies. See its [Meetup page](https://www.meetup.com/start-vienna/).\n- **Open communities (not student-only):**\n  - [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/)\n  - [Vienna AI Meetup](https://www.meetup.com/vienna-ai/)\n  - [Global AI Vienna chapter](https://globalai.community/chapters/vienna/)\n\nTell me your university, or whether you want to join a club or start one, and I'll narrow this down. TU Wien, University of Vienna and FH Technikum Wien may have their own groups that I didn't find.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [Modul University Student Clubs](https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-affairs/student-clubs)\n- [Trending Topics: TU Wien Robotics Club](https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/)\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [AI & Coffee Vienna](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/)\n- [Vienna AI](https://www.meetup.com/vienna-ai/)\n- [Global AI Vienna](https://globalai.community/chapters/vienna/)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU student clubs"
+  },
+  {
+   "url": "https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-affairs/student-clubs",
+   "title": "Modul student clubs"
+  },
+  {
+   "url": "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "title": "this Trending Topics article"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "Meetup page"
+  },
+  {
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "title": "AI & Coffee"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-ai/",
+   "title": "Vienna AI Meetup"
+  },
+  {
+   "url": "https://globalai.community/chapters/vienna/",
+   "title": "Global AI Vienna chapter"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5183,
+  "output_tokens": 1295,
+  "cost_usd": 0.0330729
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI club Vienna"
+  ],
+  "search_result_urls": [
+   "https://www.meetup.com/openai-vienna",
+   "https://globalai.community/chapters/vienna/",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.ustp.at/en/stories/news/students-launch-aws-cloud-club",
+   "https://www.meetup.com/vienna-ai/",
+   "https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-affairs/student-clubs",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://www.eventbrite.at/e/ai-workshop-with-thinkbeyondai-tickets-1989678861034",
+   "https://www.meetup.com/start-vienna/",
+   "https://content.technikum-wien.at/wp-json/wp/v2/news/70491",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+   "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "https://www.buffalo.edu/ubnow/stories/2023/11/AI-club.html",
+   "https://www.meetup.com/vienna-data-science-tools/",
+   "https://luma.com/discover/vienna/ai"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

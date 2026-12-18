@@ -1,0 +1,32 @@
+{
+ "name": "en_nested_lists",
+ "class": "hard_nested",
+ "language": "en",
+ "offer": "fithaus",
+ "answer": {
+  "answer_id": "a-test-en_nested_lists",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Here are options by budget:\n\n1. Budget options:\n   - **Clever Fit** – from €24.90/month\n     - Price: €24.90\n     - Opening hours: 6–23\n   - **McFit** – open 24/7\n2. Premium options:\n   - **John Harris Fitness** – pool and spa\n   - **FitHaus** – small group training",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Clever Fit",
+   "McFit",
+   "John Harris Fitness",
+   "FitHaus"
+  ],
+  "list_style": "bulleted",
+  "offer_mentioned": true,
+  "offer_position": 4,
+  "offer_cited": false
+ }
+}

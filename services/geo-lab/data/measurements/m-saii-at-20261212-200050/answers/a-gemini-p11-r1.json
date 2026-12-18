@@ -1,0 +1,42 @@
+{
+ "answer_id": "a-gemini-p11-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p11",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:18:50+00:00",
+ "seconds": 53.25,
+ "ok": true,
+ "error": null,
+ "prompt_text": "What is SAII (saii.at) in Vienna, what does it offer, what does it cost and when is the next event?",
+ "raw_text": "**SAII** (**Solutions for AI Integration**, accessible at [saii.at](https://saii.at)) is the official student-run AI club at **WU Vienna** (Vienna University of Economics and Business / *Wirtschaftsuniversität Wien*). Its goal is to test emerging AI tools, evaluate which ones work in practice, and teach students how to apply them in studying and business.\n\n### What It Offers\n* **SAII Learn (5-Level Curriculum):** A structured learning roadmap with a 3-minute skill-level assessment and courses across five tiers:\n  * **Level 1 – User / Prompting:** Prompt engineering fundamentals and using AI for studying.\n  * **Level 2 – Advanced / Assistants:** Time-saving workflows, advanced assistants, and AI media/video creation.\n  * **Level 3 – Developer / Automations:** Building automations (e.g., with n8n), apps, agents, and \"vibe coding.\"\n  * **Level 4 – Applied Integrations:** Career-specific business tracks (Marketing, Finance, Consulting, Logistics, HR, and Entrepreneurship).\n  * **Level 5 – Cutting Edge:** Advanced topics such as company brains, ontologies, and autonomous multi-agent systems.\n* **Hands-On Campus Workshops:** Small-group, 60–90 minute sessions on the WU Vienna campus where participants bring a laptop and leave with a working project—such as building automated workflows, AI video ads, or connecting a personal AI assistant (\"Jarvis\") to Canvas, calendars, and Google Drive via MCP connectors.\n* **SAII Talks & Community Events:** Practitioner-led events (*SAII Talks: AI in Practice*) on campus featuring short talks on real-world AI use cases, Q&A sessions, and networking.\n\n### What It Costs\n* **Free:** Joining/participating in the club, using the *SAII Learn* platform (which requires no account to get started), and attending events like *SAII Talks* are **free**. Because campus events have limited seating, advance registration (typically via Luma) is required and waitlists can apply.\n\n### When Is the Next Event?\n* **Most Recent Event (Passed):** Their last *SAII Talks: AI in Practice* took place on **Thursday, December 3, 2026** (6:00 PM – 9:30 PM CET at WU Vienna's Library & Learning Center, Room LC.0.200 / Festsaal 2).\n* **Upcoming (Next Scheduled Window):** As of December 12, 2026, no specific calendar date has been finalized yet, but `saii.at` lists their next hands-on workshops (including the Canvas/Calendar/Google Drive MCP assistant workshop) for **January 2027**, with exact dates to be announced.\n* **Where to Check for Date Drops:** [saii.at](https://saii.at) (or [saii-wu.netlify.app](https://saii-wu.netlify.app)), Instagram (`@saii.wu`), and LinkedIn (`SAII WU Vienna`).",
+ "citations": [
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  },
+  {
+   "url": "https://saii-wu.netlify.app",
+   "title": "saii-wu.netlify.app"
+  }
+ ],
+ "usage": {
+  "input_tokens": 45017,
+  "output_tokens": 4088,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 50.762651,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "brand_probe",
+ "intent_id": "i4",
+ "language": "en"
+}

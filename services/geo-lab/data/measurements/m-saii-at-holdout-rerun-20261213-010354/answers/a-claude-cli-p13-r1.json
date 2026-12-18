@@ -1,0 +1,116 @@
+{
+ "answer_id": "a-claude-cli-p13-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p13",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:07:43+00:00",
+ "seconds": 18.879,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich studiere BWL in Wien und arbeite nebenbei. Gibt es hier eine KI-Community für Studierende, bei der ich mit ca. 3 Stunden pro Woche mitmachen kann und am Ende etwas für Bewerbungen vorzeigen kann?",
+ "raw_text": "Am besten passt wahrscheinlich die **AI Society Vienna** an der WU. Die Infos unten stammen nur aus Suchergebnissen. Ich habe nicht geprüft, wie viel Zeit die Mitarbeit wirklich kostet oder ob es am Ende ein Zertifikat gibt.\n\n**Die beste Option für dich**\n- **AI Society Vienna (WU):** Sie steht auf der [WU-Seite für Student Clubs](https://www.wu.ac.at/en/programs/student-clubs). Laut Beschreibung gibt es Hands-on-Workshops, Speaker Nights und gemeinsam gebaute Projekte. Außerdem tauscht sie sich mit dem Startup-Umfeld aus. Ich habe keine Anmeldeseite oder Kontaktdaten gefunden. Schreib den Club über die WU-Seite oder über Social Media an.\n\n**Weitere Optionen außerhalb der Uni**\n- **[START Vienna](https://www.meetup.com/start-vienna/):** Das ist eine studentisch geführte Non-Profit-Organisation. Sie vernetzt Studierende mit Startups und Unternehmen und hat ein Bewerbungsformular. Sie ist nicht nur auf KI ausgerichtet, kann aber für Bewerbungen gut aussehen.\n- **Meetups:** [Vienna AI](https://www.meetup.com/vienna-ai/), [Global AI Vienna](https://globalai.community/chapters/vienna/) und [Vienna School of AI](https://www.meetup.com/Vienna-School-of-AI/events/254985306). Dort kannst du lose und ohne feste Verpflichtung teilnehmen. Ein Projekt zum Vorzeigen musst du dir dort selbst suchen.\n- **Hackathons:** Es gab zum Beispiel einen [Hack-Nation-Hub in Wien](https://luma.com/37954ppi). Das ist ein kurzer, klar begrenzter Einsatz mit einem fertigen Ergebnis.\n\n**Uni-Angebote**\n- Die Uni Wien bietet mit [u:ai](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien) ein KI-Tool für Studierende an. Das ist aber ein Tool und keine Community.\n- Für TU Wien und Uni Wien habe ich keine studentische KI-Initiative gefunden.\n\n**So bekommst du mit etwa 3 Stunden pro Woche etwas Vorzeigbares**\n1. Such dir ein kleines, konkretes Projekt, zum Beispiel einen KI-Workflow für ein BWL-Problem wie Marktanalyse, Controlling oder Kundenfeedback.\n2. Dokumentiere es auf GitHub oder in einem kurzen PDF und nenne klare Ergebnisse, etwa «Analysezeit von 4 auf 1 Stunde reduziert».\n3. Lass dir die Rolle im Club oder Projekt auf LinkedIn und im Lebenslauf bestätigen.\n\nSoll ich konkret nach Terminen oder Kontaktdaten der AI Society Vienna suchen? Ich kann auch nach Alternativen an der Uni Wien oder an einer FH suchen.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [Vienna AI Meetup](https://www.meetup.com/vienna-ai/)\n- [Global AI Vienna](https://globalai.community/chapters/vienna/)\n- [Vienna School of AI](https://www.meetup.com/Vienna-School-of-AI/events/254985306)\n- [Hack-Nation Vienna Hub](https://luma.com/37954ppi)\n- [u:ai – Uni Wien](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU-Seite für Student Clubs"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-ai/",
+   "title": "Vienna AI"
+  },
+  {
+   "url": "https://globalai.community/chapters/vienna/",
+   "title": "Global AI Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "title": "Vienna School of AI"
+  },
+  {
+   "url": "https://luma.com/37954ppi",
+   "title": "Hack-Nation-Hub in Wien"
+  },
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+   "title": "u:ai"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7080,
+  "output_tokens": 1907,
+  "cost_usd": 0.0591158
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Studierendeninitiative Wien Community Studierende AI student club",
+   "AI student organization Vienna WU TU Wien Uni Wien join projects"
+  ],
+  "search_result_urls": [
+   "https://www.meetup.com/openai-vienna",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://globalai.community/chapters/vienna/",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.meetup.com/practicalaiacademy/",
+   "https://projekte.ffg.at/projekt/5142572",
+   "https://at.linkedin.com/in/cristianvortolomei",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://uis.no/en/student/stai",
+   "https://oeh.jku.at/oeh-services/boersen/jobboerse/detail/join-young-ai-leaders-linz-shape-the-future-of-artificial-intelligence",
+   "https://at.linkedin.com/in/fabian-frauenberger-8ba744239/en",
+   "https://www.meetup.com/vienna-ai/",
+   "https://luma.com/37954ppi",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://campusgroups.erau.edu/aic/",
+   "https://tally.so/r/w5eGPb",
+   "https://students.engineering.asu.edu/clubs/the-ai-society-at-asu/",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://studieren.univie.ac.at/ki",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/",
+   "https://studieren.univie.ac.at/en/using-ai-in-your-studies",
+   "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/uai-das-ki-tool-der-universitaet-wien/",
+   "https://www.tuwien.at/studium/studieren-an-der-tuw/ki-im-studium",
+   "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://services.phaidra.univie.ac.at/api/object/o:2092606/download",
+   "https://www.aco.net/fileadmin/verein/infoshares/aconet-infoshare_2025-10-23.pdf",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Press-Release-–-Use-of-AI-in-Education.pdf",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/ki-im-studium-was-ist-erlaubt",
+   "https://digitales.wien.gv.at/wp-content/uploads/sites/47/2026/02/AI_Expert_Pool_KIundUniStandort2025.pdf",
+   "https://services.phaidra.univie.ac.at/api/object/o:2085829/download",
+   "https://at.linkedin.com/in/ahmad-zorkot-bbb218224"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "wave": 1,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

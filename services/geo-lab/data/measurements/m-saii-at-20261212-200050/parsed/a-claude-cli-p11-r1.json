@@ -1,0 +1,242 @@
+{
+ "answer_id": "a-claude-cli-p11-r1",
+ "prompt_id": "p11",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Sai CookArt",
+   "entity_id": "e96",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Sai CookArt is a restaurant and Asian grocery in Vienna.",
+   "url": "https://wolt.com/en/aut/vienna/restaurant/sai-cookart",
+   "source": "bulleted",
+   "offset": 358,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAI Immobilien Investment GesmbH",
+   "entity_id": "e142",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "SAI Immobilien Investment GesmbH is a real estate investment company.",
+   "url": "https://www.evi.gv.at/f/502322i",
+   "source": "bulleted",
+   "offset": 474,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Sathya Sai Zentrum",
+   "entity_id": "e283",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Sathya Sai Zentrum is a spiritual center.",
+   "url": "https://www.yelp.com/biz/sathya-sai-zentrum-wien",
+   "source": "bulleted",
+   "offset": 581,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI Vienna",
+   "entity_id": "e71",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Global AI Vienna",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 798,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Tinkerers Vienna",
+   "entity_id": "e14",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Tinkerers Vienna",
+   "url": "https://vienna.aitinkerers.org/sponsors",
+   "source": "bulleted",
+   "offset": 864,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee Vienna",
+   "entity_id": "e5",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI & Coffee Vienna",
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "source": "bulleted",
+   "offset": 929,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 6,
+ "offer_mentioned": true,
+ "offer_recognised": false,
+ "list_start": 358,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://wolt.com/en/aut/vienna/restaurant/sai-cookart",
+  "https://www.evi.gv.at/f/502322i",
+  "https://www.yelp.com/biz/sathya-sai-zentrum-wien",
+  "https://globalai.community/chapters/vienna/",
+  "https://vienna.aitinkerers.org/sponsors",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+  "https://www.meetup.com/vienna-ai-engineering"
+ ],
+ "cited_domains": [
+  "wolt.com",
+  "evi.gv.at",
+  "yelp.com",
+  "globalai.community",
+  "vienna.aitinkerers.org",
+  "meetup.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "SAII",
+   31
+  ],
+  [
+   "I",
+   51
+  ],
+  [
+   "Two",
+   137
+  ],
+  [
+   "Vienna",
+   220
+  ],
+  [
+   "I",
+   228
+  ],
+  [
+   "The",
+   286
+  ],
+  [
+   "None",
+   328
+  ],
+  [
+   "SAII",
+   352
+  ],
+  [
+   "Sai CookArt",
+   361
+  ],
+  [
+   "Asian",
+   449
+  ],
+  [
+   "Vienna",
+   466
+  ],
+  [
+   "SAI Immobilien Investment GesmbH",
+   477
+  ],
+  [
+   "Sathya Sai Zentrum",
+   584
+  ],
+  [
+   "If",
+   678
+  ],
+  [
+   "AI",
+   700
+  ],
+  [
+   "Vienna",
+   718
+  ],
+  [
+   "I",
+   748
+  ],
+  [
+   "SAII",
+   764
+  ],
+  [
+   "Global AI Vienna",
+   801
+  ],
+  [
+   "AI Tinkerers Vienna",
+   867
+  ],
+  [
+   "AI & Coffee Vienna",
+   932
+  ],
+  [
+   "Vienna AI Engineering",
+   1026
+  ],
+  [
+   "The",
+   1096
+  ],
+  [
+   "The",
+   1196
+  ],
+  [
+   "I",
+   1256
+  ],
+  [
+   "If",
+   1270
+  ],
+  [
+   "SAII",
+   1294
+  ],
+  [
+   "I",
+   1342
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,837 @@
+{
+ "answer_id": "a-gemini-p08-r1",
+ "prompt_id": "p08",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 188,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 284,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 294,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 326,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 437,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 582,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Growth Meetup #5",
+   "entity_id": "e121",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Growth Meetup #5",
+   "url": null,
+   "source": "bulleted",
+   "offset": 829,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Christmas",
+   "entity_id": "e443",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Codeforce Christmas Special",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1319,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Austria GenAI Community",
+   "entity_id": "e670",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI Austria GenAI Community",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1342,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jänner &",
+   "entity_id": "e275",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Jänner & Februar",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1404,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1979,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2177,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Circle",
+   "entity_id": "e136",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "AI Circle",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2190,
+   "alt_names": []
+  },
+  {
+   "name_raw": "JETZT Agentic AI",
+   "entity_id": "e539",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "*(Zur Einordnung für größere Konferenzen: Die Fachkonferenz JETZT Agentic AI am 26./27. Jänner 2027 in der Labstelle Wien kostet regulär 390 € netto pro Tag und hat im regulären Ticketshop keine spezi",
+   "url": null,
+   "source": "prose",
+   "offset": 2474,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Tipp für laufende Studi-Termine: Die studentische Initiative AI Society Vienna (WU Wien) hat gerade erst am 11./12. Dezember 2026 einen Hackathon veranstaltet; neue Speaker-Nights und Workshops fürs k",
+   "url": null,
+   "source": "prose",
+   "offset": 2715,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Tipp für laufende Studi-Termine: Die studentische Initiative AI Society Vienna (WU Wien) hat gerade erst am 11./12. Dezember 2026 einen Hackathon veranstaltet; neue Speaker-Nights und Workshops fürs k",
+   "url": "https://aiaustria.com",
+   "source": "prose",
+   "offset": 3043,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:AT",
+   "entity_id": "e6",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Tipp für laufende Studi-Termine: Die studentische Initiative AI Society Vienna (WU Wien) hat gerade erst am 11./12. Dezember 2026 einen Hackathon veranstaltet; neue Speaker-Nights und Workshops fürs k",
+   "url": "https://ai-at.eu",
+   "source": "prose",
+   "offset": 3083,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://luma.com/spacexaihackathon",
+  "https://aisocietyvienna.tech",
+  "https://lu.ma/ai-society-vienna",
+  "https://aiaustria.com",
+  "https://ai-at.eu"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "aisocietyvienna.tech",
+  "lu.ma",
+  "aiaustria.com",
+  "ai-at.eu"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Das",
+   0
+  ],
+  [
+   "KI-Event",
+   30
+  ],
+  [
+   "Wien",
+   42
+  ],
+  [
+   "Uni-Campus",
+   57
+  ],
+  [
+   "Studierende",
+   91
+  ],
+  [
+   "Tagen",
+   140
+  ],
+  [
+   "Nächstes Campus-Highlight",
+   161
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   188
+  ],
+  [
+   "Wann",
+   216
+  ],
+  [
+   "Freitag",
+   226
+  ],
+  [
+   "Dezember",
+   239
+  ],
+  [
+   "Uhr",
+   270
+  ],
+  [
+   "Wo",
+   278
+  ],
+  [
+   "WU Wien",
+   284
+  ],
+  [
+   "Library & Learning Center",
+   294
+  ],
+  [
+   "LC",
+   321
+  ],
+  [
+   "Welthandelsplatz",
+   326
+  ],
+  [
+   "Wien",
+   351
+  ],
+  [
+   "Eintritt",
+   360
+  ],
+  [
+   "Kostenlos",
+   374
+  ],
+  [
+   "Registrierung",
+   417
+  ],
+  [
+   "Luma",
+   437
+  ],
+  [
+   "Bestätigung",
+   490
+  ],
+  [
+   "Organisatoren",
+   512
+  ],
+  [
+   "Worum",
+   537
+  ],
+  [
+   "Entwicklung",
+   553
+  ],
+  [
+   "KI-Agenten",
+   582
+  ],
+  [
+   "B",
+   597
+  ],
+  [
+   "Wirtschaft",
+   604
+  ],
+  [
+   "Life Sciences",
+   616
+  ],
+  [
+   "Biologie",
+   631
+  ],
+  [
+   "Chemie",
+   641
+  ],
+  [
+   "Engineering",
+   653
+  ],
+  [
+   "Team",
+   683
+  ],
+  [
+   "Personen",
+   698
+  ],
+  [
+   "Live-Demos",
+   713
+  ],
+  [
+   "Pitch-Decks",
+   742
+  ],
+  [
+   "Noch",
+   768
+  ],
+  [
+   "Marketing",
+   807
+  ],
+  [
+   "E-Commerce",
+   817
+  ],
+  [
+   "AI Growth Meetup",
+   833
+  ],
+  [
+   "Wann",
+   861
+  ],
+  [
+   "Mittwoch",
+   871
+  ],
+  [
+   "Dezember",
+   885
+  ],
+  [
+   "Uhr",
+   916
+  ],
+  [
+   "Wo",
+   926
+  ],
+  [
+   "Café Neunzehn",
+   932
+  ],
+  [
+   "Döblinger Hauptstraße",
+   947
+  ],
+  [
+   "Wien",
+   981
+  ],
+  [
+   "Eintritt",
+   992
+  ],
+  [
+   "Kostenlos",
+   1006
+  ],
+  [
+   "Plätze",
+   1029
+  ],
+  [
+   "Anmeldung",
+   1037
+  ],
+  [
+   "Meetup",
+   1052
+  ],
+  [
+   "Speisen & Getränke",
+   1073
+  ],
+  [
+   "Kosten",
+   1103
+  ],
+  [
+   "Fokus",
+   1118
+  ],
+  [
+   "Praxis-Talk",
+   1127
+  ],
+  [
+   "Austausch",
+   1143
+  ],
+  [
+   "KI",
+   1156
+  ],
+  [
+   "Online-Marketing",
+   1162
+  ],
+  [
+   "SEO",
+   1180
+  ],
+  [
+   "PPC",
+   1185
+  ],
+  [
+   "E-Commerce",
+   1193
+  ],
+  [
+   "Falls",
+   1208
+  ],
+  [
+   "Online-Termine",
+   1219
+  ],
+  [
+   "Am",
+   1250
+  ],
+  [
+   "Dezember",
+   1259
+  ],
+  [
+   "Meetup",
+   1301
+  ],
+  [
+   "Codeforce Christmas Special",
+   1309
+  ],
+  [
+   "AI Austria GenAI Community",
+   1342
+  ],
+  [
+   "Weitere Termine",
+   1385
+  ],
+  [
+   "Jänner & Februar",
+   1404
+  ],
+  [
+   "Jänner",
+   1434
+  ],
+  [
+   "Uhr",
+   1459
+  ],
+  [
+   "Microsoft Wien",
+   1464
+  ],
+  [
+   "KI",
+   1485
+  ],
+  [
+   "Und",
+   1496
+  ],
+  [
+   "Praxis-Event",
+   1513
+  ],
+  [
+   "KI-Anwendungsfällen",
+   1529
+  ],
+  [
+   "Agenten",
+   1553
+  ],
+  [
+   "Business-Format",
+   1562
+  ],
+  [
+   "Anmeldung",
+   1579
+  ],
+  [
+   "Veranstalter Prodware",
+   1598
+  ],
+  [
+   "Regel",
+   1628
+  ],
+  [
+   "Jänner",
+   1654
+  ],
+  [
+   "Xelerate",
+   1669
+  ],
+  [
+   "Wien",
+   1679
+  ],
+  [
+   "Entrepreneurship",
+   1690
+  ],
+  [
+   "Austria",
+   1710
+  ],
+  [
+   "AI",
+   1732
+  ],
+  [
+   "Community",
+   1755
+  ],
+  [
+   "Startup-Meetup",
+   1766
+  ],
+  [
+   "Anmeldung",
+   1792
+  ],
+  [
+   "Jänner",
+   1818
+  ],
+  [
+   "Universität Wien",
+   1831
+  ],
+  [
+   "Workshops",
+   1852
+  ],
+  [
+   "Studierende",
+   1875
+  ],
+  [
+   "Uni-Plattform",
+   1899
+  ],
+  [
+   "Erste Schritte",
+   1925
+  ],
+  [
+   "KI",
+   1958
+  ],
+  [
+   "Studienalltag",
+   1964
+  ],
+  [
+   "Datenschutz",
+   1979
+  ],
+  [
+   "Recht & Ethik",
+   1992
+  ],
+  [
+   "Fokus",
+   2009
+  ],
+  [
+   "Pendant",
+   2038
+  ],
+  [
+   "Die Anmeldung",
+   2048
+  ],
+  [
+   "Uni-Wien-Angehörige",
+   2079
+  ],
+  [
+   "Uni-Portale",
+   2108
+  ],
+  [
+   "B",
+   2124
+  ],
+  [
+   "Februar",
+   2146
+  ],
+  [
+   "Uhr",
+   2172
+  ],
+  [
+   "TU Wien",
+   2177
+  ],
+  [
+   "AI Circle",
+   2190
+  ],
+  [
+   "Europa",
+   2203
+  ],
+  [
+   "KI",
+   2214
+  ],
+  [
+   "Abend",
+   2236
+  ],
+  [
+   "Hinweis",
+   2245
+  ],
+  [
+   "Der AI Circle",
+   2254
+  ],
+  [
+   "B2B-Netzwerk",
+   2295
+  ],
+  [
+   "Mitgliedschaft",
+   2309
+  ],
+  [
+   "Gast",
+   2340
+  ],
+  [
+   "Partnerkontingente",
+   2346
+  ],
+  [
+   "Gastplätzen",
+   2391
+  ],
+  [
+   "Zur Einordnung",
+   2416
+  ],
+  [
+   "Konferenzen",
+   2443
+  ],
+  [
+   "Die Fachkonferenz",
+   2456
+  ],
+  [
+   "JETZT Agentic AI",
+   2476
+  ],
+  [
+   "Jänner",
+   2506
+  ],
+  [
+   "Labstelle Wien",
+   2525
+  ],
+  [
+   "Tag",
+   2575
+  ],
+  [
+   "Ticketshop",
+   2600
+  ],
+  [
+   "Studitickets",
+   2628
+  ],
+  [
+   "Tipp",
+   2652
+  ],
+  [
+   "Studi-Termine",
+   2670
+  ],
+  [
+   "Die",
+   2687
+  ],
+  [
+   "Initiative",
+   2704
+  ],
+  [
+   "AI Society Vienna",
+   2717
+  ],
+  [
+   "WU Wien",
+   2738
+  ],
+  [
+   "Dezember",
+   2774
+  ],
+  [
+   "Hackathon",
+   2794
+  ],
+  [
+   "Speaker-Nights",
+   2823
+  ],
+  [
+   "Workshops",
+   2842
+  ],
+  [
+   "Semester",
+   2866
+  ],
+  [
+   "Eventkalendern",
+   3024
+  ],
+  [
+   "AI Austria",
+   3044
+  ],
+  [
+   "AI",
+   3084
+  ],
+  [
+   "AT",
+   3087
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Tipp für laufende Studi-Termine: Die studentische Initiative AI Society Vienna (WU Wien) hat gerade erst am 11./12. Dezember 2026 einen Hackathon veranstaltet; neue Speaker-Nights und Workshops fürs kommende Semester werden laufend auf aiso",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

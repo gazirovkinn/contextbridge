@@ -1,0 +1,50 @@
+{
+ "answer_id": "a-gemini-p22-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p22",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:46:05+00:00",
+ "seconds": 45.241,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Where in Vienna can I learn AI tools in a practical way, starting as a complete beginner and getting more advanced over time? Evenings work best, German or English is fine.",
+ "raw_text": "In Vienna, the easiest way to go from **complete beginner to advanced** in the evenings is to combine hands-on beginner workshops/adult education with a structured evening course and local AI meetups.\n\n---\n\n### Stage 1: Complete Beginner (No Tech Background, Learning by Doing)\n* **VHS Wien (Wiener Volkshochschulen)** *(German)*\n  * **Why it fits:** Low-cost, pressure-free entry across multiple Vienna districts (e.g., Meidling, Mariahilf), with many courses running **18:00–20:00 or 18:00–21:00**.\n  * **What to look for:** Start with short intro/hands-on formats (*„KI zum Ausprobieren – Praktische Übungen für Einsteiger*innen“*) and move into multi-evening courses (*„KI verstehen und nutzen“* or the ICDL AI module). Filter by **„Abend“** on [vhs.at](https://www.vhs.at).\n* **Practical AI Academy / NoCrastination Vienna** *(English)*\n  * **Why it fits:** Bring-your-own-laptop evening workshops and coworking/build nights (often hosted at venues like *Jaz in the City* or *District Living*).\n  * **Progression:** Starts with absolute-beginner sessions (using ChatGPT/Claude on real daily or work tasks) and scales up to no-code/low-code build nights (personal AI assistants, custom workflows, mini-apps). Check Meetup, Eventbrite, or [nocrastination.app](https://www.nocrastination.app).\n\n---\n\n### Stage 2: Practical Workplace & Productivity Skills\n* **WIFI Wien & BFI Wien** *(German)*\n  * **Why it fits:** Both offer structured, practice-oriented courses tailored to working professionals, with *berufsbegleitend* / evening filters on [wifiwien.at](https://www.wifiwien.at) and [bfi.wien](https://www.bfi.wien).\n  * **Progression:**\n    * **WIFI Wien:** *KI-Führerschein* / *KI-Basis* → Prompt Engineering, AI for Office Management, Marketing/Content, and GDPR / EU AI Act compliance.\n    * **BFI Wien:** *KI-Crashkurse* & generative AI workshops → modular courses and full *Diplomlehrgänge* (e.g., AI & Data Science).\n* **Akademie für KI / APA-Campus / tecTrain** *(German)*\n  * Small-group practical workshops in Vienna (Prompt Engineering, Microsoft 365 Copilot, writing/communication with AI). Most are daytime or compact seminars, though some offer modular or late-afternoon/evening schedules—worth checking their calendars if you want focused 1–2 day deep dives.\n\n---\n\n### Stage 3: Intermediate to Advanced (Automations, Agents & Building Tools)\n* **CodeFactory Vienna — AI Engineer Programme** *(English)*\n  * **Format:** Part-time **evening course** (8 weeks, ~40 hours, twice a week **18:00–20:30**, live online/hybrid; €2,490).\n  * **What you learn:** Takes you from LLM fundamentals and reusable prompt frameworks to building real tools and automations with **n8n, Flowise, LangChain, RAG (Retrieval-Augmented Generation), APIs (OpenAI, Anthropic, Gemini), and AI agents**. (Logical thinking helps, though it’s designed to ramp up gradually.)\n* **ETC (Enterprise Training Center) / NobleProg Österreich** *(German / English)*\n  * Good for targeted technical upskilling (Python for AI, Azure AI, Machine Learning, or running local LLMs with Ollama).\n* **TU Wien Academy / FH Technikum Wien** *(German / English)*\n  * For formal advanced credentials: **TU Wien Academy** offers modular professional programs (*Certified AI Manager* / *AI Advanced*), and **FH Technikum Wien** runs a part-time evening **MSc in Artificial Intelligence & Data Science** if you eventually want a full technical degree.\n\n---\n\n### Stage 4: Ongoing Practice via Vienna’s Evening AI Communities *(Mostly English)*\nOnce you know the basics, evening meetups are the best free way to keep leveling up:\n* **AI Austria Meetup** (*AI Afterwork*, *AI Salons*, *Codeforce*) — Vienna’s largest AI hub, covering everything from practical use cases to technical sessions.\n* **AI Growth Meetup Vienna** — Casual evening talks and practical use cases for business, marketing, content, and daily workflows.\n* **Vienna AI Engineering**, **Vienna Data Science Group (VDSG)** & **Vienna Deep Learning Meetup** — Great once you move toward intermediate/advanced topics (code labs, agentic AI, LLMs in production, Data Science Cafés).\n* **Metalab** — Vienna’s hackerspace, hosting grassroots tech/open-source project nights.\n* **AI Factory Austria (AI:AT)** (`ai-at.eu`) — Useful event calendar aggregating Vienna AI workshops, trainings, and hackathons.\n\n---\n\n### Recommended Path & Funding Tip\n1. **Suggested sequence:** Start with 1–2 **NoCrastination** evenings or a **VHS Wien** evening course to get comfortable → take a **WIFI/BFI** practical course (or **CodeFactory’s evening AI Engineer Programme** if you want to build automations/agents with tools like n8n and APIs) → stay current through **AI Austria** and **Vienna AI Engineering** meetups.\n2. **Check Vienna funding before paying:** If you live or work in Vienna, check the **waff Bildungskonto** and **AK Wien (AK Bildungsgutschein / AK Digi-Bonus)**—they frequently subsidize VHS, WIFI, BFI, and qualifying tech/AI programs.",
+ "citations": [
+  {
+   "url": "https://www.vhs.at",
+   "title": "vhs.at"
+  },
+  {
+   "url": "https://www.nocrastination.app",
+   "title": "nocrastination.app"
+  },
+  {
+   "url": "https://www.wifiwien.at",
+   "title": "wifiwien.at"
+  },
+  {
+   "url": "https://www.bfi.wien",
+   "title": "bfi.wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 43595,
+  "output_tokens": 4077,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 43.359868,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

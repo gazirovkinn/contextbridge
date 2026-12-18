@@ -1,0 +1,712 @@
+{
+ "answer_id": "a-gemini-p09-r1",
+ "prompt_id": "p09",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "For a WU business student whose main goal is learning AI tools hands-on, SAII is the better choice to start with—and likely all you need unless you specifically want university credits (ECTS) or techn",
+   "url": null,
+   "source": "prose",
+   "offset": 77,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "What it is | Official student-run AI club based at WU Vienna. | Technical university; accessible as a WU student via co-registration (*Mitbelegung*) or paid continuing education (ACE).",
+   "url": null,
+   "source": "table",
+   "offset": 628,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Mitbelegung",
+   "entity_id": "e549",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Mitbelegung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 734,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ACE",
+   "entity_id": "e7",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "What it is | Official student-run AI club based at WU Vienna. | Technical university; accessible as a WU student via co-registration (*Mitbelegung*) or paid continuing education (ACE).",
+   "url": null,
+   "source": "table",
+   "offset": 760,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 996,
+   "alt_names": []
+  },
+  {
+   "name_raw": "APIs",
+   "entity_id": "e510",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "APIs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1016,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Access & Cost",
+   "entity_id": "e540",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Access & Cost | Free, zero bureaucracy, on WU campus (workshops may require seat registration). | *Mitbelegung* requires prior WU approval (*Vorausgenehmigung*) for credits, and TU students get priori",
+   "url": null,
+   "source": "table",
+   "offset": 1413,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Data Literacy & AI Essentials",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1680,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Certified AI Manager",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1713,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1786,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Recognition | *SAII Learn* LinkedIn certificates + practical projects/networking (no ECTS). | Official ECTS (typically counted as WU free electives / *freie Wahlfächer* if pre-approved) or formal univ",
+   "url": null,
+   "source": "table",
+   "offset": 1847,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "When to Choose Which",
+   "entity_id": "e542",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "When to Choose Which",
+   "url": null,
+   "source": "headings",
+   "offset": 2017,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e15",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2077,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Practical Recommendation",
+   "entity_id": "e543",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Practical Recommendation",
+   "url": null,
+   "source": "headings",
+   "offset": 2887,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU's own SkillsLAB",
+   "entity_id": "e544",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Join SAII first (and keep an eye on WU's own SkillsLAB, which occasionally runs hands-on AI workshops—including joint sessions with TU Wien's Innovation Incubation Center). Once you're comfortable wit",
+   "url": null,
+   "source": "prose",
+   "offset": 2956,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SkillsLAB",
+   "entity_id": "e689",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "SkillsLAB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2967,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "They aren't really apples-to-apples: SAII is a free, tool-first student club right at WU, while TU Wien is an engineering university whose AI offerings are built around academic rigor, programming, or",
+   "url": null,
+   "source": "prose",
+   "offset": 328,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 628,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is a student-run AI club at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII is free, with zero bureaucracy",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Only the level test is stated as free on the page",
+   "source": "llm"
+  },
+  {
+   "text": "Laptop-open campus workshops on the WU campus",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c8",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks: AI in Practice events",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Event name matches; no date given",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Learn has Levels 1-5 from User to Agents",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Learn offers LinkedIn certificates",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": {
+  "winner": "offer",
+  "competitor": "TU Wien"
+ },
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "WU",
+   6
+  ],
+  [
+   "AI",
+   56
+  ],
+  [
+   "SAII",
+   79
+  ],
+  [
+   "ECTS",
+   194
+  ],
+  [
+   "They",
+   228
+  ],
+  [
+   "SAII",
+   267
+  ],
+  [
+   "WU",
+   318
+  ],
+  [
+   "TU Wien",
+   330
+  ],
+  [
+   "AI",
+   375
+  ],
+  [
+   "Side-by-Side Comparison",
+   479
+  ],
+  [
+   "Dimension",
+   506
+  ],
+  [
+   "SAII",
+   518
+  ],
+  [
+   "Solutions for AI Integration",
+   524
+  ],
+  [
+   "TU Wien",
+   556
+  ],
+  [
+   "What",
+   593
+  ],
+  [
+   "Official",
+   608
+  ],
+  [
+   "AI",
+   629
+  ],
+  [
+   "WU Vienna",
+   648
+  ],
+  [
+   "Technical",
+   663
+  ],
+  [
+   "WU",
+   701
+  ],
+  [
+   "Mitbelegung",
+   734
+  ],
+  [
+   "ACE",
+   780
+  ],
+  [
+   "Focus",
+   794
+  ],
+  [
+   "Practical",
+   804
+  ],
+  [
+   "AI",
+   853
+  ],
+  [
+   "Technical",
+   934
+  ],
+  [
+   "ML",
+   986
+  ],
+  [
+   "LLMs",
+   990
+  ],
+  [
+   "Python",
+   996
+  ],
+  [
+   "APIs",
+   1016
+  ],
+  [
+   "AI",
+   1036
+  ],
+  [
+   "ACE",
+   1054
+  ],
+  [
+   "Hands-on",
+   1065
+  ],
+  [
+   "Laptop-open",
+   1085
+  ],
+  [
+   "AI Onboarding",
+   1121
+  ],
+  [
+   "SAII Learn",
+   1166
+  ],
+  [
+   "Levels",
+   1200
+  ],
+  [
+   "User",
+   1216
+  ],
+  [
+   "Agents",
+   1224
+  ],
+  [
+   "SAII Talks",
+   1238
+  ],
+  [
+   "AI",
+   1250
+  ],
+  [
+   "Practice",
+   1256
+  ],
+  [
+   "AI4all",
+   1270
+  ],
+  [
+   "ECTS",
+   1289
+  ],
+  [
+   "CS",
+   1299
+  ],
+  [
+   "The Essentials of AI",
+   1319
+  ],
+  [
+   "Informatics",
+   1369
+  ],
+  [
+   "Python",
+   1394
+  ],
+  [
+   "Access & Cost",
+   1417
+  ],
+  [
+   "Free",
+   1437
+  ],
+  [
+   "WU",
+   1466
+  ],
+  [
+   "Mitbelegung",
+   1522
+  ],
+  [
+   "WU",
+   1550
+  ],
+  [
+   "Vorausgenehmigung",
+   1564
+  ],
+  [
+   "TU",
+   1601
+  ],
+  [
+   "ACE",
+   1657
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   1680
+  ],
+  [
+   "Certified AI Manager",
+   1713
+  ],
+  [
+   "Recognition",
+   1757
+  ],
+  [
+   "SAII Learn",
+   1774
+  ],
+  [
+   "LinkedIn",
+   1786
+  ],
+  [
+   "ECTS",
+   1846
+  ],
+  [
+   "Official",
+   1857
+  ],
+  [
+   "ECTS",
+   1868
+  ],
+  [
+   "WU",
+   1897
+  ],
+  [
+   "Wahlfächer",
+   1924
+  ],
+  [
+   "When",
+   2021
+  ],
+  [
+   "Choose Which",
+   2029
+  ],
+  [
+   "Choose SAII",
+   2045
+  ],
+  [
+   "Start",
+   2077
+  ],
+  [
+   "AI",
+   2089
+  ],
+  [
+   "CS",
+   2173
+  ],
+  [
+   "Learn",
+   2193
+  ],
+  [
+   "WU",
+   2319
+  ],
+  [
+   "Network",
+   2334
+  ],
+  [
+   "Vienna",
+   2347
+  ],
+  [
+   "SAII Talks",
+   2400
+  ],
+  [
+   "Choose TU Wien",
+   2416
+  ],
+  [
+   "Mitbelegung",
+   2437
+  ],
+  [
+   "Earn",
+   2471
+  ],
+  [
+   "ECTS",
+   2478
+  ],
+  [
+   "WU",
+   2497
+  ],
+  [
+   "Wahlfächer",
+   2523
+  ],
+  [
+   "Understand",
+   2539
+  ],
+  [
+   "LLMs",
+   2575
+  ],
+  [
+   "AI4all",
+   2620
+  ],
+  [
+   "The Essentials of AI",
+   2631
+  ],
+  [
+   "Python",
+   2664
+  ],
+  [
+   "APIs",
+   2690
+  ],
+  [
+   "Informatics",
+   2698
+  ],
+  [
+   "Tip",
+   2722
+  ],
+  [
+   "Check WU",
+   2728
+  ],
+  [
+   "Vorausgenehmigung",
+   2765
+  ],
+  [
+   "WU",
+   2789
+  ],
+  [
+   "TU Wien",
+   2843
+  ],
+  [
+   "Practical Recommendation\nJoin",
+   2891
+  ],
+  [
+   "SAII",
+   2923
+  ],
+  [
+   "WU",
+   2958
+  ],
+  [
+   "SkillsLAB",
+   2967
+  ],
+  [
+   "AI",
+   3013
+  ],
+  [
+   "TU Wien's Innovation Incubation Center",
+   3056
+  ],
+  [
+   "Once",
+   3097
+  ],
+  [
+   "TU Wien",
+   3150
+  ],
+  [
+   "Mitbelegung",
+   3172
+  ],
+  [
+   "ECTS",
+   3215
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

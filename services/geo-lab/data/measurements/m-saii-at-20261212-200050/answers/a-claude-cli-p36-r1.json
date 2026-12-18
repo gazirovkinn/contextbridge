@@ -1,0 +1,88 @@
+{
+ "answer_id": "a-claude-cli-p36-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p36",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:01:19+00:00",
+ "seconds": 21.513,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien demnächst eine KI-Veranstaltung für Studierende, bei der man ohne Vorkenntnisse mitmachen kann? Ich möchte vorher wissen, in welcher Sprache sie stattfindet und wie man sich anmeldet.",
+ "raw_text": "Ich habe keine KI-Veranstaltung in Wien gefunden, die sich speziell an Studierende richtet. Es gibt aber einige Angebote für Einsteiger:innen ohne Vorkenntnisse. Sprache und Anmeldeweg standen in den Suchergebnissen nur teilweise. Die Details solltest du deshalb auf der jeweiligen Seite prüfen.\n\n**Passende Termine im Januar 2027**\n- **[Vibe Code Wednesday](https://allai.events/event/vibe-code-wednesday-building-session-6)** am 20. Jänner 2027:\n  - Das Event ist kostenlos und findet abends vor Ort im weXelerate statt.\n  - Es steht Einsteiger:innen bis erfahrenen Entwickler:innen offen.\n  - Zur Sprache und zum Anmeldeweg stand nichts in den Ergebnissen. Die Anmeldung läuft vermutlich über die verlinkte Eventseite.\n  - Von den gefundenen Angeboten passt dieses am besten zu Studierenden.\n- **[Protokollieren mit KI: Tools, Prompts & Workflows](https://allai.events/event/protokollieren-mit-ki-tools-prompts--workflows)** am 29. Jänner 2027:\n  - Das Seminar dauert einen ganzen Tag, findet vor Ort statt und ist auf Deutsch.\n  - KI- oder Programmierkenntnisse sind laut Beschreibung nicht nötig.\n  - Es wirkt eher auf Berufstätige ausgerichtet. Ob es etwas kostet, habe ich nicht herausgefunden.\n- **[Fresh van Root AI Prototyping Workshop](https://freshvanroot.com/ai/prototyping-workshop-vienna/)** am 14. und 15. Jänner 2027:\n  - Er findet vor Ort in Wien statt und richtet sich an Nicht-Techniker:innen.\n  - Die Zielgruppe sind Berufstätige. Sprache und Anmeldeweg habe ich nicht geprüft.\n\n**Ohne festen Termin in den Ergebnissen**\n- [BFI Wien „KI für alle\"](https://ki-kompass.at/ki-weiterbildung/) ist ein eintägiger Präsenzkurs für Neugierige ohne Vorkenntnisse. Termine und Anmeldung findest du direkt beim BFI.\n- Die [Akademie für KI](https://www.akademie-ki.com/ki-basiskurs-einstieg-kuenstliche-intelligenz/) bietet einen Basiskurs ohne technische Vorkenntnisse an. Aktuelle Termine musst du dort nachsehen.\n\nDie Angebote von Wien Zimmer (FSW, [KI-Workshop](https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/) und [KI Cafe](https://ki-cafe.at/index.html)) waren im Oktober 2026 und sind schon vorbei. Falls es dort neue Termine gibt, wird die Anmeldung per E-Mail oder Telefon über den FSW laufen.\n\nWenn du mir deine Uni oder Hochschule nennst, kann ich gezielt nach Angeboten dort suchen, etwa von ÖH, Uni Wien, TU Wien oder WU. Auch eine Suche nur nach englischsprachigen oder kostenlosen Veranstaltungen ist möglich.\n\nSources:\n- [Vibe Code Wednesday, 20. Jänner 2027](https://allai.events/event/vibe-code-wednesday-building-session-6)\n- [Protokollieren mit KI](https://allai.events/event/protokollieren-mit-ki-tools-prompts--workflows)\n- [Fresh van Root AI Prototyping Workshop](https://freshvanroot.com/ai/prototyping-workshop-vienna/)\n- [KI-Kompass: KI-Kurse in Österreich](https://ki-kompass.at/ki-weiterbildung/)\n- [Akademie für KI: KI-Basiskurs](https://www.akademie-ki.com/ki-basiskurs-einstieg-kuenstliche-intelligenz/)\n- [Wien Zimmer KI-Workshop](https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/)\n- [KI Cafe](https://ki-cafe.at/index.html)",
+ "citations": [
+  {
+   "url": "https://allai.events/event/vibe-code-wednesday-building-session-6",
+   "title": "Vibe Code Wednesday"
+  },
+  {
+   "url": "https://allai.events/event/protokollieren-mit-ki-tools-prompts--workflows",
+   "title": "Protokollieren mit KI: Tools, Prompts & Workflows"
+  },
+  {
+   "url": "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "title": "Fresh van Root AI Prototyping Workshop"
+  },
+  {
+   "url": "https://ki-kompass.at/ki-weiterbildung/",
+   "title": "BFI Wien „KI für alle\""
+  },
+  {
+   "url": "https://www.akademie-ki.com/ki-basiskurs-einstieg-kuenstliche-intelligenz/",
+   "title": "Akademie für KI"
+  },
+  {
+   "url": "https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/",
+   "title": "KI-Workshop"
+  },
+  {
+   "url": "https://ki-cafe.at/index.html",
+   "title": "KI Cafe"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6855,
+  "output_tokens": 1944,
+  "cost_usd": 0.0595726
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Veranstaltung Studierende Wien Anfänger keine Vorkenntnisse Anmeldung",
+   "AI workshop students Vienna beginners no prior knowledge December 2026 OR January 2027"
+  ],
+  "search_result_urls": [
+   "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+   "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "https://www.nobleprog.at/en/artificial-intelligence-ai/training/vienna",
+   "https://allai.events/event/vibe-code-wednesday-building-session-6",
+   "https://allai.events/event/protokollieren-mit-ki-tools-prompts--workflows",
+   "https://ai-at.eu/en/trainings/",
+   "https://allai.events/event/ai-lab-ki-assistenten-fr-den-arbeitsalltag-im-marketing-bauen",
+   "https://www.theknowledgeacademy.com/at/courses/artificial-intelligence-tools-training/generative-ai-certification-training-course/vienna/",
+   "https://allai.events/event/develop-ai-apps-and-agents-on-azure",
+   "https://wienerleben.wko.at/veranstaltungen/69a198ad158e898bca0d1ddd/ki-workshop-beginner",
+   "https://www.eventbrite.es/e/kunstliche-intelligenz-ki-fur-startups-tech-ai-marketing-vienna-tickets-1501512266609?aff=ebdssbdestsearch",
+   "https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://ki-cafe.at/index.html",
+   "https://www.adventisten-wiensued.at/termine-detailansicht/ki-workshop",
+   "https://www.akademie-ki.com/praxisnahe-ki-workshops-und-seminare-fuer-einzelpersonen/",
+   "https://www.akademie-ki.com/ki-basiskurs-einstieg-kuenstliche-intelligenz/",
+   "https://ki-kompass.at/ki-weiterbildung/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

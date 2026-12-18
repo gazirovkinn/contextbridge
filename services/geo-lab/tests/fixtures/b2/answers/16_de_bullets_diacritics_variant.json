@@ -1,0 +1,31 @@
+{
+ "name": "de_bullets_diacritics_variant",
+ "class": "bulleted",
+ "language": "de",
+ "offer": "mueller",
+ "answer": {
+  "answer_id": "a-test-de_bullets_diacritics_variant",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Empfehlenswerte Coworking Spaces:\n- Mueller-Coworking: ruhig, mit Tagespass\n- Sektor5: groß, viele Events\n- Schraubenfabrik: Startup-Flair",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Mueller-Coworking",
+   "Sektor5",
+   "Schraubenfabrik"
+  ],
+  "list_style": "bulleted",
+  "offer_mentioned": true,
+  "offer_position": 1,
+  "offer_cited": false
+ }
+}

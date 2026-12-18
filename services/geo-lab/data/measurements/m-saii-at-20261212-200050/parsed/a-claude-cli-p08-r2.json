@@ -1,0 +1,433 @@
+{
+ "answer_id": "a-claude-cli-p08-r2",
+ "prompt_id": "p08",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Studierendenfreundlich",
+   "entity_id": "e271",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Studierendenfreundlich",
+   "url": null,
+   "source": "headings",
+   "offset": 1063,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Beim ViennaUP-Meetup „Health",
+   "entity_id": "e272",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Beim ViennaUP-Meetup „Health, AI, and the City\" bekommen Studierende und Startups kostenlos einen Platz, falls noch Plätze frei sind. Man kommt auf eine Warteliste und muss begründen, warum man teilne",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1090,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Aktuelle Termine",
+   "entity_id": "e252",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Aktuelle Termine",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1348,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1671,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1683,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Circle",
+   "entity_id": "e136",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Circle",
+   "url": null,
+   "source": "known_entity",
+   "offset": 275,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 644,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 659,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI for Consulting Professions",
+   "entity_id": "e135",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI for Consulting Professions",
+   "url": null,
+   "source": "known_entity",
+   "offset": 789,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1063,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allai.events/events/city/vienna",
+  "https://www.hackevents.net/at/for/students",
+  "https://ai-at.eu/en/events/",
+  "https://allai.events/event/ai-for-consulting-professions",
+  "https://viennaup25.flave.world/user/events/health-hub-vienna-meetup-innovation-in-healthcare/public",
+  "https://www.ai-circle.at/events"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "hackevents.net",
+  "ai-at.eu",
+  "viennaup25.flave.world",
+  "ai-circle.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ein",
+   0
+  ],
+  [
+   "Studierende",
+   13
+  ],
+  [
+   "KI-Event",
+   41
+  ],
+  [
+   "Preis",
+   66
+  ],
+  [
+   "Die Termine",
+   97
+  ],
+  [
+   "Suchergebnissen",
+   127
+  ],
+  [
+   "Veranstalterseiten",
+   147
+  ],
+  [
+   "Heute",
+   205
+  ],
+  [
+   "Die Events",
+   231
+  ],
+  [
+   "Weihnachtsvorlesung",
+   254
+  ],
+  [
+   "AI Circle",
+   275
+  ],
+  [
+   "Meetup",
+   290
+  ],
+  [
+   "Als Nächstes",
+   325
+  ],
+  [
+   "Dezember",
+   356
+  ],
+  [
+   "Laut",
+   368
+  ],
+  [
+   "Veranstaltungsverzeichnis",
+   377
+  ],
+  [
+   "AI Monday",
+   427
+  ],
+  [
+   "AI Tuesday",
+   449
+  ],
+  [
+   "Am",
+   462
+  ],
+  [
+   "GenAI-Community-Event",
+   502
+  ],
+  [
+   "Der Fokus",
+   525
+  ],
+  [
+   "Praxis",
+   550
+  ],
+  [
+   "Gründer",
+   561
+  ],
+  [
+   "Studierenden",
+   583
+  ],
+  [
+   "Preise",
+   597
+  ],
+  [
+   "Ergebnissen",
+   624
+  ],
+  [
+   "Jänner",
+   644
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   659
+  ],
+  [
+   "Zur Teilnahmegebühr",
+   684
+  ],
+  [
+   "Studierendenkonditionen",
+   711
+  ],
+  [
+   "Jänner",
+   760
+  ],
+  [
+   "AI for Consulting Professions",
+   789
+  ],
+  [
+   "Wien",
+   823
+  ],
+  [
+   "Der Eintritt",
+   829
+  ],
+  [
+   "Listing",
+   851
+  ],
+  [
+   "Das Event",
+   874
+  ],
+  [
+   "Beratungs",
+   905
+  ],
+  [
+   "Rechtsberufe",
+   920
+  ],
+  [
+   "Studierende",
+   952
+  ],
+  [
+   "Jänner",
+   973
+  ],
+  [
+   "Summit",
+   1000
+  ],
+  [
+   "Zu Preis",
+   1008
+  ],
+  [
+   "Studierendenkonditionen",
+   1021
+  ],
+  [
+   "Studierendenfreundlich",
+   1065
+  ],
+  [
+   "Beim ViennaUP-Meetup",
+   1092
+  ],
+  [
+   "Health",
+   1114
+  ],
+  [
+   "AI",
+   1122
+  ],
+  [
+   "City",
+   1134
+  ],
+  [
+   "Studierende",
+   1149
+  ],
+  [
+   "Startups",
+   1165
+  ],
+  [
+   "Platz",
+   1190
+  ],
+  [
+   "Plätze",
+   1208
+  ],
+  [
+   "Man",
+   1226
+  ],
+  [
+   "Warteliste",
+   1245
+  ],
+  [
+   "Das Datum",
+   1305
+  ],
+  [
+   "Ergebnissen",
+   1334
+  ],
+  [
+   "Aktuelle Termine",
+   1348
+  ],
+  [
+   "Preise",
+   1369
+  ],
+  [
+   "Wien",
+   1410
+  ],
+  [
+   "Tech-Events",
+   1477
+  ],
+  [
+   "Studierende",
+   1493
+  ],
+  [
+   "Österreich",
+   1508
+  ],
+  [
+   "Wenn",
+   1566
+  ],
+  [
+   "Vortrag",
+   1608
+  ],
+  [
+   "Hackathon",
+   1617
+  ],
+  [
+   "Networking",
+   1628
+  ],
+  [
+   "Uni Wien",
+   1657
+  ],
+  [
+   "TU",
+   1671
+  ],
+  [
+   "WU",
+   1683
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

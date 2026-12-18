@@ -1,0 +1,90 @@
+{
+ "answer_id": "a-claude-cli-p39-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p39",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:18:08+00:00",
+ "seconds": 13.225,
+ "ok": true,
+ "error": null,
+ "prompt_text": "student AI club Vienna",
+ "raw_text": "Here are the student AI options in Vienna that I found:\n\n- **AI Society Vienna (WU):** This is the closest match to a student AI club. It's a student club at the Vienna University of Economics and Business that runs hands-on AI workshops, speaker evenings, and community-built projects. WU's student club page says a new club needs at least two WU students to start.\n- **TU Wien \"Builder initiative\":** A TU Wien CAIML page mentions an AI builder initiative for students, with workshops and meetings for people who want to build with generative AI. The page is undated, so it may no longer be active.\n- **TU Wien dataTUdiscovery:** This is a university service center, not a club. It helps researchers and students apply AI and machine learning to scientific research.\n- **OpenAI Vienna Meetup:** This is an open community group, not a university club. Anyone interested in AI can join its networking events, workshops, and discussions.\n- **Vienna School of AI:** This is another community meetup, but the details I found were dated.\n\nI didn't find a student-run AI club at the University of Vienna or TU Wien. I can search for those two specifically if you'd like. It would help to know which university you're at and whether you want to join a club or start one.\n\nSources:\n- [Student Clubs – WU](https://www.wu.ac.at/en/programs/student-clubs)\n- [TU Wien CAIML – Generative AI](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/)\n- [dataTUdiscovery (TU Wien)](https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery)\n- [OpenAI Vienna Meetup](https://www.meetup.com/openai-vienna)\n- [Vienna School of AI](https://www.meetup.com/Vienna-School-of-AI/events/254985306)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "Student Clubs – WU"
+  },
+  {
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "title": "TU Wien CAIML – Generative AI"
+  },
+  {
+   "url": "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "title": "dataTUdiscovery (TU Wien)"
+  },
+  {
+   "url": "https://www.meetup.com/openai-vienna",
+   "title": "OpenAI Vienna Meetup"
+  },
+  {
+   "url": "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "title": "Vienna School of AI"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5538,
+  "output_tokens": 823,
+  "cost_usd": 0.0309532
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI club Vienna university student initiative artificial intelligence"
+  ],
+  "search_result_urls": [
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.ustp.at/en/stories/news/students-launch-aws-cloud-club",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://www.meetup.com/openai-vienna",
+   "https://mmf.univie.ac.at/ai-science-school",
+   "https://www.buffalo.edu/ubnow/stories/2023/11/AI-club.html",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://campusgroups.erau.edu/aic/",
+   "https://www.ivc.edu/clubs/artificial-intelligence-club",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://libguides.uvic.ca/AI_Tools/Matrix_Institute_AI_Club",
+   "https://www.jku.at/en/cdl-vasics/news-events/detail/news/ki-made-in-austria-fwf-cluster-bilateral-ai-unter-der-leitung-der-jku-nimmt-arbeit-auf/",
+   "https://www.oeaw.ac.at/aithyra/news/aithyra-university-of-vienna-ai-for-science-school-for-ukrainian-students"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

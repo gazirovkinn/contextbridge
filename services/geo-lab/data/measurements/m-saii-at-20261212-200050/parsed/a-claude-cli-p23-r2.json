@@ -1,0 +1,708 @@
+{
+ "answer_id": "a-claude-cli-p23-r2",
+ "prompt_id": "p23",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Universität Wien: Mit u:ai kannst du als Studierende:r mehrere KI-Modelle datenschutzkonform nutzen. Laut Uni werden deine Eingaben nicht zum Training der Modelle verwendet. Die Uni erklärt auch, was ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 308,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TU Wien: Die Seite KI im Studium fasst das Angebot zusammen. Das Projekt AI4All soll ein KI-Modul für Studien außerhalb der Informatik bringen. Der Studierenden-Assistent TUna ist in Entwicklung.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 796,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI im Studium",
+   "entity_id": "e156",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien: Die Seite KI im Studium fasst das Angebot zusammen. Das Projekt AI4All soll ein KI-Modul für Studien außerhalb der Informatik bringen. Der Studierenden-Assistent TUna ist in Entwicklung.",
+   "url": "https://www.tuwien.at/studium/studieren-an-der-tuw/ki-im-studium",
+   "source": "bulleted",
+   "offset": 821,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1047,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TUna",
+   "entity_id": "e46",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien: Die Seite KI im Studium fasst das Angebot zusammen. Das Projekt AI4All soll ein KI-Modul für Studien außerhalb der Informatik bringen. Der Studierenden-Assistent TUna ist in Entwicklung.",
+   "url": "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "source": "bulleted",
+   "offset": 1094,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Andere Hochschulen",
+   "entity_id": "e366",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Andere Hochschulen (zum Beispiel die WU): Dazu habe ich nichts gefunden. Schau am besten auf deren Seiten oder frag bei deiner Studienvertretung (ÖH) nach.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1229,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1272,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1381,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Meetups für Einsteiger: AI4All Vienna will KI für Neulinge verständlich machen. Es richtet sich aber nicht nur an Studierende. Weitere Gruppen sind Vienna AI und Vienna School of AI. Letztere hat sich",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 1610,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna School of AI",
+   "entity_id": "e99",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Meetups für Einsteiger: AI4All Vienna will KI für Neulinge verständlich machen. Es richtet sich aber nicht nur an Studierende. Weitere Gruppen sind Vienna AI und Vienna School of AI. Letztere hat sich",
+   "url": "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "source": "bulleted",
+   "offset": 1661,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Workshops",
+   "entity_id": "e367",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "TU Wien Workshops: Der EULiST Codex Community Build war ein praktischer Tag für Einsteiger ohne Programmierkenntnisse, offen für Studierende. Er fand am 28. November statt und ist vorbei. Solche Forma",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1855,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EULiST Codex Community Build",
+   "entity_id": "e157",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien Workshops: Der EULiST Codex Community Build war ein praktischer Tag für Einsteiger ohne Programmierkenntnisse, offen für Studierende. Er fand am 28. November statt und ist vorbei. Solche Forma",
+   "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "source": "bulleted",
+   "offset": 1884,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Solche Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2206,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bundesweite Workshops",
+   "entity_id": "e368",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Bundesweite Workshops: Das Bundeskanzleramt bewirbt rund 1.000 kostenlose KI-Workshops. Sie dauern 3 Unterrichtseinheiten, setzen keine Vorkenntnisse voraus und richten sich an Personen ab 18.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2241,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2547,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Future Learning Lab",
+   "entity_id": "e145",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Future Learning Lab: Die „KI Entdeckungsreise\" ist ein Einführungsangebot für Schüler:innen und Studierende ab 16. Die genannten Termine sind alt, aktuelle Termine findest du auf futurelearning.at.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2604,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Entdeckungsreise",
+   "entity_id": "e369",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Future Learning Lab: Die „KI Entdeckungsreise\" ist ein Einführungsangebot für Schüler:innen und Studierende ab 16. Die genannten Termine sind alt, aktuelle Termine findest du auf futurelearning.at.",
+   "url": "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+   "source": "bulleted",
+   "offset": 2636,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 308,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/ki-im-studium-was-ist-erlaubt",
+  "https://www.tuwien.at/studium/studieren-an-der-tuw/ki-im-studium",
+  "https://www.tuwien.at/mwbw/im/pim/projekte/ai4all",
+  "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+  "https://www.meetup.com/ai4all-vienna",
+  "https://www.meetup.com/vienna-ai/",
+  "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+  "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+  "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/11/proell-1000-kostenlose-ki-workshops-anmeldung-ab-heute-moeglich.html",
+  "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "tuwien.at",
+  "meetup.com",
+  "bundeskanzleramt.gv.at",
+  "bgverteilerkreis.phwien.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Treff",
+   37
+  ],
+  [
+   "Studierende",
+   50
+  ],
+  [
+   "Wien",
+   65
+  ],
+  [
+   "Es",
+   80
+  ],
+  [
+   "Möglichkeiten",
+   113
+  ],
+  [
+   "Bei",
+   128
+  ],
+  [
+   "Termine",
+   167
+  ],
+  [
+   "Seite",
+   190
+  ],
+  [
+   "Suchergebnisse",
+   213
+  ],
+  [
+   "Gleich",
+   275
+  ],
+  [
+   "Uni",
+   303
+  ],
+  [
+   "Universität Wien",
+   312
+  ],
+  [
+   "Mit",
+   332
+  ],
+  [
+   "Studierende",
+   462
+  ],
+  [
+   "KI-Modelle",
+   484
+  ],
+  [
+   "Laut Uni",
+   522
+  ],
+  [
+   "Eingaben",
+   544
+  ],
+  [
+   "Training der Modelle",
+   563
+  ],
+  [
+   "Die Uni",
+   595
+  ],
+  [
+   "Studium",
+   625
+  ],
+  [
+   "Das",
+   744
+  ],
+  [
+   "KI",
+   770
+  ],
+  [
+   "Arbeiten",
+   777
+  ],
+  [
+   "TU Wien",
+   800
+  ],
+  [
+   "Die Seite",
+   811
+  ],
+  [
+   "KI",
+   822
+  ],
+  [
+   "Studium",
+   828
+  ],
+  [
+   "Angebot",
+   913
+  ],
+  [
+   "Das Projekt",
+   931
+  ],
+  [
+   "AI4All",
+   944
+  ],
+  [
+   "KI-Modul",
+   1012
+  ],
+  [
+   "Studien",
+   1025
+  ],
+  [
+   "Informatik",
+   1047
+  ],
+  [
+   "Der Studierenden-Assistent",
+   1067
+  ],
+  [
+   "TUna",
+   1095
+  ],
+  [
+   "Entwicklung",
+   1216
+  ],
+  [
+   "Andere Hochschulen",
+   1233
+  ],
+  [
+   "Beispiel",
+   1259
+  ],
+  [
+   "WU",
+   1272
+  ],
+  [
+   "Dazu",
+   1277
+  ],
+  [
+   "Schau",
+   1308
+  ],
+  [
+   "Seiten",
+   1334
+  ],
+  [
+   "Studienvertretung",
+   1362
+  ],
+  [
+   "ÖH",
+   1381
+  ],
+  [
+   "Mit",
+   1395
+  ],
+  [
+   "Meetups",
+   1420
+  ],
+  [
+   "Einsteiger",
+   1432
+  ],
+  [
+   "AI4All Vienna",
+   1447
+  ],
+  [
+   "KI",
+   1505
+  ],
+  [
+   "Neulinge",
+   1512
+  ],
+  [
+   "Es",
+   1542
+  ],
+  [
+   "Studierende",
+   1576
+  ],
+  [
+   "Weitere Gruppen",
+   1589
+  ],
+  [
+   "Vienna AI",
+   1611
+  ],
+  [
+   "Vienna School of AI",
+   1662
+  ],
+  [
+   "Letztere",
+   1745
+  ],
+  [
+   "Ziel",
+   1767
+  ],
+  [
+   "KI-Bildung",
+   1781
+  ],
+  [
+   "Ihre",
+   1814
+  ],
+  [
+   "Ankündigung",
+   1829
+  ],
+  [
+   "TU Wien Workshops",
+   1859
+  ],
+  [
+   "Der",
+   1880
+  ],
+  [
+   "EULiST Codex Community Build",
+   1885
+  ],
+  [
+   "Tag",
+   2083
+  ],
+  [
+   "Einsteiger",
+   2091
+  ],
+  [
+   "Programmierkenntnisse",
+   2107
+  ],
+  [
+   "Studierende",
+   2140
+  ],
+  [
+   "Er",
+   2153
+  ],
+  [
+   "November",
+   2168
+  ],
+  [
+   "Solche Formate",
+   2199
+  ],
+  [
+   "Bundesweite Workshops",
+   2245
+  ],
+  [
+   "Das Bundeskanzleramt",
+   2270
+  ],
+  [
+   "KI-Workshops",
+   2322
+  ],
+  [
+   "Sie",
+   2499
+  ],
+  [
+   "Unterrichtseinheiten",
+   2512
+  ],
+  [
+   "Vorkenntnisse",
+   2547
+  ],
+  [
+   "Personen",
+   2588
+  ],
+  [
+   "Future Learning Lab",
+   2608
+  ],
+  [
+   "Die",
+   2631
+  ],
+  [
+   "KI Entdeckungsreise",
+   2637
+  ],
+  [
+   "Einführungsangebot",
+   2757
+  ],
+  [
+   "Schüler",
+   2780
+  ],
+  [
+   "Studierende",
+   2798
+  ],
+  [
+   "Die",
+   2817
+  ],
+  [
+   "Termine",
+   2831
+  ],
+  [
+   "Termine",
+   2858
+  ],
+  [
+   "Tipps",
+   2904
+  ],
+  [
+   "Einstieg",
+   2918
+  ],
+  [
+   "Fang",
+   2930
+  ],
+  [
+   "Zugang",
+   2965
+  ],
+  [
+   "Chatbots",
+   2987
+  ],
+  [
+   "Probier",
+   3000
+  ],
+  [
+   "Aufgabe",
+   3017
+  ],
+  [
+   "Tools",
+   3033
+  ],
+  [
+   "Textzusammenfassung",
+   3054
+  ],
+  [
+   "Lernfragen",
+   3079
+  ],
+  [
+   "Skript",
+   3099
+  ],
+  [
+   "So",
+   3107
+  ],
+  [
+   "Unterschiede",
+   3124
+  ],
+  [
+   "Gib",
+   3141
+  ],
+  [
+   "Daten",
+   3164
+  ],
+  [
+   "Arbeiten",
+   3193
+  ],
+  [
+   "Tools",
+   3212
+  ],
+  [
+   "Kläre",
+   3226
+  ],
+  [
+   "Lehrenden",
+   3249
+  ],
+  [
+   "KI",
+   3271
+  ],
+  [
+   "Lehrveranstaltung",
+   3292
+  ],
+  [
+   "Wenn",
+   3324
+  ],
+  [
+   "Hochschule",
+   3354
+  ],
+  [
+   "Schreiben",
+   3410
+  ],
+  [
+   "Lernen",
+   3421
+  ],
+  [
+   "Programmieren",
+   3429
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

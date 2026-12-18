@@ -1,0 +1,1255 @@
+{
+ "answer_id": "a-gemini-p07-r2",
+ "prompt_id": "p07",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "KI-Workshops vor Ort in Wien",
+   "entity_id": "e532",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. KI-Workshops vor Ort in Wien (unter 3.000 € netto)",
+   "url": null,
+   "source": "headings",
+   "offset": 302,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Tabspaces",
+   "entity_id": "e533",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Tabspaces (tabspaces.at) – 1.290 € netto",
+   "url": null,
+   "source": "bulleted",
+   "offset": 687,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 970,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Strategie",
+   "entity_id": "e408",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "KI-Strategie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1105,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Karma Marketing",
+   "entity_id": "e118",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Karma Marketing (karmamarketing.io) – 1.490 € netto",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1340,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SPiNNWERK",
+   "entity_id": "e81",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "SPiNNWERK (spinnwerk.at) – 1.450 € bzw. 1.890 € exkl. USt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1471,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Klassische Institutionen",
+   "entity_id": "e534",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Klassische Institutionen (auf Anfrage): WIFI Wien, FH Technikum Wien Academy und die Akademie für KI (1010 Wien) bieten ebenfalls maßgeschneiderte Inhouse-Trainings an.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1730,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien Academy",
+   "entity_id": "e7",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Klassische Institutionen (auf Anfrage): WIFI Wien, FH Technikum Wien Academy und die Akademie für KI (1010 Wien) bieten ebenfalls maßgeschneiderte Inhouse-Trainings an.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1791,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2119,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Nachweis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2309,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2342,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Förderungen",
+   "entity_id": "e427",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Förderungen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2372,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2415,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Förderungen prüfen (vor Beauftragung!): *KMU.DIGITAL* ist ausgelaufen, in Wien sind aber waff („Innovation und Beschäftigung“) – bis zu 50 % Zuschuss auf externe Weiterbildung/Beratung bei Innovations",
+   "url": null,
+   "source": "numbered",
+   "offset": 2660,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftskammer Wien",
+   "entity_id": "e535",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Förderungen prüfen (vor Beauftragung!): *KMU.DIGITAL* ist ausgelaufen, in Wien sind aber waff („Innovation und Beschäftigung“) – bis zu 50 % Zuschuss auf externe Weiterbildung/Beratung bei Innovations",
+   "url": null,
+   "source": "numbered",
+   "offset": 2749,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zielgruppe",
+   "entity_id": "e315",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3137,
+   "alt_names": []
+  },
+  {
+   "name_raw": "der TU Wien",
+   "entity_id": "e3",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Fachschaft Informatik der TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3217,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Career Center",
+   "entity_id": "e119",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "TU Wien Career Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3407,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU ZBP Career Center",
+   "entity_id": "e67",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "WU ZBP Career Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3681,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FHWien der WKW",
+   "entity_id": "e42",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "FHWien der WKW",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3822,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Breiter Pool",
+   "entity_id": "e537",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Breiter Pool (Geistes-, Sozial-, Naturwissenschaften, Jus):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4078,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Uniport",
+   "entity_id": "e85",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Uniport",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4150,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studenten-Apps & -Portale",
+   "entity_id": "e538",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Studenten-Apps & -Portale:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4289,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4947,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5730,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5851,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 302,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Unternehmen",
+   16
+  ],
+  [
+   "Wien",
+   31
+  ],
+  [
+   "Budget",
+   74
+  ],
+  [
+   "Ort",
+   136
+  ],
+  [
+   "Praxis-Workshop",
+   179
+  ],
+  [
+   "Stunden",
+   204
+  ],
+  [
+   "Ganztages-Workshop",
+   238
+  ],
+  [
+   "Anfahrt",
+   265
+  ],
+  [
+   "Wiener Stadtgebiet",
+   276
+  ],
+  [
+   "KI-Workshops",
+   309
+  ],
+  [
+   "Ort",
+   326
+  ],
+  [
+   "Wien",
+   333
+  ],
+  [
+   "Diese Anbieter",
+   361
+  ],
+  [
+   "Fokus",
+   380
+  ],
+  [
+   "Wien",
+   390
+  ],
+  [
+   "Österreich",
+   395
+  ],
+  [
+   "Preise",
+   433
+  ],
+  [
+   "KMU",
+   444
+  ],
+  [
+   "Halbtägiger Vor-Ort-Workshop",
+   513
+  ],
+  [
+   "Ihr",
+   545
+  ],
+  [
+   "Anwendungsfall",
+   556
+  ],
+  [
+   "Anfahrt",
+   580
+  ],
+  [
+   "Österreich",
+   591
+  ],
+  [
+   "Bei",
+   603
+  ],
+  [
+   "Umsetzungsprojekt",
+   628
+  ],
+  [
+   "Workshop-Preis",
+   655
+  ],
+  [
+   "Tabspaces",
+   691
+  ],
+  [
+   "Ca",
+   738
+  ],
+  [
+   "Vor-Ort-Potenzialanalyse",
+   753
+  ],
+  [
+   "Check",
+   780
+  ],
+  [
+   "Betrieb",
+   796
+  ],
+  [
+   "Automatisierungen",
+   814
+  ],
+  [
+   "KI Agentur",
+   874
+  ],
+  [
+   "Halbtägiger Impuls",
+   950
+  ],
+  [
+   "ChatGPT",
+   970
+  ],
+  [
+   "Claude-Workshop",
+   979
+  ],
+  [
+   "Personen",
+   1010
+  ],
+  [
+   "Tages-Workshop",
+   1038
+  ],
+  [
+   "Prozessworkshop",
+   1083
+  ],
+  [
+   "KI-Strategie",
+   1105
+  ],
+  [
+   "KI-Mentoring",
+   1138
+  ],
+  [
+   "KI-Check",
+   1195
+  ],
+  [
+   "Standortbestimmung",
+   1205
+  ],
+  [
+   "AI-Agents-Workshop",
+   1257
+  ],
+  [
+   "Ganztagesformate",
+   1293
+  ],
+  [
+   "Karma Marketing",
+   1344
+  ],
+  [
+   "Halbtägiger KI-Automatisierungs-Workshop",
+   1402
+  ],
+  [
+   "Team",
+   1451
+  ],
+  [
+   "Roadmap",
+   1462
+  ],
+  [
+   "SPiNNWERK",
+   1475
+  ],
+  [
+   "USt",
+   1531
+  ],
+  [
+   "Kompakter",
+   1540
+  ],
+  [
+   "Stunden-KI-Kompetenz-Workshop",
+   1552
+  ],
+  [
+   "Personen",
+   1590
+  ],
+  [
+   "Agentur",
+   1630
+  ],
+  [
+   "Vor-Ort-Option",
+   1640
+  ],
+  [
+   "Workshop",
+   1670
+  ],
+  [
+   "KI",
+   1681
+  ],
+  [
+   "Marketing",
+   1687
+  ],
+  [
+   "Personen",
+   1719
+  ],
+  [
+   "Klassische Institutionen",
+   1734
+  ],
+  [
+   "Anfrage",
+   1764
+  ],
+  [
+   "WIFI Wien",
+   1778
+  ],
+  [
+   "FH Technikum Wien Academy",
+   1793
+  ],
+  [
+   "Akademie",
+   1831
+  ],
+  [
+   "KI",
+   1844
+  ],
+  [
+   "Wien",
+   1853
+  ],
+  [
+   "Inhouse-Trainings",
+   1895
+  ],
+  [
+   "Worauf",
+   1920
+  ],
+  [
+   "Buchen",
+   1936
+  ],
+  [
+   "Echte Workflows",
+   1966
+  ],
+  [
+   "Generic-Tipps",
+   1988
+  ],
+  [
+   "Lasst",
+   2005
+  ],
+  [
+   "Trainer",
+   2015
+  ],
+  [
+   "Büro",
+   2049
+  ],
+  [
+   "Kundenprozesse",
+   2055
+  ],
+  [
+   "EU AI Act",
+   2108
+  ],
+  [
+   "Art",
+   2119
+  ],
+  [
+   "DSGVO",
+   2129
+  ],
+  [
+   "Lasst Datenschutz-Spielregeln",
+   2148
+  ],
+  [
+   "Kundendaten",
+   2185
+  ],
+  [
+   "Free-Accounts",
+   2213
+  ],
+  [
+   "Teilnehmerbestätigung",
+   2243
+  ],
+  [
+   "Nachweis",
+   2309
+  ],
+  [
+   "KI-Kompetenz",
+   2342
+  ],
+  [
+   "Betrieb",
+   2358
+  ],
+  [
+   "Förderungen",
+   2372
+  ],
+  [
+   "Beauftragung",
+   2396
+  ],
+  [
+   "KMU.DIGITAL",
+   2415
+  ],
+  [
+   "Wien",
+   2448
+  ],
+  [
+   "Innovation",
+   2472
+  ],
+  [
+   "Beschäftigung",
+   2487
+  ],
+  [
+   "Zuschuss",
+   2519
+  ],
+  [
+   "Weiterbildung",
+   2540
+  ],
+  [
+   "Beratung",
+   2554
+  ],
+  [
+   "Innovationsprojekten",
+   2567
+  ],
+  [
+   "Einreichfenster Frühjahr",
+   2598
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   2662
+  ],
+  [
+   "Förder-Check",
+   2707
+  ],
+  [
+   "Infoveranstaltungen",
+   2725
+  ],
+  [
+   "Wirtschaftskammer Wien",
+   2751
+  ],
+  [
+   "WKW",
+   2775
+  ],
+  [
+   "Anlaufstellen",
+   2792
+  ],
+  [
+   "Wichtig",
+   2807
+  ],
+  [
+   "Förderanträge",
+   2816
+  ],
+  [
+   "Beauftragung",
+   2856
+  ],
+  [
+   "Wie",
+   2899
+  ],
+  [
+   "Wien",
+   2910
+  ],
+  [
+   "Studierende",
+   2929
+  ],
+  [
+   "Statt",
+   2948
+  ],
+  [
+   "Jobportale",
+   2966
+  ],
+  [
+   "Wien",
+   2993
+  ],
+  [
+   "Kombination",
+   3003
+  ],
+  [
+   "Hochschulkanälen",
+   3030
+  ],
+  [
+   "Aufgabe",
+   3061
+  ],
+  [
+   "Neugier",
+   3074
+  ],
+  [
+   "A",
+   3097
+  ],
+  [
+   "Beste Recruiting-Kanäle",
+   3100
+  ],
+  [
+   "Wien",
+   3127
+  ],
+  [
+   "Zielgruppe",
+   3137
+  ],
+  [
+   "Tech",
+   3152
+  ],
+  [
+   "IT",
+   3159
+  ],
+  [
+   "KI-affine Studierende",
+   3164
+  ],
+  [
+   "Fachschaft Informatik der TU Wien",
+   3195
+  ],
+  [
+   "Jobangebote",
+   3245
+  ],
+  [
+   "Werkstudenten",
+   3261
+  ],
+  [
+   "Praktika",
+   3280
+  ],
+  [
+   "Streuverluste",
+   3354
+  ],
+  [
+   "Informatikstudierende",
+   3378
+  ],
+  [
+   "TU Wien Career Center",
+   3407
+  ],
+  [
+   "Jobplattform",
+   3449
+  ],
+  [
+   "Talenteprogramme",
+   3463
+  ],
+  [
+   "Karrieremessen",
+   3484
+  ],
+  [
+   "B",
+   3503
+  ],
+  [
+   "TU.day",
+   3507
+  ],
+  [
+   "FH Technikum Wien",
+   3523
+  ],
+  [
+   "Eigenes Jobportal",
+   3544
+  ],
+  [
+   "Kooperationen",
+   3568
+  ],
+  [
+   "Studiengängen",
+   3593
+  ],
+  [
+   "Wirtschaft",
+   3634
+  ],
+  [
+   "Marketing",
+   3647
+  ],
+  [
+   "Organisation",
+   3659
+  ],
+  [
+   "WU ZBP Career Center",
+   3681
+  ],
+  [
+   "Österreichs",
+   3730
+  ],
+  [
+   "Career Center",
+   3750
+  ],
+  [
+   "Einzelinserat",
+   3765
+  ],
+  [
+   "Wochen",
+   3782
+  ],
+  [
+   "MwSt",
+   3808
+  ],
+  [
+   "FHWien der WKW",
+   3822
+  ],
+  [
+   "Neben",
+   3840
+  ],
+  [
+   "Career Center",
+   3850
+  ],
+  [
+   "Praxisprojekte",
+   3881
+  ],
+  [
+   "Lehrveranstaltungen",
+   3901
+  ],
+  [
+   "Studierendengruppe",
+   3939
+  ],
+  [
+   "Fragestellung",
+   3988
+  ],
+  [
+   "Betriebs",
+   4008
+  ],
+  [
+   "Kennenlernen",
+   4042
+  ],
+  [
+   "Anstellung",
+   4065
+  ],
+  [
+   "Breiter Pool",
+   4082
+  ],
+  [
+   "Geistes",
+   4096
+  ],
+  [
+   "Sozial",
+   4106
+  ],
+  [
+   "Naturwissenschaften",
+   4115
+  ],
+  [
+   "Jus",
+   4136
+  ],
+  [
+   "Uniport",
+   4150
+  ],
+  [
+   "Career Center der Uni Wien",
+   4159
+  ],
+  [
+   "Über",
+   4190
+  ],
+  [
+   "Studierende",
+   4202
+  ],
+  [
+   "Inserate",
+   4235
+  ],
+  [
+   "Praktika",
+   4257
+  ],
+  [
+   "Jobs",
+   4283
+  ],
+  [
+   "Studenten-Apps",
+   4293
+  ],
+  [
+   "Portale",
+   4311
+  ],
+  [
+   "Talto",
+   4328
+  ],
+  [
+   "Direkt",
+   4351
+  ],
+  [
+   "Studierenden",
+   4369
+  ],
+  [
+   "Studo-App",
+   4399
+  ],
+  [
+   "StepStone Campus",
+   4443
+  ],
+  [
+   "Express-Bewerbung",
+   4490
+  ],
+  [
+   "Einzelinserate",
+   4509
+  ],
+  [
+   "Tage",
+   4548
+  ],
+  [
+   "B",
+   4561
+  ],
+  [
+   "So",
+   4564
+  ],
+  [
+   "Leute",
+   4595
+  ],
+  [
+   "Portal",
+   4628
+  ],
+  [
+   "Macht",
+   4640
+  ],
+  [
+   "KI-Einführung",
+   4647
+  ],
+  [
+   "Teil der Rolle",
+   4666
+  ],
+  [
+   "Schreibt",
+   4684
+  ],
+  [
+   "Backoffice-Aushilfe",
+   4712
+  ],
+  [
+   "B",
+   4754
+  ],
+  [
+   "Werkstudent",
+   4759
+  ],
+  [
+   "Digitalisierung & KI-Workflows",
+   4774
+  ],
+  [
+   "Woche",
+   4814
+  ],
+  [
+   "Team",
+   4844
+  ],
+  [
+   "Prozesse",
+   4850
+  ],
+  [
+   "Damit",
+   4878
+  ],
+  [
+   "Studierende",
+   4908
+  ],
+  [
+   "KI-Tools",
+   4947
+  ],
+  [
+   "Automatisierungen",
+   4960
+  ],
+  [
+   "Prüfungs-Flexibilität",
+   4991
+  ],
+  [
+   "Gehalt",
+   5022
+  ],
+  [
+   "In Österreich",
+   5044
+  ],
+  [
+   "Angabe",
+   5066
+  ],
+  [
+   "Mindestentgelts Pflicht",
+   5077
+  ],
+  [
+   "Stundenlohn",
+   5118
+  ],
+  [
+   "Kollektivvertrag",
+   5142
+  ],
+  [
+   "Arbeitszeiten",
+   5182
+  ],
+  [
+   "Prüfungswochen",
+   5204
+  ],
+  [
+   "Homeoffice",
+   5229
+  ],
+  [
+   "KMU-Recruiting",
+   5252
+  ],
+  [
+   "Hochglanz-Employer-Branding",
+   5273
+  ],
+  [
+   "Kurze Praxisaufgabe",
+   5306
+  ],
+  [
+   "Motivationsschreiben",
+   5332
+  ],
+  [
+   "Ladet",
+   5356
+  ],
+  [
+   "Minuten-Videocall",
+   5376
+  ],
+  [
+   "Mini-Aufgabe",
+   5435
+  ],
+  [
+   "Stunden",
+   5453
+  ],
+  [
+   "Sinnvoller Ablauf",
+   5537
+  ],
+  [
+   "Wenn",
+   5564
+  ],
+  [
+   "Werkstudent",
+   5628
+  ],
+  [
+   "FH-Praxisprojekt",
+   5661
+  ],
+  [
+   "Person",
+   5695
+  ],
+  [
+   "Team",
+   5722
+  ],
+  [
+   "KI-Workshop",
+   5730
+  ],
+  [
+   "Wissen",
+   5776
+  ],
+  [
+   "Workshop",
+   5792
+  ],
+  [
+   "Tagesgeschäft",
+   5810
+  ],
+  [
+   "Zeit",
+   5851
+  ],
+  [
+   "Tools",
+   5861
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

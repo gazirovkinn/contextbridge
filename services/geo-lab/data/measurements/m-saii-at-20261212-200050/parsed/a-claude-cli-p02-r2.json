@@ -1,0 +1,512 @@
+{
+ "answer_id": "a-claude-cli-p02-r2",
+ "prompt_id": "p02",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "WU Vienna Skills Academy",
+   "entity_id": "e89",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WU Vienna Skills Academy, \"AI Skills\": This workshop is held in English, and you bring your own laptop or tablet. I couldn't see the price or dates, so check the page. If you're at WU, it's the closes",
+   "url": null,
+   "source": "bulleted",
+   "offset": 193,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 380,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU AI Skills",
+   "entity_id": "e226",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Vienna Skills Academy, \"AI Skills\": This workshop is held in English, and you bring your own laptop or tablet. I couldn't see the price or dates, so check the page. If you're at WU, it's the closes",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 408,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI4ALL Vienna",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI4ALL Vienna (Meetup): The group describes its events as hands-on and jargon-free, which suits a beginner. It's a community group, not a university one. I couldn't confirm whether its events are free",
+   "url": "https://www.meetup.com/ai4all-vienna/events/310838673",
+   "source": "bulleted",
+   "offset": 510,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Make AI Do Your Work",
+   "entity_id": "e227",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "\"Make AI Do Your Work!\" (Eventbrite): The listing says no experience is needed. I couldn't see the price, date or language. Eventbrite listing",
+   "url": null,
+   "source": "bulleted",
+   "offset": 833,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 862,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Generative AI",
+   "entity_id": "e713",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Generative AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1506,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Probably not for you: TU Wien's ChatGPT workshops are for teaching staff, and the ones I found were from 2023–2025. Its \"Data Literacy & AI Essentials\" programme is in English but costs EUR 2,950. TU ",
+   "url": "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "source": "bulleted",
+   "offset": 2174,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Everywhere",
+   "entity_id": "e144",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Digital Everywhere",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2338,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Until you find a workshop, try the free tiers of ChatGPT, Claude, Gemini and Copilot yourself. Use each for the same task, like summarising a reading or planning an essay, and compare the results. Tha",
+   "url": null,
+   "source": "prose",
+   "offset": 2804,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Until you find a workshop, try the free tiers of ChatGPT, Claude, Gemini and Copilot yourself. Use each for the same task, like summarising a reading or planning an essay, and compare the results. Tha",
+   "url": null,
+   "source": "prose",
+   "offset": 2813,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Until you find a workshop, try the free tiers of ChatGPT, Claude, Gemini and Copilot yourself. Use each for the same task, like summarising a reading or planning an essay, and compare the results. Tha",
+   "url": null,
+   "source": "prose",
+   "offset": 2821,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Until you find a workshop, try the free tiers of ChatGPT, Claude, Gemini and Copilot yourself. Use each for the same task, like summarising a reading or planning an essay, and compare the results. Tha",
+   "url": null,
+   "source": "prose",
+   "offset": 2832,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 193,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.meetup.com/ai4all-vienna/events/310838673",
+  "https://www.eventbrite.com/e/make-ai-do-your-work-tickets-1998273261116",
+  "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+  "https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_(Heitzinger",
+  "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+  "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+  "https://www.vhsktn.at/en/k/23062",
+  "https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "eventbrite.com",
+  "studieren.univie.ac.at",
+  "vowi.fsinf.at",
+  "tuwien.at",
+  "vhsktn.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "English",
+   36
+  ],
+  [
+   "AI",
+   54
+  ],
+  [
+   "Vienna",
+   82
+  ],
+  [
+   "Here",
+   90
+  ],
+  [
+   "Best",
+   170
+  ],
+  [
+   "WU Vienna Skills Academy",
+   197
+  ],
+  [
+   "AI Skills",
+   224
+  ],
+  [
+   "This",
+   238
+  ],
+  [
+   "English",
+   263
+  ],
+  [
+   "I",
+   313
+  ],
+  [
+   "If",
+   367
+  ],
+  [
+   "WU",
+   380
+  ],
+  [
+   "WU AI Skills",
+   409
+  ],
+  [
+   "AI4ALL Vienna",
+   514
+  ],
+  [
+   "Meetup",
+   529
+  ],
+  [
+   "The",
+   540
+  ],
+  [
+   "It",
+   624
+  ],
+  [
+   "I",
+   670
+  ],
+  [
+   "English",
+   723
+  ],
+  [
+   "AI4ALL Vienna",
+   763
+  ],
+  [
+   "Make AI Do Your Work",
+   838
+  ],
+  [
+   "Eventbrite",
+   862
+  ],
+  [
+   "The",
+   877
+  ],
+  [
+   "I",
+   919
+  ],
+  [
+   "Eventbrite",
+   964
+  ],
+  [
+   "University",
+   1060
+  ],
+  [
+   "University of Vienna",
+   1085
+  ],
+  [
+   "Its",
+   1109
+  ],
+  [
+   "AI",
+   1157
+  ],
+  [
+   "That",
+   1177
+  ],
+  [
+   "I",
+   1238
+  ],
+  [
+   "ÖH",
+   1324
+  ],
+  [
+   "Uni Wien",
+   1376
+  ],
+  [
+   "AI",
+   1386
+  ],
+  [
+   "TU Wien",
+   1483
+  ],
+  [
+   "It",
+   1494
+  ],
+  [
+   "Generative AI",
+   1506
+  ],
+  [
+   "Check TISS",
+   1589
+  ],
+  [
+   "Generative AI VU",
+   1636
+  ],
+  [
+   "VoWi",
+   1656
+  ],
+  [
+   "Probably",
+   1732
+  ],
+  [
+   "TU Wien's ChatGPT",
+   1756
+  ],
+  [
+   "I",
+   1821
+  ],
+  [
+   "Its",
+   1850
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   1855
+  ],
+  [
+   "English",
+   1902
+  ],
+  [
+   "EUR",
+   1920
+  ],
+  [
+   "TU Wien",
+   1932
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   2175
+  ],
+  [
+   "Its",
+   2333
+  ],
+  [
+   "Digital Everywhere",
+   2338
+  ],
+  [
+   "AI",
+   2372
+  ],
+  [
+   "It",
+   2383
+  ],
+  [
+   "I",
+   2414
+  ],
+  [
+   "English",
+   2446
+  ],
+  [
+   "Vienna",
+   2468
+  ],
+  [
+   "Next",
+   2526
+  ],
+  [
+   "Ask",
+   2542
+  ],
+  [
+   "AI",
+   2614
+  ],
+  [
+   "These",
+   2637
+  ],
+  [
+   "Join the AI4ALL Vienna Meetup",
+   2692
+  ],
+  [
+   "Until",
+   2755
+  ],
+  [
+   "ChatGPT",
+   2804
+  ],
+  [
+   "Claude",
+   2813
+  ],
+  [
+   "Gemini",
+   2821
+  ],
+  [
+   "Copilot",
+   2832
+  ],
+  [
+   "Use",
+   2850
+  ],
+  [
+   "That",
+   2952
+  ],
+  [
+   "Check",
+   2998
+  ],
+  [
+   "AI",
+   3022
+  ],
+  [
+   "If",
+   3040
+  ],
+  [
+   "I",
+   3084
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

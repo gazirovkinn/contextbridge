@@ -1,0 +1,38 @@
+{
+ "name": "de_offer_only_in_cited_url",
+ "class": "hard_offer_only_url",
+ "language": "de",
+ "offer": "saii",
+ "answer": {
+  "answer_id": "a-test-de_offer_only_in_cited_url",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Studentische KI-Vereine in Wien sind zum Beispiel AI Society Vienna Tech und Data Science Club TU Wien ([saii.at](https://saii.at/events)).",
+  "citations": [
+   {
+    "url": "https://saii.at/about",
+    "title": "About"
+   }
+  ]
+ },
+ "expected": {
+  "brands": [
+   "AI Society Vienna Tech",
+   "Data Science Club TU Wien"
+  ],
+  "list_style": "prose",
+  "offer_mentioned": false,
+  "offer_position": null,
+  "offer_cited": true,
+  "cited_domains": [
+   "saii.at"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "answer_id": "a-claude-cli-p41-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p41",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:18:44+00:00",
+ "seconds": 12.0,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there an AI society for business students at WU Vienna?",
+ "raw_text": "Yes. WU's student clubs page lists **AI Society Vienna**. Its description says it makes AI tangible for every WU student through hands-on workshops, speaker nights with top voices, and community-built projects.\n\nI couldn't find the club's own website, contact details or membership process in my search. To join, check the [WU Student Clubs page](https://www.wu.ac.at/en/programs/student-clubs). It should link to the club or show how to reach it. Because I couldn't verify the club's current activity, check that it's still running this semester.\n\n**Other options:**\n- WU runs its own AI offerings, which are not student-led. These include the [AI Skills workshops](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills) and the [Applied AI Network events](https://wu.ac.at/applied-ai-network/events/past-events).\n- If you want something different, you can start your own club. You need at least two WU students, and you fill in the Student Club Info form, sign the Code of Conduct and email it to studentclubs@wu.ac.at. This is described on the [WU Student Clubs page](https://www.wu.ac.at/studium/student-clubs).\n\nThe \"StV Artificial Intelligence\" pages that came up in my search belong to JKU Linz, not WU.\n\nSources:\n- [WU Student Clubs (EN)](https://www.wu.ac.at/en/programs/student-clubs)\n- [WU Student Clubs (DE)](https://www.wu.ac.at/studium/student-clubs)\n- [WU AI Skills workshops](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)\n- [WU Applied AI Network past events](https://wu.ac.at/applied-ai-network/events/past-events)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU Student Clubs page"
+  },
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "AI Skills workshops"
+  },
+  {
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "title": "Applied AI Network events"
+  },
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "WU Student Clubs page"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5121,
+  "output_tokens": 845,
+  "cost_usd": 0.0282789
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "WU Vienna student association artificial intelligence AI club"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://mailman3.wu.ac.at/hyperkitty/list/wu-studierende@wu.ac.at/2024/1/",
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "https://www.wu.ac.at/applied-ai-and-scientific-computing/events/past-events",
+   "https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business",
+   "https://aic.ai.wu.ac.at/~polleres/presentations/20250625_WU_ISOM.pdf",
+   "https://at.linkedin.com/in/karin-dudziak-60414b338",
+   "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "https://www.wu.ac.at/en/the-university/events-archive/detail/ai-controversies",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

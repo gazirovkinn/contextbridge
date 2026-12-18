@@ -1,0 +1,146 @@
+{
+ "answer_id": "a-claude-cli-p28-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p28",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:51:39+00:00",
+ "seconds": 25.215,
+ "ok": true,
+ "error": null,
+ "prompt_text": "We're a small company in Vienna and want to bring AI into the team. Who can run an on-site workshop for less than €3,000, and how do we get in touch with motivated students who know AI?",
+ "raw_text": "**Workshop under €3,000**\n\nPrices come from the providers' own websites. I haven't verified them, and I didn't find a full list of Vienna providers.\n\n- **[daenet](https://www.daenet.com)** (based in Frankfurt, not Vienna) lists a workshop for all employees at €2,700 plus VAT. It runs as 2 × ½ day, on-site or remote. Check who pays travel costs.\n- **[Jean Hinz](https://jeanhinz.io/ki-workshop/)** lists a one-day team workshop from €2,990 plus VAT on one page and from €3,490 on another. With 20% VAT, either price ends up above €3,000. Ask which price is current.\n- **[TÜV SÜD Akademie](https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25)** has an open seminar on ChatGPT and Copilot at €874 net per person. It also offers in-house training on request. For a very small team, in-house could come in under budget.\n- **Too expensive:** [blckalpaca](https://blckalpaca.at/de/services/ki-workshop) (Vienna) starts at €5,000 net. [time:to:act](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf) lists €5,000 for a full day. Both may negotiate for a smaller scope, such as a half day or a smaller group.\n\n**Funding**\n- **WK Wien:** Some Fachgruppen (trade groups) fund training for their members. Check the [WK Wien funding overview](https://www.wko.at/wien/foerderung/foerderungen-uebersicht) and ask your Fachgruppe. The money often runs out early in the year.\n- **KMU.DIGITAL:** It covers consulting of up to €3,000 per company. A WKO Steiermark page says it won't continue in 2027, so confirm the current status. A new AI funding scheme is reportedly planned for 2027.\n- **WK events:** The WK Wien runs [AI workshops](https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-) for members, but these are open events and not in-house sessions.\n\n**Reaching motivated AI students**\n- **[START Vienna](https://www.meetup.com/start-vienna/)** is a student-run non-profit that connects ambitious Vienna students with startups and companies. You could ask them about events or contacts.\n- **FH Technikum Wien:** Master's students in [AI Engineering](https://www.technikum-wien.at/en/ai-technologies-projekte/) do AI projects. Ask whether you can submit a small project from your company.\n- **TU Wien Informatics:** The faculty [posts student jobs](https://informatics.tuwien.ac.at/ai/), and you can also contact research groups directly. The new [TU Wien Robotics Club](https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/) is more hardware-focused.\n- **WU Wien:** The [student clubs](https://www.wu.ac.at/studium/student-clubs) are a way to reach business students who are interested in AI.\n- **[OpenAI Vienna meetup](https://www.meetup.com/openai-vienna)** is a place to meet people in person.\n\nFrom my general knowledge, and not from these searches: the career services at TU Wien, Uni Wien, WU and the FHs let you post part-time jobs or internships for free. A paid workshop for the team and a small student project make a good pairing.\n\nI can draft the quote request to providers or a job post for students if you'd like. Tell me your team size and which tools you use.\n\nSources:\n- [KI Workshop search results (WKO, blckalpaca, TÜV SÜD, Jean Hinz, time:to:act)](https://blckalpaca.at/de/services/ki-workshop)\n- [WK Wien funding overview](https://www.wko.at/wien/foerderung/foerderungen-uebersicht)\n- [WK Wien AI event](https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-)\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [TU Wien Informatics AI](https://informatics.tuwien.ac.at/ai/)\n- [FH Technikum Wien AI projects](https://www.technikum-wien.at/en/ai-technologies-projekte/)\n- [WU student clubs](https://www.wu.ac.at/studium/student-clubs)",
+ "citations": [
+  {
+   "url": "https://www.daenet.com",
+   "title": "daenet"
+  },
+  {
+   "url": "https://jeanhinz.io/ki-workshop/",
+   "title": "Jean Hinz"
+  },
+  {
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "title": "TÜV SÜD Akademie"
+  },
+  {
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "title": "blckalpaca"
+  },
+  {
+   "url": "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "title": "time:to:act"
+  },
+  {
+   "url": "https://www.wko.at/wien/foerderung/foerderungen-uebersicht",
+   "title": "WK Wien funding overview"
+  },
+  {
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "title": "AI workshops"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://www.technikum-wien.at/en/ai-technologies-projekte/",
+   "title": "AI Engineering"
+  },
+  {
+   "url": "https://informatics.tuwien.ac.at/ai/",
+   "title": "posts student jobs"
+  },
+  {
+   "url": "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "title": "TU Wien Robotics Club"
+  },
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "student clubs"
+  },
+  {
+   "url": "https://www.meetup.com/openai-vienna",
+   "title": "OpenAI Vienna meetup"
+  }
+ ],
+ "usage": {
+  "input_tokens": 10655,
+  "output_tokens": 2327,
+  "cost_usd": 0.08988499999999999
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Unternehmen Wien Inhouse Schulung ChatGPT Mitarbeiter Preis",
+   "WKO Wien Förderung KI Weiterbildung Beratung KMU Wien 2026 Digital",
+   "Wien Studierende KI Unternehmen Kooperation Praktikum Job Plattform TU Wien AI student club"
+  ],
+  "search_result_urls": [
+   "https://at.linkedin.com/in/niklas-hammouda",
+   "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://www.tuwien.at/en/datatudiscovery/page",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025/as/cards",
+   "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.technikum-wien.at/en/ai-technologies-projekte/",
+   "https://caiml.dbai.tuwien.ac.at/news/117/tu-alumni-bulletin-nr56.pdf",
+   "https://informatics.tuwien.ac.at/news/filter/kind/news/year/2025/as/cards",
+   "https://www.meetup.com/openai-vienna",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://blckalpaca.at/de/services/ki-workshop.md",
+   "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/kuenstliche-intelligenz-ki/prd-14-010-25",
+   "https://www.haufe-akademie.de/ki-lernreise-inhouse",
+   "https://jeanhinz.io/ki-workshop/index.md",
+   "https://www.wko.at/service/w/netzwerke/epu/it-fuer-epu.html",
+   "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "https://mind-verse.de/post/ki-schulungen-kurse-und-seminare",
+   "https://blckalpaca.at/de/services/ki-workshop",
+   "https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RW1eVtK",
+   "https://jeanhinz.io/ki-workshop/",
+   "https://www.wko.at/veranstaltungen/08d3c494-88d3-42bd-a194-b091cc33a21b",
+   "https://www.regionalsuche.at/ki-schulung-in-wien-so-profitieren-unternehmen-und-beschaeftigte/",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda.pdf",
+   "https://jeanhinz.io/claude-schulung-unternehmen/",
+   "https://www.wko.at/wien/handel/maschinen-technologie/fr-weiterbildung.pdf",
+   "https://www.wko.at/oe/erfolge/innovation-digitalisierung",
+   "https://www.wko.at/wien/gewerbe-handwerk/persoenliche-dienstleister/weiterbildungsfoerderung-persoenliche-dienstleister-2027",
+   "https://www.wko.at/ooe/gewerbe-handwerk/gewerbliche-dienstleister/aktuelle-foerderungen",
+   "https://www.wko.at/wien/information-consulting/unternehmensberatung-buchhaltung-informationstechnologie/bildungsbonus-ubit",
+   "https://www.wko.at/wien/transport-verkehr/transporteure/weiterbildungsbonus-neue-foerderung-fuer-wiener-transpo",
+   "https://www.wko.at/branchen/w/information-consulting/unternehmensberatung-buchhaltung-informationstechnologie/Bildungsbonus-UBIT.html",
+   "https://www.wko.at/wien/gewerbe-handwerk/gewerbliche-dienstleister/sprachdienstleistung/weiterbildungs-foerderaktion-der-sprachdienstleister",
+   "https://www.wko.at/wien/handel/aussenhandel/20241031-fr-weiterbildung-2024-ds.pdf",
+   "https://www.wko.at/wien/foerderung/foerderungen-uebersicht",
+   "https://www.wko.at/stmk/foerderung/faqs-zu-kmu.digital2027",
+   "https://www.wko.at/wien/transport-verkehr/transporteure/bildungsbonus-fuer-mitglieder-der-fachgruppe-wien-der-transpo",
+   "https://www.wko.at/ktn/information-consulting/unternehmensberatung-buchhaltung-informationstechnologie/neue-foerdermittel-fuer-kmu.digital-ab-12.-jaenner-verfuegbar",
+   "https://www.wko.at/wien/handel/baustoff-eisen-holz/fr-weiterbildung.pdf",
+   "https://www.wko.at/wien/netzwerke/freie-lokale/fl-merkblatt-f-rderungen.pdf",
+   "https://www.wko.at/ktn/digitalisierung/ki-umsetzungsfoerderung"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

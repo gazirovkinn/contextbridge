@@ -1,0 +1,664 @@
+{
+ "answer_id": "a-gemini-p01-r2",
+ "prompt_id": "p01",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 355,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Young AI Leaders",
+   "entity_id": "e16",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Young AI Leaders (YAIL) Vienna (youngaileaders.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 987,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Economy Club",
+   "entity_id": "e104",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Digital Economy Club (DEC) — WU Wien only (digitaleconomyclub.com)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1615,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fintech & Innovation Club",
+   "entity_id": "e172",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Fintech & Innovation Club — WU Wien",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2282,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Instagram",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2521,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e5",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI & Coffee (Vienna) (on Meetup)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2760,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) (viennadatasciencegroup.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2975,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Effective Altruism Austria",
+   "entity_id": "e12",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Effective Altruism Austria / EA Vienna (ea-austria.org)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3320,
+   "alt_names": [
+    "EA Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): A well-known Vienna Data & AI student club bridging WU, TU Wien, and Uni Wien that actively recruits business students for strategy, project management, and client relations. Ho",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3728,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data &",
+   "entity_id": "e502",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Vienna Data & AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): A well-known Vienna Data & AI student club bridging WU, TU Wien, and Uni Wien that actively recruits business students for strategy, project management, and client relations. Ho",
+   "url": null,
+   "source": "prose",
+   "offset": 3834,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org): A well-known Vienna Data & AI student club bridging WU, TU Wien, and Uni Wien that actively recruits business students for strategy, project management, and client relations. Ho",
+   "url": null,
+   "source": "prose",
+   "offset": 3838,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "START Vienna (start-vienna.com): Great for AI/tech entrepreneurship across all Vienna universities and well under budget at €15/semester, but active members typically spend 7–15 hours/week, which exce",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4183,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "AI Afterwork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4525,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Suggested Next Step",
+   "entity_id": "e173",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Suggested Next Step",
+   "url": null,
+   "source": "headings",
+   "offset": 4674,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 355,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://youngaileaders.at",
+  "https://digitaleconomyclub.com",
+  "https://viennadatasciencegroup.at",
+  "https://ea-austria.org",
+  "https://lumostech.org",
+  "https://start-vienna.com",
+  "https://aiaustria.com"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "youngaileaders.at",
+  "digitaleconomyclub.com",
+  "viennadatasciencegroup.at",
+  "ea-austria.org",
+  "lumostech.org",
+  "start-vienna.com",
+  "aiaustria.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Several",
+   0
+  ],
+  [
+   "AI",
+   31
+  ],
+  [
+   "Vienna",
+   49
+  ],
+  [
+   "Exact",
+   144
+  ],
+  [
+   "Best Direct Fits",
+   300
+  ],
+  [
+   "Student-Focused",
+   318
+  ],
+  [
+   "Business-Friendly",
+   335
+  ],
+  [
+   "AI Society Vienna",
+   359
+  ],
+  [
+   "Why",
+   440
+  ],
+  [
+   "A",
+   455
+  ],
+  [
+   "AI",
+   469
+  ],
+  [
+   "WU Vienna",
+   496
+  ],
+  [
+   "Its",
+   593
+  ],
+  [
+   "Other",
+   632
+  ],
+  [
+   "Vienna",
+   684
+  ],
+  [
+   "Cost",
+   698
+  ],
+  [
+   "Free",
+   708
+  ],
+  [
+   "Time",
+   753
+  ],
+  [
+   "Flexible",
+   772
+  ],
+  [
+   "Applying",
+   920
+  ],
+  [
+   "Young AI Leaders",
+   991
+  ],
+  [
+   "YAIL",
+   1009
+  ],
+  [
+   "Vienna",
+   1015
+  ],
+  [
+   "Why",
+   1079
+  ],
+  [
+   "Part",
+   1094
+  ],
+  [
+   "AI for Good",
+   1107
+  ],
+  [
+   "Multidisciplinary",
+   1144
+  ],
+  [
+   "AI",
+   1265
+  ],
+  [
+   "Cost",
+   1318
+  ],
+  [
+   "Approval-based",
+   1326
+  ],
+  [
+   "Time",
+   1482
+  ],
+  [
+   "Flexible",
+   1501
+  ],
+  [
+   "Digital Economy Club",
+   1619
+  ],
+  [
+   "DEC",
+   1641
+  ],
+  [
+   "WU Wien",
+   1648
+  ],
+  [
+   "Why",
+   1728
+  ],
+  [
+   "Focused",
+   1743
+  ],
+  [
+   "Cost",
+   1821
+  ],
+  [
+   "Free",
+   1831
+  ],
+  [
+   "WU",
+   1842
+  ],
+  [
+   "Regular",
+   1874
+  ],
+  [
+   "Digital Economy",
+   1897
+  ],
+  [
+   "Information Systems Master",
+   1915
+  ],
+  [
+   "Associate",
+   1954
+  ],
+  [
+   "Business Information Systems Bachelor",
+   1979
+  ],
+  [
+   "WU",
+   2052
+  ],
+  [
+   "Not",
+   2117
+  ],
+  [
+   "WU",
+   2149
+  ],
+  [
+   "Contributing Member",
+   2158
+  ],
+  [
+   "Time",
+   2205
+  ],
+  [
+   "Event",
+   2224
+  ],
+  [
+   "Fintech & Innovation Club",
+   2286
+  ],
+  [
+   "WU Wien",
+   2314
+  ],
+  [
+   "Why",
+   2330
+  ],
+  [
+   "WU",
+   2345
+  ],
+  [
+   "AI",
+   2370
+  ],
+  [
+   "Cost & Time",
+   2424
+  ],
+  [
+   "Not",
+   2439
+  ],
+  [
+   "WU",
+   2496
+  ],
+  [
+   "Instagram",
+   2521
+  ],
+  [
+   "LinkedIn",
+   2531
+  ],
+  [
+   "Open Vienna AI Communities",
+   2624
+  ],
+  [
+   "Low-Barrier & Cheap",
+   2652
+  ],
+  [
+   "If",
+   2674
+  ],
+  [
+   "AI & Coffee",
+   2764
+  ],
+  [
+   "Vienna",
+   2777
+  ],
+  [
+   "Meetup",
+   2791
+  ],
+  [
+   "Cost",
+   2805
+  ],
+  [
+   "Free",
+   2815
+  ],
+  [
+   "Time",
+   2868
+  ],
+  [
+   "Drop-in",
+   2887
+  ],
+  [
+   "Vienna Data Science Group",
+   2979
+  ],
+  [
+   "VDSG",
+   3006
+  ],
+  [
+   "Cost",
+   3085
+  ],
+  [
+   "Time",
+   3237
+  ],
+  [
+   "Attend",
+   3256
+  ],
+  [
+   "Effective Altruism Austria",
+   3324
+  ],
+  [
+   "EA Vienna",
+   3353
+  ],
+  [
+   "Cost",
+   3414
+  ],
+  [
+   "Socials",
+   3422
+  ],
+  [
+   "Time",
+   3472
+  ],
+  [
+   "Flexible",
+   3491
+  ],
+  [
+   "AI",
+   3547
+  ],
+  [
+   "Popular Options",
+   3670
+  ],
+  [
+   "Watch Out For",
+   3689
+  ],
+  [
+   "Time",
+   3704
+  ],
+  [
+   "Budget Limits",
+   3712
+  ],
+  [
+   "Lumos",
+   3732
+  ],
+  [
+   "A",
+   3782
+  ],
+  [
+   "Vienna Data & AI",
+   3795
+  ],
+  [
+   "WU",
+   3834
+  ],
+  [
+   "TU Wien",
+   3838
+  ],
+  [
+   "Uni Wien",
+   3851
+  ],
+  [
+   "However",
+   3961
+  ],
+  [
+   "Builders Club",
+   4088
+  ],
+  [
+   "START Vienna",
+   4187
+  ],
+  [
+   "Great for AI",
+   4250
+  ],
+  [
+   "Vienna",
+   4296
+  ],
+  [
+   "AI Austria",
+   4449
+  ],
+  [
+   "Hosts",
+   4504
+  ],
+  [
+   "AI Afterwork",
+   4525
+  ],
+  [
+   "Codeforce",
+   4541
+  ],
+  [
+   "Suggested Next Step\nStart",
+   4678
+  ],
+  [
+   "AI Society Vienna",
+   4741
+  ],
+  [
+   "AI & Coffee",
+   4847
+  ],
+  [
+   "VDSG",
+   4866
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

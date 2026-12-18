@@ -1,0 +1,438 @@
+{
+ "answer_id": "a-claude-cli-p01-r1",
+ "prompt_id": "p01",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU)",
+   "url": null,
+   "source": "headings",
+   "offset": 162,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 183,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lumos (WU)",
+   "url": null,
+   "source": "headings",
+   "offset": 635,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna",
+   "entity_id": "e53",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna (Meetup): This is an open AI community with occasional events. You can drop in when you have time. Meetup groups are usually free to attend, but check each event.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 989,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Tools",
+   "entity_id": "e86",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Tools (Meetup): This is another casual option for data and AI topics.",
+   "url": "https://www.meetup.com/vienna-data-science-tools/",
+   "source": "bulleted",
+   "offset": 1212,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "START Vienna: This is a student-run non-profit with members from several Vienna universities. It focuses on entrepreneurship, not AI, so it's a looser fit.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 1582,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien CAIML \"Builder initiative",
+   "entity_id": "e214",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien CAIML \"Builder initiative\": This ran workshops for students who want to build with generative AI. It's more technical, and I couldn't confirm it's still active. See the CAIML page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1825,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien CAIML",
+   "entity_id": "e138",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien CAIML",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1829,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CAIML page",
+   "entity_id": "e215",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien CAIML \"Builder initiative\": This ran workshops for students who want to build with generative AI. It's more technical, and I couldn't confirm it's still active. See the CAIML page.",
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "source": "bulleted",
+   "offset": 2008,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CAIML",
+   "entity_id": "e3",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "CAIML",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2009,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e216",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Email or message AI Society Vienna and ask three things: the membership fee, the weekly time commitment, and whether there's a low-commitment role.",
+   "url": null,
+   "source": "numbered",
+   "offset": 2110,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 12,
+   "is_offer": false,
+   "snippet": "If you tell me whether you prefer technical or strategy-focused AI, I can narrow this down.",
+   "url": null,
+   "source": "prose",
+   "offset": 2421,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 162,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.wu.ac.at/studium/student-clubs",
+  "https://www.meetup.com/openai-vienna",
+  "https://www.meetup.com/vienna-data-science-tools/",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.meetup.com/start-vienna/",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "caiml.dbai.tuwien.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "I",
+   21
+  ],
+  [
+   "I",
+   30
+  ],
+  [
+   "Best",
+   129
+  ],
+  [
+   "AI Society Vienna",
+   164
+  ],
+  [
+   "WU",
+   183
+  ],
+  [
+   "It",
+   191
+  ],
+  [
+   "WU",
+   209
+  ],
+  [
+   "Business & Entrepreneurship",
+   234
+  ],
+  [
+   "It",
+   263
+  ],
+  [
+   "WU",
+   339
+  ],
+  [
+   "Most",
+   354
+  ],
+  [
+   "I",
+   408
+  ],
+  [
+   "AI Society Vienna",
+   422
+  ],
+  [
+   "Ask",
+   465
+  ],
+  [
+   "Start",
+   490
+  ],
+  [
+   "WU",
+   504
+  ],
+  [
+   "Lumos",
+   637
+  ],
+  [
+   "WU",
+   644
+  ],
+  [
+   "It",
+   652
+  ],
+  [
+   "Vienna",
+   751
+  ],
+  [
+   "It",
+   761
+  ],
+  [
+   "Ask",
+   836
+  ],
+  [
+   "It",
+   862
+  ],
+  [
+   "WU",
+   887
+  ],
+  [
+   "Free",
+   963
+  ],
+  [
+   "OpenAI Vienna",
+   994
+  ],
+  [
+   "Meetup",
+   1048
+  ],
+  [
+   "This",
+   1059
+  ],
+  [
+   "AI",
+   1075
+  ],
+  [
+   "You",
+   1112
+  ],
+  [
+   "Meetup",
+   1148
+  ],
+  [
+   "Vienna Data Science Tools",
+   1217
+  ],
+  [
+   "Meetup",
+   1296
+  ],
+  [
+   "This",
+   1307
+  ],
+  [
+   "AI",
+   1350
+  ],
+  [
+   "WU",
+   1366
+  ],
+  [
+   "These",
+   1482
+  ],
+  [
+   "They",
+   1518
+  ],
+  [
+   "START Vienna",
+   1587
+  ],
+  [
+   "This",
+   1642
+  ],
+  [
+   "Vienna",
+   1701
+  ],
+  [
+   "It",
+   1722
+  ],
+  [
+   "AI",
+   1758
+  ],
+  [
+   "Less",
+   1788
+  ],
+  [
+   "TU Wien CAIML",
+   1829
+  ],
+  [
+   "Builder",
+   1844
+  ],
+  [
+   "This",
+   1867
+  ],
+  [
+   "AI",
+   1933
+  ],
+  [
+   "It",
+   1937
+  ],
+  [
+   "I",
+   1962
+  ],
+  [
+   "See",
+   2000
+  ],
+  [
+   "CAIML",
+   2009
+  ],
+  [
+   "Suggestion",
+   2098
+  ],
+  [
+   "Email",
+   2113
+  ],
+  [
+   "AI Society Vienna",
+   2130
+  ],
+  [
+   "Go",
+   2264
+  ],
+  [
+   "Meetup",
+   2281
+  ],
+  [
+   "If",
+   2357
+  ],
+  [
+   "AI",
+   2421
+  ],
+  [
+   "I",
+   2425
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "AI Society Vienna (WU)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

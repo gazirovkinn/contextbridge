@@ -1,0 +1,35 @@
+{
+ "answer_id": "a-claude-cli-p05-r3",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p05",
+ "rep": 3,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:25:44+00:00",
+ "seconds": 1.562,
+ "ok": false,
+ "error": "quota: движок упёрся в лимит использования (подписка или квота)",
+ "prompt_text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+ "raw_text": "",
+ "citations": [],
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0
+ },
+ "engine_meta": {
+  "web_search": false,
+  "web_search_available": true,
+  "search_queries": [],
+  "search_result_urls": [],
+  "tool_uses": [],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 1,
+  "attempts": 2
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "error_kind": "quota"
+}

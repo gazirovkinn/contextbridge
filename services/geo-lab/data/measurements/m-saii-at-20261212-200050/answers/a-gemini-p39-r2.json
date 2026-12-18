@@ -1,0 +1,66 @@
+{
+ "answer_id": "a-gemini-p39-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p39",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:18:25+00:00",
+ "seconds": 21.849,
+ "ok": true,
+ "error": null,
+ "prompt_text": "student AI club Vienna",
+ "raw_text": "Here are the main student-run AI clubs and closely related student/academic AI communities in Vienna:\n\n### Student-Run Clubs\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech)) — Student-led AI society based at **WU Vienna** (Vienna University of Economics and Business), open to students across all fields and universities. Focuses on applied AI, prompt engineering and tool workshops, speaker nights, and beginner-friendly hackathons (with event registration often posted on Luma).\n* **TU Wien Robotics Club** ([tuwrc.at](https://tuwrc.at)) — Student-led deep-tech club at **TU Wien** focused on robotics, hardware development, and applied AI/machine learning.\n* **Projected** ([projected.at](https://projected.at)) — Independent student tech circle in Vienna exploring frontier tech, AI agents, and ML engineering.\n\n### Research, Safety & City-Wide Communities (Student-Accessible)\n* **Safe AI Austria** ([safeaiaustria.org](https://safeaiaustria.org)) — Grassroots community emerging from Vienna student and researcher networks; hosts meetups, symposia, and reading groups on AI safety and systemic/existential risks.\n* **CAIML (Center for Artificial Intelligence and Machine Learning)** ([caiml.org](https://caiml.org)) — TU Wien's AI/ML research hub; runs public talks, seminars, and student-oriented initiatives such as *AI4all*.\n* **Vienna Data Science Group (VDSG)** — City-wide non-profit data science and ML community with strong participation from Uni Wien and TU Wien students and researchers.\n\n---\n\nAre you looking to **join** an existing club, **attend upcoming events/hackathons**, or **start/promote** a new student AI club in Vienna? Let me know your university or focus area and I can narrow it down.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://projected.at",
+   "title": "projected.at"
+  },
+  {
+   "url": "https://safeaiaustria.org",
+   "title": "safeaiaustria.org"
+  },
+  {
+   "url": "https://caiml.org",
+   "title": "caiml.org"
+  }
+ ],
+ "usage": {
+  "input_tokens": 12465,
+  "output_tokens": 1134,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 19.583881,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,880 @@
+{
+ "answer_id": "a-gemini-p24-r2",
+ "prompt_id": "p24",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "ASC + AI:AT Training Portal",
+   "entity_id": "e672",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Where to look: ASC + AI:AT Training Portal and AI Factory Austria",
+   "url": "https://events.asc.ac.at/category/4/",
+   "source": "bulleted",
+   "offset": 539,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Where to look: ASC + AI:AT Training Portal and AI Factory Austria",
+   "url": "https://ai-at.eu",
+   "source": "bulleted",
+   "offset": 611,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Schedule",
+   "entity_id": "e667",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Schedule",
+   "url": null,
+   "source": "known_entity",
+   "offset": 675,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Deep Learning",
+   "entity_id": "e335",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Deep Learning",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1079,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Foundations of LLM Mastery",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1133,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Caveat",
+   "entity_id": "e673",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Caveat: While some sessions are true hybrid (in-person in Vienna, e.g., at TU Wien or AI:AT, plus Zoom), many are online-only via Zoom rather than dual-mode hybrid, and some are lecture/webinar-style ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1356,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Caveat: While some sessions are true hybrid (in-person in Vienna, e.g., at TU Wien or AI:AT, plus Zoom), many are online-only via Zoom rather than dual-mode hybrid, and some are lecture/webinar-style ",
+   "url": null,
+   "source": "prose",
+   "offset": 1441,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Caveat: While some sessions are true hybrid (in-person in Vienna, e.g., at TU Wien or AI:AT, plus Zoom), many are online-only via Zoom rather than dual-mode hybrid, and some are lecture/webinar-style ",
+   "url": null,
+   "source": "prose",
+   "offset": 1452,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Mitbelegung",
+   "entity_id": "e549",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Mitbelegung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1734,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ZID &",
+   "entity_id": "e669",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "ZID & University Library",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1877,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2044,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2238,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HTU",
+   "entity_id": "e37",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "HTU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2581,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Agentic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2709,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Karlsplatz",
+   "entity_id": "e774",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Karlsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2852,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "ECTS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2970,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "WU Vienna — SkillsLAB: wu.ac.at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3018,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SkillsLAB",
+   "entity_id": "e689",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "SkillsLAB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3035,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Just so you know what to filter out when searching Meetup or Luma:",
+   "url": null,
+   "source": "prose",
+   "offset": 3453,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU): (aisocietyvienna.tech) Great for students and hands-on building with low commitment, but mostly in-person on campus and typically late afternoons or weekend hackathons.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3459,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Tech Meetups",
+   "entity_id": "e674",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Tech Meetups (Vienna AI, Vienna Data Science Group, PyData / Vienna Data Engineering, GDG Vienna, Women in AI Austria): Fine for 1–2x/month attendance and some host virtual/hybrid sessions (for exampl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3698,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3730,
+   "alt_names": []
+  },
+  {
+   "name_raw": "PyData",
+   "entity_id": "e682",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "PyData",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3759,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data",
+   "entity_id": "e502",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Vienna Data Engineering",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3768,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG Vienna",
+   "entity_id": "e27",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "GDG Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Breakfast Vienna",
+   "entity_id": "e5",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "AI Breakfast Vienna (AI Austria): Runs on weekday mornings (~09:00), but is strictly in-person at Vienna cafés and purely conversational networking (no hands-on workshops).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4119,
+   "alt_names": [
+    "AI Austria"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Suggested Next Step",
+   "entity_id": "e173",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Suggested Next Step",
+   "url": null,
+   "source": "headings",
+   "offset": 4307,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "GenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4677,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Best Cross-University Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 472,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 29,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 539,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://events.asc.ac.at/category/4/",
+  "https://ai-at.eu",
+  "https://urise.univie.ac.at/",
+  "https://events.htu.at",
+  "https://www.wu.ac.at",
+  "https://aisocietyvienna.tech"
+ ],
+ "cited_domains": [
+  "events.asc.ac.at",
+  "ai-at.eu",
+  "urise.univie.ac.at",
+  "events.htu.at",
+  "wu.ac.at",
+  "aisocietyvienna.tech"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Finding",
+   0
+  ],
+  [
+   "Vienna",
+   110
+  ],
+  [
+   "Vienna",
+   202
+  ],
+  [
+   "However",
+   284
+  ],
+  [
+   "ML",
+   359
+  ],
+  [
+   "AI",
+   382
+  ],
+  [
+   "Best Cross-University Fit",
+   450
+  ],
+  [
+   "ASC",
+   477
+  ],
+  [
+   "VSC & AI Factory Austria",
+   483
+  ],
+  [
+   "AI",
+   510
+  ],
+  [
+   "AT",
+   513
+  ],
+  [
+   "Where",
+   522
+  ],
+  [
+   "ASC",
+   540
+  ],
+  [
+   "AI",
+   546
+  ],
+  [
+   "AT Training Portal",
+   549
+  ],
+  [
+   "AI Factory Austria",
+   612
+  ],
+  [
+   "Why",
+   654
+  ],
+  [
+   "Schedule",
+   675
+  ],
+  [
+   "Individual",
+   700
+  ],
+  [
+   "Eligibility",
+   893
+  ],
+  [
+   "Free",
+   915
+  ],
+  [
+   "Austrian",
+   958
+  ],
+  [
+   "Hands-on",
+   1014
+  ],
+  [
+   "Technical",
+   1033
+  ],
+  [
+   "Introduction",
+   1063
+  ],
+  [
+   "Deep Learning",
+   1079
+  ],
+  [
+   "Explainable AI",
+   1096
+  ],
+  [
+   "Foundations of LLM Mastery",
+   1118
+  ],
+  [
+   "RAG",
+   1166
+  ],
+  [
+   "GPU",
+   1175
+  ],
+  [
+   "Planning AI Prototypes",
+   1251
+  ],
+  [
+   "JupyterHub",
+   1306
+  ],
+  [
+   "GPU",
+   1319
+  ],
+  [
+   "Caveat",
+   1360
+  ],
+  [
+   "While",
+   1370
+  ],
+  [
+   "Vienna",
+   1424
+  ],
+  [
+   "TU Wien",
+   1441
+  ],
+  [
+   "AI",
+   1452
+  ],
+  [
+   "AT",
+   1455
+  ],
+  [
+   "Zoom",
+   1464
+  ],
+  [
+   "Zoom",
+   1498
+  ],
+  [
+   "Check",
+   1597
+  ],
+  [
+   "University-Specific Drop-In Workshops",
+   1671
+  ],
+  [
+   "Check Your Enrollment",
+   1710
+  ],
+  [
+   "Mitbelegung",
+   1734
+  ],
+  [
+   "If",
+   1747
+  ],
+  [
+   "Viennese",
+   1772
+  ],
+  [
+   "Mitbelegung",
+   1824
+  ],
+  [
+   "University of Vienna",
+   1844
+  ],
+  [
+   "ZID & University Library",
+   1877
+  ],
+  [
+   "What",
+   1974
+  ],
+  [
+   "Single-session",
+   1993
+  ],
+  [
+   "AI Literacy",
+   2044
+  ],
+  [
+   "Workshop Weeks",
+   2071
+  ],
+  [
+   "January",
+   2092
+  ],
+  [
+   "AI",
+   2142
+  ],
+  [
+   "ZID",
+   2217
+  ],
+  [
+   "Python",
+   2238
+  ],
+  [
+   "AI",
+   2249
+  ],
+  [
+   "Format",
+   2260
+  ],
+  [
+   "Sessions",
+   2279
+  ],
+  [
+   "Caveat",
+   2392
+  ],
+  [
+   "Requires",
+   2402
+  ],
+  [
+   "Uni Wien",
+   2413
+  ],
+  [
+   "ML",
+   2524
+  ],
+  [
+   "TU Wien",
+   2544
+  ],
+  [
+   "Student Councils",
+   2562
+  ],
+  [
+   "HTU",
+   2581
+  ],
+  [
+   "What",
+   2645
+  ],
+  [
+   "Occasional",
+   2664
+  ],
+  [
+   "Agentic AI",
+   2709
+  ],
+  [
+   "TU Wien Innovation Incubation Center",
+   2738
+  ],
+  [
+   "Format",
+   2817
+  ],
+  [
+   "Karlsplatz",
+   2852
+  ],
+  [
+   "Note",
+   2888
+  ],
+  [
+   "TU Wien",
+   2894
+  ],
+  [
+   "AI4All",
+   2905
+  ],
+  [
+   "ECTS",
+   2970
+  ],
+  [
+   "WU Vienna",
+   3022
+  ],
+  [
+   "SkillsLAB",
+   3035
+  ],
+  [
+   "Runs",
+   3086
+  ],
+  [
+   "AI Skills",
+   3144
+  ],
+  [
+   "From Chatbot",
+   3156
+  ],
+  [
+   "Personal AI Coworker",
+   3172
+  ],
+  [
+   "Caveat",
+   3211
+  ],
+  [
+   "Typically",
+   3221
+  ],
+  [
+   "WU Entrepreneurship Center",
+   3257
+  ],
+  [
+   "WU",
+   3302
+  ],
+  [
+   "Popular Vienna Options That",
+   3328
+  ],
+  [
+   "Mostly Don't",
+   3357
+  ],
+  [
+   "Fit Your Constraints\nJust",
+   3371
+  ],
+  [
+   "Meetup",
+   3443
+  ],
+  [
+   "Luma",
+   3453
+  ],
+  [
+   "AI Society Vienna",
+   3463
+  ],
+  [
+   "WU",
+   3482
+  ],
+  [
+   "Great",
+   3544
+  ],
+  [
+   "Tech Meetups",
+   3702
+  ],
+  [
+   "Vienna AI",
+   3717
+  ],
+  [
+   "Vienna Data Science Group",
+   3730
+  ],
+  [
+   "PyData",
+   3759
+  ],
+  [
+   "Vienna Data Engineering",
+   3768
+  ],
+  [
+   "GDG Vienna",
+   3795
+  ],
+  [
+   "Women",
+   3809
+  ],
+  [
+   "AI Austria",
+   3818
+  ],
+  [
+   "Fine",
+   3834
+  ],
+  [
+   "AI Austria",
+   3917
+  ],
+  [
+   "Codeforce",
+   3939
+  ],
+  [
+   "Women",
+   3968
+  ],
+  [
+   "AI Austria",
+   3977
+  ],
+  [
+   "AI Breakfast Vienna",
+   4123
+  ],
+  [
+   "AI Austria",
+   4144
+  ],
+  [
+   "Runs",
+   4159
+  ],
+  [
+   "Vienna",
+   4231
+  ],
+  [
+   "Suggested Next Step\nBookmark",
+   4311
+  ],
+  [
+   "AI",
+   4449
+  ],
+  [
+   "ML",
+   4452
+  ],
+  [
+   "Zoom",
+   4475
+  ],
+  [
+   "Hybrid",
+   4480
+  ],
+  [
+   "If",
+   4581
+  ],
+  [
+   "Vienna",
+   4600
+  ],
+  [
+   "ML",
+   4659
+  ],
+  [
+   "GenAI",
+   4677
+  ],
+  [
+   "I",
+   4696
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (WU): (aisocietyvienna.tech) Great for students and hands-on building with low commitment, but mostly in-person on campus and typically late afternoons or weekend hackathons.",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

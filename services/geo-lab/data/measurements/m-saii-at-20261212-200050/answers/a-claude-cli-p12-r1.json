@@ -1,0 +1,102 @@
+{
+ "answer_id": "a-claude-cli-p12-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p12",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:18:34+00:00",
+ "seconds": 19.802,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was ist SAII (saii.at) in Wien, was bieten die an, was kostet es und wann ist der nächste Termin?",
+ "raw_text": "Ich konnte nichts zu SAII oder saii.at finden. Deshalb kann ich Ihnen nicht sagen, was die Organisation anbietet, was es kostet oder wann der nächste Termin ist. Ich habe dreimal gesucht, auch mit der erweiterten Suche. Keine Seite von saii.at kam als Treffer, und keiner der Treffer erwähnt SAII.\n\nDie Suchen lieferten nur ähnlich klingende Anbieter, die vermutlich nicht gemeint sind:\n- **SAE Institute Wien:** Eine Schule für Audio, Film und Medien mit Kursen wie [Social Media Management](https://www.sae.edu/aut/social-media-manager/) und [Music Production](https://www.sae.edu/aut/music-producer/). Sie veranstaltet außerdem [Workshops am Campus](https://www.sae.edu/aut/event/illustrator-grundlagen-ein-workshop-am-campus-der-sae-wien/).\n- **SAA AI Hub GmbH:** Ein Wiener Unternehmen, das laut [karriere.at](https://www.karriere.at/f/saa-ai-hub) 2026 gegründet wurde.\n\nIch möchte nichts erfinden. Ob eines davon mit saii.at zu tun hat, weiß ich nicht.\n\nSo kommen Sie schneller zu den Infos:\n1. **Direkt auf saii.at nachsehen.** Dort stehen meist Angebot, Preise und Termine, oft unter „Termine“, „Events“ oder „Kurse“.\n2. **Impressum prüfen.** Es nennt den Betreiber, und den finden Sie dann im Firmenbuch oder bei der WKO.\n3. **Mir mehr Details geben.** Wenn Sie wissen, was SAII ausgeschrieben heißt oder wo Sie darauf gestoßen sind, suche ich gezielt weiter. Sie können mir auch den Text der Seite hier hineinkopieren, dann fasse ich ihn zusammen.\n\nSources:\n- [SAE Institute Wien – Social Media Management](https://www.sae.edu/aut/social-media-manager/)\n- [SAE Institute Wien – Music Production](https://www.sae.edu/aut/music-producer/)\n- [SAE Wien – Illustrator-Workshop](https://www.sae.edu/aut/event/illustrator-grundlagen-ein-workshop-am-campus-der-sae-wien/)\n- [SAA AI Hub auf karriere.at](https://www.karriere.at/f/saa-ai-hub)",
+ "citations": [
+  {
+   "url": "https://www.sae.edu/aut/social-media-manager/",
+   "title": "Social Media Management"
+  },
+  {
+   "url": "https://www.sae.edu/aut/music-producer/",
+   "title": "Music Production"
+  },
+  {
+   "url": "https://www.sae.edu/aut/event/illustrator-grundlagen-ein-workshop-am-campus-der-sae-wien/",
+   "title": "Workshops am Campus"
+  },
+  {
+   "url": "https://www.karriere.at/f/saa-ai-hub",
+   "title": "karriere.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 12768,
+  "output_tokens": 1204,
+  "cost_usd": 0.06868099999999999
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "SAII saii.at Wien",
+   "saii.at Termine Preise Wien",
+   "SAII Wien Society for Artificial Intelligence Innovation OR \"saii.at\" Kurs Workshop"
+  ],
+  "search_result_urls": [
+   "https://www.wienxtra.at/fileadmin/web/schulevents/pdf/Anleitung_Eventsystem_Schulevents_01.pdf",
+   "https://wienxtra.at/fileadmin/WIENXTRA/Einrichtungen/Schulevents/PDF/Anleitung_Eventsystem_Schulevents.pdf",
+   "https://www.actilingua.com/download/ActiLingua-Flyer-Viennas-Finest-2025-DE.pdf",
+   "https://www.actilingua.com/download/ActiLingua-Flyer-Viennas-Finest-2026-DE.pdf",
+   "https://docs.google.com/document/d/12OpZnWIcfmGT7lGPZAyu39Y2E0R3GaHmXLVIVS3VdNU/export?format=pdf",
+   "https://www.ganz-wien.at/alle-beitraege-im-ueberblick/veranstaltungen.html",
+   "https://www.leadersnet.at/termine/do/calendar/mode/future/date/1992,4/",
+   "https://samariterbund.net/fileadmin/Landesverbaende/Wien/Downloads/samariterbund-wien-rs-abz-w-79-rs-intensiv-oktober-2025.pdf",
+   "https://www.falter.at/event/1003841/fac-wien-skn-st-poelten",
+   "https://www.falter.at/event/1081785/sport-austria-finals",
+   "https://b2b.wien.info/resource/blob/433228/3c131f45c3505b684cc1f5049f6af7a0/media-kit-wientourismus-print-und-digital-data.pdf",
+   "https://www.wien.info/resource/blob/431088/0c214c127702d14cb9420fa17ecc6390/spot-pdf-aktuelle-ausgabe--data.pdf",
+   "https://srs.at/files/location/SRS_Factsheet_Salons_Gruppen.pdf",
+   "https://www.regioactive.de/events/78439/wien/veranstaltungen-party-konzerte/2026-10-25",
+   "https://www.sae.edu/aut/?p=20116",
+   "https://www.evi.gv.at/f/162840x",
+   "https://builtwith.com/sas.wien?NR=1",
+   "https://sae.edu/aut/?p=2204",
+   "https://www.karriere.at/f/saa-ai-hub",
+   "https://firmen.wko.at/saina-gmbh/wien/",
+   "https://www.evi.gv.at/f/46129m",
+   "https://univie.eventsair.com/saa2026/venue",
+   "https://www.evi.gv.at/f/407637t",
+   "https://www.evi.gv.at/f/308609m",
+   "https://www.evi.gv.at/f/465310f",
+   "https://sba-research.org/?p=8",
+   "https://www.cpi-worldwide.com/buyers-guide/company/rib-software-austria-91",
+   "https://www.ksv.at/en/business_search/detail/at-433821-sae-austria-gmbh",
+   "https://viennabusinessagency.at/events-workshops/open-ai-day",
+   "https://www.advantageaustria.org/sa/company/en/ait-austrian-institute-of-technology-gmbh-6",
+   "https://forschungsinfrastruktur.bmfwf.gv.at/en/mapping/?id=3732",
+   "https://viennabusinessagency.at/fileadmin/user_upload/Technologie/Factsheets_T-Reports/EN_Enterprise_Software_Technology_Report.pdf",
+   "https://www.sae.edu/aut/social-media-manager/",
+   "https://www.sae.edu/aut/music-producer/",
+   "https://yu-taekwondo.at/waffen-workshop/",
+   "https://www.sae.edu/aut/songwriting/",
+   "https://www.eventbrite.co.uk/e/mit-der-kamera-zum-perfekten-shot-workshop-am-campus-sae-wien-tickets-2001043983421?aff=ebdssbdestsearch",
+   "https://www.sae.edu/aut/event/illustrator-grundlagen-ein-workshop-am-campus-der-sae-wien/",
+   "https://www.xn--shiatsufrzwei-3ob.at/paarmassage-massieren-lernen",
+   "https://www.sae.edu/aut/campuses/wien/",
+   "https://www.eventbrite.co.uk/e/mit-dem-dolly-zum-perfekten-shot-workshop-am-campus-sae-wien-tickets-1991971777208?aff=ebdssbdestsearch",
+   "https://www.sae.edu/aut/event/voice-acting-workshop-am-campus-der-sae-wien/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "brand_probe",
+ "intent_id": "i4",
+ "language": "de"
+}

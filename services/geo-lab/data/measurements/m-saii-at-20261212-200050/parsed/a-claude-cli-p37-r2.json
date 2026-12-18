@@ -1,0 +1,417 @@
+{
+ "answer_id": "a-claude-cli-p37-r2",
+ "prompt_id": "p37",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "University of Wisconsin–Madison",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "University of Wisconsin–Madison: AI@UW is a student organization there. The Business AI Collective is the business school's group, which replaced the AI Hub @ WSB Club.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 264,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI@UW",
+   "entity_id": null,
+   "position": 2,
+   "is_offer": false,
+   "snippet": "University of Wisconsin–Madison: AI@UW is a student organization there. The Business AI Collective is the business school's group, which replaced the AI Hub @ WSB Club.",
+   "url": "https://cdis.wisc.edu/aiuw",
+   "source": "bulleted",
+   "offset": 303,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Business AI Collective",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "University of Wisconsin–Madison: AI@UW is a student organization there. The Business AI Collective is the business school's group, which replaced the AI Hub @ WSB Club.",
+   "url": "https://business.wisc.edu/?p=172738",
+   "source": "bulleted",
+   "offset": 376,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Hub",
+   "entity_id": "e601",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Hub",
+   "url": null,
+   "source": "known_entity",
+   "offset": 489,
+   "alt_names": []
+  },
+  {
+   "name_raw": "University of Washington",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "University of Washington: The UW AI site lists several AI student groups, including an Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at UW.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 508,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "UW AI site",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "University of Washington: The UW AI site lists several AI student groups, including an Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at UW.",
+   "url": "https://www.ai.uw.edu/?p=794",
+   "source": "bulleted",
+   "offset": 544,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Artificial Intelligence",
+   "entity_id": "e347",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Artificial Intelligence Student Collective",
+   "url": null,
+   "source": "known_entity",
+   "offset": 633,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Artificial Intelligence Student Collective",
+   "entity_id": null,
+   "position": 8,
+   "is_offer": false,
+   "snippet": "University of Washington: The UW AI site lists several AI student groups, including an Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at UW.",
+   "url": null,
+   "source": "prose",
+   "offset": 633,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Interactive Intelligence",
+   "entity_id": null,
+   "position": 9,
+   "is_offer": false,
+   "snippet": "University of Washington: The UW AI site lists several AI student groups, including an Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at UW.",
+   "url": null,
+   "source": "prose",
+   "offset": 677,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Alignment",
+   "entity_id": null,
+   "position": 10,
+   "is_offer": false,
+   "snippet": "University of Washington: The UW AI site lists several AI student groups, including an Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at UW.",
+   "url": null,
+   "source": "prose",
+   "offset": 707,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wichita State",
+   "entity_id": null,
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Wichita State: The WSU AI Club is a newer student-led group that launched in 2026 from the Barton School of Business.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 727,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WSU AI Club",
+   "entity_id": null,
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Wichita State: The WSU AI Club is a newer student-led group that launched in 2026 from the Barton School of Business.",
+   "url": "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+   "source": "bulleted",
+   "offset": 752,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "West Virginia University",
+   "entity_id": null,
+   "position": 13,
+   "is_offer": false,
+   "snippet": "West Virginia University: AI WVU has an about page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 926,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI WVU",
+   "entity_id": null,
+   "position": 14,
+   "is_offer": false,
+   "snippet": "West Virginia University: AI WVU has an about page.",
+   "url": "https://aiwvu.orgs.wvu.edu/about",
+   "source": "bulleted",
+   "offset": 958,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Louis",
+   "entity_id": null,
+   "position": 15,
+   "is_offer": false,
+   "snippet": "\"WU\" could mean several schools, so I couldn't pin down one club. My search didn't find a clear match for any one \"WU\" (Washington University in St. Louis, Wake Forest, Wuhan University, WU Vienna and",
+   "url": null,
+   "source": "prose",
+   "offset": 149,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wake Forest",
+   "entity_id": null,
+   "position": 16,
+   "is_offer": false,
+   "snippet": "\"WU\" could mean several schools, so I couldn't pin down one club. My search didn't find a clear match for any one \"WU\" (Washington University in St. Louis, Wake Forest, Wuhan University, WU Vienna and",
+   "url": null,
+   "source": "prose",
+   "offset": 156,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wuhan University",
+   "entity_id": null,
+   "position": 17,
+   "is_offer": false,
+   "snippet": "\"WU\" could mean several schools, so I couldn't pin down one club. My search didn't find a clear match for any one \"WU\" (Washington University in St. Louis, Wake Forest, Wuhan University, WU Vienna and",
+   "url": null,
+   "source": "prose",
+   "offset": 169,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "\"WU\" could mean several schools, so I couldn't pin down one club. My search didn't find a clear match for any one \"WU\" (Washington University in St. Louis, Wake Forest, Wuhan University, WU Vienna and",
+   "url": null,
+   "source": "prose",
+   "offset": 187,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 18,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 264,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://cdis.wisc.edu/aiuw",
+  "https://business.wisc.edu/?p=172738",
+  "https://www.ai.uw.edu/?p=794",
+  "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+  "https://aiwvu.orgs.wvu.edu/about"
+ ],
+ "cited_domains": [
+  "cdis.wisc.edu",
+  "business.wisc.edu",
+  "ai.uw.edu",
+  "wichita.edu",
+  "aiwvu.orgs.wvu.edu"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "WU",
+   1
+  ],
+  [
+   "I",
+   36
+  ],
+  [
+   "My",
+   66
+  ],
+  [
+   "WU",
+   115
+  ],
+  [
+   "Washington University",
+   120
+  ],
+  [
+   "St",
+   145
+  ],
+  [
+   "Louis",
+   149
+  ],
+  [
+   "Wake Forest",
+   156
+  ],
+  [
+   "Wuhan University",
+   169
+  ],
+  [
+   "WU Vienna",
+   187
+  ],
+  [
+   "These",
+   218
+  ],
+  [
+   "AI",
+   240
+  ],
+  [
+   "University of Wisconsin",
+   268
+  ],
+  [
+   "Madison",
+   292
+  ],
+  [
+   "AI",
+   304
+  ],
+  [
+   "UW",
+   307
+  ],
+  [
+   "The",
+   372
+  ],
+  [
+   "Business AI Collective",
+   377
+  ],
+  [
+   "AI Hub",
+   489
+  ],
+  [
+   "WSB Club",
+   498
+  ],
+  [
+   "University of Washington",
+   512
+  ],
+  [
+   "The",
+   540
+  ],
+  [
+   "UW AI",
+   545
+  ],
+  [
+   "AI",
+   601
+  ],
+  [
+   "Artificial Intelligence Student Collective",
+   633
+  ],
+  [
+   "Interactive Intelligence",
+   677
+  ],
+  [
+   "AI Alignment",
+   707
+  ],
+  [
+   "UW",
+   723
+  ],
+  [
+   "Wichita State",
+   731
+  ],
+  [
+   "The",
+   748
+  ],
+  [
+   "WSU AI Club",
+   753
+  ],
+  [
+   "Barton School of Business",
+   899
+  ],
+  [
+   "West Virginia University",
+   930
+  ],
+  [
+   "AI WVU",
+   959
+  ],
+  [
+   "Which WU",
+   1021
+  ],
+  [
+   "Tell",
+   1043
+  ],
+  [
+   "I'll",
+   1146
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p02-r3",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p02",
+ "rep": 3,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:25:29+00:00",
+ "seconds": 69.809,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+ "raw_text": "As a beginner, you don’t need to pay for subscriptions or learn dozens of apps—a small core toolkit covers almost everything you need at university, and Vienna has several free, English-language places to practice with other students.\n\n---\n\n### 1. Which AI tools are actually worth it for uni?\n\nStart with **free** (or university-provided) tools, grouped by what you actually do as a student:\n\n* **Your university’s own AI platform (check this first):**\n  * **University of Vienna (`u:ai`):** Log in with your `u:account` at `uai.univie.ac.at` (or `univie.academic-ai.at`). You get a free monthly credit budget (e.g., €20/month) for chat, document analysis, translation, and custom bots in an EU/GDPR-compliant environment where your inputs aren’t used to train public models.\n  * **TU Wien (`Academic AI`):** Provides a similar isolated environment for accessing models like OpenAI’s safely.\n* **NotebookLM (Google) — Best for studying & exams:** You upload your own lecture slides, PDFs, or readings, and it answers questions, creates study guides/quizzes, or generates audio overviews grounded strictly in *your* uploaded files (much less prone to making things up outside your course material).\n* **Perplexity AI — Best for initial literature search:** Works like a search engine that gives direct citations and links so you can quickly map out a topic and find papers to read. *(Always open and verify the original sources yourself.)*\n* **ChatGPT (or Gemini / Claude) — Best all-rounder:** Useful for breaking down confusing concepts step-by-step, outlining essays, polishing grammar/style, and explaining or debugging code. Avoid pasting confidential data or unpublished thesis material into free public accounts.\n\n> **Quick uni tip:** Rules vary by professor. Always check your syllabus/Moodle (and your university's AI guidelines) before using AI on graded work, and document/cite it whenever required.\n\n---\n\n### 2. Where in Vienna to learn hands-on with other students (Free & in English)\n\n#### A. Student-Led Clubs & Campus Events\n* **AI Society Vienna (based at WU Vienna — `aisocietyvienna.tech`):**\n  * **Best fit for beginners:** Run by students for students across business, law, humanities, and tech—no coding background required for many sessions.\n  * **What they do:** Hands-on AI workshops, speaker nights, and beginner-friendly no-code/\"vibe coding\" hackathons in **English**. Membership is free for WU students, and they list upcoming events and workshops on **Luma** (many open to external students—check each event's RSVP page).\n* **GDG on Campus TU Wien / GDG Vienna (Google Developer Groups):**\n  * Hosts free student-oriented workshops, study sessions, and tech events around practical AI tools and engineering, usually in English. Look them up on **Meetup** or the **GDG community platform**.\n* **TU Wien Robotics Club & Fachschaft Informatik:**\n  * More technical/coding-focused, but great if you eventually want peer project groups or hackathons (heavily English-friendly).\n\n#### B. Your University Library & Skills Programs (Free with Enrollment)\n* **University of Vienna Library (`ub:skills`) & `u:rise`:** Offers free hands-on workshops on AI tools for literature searching, research workflows, and academic writing. Log into **u:rise** with your `u:account` and filter for English sessions.\n* **WU Library & ÖH WU:** Frequently run student sessions and guides on using AI practically and ethically for coursework and research.\n* **TU Wien (`AI4all` / i²c Innovation Incubation Center):** Cross-disciplinary AI literacy initiatives and occasional free English workshops open across faculties.\n\n#### C. Free Beginner Workshops & Meetups in Vienna (Open to Everyone)\n* **Luma (`lu.ma/vienna`) & AllEvents.in:** Vienna’s startup and student tech scenes post lots of free pop-up events here. Search for beginner AI workshops—there are regular free evening sessions in English (often at co-working or student-friendly spaces like *District Living*) where you just bring a laptop and practice on real study/work tasks with zero tech background.\n* **Women in AI Austria (`meetup.com/women-in-ai-austria-meetup/`) & WIT@Austria:** Host free, welcoming meetups and beginner hands-on prototype workshops (e.g., *AI for Her* sessions, no coding required), frequently run in English.\n* **Vienna AI / AI Austria (Meetup.com):** Larger community meetups covering Generative AI and practical use cases. Some talks lean developer-heavy, so look specifically for beginner workshops, builders' nights, or casual mixers to meet other learners.\n\n---\n\n### Easiest next step this week\n1. Open **`lu.ma/vienna`** and search for **\"AI Society Vienna\"** or **\"AI workshop\"** to grab a free spot at the next English student session.\n2. Check your own university's portal (**u:rise** for Uni Wien, **WU Library** events, or **TU Wien Informatics** news) for free library/campus workshops.\n3. Try **NotebookLM** (with one set of your actual lecture slides) + your university’s official AI portal (`u:ai` / `Academic AI`) so you have a real class problem to bring to your first workshop.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 48473,
+  "output_tokens": 5079,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 67.36056,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

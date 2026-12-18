@@ -1,0 +1,436 @@
+{
+ "answer_id": "a-claude-cli-p01-r2",
+ "prompt_id": "p01",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is a WU student club in the Business & Entrepreneurship category. It runs hands-on workshops, speaker nights and community projects aimed at WU students, so it should work for 2–4 ho",
+   "url": null,
+   "source": "bulleted",
+   "offset": 181,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Lumos is a student-run data science consulting group in Vienna. It's linked from WU's AI Skills workshop page and listed as a friendly club of WU's clubs. Consulting projects can take more time than 2",
+   "url": null,
+   "source": "bulleted",
+   "offset": 526,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Applied AI Network events",
+   "entity_id": "e218",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Applied AI Network events are academic talks and workshops, not a club. They're a low-commitment way to dip in. See the past events page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 873,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU Applied AI Network",
+   "url": null,
+   "source": "known_entity",
+   "offset": 880,
+   "alt_names": []
+  },
+  {
+   "name_raw": "OpenAI Vienna",
+   "entity_id": "e53",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna is a Meetup group for people interested in AI, machine learning and deep learning.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 1132,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI Community",
+   "entity_id": "e71",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Global AI Community, Vienna chapter is the local chapter of an international community.",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 1275,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Tools",
+   "entity_id": "e86",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Tools is a Meetup group, more technical.",
+   "url": "https://www.meetup.com/vienna-data-science-tools/",
+   "source": "bulleted",
+   "offset": 1416,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1555,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CAIML Generative AI group",
+   "entity_id": "e219",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "The CAIML Generative AI group ran a student \"Builder initiative\" with workshops on building with GenAI. It may suit you if you want to build things, but check whether it's still active.",
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "source": "bulleted",
+   "offset": 1572,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Generative AI",
+   "entity_id": "e713",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "CAIML Generative AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1581,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "GenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1743,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "The TU Wien Robotics Club started in January 2026. It's hardware-focused, so it's probably less relevant to you.",
+   "url": "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "source": "bulleted",
+   "offset": 1840,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 170,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 181,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://wu.ac.at/applied-ai-network/events/past-events",
+  "https://www.meetup.com/openai-vienna",
+  "https://globalai.community/chapters/vienna/",
+  "https://www.meetup.com/vienna-data-science-tools/",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+  "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "globalai.community",
+  "caiml.dbai.tuwien.ac.at",
+  "trendingtopics.eu"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "I",
+   21
+  ],
+  [
+   "I",
+   30
+  ],
+  [
+   "Best",
+   137
+  ],
+  [
+   "WU Wien",
+   170
+  ],
+  [
+   "AI Society Vienna",
+   185
+  ],
+  [
+   "WU",
+   210
+  ],
+  [
+   "Business & Entrepreneurship",
+   233
+  ],
+  [
+   "It",
+   271
+  ],
+  [
+   "WU",
+   346
+  ],
+  [
+   "It",
+   399
+  ],
+  [
+   "See",
+   445
+  ],
+  [
+   "WU",
+   454
+  ],
+  [
+   "Lumos",
+   530
+  ],
+  [
+   "Vienna",
+   588
+  ],
+  [
+   "It",
+   596
+  ],
+  [
+   "WU",
+   613
+  ],
+  [
+   "AI Skills",
+   619
+  ],
+  [
+   "WU",
+   764
+  ],
+  [
+   "Consulting",
+   776
+  ],
+  [
+   "WU Applied AI Network",
+   877
+  ],
+  [
+   "They're",
+   954
+  ],
+  [
+   "See",
+   994
+  ],
+  [
+   "Open",
+   1081
+  ],
+  [
+   "Vienna",
+   1099
+  ],
+  [
+   "OpenAI Vienna",
+   1137
+  ],
+  [
+   "Meetup",
+   1197
+  ],
+  [
+   "AI",
+   1235
+  ],
+  [
+   "Global AI Community",
+   1280
+  ],
+  [
+   "Vienna",
+   1301
+  ],
+  [
+   "Vienna Data Science Tools",
+   1421
+  ],
+  [
+   "Meetup",
+   1506
+  ],
+  [
+   "More",
+   1539
+  ],
+  [
+   "TU Wien",
+   1555
+  ],
+  [
+   "The",
+   1568
+  ],
+  [
+   "CAIML Generative AI",
+   1575
+  ],
+  [
+   "Builder",
+   1691
+  ],
+  [
+   "GenAI",
+   1743
+  ],
+  [
+   "It",
+   1750
+  ],
+  [
+   "The",
+   1834
+  ],
+  [
+   "TU Wien Robotics Club",
+   1841
+  ],
+  [
+   "January",
+   1977
+  ],
+  [
+   "It",
+   1991
+  ],
+  [
+   "Suggested",
+   2056
+  ],
+  [
+   "Message AI Society Vienna",
+   2082
+  ],
+  [
+   "Add",
+   2208
+  ],
+  [
+   "Meetup",
+   2223
+  ],
+  [
+   "These",
+   2238
+  ],
+  [
+   "WU",
+   2310
+  ],
+  [
+   "WU",
+   2355
+  ],
+  [
+   "If",
+   2368
+  ],
+  [
+   "AI-in-business",
+   2426
+  ],
+  [
+   "I",
+   2449
+  ],
+  [
+   "Meetup",
+   2523
+  ],
+  [
+   "Student",
+   2573
+  ],
+  [
+   "WU",
+   2594
+  ],
+  [
+   "I",
+   2620
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna is a WU student club in the Business & Entrepreneurship category. It runs hands-on workshops, speaker nights and community projects aimed at WU students, so it should work for 2–4 hours a week. It's the closest match to ",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

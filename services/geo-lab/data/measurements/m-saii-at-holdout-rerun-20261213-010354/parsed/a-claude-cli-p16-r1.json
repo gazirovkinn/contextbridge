@@ -1,0 +1,453 @@
+{
+ "answer_id": "a-claude-cli-p16-r1",
+ "prompt_id": "p16",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Termin",
+   "entity_id": "e100",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Termin: Dienstag, 15.12.2026, 16:00–20:00 Uhr",
+   "url": null,
+   "source": "bulleted",
+   "offset": 77,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e102",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Inhalt: KI-Tools für die Literaturrecherche, akademische Integrität, Recht und Datenschutz. Es gibt Kurzvorträge und Übungen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 218,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e66",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 232,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e18",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna: 18.12.2026. Das ist ein Hackathon und kein Vortrag.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 928,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Factory Event",
+   "entity_id": "e103",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Vienna AI Factory Event: 16.12.2026, laut HackEvents. Die Details habe ich nicht gefunden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1011,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HackEvents",
+   "entity_id": "e104",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Vienna AI Factory Event: 16.12.2026, laut HackEvents. Die Details habe ich nicht gefunden.",
+   "url": "https://www.hackevents.net/at/for/students",
+   "source": "bulleted",
+   "offset": 1059,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e42",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna December",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1158,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllAI Events Wien",
+   "entity_id": "e105",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AllAI Events Wien",
+   "url": "https://allai.events/events/city/wien",
+   "source": "bulleted",
+   "offset": 1474,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria Eventkalender",
+   "entity_id": "e106",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI Austria Eventkalender",
+   "url": "https://aiaustria.com/event-calendar",
+   "source": "bulleted",
+   "offset": 1535,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup Vienna AI",
+   "entity_id": "e107",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Meetup Vienna AI",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 1602,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://ub.meduniwien.ac.at/blog/?p=50541",
+  "https://ub.meduniwien.ac.at/services/teaching-library/veranstaltungen-hochschulschriften-erfolgreich-verfassen/",
+  "https://www.hackevents.net/at/for/students",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://allai.events/events/city/wien",
+  "https://aiaustria.com/event-calendar",
+  "https://www.meetup.com/vienna-ai/"
+ ],
+ "cited_domains": [
+  "ub.meduniwien.ac.at",
+  "hackevents.net",
+  "allai.events",
+  "aiaustria.com",
+  "meetup.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Beste Option",
+   2
+  ],
+  [
+   "Workshop",
+   16
+  ],
+  [
+   "Wissenschaftlich Schreiben",
+   26
+  ],
+  [
+   "KI",
+   57
+  ],
+  [
+   "MedUni Wien",
+   62
+  ],
+  [
+   "Termin",
+   81
+  ],
+  [
+   "Dienstag",
+   91
+  ],
+  [
+   "Uhr",
+   125
+  ],
+  [
+   "Ort",
+   133
+  ],
+  [
+   "Universitätsbibliothek der MedUni Wien",
+   140
+  ],
+  [
+   "AKH",
+   182
+  ],
+  [
+   "Ebene",
+   187
+  ],
+  [
+   "Mehrzweckraum",
+   196
+  ],
+  [
+   "E0.03",
+   212
+  ],
+  [
+   "Inhalt",
+   222
+  ],
+  [
+   "KI-Tools",
+   232
+  ],
+  [
+   "Literaturrecherche",
+   249
+  ],
+  [
+   "Integrität",
+   281
+  ],
+  [
+   "Recht",
+   293
+  ],
+  [
+   "Datenschutz",
+   303
+  ],
+  [
+   "Es",
+   316
+  ],
+  [
+   "Kurzvorträge",
+   324
+  ],
+  [
+   "Übungen",
+   341
+  ],
+  [
+   "Anmeldung",
+   354
+  ],
+  [
+   "Ankündigungsseite",
+   377
+  ],
+  [
+   "Die Übersicht",
+   440
+  ],
+  [
+   "Termine",
+   460
+  ],
+  [
+   "Kosten",
+   599
+  ],
+  [
+   "Ich",
+   609
+  ],
+  [
+   "Preis",
+   627
+  ],
+  [
+   "Solche Bibliotheksworkshops",
+   645
+  ],
+  [
+   "Seite",
+   718
+  ],
+  [
+   "Der Workshop",
+   725
+  ],
+  [
+   "MedUni-Studierende",
+   779
+  ],
+  [
+   "Weitere Events",
+   802
+  ],
+  [
+   "Wien",
+   820
+  ],
+  [
+   "Bei",
+   827
+  ],
+  [
+   "Preis",
+   853
+  ],
+  [
+   "Zugangsvoraussetzungen",
+   864
+  ],
+  [
+   "Uhrzeiten",
+   906
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   932
+  ],
+  [
+   "Das",
+   971
+  ],
+  [
+   "Hackathon",
+   983
+  ],
+  [
+   "Vortrag",
+   1002
+  ],
+  [
+   "Vienna AI Factory Event",
+   1015
+  ],
+  [
+   "HackEvents",
+   1060
+  ],
+  [
+   "Die Details",
+   1117
+  ],
+  [
+   "Safe & Ethical AI Vienna December",
+   1158
+  ],
+  [
+   "Social",
+   1192
+  ],
+  [
+   "Treffen",
+   1227
+  ],
+  [
+   "Workshop",
+   1244
+  ],
+  [
+   "Wo",
+   1257
+  ],
+  [
+   "HackEvents",
+   1288
+  ],
+  [
+   "Events",
+   1300
+  ],
+  [
+   "Studierende",
+   1311
+  ],
+  [
+   "Österreich",
+   1326
+  ],
+  [
+   "HackEvents",
+   1385
+  ],
+  [
+   "KI-Events",
+   1397
+  ],
+  [
+   "Wien",
+   1410
+  ],
+  [
+   "AllAI Events Wien",
+   1477
+  ],
+  [
+   "AI Austria Eventkalender",
+   1538
+  ],
+  [
+   "Meetup Vienna AI",
+   1605
+  ],
+  [
+   "Die Termine",
+   1659
+  ],
+  [
+   "Preise",
+   1675
+  ],
+  [
+   "Listings",
+   1694
+  ],
+  [
+   "Schau",
+   1736
+  ],
+  [
+   "Anmeldung",
+   1758
+  ],
+  [
+   "Eventseite",
+   1786
+  ],
+  [
+   "Wenn",
+   1798
+  ],
+  [
+   "Uni",
+   1816
+  ],
+  [
+   "Fach",
+   1830
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,1037 @@
+{
+ "answer_id": "a-gemini-p36-r2",
+ "prompt_id": "p36",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Anmeldung: Vorab online über Luma, Eventbrite, AllEvents oder direkt über nocrastination.app (Suche nach *„AI Workshop for Beginners in Vienna: try AI on your own work“*).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 793,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1078,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI in Your Studies",
+   "entity_id": "e783",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI in Your Studies: Focus on Data Protection, Law & Ethics | 20.01.2027, 10:30–12:30 Uhr | Vor Ort (FB Biologie) | Englisch",
+   "url": null,
+   "source": "table",
+   "offset": 1333,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Protection",
+   "entity_id": "e780",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Data Protection",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1366,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Law & Ethics",
+   "entity_id": "e781",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Law & Ethics",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1383,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI im Studium",
+   "entity_id": "e156",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI im Studium, aber richtig! Rechtliche Grundlagen und Zitierregeln | 20.01.2027, 12:00–14:00 Uhr | Vor Ort (FB Kunstgeschichte Teaching Library) | Deutsch",
+   "url": null,
+   "source": "table",
+   "offset": 1469,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI im Studienalltag",
+   "entity_id": "e784",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KI im Studienalltag: Datenschutz, Recht & Ethik im Fokus | 20.01.2027, 14:30–16:30 Uhr | Vor Ort (FB Biologie) | Deutsch",
+   "url": null,
+   "source": "table",
+   "offset": 1765,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1790,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse: Für diese Einstiegs- und Grundlagenformate sind keine besonderen KI-Vorkenntnisse nötig.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1899,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Studierende der Universität Wien",
+   "entity_id": "e211",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Studierende der Universität Wien melden sich mit ihrem u:account an (für *„Erste Schritte in u:ai“* ist ein aktiver u:account erforderlich).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2087,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zielgruppe",
+   "entity_id": "e315",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2378,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2445,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kostenlose „Digital Überall“-KI-Workshops",
+   "entity_id": "e785",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Kostenlose „Digital Überall“-KI-Workshops (Bund / OeAD): In Wien laufen im Zeitraum 2026/2027 regelmäßig ca. 3-stündige, kostenlose Einsteiger-Workshops (z. B. zu KI im Alltag und Prompting, auch spez",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2583,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Digital Überall",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2599,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2769,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Künstliche Intelligenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2975,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (studentische Initiative an der WU Wien): Organisiert regelmäßig kostenlose, anfängerfreundliche Workshops (auch ohne Programmierkenntnisse) und Speaker Nights für Studierende aller ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3001,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3055,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "*(Hinweis zum Cursor Hackathon Vienna am 18. Dezember 2026 im WU Library & Learning Center, auf Englisch, Anmeldung über Luma: Dieser richtet sich zwar auch an Studierende, ist als 6-stündiger Build-H",
+   "url": null,
+   "source": "prose",
+   "offset": 3360,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3412,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3563,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 96,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e58",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "NoCrastination Club",
+   "url": null,
+   "source": "known_entity",
+   "offset": 360,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 536,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Jaz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 628,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Sprache",
+   "entity_id": "e212",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Sprache",
+   "url": null,
+   "source": "known_entity",
+   "offset": 708,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 769,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 779,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 28,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 793,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://urise.univie.ac.at/",
+  "https://workshops.digitalekompetenzen.gv.at/",
+  "https://aisocietyvienna.tech"
+ ],
+ "cited_domains": [
+  "urise.univie.ac.at",
+  "workshops.digitalekompetenzen.gv.at",
+  "aisocietyvienna.tech"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "Einsteiger-Workshop",
+   62
+  ],
+  [
+   "Jänner",
+   96
+  ],
+  [
+   "Studierende",
+   131
+  ],
+  [
+   "KI-Workshops",
+   158
+  ],
+  [
+   "Vorkenntnisse",
+   176
+  ],
+  [
+   "Sehr",
+   204
+  ],
+  [
+   "Studierende & Einsteiger",
+   228
+  ],
+  [
+   "AI Workshop for Beginners",
+   262
+  ],
+  [
+   "Vienna",
+   291
+  ],
+  [
+   "AI",
+   303
+  ],
+  [
+   "Ein",
+   324
+  ],
+  [
+   "Abend-Workshop",
+   340
+  ],
+  [
+   "NoCrastination Club",
+   360
+  ],
+  [
+   "Vorwissen",
+   416
+  ],
+  [
+   "Fachjargon",
+   430
+  ],
+  [
+   "Laptop",
+   459
+  ],
+  [
+   "WLAN",
+   470
+  ],
+  [
+   "Ladegerät",
+   475
+  ],
+  [
+   "Aufgabe",
+   503
+  ],
+  [
+   "Studium",
+   515
+  ],
+  [
+   "Arbeit",
+   524
+  ],
+  [
+   "Alltag",
+   536
+  ],
+  [
+   "Wann",
+   561
+  ],
+  [
+   "Dienstag",
+   569
+  ],
+  [
+   "Dezember",
+   585
+  ],
+  [
+   "Uhr",
+   614
+  ],
+  [
+   "Wo",
+   622
+  ],
+  [
+   "Jaz",
+   628
+  ],
+  [
+   "City Vienna",
+   639
+  ],
+  [
+   "Windmühlgasse",
+   652
+  ],
+  [
+   "Wien",
+   675
+  ],
+  [
+   "Kosten",
+   684
+  ],
+  [
+   "Kostenlos",
+   694
+  ],
+  [
+   "Sprache",
+   708
+  ],
+  [
+   "Englisch",
+   721
+  ],
+  [
+   "Anmeldung",
+   736
+  ],
+  [
+   "Vorab",
+   749
+  ],
+  [
+   "Luma",
+   769
+  ],
+  [
+   "Eventbrite",
+   779
+  ],
+  [
+   "AllEvents",
+   795
+  ],
+  [
+   "Suche",
+   846
+  ],
+  [
+   "AI Workshop for Beginners",
+   859
+  ],
+  [
+   "Vienna",
+   888
+  ],
+  [
+   "AI",
+   900
+  ],
+  [
+   "Speziell",
+   937
+  ],
+  [
+   "Studierende",
+   950
+  ],
+  [
+   "Universität Wien",
+   963
+  ],
+  [
+   "Im Rahmen",
+   1006
+  ],
+  [
+   "Workshop Weeks",
+   1031
+  ],
+  [
+   "Jänner",
+   1056
+  ],
+  [
+   "AI Literacy",
+   1078
+  ],
+  [
+   "Programms der Universität Wien",
+   1091
+  ],
+  [
+   "Jänner",
+   1138
+  ],
+  [
+   "Einführungs",
+   1160
+  ],
+  [
+   "Grundlagenworkshops",
+   1177
+  ],
+  [
+   "Studierende",
+   1201
+  ],
+  [
+   "Fachrichtungen",
+   1219
+  ],
+  [
+   "Veranstaltung",
+   1244
+  ],
+  [
+   "Datum & Uhrzeit",
+   1260
+  ],
+  [
+   "Format",
+   1278
+  ],
+  [
+   "Ort",
+   1287
+  ],
+  [
+   "Sprache",
+   1293
+  ],
+  [
+   "AI",
+   1337
+  ],
+  [
+   "Your Studies",
+   1343
+  ],
+  [
+   "Focus",
+   1357
+  ],
+  [
+   "Data Protection",
+   1366
+  ],
+  [
+   "Law & Ethics",
+   1383
+  ],
+  [
+   "Uhr",
+   1424
+  ],
+  [
+   "Vor Ort",
+   1430
+  ],
+  [
+   "FB Biologie",
+   1439
+  ],
+  [
+   "Englisch",
+   1456
+  ],
+  [
+   "KI",
+   1473
+  ],
+  [
+   "Studium",
+   1479
+  ],
+  [
+   "Rechtliche Grundlagen",
+   1502
+  ],
+  [
+   "Zitierregeln",
+   1528
+  ],
+  [
+   "Uhr",
+   1569
+  ],
+  [
+   "Vor Ort",
+   1575
+  ],
+  [
+   "FB Kunstgeschichte Teaching Library",
+   1584
+  ],
+  [
+   "Deutsch",
+   1625
+  ],
+  [
+   "Erste Schritte",
+   1641
+  ],
+  [
+   "Einführung",
+   1668
+  ],
+  [
+   "Uni-Wien-KI-Plattform",
+   1686
+  ],
+  [
+   "Uhr",
+   1736
+  ],
+  [
+   "Online",
+   1742
+  ],
+  [
+   "Deutsch",
+   1753
+  ],
+  [
+   "KI",
+   1769
+  ],
+  [
+   "Studienalltag",
+   1775
+  ],
+  [
+   "Datenschutz",
+   1790
+  ],
+  [
+   "Recht & Ethik",
+   1803
+  ],
+  [
+   "Fokus",
+   1820
+  ],
+  [
+   "Uhr",
+   1854
+  ],
+  [
+   "Vor Ort",
+   1860
+  ],
+  [
+   "FB Biologie",
+   1869
+  ],
+  [
+   "Deutsch",
+   1886
+  ],
+  [
+   "Vorkenntnisse",
+   1903
+  ],
+  [
+   "Für",
+   1920
+  ],
+  [
+   "Einstiegs",
+   1930
+  ],
+  [
+   "Grundlagenformate",
+   1945
+  ],
+  [
+   "KI-Vorkenntnisse",
+   1985
+  ],
+  [
+   "Anmeldung",
+   2013
+  ],
+  [
+   "Über",
+   2026
+  ],
+  [
+   "Portal",
+   2035
+  ],
+  [
+   "Studierende der Universität Wien",
+   2091
+  ],
+  [
+   "Erste Schritte",
+   2172
+  ],
+  [
+   "Studierende",
+   2244
+  ],
+  [
+   "Hochschulen",
+   2264
+  ],
+  [
+   "Externe",
+   2278
+  ],
+  [
+   "Auf",
+   2289
+  ],
+  [
+   "Gastkonto",
+   2317
+  ],
+  [
+   "Angebote",
+   2361
+  ],
+  [
+   "Zielgruppe",
+   2378
+  ],
+  [
+   "Verfügbarkeit",
+   2393
+  ],
+  [
+   "Termin",
+   2445
+  ],
+  [
+   "Kurs-Eintrag",
+   2455
+  ],
+  [
+   "Gastkonten",
+   2479
+  ],
+  [
+   "Weitere",
+   2523
+  ],
+  [
+   "Anlaufstellen",
+   2540
+  ],
+  [
+   "Wien",
+   2557
+  ],
+  [
+   "Vorkenntnisse",
+   2568
+  ],
+  [
+   "Kostenlose",
+   2587
+  ],
+  [
+   "Digital Überall",
+   2599
+  ],
+  [
+   "KI-Workshops",
+   2616
+  ],
+  [
+   "Bund",
+   2630
+  ],
+  [
+   "OeAD",
+   2637
+  ],
+  [
+   "In Wien",
+   2646
+  ],
+  [
+   "Zeitraum",
+   2664
+  ],
+  [
+   "Einsteiger-Workshops",
+   2721
+  ],
+  [
+   "B",
+   2746
+  ],
+  [
+   "KI",
+   2752
+  ],
+  [
+   "Alltag",
+   2758
+  ],
+  [
+   "Prompting",
+   2769
+  ],
+  [
+   "She",
+   2797
+  ],
+  [
+   "AI",
+   2806
+  ],
+  [
+   "Termine",
+   2811
+  ],
+  [
+   "Termine",
+   2821
+  ],
+  [
+   "Anmeldung",
+   2841
+  ],
+  [
+   "Filter",
+   2957
+  ],
+  [
+   "Wien",
+   2966
+  ],
+  [
+   "Künstliche Intelligenz",
+   2975
+  ],
+  [
+   "AI Society Vienna",
+   3005
+  ],
+  [
+   "Initiative",
+   3037
+  ],
+  [
+   "WU Wien",
+   3055
+  ],
+  [
+   "Organisiert",
+   3067
+  ],
+  [
+   "Workshops",
+   3122
+  ],
+  [
+   "Programmierkenntnisse",
+   3143
+  ],
+  [
+   "Speaker Nights",
+   3170
+  ],
+  [
+   "Studierende",
+   3189
+  ],
+  [
+   "Studienrichtungen",
+   3207
+  ],
+  [
+   "Neue Termine",
+   3226
+  ],
+  [
+   "Luma-Anmeldelinks",
+   3243
+  ],
+  [
+   "Hinweis",
+   3348
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   3362
+  ],
+  [
+   "Dezember",
+   3395
+  ],
+  [
+   "WU Library & Learning Center",
+   3412
+  ],
+  [
+   "Englisch",
+   3446
+  ],
+  [
+   "Anmeldung",
+   3456
+  ],
+  [
+   "Luma",
+   3471
+  ],
+  [
+   "Dieser",
+   3477
+  ],
+  [
+   "Studierende",
+   3510
+  ],
+  [
+   "Build-Hackathon",
+   3543
+  ],
+  [
+   "KI-Agenten",
+   3563
+  ],
+  [
+   "Teilnehmende",
+   3588
+  ],
+  [
+   "Team",
+   3617
+  ],
+  [
+   "Anfängerkurs",
+   3674
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (studentische Initiative an der WU Wien): Organisiert regelmäßig kostenlose, anfängerfreundliche Workshops (auch ohne Programmierkenntnisse) und Speaker Nights für Studierende aller Studienrichtungen. Neue Termine und Lu",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

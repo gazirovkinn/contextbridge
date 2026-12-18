@@ -1,0 +1,636 @@
+{
+ "answer_id": "a-claude-cli-p05-r2",
+ "prompt_id": "p05",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club: Das ist die beste Option, die ich gefunden habe. Der Club ist studentisch organisiert und befasst sich mit KI/ML, Robotik und Hardware. Er hat laut eigener Angabe über 200 Mitgl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 231,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "C'est La Wien",
+   "entity_id": "e243",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "C'est La Wien: Das ist eine Community für Studierende im Bereich lernende Algorithmen, organisiert von ML-Doktorand:innen der TU Wien und der Uni Wien. Die erste Ausgabe war im Februar 2023, ob es noc",
+   "url": null,
+   "source": "bulleted",
+   "offset": 721,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Meetup",
+   "entity_id": "e26",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup und AI & Coffee sind keine Studierendengruppen. Sie sind aber offen für Studierende und eignen sich zum Netzwerken mit Leuten aus der Praxis. Sie kosten meist nichts oder wenig.",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 1080,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e5",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup und AI & Coffee sind keine Studierendengruppen. Sie sind aber offen für Studierende und eignen sich zum Netzwerken mit Leuten aus der Praxis. Sie kosten meist nichts oder wenig.",
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "source": "bulleted",
+   "offset": 1140,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CAIML",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "CAIML (TU Wien): Das Zentrum für KI und ML hat eine generative-KI-Gruppe. Sie hatte eine „Builder initiative“ für Studierende mit Workshops und Treffen. Ob sie aktuell läuft, habe ich nicht geprüft. V",
+   "url": "https://caiml.org/",
+   "source": "bulleted",
+   "offset": 1409,
+   "alt_names": [
+    "TU Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "CAIML (TU Wien): Das Zentrum für KI und ML hat eine generative-KI-Gruppe. Sie hatte eine „Builder initiative“ für Studierende mit Workshops und Treffen. Ob sie aktuell läuft, habe ich nicht geprüft. V",
+   "url": null,
+   "source": "prose",
+   "offset": 1448,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1766,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Zu Uni Wien, WU und BOKU habe ich keine KI-Gruppe gefunden. Das heißt nicht, dass es dort keine gibt. Die WU hat eine Liste ihrer Student Clubs. Dort sind Fintech- und Innovationsclubs dabei, aber kei",
+   "url": null,
+   "source": "prose",
+   "offset": 1979,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Zu Uni Wien, WU und BOKU habe ich keine KI-Gruppe gefunden. Das heißt nicht, dass es dort keine gibt. Die WU hat eine Liste ihrer Student Clubs. Dort sind Fintech- und Innovationsclubs dabei, aber kei",
+   "url": null,
+   "source": "prose",
+   "offset": 1986,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2280,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 231,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.tuwrc.at/",
+  "https://cestlawien.github.io/organizers/",
+  "https://www.meetup.com/vienna-ai/",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+  "https://caiml.org/",
+  "https://informatics.tuwien.ac.at/ai4all/",
+  "https://www.wu.ac.at/studium/student-clubs"
+ ],
+ "cited_domains": [
+  "tuwrc.at",
+  "cestlawien.github.io",
+  "meetup.com",
+  "caiml.dbai.tuwien.ac.at",
+  "caiml.org",
+  "informatics.tuwien.ac.at",
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Studierendengruppe",
+   21
+  ],
+  [
+   "Wien",
+   46
+  ],
+  [
+   "Es",
+   61
+  ],
+  [
+   "Anlaufstellen",
+   83
+  ],
+  [
+   "Die Kosten",
+   118
+  ],
+  [
+   "Studentische Gruppen",
+   208
+  ],
+  [
+   "TU Wien Robotics Club",
+   235
+  ],
+  [
+   "Das",
+   260
+  ],
+  [
+   "Option",
+   278
+  ],
+  [
+   "Der Club",
+   309
+  ],
+  [
+   "KI",
+   367
+  ],
+  [
+   "ML",
+   370
+  ],
+  [
+   "Robotik",
+   374
+  ],
+  [
+   "Hardware",
+   386
+  ],
+  [
+   "Er",
+   396
+  ],
+  [
+   "Angabe",
+   416
+  ],
+  [
+   "Mitglieder",
+   432
+  ],
+  [
+   "Studienrichtungen",
+   453
+  ],
+  [
+   "Zur Mitgliedschaft",
+   472
+  ],
+  [
+   "Werkstatt",
+   499
+  ],
+  [
+   "Laborzugang",
+   514
+  ],
+  [
+   "Anschubfinanzierung",
+   532
+  ],
+  [
+   "Projekte",
+   556
+  ],
+  [
+   "Das",
+   566
+  ],
+  [
+   "Kontakte",
+   584
+  ],
+  [
+   "Projekte",
+   601
+  ],
+  [
+   "Lebenslauf",
+   613
+  ],
+  [
+   "Ob",
+   625
+  ],
+  [
+   "Semester",
+   646
+  ],
+  [
+   "C'est La Wien",
+   725
+  ],
+  [
+   "Das",
+   742
+  ],
+  [
+   "Community",
+   755
+  ],
+  [
+   "Studierende",
+   769
+  ],
+  [
+   "Bereich",
+   784
+  ],
+  [
+   "Algorithmen",
+   801
+  ],
+  [
+   "ML-Doktorand",
+   830
+  ],
+  [
+   "TU Wien",
+   853
+  ],
+  [
+   "Uni Wien",
+   869
+  ],
+  [
+   "Die",
+   879
+  ],
+  [
+   "Ausgabe",
+   889
+  ],
+  [
+   "Februar",
+   904
+  ],
+  [
+   "Infos",
+   956
+  ],
+  [
+   "Seite",
+   977
+  ],
+  [
+   "Organisator",
+   988
+  ],
+  [
+   "Offene Community-Treffen",
+   1053
+  ],
+  [
+   "Vienna AI Meetup",
+   1083
+  ],
+  [
+   "AI & Coffee",
+   1141
+  ],
+  [
+   "Studierendengruppen",
+   1236
+  ],
+  [
+   "Sie",
+   1257
+  ],
+  [
+   "Studierende",
+   1281
+  ],
+  [
+   "Netzwerken",
+   1313
+  ],
+  [
+   "Leuten",
+   1328
+  ],
+  [
+   "Praxis",
+   1343
+  ],
+  [
+   "Sie",
+   1351
+  ],
+  [
+   "Angebote der Uni",
+   1390
+  ],
+  [
+   "CAIML",
+   1413
+  ],
+  [
+   "TU Wien",
+   1420
+  ],
+  [
+   "Das Zentrum",
+   1432
+  ],
+  [
+   "KI",
+   1448
+  ],
+  [
+   "ML",
+   1455
+  ],
+  [
+   "KI-Gruppe",
+   1479
+  ],
+  [
+   "Sie",
+   1563
+  ],
+  [
+   "Builder",
+   1579
+  ],
+  [
+   "Studierende",
+   1603
+  ],
+  [
+   "Workshops",
+   1619
+  ],
+  [
+   "Treffen",
+   1633
+  ],
+  [
+   "Ob",
+   1642
+  ],
+  [
+   "Veranstaltungen",
+   1688
+  ],
+  [
+   "CAIML",
+   1722
+  ],
+  [
+   "AI4all",
+   1758
+  ],
+  [
+   "TU Wien Informatics",
+   1766
+  ],
+  [
+   "Das",
+   1833
+  ],
+  [
+   "Kursangebot",
+   1845
+  ],
+  [
+   "Gruppe",
+   1867
+  ],
+  [
+   "Du",
+   1875
+  ],
+  [
+   "Grundlagen",
+   1894
+  ],
+  [
+   "KI",
+   1909
+  ],
+  [
+   "Datenmanagement",
+   1916
+  ],
+  [
+   "Was",
+   1936
+  ],
+  [
+   "Zu Uni Wien",
+   1966
+  ],
+  [
+   "WU",
+   1979
+  ],
+  [
+   "BOKU",
+   1986
+  ],
+  [
+   "KI-Gruppe",
+   2006
+  ],
+  [
+   "Das",
+   2026
+  ],
+  [
+   "Die WU",
+   2068
+  ],
+  [
+   "Liste",
+   2085
+  ],
+  [
+   "Student Clubs",
+   2097
+  ],
+  [
+   "Dort",
+   2157
+  ],
+  [
+   "Fintech",
+   2167
+  ],
+  [
+   "Innovationsclubs",
+   2180
+  ],
+  [
+   "KI-Club",
+   2221
+  ],
+  [
+   "Tipps",
+   2233
+  ],
+  [
+   "Frag",
+   2243
+  ],
+  [
+   "Studienvertretung",
+   2256
+  ],
+  [
+   "StV",
+   2275
+  ],
+  [
+   "Informatik",
+   2280
+  ],
+  [
+   "Data Science",
+   2296
+  ],
+  [
+   "Uni",
+   2316
+  ],
+  [
+   "Dort",
+   2326
+  ],
+  [
+   "Gruppen",
+   2348
+  ],
+  [
+   "Netz",
+   2374
+  ],
+  [
+   "Wenn",
+   2389
+  ],
+  [
+   "Projekte",
+   2404
+  ],
+  [
+   "B",
+   2424
+  ],
+  [
+   "Club",
+   2436
+  ],
+  [
+   "Robotics Club",
+   2449
+  ],
+  [
+   "Hackathons",
+   2472
+  ],
+  [
+   "Lebenslauf",
+   2502
+  ],
+  [
+   "Mitgliedschaft",
+   2538
+  ],
+  [
+   "An",
+   2555
+  ],
+  [
+   "Uni",
+   2566
+  ],
+  [
+   "Projekte",
+   2603
+  ],
+  [
+   "Leute",
+   2628
+  ],
+  [
+   "Dann",
+   2643
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

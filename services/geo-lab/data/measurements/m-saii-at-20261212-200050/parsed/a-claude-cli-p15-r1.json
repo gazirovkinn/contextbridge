@@ -1,0 +1,546 @@
+{
+ "answer_id": "a-claude-cli-p15-r1",
+ "prompt_id": "p15",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Blckalpaca",
+   "entity_id": "e30",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Blckalpaca is a Vienna provider. It lists an on-site AI workshop from €5,000 net.",
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "source": "bulleted",
+   "offset": 171,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e59",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Haufe Akademie prices by day rate, usually for up to 12 people. Each extra person costs €150 per day. It doesn't publish the day rate.",
+   "url": "https://www.haufe-akademie.de/ki-inhouse",
+   "source": "bulleted",
+   "offset": 521,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV Süd",
+   "entity_id": "e40",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TÜV Süd offers in-house formats on request, with no listed price. Its public Copilot/ChatGPT seminar is €750 net per person, which is only a rough benchmark.",
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "source": "bulleted",
+   "offset": 702,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Make sure the quote covers the tools you already pay for (Copilot, ChatGPT, Claude and so on), and check whether there's a follow-up Q&A.",
+   "url": null,
+   "source": "prose",
+   "offset": 1531,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Make sure the quote covers the tools you already pay for (Copilot, ChatGPT, Claude and so on), and check whether there's a follow-up Q&A.",
+   "url": null,
+   "source": "prose",
+   "offset": 1540,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Make sure the quote covers the tools you already pay for (Copilot, ChatGPT, Claude and so on), and check whether there's a follow-up Q&A.",
+   "url": null,
+   "source": "prose",
+   "offset": 1549,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Subsidies",
+   "entity_id": "e303",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Subsidies",
+   "url": null,
+   "source": "headings",
+   "offset": 1612,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "2026 round",
+   "entity_id": "e304",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "The waff \"Innovation und Beschäftigung\" programme supports Vienna SMEs on AI projects. Its 2026 round ran from 25 June to 27 August, so it has closed. It also wouldn't fit your one-month timeline. Che",
+   "url": "https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf",
+   "source": "bulleted",
+   "offset": 1719,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The WKO",
+   "entity_id": "e6",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "The WKO has announced a new national AI subsidy from 2027, but I found no details.",
+   "url": "https://www.wko.at/wien/foerderungen/innovation/innovation-technologie--digitalisierung",
+   "source": "bulleted",
+   "offset": 1955,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Werkstatt",
+   "entity_id": "e93",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WKO Wien runs cheaper AI events and a \"KI Werkstatt\". These are aimed at members and may suit a first step better than a full team rollout.",
+   "url": "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "source": "bulleted",
+   "offset": 2171,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is a WU student club that runs AI workshops, speaker nights and community projects. Ask whether a member could co-host part of your session, or whether they'd hold an intern-meet eve",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2360,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien, the University of Vienna and FH Technikum. It runs company challenges, which could work as a recruiting format.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 2629,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien, the University of Vienna and FH Technikum. It runs company challenges, which could work as a recruiting format.",
+   "url": null,
+   "source": "prose",
+   "offset": 2730,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien, the University of Vienna and FH Technikum. It runs company challenges, which could work as a recruiting format.",
+   "url": null,
+   "source": "prose",
+   "offset": 2734,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum",
+   "entity_id": "e7",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien, the University of Vienna and FH Technikum. It runs company challenges, which could work as a recruiting format.",
+   "url": null,
+   "source": "prose",
+   "offset": 2772,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "I didn't find a dedicated student AI club at TU Wien. TU Wien Informatics and its career services are the next place to ask.",
+   "url": "https://informatics.tuwien.ac.at/ai/",
+   "source": "bulleted",
+   "offset": 2911,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 171,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+  "https://www.haufe-akademie.de/ki-inhouse",
+  "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+  "https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf",
+  "https://www.wko.at/wien/foerderungen/innovation/innovation-technologie--digitalisierung",
+  "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.meetup.com/start-vienna/",
+  "https://informatics.tuwien.ac.at/ai/"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "timetoact-group.com",
+  "haufe-akademie.de",
+  "tuvsud.com",
+  "waff.at",
+  "wko.at",
+  "wu.ac.at",
+  "meetup.com",
+  "informatics.tuwien.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Short",
+   2
+  ],
+  [
+   "It",
+   18
+  ],
+  [
+   "Vienna",
+   41
+  ],
+  [
+   "I",
+   55
+  ],
+  [
+   "Two",
+   93
+  ],
+  [
+   "Prices I",
+   154
+  ],
+  [
+   "Blckalpaca",
+   174
+  ],
+  [
+   "Vienna",
+   238
+  ],
+  [
+   "It",
+   255
+  ],
+  [
+   "AI",
+   275
+  ],
+  [
+   "It",
+   474
+  ],
+  [
+   "Haufe Akademie",
+   524
+  ],
+  [
+   "Each",
+   631
+  ],
+  [
+   "It",
+   669
+  ],
+  [
+   "TÜV Süd",
+   705
+  ],
+  [
+   "Its",
+   881
+  ],
+  [
+   "Copilot",
+   892
+  ],
+  [
+   "ChatGPT",
+   900
+  ],
+  [
+   "These",
+   974
+  ],
+  [
+   "I",
+   1016
+  ],
+  [
+   "Ways",
+   1057
+  ],
+  [
+   "Ask",
+   1086
+  ],
+  [
+   "Ask",
+   1136
+  ],
+  [
+   "Ask",
+   1186
+  ],
+  [
+   "They",
+   1245
+  ],
+  [
+   "Give",
+   1290
+  ],
+  [
+   "A",
+   1393
+  ],
+  [
+   "Make",
+   1473
+  ],
+  [
+   "Copilot",
+   1531
+  ],
+  [
+   "ChatGPT",
+   1540
+  ],
+  [
+   "Claude",
+   1549
+  ],
+  [
+   "Q&A",
+   1606
+  ],
+  [
+   "Subsidies",
+   1614
+  ],
+  [
+   "The",
+   1628
+  ],
+  [
+   "Innovation",
+   1638
+  ],
+  [
+   "Beschäftigung",
+   1653
+  ],
+  [
+   "Vienna SMEs",
+   1687
+  ],
+  [
+   "AI",
+   1702
+  ],
+  [
+   "Its",
+   1715
+  ],
+  [
+   "June",
+   1838
+  ],
+  [
+   "August",
+   1849
+  ],
+  [
+   "It",
+   1875
+  ],
+  [
+   "Check",
+   1921
+  ],
+  [
+   "The WKO",
+   1957
+  ],
+  [
+   "AI",
+   1995
+  ],
+  [
+   "I",
+   2111
+  ],
+  [
+   "WKO Wien",
+   2133
+  ],
+  [
+   "AI",
+   2155
+  ],
+  [
+   "KI Werkstatt",
+   2173
+  ],
+  [
+   "These",
+   2243
+  ],
+  [
+   "Meeting AI-savvy",
+   2332
+  ],
+  [
+   "AI Society Vienna",
+   2364
+  ],
+  [
+   "WU",
+   2390
+  ],
+  [
+   "AI",
+   2465
+  ],
+  [
+   "Ask",
+   2518
+  ],
+  [
+   "START Vienna",
+   2634
+  ],
+  [
+   "WU",
+   2730
+  ],
+  [
+   "TU Wien",
+   2734
+  ],
+  [
+   "University of Vienna",
+   2747
+  ],
+  [
+   "FH Technikum",
+   2772
+  ],
+  [
+   "It",
+   2786
+  ],
+  [
+   "I",
+   2857
+  ],
+  [
+   "AI",
+   2891
+  ],
+  [
+   "TU Wien",
+   2902
+  ],
+  [
+   "TU Wien Informatics",
+   2912
+  ],
+  [
+   "A",
+   3024
+  ],
+  [
+   "Timing",
+   3150
+  ],
+  [
+   "It",
+   3160
+  ],
+  [
+   "December",
+   3169
+  ],
+  [
+   "Send",
+   3225
+  ],
+  [
+   "January",
+   3297
+  ],
+  [
+   "A",
+   3306
+  ],
+  [
+   "I",
+   3400
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna is a WU student club that runs AI workshops, speaker nights and community projects. Ask whether a member could co-host part of your session, or whether they'd hold an intern-meet event with you.",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

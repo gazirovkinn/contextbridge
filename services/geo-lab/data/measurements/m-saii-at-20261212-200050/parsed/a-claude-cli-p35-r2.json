@@ -1,0 +1,377 @@
+{
+ "answer_id": "a-claude-cli-p35-r2",
+ "prompt_id": "p35",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna. The listings give conflicting dates (10, 18 and 22 December). A hackathon is also a bigger commitment than a casual meetup, so check the details first.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 656,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The WU student AI club's SAII Talks on 3 December",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "The WU student AI club's SAII Talks on 3 December has already passed.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 866,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The WU",
+   "entity_id": "e4",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "The WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 868,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Vienna AI",
+   "entity_id": "e5",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 940,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Platform Engineering Vienna",
+   "entity_id": "e90",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Platform Engineering Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1104,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Austria Meetup page",
+   "entity_id": "e447",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Check the AI Austria Meetup page. It's a recurring Vienna group, and its listings say its events are in English and free.",
+   "url": "https://www.meetup.com/ai-austria/",
+   "source": "numbered",
+   "offset": 1201,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria Meetup",
+   "entity_id": "e26",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Austria Meetup",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1202,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna December",
+   "entity_id": "e763",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna December",
+   "url": null,
+   "source": "known_entity",
+   "offset": 339,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 373,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI Factory",
+   "entity_id": "e6",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "AI Factory",
+   "url": null,
+   "source": "known_entity",
+   "offset": 516,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 656,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://www.meetup.com/ai-austria/",
+  "https://aiaustria.com/event-calendar",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://www.meetup.com/vienna-ai/",
+  "https://dev.events/meetups/EU/AT/Vienna/ai"
+ ],
+ "cited_domains": [
+  "meetup.com",
+  "aiaustria.com",
+  "allai.events",
+  "hackevents.net",
+  "dev.events"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.0,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks on 3 December has already passed",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "English",
+   84
+  ],
+  [
+   "There",
+   133
+  ],
+  [
+   "Your",
+   250
+  ],
+  [
+   "January",
+   289
+  ],
+  [
+   "Possible",
+   301
+  ],
+  [
+   "Safe & Ethical AI Vienna December",
+   339
+  ],
+  [
+   "Social",
+   373
+  ],
+  [
+   "December",
+   384
+  ],
+  [
+   "It",
+   407
+  ],
+  [
+   "I",
+   463
+  ],
+  [
+   "AI Factory",
+   516
+  ],
+  [
+   "AI",
+   539
+  ],
+  [
+   "AT",
+   542
+  ],
+  [
+   "The",
+   548
+  ],
+  [
+   "December",
+   583
+  ],
+  [
+   "I",
+   593
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   660
+  ],
+  [
+   "The",
+   687
+  ],
+  [
+   "December",
+   738
+  ],
+  [
+   "A",
+   749
+  ],
+  [
+   "Things",
+   842
+  ],
+  [
+   "The WU",
+   868
+  ],
+  [
+   "AI",
+   883
+  ],
+  [
+   "SAII Talks",
+   893
+  ],
+  [
+   "December",
+   909
+  ],
+  [
+   "The Vienna AI",
+   940
+  ],
+  [
+   "Data Community Austria Day",
+   1006
+  ],
+  [
+   "January",
+   1039
+  ],
+  [
+   "Platform Engineering Vienna",
+   1104
+  ],
+  [
+   "December",
+   1138
+  ],
+  [
+   "AI-specific",
+   1153
+  ],
+  [
+   "What I'd",
+   1169
+  ],
+  [
+   "Check",
+   1191
+  ],
+  [
+   "AI Austria Meetup",
+   1202
+  ],
+  [
+   "It",
+   1263
+  ],
+  [
+   "Vienna",
+   1280
+  ],
+  [
+   "English",
+   1333
+  ],
+  [
+   "Look",
+   1354
+  ],
+  [
+   "AI Austria",
+   1367
+  ],
+  [
+   "Ask",
+   1471
+  ],
+  [
+   "AI",
+   1493
+  ],
+  [
+   "Many",
+   1531
+  ],
+  [
+   "Late December",
+   1589
+  ],
+  [
+   "December",
+   1648
+  ],
+  [
+   "January",
+   1662
+  ],
+  [
+   "If",
+   1671
+  ],
+  [
+   "January",
+   1692
+  ],
+  [
+   "If",
+   1739
+  ],
+  [
+   "I",
+   1782
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

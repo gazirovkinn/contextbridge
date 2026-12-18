@@ -1,0 +1,116 @@
+{
+ "answer_id": "a-claude-cli-p21-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p21",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:43:18+00:00",
+ "seconds": 27.821,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI-Studierendenverein in Wien gesucht, der über mehrere Semester einen klaren Lernweg bietet und nicht nur einzelne Vorträge. Was gibt es da?",
+ "raw_text": "Ich habe in Wien keinen Studierendenverein gefunden, der KI über mehrere Semester als aufeinander aufbauenden Lernweg anbietet. Drei Suchen haben nur Angebote der Hochschulen selbst gezeigt, nämlich einzelne Workshops, Leitfäden und Studiengänge. Das heißt nicht, dass es so einen Verein nicht gibt. Kleine Initiativen sind oft schlecht auffindbar.\n\n**Was ich gefunden habe**\n- **Universität Wien:** Es gibt KI-Kurse und Workshops über u:rise. Die Universitätsbibliothek bietet die Reihe „AI Literacy\" an. Das sind aber einzelne Termine ohne durchgehenden Lernpfad. ([Uni Wien: KI im Studium](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium), [u:rise](https://urise.univie.ac.at/mod/booking/optionview.php?optionid=2412&cmid=11287))\n- **TU Wien:** Das Projekt [AI4All](https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all) läuft von Oktober 2025 bis August 2028. Geplant ist ein fakultätsübergreifendes KI-Modul mit 12 ECTS für Studiengänge außerhalb der Informatik. Es ist aber ein Lehrprojekt und kein Verein. Außerdem gibt es den KI-Assistenten [TUna](https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien).\n- **FH Campus Wien:** Das „Prompt Labor\" ist ein Experimentierraum für KI-Literacy. Es ist ein Einzelformat.\n- **FH Technikum Wien:** Das [Master-Programm AI & Data Science](https://technikum-wien.at/en/programs/master-ai-engineering) ist nach Semestern aufgebaut. Das ist ein Studium und kein Verein.\n- **WU Wien:** Das [Applied AI Network](https://wu.ac.at/applied-ai-network/events/past-events) und der [AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025) sind Veranstaltungen. Ob es dazu eine studentische Gruppe gibt, habe ich nicht geprüft.\n\n**Wo ich weitersuchen würde**\n- Bei der **HTU Wien** (TU Wien) und den **Fachschaften Informatik** nach Referaten oder Hochschulgruppen zu KI.\n- Bei der **ÖH** der jeweiligen Uni nach Initiativen und Vereinen. Die ÖH führt oft Listen studentischer Gruppen.\n- Im **Vereinsregister (ZVR)** und auf Plattformen wie Meetup oder LinkedIn mit Stichworten wie „AI Club Wien\" oder „Machine Learning Student Society Vienna\".\n- Bei Instituten und Lehrenden. Studentische KI-Gruppen hängen oft an einem Institut, und eine Anfrage dort führt schneller zum Ziel.\n\nWenn du mir sagst, an welcher Uni oder FH du studierst und ob du eher technisch (ML, Programmieren) oder anwendungsorientiert (KI-Kompetenz im Studium) lernen willst, suche ich gezielter.\n\nSources:\n- [Uni Wien: Umgang mit KI im Studium](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium)\n- [u:rise Uni Wien](https://urise.univie.ac.at/mod/booking/optionview.php?optionid=2412&cmid=11287)\n- [TU Wien AI4All](https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all)\n- [TU Wien TUna](https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien)\n- [FH Technikum Wien Master AI](https://technikum-wien.at/en/programs/master-ai-engineering)\n- [WU Applied AI Network](https://wu.ac.at/applied-ai-network/events/past-events)\n- [WU AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025)",
+ "citations": [
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "title": "Uni Wien: KI im Studium"
+  },
+  {
+   "url": "https://urise.univie.ac.at/mod/booking/optionview.php?optionid=2412&cmid=11287",
+   "title": "u:rise"
+  },
+  {
+   "url": "https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all",
+   "title": "AI4All"
+  },
+  {
+   "url": "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "title": "TUna"
+  },
+  {
+   "url": "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "title": "Master-Programm AI & Data Science"
+  },
+  {
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "title": "Applied AI Network"
+  },
+  {
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "title": "AI in Action Hackathon"
+  }
+ ],
+ "usage": {
+  "input_tokens": 14982,
+  "output_tokens": 2035,
+  "cost_usd": 0.08358360000000001
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Studierendenverein Wien Student Initiative künstliche Intelligenz",
+   "AI student association Vienna TU Wien Uni Wien learning program semesters",
+   "Verein Studierende KI Wien \"AI\" Club Hochschulgruppe Workshops Semester Curriculum Mitglieder"
+  ],
+  "search_result_urls": [
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://studieren.univie.ac.at/ki",
+   "https://studieren.univie.ac.at/umgang-mit-ki-im-studium/",
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/ki-im-studium-was-ist-erlaubt",
+   "https://www.tuwien.at/studium/studieren-an-der-tuw/ki-im-studium",
+   "https://www.schwaebische.de/regional/bodensee/friedrichshafen/studenten-wollen-angste-im-umgang-mit-ki-abbaue-4242607",
+   "https://www.bmwet.gv.at/bmafjgvat/wissenschaft/leitthemen/digitalisierung/ki.html",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://bibliothek.univie.ac.at/edutube-schulungen/files/WS-6_KI%20braucht%20dich_SEK-2.pdf",
+   "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+   "https://www.tuwien.at/alle-news/news/edulab-bildungsfruehstueck-ki-fuer-schulen",
+   "https://bibliothek.univie.ac.at/edutube-schulungen/files/KI%20braucht%20dich_SEK-1-120%20Min_SEK-2_180%20Min.pdf",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Pressemitteilung-–-KI-Nutzung-im-Bildungsbereich.pdf",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://mmf.univie.ac.at/ai-science-school",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://tuwien.at/en/ace/testbereich/home/news/leadership-in-transition-understanding-artificial-intelligence-as-a-leader",
+   "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+   "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.tuwien.at/en/ace/news/news/certified-ai-manager-first-cohort-recap",
+   "https://www.tuwien.at/en/all-news/news/klassische-datenbanken-sind-auch-teil-des-stoffs",
+   "https://www.tuwien.at/en/research/events/detail/news/idx-27354",
+   "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "https://www.tuwien.at/ace/ki-innovation",
+   "https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all",
+   "https://media-hp.technikum-wien.at/media/20260422101057/FHTW_012026_MASTER_ARTIFICIAL-INTELLIGENCE-DATA-SCIENCE.pdf",
+   "https://www.tuwien.at/forschung/events/externe-veranstaltungen/news/idx-27354",
+   "https://media-hp.technikum-wien.at/media/20251125112438/FHTW_112025_MAD_Flyer_Web-1.pdf",
+   "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "https://zid.univie.ac.at/ki/datenschutz-hilfe-und-arbeitsgruppen",
+   "https://www.austria.com/artikel/hochschulallianzen-diskutieren-ki-bildung-in-wien/10032497",
+   "https://www.hcw.ac.at/lehre/zentrum-fuer-wissenschaftliches-schreiben",
+   "https://urise.univie.ac.at/mod/booking/optionview.php?optionid=2412&cmid=11287",
+   "https://phwien.ac.at/infos_termine/future-learning-lab-workshops-einfuhrung-in-die-kunstliche-intelligenz-und-werde-kreativ-mit-ki/",
+   "https://bgverteilerkreis.phwien.ac.at/news/",
+   "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/",
+   "https://edulab.ifs.tuwien.ac.at/programme/ki-dtl/",
+   "https://backend.univie.ac.at/index.php?L=0%C2%A4tPage%3D6&id=225777"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

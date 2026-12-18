@@ -1,0 +1,66 @@
+{
+ "answer_id": "a-gemini-p01-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p01",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:02:25+00:00",
+ "seconds": 78.772,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which student AI clubs or communities in Vienna can I join as a business student? I only have 2-4 hours a week and want to spend under €50 a semester.",
+ "raw_text": "Several student clubs and open AI communities in Vienna welcome business students and fit within **2–4 hours/week** and **under €50/semester**. Exact weekly hours and some club-specific fees are not always published upfront, so it is worth confirming details on their application forms.\n\n---\n\n### 1. Best Direct Fits (Student-Focused, Business-Friendly)\n\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech))\n  * **Why it fits:** A student-run AI association rooted at **WU Vienna** that explicitly targets students from all academic backgrounds (no coding required). Its membership form also includes an *\"Other university\"* option if you study elsewhere in Vienna.\n  * **Cost:** **Free** for general student membership.\n  * **Time commitment:** Flexible and event-based (evening hands-on tool workshops, speaker nights, and periodic hackathons), so you can easily keep it to 2–4 hours/week. *(Applying for a core organizing board role would take more time.)*\n\n* **Young AI Leaders (YAIL) Vienna** ([youngaileaders.at](https://youngaileaders.at))\n  * **Why it fits:** Part of the *AI for Good* network for ages 18–30. Multidisciplinary by design—bringing together business/economics students, founders, policymakers, and developers around AI strategy, governance, and entrepreneurship.\n  * **Cost:** Approval-based applications; local hub kickoffs and fireside chats are typically **free** (confirm if any structural hub fee applies when you apply).\n  * **Time commitment:** Flexible—members are only expected to attend in person a few times a year, with optional workshops and projects.\n\n* **Digital Economy Club (DEC) — WU Wien only** ([digitaleconomyclub.com](https://digitaleconomyclub.com))\n  * **Why it fits:** Focused on digital tech, information systems, and data-driven business.\n  * **Cost:** **Free** for WU students in eligible tracks (Regular membership for Digital Economy / Information Systems Master's students; Associate membership for Business Information Systems Bachelor's students, students with relevant WU specializations, or exchange students in relevant courses). *(Not applicable if you aren't at WU—their Contributing Member tier is €100/year.)*\n  * **Time commitment:** Event- and networking-based; easily fits 2–4 hours/week.\n\n* **Fintech & Innovation Club — WU Wien**\n  * **Why it fits:** WU student club covering AI in finance, digital banking, and blockchain.\n  * **Cost & Time:** Not publicly listed on a static page—reach out via their WU student club channels/Instagram/LinkedIn to confirm current semester fees and time expectations before joining.\n\n---\n\n### 2. Open Vienna AI Communities (Low-Barrier & Cheap)\n\nIf you want regular exposure alongside your studies without strict club obligations:\n\n* **AI & Coffee (Vienna)** (on Meetup)\n  * **Cost:** **Free** (you only pay for your own café drink).\n  * **Time commitment:** Drop-in casual meetups with students, entrepreneurs, and builders—no weekly obligation.\n* **Vienna Data Science Group (VDSG)** ([viennadatasciencegroup.at](https://viennadatasciencegroup.at))\n  * **Cost:** **€24/year** for students (~€12/semester; requires a student discount code from organizers at an event; standard membership is €39/year).\n  * **Time commitment:** Attend talks, workshops, and data jams as your schedule allows.\n* **Effective Altruism Austria / EA Vienna** ([ea-austria.org](https://ea-austria.org))\n  * **Cost:** Socials and meetups are typically **free**.\n  * **Time commitment:** Flexible discussion groups and student socials covering AI safety, policy, and governance (good if you're interested in the ethics/strategy side rather than coding).\n\n---\n\n### 3. Popular Options to Watch Out For (Time or Budget Limits)\n\n* **Lumos** ([lumostech.org](https://lumostech.org)): A well-known Vienna Data & AI student club bridging WU, TU Wien, and Uni Wien that actively recruits **business students** for strategy, project management, and client relations. However, joining is competitive (semester application windows), student fee/hour expectations aren't listed publicly, and its *Builders Club* runs 1–3 month corporate consulting projects that may push past 2–4 hours/week.\n* **START Vienna** ([start-vienna.com](https://start-vienna.com)): Great for AI/tech entrepreneurship across all Vienna universities and well under budget at **€15/semester**, **but** active members typically spend **7–15 hours/week**, which exceeds your limit.\n* **AI Austria** ([aiaustria.com](https://aiaustria.com)): Hosts open meetups (*AI Afterwork*, *Codeforce*), **but** formal individual membership is **€100/year** (~€50/semester) with no widely advertised student discount tier.\n\n### Suggested Next Step\nStart by applying as a general member to **AI Society Vienna** (free, zero-coding workshops, easy to cap at 2–4 hours/week) and supplement it with **AI & Coffee** or **VDSG** meetups whenever your week allows.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://youngaileaders.at",
+   "title": "youngaileaders.at"
+  },
+  {
+   "url": "https://digitaleconomyclub.com",
+   "title": "digitaleconomyclub.com"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "viennadatasciencegroup.at"
+  },
+  {
+   "url": "https://ea-austria.org",
+   "title": "ea-austria.org"
+  },
+  {
+   "url": "https://lumostech.org",
+   "title": "lumostech.org"
+  },
+  {
+   "url": "https://start-vienna.com",
+   "title": "start-vienna.com"
+  },
+  {
+   "url": "https://aiaustria.com",
+   "title": "aiaustria.com"
+  }
+ ],
+ "usage": {
+  "input_tokens": 46605,
+  "output_tokens": 5883,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 76.109961,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

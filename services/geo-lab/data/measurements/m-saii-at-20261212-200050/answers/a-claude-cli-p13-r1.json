@@ -1,0 +1,90 @@
+{
+ "answer_id": "a-claude-cli-p13-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p13",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:08:36+00:00",
+ "seconds": 18.245,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich studiere BWL in Wien und arbeite nebenbei. Gibt es hier eine KI-Community für Studierende, bei der ich mit ca. 3 Stunden pro Woche mitmachen kann und am Ende etwas für Bewerbungen vorzeigen kann?",
+ "raw_text": "Ja, es gibt für dich zwei sinnvolle Anlaufstellen. Ob der Zeitaufwand und ein Zertifikat passen, konnte ich nicht prüfen.\n\n**1. AI Society Vienna (WU)**\n- Sie steht auf der Liste der WU-Student-Clubs und steht allen WU-Studierenden offen.\n- Laut Beschreibung gibt es praxisnahe Workshops, Speaker-Abende und Projekte, die die Community selbst aufbaut.\n- Das passt gut zu BWL und zu wenig Zeit. Mit 3 Stunden pro Woche kommst du bei Workshops und kleinen Projekten wahrscheinlich gut mit.\n- Einen Beitrittslink und Kontaktdaten habe ich nicht gefunden. Die findest du auf der Seite der [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs).\n- Prüfe vor dem Beitritt, ob der Club aktuell aktiv ist.\n\n**2. START Vienna**\n- Das ist eine studentische Non-Profit-Organisation, die Studierende mit Startups und Unternehmen vernetzt. Die Mitglieder kommen von mehreren Wiener Unis, darunter WU und TU Wien.\n- Die Projekte drehen sich um echte Unternehmensaufgaben. Das lässt sich im Lebenslauf gut belegen, auch wenn der Fokus eher auf Startups als auf KI liegt.\n- Mehr Infos gibt es bei [START Vienna auf Meetup](https://www.meetup.com/start-vienna/).\n\n**Weitere Möglichkeiten**\n- **WU \"AI in Action\" Hackathon:** Hier arbeitest du im Team an einem konkreten Ergebnis. Das ist für Bewerbungen gut vorzeigbar. Infos gibt es beim [WU Innovation Office](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025). Ob und wann es eine neue Runde gibt, habe ich nicht geprüft.\n- **AI4All (TU Wien):** Das ist ein Angebot, mit dem Studierende aller Fächer eine KI-Qualifikation erwerben können. Es ist hier eher ein Kurs als eine Community. Infos auf der [Seite zu AI4All](https://www.tuwien.at/mwbw/im/pim/projekte/ai4all).\n- **Eigene Initiative:** Die WU bietet auch die Möglichkeit, einen eigenen Student Club zu gründen. Das ist aber mehr Aufwand als 3 Stunden pro Woche.\n\n**Was du vorzeigen kannst**\nMit dem Zeitbudget solltest du ein konkretes Projekt anstreben, zum Beispiel einen KI-Anwendungsfall für ein Unternehmen oder einen Hackathon-Beitrag. Schreib die Club-Organisatoren an und frag direkt nach Aufgaben, Zeitaufwand und einer Teilnahmebestätigung.\n\nIch kann dir gern eine kurze Anfrage-Mail an AI Society Vienna formulieren.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [START Vienna (Meetup)](https://www.meetup.com/start-vienna/)\n- [WU AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025)\n- [AI4All (TU Wien)](https://www.tuwien.at/mwbw/im/pim/projekte/ai4all)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU Student Clubs"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna auf Meetup"
+  },
+  {
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+   "title": "WU Innovation Office"
+  },
+  {
+   "url": "https://www.tuwien.at/mwbw/im/pim/projekte/ai4all",
+   "title": "Seite zu AI4All"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7104,
+  "output_tokens": 1795,
+  "cost_usd": 0.05828710000000001
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Community Studierende Wien Student Club AI Projekte BWL",
+   "AI student association Vienna WU TU Wien join projects (e.g. Vienna AI student initiative)"
+  ],
+  "search_result_urls": [
+   "https://www.studium.at/angebot/wu-wirtschaftsuniversitaet-wien/ai-transforming-business-zer",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "https://www.aco.net/fileadmin/verein/infoshares/aconet-infoshare_2025-10-23.pdf",
+   "https://www.tuwien.at/mwbw/im/pim/projekte/ai4all",
+   "https://www.wko.at/wien/news/der-ki-boost-fuer-wiens-betriebe",
+   "https://www.studium.at/ki-machine-learning",
+   "https://www.tuwien.at/ace/ki-innovation",
+   "https://www.tuwien.at/ace/programme/seminare-konferenzen/technologie-innovation/zertifizierte-r-ki-manager-in",
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://www.tuwien.at/alle-news/news/rueckblick-ki-manager-ausbildung-erster-durchgang",
+   "https://www.tuwien.at/ace/news/news/rueckblick-ki-manager-ausbildung-erster-durchgang",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://www.tuwien.at/ace/ki-braucht-haltung",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://technikum-wien.at/en/research-projects/ai-anwenden-und-verstehen",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://at.linkedin.com/in/johannes-pulkrab-67636a25b",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://www.meetup.com/start-vienna/",
+   "https://informatics.tuwien.ac.at/news/3022",
+   "https://caiml.dbai.tuwien.ac.at/news/120",
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.tuwien.at/en/ace/alumni-relations/ace-community-talks/ai-workshop-christoph-tatzber",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://www.meetup.com/vienna-data-science-tools/",
+   "https://informatics.tuwien.ac.at/news/2954"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

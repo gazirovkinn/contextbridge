@@ -1,0 +1,123 @@
+{
+ "answer_id": "a-claude-cli-p05-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p05",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:05:22+00:00",
+ "seconds": 25.046,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+ "raw_text": "Ich habe keine reine KI-Studierendengruppe in Wien gefunden. Es gibt aber ein paar Anlaufstellen, die dem nahekommen. Die Kosten konnte ich bei keiner davon bestätigen, das musst du jeweils selbst prüfen.\n\n**Studentische Gruppen**\n- **TU Wien Robotics Club:** Das ist die beste Option, die ich gefunden habe. Der Club ist studentisch organisiert und befasst sich mit KI/ML, Robotik und Hardware. Er hat laut eigener Angabe über 200 Mitglieder aus sechs Studienrichtungen. Zur Mitgliedschaft gehören Werkstatt- und Laborzugang sowie Anschubfinanzierung für Projekte. Das passt gut für Kontakte und für Projekte im Lebenslauf. Ob er unter 30 € pro Semester bleibt, musst du auf [tuwrc.at](https://www.tuwrc.at/) nachsehen.\n- **C'est La Wien:** Das ist eine Community für Studierende im Bereich lernende Algorithmen, organisiert von ML-Doktorand:innen der TU Wien und der Uni Wien. Die erste Ausgabe war im Februar 2023, ob es noch aktiv ist, weiß ich nicht. Infos stehen auf der Seite der [Organisator:innen](https://cestlawien.github.io/organizers/).\n\n**Offene Community-Treffen**\n- [Vienna AI Meetup](https://www.meetup.com/vienna-ai/) und [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/) sind keine Studierendengruppen. Sie sind aber offen für Studierende und eignen sich zum Netzwerken mit Leuten aus der Praxis. Sie kosten meist nichts oder wenig.\n\n**Angebote der Uni**\n- **CAIML (TU Wien):** Das Zentrum für KI und ML hat eine [generative-KI-Gruppe](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/). Sie hatte eine „Builder initiative“ für Studierende mit Workshops und Treffen. Ob sie aktuell läuft, habe ich nicht geprüft. Veranstaltungen kündigt auch das [CAIML](https://caiml.org/) an.\n- **[AI4all (TU Wien Informatics)](https://informatics.tuwien.ac.at/ai4all/):** Das ist ein Kursangebot und keine Gruppe. Du lernst dort die Grundlagen von KI und Datenmanagement.\n\n**Was ich nicht gefunden habe**\nZu Uni Wien, WU und BOKU habe ich keine KI-Gruppe gefunden. Das heißt nicht, dass es dort keine gibt. Die WU hat eine [Liste ihrer Student Clubs](https://www.wu.ac.at/studium/student-clubs). Dort sind Fintech- und Innovationsclubs dabei, aber kein klarer KI-Club.\n\n**Tipps**\n- Frag bei der Studienvertretung (StV) Informatik oder Data Science deiner Uni nach. Dort weiß man oft von Gruppen, die nicht gut im Netz stehen.\n- Wenn du selbst Projekte machst, z. B. in einem Club wie dem Robotics Club oder bei Hackathons, bringt dir das im Lebenslauf meist mehr als die reine Mitgliedschaft.\n\nAn welcher Uni studierst du, und willst du eher Projekte bauen oder eher Leute treffen? Dann kann ich gezielter suchen.\n\nSources:\n- [TU Wien Robotics Club](https://www.tuwrc.at/)\n- [C'est La Wien](https://cestlawien.github.io/organizers/)\n- [Vienna AI Meetup](https://www.meetup.com/vienna-ai/)\n- [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/)\n- [CAIML generative AI group](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/)\n- [CAIML](https://caiml.org/)\n- [AI4all](https://informatics.tuwien.ac.at/ai4all/)\n- [WU Student Clubs](https://www.wu.ac.at/studium/student-clubs)",
+ "citations": [
+  {
+   "url": "https://www.tuwrc.at/",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://cestlawien.github.io/organizers/",
+   "title": "Organisator:innen"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-ai/",
+   "title": "Vienna AI Meetup"
+  },
+  {
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "title": "AI & Coffee"
+  },
+  {
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "title": "generative-KI-Gruppe"
+  },
+  {
+   "url": "https://caiml.org/",
+   "title": "CAIML"
+  },
+  {
+   "url": "https://informatics.tuwien.ac.at/ai4all/",
+   "title": "AI4all (TU Wien Informatics)"
+  },
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "Liste ihrer Student Clubs"
+  }
+ ],
+ "usage": {
+  "input_tokens": 14463,
+  "output_tokens": 2003,
+  "cost_usd": 0.07794039999999999
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Studierendengruppe KI Wien Studierende Verein AI student club Vienna",
+   "TU Wien AI student initiative Mitgliedsbeitrag Universität Wien KI Hochschulgruppe",
+   "AI society Vienna students university club join (TU Wien, Uni Wien, WU, BOKU) machine learning student organization"
+  ],
+  "search_result_urls": [
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://www.technikum-wien.at/en/ai-technologies-projekte/",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://www.technikum-wien.at/en/news/students-presented-the-future-of-ai-master-ai-student-showcase-night-2025/",
+   "https://www.ai.study.fau.eu/student-unions/",
+   "https://digitales.wien.gv.at/wp-content/uploads/sites/47/2024/09/AI-Expert-Pool.pdf",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://www.studium.at/angebot/fh-technikum-wien/ai-engineering-master",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://www.meetup.com/vienna-ai/",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.eventbrite.at/e/ai-workshop-with-thinkbeyondai-tickets-1989678861034",
+   "https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all",
+   "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://www.tuwien.at/en/tu-wien/futurefit/projects-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://informatics.tuwien.ac.at/news/2665",
+   "https://www.tuwien.at/en/tu-wien/futurefit/news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.tuwien.at/datatudiscovery/seite",
+   "https://www.tuwien.at/datatudiscovery",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/digitally-supported-teaching/artificial-intelligence-in-education/task-force-on-artificial-intelligence-in-teaching-at-the-tu-vienna",
+   "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://www.tuwien.at/en/all-news/news/kick-off-datatudiscovery-nimmt-fahrt-auf",
+   "https://www.tuwien.at/en/tu-wien/futurefit/projects",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://www.tuwien.at/en/datatudiscovery/page",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://www.tuwien.at/mwbw/im/pim/projekte/ai4all",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/idx-26895-1-3-2-1-1",
+   "https://caiml.org/",
+   "https://informatics.tuwien.ac.at/news/2387",
+   "https://informatics.tuwien.ac.at/orgs/e194-06/",
+   "https://informatics.tuwien.ac.at/ai4all/",
+   "https://www.tuwrc.at/",
+   "https://cestlawien.github.io/organizers/",
+   "https://x.com/caimlTUwien",
+   "https://ml-tuw.github.io/",
+   "https://www.heitzinger.info/CAIML.html"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de"
+}

@@ -1,0 +1,31 @@
+{
+ "name": "en_prose_enumeration",
+ "class": "prose",
+ "language": "en",
+ "offer": "mueller",
+ "answer": {
+  "answer_id": "a-test-en_prose_enumeration",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "For a one-day pass, Impact Hub Vienna, Talent Garden and Müller Coworking are popular choices. Müller Coworking is the cheapest at about €22, while Talent Garden has the largest campus.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Impact Hub Vienna",
+   "Talent Garden",
+   "Müller Coworking"
+  ],
+  "list_style": "prose",
+  "offer_mentioned": true,
+  "offer_position": 3,
+  "offer_cited": false
+ }
+}

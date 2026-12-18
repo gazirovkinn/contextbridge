@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p32-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p32",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:56:57+00:00",
+ "seconds": 65.889,
+ "ok": true,
+ "error": null,
+ "prompt_text": "when's the next AI event for students in Vienna and how much does it cost to get in?",
+ "raw_text": "The next upcoming AI events in Vienna that are open or targeted to students—and what they cost—are listed below (as of **December 13, 2026**):\n\n### 1. Next Student-Focused / University-Hosted AI Events\n* **Machine Learning for Microscopy Hackathon 3 (TU Wien)**\n  * **When:** December 15–17, 2026\n  * **Cost:** **Free** (students can also earn 2 ECTS)\n  * **Note:** In-person registration at TU Wien closed on December 6, 2026; virtual/online registration is open until **December 13, 2026**.\n* **Grok Build Hackathon Vienna / Cursor Hackathon Vienna (WU Campus)**\n  * **When:** **Friday, December 18, 2026** (10:00–21:30; build phase starts at 12:00)\n  * **Where:** WU Library & Learning Center (Welthandelsplatz 1, 1020 Wien)\n  * **Cost:** **Free** (requires registration/approval for a *Hacker* ticket on Luma via `luma.com/spacexai-vienna`; capacity is capped around 200–300 participants, with a waitlist if full).\n* **Looking slightly further ahead:**\n  * **AI Society Vienna** (the WU student AI society) just ran its *Build the Future of Learning* hackathon on December 11, 2026, and has not yet posted its January/February 2027 semester schedule on `aisocietyvienna.tech` / Luma.\n  * **Urban Research to Practice: Science for Policy Hackathon (Uni Wien)** runs **January 12–13, 2027** (final pitches January 19, 2027), tied to a Master's course.\n\n---\n\n### 2. Even Sooner AI Events in Vienna (Open to Students)\nIf you just want to attend a free AI workshop or meetup this week:\n* **Monday, Dec 14, 2026 (17:00–20:00):** *Test & Scale Performance Marketing with fonio.ai* at AI:AT AI Factory Austria (Karl-Farkas-Gasse 22, 1030 Wien) — **Free** (registration required).\n* **Monday, Dec 14, 2026 (19:00–22:00):** *Safe & Ethical AI Vienna December Social* (Wien-Hernals) — **Free** (RSVP via Luma / `safeaiaustria.org`).\n* **Wednesday, Dec 16, 2026 (09:30–18:00):** *Kode, Kekse & Build* at AI:AT AI Factory Austria (hands-on AI workshops + networking) — **Free** (Eventbrite registration required).\n* **Wednesday, Dec 16, 2026 (17:30–20:30):** *Vibe Code Wednesday* at weXelerate Plaza (Praterstraße 1, 1020 Wien) — **Free** (Luma registration).\n\nIn short: if you want an in-person, student-accessible AI hackathon where registration is still relevant right now, the next major one is the **Grok Build / Cursor Hackathon at WU on December 18, 2026**, and it is **free** (subject to Luma ticket approval).",
+ "citations": [],
+ "usage": {
+  "input_tokens": 49759,
+  "output_tokens": 6017,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 63.851701,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

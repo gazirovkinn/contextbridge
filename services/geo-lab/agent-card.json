@@ -1,0 +1,107 @@
+{
+  "name": "GEO Lab",
+  "description": "Generative engine optimization service agent: measures how often an offer (a URL) is named and recommended in AI engine answers to non-branded buyer questions, per engine and intent, with 95% intervals and every answer behind each number; explains gaps with evidence and recommends actions grounded in published GEO experiments. Served only as an MCP server over stdio (tools geo_audit, geo_status, geo_report, geo_recommend); no A2A JSON-RPC operations are served. Live audits are off unless the operator enables them. A read-only MCP mode over HTTP exists for a demo behind a tunnel; it is described in httpInterfaceTemplate and is not served unless the operator starts it and fills in the public address. Prototype for the Grok Build Hackathon Vienna (18.12.2026).",
+  "supportedInterfaces": [
+    {
+      "url": "stdio",
+      "protocolBinding": "MCP",
+      "protocolVersion": "2025-06-18"
+    }
+  ],
+  "provider": {
+    "organization": "GEO Lab (ContextBridge marketplace service, hackathon prototype)",
+    "url": "https://github.com/gazirovkinn/contextbridge/tree/main/services/geo-lab"
+  },
+  "version": "0.1.0",
+  "documentationUrl": "https://github.com/gazirovkinn/contextbridge/blob/main/services/geo-lab/SERVICE.md",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "geo_audit",
+      "name": "GEO audit",
+      "description": "Input (JSON): url (required, the offer's page), market (optional, e.g. 'Vienna, students'), language (optional, e.g. 'en' or 'de'), depth ('quick' | 'standard', optional; quick serves a saved measurement without engine calls). Optional contract v1.1 fields: context, claims. Audit the AI-answer visibility of an offer URL: per engine, how often it is named and recommended in answers to non-branded questions, an engine by intent table, the competitor named instead, identity fusion, with 95% intervals, report rows with the answer ids behind each number, competitors, top gaps and caveats. Quick audits serve a saved measurement (data_source and offer_matches_request say whose data it is) without engine calls; standard audits are off unless the operator enables them. Optional context and claims (contract v1.1) are data; claims are checked against the saved answers. MCP tools: geo_audit, geo_status, geo_report.",
+      "tags": [
+        "geo",
+        "ai-visibility",
+        "audit",
+        "llm-search",
+        "competitors"
+      ],
+      "examples": [
+        "optimize me geo: audit https://saii.at for the Vienna student market",
+        "{\"url\": \"https://saii.at\", \"market\": \"Vienna, students\", \"language\": \"en\", \"depth\": \"quick\"}"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    },
+    {
+      "id": "geo_recommend",
+      "name": "GEO recommendations",
+      "description": "Evidence-backed actions for a finished audit job, each with the published experiment it rests on, effort, expected effect and when to re-measure; tactics shown not to work are flagged. MCP tool: geo_recommend.",
+      "tags": [
+        "geo",
+        "recommendations",
+        "evidence",
+        "experiments"
+      ],
+      "examples": [
+        "What should we change first to show up in AI answers?",
+        "{\"job_id\": \"job-0123456789ab\", \"max\": 5}"
+      ],
+      "inputModes": [
+        "application/json"
+      ],
+      "outputModes": [
+        "application/json"
+      ]
+    }
+  ],
+  "httpInterfaceTemplate": {
+    "served": false,
+    "note": "Template, not a claim. The HTTP mode runs only while the operator has started `python3 mcp/server.py --http 127.0.0.1:PORT --public-url https://<PUBLIC-HOST>` behind a tunnel. To publish it: copy supportedInterface into supportedInterfaces with <PUBLIC-HOST> replaced by the tunnel host, copy securitySchemes and security to the top level of the card, and take them out again when the server stops. The token is given to the client out of band and never written into this card.",
+    "supportedInterface": {
+      "url": "https://<PUBLIC-HOST>/mcp",
+      "protocolBinding": "MCP",
+      "protocolVersion": "2025-06-18"
+    },
+    "transport": "MCP Streamable HTTP, request and response only: POST with application/json in and out; no SSE stream, no session ids, no resumption, no batches",
+    "securitySchemes": {
+      "bearer": {
+        "httpAuthSecurityScheme": {
+          "scheme": "Bearer",
+          "description": "Static token of one server start, sent as Authorization: Bearer <token>."
+        }
+      }
+    },
+    "security": [
+      {
+        "schemes": {
+          "bearer": {
+            "list": []
+          }
+        }
+      }
+    ],
+    "tools": [
+      "geo_measurements",
+      "geo_status",
+      "geo_report",
+      "geo_recommend",
+      "geo_slot_machine"
+    ],
+    "toolsNote": "Read-only over saved measurements. geo_audit is not available over HTTP and no engine is called. A mention is not a recommendation; every rate comes with its numerator and denominator."
+  }
+}

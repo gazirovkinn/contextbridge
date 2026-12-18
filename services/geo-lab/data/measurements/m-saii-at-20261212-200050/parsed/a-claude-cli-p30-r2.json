@@ -1,0 +1,546 @@
+{
+ "answer_id": "a-claude-cli-p30-r2",
+ "prompt_id": "p30",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien and the University of Vienna. It links students with startups and companies and runs START Hack Vienna. It's probably the best first ",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 189,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien and the University of Vienna. It links students with startups and companies and runs START Hack Vienna. It's probably the best first ",
+   "url": null,
+   "source": "prose",
+   "offset": 290,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "START Vienna is a student non-profit with members from WU, TU Wien and the University of Vienna. It links students with startups and companies and runs START Hack Vienna. It's probably the best first ",
+   "url": null,
+   "source": "prose",
+   "offset": 294,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Hack Vienna",
+   "entity_id": "e430",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "START Hack Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 387,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LUMOS Student Organisation",
+   "entity_id": "e414",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "LUMOS Student Organisation ran the Zero One Hack, an AI hackathon with industry challenges from companies such as UNIQA, in cooperation with AI Factory Austria. I only saw this in secondary posts, suc",
+   "url": null,
+   "source": "bulleted",
+   "offset": 444,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 591,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 661,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AIM Austria",
+   "entity_id": "e78",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AIM Austria is a student network at the intersection of medicine and technology. It co-presented a Hinton lecture at TU Wien, so it suits you if your work is health-related.",
+   "url": "https://luma.com/geoffreyhinton",
+   "source": "bulleted",
+   "offset": 746,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hack-Nation",
+   "entity_id": "e415",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Hack-Nation has a Vienna hub for its global AI hackathon.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 961,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The Innovation Office",
+   "entity_id": "e97",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "The Innovation Office",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1115,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU Vienna: The Innovation Office runs the AI in Action Hackathon. WU's idea lab also has hackathon tracks sponsored by companies. Wien Energie sponsored one of the tracks.",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "source": "bulleted",
+   "offset": 1146,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: It ran the Europe Tech Hackathon 2025 with AI themes. It was part of the ViennaUP Festival, and the jury included people from ÖBB and the Vienna Business Agency.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1455,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Europe Tech Hackathon 2025",
+   "entity_id": "e416",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: It ran the Europe Tech Hackathon 2025 with AI themes. It was part of the ViennaUP Festival, and the jury included people from ÖBB and the Vienna Business Agency.",
+   "url": "https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/",
+   "source": "bulleted",
+   "offset": 1491,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖBB",
+   "entity_id": "e333",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "ÖBB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1724,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "TU Wien: TU Wien Informatics and the CAIML centre host AI events, such as the AI Festival and a machine learning hackathon. These are institutional rather than student-run, so I'd approach them about ",
+   "url": "https://informatics.tuwien.ac.at/ai/",
+   "source": "bulleted",
+   "offset": 1775,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Festival",
+   "entity_id": "e364",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI Festival",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1884,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Suggestions",
+   "entity_id": "e417",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Suggestions",
+   "url": null,
+   "source": "headings",
+   "offset": 2145,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FHs",
+   "entity_id": "e524",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "FHs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2601,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LUMOS",
+   "entity_id": "e17",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "I found no sponsorship rates or packages for any of these groups, so you'll need to ask them. I'd email START Vienna and LUMOS first with your budget, the number of interns you want and your preferred",
+   "url": null,
+   "source": "prose",
+   "offset": 2929,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 19,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 189,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.meetup.com/start-vienna/",
+  "https://at.linkedin.com/in/cristianvortolomei",
+  "https://luma.com/geoffreyhinton",
+  "https://luma.com/37954ppi",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+  "https://www.wu.ac.at/gruenden/unser-angebot/ideate/idealab/hackathon-tracks-challenges",
+  "https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/",
+  "https://informatics.tuwien.ac.at/ai/",
+  "https://www.tuwien.at/en/all-news/news/maschinelles-lernen-trifft-auf-mikroskopie-nehmen-sie-am-hackathon-der-tu-wien-teil"
+ ],
+ "cited_domains": [
+  "meetup.com",
+  "at.linkedin.com",
+  "luma.com",
+  "wu.ac.at",
+  "technikum-wien.at",
+  "informatics.tuwien.ac.at",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Several",
+   0
+  ],
+  [
+   "Vienna",
+   18
+  ],
+  [
+   "These",
+   94
+  ],
+  [
+   "Student-run",
+   170
+  ],
+  [
+   "START Vienna",
+   194
+  ],
+  [
+   "WU",
+   290
+  ],
+  [
+   "TU Wien",
+   294
+  ],
+  [
+   "University of Vienna",
+   310
+  ],
+  [
+   "It",
+   332
+  ],
+  [
+   "START Hack Vienna",
+   387
+  ],
+  [
+   "It",
+   406
+  ],
+  [
+   "LUMOS Student Organisation",
+   448
+  ],
+  [
+   "Zero One Hack",
+   485
+  ],
+  [
+   "AI",
+   503
+  ],
+  [
+   "UNIQA",
+   564
+  ],
+  [
+   "AI Factory Austria",
+   591
+  ],
+  [
+   "I",
+   611
+  ],
+  [
+   "LinkedIn",
+   661
+  ],
+  [
+   "AIM Austria",
+   751
+  ],
+  [
+   "It",
+   868
+  ],
+  [
+   "Hinton",
+   886
+  ],
+  [
+   "TU Wien",
+   904
+  ],
+  [
+   "Hack-Nation",
+   965
+  ],
+  [
+   "Vienna",
+   986
+  ],
+  [
+   "AI",
+   1040
+  ],
+  [
+   "University",
+   1058
+  ],
+  [
+   "WU Vienna",
+   1102
+  ],
+  [
+   "The Innovation Office",
+   1115
+  ],
+  [
+   "AI",
+   1147
+  ],
+  [
+   "Action Hackathon",
+   1153
+  ],
+  [
+   "WU",
+   1259
+  ],
+  [
+   "Wien Energie",
+   1413
+  ],
+  [
+   "FH Technikum Wien",
+   1459
+  ],
+  [
+   "It",
+   1480
+  ],
+  [
+   "Europe Tech Hackathon",
+   1492
+  ],
+  [
+   "AI",
+   1641
+  ],
+  [
+   "It",
+   1652
+  ],
+  [
+   "ViennaUP Festival",
+   1671
+  ],
+  [
+   "ÖBB",
+   1724
+  ],
+  [
+   "Vienna Business Agency",
+   1736
+  ],
+  [
+   "TU Wien",
+   1764
+  ],
+  [
+   "TU Wien Informatics",
+   1776
+  ],
+  [
+   "CAIML",
+   1843
+  ],
+  [
+   "AI",
+   1861
+  ],
+  [
+   "AI Festival",
+   1884
+  ],
+  [
+   "These",
+   2056
+  ],
+  [
+   "I'd",
+   2108
+  ],
+  [
+   "Suggestions",
+   2148
+  ],
+  [
+   "Start",
+   2164
+  ],
+  [
+   "A",
+   2197
+  ],
+  [
+   "It",
+   2238
+  ],
+  [
+   "Ask",
+   2365
+  ],
+  [
+   "This",
+   2428
+  ],
+  [
+   "Look",
+   2488
+  ],
+  [
+   "StVs",
+   2525
+  ],
+  [
+   "AI",
+   2535
+  ],
+  [
+   "TU Wien",
+   2559
+  ],
+  [
+   "University of Vienna",
+   2572
+  ],
+  [
+   "FHs",
+   2601
+  ],
+  [
+   "They",
+   2606
+  ],
+  [
+   "Contact",
+   2673
+  ],
+  [
+   "I",
+   2728
+  ],
+  [
+   "I",
+   2808
+  ],
+  [
+   "I'd",
+   2902
+  ],
+  [
+   "START Vienna",
+   2912
+  ],
+  [
+   "LUMOS",
+   2929
+  ],
+  [
+   "Do",
+   3017
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

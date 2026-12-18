@@ -1,0 +1,822 @@
+{
+ "answer_id": "a-gemini-p15-r1",
+ "prompt_id": "p15",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e51",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Lumetria (lumetria.at) — From €1,490 net for an impulse workshop, or from €1,900 for in-house team training packages (covering ChatGPT/Copilot workflows, GDPR/data security, and EU AI Act literacy).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 795,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 938,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 946,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cillian Studio",
+   "entity_id": "e50",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Cillian Studio (cillianstudio.com, Vienna) — From €1,900 net for a 1-day on-site *AI Kickoff*. Rather than slide decks, they walk through actual daily office workflows (inbox, documents, quotes, sched",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1010,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act Article",
+   "entity_id": "e235",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "EU AI Act Article",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1268,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI·PRACT",
+   "entity_id": "e62",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI·PRACT (aipract.at, Vienna/Lower Austria) — Offers customizable half-day on-site orientation workshops in Vienna/NÖ (price on request), as well as compact 3-hour online EU AI Act team trainings (fro",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1424,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Dotbite",
+   "entity_id": "e196",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Boutique tech agencies & advisors — Agencies like Dotbite (dotbite.at) run single-day practical prompt/agent workshops typically in the €2,000–€3,000 bracket, and Paul Kruegel (paulkruegel.com) offers",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1716,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Paul Kruegel",
+   "entity_id": "e596",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Boutique tech agencies & advisors — Agencies like Dotbite (dotbite.at) run single-day practical prompt/agent workshops typically in the €2,000–€3,000 bracket, and Paul Kruegel (paulkruegel.com) offers",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1835,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria’s AI Literacy Landscape",
+   "entity_id": "e597",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Boutique tech agencies & advisors — Agencies like Dotbite (dotbite.at) run single-day practical prompt/agent workshops typically in the €2,000–€3,000 bracket, and Paul Kruegel (paulkruegel.com) offers",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1968,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2333,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2441,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 2452,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EY",
+   "entity_id": "e193",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 2603,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BearingPoint",
+   "entity_id": "e598",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 2607,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Accenture",
+   "entity_id": "e599",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 2621,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Capgemini",
+   "entity_id": "e600",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org) — Interdisciplinary student Data & AI initiative / junior enterprise spanning TU Wien, WU Wien, and Uni Wien. They regularly run corporate project collaborations, hands-on worksh",
+   "url": null,
+   "source": "prose",
+   "offset": 2632,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 17,
+   "is_offer": true,
+   "snippet": "AI Society Vienna / SAII (aisocietyvienna.tech / saii.at) — Student AI club based at WU Wien focused on practical, business-oriented AI (prompting, workflow automation, rapid prototyping, and consulti",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2653,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (aisocietyvienna.tech / saii.at) — Student AI club based at WU Wien focused on practical, business-oriented AI (prompting, workflow automation, rapid prototyping, and consulti",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2653,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "IT & AI Solutions",
+   "entity_id": "e197",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "icons – consulting by students (icons.at) — Austria’s largest student consultancy (active in Vienna) with an IT & AI Solutions track and AI hackathon events. Great fit if you want interns who already ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3136,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Career Center",
+   "entity_id": "e119",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Direct campus & hub channels: TU Career Center (technical/ML talent), WU ZBP Career Center (business & applied AI talent), and AI Hub Vienna (aihub.wien) / AI Factory Austria (AI:AT) (ai-at.eu) commun",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3291,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU ZBP Career Center",
+   "entity_id": "e67",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Direct campus & hub channels: TU Career Center (technical/ML talent), WU ZBP Career Center (business & applied AI talent), and AI Hub Vienna (aihub.wien) / AI Factory Austria (AI:AT) (ai-at.eu) commun",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3335,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Hub Vienna",
+   "entity_id": "e601",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Direct campus & hub channels: TU Career Center (technical/ML talent), WU ZBP Career Center (business & applied AI talent), and AI Hub Vienna (aihub.wien) / AI Factory Austria (AI:AT) (ai-at.eu) commun",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3396,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Direct campus & hub channels: TU Career Center (technical/ML talent), WU ZBP Career Center (business & applied AI talent), and AI Hub Vienna (aihub.wien) / AI Factory Austria (AI:AT) (ai-at.eu) commun",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3431,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Christmas",
+   "entity_id": "e443",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Christmas",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3871,
+   "alt_names": []
+  },
+  {
+   "name_raw": "New Year",
+   "entity_id": "e444",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "New Year",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3881,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT Team",
+   "entity_id": "e482",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "ChatGPT Team",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4616,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4629,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4641,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 28,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 795,
+ "offer_position": 17,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.6,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "AI Society Vienna / SAII is a student AI club based at WU Wien focused on practical, business-oriented AI",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Companies collaborate with them on sponsored workshops, SAII Talks and case challenges",
+   "kind": "event",
+   "status": "not_on_page",
+   "claim_id": "c2",
+   "note": "SAII Talks exist, but company sponsorship is not stated",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   2
+  ],
+  [
+   "Vienna",
+   37
+  ],
+  [
+   "Vienna",
+   130
+  ],
+  [
+   "AI",
+   147
+  ],
+  [
+   "On-Site Practical AI Workshops",
+   217
+  ],
+  [
+   "Vienna",
+   251
+  ],
+  [
+   "Under",
+   259
+  ],
+  [
+   "In Vienna",
+   274
+  ],
+  [
+   "AI",
+   294
+  ],
+  [
+   "Austrian B2B",
+   408
+  ],
+  [
+   "VAT",
+   440
+  ],
+  [
+   "A",
+   506
+  ],
+  [
+   "Austria",
+   667
+  ],
+  [
+   "Focused",
+   694
+  ],
+  [
+   "AI",
+   766
+  ],
+  [
+   "Lumetria",
+   799
+  ],
+  [
+   "From",
+   830
+  ],
+  [
+   "ChatGPT",
+   938
+  ],
+  [
+   "Copilot",
+   946
+  ],
+  [
+   "GDPR",
+   965
+  ],
+  [
+   "EU AI Act",
+   989
+  ],
+  [
+   "Cillian Studio",
+   1014
+  ],
+  [
+   "Vienna",
+   1053
+  ],
+  [
+   "From",
+   1065
+  ],
+  [
+   "AI Kickoff",
+   1104
+  ],
+  [
+   "Rather",
+   1117
+  ],
+  [
+   "EU AI Act Article",
+   1268
+  ],
+  [
+   "Note",
+   1314
+  ],
+  [
+   "AI",
+   1428
+  ],
+  [
+   "PRACT",
+   1431
+  ],
+  [
+   "Vienna",
+   1454
+  ],
+  [
+   "Lower Austria",
+   1461
+  ],
+  [
+   "Offers",
+   1478
+  ],
+  [
+   "Vienna",
+   1540
+  ],
+  [
+   "NÖ",
+   1547
+  ],
+  [
+   "EU AI Act",
+   1603
+  ],
+  [
+   "VAT",
+   1647
+  ],
+  [
+   "Boutique",
+   1664
+  ],
+  [
+   "Agencies",
+   1702
+  ],
+  [
+   "Dotbite",
+   1718
+  ],
+  [
+   "Paul Kruegel",
+   1837
+  ],
+  [
+   "You",
+   1948
+  ],
+  [
+   "AI Austria’s AI Literacy Landscape",
+   1970
+  ],
+  [
+   "Meeting AI-Savvy Students for Internships\n\nRather",
+   2069
+  ],
+  [
+   "Vienna",
+   2184
+  ],
+  [
+   "AI",
+   2208
+  ],
+  [
+   "Lumos",
+   2337
+  ],
+  [
+   "Interdisciplinary",
+   2365
+  ],
+  [
+   "Data & AI",
+   2391
+  ],
+  [
+   "TU Wien",
+   2443
+  ],
+  [
+   "WU Wien",
+   2452
+  ],
+  [
+   "Uni Wien",
+   2465
+  ],
+  [
+   "They",
+   2477
+  ],
+  [
+   "AI",
+   2554
+  ],
+  [
+   "EY",
+   2603
+  ],
+  [
+   "BearingPoint",
+   2607
+  ],
+  [
+   "Accenture",
+   2621
+  ],
+  [
+   "Capgemini",
+   2632
+  ],
+  [
+   "AI Society Vienna",
+   2657
+  ],
+  [
+   "SAII",
+   2677
+  ],
+  [
+   "Student AI",
+   2723
+  ],
+  [
+   "WU Wien",
+   2750
+  ],
+  [
+   "AI",
+   2800
+  ],
+  [
+   "Companies",
+   2900
+  ],
+  [
+   "SAII Talks",
+   2957
+  ],
+  [
+   "Austria",
+   3071
+  ],
+  [
+   "Vienna",
+   3120
+  ],
+  [
+   "IT & AI Solutions",
+   3138
+  ],
+  [
+   "AI",
+   3168
+  ],
+  [
+   "Great",
+   3189
+  ],
+  [
+   "Direct",
+   3259
+  ],
+  [
+   "TU Career Center",
+   3293
+  ],
+  [
+   "ML",
+   3323
+  ],
+  [
+   "WU ZBP Career Center",
+   3337
+  ],
+  [
+   "AI",
+   3380
+  ],
+  [
+   "AI Hub Vienna",
+   3398
+  ],
+  [
+   "AI Factory Austria",
+   3433
+  ],
+  [
+   "AI",
+   3453
+  ],
+  [
+   "AT",
+   3456
+  ],
+  [
+   "Creative",
+   3496
+  ],
+  [
+   "If",
+   3513
+  ],
+  [
+   "AI",
+   3628
+  ],
+  [
+   "Lumos",
+   3646
+  ],
+  [
+   "AI Society Vienna",
+   3655
+  ],
+  [
+   "January",
+   3676
+  ],
+  [
+   "Practical Tips for Your",
+   3726
+  ],
+  [
+   "Month Timeline",
+   3752
+  ],
+  [
+   "Account",
+   3773
+  ],
+  [
+   "December",
+   3789
+  ],
+  [
+   "January",
+   3798
+  ],
+  [
+   "Since",
+   3818
+  ],
+  [
+   "December",
+   3834
+  ],
+  [
+   "Christmas",
+   3871
+  ],
+  [
+   "New Year",
+   3881
+  ],
+  [
+   "Reach",
+   3921
+  ],
+  [
+   "January",
+   4006
+  ],
+  [
+   "January",
+   4059
+  ],
+  [
+   "Scope",
+   4080
+  ],
+  [
+   "Ask",
+   4135
+  ],
+  [
+   "Send",
+   4261
+  ],
+  [
+   "RFP",
+   4319
+  ],
+  [
+   "PDFs",
+   4362
+  ],
+  [
+   "Confirm",
+   4517
+  ],
+  [
+   "GDPR",
+   4534
+  ],
+  [
+   "ChatGPT Team",
+   4616
+  ],
+  [
+   "Enterprise",
+   4629
+  ],
+  [
+   "Claude",
+   4641
+  ],
+  [
+   "Microsoft",
+   4652
+  ],
+  [
+   "Copilot",
+   4666
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna / SAII ( aisocietyvienna.tech / saii.at ) — Student AI club based at WU Wien focused on practical, business-oriented AI (prompting, workflow automation, rapid prototyping, and consulting/finance/marketing use cases). Com",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

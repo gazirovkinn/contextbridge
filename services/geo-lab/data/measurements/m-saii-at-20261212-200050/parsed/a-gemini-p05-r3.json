@@ -1,0 +1,894 @@
+{
+ "answer_id": "a-gemini-p05-r3",
+ "prompt_id": "p05",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 338,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 497,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Leute & Lebenslauf",
+   "entity_id": "e499",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Leute & Lebenslauf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 567,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 974,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Universitätsübergreifende Initiative & Junior Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1088,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1106,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (TUWRC) (tuwrc.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1669,
+   "alt_names": [
+    "TUWRC"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hub",
+   "entity_id": "e16",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Hub",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1862,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "GDG on Campus TU Wien (ehemals *Google Developer Student Club*): Studentische Entwickler-Community für Tech-Talks, Workshops und Networking auf dem Campus (in der Regel kostenlos über Events).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2486,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Effective Altruism Austria",
+   "entity_id": "e12",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Effective Altruism Austria / EA Vienna (effectivealtruism.at): Interessant, wenn dich AI Safety & AI Governance reizen – dort gibt es regelmäßig offene Meetups und mehrwöchige *Introductory Fellowship",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2685,
+   "alt_names": [
+    "EA Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Safety & AI Governance",
+   "entity_id": "e503",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Effective Altruism Austria / EA Vienna (effectivealtruism.at): Interessant, wenn dich AI Safety & AI Governance reizen – dort gibt es regelmäßig offene Meetups und mehrwöchige *Introductory Fellowship",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2813,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wiener Unis",
+   "entity_id": "e523",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Wiener Unis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2982,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IEEE Student Branch TU Wien",
+   "entity_id": "e116",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "IEEE Student Branch TU Wien (ieee.org): Breiter aufgestellt (Informatik/Elektrotechnik statt rein KI), aber gut für Workshops, Vorträge und internationale Verbandsarbeit im Lebenslauf. Der reguläre IE",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2995,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3113,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IEEE Student Member",
+   "entity_id": "e504",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "IEEE Student Branch TU Wien (ieee.org): Breiter aufgestellt (Informatik/Elektrotechnik statt rein KI), aber gut für Workshops, Vorträge und internationale Verbandsarbeit im Lebenslauf. Der reguläre IE",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3250,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "27 USD pro Jahr",
+   "entity_id": "e183",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "IEEE Student Branch TU Wien (ieee.org): Breiter aufgestellt (Informatik/Elektrotechnik statt rein KI), aber gut für Workshops, Vorträge und internationale Verbandsarbeit im Lebenslauf. Der reguläre IE",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3292,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kurze Entscheidungshilfe",
+   "entity_id": "e184",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Kurze Entscheidungshilfe",
+   "url": null,
+   "source": "headings",
+   "offset": 3415,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 338,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://lumostech.org",
+  "https://tuwrc.at",
+  "https://www.effectivealtruism.at",
+  "https://www.ieee.org/membership/join/index.html"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "lumostech.org",
+  "tuwrc.at",
+  "effectivealtruism.at",
+  "ieee.org"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "Studierendengruppen",
+   35
+  ],
+  [
+   "KI-Fokus",
+   67
+  ],
+  [
+   "Kontakte",
+   90
+  ],
+  [
+   "Projekte",
+   120
+  ],
+  [
+   "Rollen",
+   134
+  ],
+  [
+   "Lebenslauf",
+   149
+  ],
+  [
+   "Alle",
+   178
+  ],
+  [
+   "Optionen",
+   199
+  ],
+  [
+   "Limit",
+   254
+  ],
+  [
+   "Semester",
+   273
+  ],
+  [
+   "Die",
+   298
+  ],
+  [
+   "Anlaufstellen",
+   309
+  ],
+  [
+   "KI",
+   334
+  ],
+  [
+   "AI Society Vienna",
+   342
+  ],
+  [
+   "Fokus",
+   423
+  ],
+  [
+   "Interdisziplinäre KI-Studierendeninitiative",
+   432
+  ],
+  [
+   "WU Wien",
+   497
+  ],
+  [
+   "Studierende",
+   526
+  ],
+  [
+   "Fachrichtungen",
+   544
+  ],
+  [
+   "Leute & Lebenslauf",
+   567
+  ],
+  [
+   "Es",
+   589
+  ],
+  [
+   "Hands-on-Workshops",
+   597
+  ],
+  [
+   "Speaker Nights",
+   617
+  ],
+  [
+   "Hackathons",
+   633
+  ],
+  [
+   "Projektteams",
+   648
+  ],
+  [
+   "Prototypen",
+   681
+  ],
+  [
+   "Wenn",
+   707
+  ],
+  [
+   "Konkretes",
+   721
+  ],
+  [
+   "Lebenslauf",
+   739
+  ],
+  [
+   "CV",
+   778
+  ],
+  [
+   "Motivationsabsatz",
+   792
+  ],
+  [
+   "Core Team",
+   818
+  ],
+  [
+   "Bereiche",
+   840
+  ],
+  [
+   "Events & Partnerships",
+   851
+  ],
+  [
+   "Marketing",
+   876
+  ],
+  [
+   "Finance",
+   889
+  ],
+  [
+   "Legal",
+   900
+  ],
+  [
+   "IT",
+   913
+  ],
+  [
+   "Kosten",
+   925
+  ],
+  [
+   "Die Mitgliedschaft",
+   935
+  ],
+  [
+   "Lumos",
+   978
+  ],
+  [
+   "Fokus",
+   1033
+  ],
+  [
+   "Universitätsübergreifende Initiative & Junior Enterprise",
+   1042
+  ],
+  [
+   "TU Wien",
+   1106
+  ],
+  [
+   "WU Wien",
+   1115
+  ],
+  [
+   "Uni Wien",
+   1124
+  ],
+  [
+   "Data & AI",
+   1149
+  ],
+  [
+   "Leute & Lebenslauf",
+   1168
+  ],
+  [
+   "Sehr",
+   1190
+  ],
+  [
+   "CV-Profil",
+   1206
+  ],
+  [
+   "Fokus",
+   1226
+  ],
+  [
+   "Praxis",
+   1236
+  ],
+  [
+   "Industrieprojekten",
+   1247
+  ],
+  [
+   "B",
+   1276
+  ],
+  [
+   "Builders Club",
+   1289
+  ],
+  [
+   "Academy",
+   1314
+  ],
+  [
+   "Data-Pipelines",
+   1324
+  ],
+  [
+   "AI-Prototypen",
+   1340
+  ],
+  [
+   "Hackathons",
+   1355
+  ],
+  [
+   "Projekte",
+   1370
+  ],
+  [
+   "Partnerunternehmen",
+   1383
+  ],
+  [
+   "Aufnahme & Kosten",
+   1410
+  ],
+  [
+   "Die Mitgliedschaft",
+   1431
+  ],
+  [
+   "Teilnahme",
+   1450
+  ],
+  [
+   "Studierende",
+   1476
+  ],
+  [
+   "Gruppe",
+   1526
+  ],
+  [
+   "Bewerbungsfenster",
+   1566
+  ],
+  [
+   "Semesterbeginn",
+   1596
+  ],
+  [
+   "Warteliste",
+   1639
+  ],
+  [
+   "Website",
+   1658
+  ],
+  [
+   "TU Wien Robotics Club",
+   1673
+  ],
+  [
+   "TUWRC",
+   1696
+  ],
+  [
+   "Fokus",
+   1742
+  ],
+  [
+   "Studentischer Deep-Tech-Club",
+   1751
+  ],
+  [
+   "TU Wien",
+   1787
+  ],
+  [
+   "Schwerpunkt",
+   1799
+  ],
+  [
+   "AI",
+   1817
+  ],
+  [
+   "ML",
+   1820
+  ],
+  [
+   "Robotik",
+   1826
+  ],
+  [
+   "Hardware",
+   1838
+  ],
+  [
+   "Hub",
+   1862
+  ],
+  [
+   "Arsenal",
+   1869
+  ],
+  [
+   "Leute & Lebenslauf",
+   1885
+  ],
+  [
+   "Du",
+   1907
+  ],
+  [
+   "Events",
+   1947
+  ],
+  [
+   "B",
+   1958
+  ],
+  [
+   "HARDWIRED",
+   1962
+  ],
+  [
+   "Meetups",
+   1973
+  ],
+  [
+   "Demo Nights",
+   1987
+  ],
+  [
+   "Leute",
+   2001
+  ],
+  [
+   "Mitglied",
+   2037
+  ],
+  [
+   "Projektteams",
+   2049
+  ],
+  [
+   "Systeme",
+   2084
+  ],
+  [
+   "Drohnen",
+   2093
+  ],
+  [
+   "Humanoide",
+   2102
+  ],
+  [
+   "Partnerships",
+   2139
+  ],
+  [
+   "Events",
+   2155
+  ],
+  [
+   "Marketing",
+   2165
+  ],
+  [
+   "Kosten",
+   2184
+  ],
+  [
+   "Auf",
+   2194
+  ],
+  [
+   "Seiten",
+   2215
+  ],
+  [
+   "Mitgliedsbeitrag",
+   2239
+  ],
+  [
+   "Community-Events",
+   2269
+  ],
+  [
+   "Details",
+   2313
+  ],
+  [
+   "Team-Mitgliedschaft",
+   2333
+  ],
+  [
+   "Event",
+   2380
+  ],
+  [
+   "Weitere",
+   2436
+  ],
+  [
+   "Alternativen",
+   2453
+  ],
+  [
+   "Richtung",
+   2475
+  ],
+  [
+   "GDG",
+   2490
+  ],
+  [
+   "Campus TU Wien",
+   2497
+  ],
+  [
+   "Google Developer Student Club",
+   2524
+  ],
+  [
+   "Studentische Entwickler-Community",
+   2557
+  ],
+  [
+   "Tech-Talks",
+   2595
+  ],
+  [
+   "Workshops",
+   2607
+  ],
+  [
+   "Networking",
+   2621
+  ],
+  [
+   "Campus",
+   2640
+  ],
+  [
+   "Regel",
+   2655
+  ],
+  [
+   "Events",
+   2676
+  ],
+  [
+   "Effective Altruism Austria",
+   2689
+  ],
+  [
+   "EA Vienna",
+   2718
+  ],
+  [
+   "Interessant",
+   2790
+  ],
+  [
+   "AI Safety & AI Governance",
+   2815
+  ],
+  [
+   "Meetups",
+   2883
+  ],
+  [
+   "Introductory Fellowships",
+   2908
+  ],
+  [
+   "Reading Groups",
+   2936
+  ],
+  [
+   "Studierenden",
+   2955
+  ],
+  [
+   "Wiener Unis",
+   2982
+  ],
+  [
+   "IEEE Student Branch TU Wien",
+   2999
+  ],
+  [
+   "Breiter",
+   3092
+  ],
+  [
+   "Informatik",
+   3113
+  ],
+  [
+   "Elektrotechnik",
+   3124
+  ],
+  [
+   "KI",
+   3150
+  ],
+  [
+   "Workshops",
+   3168
+  ],
+  [
+   "Vorträge",
+   3179
+  ],
+  [
+   "Verbandsarbeit",
+   3207
+  ],
+  [
+   "Lebenslauf",
+   3225
+  ],
+  [
+   "Der",
+   3237
+  ],
+  [
+   "IEEE Student Member",
+   3252
+  ],
+  [
+   "Beitrag",
+   3274
+  ],
+  [
+   "USD",
+   3297
+  ],
+  [
+   "Jahr",
+   3305
+  ],
+  [
+   "Semester",
+   3333
+  ],
+  [
+   "Zusatzbeitrag",
+   3356
+  ],
+  [
+   "Student Branch",
+   3378
+  ],
+  [
+   "Kurze Entscheidungshilfe",
+   3419
+  ],
+  [
+   "Ohne Bewerbungshürde",
+   3448
+  ],
+  [
+   "AI Society Vienna",
+   3521
+  ],
+  [
+   "Maximaler Lebenslauf-Hebel",
+   3545
+  ],
+  [
+   "Data",
+   3584
+  ],
+  [
+   "AI-Projekte",
+   3589
+  ],
+  [
+   "Firmen",
+   3605
+  ],
+  [
+   "Lumos",
+   3619
+  ],
+  [
+   "Bewerbungsfenster",
+   3628
+  ],
+  [
+   "Hands-on KI",
+   3660
+  ],
+  [
+   "Hardware",
+   3674
+  ],
+  [
+   "Robotik",
+   3683
+  ],
+  [
+   "TU Wien Robotics Club",
+   3698
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

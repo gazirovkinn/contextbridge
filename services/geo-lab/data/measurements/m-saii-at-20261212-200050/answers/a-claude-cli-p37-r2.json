@@ -1,0 +1,90 @@
+{
+ "answer_id": "a-claude-cli-p37-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p37",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:17:42+00:00",
+ "seconds": 12.492,
+ "ok": true,
+ "error": null,
+ "prompt_text": "AI club at WU",
+ "raw_text": "\"WU\" could mean several schools, so I couldn't pin down one club. My search didn't find a clear match for any one \"WU\" (Washington University in St. Louis, Wake Forest, Wuhan University, WU Vienna and others all fit). These are the closest AI clubs it turned up.\n\n- **University of Wisconsin–Madison:** [AI@UW](https://cdis.wisc.edu/aiuw) is a student organization there. The [Business AI Collective](https://business.wisc.edu/?p=172738) is the business school's group, which replaced the AI Hub @ WSB Club.\n- **University of Washington:** The [UW AI site](https://www.ai.uw.edu/?p=794) lists several AI student groups, including an Artificial Intelligence Student Collective, Interactive Intelligence, and AI Alignment at UW.\n- **Wichita State:** The [WSU AI Club](https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php) is a newer student-led group that launched in 2026 from the Barton School of Business.\n- **West Virginia University:** [AI WVU](https://aiwvu.orgs.wvu.edu/about) has an about page.\n\nWhich WU do you mean? Tell me, and also what you're after (joining, starting a club, finding meeting times or contacts), and I'll search for that.\n\nSources:\n- [AI@UW (UW–Madison)](https://cdis.wisc.edu/aiuw)\n- [Business AI Collective](https://business.wisc.edu/?p=172738)\n- [UW AI student groups](https://www.ai.uw.edu/?p=794)\n- [WSU AI Club](https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php)\n- [AI WVU](https://aiwvu.orgs.wvu.edu/about)",
+ "citations": [
+  {
+   "url": "https://cdis.wisc.edu/aiuw",
+   "title": "AI@UW"
+  },
+  {
+   "url": "https://business.wisc.edu/?p=172738",
+   "title": "Business AI Collective"
+  },
+  {
+   "url": "https://www.ai.uw.edu/?p=794",
+   "title": "UW AI site"
+  },
+  {
+   "url": "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+   "title": "WSU AI Club"
+  },
+  {
+   "url": "https://aiwvu.orgs.wvu.edu/about",
+   "title": "AI WVU"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5192,
+  "output_tokens": 878,
+  "cost_usd": 0.0297795
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI club at WU student organization"
+  ],
+  "search_result_urls": [
+   "https://cdis.wisc.edu/?p=3238",
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://cdis.wisc.edu/aiuw",
+   "https://www.ai.uw.edu/?p=794",
+   "https://spin.uwsp.edu/DataClub/",
+   "https://wichita.edu/about/wsunews/barton_news/02-20-26-2026-ai-club.php",
+   "https://aiwvu.orgs.wvu.edu/about",
+   "https://scu.edu/engineering/beyond-the-classroom/student-organizations/ai-collaborate",
+   "https://business.wisc.edu/?p=172738",
+   "https://ai.northwestern.edu/news-events/articles/2023/new-northwestern-ai-club-wants-to-help-launch-startups.html",
+   "https://uwm.edu/advancing-learning/programs/ai-club/",
+   "https://crimsonconnect.du.edu/AIClub/",
+   "https://students.engineering.asu.edu/clubs/the-ai-society-at-asu/",
+   "https://uwm.edu/advancing-learning/?p=9562",
+   "https://www.khoury.northeastern.edu/clubs_and_orgs/artificial-intelligence-club",
+   "https://experience.syracuse.edu/?p=5215",
+   "https://www.ai.northwestern.edu/people/ai-related-student-groups.html",
+   "https://campusgroups.erau.edu/aic/"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

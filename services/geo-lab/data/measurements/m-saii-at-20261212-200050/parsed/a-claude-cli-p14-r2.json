@@ -1,0 +1,443 @@
+{
+ "answer_id": "a-claude-cli-p14-r2",
+ "prompt_id": "p14",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "BOKU BASE:academy",
+   "entity_id": "e301",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "BOKU BASE:academy, ChatGPT basics and prompting. It's a beginner workshop that is free for students. The listing gives no dates, so check whether any sessions run in the evening. BOKU BASE",
+   "url": null,
+   "source": "bulleted",
+   "offset": 230,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU BASE",
+   "entity_id": "e98",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "BOKU BASE:academy, ChatGPT basics and prompting. It's a beginner workshop that is free for students. The listing gives no dates, so check whether any sessions run in the evening. BOKU BASE",
+   "url": "https://base.boku.ac.at/?p=3843",
+   "source": "bulleted",
+   "offset": 415,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Skills Academy",
+   "entity_id": "e89",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Skills Academy, AI skills. It's a hands-on workshop in English where you bring your own laptop or tablet. The listing doesn't give a price or time. WU Skills Academy",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 460,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Everywhere",
+   "entity_id": "e144",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Digital Everywhere. It offers free workshops for digital beginners, including an introduction to AI and ChatGPT. It runs across Austria, so look for Vienna dates. Digital Everywhere",
+   "url": "https://www.vhsktn.at/en/k/23062",
+   "source": "bulleted",
+   "offset": 724,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Digital Everywhere. It offers free workshops for digital beginners, including an introduction to AI and ChatGPT. It runs across Austria, so look for Vienna dates. Digital Everywhere",
+   "url": null,
+   "source": "prose",
+   "offset": 827,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Digital Everywhere. It offers free workshops for digital beginners, including an introduction to AI and ChatGPT. It runs across Austria, so look for Vienna dates. Digital Everywhere",
+   "url": null,
+   "source": "prose",
+   "offset": 834,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Future Learning Lab",
+   "entity_id": "e145",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Future Learning Lab, \"KI-Entdeckungsreise\" (1100 Wien). It's for people with no prior knowledge and covers chatbots such as ChatGPT and Claude, plus image generators. The schedule I found is from 2024",
+   "url": null,
+   "source": "bulleted",
+   "offset": 990,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Entdeckungsreise",
+   "entity_id": "e369",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI-Entdeckungsreise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1016,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Future Learning Lab, \"KI-Entdeckungsreise\" (1100 Wien). It's for people with no prior knowledge and covers chatbots such as ChatGPT and Claude, plus image generators. The schedule I found is from 2024",
+   "url": null,
+   "source": "prose",
+   "offset": 1132,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "PDF",
+   "entity_id": "e129",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Future Learning Lab, \"KI-Entdeckungsreise\" (1100 Wien). It's for people with no prior knowledge and covers chatbots such as ChatGPT and Claude, plus image generators. The schedule I found is from 2024",
+   "url": "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+   "source": "bulleted",
+   "offset": 1228,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "VHS Wien, \"KI zum Ausprobieren für Frauen\". It's a beginner course with hands-on practice, but it's women-only and the dates I found have already passed. It suggests that VHS Wien runs similar courses",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1324,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien workshops",
+   "entity_id": "e302",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WKO Wien workshops. They're aimed at entrepreneurs and the dates have passed, so they probably aren't a fit. Example",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1600,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WKO Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1604,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 230,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://base.boku.ac.at/?p=3843",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.vhsktn.at/en/k/23062",
+  "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.wko.at/wien/veranstaltungen/effizienter-arbeiten-mit-ki-tools-fuer-solo-selbststaendige"
+ ],
+ "cited_domains": [
+  "base.boku.ac.at",
+  "wu.ac.at",
+  "vhsktn.at",
+  "bgverteilerkreis.phwien.ac.at",
+  "weiterbildungsdatenbank.at",
+  "wko.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna",
+   16
+  ],
+  [
+   "AI",
+   64
+  ],
+  [
+   "These",
+   122
+  ],
+  [
+   "I",
+   157
+  ],
+  [
+   "Most",
+   213
+  ],
+  [
+   "BOKU BASE",
+   234
+  ],
+  [
+   "ChatGPT",
+   253
+  ],
+  [
+   "It",
+   285
+  ],
+  [
+   "The",
+   337
+  ],
+  [
+   "BOKU BASE",
+   416
+  ],
+  [
+   "WU Skills Academy",
+   464
+  ],
+  [
+   "AI",
+   483
+  ],
+  [
+   "It",
+   496
+  ],
+  [
+   "English",
+   524
+  ],
+  [
+   "The",
+   575
+  ],
+  [
+   "WU Skills Academy",
+   618
+  ],
+  [
+   "Digital Everywhere",
+   728
+  ],
+  [
+   "It",
+   750
+  ],
+  [
+   "AI",
+   827
+  ],
+  [
+   "ChatGPT",
+   834
+  ],
+  [
+   "It",
+   843
+  ],
+  [
+   "Austria",
+   858
+  ],
+  [
+   "Vienna",
+   879
+  ],
+  [
+   "Digital Everywhere",
+   894
+  ],
+  [
+   "Possible",
+   951
+  ],
+  [
+   "Future Learning Lab",
+   994
+  ],
+  [
+   "KI-Entdeckungsreise",
+   1016
+  ],
+  [
+   "Wien",
+   1043
+  ],
+  [
+   "It",
+   1052
+  ],
+  [
+   "ChatGPT",
+   1120
+  ],
+  [
+   "Claude",
+   1132
+  ],
+  [
+   "The",
+   1163
+  ],
+  [
+   "I",
+   1176
+  ],
+  [
+   "PDF",
+   1229
+  ],
+  [
+   "VHS Wien",
+   1328
+  ],
+  [
+   "KI",
+   1339
+  ],
+  [
+   "Ausprobieren",
+   1346
+  ],
+  [
+   "Frauen",
+   1363
+  ],
+  [
+   "It",
+   1374
+  ],
+  [
+   "I",
+   1455
+  ],
+  [
+   "It",
+   1484
+  ],
+  [
+   "VHS Wien",
+   1501
+  ],
+  [
+   "Listing",
+   1533
+  ],
+  [
+   "WKO Wien",
+   1604
+  ],
+  [
+   "They're",
+   1626
+  ],
+  [
+   "Example",
+   1716
+  ],
+  [
+   "What I'd",
+   1829
+  ],
+  [
+   "Check",
+   1851
+  ],
+  [
+   "VHS Wien",
+   1863
+  ],
+  [
+   "WIFI Wien",
+   1880
+  ],
+  [
+   "Their",
+   1933
+  ],
+  [
+   "AI",
+   1995
+  ],
+  [
+   "Ask",
+   2023
+  ],
+  [
+   "Many",
+   2090
+  ],
+  [
+   "AI",
+   2118
+  ],
+  [
+   "Tell",
+   2156
+  ],
+  [
+   "English-language",
+   2205
+  ],
+  [
+   "I",
+   2231
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

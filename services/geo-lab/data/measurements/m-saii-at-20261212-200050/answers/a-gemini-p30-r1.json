@@ -1,0 +1,90 @@
+{
+ "answer_id": "a-gemini-p30-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p30",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:54:40+00:00",
+ "seconds": 51.657,
+ "ok": true,
+ "error": null,
+ "prompt_text": "We'd like to co-host or sponsor an AI event with students in Vienna to meet possible interns, with a budget under €1,000. Who organises that kind of thing?",
+ "raw_text": "With a budget under **€1,000**, large university career fairs and flagship institutional sponsorships are usually out of reach, so your best targets are **student-run AI/tech clubs**, **CS student councils (Fachschaften)**, and **local AI meetups** that regularly partner with companies for pizza/drinks, workshop hosting, or small hackathon prizes.\n\n### 1. Student-Run AI & Tech Clubs (Best for < €1,000 & direct intern access)\nThese groups actively look for industry partners to co-host workshops, speaker nights, and build sessions, and they bridge TU Wien, Uni Wien, and WU Vienna:\n* **[Lumos](https://lumostech.org)** – A student-run Data & AI initiative across TU Wien, Uni Wien, and WU Wien. They run expert workshops, co-created networking events, and partner projects specifically to connect students with companies.\n* **[AI Society Vienna](https://aisocietyvienna.tech)** – A student-led non-profit AI association (founded at WU, drawing cross-university students) that organizes hands-on workshops, speaker nights, and AI hackathons, and connects partner companies with students for internships.\n* **[SAII](https://saii.at)** – A student AI club at WU Vienna running *SAII Talks* and practical AI workshops aimed at connecting AI-literate students with startups and employers (especially good if you want product/business-minded or applied AI interns).\n* **[TU Wien Robotics Club](https://tuwrc.at)** – A student-led deep-tech club at TU Wien focused on AI/ML, computer vision, and robotics—ideal if you want technical engineering interns.\n\n### 2. Student Councils (*Fachschaften*) & Engineering Student Networks\nIf you want pure Computer Science / Data Science students from **TU Wien**, **Uni Wien**, or **FH Technikum Wien**:\n* **TU Wien:** **[Fachschaft Informatik (FSInf)](https://www.fsinf.at)** (Computer Science) and **[FSWinf](https://winf.at)** (Business Informatics & Data Science). *Note:* Fachschaften are volunteer-run and generally dislike pure recruiting pitches, so approach them with a genuinely useful technical workshop, coding night, or hackathon support rather than an HR presentation.\n* **Uni Wien:** **[StV Informatik](https://infstv.univie.ac.at)** (Computer Science, Data Science, Bioinformatics).\n* **International Engineering Networks (at TU Wien):** **[BEST Vienna](https://bestvienna.at)**, **EESTEC Vienna** (part of [eestec.net](https://www.eestec.net)), and the **IEEE Student Branch TU Wien** all run technical workshops, case competitions, and networking events with corporate partners.\n* **FH Technikum Wien:** Runs a Master's in AI Engineering and student showcase events (such as their Master AI Student Showcase Night), which can be a good touchpoint for applied AI students.\n\n### 3. Student Startup & Hackathon Organizers\n* **[START Vienna](https://start-vienna.com)** – One of Austria's largest student-run entrepreneurship communities (drawing heavily from TU Wien and WU). They host 30+ events a year, including workshops and hackathons (*START Hack Vienna*).\n* **Local AI Hackathon Organizers:** **[AI Austria](https://aiaustria.com)** (e.g., Cursor Hackathon Vienna) and **[AIM – AI Impact Mission](https://ai-mission.eu)** frequently run weekend AI builder hackathons in Vienna with heavy student turnout. Under €1,000, you can often participate as a track/prize sponsor or provide mentors/API credits.\n\n### 4. Vienna AI Meetups (Easy to co-host on a small budget)\nThese aren't strictly student-only, but CS/ML students attend regularly, and covering food/drinks (or offering your office as a venue) typically lands right in the €300–€800 range:\n* **Vienna AI Engineering** (on Meetup.com, often hosted around TU Wien / tech offices)\n* **[Vienna Data Science Group (VDSG)](https://viennadatasciencegroup.at)**\n* **[Women in AI Austria](https://womeninai.at)**\n\n---\n\n### How to stretch < €1,000 effectively\n* **Co-host a hands-on workshop + pizza/drinks (~€300–€700):** Partner with **Lumos**, **AI Society Vienna**, or a **Fachschaft/IEEE branch**. Have one of your engineers run a 60–90 minute technical deep dive (e.g., building agents, evals, or a real problem from your stack), followed by pizza and informal mingling where you mention open internships.\n* **Sponsor a mini-hackathon prize or API credits (~€500–€1,000):** Offer a €500–€800 prize pool or hardware/API credits for a specific challenge track with **START Vienna**, **AI Society Vienna**, or **AI Impact Mission**, and send 1–2 engineers to mentor the teams—mentoring lets you see how students actually build and collaborate before interviewing them.",
+ "citations": [
+  {
+   "url": "https://lumostech.org",
+   "title": "Lumos"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "AI Society Vienna"
+  },
+  {
+   "url": "https://saii.at",
+   "title": "SAII"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "TU Wien Robotics Club"
+  },
+  {
+   "url": "https://www.fsinf.at",
+   "title": "Fachschaft Informatik (FSInf)"
+  },
+  {
+   "url": "https://winf.at",
+   "title": "FSWinf"
+  },
+  {
+   "url": "https://infstv.univie.ac.at",
+   "title": "StV Informatik"
+  },
+  {
+   "url": "https://bestvienna.at",
+   "title": "BEST Vienna"
+  },
+  {
+   "url": "https://www.eestec.net",
+   "title": "eestec.net"
+  },
+  {
+   "url": "https://start-vienna.com",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://aiaustria.com",
+   "title": "AI Austria"
+  },
+  {
+   "url": "https://ai-mission.eu",
+   "title": "AIM – AI Impact Mission"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "Vienna Data Science Group (VDSG)"
+  },
+  {
+   "url": "https://womeninai.at",
+   "title": "Women in AI Austria"
+  }
+ ],
+ "usage": {
+  "input_tokens": 45155,
+  "output_tokens": 4880,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 49.697319,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

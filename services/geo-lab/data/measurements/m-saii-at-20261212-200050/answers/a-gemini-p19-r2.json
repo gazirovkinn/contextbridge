@@ -1,0 +1,62 @@
+{
+ "answer_id": "a-gemini-p19-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p19",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:42:50+00:00",
+ "seconds": 70.751,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Are there AI communities for students in Vienna that run in English and are easy to reach by U-Bahn from campus? My German isn't good enough yet for sessions in German.",
+ "raw_text": "Yes—Vienna’s AI scene is very international, and both student-led groups and open tech meetups run almost entirely in **English**. Most events are also right along the **U1, U2, U3, or U4** lines (the **U2** alone links Uni Wien at *Schottentor*, TU Wien at *Karlsplatz*, and WU Vienna at *Messe-Prater/Krieau* in one ride).\n\n---\n\n### 1. Student-Led AI Communities\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech) / [Luma](https://lu.ma/aisocietyvienna))\n  * **Focus:** Hands-on workshops, speaker nights, and beginner-friendly AI hackathons open to students across all fields (no heavy coding background required).\n  * **Language:** **English** (website and community events are in English; only mandatory Austrian legal/imprint pages are in German).\n  * **U-Bahn:** Based at the **WU Vienna Campus**, right at **U2 *Messe-Prater*** or **U2 *Krieau***.\n* **Young AI Leaders Austria – Vienna Hub** ([youngaileaders.at](https://youngaileaders.at))\n  * **Focus:** Part of the global ITU *AI for Good* network for students and young professionals (ages 18–30) interested in AI engineering, design, and policy across TU Wien, Uni Wien, WU, and CEU.\n  * **U-Bahn:** Its partner base at AI:AT (*Karl-Farkas-Gasse 22, 1030*) is about an 8-minute walk from **U3 *Schlachthausgasse*** or **U3 *Erdberg*** (visits are typically by appointment).\n* **TU Wien Robotics Club (TUWRC)** ([tuwrc.at](https://tuwrc.at))\n  * **Focus:** Student-led deep-tech club covering AI/ML, autonomous robotics, and hardware. It is English-friendly and aimed primarily at TU Wien students, though select incubator projects include cross-university teams.\n  * **U-Bahn:** TU Wien’s main area is at **U1/U2/U4 *Karlsplatz***; the club’s makerspace at *Home of Innovation (Arsenalstraße 11, 1030)* is about an 11-minute walk from **U1 *Wien Hauptbahnhof*** (or a short ride on tram 18/O).\n* **START Vienna**\n  * **Focus:** Student entrepreneurship and innovation club spanning WU, TU Wien, and Uni Wien; regularly runs English-language hackathons (such as *START Hack Vienna*) with AI tracks.\n\n---\n\n### 2. English-Speaking AI Meetups (Free & Student-Friendly)\nThese groups aren't student-only, but students regularly attend for free (just RSVP ahead on Meetup or Luma). Because venues rotate with each host sponsor, the exact address varies per event—most are at U-Bahn-accessible hubs such as **TU the Sky** (**U2/U4 *Karlsplatz***), **weXelerate** (**U1/U4 *Nestroyplatz* / *Praterstern***), **CEU** (**U1 *Troststraße***), **42 Vienna** (**U4 *Heiligenstadt***), or **Tech Gate Vienna** (**U1 *Kaisermühlen – VIC***).\n\n* **Vienna Data Science Group (VDSG)** ([viennadatasciencegroup.at](https://viennadatasciencegroup.at) / Meetup): One of Vienna’s largest non-profit AI & data science communities. Hosts English talks, Data Science Cafés, and joint university events (frequently at TU Wien, CEU, and 42 Vienna).\n* **Vienna Deep Learning Meetup (VDLM)** (Meetup): Technical talks in **English** on LLMs, diffusion models, agents, and ML research.\n* **Vienna AI Engineering** (Meetup): Focuses on building production AI apps, RAG, LLM agents, and MLOps in **English**.\n* **AI Tinkerers Vienna** ([aitinkerers.org](https://aitinkerers.org)): Builder-focused English meetup for active developers and researchers. Capacity is curated—you apply/RSVP on their page to receive the exact venue (often near **U1 *Kaisermühlen – VIC***).\n* **Safe & Ethical AI Vienna** ([safeaiaustria.org](https://safeaiaustria.org) / Luma): Cross-disciplinary English socials and lightning talks on AI safety, alignment, and governance (exact address is shared after free Luma registration).\n\n---\n\n### 3. On-Campus Starting Points\n* **TU Wien:** Check public lecture series from **CAIML** (Center for Artificial Intelligence and Machine Learning, often in English) and student channels run by your *Fachschaft* (e.g., *Fachschaft Informatik*) for study groups.\n* **Uni Wien / WU:** Watch for university-hosted English hackathons and events like Uni Wien’s **Data Science & AI Day**, WU’s **Innovation Office** challenges, and joint industry hackathons.\n\nIf you share which campus you’re based at (e.g., Uni Wien, TU Wien, WU, CEU, BOKU) and whether you prefer hands-on coding, non-technical/business AI, or AI safety, I can point you to the closest options.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://lu.ma/aisocietyvienna",
+   "title": "Luma"
+  },
+  {
+   "url": "https://youngaileaders.at",
+   "title": "youngaileaders.at"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "viennadatasciencegroup.at"
+  },
+  {
+   "url": "https://aitinkerers.org",
+   "title": "aitinkerers.org"
+  },
+  {
+   "url": "https://safeaiaustria.org",
+   "title": "safeaiaustria.org"
+  }
+ ],
+ "usage": {
+  "input_tokens": 50935,
+  "output_tokens": 5109,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 68.676102,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

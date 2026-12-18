@@ -1,0 +1,702 @@
+{
+ "answer_id": "a-gemini-p02-r1",
+ "prompt_id": "p02",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "NotebookLM",
+   "entity_id": "e106",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "NotebookLM (free with a Google account) lets you upload your own lecture slides, PDFs, or readings and ask questions strictly based on *your* materials—great for exam prep.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 659,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Society Vienna: A student-run association started at WU Vienna that welcomes students from all Vienna universities and non-technical backgrounds. They regularly run free, English-language hands-on ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1303,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1677,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus",
+   "entity_id": "e27",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "GDG on Campus (Vienna / TU Wien): Google Developer Groups on Campus (formerly Google Developer Student Clubs) run free, English-language student tech talks and hands-on code labs around AI tools and A",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1709,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "APIs",
+   "entity_id": "e510",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "APIs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1914,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "University of Vienna (Uni Wien): Log into u:rise (urise.univie.ac.at) with your u:account and filter by English and AI Literacy. They run beginner workshops (such as *Getting started with u:ai*, *AI L",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2312,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU Vienna: Apply for WU SkillsLAB, a free extracurricular program with English workshops such as *AI Skills – From Chatbot to Personal AI Coworker [EN]*, where you bring your laptop and practice real ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2460,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU SkillsLAB",
+   "entity_id": "e79",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU Vienna: Apply for WU SkillsLAB, a free extracurricular program with English workshops such as *AI Skills – From Chatbot to Personal AI Coworker [EN]*, where you bring your laptop and practice real ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2487,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien: Check out AI4All (blended-learning modules like *The Essentials of AI*, aimed at students across different faculties, not just computer science) and innovation/build-day events hosted on camp",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2707,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Central European University",
+   "entity_id": "e64",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Central European University (CEU): Since CEU operates in English, its Yehuda Elkana Center and Center for Academic Writing hold English-language sessions on using generative AI effectively and ethical",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2921,
+   "alt_names": [
+    "CEU"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Yehuda Elkana Center",
+   "entity_id": "e462",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Central European University (CEU): Since CEU operates in English, its Yehuda Elkana Center and Center for Academic Writing hold English-language sessions on using generative AI effectively and ethical",
+   "url": null,
+   "source": "prose",
+   "offset": 2997,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Center for Academic Writing",
+   "entity_id": "e463",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Central European University (CEU): Since CEU operates in English, its Yehuda Elkana Center and Center for Academic Writing hold English-language sessions on using generative AI effectively and ethical",
+   "url": null,
+   "source": "prose",
+   "offset": 3022,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Meetup.com, Luma, and Eventbrite: Search for *\"Vienna AI beginner workshop\"*, Vienna AI Meetup, or AI Austria (aiaustria.com). Vienna has an active English-speaking tech/student meetup scene with free",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3193,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3219,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI Meetup",
+   "entity_id": "e26",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Meetup.com, Luma, and Eventbrite: Search for *\"Vienna AI beginner workshop\"*, Vienna AI Meetup, or AI Austria (aiaustria.com). Vienna has an active English-speaking tech/student meetup scene with free",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3277,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Meetup.com, Luma, and Eventbrite: Search for *\"Vienna AI beginner workshop\"*, Vienna AI Meetup, or AI Austria (aiaustria.com). Vienna has an active English-speaking tech/student meetup scene with free",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3302,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Digital Überall (Digital Austria): Austria's free nationwide beginner AI workshop program also runs sessions in Vienna, though many are taught in German—filter carefully for English listings if you ch",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3457,
+   "alt_names": [
+    "Digital Austria"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 195,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Google Gemini",
+   "entity_id": "e508",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Google Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 204,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 222,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 659,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Which AI",
+   7
+  ],
+  [
+   "As",
+   54
+  ],
+  [
+   "One",
+   169
+  ],
+  [
+   "AI",
+   181
+  ],
+  [
+   "ChatGPT",
+   195
+  ],
+  [
+   "Google Gemini",
+   204
+  ],
+  [
+   "Claude",
+   222
+  ],
+  [
+   "Best",
+   233
+  ],
+  [
+   "Before",
+   350
+  ],
+  [
+   "University of Vienna",
+   443
+  ],
+  [
+   "GDPR-compliant",
+   505
+  ],
+  [
+   "ChatGPT",
+   530
+  ],
+  [
+   "A",
+   583
+  ],
+  [
+   "NotebookLM",
+   628
+  ],
+  [
+   "Perplexity",
+   642
+  ],
+  [
+   "NotebookLM",
+   663
+  ],
+  [
+   "Google",
+   689
+  ],
+  [
+   "PDFs",
+   746
+  ],
+  [
+   "Perplexity",
+   844
+  ],
+  [
+   "AI",
+   871
+  ],
+  [
+   "Uni",
+   982
+  ],
+  [
+   "Always",
+   1003
+  ],
+  [
+   "AI",
+   1030
+  ],
+  [
+   "AI",
+   1053
+  ],
+  [
+   "Where",
+   1162
+  ],
+  [
+   "Vienna",
+   1171
+  ],
+  [
+   "English",
+   1227
+  ],
+  [
+   "Student",
+   1242
+  ],
+  [
+   "Vienna",
+   1295
+  ],
+  [
+   "AI Society Vienna",
+   1307
+  ],
+  [
+   "A",
+   1328
+  ],
+  [
+   "WU Vienna",
+   1365
+  ],
+  [
+   "Vienna",
+   1409
+  ],
+  [
+   "They",
+   1462
+  ],
+  [
+   "English-language",
+   1487
+  ],
+  [
+   "Check",
+   1623
+  ],
+  [
+   "Luma",
+   1677
+  ],
+  [
+   "GDG",
+   1713
+  ],
+  [
+   "Campus",
+   1720
+  ],
+  [
+   "Vienna",
+   1728
+  ],
+  [
+   "TU Wien",
+   1737
+  ],
+  [
+   "Google Developer Groups",
+   1749
+  ],
+  [
+   "Campus",
+   1776
+  ],
+  [
+   "Google Developer Student Clubs",
+   1793
+  ],
+  [
+   "English-language",
+   1835
+  ],
+  [
+   "AI",
+   1901
+  ],
+  [
+   "APIs",
+   1914
+  ],
+  [
+   "Look",
+   1920
+  ],
+  [
+   "Vienna",
+   1935
+  ],
+  [
+   "GDG",
+   1958
+  ],
+  [
+   "Meetup",
+   1984
+  ],
+  [
+   "Free",
+   1998
+  ],
+  [
+   "Vienna",
+   2016
+  ],
+  [
+   "If",
+   2070
+  ],
+  [
+   "University of Vienna",
+   2180
+  ],
+  [
+   "Uni Wien",
+   2202
+  ],
+  [
+   "Log",
+   2215
+  ],
+  [
+   "English",
+   2298
+  ],
+  [
+   "AI Literacy",
+   2314
+  ],
+  [
+   "They",
+   2329
+  ],
+  [
+   "Getting",
+   2367
+  ],
+  [
+   "AI Literature Research Tools",
+   2396
+  ],
+  [
+   "Workshop Weeks",
+   2442
+  ],
+  [
+   "WU Vienna",
+   2464
+  ],
+  [
+   "Apply",
+   2477
+  ],
+  [
+   "WU SkillsLAB",
+   2489
+  ],
+  [
+   "English",
+   2541
+  ],
+  [
+   "AI Skills",
+   2568
+  ],
+  [
+   "From Chatbot",
+   2580
+  ],
+  [
+   "Personal AI Coworker",
+   2596
+  ],
+  [
+   "EN",
+   2618
+  ],
+  [
+   "TU Wien",
+   2711
+  ],
+  [
+   "Check",
+   2722
+  ],
+  [
+   "AI4All",
+   2734
+  ],
+  [
+   "The Essentials of AI",
+   2775
+  ],
+  [
+   "Central European University",
+   2925
+  ],
+  [
+   "CEU",
+   2954
+  ],
+  [
+   "Since CEU",
+   2962
+  ],
+  [
+   "English",
+   2984
+  ],
+  [
+   "Yehuda Elkana Center",
+   2997
+  ],
+  [
+   "Center for Academic Writing",
+   3022
+  ],
+  [
+   "English-language",
+   3055
+  ],
+  [
+   "AI",
+   3101
+  ],
+  [
+   "Free",
+   3151
+  ],
+  [
+   "Vienna",
+   3186
+  ],
+  [
+   "Meetup.com",
+   3197
+  ],
+  [
+   "Luma",
+   3209
+  ],
+  [
+   "Eventbrite",
+   3219
+  ],
+  [
+   "Search",
+   3233
+  ],
+  [
+   "Vienna AI",
+   3246
+  ],
+  [
+   "Vienna AI Meetup",
+   3279
+  ],
+  [
+   "AI Austria",
+   3304
+  ],
+  [
+   "Vienna",
+   3336
+  ],
+  [
+   "English-speaking",
+   3357
+  ],
+  [
+   "Digital Überall",
+   3461
+  ],
+  [
+   "Digital Austria",
+   3478
+  ],
+  [
+   "Austria",
+   3498
+  ],
+  [
+   "AI",
+   3533
+  ],
+  [
+   "Vienna",
+   3575
+  ],
+  [
+   "German",
+   3609
+  ],
+  [
+   "English",
+   3637
+  ],
+  [
+   "Quick",
+   3684
+  ],
+  [
+   "If",
+   3697
+  ],
+  [
+   "Vienna",
+   3730
+  ],
+  [
+   "I",
+   3774
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna: A student-run association started at WU Vienna that welcomes students from all Vienna universities and non-technical backgrounds. They regularly run free, English-language hands-on workshops, crash courses, and beginner",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

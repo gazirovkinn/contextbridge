@@ -1,0 +1,1600 @@
+{
+ "answer_id": "a-gemini-p25-r1",
+ "prompt_id": "p25",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WU Wien – Bibliothek:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1776,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Abschlussarbeiten",
+   "entity_id": "e270",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Abschlussarbeiten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2060,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MedUni Wien",
+   "entity_id": "e74",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "MedUni Wien – Universitätsbibliothek:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2080,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2281,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien – Bibliothek:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2367,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy",
+   "entity_id": "e280",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Data Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2452,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH-Vertretungen",
+   "entity_id": "e675",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ÖH-Vertretungen (ÖH Uni Wien, ÖH WU, HTU, ÖH FHWien):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2636,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH Uni Wien",
+   "entity_id": "e37",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "ÖH Uni Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2657,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH WU",
+   "entity_id": "e180",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "ÖH WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2670,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "ÖH FHWien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2682,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3084,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Für Datenanalyse & Coding",
+   "entity_id": "e676",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Für Datenanalyse & Coding (Python / R / LLMs):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3109,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna & PyLadies Vienna",
+   "entity_id": "e122",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "PyData Vienna & PyLadies Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3399,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Für Literaturrecherche",
+   "entity_id": "e677",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Für Literaturrecherche (öffentlich zugänglich):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3688,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Bibliothek Wien",
+   "entity_id": "e678",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AK Bibliothek Wien (Prinz-Eugen-Straße 20–22, 1040 Wien): Kostenlose individuelle Rechercheberatung vor Ort am Infopult sowie kostenlose Lernvideos zu Recherche und Zitieren. Wenn du dich mit mindeste",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3744,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Grundlagen",
+   "entity_id": "e578",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Für KI-Grundlagen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4142,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4169,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Digital Überall",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4189,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Künstliche Intelligenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4473,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Volkshochschulen",
+   "entity_id": "e679",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "3. Volkshochschulen (VHS Wien) – nur mit Förderung unter 30 €",
+   "url": null,
+   "source": "headings",
+   "offset": 4796,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Regulär kosten kompakte KI-Workshops an der VHS Wien (z. B. *„KI zum Ausprobieren“*, 4 UE) rund 50 € und liegen damit knapp über deinem Limit; Kurse zu Excel-Datenanalyse oder R sind meist teurer.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4908,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der Arbeiterkammer",
+   "entity_id": "e36",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Nebenjob Mitglied der Arbeiterkammer",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5162,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK",
+   "entity_id": "e84",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "AK",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5182,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK Wien“ / „AK Digi-Bonus",
+   "entity_id": "e680",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Trick für Berufstätige/Studierende mit Nebenjob: Bist du durch einen Nebenjob Mitglied der Arbeiterkammer (AK), kannst du bei Kursen mit dem Vermerk „AK Wien“ / „AK Digi-Bonus“ den AK-Bildungsgutschei",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5224,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e15",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5460,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Literaturrecherche",
+   "entity_id": "e681",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Konkreter Tipp zum Start: Schau zuerst ins Kursportal deiner eigenen Hochschulbibliothek (z. B. u:rise an der Uni Wien) für KI-Literaturrecherche – dort wird genau die Kombination aus Elicit/ResearchR",
+   "url": null,
+   "source": "prose",
+   "offset": 5569,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VDSG",
+   "entity_id": "e9",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Konkreter Tipp zum Start: Schau zuerst ins Kursportal deiner eigenen Hochschulbibliothek (z. B. u:rise an der Uni Wien) für KI-Literaturrecherche – dort wird genau die Kombination aus Elicit/ResearchR",
+   "url": null,
+   "source": "prose",
+   "offset": 5798,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "PyData",
+   "entity_id": "e682",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Konkreter Tipp zum Start: Schau zuerst ins Kursportal deiner eigenen Hochschulbibliothek (z. B. u:rise an der Uni Wien) für KI-Literaturrecherche – dort wird genau die Kombination aus Elicit/ResearchR",
+   "url": null,
+   "source": "prose",
+   "offset": 5804,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Mitbelegung",
+   "entity_id": "e549",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Mitbelegung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 529,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Universitätsbibliothek",
+   "entity_id": "e160",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek",
+   "url": null,
+   "source": "known_entity",
+   "offset": 715,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 823,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 837,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Elicit",
+   "entity_id": "e467",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Elicit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 930,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Semantic Scholar",
+   "entity_id": "e382",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Semantic Scholar",
+   "url": null,
+   "source": "known_entity",
+   "offset": 956,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "OpenAlex",
+   "entity_id": "e383",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "OpenAlex",
+   "url": null,
+   "source": "known_entity",
+   "offset": 974,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Für Studierende",
+   "entity_id": "e570",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "Für Studierende der Uni Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1286,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ZID",
+   "entity_id": "e669",
+   "position": 37,
+   "is_offer": false,
+   "snippet": "ZID Uni Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1415,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 38,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1512,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 39,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1750,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 39,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1776,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://urise.univie.ac.at",
+  "https://www.vdsg.at",
+  "https://pyladies.at",
+  "https://digitalekompetenzen.gv.at",
+  "https://www.digitalaustria.gv.at"
+ ],
+ "cited_domains": [
+  "urise.univie.ac.at",
+  "vdsg.at",
+  "pyladies.at",
+  "digitalekompetenzen.gv.at",
+  "digitalaustria.gv.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "Workshops",
+   46
+  ],
+  [
+   "Studierende",
+   60
+  ],
+  [
+   "Community-Angebote",
+   104
+  ],
+  [
+   "Budget",
+   193
+  ],
+  [
+   "Je",
+   211
+  ],
+  [
+   "Wiener Hochschule",
+   238
+  ],
+  [
+   "Schwerpunkt",
+   284
+  ],
+  [
+   "Literaturrecherche",
+   302
+  ],
+  [
+   "Datenanalyse",
+   330
+  ],
+  [
+   "Anlaufstellen",
+   376
+  ],
+  [
+   "Kostenlose Workshops",
+   404
+  ],
+  [
+   "Wiener Universitäten",
+   432
+  ],
+  [
+   "Wenn",
+   459
+  ],
+  [
+   "Wiener Universitäten",
+   480
+  ],
+  [
+   "Mitbelegung",
+   529
+  ],
+  [
+   "Uni Zugang",
+   565
+  ],
+  [
+   "Bibliotheks",
+   596
+  ],
+  [
+   "Schreibzentrums-Workshops",
+   613
+  ],
+  [
+   "Adresse",
+   667
+  ],
+  [
+   "Bachelorarbeit",
+   683
+  ],
+  [
+   "Uni Wien",
+   704
+  ],
+  [
+   "Universitätsbibliothek",
+   715
+  ],
+  [
+   "Workshop Weeks",
+   750
+  ],
+  [
+   "CTL",
+   769
+  ],
+  [
+   "Fokus",
+   782
+  ],
+  [
+   "Spezielle Kurse",
+   791
+  ],
+  [
+   "Reihe",
+   815
+  ],
+  [
+   "AI Literacy",
+   823
+  ],
+  [
+   "KI-Kompetenz",
+   837
+  ],
+  [
+   "Studierende",
+   854
+  ],
+  [
+   "B",
+   872
+  ],
+  [
+   "KI-Literaturrecherche Tools",
+   877
+  ],
+  [
+   "ResearchRabbit",
+   914
+  ],
+  [
+   "Elicit",
+   930
+  ],
+  [
+   "Connected Papers",
+   938
+  ],
+  [
+   "Semantic Scholar",
+   956
+  ],
+  [
+   "OpenAlex",
+   974
+  ],
+  [
+   "KI",
+   987
+  ],
+  [
+   "Effektiv",
+   1002
+  ],
+  [
+   "Workshops",
+   1047
+  ],
+  [
+   "Zotero",
+   1060
+  ],
+  [
+   "Zitieren",
+   1068
+  ],
+  [
+   "Forschungsdatenmanagement",
+   1081
+  ],
+  [
+   "Das Center for Teaching",
+   1108
+  ],
+  [
+   "Learning",
+   1136
+  ],
+  [
+   "CTL",
+   1146
+  ],
+  [
+   "Schreibberatungen",
+   1169
+  ],
+  [
+   "Workshops",
+   1191
+  ],
+  [
+   "KI-Einsatz",
+   1215
+  ],
+  [
+   "Arbeiten",
+   1250
+  ],
+  [
+   "Kosten & Buchung",
+   1266
+  ],
+  [
+   "Für Studierende der Uni Wien",
+   1286
+  ],
+  [
+   "Portal",
+   1338
+  ],
+  [
+   "Datenanalyse",
+   1401
+  ],
+  [
+   "ZID Uni Wien",
+   1415
+  ],
+  [
+   "Über",
+   1432
+  ],
+  [
+   "Zentrale Informatikdienst",
+   1457
+  ],
+  [
+   "ZID",
+   1484
+  ],
+  [
+   "Praxis-Kurse",
+   1494
+  ],
+  [
+   "Python",
+   1512
+  ],
+  [
+   "R",
+   1520
+  ],
+  [
+   "SPSS",
+   1523
+  ],
+  [
+   "Stata",
+   1529
+  ],
+  [
+   "MAXQDA",
+   1536
+  ],
+  [
+   "ATLAS.ti",
+   1544
+  ],
+  [
+   "Python",
+   1561
+  ],
+  [
+   "AI",
+   1572
+  ],
+  [
+   "Vorträge",
+   1578
+  ],
+  [
+   "Kurse",
+   1600
+  ],
+  [
+   "Studierende",
+   1617
+  ],
+  [
+   "Tarif",
+   1646
+  ],
+  [
+   "Kursgebühr",
+   1664
+  ],
+  [
+   "Login",
+   1694
+  ],
+  [
+   "Kurs",
+   1704
+  ],
+  [
+   "Termin",
+   1750
+  ],
+  [
+   "WU Wien",
+   1780
+  ],
+  [
+   "Bibliothek",
+   1790
+  ],
+  [
+   "Fokus",
+   1810
+  ],
+  [
+   "Workshops",
+   1819
+  ],
+  [
+   "Vom Thema",
+   1835
+  ],
+  [
+   "Literatur",
+   1849
+  ],
+  [
+   "Suchstrategien",
+   1860
+  ],
+  [
+   "Quellen",
+   1876
+  ],
+  [
+   "KI",
+   1888
+  ],
+  [
+   "Verknüpfung",
+   1894
+  ],
+  [
+   "Datenbanken",
+   1918
+  ],
+  [
+   "Tools",
+   1934
+  ],
+  [
+   "Elicit",
+   1944
+  ],
+  [
+   "Consensus",
+   1952
+  ],
+  [
+   "Perplexity",
+   1967
+  ],
+  [
+   "Erkennen",
+   1979
+  ],
+  [
+   "Halluzinationen",
+   1992
+  ],
+  [
+   "Dokumentation",
+   2023
+  ],
+  [
+   "KI-Hilfsmitteln",
+   2041
+  ],
+  [
+   "Abschlussarbeiten",
+   2060
+  ],
+  [
+   "MedUni Wien",
+   2084
+  ],
+  [
+   "Universitätsbibliothek",
+   2098
+  ],
+  [
+   "Fokus",
+   2130
+  ],
+  [
+   "Workshop-Reihe",
+   2139
+  ],
+  [
+   "Scientific Writing Hacks",
+   2156
+  ],
+  [
+   "Wissenschaftlich Schreiben",
+   2182
+  ],
+  [
+   "KI",
+   2213
+  ],
+  [
+   "Literaturrecherche",
+   2219
+  ],
+  [
+   "KI",
+   2242
+  ],
+  [
+   "Quellenprüfung",
+   2246
+  ],
+  [
+   "Zotero-Einbindung",
+   2262
+  ],
+  [
+   "Datenschutz",
+   2281
+  ],
+  [
+   "Hochschulrichtlinien",
+   2297
+  ],
+  [
+   "Kostenlos",
+   2322
+  ],
+  [
+   "Studierende der MedUni Wien",
+   2338
+  ],
+  [
+   "TU Wien",
+   2371
+  ],
+  [
+   "Bibliothek",
+   2381
+  ],
+  [
+   "Fokus",
+   2401
+  ],
+  [
+   "Kurse",
+   2410
+  ],
+  [
+   "LVs",
+   2420
+  ],
+  [
+   "Information Literacy",
+   2428
+  ],
+  [
+   "Data Literacy",
+   2452
+  ],
+  [
+   "Zotero",
+   2471
+  ],
+  [
+   "Einzelne Online-Tutorials",
+   2479
+  ],
+  [
+   "MOOCs",
+   2509
+  ],
+  [
+   "B",
+   2519
+  ],
+  [
+   "Integrität",
+   2545
+  ],
+  [
+   "LVs",
+   2588
+  ],
+  [
+   "Inskription",
+   2604
+  ],
+  [
+   "Mitbelegung",
+   2616
+  ],
+  [
+   "ÖH-Vertretungen",
+   2640
+  ],
+  [
+   "ÖH Uni Wien",
+   2657
+  ],
+  [
+   "ÖH WU",
+   2670
+  ],
+  [
+   "HTU",
+   2677
+  ],
+  [
+   "ÖH FHWien",
+   2682
+  ],
+  [
+   "Veröffentlichen",
+   2700
+  ],
+  [
+   "Info-Veranstaltungen",
+   2741
+  ],
+  [
+   "Workshops",
+   2766
+  ],
+  [
+   "Arbeiten",
+   2803
+  ],
+  [
+   "Websites",
+   2829
+  ],
+  [
+   "Social-Media-Kanälen",
+   2843
+  ],
+  [
+   "Hochschulunabhängige",
+   2878
+  ],
+  [
+   "Angebote",
+   2912
+  ],
+  [
+   "Wien",
+   2924
+  ],
+  [
+   "Falls",
+   2935
+  ],
+  [
+   "Hochschule",
+   2954
+  ],
+  [
+   "FH",
+   2965
+  ],
+  [
+   "Termin",
+   2992
+  ],
+  [
+   "Praxis",
+   3024
+  ],
+  [
+   "Datenanalyse",
+   3037
+  ],
+  [
+   "Formate",
+   3084
+  ],
+  [
+   "Wien",
+   3095
+  ],
+  [
+   "Für Datenanalyse & Coding",
+   3113
+  ],
+  [
+   "Python",
+   3140
+  ],
+  [
+   "R",
+   3149
+  ],
+  [
+   "LLMs",
+   3153
+  ],
+  [
+   "Vienna Data Science Group",
+   3168
+  ],
+  [
+   "VDSG",
+   3195
+  ],
+  [
+   "Regelmäßige",
+   3204
+  ],
+  [
+   "Meetups",
+   3232
+  ],
+  [
+   "Data Science Cafés",
+   3242
+  ],
+  [
+   "Praxis-Workshops",
+   3280
+  ],
+  [
+   "Datenanalyse",
+   3300
+  ],
+  [
+   "Machine Learning",
+   3314
+  ],
+  [
+   "LLMs",
+   3335
+  ],
+  [
+   "Meetup",
+   3377
+  ],
+  [
+   "PyData Vienna & PyLadies Vienna",
+   3392
+  ],
+  [
+   "Kostenlose Python-Einsteigerkurse",
+   3427
+  ],
+  [
+   "Datenanalyse-Workshops",
+   3465
+  ],
+  [
+   "Meetup",
+   3526
+  ],
+  [
+   "PyLadies",
+   3534
+  ],
+  [
+   "Frauen",
+   3568
+  ],
+  [
+   "R-Ladies+ Vienna",
+   3583
+  ],
+  [
+   "Kostenlose R-Workshops",
+   3603
+  ],
+  [
+   "Grundlagen",
+   3634
+  ],
+  [
+   "Datenvisualisierung",
+   3653
+  ],
+  [
+   "Meetup",
+   3679
+  ],
+  [
+   "Für Literaturrecherche",
+   3692
+  ],
+  [
+   "AK Bibliothek Wien",
+   3748
+  ],
+  [
+   "Prinz-Eugen-Straße",
+   3770
+  ],
+  [
+   "Wien",
+   3801
+  ],
+  [
+   "Kostenlose",
+   3808
+  ],
+  [
+   "Rechercheberatung",
+   3832
+  ],
+  [
+   "Ort",
+   3854
+  ],
+  [
+   "Infopult",
+   3861
+  ],
+  [
+   "Lernvideos",
+   3887
+  ],
+  [
+   "Recherche",
+   3901
+  ],
+  [
+   "Zitieren",
+   3915
+  ],
+  [
+   "Wenn",
+   3925
+  ],
+  [
+   "Kommiliton",
+   3955
+  ],
+  [
+   "Gruppe",
+   3986
+  ],
+  [
+   "Personen",
+   3998
+  ],
+  [
+   "Voranmeldung",
+   4028
+  ],
+  [
+   "Rechercheschulung",
+   4074
+  ],
+  [
+   "Arbeiten",
+   4117
+  ],
+  [
+   "Für KI-Grundlagen",
+   4138
+  ],
+  [
+   "Prompting",
+   4169
+  ],
+  [
+   "Digital Überall",
+   4189
+  ],
+  [
+   "Digital Austria",
+   4207
+  ],
+  [
+   "OeAD",
+   4225
+  ],
+  [
+   "Bundesweite Initiative",
+   4234
+  ],
+  [
+   "Präsenz-Workshops",
+   4285
+  ],
+  [
+   "Wien",
+   4306
+  ],
+  [
+   "Unterrichtseinheiten",
+   4319
+  ],
+  [
+   "WIFI Wien",
+   4351
+  ],
+  [
+   "ABZ",
+   4362
+  ],
+  [
+   "AUSTRIA",
+   4366
+  ],
+  [
+   "She",
+   4407
+  ],
+  [
+   "AI",
+   4416
+  ],
+  [
+   "Kontingente",
+   4420
+  ],
+  [
+   "Frauen",
+   4436
+  ],
+  [
+   "Buchbar",
+   4445
+  ],
+  [
+   "Filter",
+   4458
+  ],
+  [
+   "Wien",
+   4466
+  ],
+  [
+   "Künstliche Intelligenz",
+   4473
+  ],
+  [
+   "Hinweis",
+   4629
+  ],
+  [
+   "Diese Workshops",
+   4639
+  ],
+  [
+   "Einsteiger",
+   4671
+  ],
+  [
+   "Grundlagen",
+   4689
+  ],
+  [
+   "Prompting",
+   4701
+  ],
+  [
+   "Faktencheck",
+   4712
+  ],
+  [
+   "Recherche",
+   4758
+  ],
+  [
+   "Statistik-Kurs",
+   4774
+  ],
+  [
+   "Volkshochschulen",
+   4803
+  ],
+  [
+   "VHS Wien",
+   4821
+  ],
+  [
+   "Förderung",
+   4841
+  ],
+  [
+   "Regulär",
+   4864
+  ],
+  [
+   "KI-Workshops",
+   4888
+  ],
+  [
+   "VHS Wien",
+   4910
+  ],
+  [
+   "B",
+   4925
+  ],
+  [
+   "KI",
+   4930
+  ],
+  [
+   "Ausprobieren",
+   4937
+  ],
+  [
+   "UE",
+   4955
+  ],
+  [
+   "Limit",
+   5008
+  ],
+  [
+   "Kurse",
+   5015
+  ],
+  [
+   "Excel-Datenanalyse",
+   5024
+  ],
+  [
+   "R",
+   5048
+  ],
+  [
+   "Trick",
+   5073
+  ],
+  [
+   "Berufstätige",
+   5083
+  ],
+  [
+   "Studierende",
+   5096
+  ],
+  [
+   "Nebenjob",
+   5112
+  ],
+  [
+   "Bist",
+   5124
+  ],
+  [
+   "Nebenjob Mitglied der Arbeiterkammer",
+   5144
+  ],
+  [
+   "AK",
+   5182
+  ],
+  [
+   "Kursen",
+   5201
+  ],
+  [
+   "Vermerk",
+   5216
+  ],
+  [
+   "AK Wien",
+   5227
+  ],
+  [
+   "AK Digi-Bonus",
+   5239
+  ],
+  [
+   "AK-Bildungsgutschein",
+   5260
+  ],
+  [
+   "Digi-Bonus",
+   5286
+  ],
+  [
+   "VHS-Anmeldung Zahlungsart",
+   5328
+  ],
+  [
+   "Rechnung",
+   5356
+  ],
+  [
+   "Damit",
+   5376
+  ],
+  [
+   "Kosten",
+   5393
+  ],
+  [
+   "Konkreter Tipp",
+   5441
+  ],
+  [
+   "Start",
+   5460
+  ],
+  [
+   "Schau",
+   5469
+  ],
+  [
+   "Kursportal",
+   5486
+  ],
+  [
+   "Hochschulbibliothek",
+   5512
+  ],
+  [
+   "B",
+   5536
+  ],
+  [
+   "Uni Wien",
+   5555
+  ],
+  [
+   "KI-Literaturrecherche",
+   5571
+  ],
+  [
+   "Kombination",
+   5617
+  ],
+  [
+   "Elicit",
+   5633
+  ],
+  [
+   "ResearchRabbit",
+   5640
+  ],
+  [
+   "Zotero",
+   5656
+  ],
+  [
+   "Halluzinations-Check",
+   5667
+  ],
+  [
+   "Für",
+   5708
+  ],
+  [
+   "Datenanalyse",
+   5718
+  ],
+  [
+   "Blick",
+   5757
+  ],
+  [
+   "Meetup-Gruppen",
+   5782
+  ],
+  [
+   "VDSG",
+   5798
+  ],
+  [
+   "PyData",
+   5804
+  ],
+  [
+   "PyLadies",
+   5811
+  ],
+  [
+   "R-Ladies",
+   5821
+  ],
+  [
+   "IT-Kurse",
+   5841
+  ],
+  [
+   "Uni",
+   5857
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

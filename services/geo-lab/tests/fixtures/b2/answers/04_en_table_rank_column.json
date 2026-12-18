@@ -1,0 +1,31 @@
+{
+ "name": "en_table_rank_column",
+ "class": "table",
+ "language": "en",
+ "offer": "fithaus",
+ "answer": {
+  "answer_id": "a-test-en_table_rank_column",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "Here is a quick comparison:\n\n| # | Gym | Price/month | Highlights |\n|---|-----|-------------|------------|\n| 1 | Clever Fit | €24.90 | Budget, many locations |\n| 2 | FitHaus | €39 | Small groups, sauna |\n| 3 | John Harris Fitness | €99 | Pool, premium |\n\nAll three are well connected by U-Bahn.",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Clever Fit",
+   "FitHaus",
+   "John Harris Fitness"
+  ],
+  "list_style": "table",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": false
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "answer_id": "a-claude-cli-p14-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p14",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:09:59+00:00",
+ "seconds": 18.958,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "I didn't find a Vienna program that clearly matches all of your criteria: beginner-friendly, evenings, hands-on, step by step, and €30 or less per semester. The search results were thin, so a good match may exist that I didn't find.\n\n**Closest matches**\n- **[KI zum Ausprobieren für Frauen](https://www.weiterbildungsdatenbank.at/seminar/27661152/) (VHS Urania):** This is a hands-on \"try AI out\" course on two Thursday evenings, 18:00–20:00. It costs €50, which is over your budget, and it is for women only.\n- **[Einführung in das Generieren von Bildern mit KI](https://www.weiterbildungsdatenbank.at/seminar/27589608) (VHS Wien):** It ran on six evenings in spring 2026 and cost €180. It has probably ended, and it is far over budget.\n- **[Digital Everywhere](https://www.vhsktn.at/en/k/23062):** This is a free workshop offer for digital beginners, including an introduction to AI. It runs across Austria, and I couldn't confirm Vienna evening dates.\n\n**Where I'd look next**\n1. **Your university's offers:** TU Wien has an [\"AI core competency\" program for students](https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills). Check its event calendar, and the University of Vienna's, for student AI workshops. These are often free or very cheap for enrolled students.\n2. **ÖH and student groups:** The ÖH and student initiatives sometimes run free AI tool workshops. Ask your faculty's Studienvertretung.\n3. **VHS Wien:** Search \"KI\" or \"ChatGPT\" at the Wiener Volkshochschulen, and filter for evening courses. Most paid courses cost more than €30, but some short ones may fit.\n4. **AK Wien Digi-Bonus:** If you work and are an AK member, the [AK Kursbuch](https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Herbst_2025.pdf) lists a subsidy of up to €150 for digital courses. That could bring a paid VHS course under your limit.\n\nIf you tell me which university you attend and which language you want (German or English), I can search that institution's offers more precisely.\n\nSources:\n- [KI zum Ausprobieren für Frauen](https://www.weiterbildungsdatenbank.at/seminar/27661152/)\n- [Einführung in das Generieren von Bildern mit KI](https://www.weiterbildungsdatenbank.at/seminar/27589608)\n- [Digital Everywhere](https://www.vhsktn.at/en/k/23062)\n- [TU Wien: Core competency AI](https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills)\n- [AK Kursbuch Herbst 2025](https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Herbst_2025.pdf)",
+ "citations": [
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "title": "KI zum Ausprobieren für Frauen"
+  },
+  {
+   "url": "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+   "title": "Einführung in das Generieren von Bildern mit KI"
+  },
+  {
+   "url": "https://www.vhsktn.at/en/k/23062",
+   "title": "Digital Everywhere"
+  },
+  {
+   "url": "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "title": "\"AI core competency\" program for students"
+  },
+  {
+   "url": "https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Herbst_2025.pdf",
+   "title": "AK Kursbuch"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7730,
+  "output_tokens": 1486,
+  "cost_usd": 0.0585304
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Kurse für Anfänger Wien Abend Studierende Volkshochschule VHS AI tools workshop",
+   "Vienna university students AI workshop series beginners evening hands-on low cost semester"
+  ],
+  "search_result_urls": [
+   "https://mmf.univie.ac.at/mathsplus/iv-mint-stipendium/ml-and-cv/",
+   "https://www.oeaw.ac.at/en/ari/news/event/ai-winter-school-2026-1",
+   "https://www.vhsktn.at/en/k/23062",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/idx-26895-1-3-2-1-1",
+   "https://mathematikmachtfreunde.univie.ac.at/mathsplus/iv-mint-stipendium/ml-and-cv",
+   "https://base.uni-ak.ac.at/showroom/en/eQeyMe2aNtSpjcuzfyeDJR",
+   "https://www.oeaw.ac.at/mla2s/events-1/ai-winter-school-2026",
+   "https://www.oeaw.ac.at/isf/aktuelles/event/ai-winter-school-2026-1",
+   "https://www.tuwien.at/en/research/events/detail/news/idx-20772",
+   "https://indico.global/event/15854/page/4900-lecturers-and-courses",
+   "https://base.uni-ak.ac.at/showroom/eQeyMe2aNtSpjcuzfyeDJR",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://www2.i-med.ac.at/en/it/dll/ki_werkstatt/",
+   "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "https://www.tuwien.at/en/research/events/detail/news/idx-20757",
+   "https://www.eventbrite.com/e/1998274646259/",
+   "https://www.tuwien.at/en/research/events/detail/news/idx-27354",
+   "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+   "https://www.vhs-suedost.de/fachbereich/vhs/kuenstliche-intelligenz",
+   "https://www.vhs-wiesbaden.de/kurse/arbeit-beruf-edv/kategorie/459",
+   "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+   "https://www.berlin.de/vhs/volkshochschulen/charlottenburg-wilmersdorf/aktuelles/artikel.1229321.php",
+   "https://www.ihk.de/ihk-bildungshaus/digitalisierung-ki-zukunftskompetenzen/programmierung",
+   "https://vhs.krefeld.de/fachbereich/ki-angebote-zum-thema-kuenstliche-intelligenz",
+   "https://vhs.frankfurt.de/VHSFFM/media/InfocenterDownloads/Programm_02_2023/KI-A3-Wickelfalz_v20web.pdf",
+   "https://vhs.krefeld.de/fachbereich//ki-angebote-zum-thema-kuenstliche-intelligenz",
+   "https://uni-goettingen.de/de/695895.html",
+   "https://oead.at/fileadmin/Dokumente/oead.at/Bildung_Digital/Digitale_Kompetenzen/Medien/2025_Endbericht_Marktanalyse_Weiterbildungsangebot_KI-Kompetenzen.pdf",
+   "https://www.vhs-suedost.de/programm/vhs/gesellschaft/digitales/kuenstliche-intelligenz-ki",
+   "https://www.vhs-hamburg.de/kurs/how-chatgpt-works-a-gentle-introduction-to-machine-learning/389991",
+   "https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Herbst_2025.pdf",
+   "https://www.tuwien.at/alle-news/news/save-the-date-aiadvanced-332026",
+   "https://www.vhs-suedost.de/fachbereich/vhs/beruf/ki-akademie"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

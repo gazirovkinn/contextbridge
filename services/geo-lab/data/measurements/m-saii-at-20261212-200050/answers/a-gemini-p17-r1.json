@@ -1,0 +1,54 @@
+{
+ "answer_id": "a-gemini-p17-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p17",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:40:24+00:00",
+ "seconds": 56.843,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there a student group in Vienna where people get into AI together? I'd like to meet others and have something to put on my CV, and it shouldn't cost more than €30 a semester.",
+ "raw_text": "Yes—there are several active AI groups in Vienna for students, and **most of them are free** (well under your €30/semester limit):\n\n### 1. Best all-round student AI club: **AI Society Vienna**\n* **Cost:** **Free** (student-run non-profit).\n* **Who can join:** Founded at WU Vienna, but open to students from **any university and background** (no prior coding/ML experience required to start).\n* **Why it’s good for your CV & network:** They run hands-on AI workshops, speaker nights with industry practitioners/founders, and hackathons. They typically recruit on a semester basis, and joining a project or organizing team gives you concrete experience to put on your CV.\n* **Where to check:** [aisocietyvienna.tech](https://aisocietyvienna.tech)\n\n### 2. Best for hands-on technical projects: **TU Wien Robotics Club (TUWRC)** & **GDG on Campus TU Wien**\n* **TU Wien Robotics Club ([tuwrc.at](https://tuwrc.at)):** Focuses on embodied AI, machine learning, and robotics hardware/software in interdisciplinary student teams (similar to ETH Robotics Club). No membership fee is listed publicly on their site (worth confirming via `team@tuwrc.at` when applying during a recruitment cycle). Strong option if you want a real technical team project on your CV.\n* **GDG on Campus TU Wien:** Google Developer Group chapter for students. Free to attend talks and coding workshops (covering topics like AI agents, ML, and cloud tools), and connected to the wider GDG Vienna / DevFest Vienna developer community.\n\n### 3. Best for AI policy, governance & interdisciplinary work: **Young AI Leaders Austria (Vienna Hub)**\n* **Cost:** **No membership fee listed** (admission is application-based).\n* **Who can join:** Students and early-career folks (ages 18–30) in/near Vienna, whether technical or focused on design, communications, execution, or policy. Connected to the global *AI for Good* initiative and hosted out of AI Factory Austria (AI:AT) in the 3rd district.\n* **Where to check:** [youngaileaders.at](https://youngaileaders.at)\n\n### 4. Bonus non-student-only communities (great for networking)\n* **Vienna Data Science Group (VDSG):** Not strictly a university club, but a large local ML/AI community running workshops, meetups, and hackathons. Their **student membership is €24/year** (~€12/semester; requires a student verification code given out at their events) — [viennadatasciencegroup.at](https://viennadatasciencegroup.at).\n* **Safe & Ethical AI Vienna (Safe AI Austria):** Regular casual meetups, lightning talks, and workshops on AI safety, alignment, and governance — [safeaiaustria.org](https://safeaiaustria.org) (events are also posted on Luma).\n\n**Quick tip:** If your main goal is **meeting peers + building a CV line** right away, start by applying to **AI Society Vienna** (broad and beginner-friendly) or **TUWRC / GDG on Campus** (more engineering-heavy), and drop into a **VDSG** or **Safe & Ethical AI** meetup to meet people across Vienna's wider AI scene.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://youngaileaders.at",
+   "title": "youngaileaders.at"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "viennadatasciencegroup.at"
+  },
+  {
+   "url": "https://safeaiaustria.org",
+   "title": "safeaiaustria.org"
+  }
+ ],
+ "usage": {
+  "input_tokens": 42049,
+  "output_tokens": 3537,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 54.409218,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

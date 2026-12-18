@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p10-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p10",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:18:14+00:00",
+ "seconds": 48.264,
+ "ok": true,
+ "error": null,
+ "prompt_text": "SAII oder TU Wien: was passt besser für Einsteiger, die in Wien KI-Tools praktisch lernen wollen?",
+ "raw_text": "Für **Einsteiger, die vor allem praktische KI-Tools im Alltag anwenden wollen**, passt **SAII** deutlich besser als ein klassisches TU-Wien-Studium – allerdings kommt es stark auf deine Situation (Studium vs. Beruf) und dein Budget an. Die beiden Angebote spielen nämlich in völlig unterschiedlichen Ligen:\n\n---\n\n### 1. SAII (Solutions for AI Integration – WU Wien)\n**Was es ist:** Ein studentischer KI-Club an der Wirtschaftsuniversität Wien (WU), der sich genau darauf spezialisiert hat, KI-Tools niedrigschwellig und anwendungsbezogen beizubringen.\n\n* **Fokus:** Reines „Learning by Doing“ für Anwender:innen. Es geht stufenweise vom grundlegenden Prompting über KI-Assistenten und Automatisierungen bis hin zu konkreten Berufsfeld-Tracks (z. B. Marketing, Finanzen, Consulting, HR).\n* **Formate:** Praxis-Workshops in Kleingruppen, Networking-Events (*„SAII Talks: AI in Practice“*) und die Online-Lernplattform **SAII Learn**.\n* **Zugang & Kosten:** Die Online-Lernplattform und Einstufungstests sind kostenlos und sogar ohne Account nutzbar. Die Events und der Club richten sich primär an Studierende (v. a. an der WU), sind aber sehr niedrigschwellig.\n* **Vorteil:** Schnell, aktuell, praxisnah, kostenlos.\n* **Nachteil:** Kein offizielles Hochschul- oder Berufszertifikat; Community und Präsenzworkshops sind auf Studierende ausgerichtet.\n\n---\n\n### 2. TU Wien (Weiterbildung über ACE & reguläres Studium)\nDie TU Wien bietet zwei sehr unterschiedliche Schienen, die beide deutlich formeller sind als SAII:\n\n#### A. Für Berufstätige & Externe: TU Wien ACE (Academy for Continuing Education)\nDas Weiterbildungszentrum der TU Wien richtet sich an Berufstätige ohne IT-Studium:\n* **AI Advanced:** 1-tägige Intensivschulung ohne Vorkenntnisse (ab ca. 390 €, inkl. TU-Wien-Zertifikat) – vermittelt Funktionsweise von Sprachmodellen (LLMs), Praxisanwendungen und rechtliche Grundlagen.\n* **Data Literacy & AI Essentials:** Kompaktprogramm (ca. 1 Semester) rund um Datenkompetenz, Visualisierung und KI-Anwendung im Beruf.\n* **Zertifizierte:r KI-Manager:in:** 4,5 Tage Fokus auf KI-Projekte, Governance, Strategie und den **EU AI Act** (inkl. optionaler ISO/IEC-17024-Personenzertifizierung).\n* **Fazit zu ACE:** Ideal, wenn du berufstätig bist, ein **renommiertes Zertifikat** willst und neben Praxisbeispielen auch Management-, Daten- und Rechtsfragen (EU AI Act) abdecken möchtest. Für reines Ausprobieren von Tools ist es aber kostenintensiver und konzeptioneller.\n\n#### B. Reguläres Studium / „AI4all“ (für Studierende)\n* **AI4all:** Ein fächerübergreifendes 12-ECTS-Blended-Learning-Modul für TU-Studierende anderer Fachrichtungen (z. B. Maschinenbau, Chemie) als KI-Zusatzqualifikation.\n* **Bachelor Informatik / Master Logic & AI:** Hier lernst du keine Endanwender-Tools, sondern wie man KI selbst entwickelt, programmiert und mathematisch versteht.\n\n---\n\n### Kurz-Check: Was passt zu dir?\n\n| Dein Ziel | Bessere Wahl |\n| :--- | :--- |\n| **Kostenlos & schnell KI-Tools im Alltag testen** (Prompts, Workflows, Praxistipps) | **SAII** (starte direkt mit *SAII Learn* oder schau bei *SAII Talks* vorbei) |\n| **Berufliche Weiterbildung mit Zertifikat** (inkl. Strategie & EU AI Act) | **TU Wien ACE** (z. B. *AI Advanced* als kompakter Einstieg) |\n| **KI technisch von Grund auf verstehen & selbst programmieren** | **TU Wien Studium** (Informatik bzw. *AI4all* für TU-Studierende) |\n\n*(Tipp: Falls du weder studierst noch in ein akademisches Zertifikat der TU Wien investieren willst, sondern einfach einen geführten Präsenzkurs für Büro- und Praxis-Tools suchst, lohnt sich in Wien auch ein Blick auf berufsorientierte Anbieter wie das **WIFI Wien** oder die **Akademie für KI**.)*",
+ "citations": [],
+ "usage": {
+  "input_tokens": 40734,
+  "output_tokens": 5001,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 45.799828,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "comparison",
+ "intent_id": "i2",
+ "language": "de"
+}

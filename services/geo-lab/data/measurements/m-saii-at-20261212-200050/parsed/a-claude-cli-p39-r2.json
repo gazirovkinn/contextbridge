@@ -1,0 +1,368 @@
+{
+ "answer_id": "a-claude-cli-p39-r2",
+ "prompt_id": "p39",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU, Vienna University of Economics and Business): This looks like the closest match. It runs hands-on workshops, speaker nights and community projects for WU students. It's listed a",
+   "url": null,
+   "source": "bulleted",
+   "offset": 77,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 100,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Innovators Club",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Digital Innovators Club (Modul University Vienna): It covers data science, IT, AI and blockchain. It's listed among the Modul student clubs.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 360,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Modul University Vienna",
+   "entity_id": "e719",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Modul University Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 389,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IT",
+   "entity_id": null,
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Digital Innovators Club (Modul University Vienna): It covers data science, IT, AI and blockchain. It's listed among the Modul student clubs.",
+   "url": null,
+   "source": "prose",
+   "offset": 441,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Digital Innovators Club (Modul University Vienna): It covers data science, IT, AI and blockchain. It's listed among the Modul student clubs.",
+   "url": null,
+   "source": "prose",
+   "offset": 445,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club: This is a newer deep-tech club that started in 2026. It builds robotics projects and belongs to the European Student Robotics Association. Read more in this Trending Topics arti",
+   "url": null,
+   "source": "bulleted",
+   "offset": 595,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "START Vienna: This is a student-run non-profit. It connects ambitious students with startups and companies. See its Meetup page.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 908,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e5",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI & Coffee",
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "source": "bulleted",
+   "offset": 1128,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Meetup",
+   "entity_id": "e26",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Vienna AI Meetup",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 1217,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI Vienna",
+   "entity_id": "e71",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Global AI Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1278,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Tell me your university, or whether you want to join a club or start one, and I'll narrow this down. TU Wien, University of Vienna and FH Technikum Wien may have their own groups that I didn't find.",
+   "url": null,
+   "source": "prose",
+   "offset": 1451,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Tell me your university, or whether you want to join a club or start one, and I'll narrow this down. TU Wien, University of Vienna and FH Technikum Wien may have their own groups that I didn't find.",
+   "url": null,
+   "source": "prose",
+   "offset": 1485,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 77,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-affairs/student-clubs",
+  "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+  "https://www.meetup.com/vienna-ai/",
+  "https://globalai.community/chapters/vienna/"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "modul.ac.at",
+  "trendingtopics.eu",
+  "meetup.com",
+  "globalai.community"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "AI",
+   30
+  ],
+  [
+   "Vienna",
+   43
+  ],
+  [
+   "AI Society Vienna",
+   81
+  ],
+  [
+   "WU",
+   100
+  ],
+  [
+   "Vienna University of Economics",
+   104
+  ],
+  [
+   "Business",
+   139
+  ],
+  [
+   "This",
+   152
+  ],
+  [
+   "It",
+   187
+  ],
+  [
+   "WU",
+   257
+  ],
+  [
+   "It",
+   270
+  ],
+  [
+   "WU",
+   293
+  ],
+  [
+   "Digital Innovators Club",
+   364
+  ],
+  [
+   "Modul University Vienna",
+   389
+  ],
+  [
+   "It",
+   417
+  ],
+  [
+   "IT",
+   441
+  ],
+  [
+   "AI",
+   445
+  ],
+  [
+   "It",
+   464
+  ],
+  [
+   "Modul",
+   487
+  ],
+  [
+   "TU Wien Robotics Club",
+   599
+  ],
+  [
+   "This",
+   624
+  ],
+  [
+   "It",
+   677
+  ],
+  [
+   "European Student Robotics Association",
+   724
+  ],
+  [
+   "Read",
+   763
+  ],
+  [
+   "Trending Topics",
+   782
+  ],
+  [
+   "START Vienna",
+   912
+  ],
+  [
+   "This",
+   928
+  ],
+  [
+   "It",
+   962
+  ],
+  [
+   "See",
+   1022
+  ],
+  [
+   "Meetup",
+   1031
+  ],
+  [
+   "Open",
+   1087
+  ],
+  [
+   "AI & Coffee",
+   1131
+  ],
+  [
+   "Vienna AI Meetup",
+   1220
+  ],
+  [
+   "Global AI Vienna",
+   1278
+  ],
+  [
+   "Tell",
+   1350
+  ],
+  [
+   "I'll",
+   1428
+  ],
+  [
+   "TU Wien",
+   1451
+  ],
+  [
+   "University of Vienna",
+   1460
+  ],
+  [
+   "FH Technikum Wien",
+   1485
+  ],
+  [
+   "I",
+   1534
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna (WU, Vienna University of Economics and Business): This looks like the closest match. It runs hands-on workshops, speaker nights and community projects for WU students. It's listed among the WU student clubs.",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,871 @@
+{
+ "answer_id": "a-gemini-p12-r1",
+ "prompt_id": "p12",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "SAII (Solutions for AI Integration) ist der studentische KI-Club (*AI Student Club*) an der Wirtschaftsuniversität Wien (WU Wien) (Welthandelsplatz 1, 1020 Wien). Ziel des Vereins ist es, Studierende ",
+   "url": "https://saii.at",
+   "source": "prose",
+   "offset": 0,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsuniversität Wien",
+   "entity_id": "e48",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "SAII (Solutions for AI Integration) ist der studentische KI-Club (*AI Student Club*) an der Wirtschaftsuniversität Wien (WU Wien) (Welthandelsplatz 1, 1020 Wien). Ziel des Vereins ist es, Studierende ",
+   "url": null,
+   "source": "prose",
+   "offset": 100,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 131,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Welthandelsplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 143,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 698,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1029,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1181,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1421,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Library & Learning Center der WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1569,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vernetzung mit der Wirtschaft",
+   "entity_id": "e569",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Vernetzung mit der Wirtschaft",
+   "url": null,
+   "source": "numbered",
+   "offset": 1724,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Factory Austria AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1862,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2165,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2327,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2630,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hands-on-Workshop",
+   "entity_id": "e493",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Hands-on-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2663,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Aktuelle Termine",
+   "entity_id": "e252",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Aktuelle Termine",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2923,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": null,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://saii.at"
+ ],
+ "cited_domains": [
+  "saii.at"
+ ],
+ "offer_cited": true,
+ "sentiment": 0.7,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is the student AI club at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Level 1 User with prompting basics",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks held at Festsaal 2 in the Library & Learning Center",
+   "kind": "location",
+   "status": "matches",
+   "claim_id": "c4",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks are free",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Last SAII Talks on 3 Dec 2026, presented as past",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "90-minute Jarvis workshop planned for January 2027, date soon",
+   "kind": "event",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Free registration usually via Luma",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "SAII",
+   2
+  ],
+  [
+   "Solutions for AI Integration",
+   12
+  ],
+  [
+   "KI-Club",
+   65
+  ],
+  [
+   "AI Student Club",
+   75
+  ],
+  [
+   "Wirtschaftsuniversität Wien",
+   102
+  ],
+  [
+   "WU Wien",
+   131
+  ],
+  [
+   "Welthandelsplatz",
+   143
+  ],
+  [
+   "Wien",
+   168
+  ],
+  [
+   "Ziel",
+   175
+  ],
+  [
+   "Vereins",
+   184
+  ],
+  [
+   "Studierende",
+   200
+  ],
+  [
+   "Umgang",
+   225
+  ],
+  [
+   "Intelligenz",
+   248
+  ],
+  [
+   "Unternehmen",
+   284
+  ],
+  [
+   "Gründerinnen",
+   297
+  ],
+  [
+   "Gründern",
+   310
+  ],
+  [
+   "KI-Ökosystem",
+   346
+  ],
+  [
+   "Was",
+   383
+  ],
+  [
+   "SAII",
+   394
+  ],
+  [
+   "SAII Learn",
+   409
+  ],
+  [
+   "Online-Lernplattform",
+   421
+  ],
+  [
+   "Interaktive Kurse",
+   481
+  ],
+  [
+   "Prinzip",
+   508
+  ],
+  [
+   "Learn AI",
+   518
+  ],
+  [
+   "Lerneinheiten",
+   565
+  ],
+  [
+   "Code-Runner",
+   593
+  ],
+  [
+   "Playground",
+   610
+  ],
+  [
+   "AI-Tutor",
+   628
+  ],
+  [
+   "Lektion",
+   646
+  ],
+  [
+   "Zertifikaten",
+   674
+  ],
+  [
+   "B",
+   691
+  ],
+  [
+   "LinkedIn",
+   698
+  ],
+  [
+   "Ein Einstiegstest",
+   709
+  ],
+  [
+   "Anmeldung",
+   736
+  ],
+  [
+   "Levels",
+   775
+  ],
+  [
+   "Level",
+   793
+  ],
+  [
+   "User",
+   802
+  ],
+  [
+   "KI-Alltagsroutine",
+   810
+  ],
+  [
+   "Grundlagen",
+   832
+  ],
+  [
+   "Promptings",
+   847
+  ],
+  [
+   "Kurse",
+   861
+  ],
+  [
+   "Level",
+   876
+  ],
+  [
+   "Advanced",
+   885
+  ],
+  [
+   "Fortgeschrittene Workflows",
+   897
+  ],
+  [
+   "Medienerstellung",
+   928
+  ],
+  [
+   "Kurse",
+   948
+  ],
+  [
+   "Level",
+   963
+  ],
+  [
+   "Developer",
+   972
+  ],
+  [
+   "Automatisierungen",
+   985
+  ],
+  [
+   "B",
+   1007
+  ],
+  [
+   "Apps",
+   1020
+  ],
+  [
+   "KI-Agenten",
+   1029
+  ],
+  [
+   "Level",
+   1048
+  ],
+  [
+   "Applied Integrations",
+   1057
+  ],
+  [
+   "Fachspezifische Anwendung",
+   1081
+  ],
+  [
+   "Finance",
+   1117
+  ],
+  [
+   "Marketing",
+   1126
+  ],
+  [
+   "Logistik",
+   1137
+  ],
+  [
+   "Consulting",
+   1147
+  ],
+  [
+   "Entrepreneurship",
+   1159
+  ],
+  [
+   "HR",
+   1181
+  ],
+  [
+   "Level",
+   1192
+  ],
+  [
+   "Cutting Edge",
+   1201
+  ],
+  [
+   "Unternehmenswissen",
+   1217
+  ],
+  [
+   "Company Brains",
+   1238
+  ],
+  [
+   "Ontologien",
+   1256
+  ],
+  [
+   "Agenten",
+   1280
+  ],
+  [
+   "Kurse",
+   1291
+  ],
+  [
+   "Hands-on-Workshops",
+   1304
+  ],
+  [
+   "WU-Campus",
+   1326
+  ],
+  [
+   "Praxisworkshops",
+   1343
+  ],
+  [
+   "Schwierigkeitsstufen",
+   1376
+  ],
+  [
+   "Testen",
+   1408
+  ],
+  [
+   "KI-Tools",
+   1421
+  ],
+  [
+   "Teilnahmezertifikaten",
+   1434
+  ],
+  [
+   "SAII Talks",
+   1464
+  ],
+  [
+   "AI",
+   1477
+  ],
+  [
+   "Practice",
+   1483
+  ],
+  [
+   "Regelmäßige Speaker",
+   1501
+  ],
+  [
+   "Networking-Events",
+   1526
+  ],
+  [
+   "B",
+   1548
+  ],
+  [
+   "Festsaal",
+   1554
+  ],
+  [
+   "Library & Learning Center der WU",
+   1569
+  ],
+  [
+   "Praktiker",
+   1614
+  ],
+  [
+   "Start-ups",
+   1634
+  ],
+  [
+   "KI-Anwendungsfälle",
+   1650
+  ],
+  [
+   "Unternehmen",
+   1673
+  ],
+  [
+   "Q&A",
+   1703
+  ],
+  [
+   "Networking",
+   1711
+  ],
+  [
+   "Vernetzung",
+   1729
+  ],
+  [
+   "Wirtschaft",
+   1748
+  ],
+  [
+   "Gemeinsame Projekte",
+   1766
+  ],
+  [
+   "Events",
+   1790
+  ],
+  [
+   "Unternehmen",
+   1806
+  ],
+  [
+   "Studierenden",
+   1822
+  ],
+  [
+   "Umfeld",
+   1850
+  ],
+  [
+   "AI Factory Austria AI",
+   1862
+  ],
+  [
+   "AT",
+   1884
+  ],
+  [
+   "Was",
+   1900
+  ],
+  [
+   "SAII Learn",
+   1920
+  ],
+  [
+   "Zugang",
+   1943
+  ],
+  [
+   "Events",
+   1970
+  ],
+  [
+   "SAII Talks",
+   1988
+  ],
+  [
+   "Da",
+   2024
+  ],
+  [
+   "Plätze",
+   2031
+  ],
+  [
+   "Vor-Ort-Events",
+   2042
+  ],
+  [
+   "Teilnahme",
+   2088
+  ],
+  [
+   "Regel",
+   2105
+  ],
+  [
+   "Registrierung",
+   2137
+  ],
+  [
+   "Luma",
+   2165
+  ],
+  [
+   "Zu",
+   2182
+  ],
+  [
+   "Beiträgen",
+   2204
+  ],
+  [
+   "Club-Mitgliedschaft",
+   2231
+  ],
+  [
+   "Preisangaben",
+   2280
+  ],
+  [
+   "Wann",
+   2306
+  ],
+  [
+   "Termin",
+   2327
+  ],
+  [
+   "Stand",
+   2336
+  ],
+  [
+   "Dezember",
+   2355
+  ],
+  [
+   "Datum",
+   2409
+  ],
+  [
+   "Gerade",
+   2428
+  ],
+  [
+   "Das",
+   2457
+  ],
+  [
+   "SAII Talks",
+   2470
+  ],
+  [
+   "AI",
+   2482
+  ],
+  [
+   "Practice",
+   2488
+  ],
+  [
+   "Event",
+   2499
+  ],
+  [
+   "Dezember",
+   2518
+  ],
+  [
+   "WU Wien",
+   2541
+  ],
+  [
+   "Als Nächstes",
+   2560
+  ],
+  [
+   "Laut",
+   2588
+  ],
+  [
+   "Jänner",
+   2630
+  ],
+  [
+   "Hands-on-Workshop",
+   2663
+  ],
+  [
+   "WU-Campus",
+   2689
+  ],
+  [
+   "Thema",
+   2703
+  ],
+  [
+   "Jarvis",
+   2710
+  ],
+  [
+   "Einrichten",
+   2729
+  ],
+  [
+   "KI-Assistenten",
+   2771
+  ],
+  [
+   "Anbindung",
+   2790
+  ],
+  [
+   "Canvas",
+   2803
+  ],
+  [
+   "Kalender",
+   2811
+  ],
+  [
+   "Drive",
+   2824
+  ],
+  [
+   "MCP-Connectoren",
+   2835
+  ],
+  [
+   "Das",
+   2853
+  ],
+  [
+   "Datum",
+   2864
+  ],
+  [
+   "Aktuelle Termine",
+   2923
+  ],
+  [
+   "Anmeldelinks",
+   2948
+  ],
+  [
+   "Instagram",
+   3020
+  ],
+  [
+   "LinkedIn",
+   3051
+  ],
+  [
+   "SAII WU",
+   3064
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

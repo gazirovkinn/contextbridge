@@ -1,0 +1,538 @@
+{
+ "answer_id": "a-claude-cli-p44-r2",
+ "prompt_id": "p44",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Universität Wien: Es gibt eine Infoseite zum Umgang mit KI im Studium, die auf den Richtlinien der Universität basiert. Sie ist aber ein Informationsangebot und kein Workshop.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 170,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Future Learning Lab",
+   "entity_id": "e145",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Future Learning Lab (1100 Wien), „KI-Entdeckungsreise“: Das ist ein Einführungsworkshop ohne Vorkenntnisse, auch für Studierende. Die gefundenen Termine lagen im Jänner und Februar 2025 und sind damit",
+   "url": null,
+   "source": "bulleted",
+   "offset": 352,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Entdeckungsreise",
+   "entity_id": "e369",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "KI-Entdeckungsreise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 390,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 451,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 520,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Universitätsbibliothek Wien",
+   "entity_id": "e160",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek Wien: Die Workshops „KI braucht dich“ sind eher für Schulklassen (Sek 1 und 2) gedacht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 567,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftskammer Wien",
+   "entity_id": "e535",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Wirtschaftskammer Wien: Sie bietet KI-Workshops an, etwa „KI im Business“. Diese richten sich an Unternehmen und Selbstständige, nicht an Studierende.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 684,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien: Der Workshop „Prüfen in Zeiten von KI“ war für Lehrende gedacht und fand im Jänner 2024 statt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 841,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Im Veranstaltungskalender und bei den Schreibzentren oder Bibliotheksschulungen deiner Uni (Uni Wien, TU Wien, WU, BOKU, MedUni, FHs).",
+   "url": null,
+   "source": "prose",
+   "offset": 1100,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Im Veranstaltungskalender und bei den Schreibzentren oder Bibliotheksschulungen deiner Uni (Uni Wien, TU Wien, WU, BOKU, MedUni, FHs).",
+   "url": null,
+   "source": "prose",
+   "offset": 1104,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MedUni",
+   "entity_id": "e74",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Im Veranstaltungskalender und bei den Schreibzentren oder Bibliotheksschulungen deiner Uni (Uni Wien, TU Wien, WU, BOKU, MedUni, FHs).",
+   "url": null,
+   "source": "prose",
+   "offset": 1110,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FHs",
+   "entity_id": "e524",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Im Veranstaltungskalender und bei den Schreibzentren oder Bibliotheksschulungen deiner Uni (Uni Wien, TU Wien, WU, BOKU, MedUni, FHs).",
+   "url": null,
+   "source": "prose",
+   "offset": 1118,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der ÖH",
+   "entity_id": "e32",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Bei der ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1130,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1335,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 26,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 170,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://bgverteilerkreis.phwien.ac.at/wp-content/uploads/2024/10/KI-Entdeckungsreise.pdf",
+  "https://bibliothek.univie.ac.at/edutube-schulungen/files/KI%20braucht%20dich_SEK-1-120%20Min_SEK-2_180%20Min.pdf",
+  "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+  "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-27015-1"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "bgverteilerkreis.phwien.ac.at",
+  "bibliothek.univie.ac.at",
+  "wko.at",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Workshop",
+   26
+  ],
+  [
+   "Studierende",
+   51
+  ],
+  [
+   "Wien",
+   66
+  ],
+  [
+   "Die",
+   81
+  ],
+  [
+   "Treffer",
+   93
+  ],
+  [
+   "Zielgruppen",
+   143
+  ],
+  [
+   "Gefunden",
+   159
+  ],
+  [
+   "Universität Wien",
+   174
+  ],
+  [
+   "Es",
+   194
+  ],
+  [
+   "Infoseite",
+   207
+  ],
+  [
+   "Umgang",
+   221
+  ],
+  [
+   "KI",
+   232
+  ],
+  [
+   "Studium",
+   238
+  ],
+  [
+   "Richtlinien der Universität",
+   259
+  ],
+  [
+   "Sie",
+   296
+  ],
+  [
+   "Informationsangebot",
+   313
+  ],
+  [
+   "Workshop",
+   342
+  ],
+  [
+   "Future Learning Lab",
+   356
+  ],
+  [
+   "Wien",
+   382
+  ],
+  [
+   "KI-Entdeckungsreise",
+   390
+  ],
+  [
+   "Das",
+   414
+  ],
+  [
+   "Einführungsworkshop",
+   426
+  ],
+  [
+   "Vorkenntnisse",
+   451
+  ],
+  [
+   "Studierende",
+   475
+  ],
+  [
+   "Die",
+   488
+  ],
+  [
+   "Termine",
+   503
+  ],
+  [
+   "Jänner",
+   520
+  ],
+  [
+   "Februar",
+   531
+  ],
+  [
+   "Universitätsbibliothek Wien",
+   571
+  ],
+  [
+   "Die Workshops",
+   602
+  ],
+  [
+   "KI",
+   617
+  ],
+  [
+   "Schulklassen",
+   648
+  ],
+  [
+   "Sek",
+   662
+  ],
+  [
+   "Wirtschaftskammer Wien",
+   688
+  ],
+  [
+   "Sie",
+   714
+  ],
+  [
+   "KI-Workshops",
+   725
+  ],
+  [
+   "KI",
+   748
+  ],
+  [
+   "Business",
+   754
+  ],
+  [
+   "Diese",
+   765
+  ],
+  [
+   "Unternehmen",
+   787
+  ],
+  [
+   "Selbstständige",
+   803
+  ],
+  [
+   "Studierende",
+   828
+  ],
+  [
+   "TU Wien",
+   845
+  ],
+  [
+   "Der Workshop",
+   856
+  ],
+  [
+   "Prüfen",
+   870
+  ],
+  [
+   "Zeiten",
+   880
+  ],
+  [
+   "KI",
+   891
+  ],
+  [
+   "Lehrende",
+   903
+  ],
+  [
+   "Jänner",
+   932
+  ],
+  [
+   "Wo",
+   954
+  ],
+  [
+   "Termine",
+   969
+  ],
+  [
+   "Im Veranstaltungskalender",
+   989
+  ],
+  [
+   "Schreibzentren",
+   1027
+  ],
+  [
+   "Bibliotheksschulungen",
+   1047
+  ],
+  [
+   "Uni",
+   1076
+  ],
+  [
+   "Uni Wien",
+   1081
+  ],
+  [
+   "TU Wien",
+   1091
+  ],
+  [
+   "WU",
+   1100
+  ],
+  [
+   "BOKU",
+   1104
+  ],
+  [
+   "MedUni",
+   1110
+  ],
+  [
+   "FHs",
+   1118
+  ],
+  [
+   "Bei der ÖH",
+   1126
+  ],
+  [
+   "Uni",
+   1144
+  ],
+  [
+   "Workshops",
+   1157
+  ],
+  [
+   "KI",
+   1170
+  ],
+  [
+   "Arbeiten",
+   1196
+  ],
+  [
+   "Auf",
+   1217
+  ],
+  [
+   "Einsteigerformate",
+   1250
+  ],
+  [
+   "Wenn",
+   1270
+  ],
+  [
+   "Uni",
+   1288
+  ],
+  [
+   "Fach",
+   1302
+  ],
+  [
+   "Ziel",
+   1316
+  ],
+  [
+   "B",
+   1332
+  ],
+  [
+   "Prompting",
+   1335
+  ],
+  [
+   "Literaturrecherche",
+   1346
+  ],
+  [
+   "Programmieren",
+   1366
+  ],
+  [
+   "Schreiben",
+   1385
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

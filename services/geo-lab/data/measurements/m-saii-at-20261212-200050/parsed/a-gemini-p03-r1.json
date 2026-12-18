@@ -1,0 +1,910 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "prompt_id": "p03",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "MYDEA",
+   "entity_id": "e65",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "MYDEA (mydea.at) — *Vienna (1230)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 594,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KORU.wien",
+   "entity_id": "e80",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "KORU.wien (koru.wien) — *Vienna*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 877,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1258,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cillian Studio",
+   "entity_id": "e50",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Cillian Studio (cillianstudio.com)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1601,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2551,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2568,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2577,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e30",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Blck Alpaca (blckalpaca.at) — *Vienna*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2703,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Protection",
+   "entity_id": "e780",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Data Protection",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3043,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CDR Austria",
+   "entity_id": "e473",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "CDR Austria (cdr-austria.com) — Offers half-day governance workshops and 1–3 hour AI Literacy (EU AI Act Art. 4) staff sessions covering GDPR and corporate digital responsibility (custom quote via 30-",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3239,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "CDR Austria (cdr-austria.com) — Offers half-day governance workshops and 1–3 hour AI Literacy (EU AI Act Art. 4) staff sessions covering GDPR and corporate digital responsibility (custom quote via 30-",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3333,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Research Institute",
+   "entity_id": "e177",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Research Institute (RIAC) (researchinstitute.at) — *Vienna (1080)* — Research center and academy specializing in GDPR, EU AI Act, and technical privacy (e.g., anonymization, DPO recertification). Wort",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3474,
+   "alt_names": [
+    "RIAC"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ARS Akademie",
+   "entity_id": "e38",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WIFI Wien (wifiwien.at) / ARS Akademie (ars.at) — Established Austrian institutions offering in-house versions of their *KI-Kompetenz und Datenschutz* / *GDPR & EU AI Act* seminars. Custom in-house qu",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3820,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "WIFI Wien (wifiwien.at) / ARS Akademie (ars.at) — Established Austrian institutions offering in-house versions of their *KI-Kompetenz und Datenschutz* / *GDPR & EU AI Act* seminars. Custom in-house qu",
+   "url": null,
+   "source": "prose",
+   "offset": 3921,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3938,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Quick Checklist Before You Request Quotes",
+   "entity_id": "e474",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Quick Checklist Before You Request Quotes",
+   "url": null,
+   "source": "headings",
+   "offset": 4151,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4369,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DPIAs",
+   "entity_id": "e475",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Define \"data protection\" for the trainer: Do you want practical employee guardrails (what not to paste into public LLMs, EU AI Act Art. 4 literacy, safe Copilot/Enterprise usage) or legal compliance (",
+   "url": null,
+   "source": "prose",
+   "offset": 4412,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Define \"data protection\" for the trainer: Do you want practical employee guardrails (what not to paste into public LLMs, EU AI Act Art. 4 literacy, safe Copilot/Enterprise usage) or legal compliance (",
+   "url": null,
+   "source": "prose",
+   "offset": 4419,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Microsoft 365 Copilot",
+   "entity_id": "e477",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Name your tool stack: Tell them whether your team already uses Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4530,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT Team/Enterprise",
+   "entity_id": "e478",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Name your tool stack: Tell them whether your team already uses Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4557,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT Team",
+   "entity_id": "e482",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "ChatGPT Team",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4559,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Name your tool stack: Tell them whether your team already uses Microsoft 365 Copilot, ChatGPT Team/Enterprise, Claude, or nothing yet.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4586,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Check subsidies before booking: Austrian companies in Vienna can sometimes get up to 50% support via programs like the Wirtschaftsagentur Wien (digitalization grants) or the FFG Skills Scheck (for eli",
+   "url": null,
+   "source": "numbered",
+   "offset": 4744,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FFG Skills Scheck",
+   "entity_id": "e111",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Check subsidies before booking: Austrian companies in Vienna can sometimes get up to 50% support via programs like the Wirtschaftsagentur Wien (digitalization grants) or the FFG Skills Scheck (for eli",
+   "url": null,
+   "source": "numbered",
+   "offset": 4803,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "10–12 people",
+   "entity_id": "e176",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "One practical catch to flag upfront: many trainers cap hands-on laptop workshops at 10–12 people, so confirm whether 15 participants fits their standard package or carries a small surcharge. Also clar",
+   "url": null,
+   "source": "prose",
+   "offset": 292,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Best Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 576,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 594,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "A",
+   0
+  ],
+  [
+   "VAT",
+   33
+  ],
+  [
+   "AI",
+   90
+  ],
+  [
+   "Vienna",
+   105
+  ],
+  [
+   "Austrian",
+   123
+  ],
+  [
+   "One",
+   208
+  ],
+  [
+   "Also",
+   407
+  ],
+  [
+   "English",
+   455
+  ],
+  [
+   "German",
+   470
+  ],
+  [
+   "Vienna",
+   488
+  ],
+  [
+   "German",
+   524
+  ],
+  [
+   "Practical Team Workshops",
+   545
+  ],
+  [
+   "Best Fit",
+   571
+  ],
+  [
+   "MYDEA",
+   598
+  ],
+  [
+   "Vienna",
+   622
+  ],
+  [
+   "Fit",
+   643
+  ],
+  [
+   "Explicitly",
+   650
+  ],
+  [
+   "GDPR",
+   756
+  ],
+  [
+   "DSGVO",
+   762
+  ],
+  [
+   "EU AI Act",
+   777
+  ],
+  [
+   "Pricing",
+   818
+  ],
+  [
+   "Custom",
+   829
+  ],
+  [
+   "KORU.wien",
+   881
+  ],
+  [
+   "Vienna",
+   910
+  ],
+  [
+   "Fit",
+   924
+  ],
+  [
+   "Runs",
+   931
+  ],
+  [
+   "Pricing",
+   1101
+  ],
+  [
+   "Custom",
+   1112
+  ],
+  [
+   "Vienna",
+   1192
+  ],
+  [
+   "Fit",
+   1206
+  ],
+  [
+   "Fixed-price",
+   1213
+  ],
+  [
+   "KI-Workshop",
+   1258
+  ],
+  [
+   "Ihr",
+   1271
+  ],
+  [
+   "Anwendungsfall",
+   1282
+  ],
+  [
+   "GDPR",
+   1357
+  ],
+  [
+   "AI",
+   1398
+  ],
+  [
+   "Less",
+   1411
+  ],
+  [
+   "Pricing",
+   1533
+  ],
+  [
+   "Listed",
+   1544
+  ],
+  [
+   "Cillian Studio",
+   1605
+  ],
+  [
+   "Fit",
+   1650
+  ],
+  [
+   "Offers",
+   1657
+  ],
+  [
+   "AI Kickoff for Businesses",
+   1676
+  ],
+  [
+   "EU AI Act Art",
+   1744
+  ],
+  [
+   "AI",
+   1762
+  ],
+  [
+   "Pricing",
+   1839
+  ],
+  [
+   "Starts",
+   1850
+  ],
+  [
+   "Salzburg",
+   2008
+  ],
+  [
+   "Austria",
+   2034
+  ],
+  [
+   "Fit",
+   2050
+  ],
+  [
+   "EU AI Act",
+   2111
+  ],
+  [
+   "Pricing",
+   2155
+  ],
+  [
+   "Listed",
+   2166
+  ],
+  [
+   "Vienna",
+   2278
+  ],
+  [
+   "Best Options",
+   2317
+  ],
+  [
+   "You Need English Delivery",
+   2333
+  ],
+  [
+   "Akademie",
+   2364
+  ],
+  [
+   "KI",
+   2377
+  ],
+  [
+   "Digitalisierung",
+   2384
+  ],
+  [
+   "Vienna",
+   2425
+  ],
+  [
+   "Fit",
+   2439
+  ],
+  [
+   "Explicitly",
+   2446
+  ],
+  [
+   "Vienna",
+   2499
+  ],
+  [
+   "English",
+   2509
+  ],
+  [
+   "German",
+   2520
+  ],
+  [
+   "ChatGPT",
+   2551
+  ],
+  [
+   "Claude",
+   2560
+  ],
+  [
+   "Copilot",
+   2568
+  ],
+  [
+   "Gemini",
+   2577
+  ],
+  [
+   "GDPR",
+   2598
+  ],
+  [
+   "EU AI Act",
+   2604
+  ],
+  [
+   "Pricing",
+   2647
+  ],
+  [
+   "Custom",
+   2658
+  ],
+  [
+   "Blck Alpaca",
+   2707
+  ],
+  [
+   "Vienna",
+   2742
+  ],
+  [
+   "Fit",
+   2756
+  ],
+  [
+   "Handles",
+   2763
+  ],
+  [
+   "English",
+   2809
+  ],
+  [
+   "German",
+   2818
+  ],
+  [
+   "Spanish",
+   2829
+  ],
+  [
+   "GDPR",
+   2862
+  ],
+  [
+   "Art",
+   2874
+  ],
+  [
+   "DPAs",
+   2882
+  ],
+  [
+   "AVVs",
+   2887
+  ],
+  [
+   "DPIAs",
+   2893
+  ],
+  [
+   "PII",
+   2900
+  ],
+  [
+   "Standard",
+   2915
+  ],
+  [
+   "Best Options",
+   3026
+  ],
+  [
+   "Data Protection",
+   3043
+  ],
+  [
+   "Means Heavy Legal",
+   3060
+  ],
+  [
+   "Governance Depth\n\nIf",
+   3080
+  ],
+  [
+   "AI",
+   3162
+  ],
+  [
+   "DPO-level GDPR",
+   3173
+  ],
+  [
+   "EU AI Act",
+   3188
+  ],
+  [
+   "CDR Austria",
+   3243
+  ],
+  [
+   "Offers",
+   3279
+  ],
+  [
+   "AI Literacy",
+   3335
+  ],
+  [
+   "EU AI Act Art",
+   3348
+  ],
+  [
+   "GDPR",
+   3392
+  ],
+  [
+   "Research Institute",
+   3478
+  ],
+  [
+   "RIAC",
+   3498
+  ],
+  [
+   "Vienna",
+   3534
+  ],
+  [
+   "Research",
+   3551
+  ],
+  [
+   "GDPR",
+   3597
+  ],
+  [
+   "EU AI Act",
+   3603
+  ],
+  [
+   "DPO",
+   3660
+  ],
+  [
+   "Worth",
+   3682
+  ],
+  [
+   "WIFI Wien",
+   3790
+  ],
+  [
+   "ARS Akademie",
+   3822
+  ],
+  [
+   "Established Austrian",
+   3850
+  ],
+  [
+   "KI-Kompetenz",
+   3921
+  ],
+  [
+   "Datenschutz",
+   3938
+  ],
+  [
+   "GDPR & EU AI Act",
+   3954
+  ],
+  [
+   "Custom",
+   3982
+  ],
+  [
+   "Austrian",
+   4115
+  ],
+  [
+   "Quick Checklist Before You Request",
+   4155
+  ],
+  [
+   "Quotes",
+   4190
+  ],
+  [
+   "Define",
+   4202
+  ],
+  [
+   "Do",
+   4246
+  ],
+  [
+   "LLMs",
+   4323
+  ],
+  [
+   "EU AI Act Art",
+   4329
+  ],
+  [
+   "Copilot",
+   4361
+  ],
+  [
+   "Enterprise",
+   4369
+  ],
+  [
+   "DPIAs",
+   4412
+  ],
+  [
+   "Art",
+   4419
+  ],
+  [
+   "AVVs",
+   4427
+  ],
+  [
+   "Name",
+   4465
+  ],
+  [
+   "Tell",
+   4489
+  ],
+  [
+   "Microsoft",
+   4532
+  ],
+  [
+   "Copilot",
+   4546
+  ],
+  [
+   "ChatGPT Team",
+   4559
+  ],
+  [
+   "Enterprise",
+   4572
+  ],
+  [
+   "Claude",
+   4588
+  ],
+  [
+   "Check",
+   4619
+  ],
+  [
+   "Austrian",
+   4653
+  ],
+  [
+   "Vienna",
+   4675
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   4746
+  ],
+  [
+   "FFG Skills Scheck",
+   4805
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

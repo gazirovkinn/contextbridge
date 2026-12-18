@@ -1,0 +1,74 @@
+{
+ "answer_id": "a-gemini-p19-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p19",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:42:29+00:00",
+ "seconds": 68.042,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Are there AI communities for students in Vienna that run in English and are easy to reach by U-Bahn from campus? My German isn't good enough yet for sessions in German.",
+ "raw_text": "Yes—Vienna’s AI and tech scene largely defaults to **English**, and both student-run clubs and broader meetups welcome students and meet right along the U-Bahn lines.\n\n---\n\n### 1. Student-Led & Campus-Based Communities\n\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech) / [luma.com/aisocietyvienna](https://luma.com/aisocietyvienna))\n  * **Focus:** Hands-on AI workshops, speaker nights, and hackathons aimed at students from all backgrounds (no coding experience required). Their membership form also accepts students from other universities, not just WU.\n  * **Campus & U-Bahn:** Based at **WU Vienna** (Welthandelsplatz 1, 1020) — **U2** (*Messe-Prater* or *Krieau*, ~5–10 min walk).\n* **TU Wien Robotics Club (TUWRC)** ([tuwrc.at](https://tuwrc.at))\n  * **Focus:** Student-led deep-tech club working on applied AI/ML, robotics, and hardware projects; operates in an international, English-friendly environment (alongside German).\n  * **Campus & U-Bahn:** Based at **TU Wien** — **U1 / U2 / U4** (*Karlsplatz*).\n* **University Research Events (CAIML & Data Science / AI Days)**\n  * TU Wien’s **CAIML** ([caiml.org](https://caiml.org)) and the **University of Vienna** regularly host public English-language guest lectures, seminars, and AI days that are open to students looking to connect with researchers.\n\n---\n\n### 2. Open English-Language AI Meetups (Student-Friendly)\n\nMost of these have no membership fee and rotate across central venues right next to U-Bahn stations (you just RSVP for free to lock in a spot and see the exact room/address):\n\n* **Vienna Data Science Group (VDSG)** ([viennadatasciencegroup.at](https://viennadatasciencegroup.at) / [Meetup](https://www.meetup.com/Vienna-Data-Science-Group/))\n  * Primarily **English**; explicitly welcomes undergraduate/graduate students alongside practitioners for talks, workshops, and hackathons.\n  * **Frequent venues & U-Bahn:** **TU Wien / TU the Sky** (Getreidemarkt 9 — **U2 / U4** *Karlsplatz*), **CEU** (Quellenstraße 51 — **U1** *Troststraße* or *Altes Landgut*), and **42 Vienna** (Muthgasse 26 — **U4** *Heiligenstadt*).\n* **Vienna AI Engineering & AI Tinkerers Vienna**\n  * **English**-language builder meetups focused on LLMs, agents, MLOps, and live project demos—good if you want to code or show off side projects.\n  * **Frequent venues & U-Bahn:** **TU Wien** (**U1 / U2 / U4** *Karlsplatz*), **The Icon Vienna / Dynatrace** (**U1** *Wien Hauptbahnhof*), **Tech Gate / Oracle** (**U1** *Kaisermühlen-VIC*), and **weXelerate** (**U1 / U4** *Schwedenplatz*).\n* **Safe AI Austria (Safe & Ethical AI Vienna) & Effective Altruism Austria** ([safeaiaustria.org](https://safeaiaustria.org) / [ea-austria.org](https://ea-austria.org))\n  * **English**-language reading groups, AI safety/governance discussions, and casual socials with a strong student and researcher presence.\n  * **Frequent venues & U-Bahn:** Rotating central cafés and spaces near **U2** (*Schottentor* / *Rathaus*) and **U3 / U4** central stops (exact venue is shared after free Luma/EA Forum registration).\n* **Women in AI Austria** ([womeninai.at](https://womeninai.at) / [Meetup](https://www.meetup.com/women-in-ai-austria/))\n  * Panels, lightning talks, mentoring, and casual networking; international-crowd events are typically in **English**, often hosted with VDSG or at **42 Vienna** (**U4** *Heiligenstadt*) and **Hochschule Campus Wien** (**U1** *Altes Landgut*).\n* **AI & Coffee Vienna**\n  * Casual, no-agenda **English**-friendly café meetups for students, developers, and founders.\n\n---\n\n### Where to Check Upcoming Dates\n* **Luma (`lu.ma`):** Search for *AI Society Vienna*, *AI Tinkerers Vienna*, *Safe & Ethical AI Vienna*, or *Vienna AI*—most newer student and builder events publish RSVPs here.\n* **Meetup.com:** Best for *Vienna Data Science Group*, *Vienna AI Engineering*, *AI Austria*, *Women in AI Austria*, and *AI & Coffee*. *(Always check each event page before heading out, as German-language sessions are occasionally mixed in alongside English ones, though English is the norm.)*\n\nIf you share which campus you're commuting from and whether you're more interested in coding/building, research, or non-technical AI topics, I can narrow down the closest options.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://luma.com/aisocietyvienna",
+   "title": "luma.com/aisocietyvienna"
+  },
+  {
+   "url": "https://tuwrc.at",
+   "title": "tuwrc.at"
+  },
+  {
+   "url": "https://caiml.org",
+   "title": "caiml.org"
+  },
+  {
+   "url": "https://viennadatasciencegroup.at",
+   "title": "viennadatasciencegroup.at"
+  },
+  {
+   "url": "https://www.meetup.com/Vienna-Data-Science-Group/",
+   "title": "Meetup"
+  },
+  {
+   "url": "https://safeaiaustria.org",
+   "title": "safeaiaustria.org"
+  },
+  {
+   "url": "https://ea-austria.org",
+   "title": "ea-austria.org"
+  },
+  {
+   "url": "https://womeninai.at",
+   "title": "womeninai.at"
+  },
+  {
+   "url": "https://www.meetup.com/women-in-ai-austria/",
+   "title": "Meetup"
+  }
+ ],
+ "usage": {
+  "input_tokens": 53810,
+  "output_tokens": 4883,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 65.94667,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

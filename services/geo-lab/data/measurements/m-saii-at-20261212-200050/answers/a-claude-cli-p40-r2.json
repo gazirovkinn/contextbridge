@@ -1,0 +1,97 @@
+{
+ "answer_id": "a-claude-cli-p40-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p40",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:18:28+00:00",
+ "seconds": 16.618,
+ "ok": true,
+ "error": null,
+ "prompt_text": "KI Studentenverein Wien",
+ "raw_text": "Ich habe keinen Studentenverein in Wien gefunden, der sich ausdrücklich „KI Studentenverein“ nennt. Die Suche hat nur verwandte Angebote gezeigt:\n\n- **Studierendenclubs an der WU Wien:** Die [Übersicht der WU Student Clubs](https://www.wu.ac.at/studium/student-clubs) nennt zum Beispiel ELSA WU Wien, den Debattierklub und das TU Wien Space Team. Einen KI-Club habe ich dort nicht gesehen.\n- **Universität Wien:** Es gibt einen [Leitfaden zum Umgang mit KI im Studium](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium). Außerdem gibt es das Angebot [u:ai für Studierende](https://zid.univie.ac.at/informationen-fuer-studierende).\n- **TU Wien:** Dort ist die Veranstaltung [AI:Advanced](https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026) angekündigt. Sie war für den 3. März 2026 geplant und ist kein Verein.\n- **Studie zu KI an Schulen und Hochschulen:** Die [Studie der FHWien und der WKW](https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html) zeigt, dass die meisten Schüler und Studierenden KI mehrmals pro Woche nutzen.\n- **Studienangebote:** Eine [Liste von KI-Studiengängen in Wien](https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien) gibt es auch.\n\nFalls du einen bestimmten Verein suchst, könnten diese Wege helfen:\n- Frag bei der ÖH deiner Uni nach, denn dort sind Fachschaften und Initiativen gelistet.\n- Such auf den Seiten der TU Wien, der Uni Wien oder der WU nach Studierendeninitiativen zu KI oder Machine Learning.\n\nWas genau suchst du? Ich kann gezielter suchen, wenn du mir sagst, ob du einem Verein beitreten, einen gründen oder einen bestimmten Verein finden willst.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/studium/student-clubs)\n- [Umgang mit KI im Studium – Universität Wien](https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium)\n- [u:ai für Studierende](https://zid.univie.ac.at/informationen-fuer-studierende)\n- [AI:Advanced – TU Wien](https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026)\n- [Studie FHWien/WKW – Leadersnet](https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html)\n- [KI-Studiengänge in Wien](https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "Übersicht der WU Student Clubs"
+  },
+  {
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "title": "Leitfaden zum Umgang mit KI im Studium"
+  },
+  {
+   "url": "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "title": "u:ai für Studierende"
+  },
+  {
+   "url": "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "title": "AI:Advanced"
+  },
+  {
+   "url": "https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html",
+   "title": "Studie der FHWien und der WKW"
+  },
+  {
+   "url": "https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien",
+   "title": "Liste von KI-Studiengängen in Wien"
+  },
+  {
+   "url": "https://www.leadersnet.at/news/92311",
+   "title": ""
+  }
+ ],
+ "usage": {
+  "input_tokens": 5482,
+  "output_tokens": 1480,
+  "cost_usd": 0.0364492
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Studentenverein Wien"
+  ],
+  "search_result_urls": [
+   "https://www.wko.at/wien/news/kuenstliche-intelligenz-in-klassenzimmer-und-lehrsaal--wkw-fo",
+   "https://www.wko.at/wien/wirtschaftswachstum-ki-im-unternehmertum-waehring",
+   "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.vol.at/groesste-ki-sommerschule-europas-startet-in-wien/10303394",
+   "https://en.wikipedia.org/wiki/Academical_Olympia_Burschenschaft_of_Vienna",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://zid.univie.ac.at/informationen-fuer-studierende",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien/wien",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Pressemitteilung-–-KI-Nutzung-im-Bildungsbereich.pdf",
+   "https://studieren-studium.com/studium/kuenstliche-intelligenz-ki/oesterreich/wien",
+   "https://www.studium.at/angebot/wu-wirtschaftsuniversitaet-wien/ai-transforming-business-zer",
+   "https://www.studium.at/studienfinder",
+   "https://science.apa.at/power-search/3881553693559597138",
+   "https://www.leadersnet.at/news/92311,kuenstliche-intelligenz-haelt-einzug-in-wiens-klassenzimmer-und.html",
+   "https://www.BEST.eu.org/vienna"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

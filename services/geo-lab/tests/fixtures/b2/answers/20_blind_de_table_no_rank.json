@@ -1,0 +1,33 @@
+{
+ "name": "blind_de_table_no_rank",
+ "class": "table",
+ "language": "de",
+ "offer": "mueller",
+ "blind": true,
+ "note": "written after the parser was tuned, run once before any fix",
+ "answer": {
+  "answer_id": "a-test-blind_de_table_no_rank",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "| Anbieter | Preis | Lage |\n|---|---|---|\n| Impact Hub Vienna | 25 € | 7. Bezirk |\n| Müller Coworking | 22 € | Neubau |\n| Sektor5 | 20 € | 5. Bezirk |",
+  "citations": []
+ },
+ "expected": {
+  "brands": [
+   "Impact Hub Vienna",
+   "Müller Coworking",
+   "Sektor5"
+  ],
+  "list_style": "table",
+  "offer_mentioned": true,
+  "offer_position": 2,
+  "offer_cited": false
+ }
+}

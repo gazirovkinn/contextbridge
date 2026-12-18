@@ -1,0 +1,988 @@
+{
+ "answer_id": "a-gemini-p28-r1",
+ "prompt_id": "p28",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cillian Studio",
+   "entity_id": "e50",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cillian Studio — from €1,900 net. Their *\"KI-Einstieg für Betriebe\"* is a 1-day on-site session shadowing/reviewing a normal workday in your company, followed by a written action list rather than a ge",
+   "url": "https://cillianstudio.com",
+   "source": "bulleted",
+   "offset": 1145,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OptimusFlow Consulting",
+   "entity_id": "e199",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "OptimusFlow Consulting — €2,000 fixed price for a process audit and AI/automation roadmap (their full-day Executive Workshop is €5,000, above budget).",
+   "url": "https://optimusflow.consulting",
+   "source": "bulleted",
+   "offset": 1588,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien Academy",
+   "entity_id": "e7",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "*(If you only need to upskill 1–2 champions rather than the whole team on-site, open courses like FH Technikum Wien Academy or Wonderwerk bootcamps run ~€800–€1,350 excl. VAT per person.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1882,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wonderwerk",
+   "entity_id": "e696",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "*(If you only need to upskill 1–2 champions rather than the whole team on-site, open courses like FH Technikum Wien Academy or Wonderwerk bootcamps run ~€800–€1,350 excl. VAT per person.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1915,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EDIH",
+   "entity_id": "e697",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "EDIH – AI5innovation / AI Factory Austria: EU-funded European Digital Innovation Hubs offer SMEs free trainings, workshops, and *\"Test before Invest\"* pilots.",
+   "url": "https://ai5innovation.at",
+   "source": "bulleted",
+   "offset": 2044,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WKO Wien / \"KI Österreich\": The Vienna Chamber of Commerce runs free webinars and starter workshops for local businesses (wko.at).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2257,
+   "alt_names": [
+    "\"KI Österreich\":"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AMS-Qualifizierungsförderung",
+   "entity_id": "e698",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Employee training grants: Look into the waff Bildungskonto (for Vienna employees) or AMS-Qualifizierungsförderung. *(Note: KMU.DIGITAL is exhausted and discontinued, and Wirtschaftsagentur Wien's \"För",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2491,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2535,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Wirtschaftsagentur Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2584,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TU Wien – Fachschaft Informatik (FSInf):",
+   "url": null,
+   "source": "numbered",
+   "offset": 3004,
+   "alt_names": [
+    "FSInf"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fachschaft Informatik",
+   "entity_id": "e100",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Fachschaft Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3019,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e216",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Email",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3057,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wien Computer Science",
+   "entity_id": "e210",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "TU Wien Computer Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3224,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Career Center",
+   "entity_id": "e119",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TU Career Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3377,
+   "alt_names": []
+  },
+  {
+   "name_raw": "University of Vienna & WU Vienna",
+   "entity_id": "e699",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "University of Vienna & WU Vienna:",
+   "url": null,
+   "source": "numbered",
+   "offset": 3690,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Uniport",
+   "entity_id": "e85",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Uniport (Uni Wien—strong Data Science/Computer Science pool).",
+   "url": "https://careercenter.univie.ac.at/",
+   "source": "bulleted",
+   "offset": 3734,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU ZBP Career Center",
+   "entity_id": "e67",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "WU ZBP Career Center (WU Wien—good if you want business/analytics students who bridge AI tools with operations).",
+   "url": "https://www.zbp.at/",
+   "source": "bulleted",
+   "offset": 3843,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3894,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (info@aisocietyvienna.tech) — A very active student-run non-profit based at WU Wien that runs hands-on AI workshops and hackathons. Reach out about sponsoring a small hackathon chall",
+   "url": "https://aisocietyvienna.tech",
+   "source": "bulleted",
+   "offset": 4071,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club — Student-led deep-tech club heavily focused on ML, autonomous systems, and applied engineering.",
+   "url": "https://tuwrc.at",
+   "source": "bulleted",
+   "offset": 4369,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Local Builder Meetups",
+   "entity_id": "e700",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Local Builder Meetups: Show up in person or offer to host a casual evening event/pizza at AI Tinkerers Vienna, Vienna Data Science Group (VDSG), AI Austria meetups, or PyLadies Vienna. Students who at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4514,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Tinkerers Vienna",
+   "entity_id": "e14",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Local Builder Meetups: Show up in person or offer to host a casual evening event/pizza at AI Tinkerers Vienna, Vienna Data Science Group (VDSG), AI Austria meetups, or PyLadies Vienna. Students who at",
+   "url": "https://aitinkerers.org",
+   "source": "bulleted",
+   "offset": 4610,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Local Builder Meetups: Show up in person or offer to host a casual evening event/pizza at AI Tinkerers Vienna, Vienna Data Science Group (VDSG), AI Austria meetups, or PyLadies Vienna. Students who at",
+   "url": "https://viennadatasciencegroup.at",
+   "source": "bulleted",
+   "offset": 4662,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Local Builder Meetups: Show up in person or offer to host a casual evening event/pizza at AI Tinkerers Vienna, Vienna Data Science Group (VDSG), AI Austria meetups, or PyLadies Vienna. Students who at",
+   "url": "https://aiaustria.com",
+   "source": "bulleted",
+   "offset": 4737,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "PyLadies Vienna",
+   "entity_id": "e122",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Local Builder Meetups: Show up in person or offer to host a casual evening event/pizza at AI Tinkerers Vienna, Vienna Data Science Group (VDSG), AI Austria meetups, or PyLadies Vienna. Students who at",
+   "url": "https://pyladies.at",
+   "source": "bulleted",
+   "offset": 4789,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Quick Tip for Your Outreach Message",
+   "entity_id": "e701",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Quick Tip for Your Outreach Message",
+   "url": null,
+   "source": "headings",
+   "offset": 5545,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 332,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 340,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 347,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "EU AI Act Article",
+   "entity_id": "e235",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "EU AI Act Article",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1103,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 30,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1145,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://ex-nihilo.ai",
+  "https://deinekiagentur.com",
+  "https://cillianstudio.com",
+  "https://nenaj.at",
+  "https://optimusflow.consulting",
+  "https://ai5innovation.at",
+  "https://ai-at.eu",
+  "https://www.fsinf.at",
+  "https://www.tucareer.com/",
+  "https://jobs.technikum-wien.at/",
+  "https://careercenter.univie.ac.at/",
+  "https://www.zbp.at/",
+  "https://aisocietyvienna.tech",
+  "https://tuwrc.at",
+  "https://aitinkerers.org",
+  "https://viennadatasciencegroup.at",
+  "https://aiaustria.com",
+  "https://pyladies.at"
+ ],
+ "cited_domains": [
+  "ex-nihilo.ai",
+  "deinekiagentur.com",
+  "cillianstudio.com",
+  "nenaj.at",
+  "optimusflow.consulting",
+  "ai5innovation.at",
+  "ai-at.eu",
+  "fsinf.at",
+  "tucareer.com",
+  "jobs.technikum-wien.at",
+  "careercenter.univie.ac.at",
+  "zbp.at",
+  "aisocietyvienna.tech",
+  "tuwrc.at",
+  "aitinkerers.org",
+  "viennadatasciencegroup.at",
+  "aiaustria.com",
+  "pyladies.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "Vienna",
+   80
+  ],
+  [
+   "AI",
+   112
+  ],
+  [
+   "On-Site AI Workshops",
+   146
+  ],
+  [
+   "Vienna Under",
+   170
+  ],
+  [
+   "At",
+   191
+  ],
+  [
+   "ChatGPT",
+   332
+  ],
+  [
+   "Claude",
+   340
+  ],
+  [
+   "Copilot",
+   347
+  ],
+  [
+   "Note",
+   387
+  ],
+  [
+   "VAT",
+   395
+  ],
+  [
+   "Austrian B2B",
+   401
+  ],
+  [
+   "VAT",
+   457
+  ],
+  [
+   "VAT-registered",
+   522
+  ],
+  [
+   "VAT",
+   573
+  ],
+  [
+   "Local",
+   581
+  ],
+  [
+   "Austria",
+   724
+  ],
+  [
+   "Half-day",
+   743
+  ],
+  [
+   "AI",
+   822
+  ],
+  [
+   "KI Agentur",
+   885
+  ],
+  [
+   "Aimed",
+   1008
+  ],
+  [
+   "Austrian SMEs",
+   1017
+  ],
+  [
+   "ChatGPT",
+   1041
+  ],
+  [
+   "Claude",
+   1049
+  ],
+  [
+   "EU AI Act Article",
+   1103
+  ],
+  [
+   "Cillian Studio",
+   1150
+  ],
+  [
+   "Their",
+   1218
+  ],
+  [
+   "KI-Einstieg",
+   1226
+  ],
+  [
+   "Betriebe",
+   1242
+  ],
+  [
+   "Hands-on",
+   1457
+  ],
+  [
+   "AI",
+   1500
+  ],
+  [
+   "AI",
+   1531
+  ],
+  [
+   "EU AI Act",
+   1555
+  ],
+  [
+   "OptimusFlow Consulting",
+   1593
+  ],
+  [
+   "AI",
+   1700
+  ],
+  [
+   "Executive Workshop",
+   1738
+  ],
+  [
+   "If",
+   1786
+  ],
+  [
+   "FH Technikum Wien Academy",
+   1884
+  ],
+  [
+   "Wonderwerk",
+   1917
+  ],
+  [
+   "VAT",
+   1963
+  ],
+  [
+   "Free",
+   1984
+  ],
+  [
+   "Vienna",
+   2003
+  ],
+  [
+   "Austria",
+   2010
+  ],
+  [
+   "EDIH",
+   2048
+  ],
+  [
+   "AI5innovation",
+   2056
+  ],
+  [
+   "AI Factory Austria",
+   2100
+  ],
+  [
+   "EU-funded European Digital Innovation Hubs",
+   2141
+  ],
+  [
+   "SMEs",
+   2190
+  ],
+  [
+   "Test",
+   2228
+  ],
+  [
+   "Invest",
+   2240
+  ],
+  [
+   "WKO Wien",
+   2261
+  ],
+  [
+   "KI Österreich",
+   2273
+  ],
+  [
+   "The Vienna Chamber of Commerce",
+   2291
+  ],
+  [
+   "Employee",
+   2400
+  ],
+  [
+   "Look",
+   2428
+  ],
+  [
+   "Bildungskonto",
+   2449
+  ],
+  [
+   "Vienna",
+   2470
+  ],
+  [
+   "AMS-Qualifizierungsförderung",
+   2493
+  ],
+  [
+   "Note",
+   2527
+  ],
+  [
+   "KMU.DIGITAL",
+   2535
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   2584
+  ],
+  [
+   "Förderung Digitalisierung",
+   2611
+  ],
+  [
+   "How",
+   2747
+  ],
+  [
+   "Reach Motivated AI Students",
+   2754
+  ],
+  [
+   "Vienna\n\nSkip",
+   2785
+  ],
+  [
+   "A",
+   2948
+  ],
+  [
+   "Direct University Channels",
+   2951
+  ],
+  [
+   "High-Signal Tech Talent",
+   2979
+  ],
+  [
+   "TU Wien",
+   3009
+  ],
+  [
+   "Fachschaft Informatik",
+   3019
+  ],
+  [
+   "FSInf",
+   3042
+  ],
+  [
+   "Email",
+   3057
+  ],
+  [
+   "Werkstudent",
+   3080
+  ],
+  [
+   "This",
+   3199
+  ],
+  [
+   "TU Wien Computer Science",
+   3221
+  ],
+  [
+   "Data Science",
+   3247
+  ],
+  [
+   "AI",
+   3265
+  ],
+  [
+   "For",
+   3335
+  ],
+  [
+   "TU Wien",
+   3347
+  ],
+  [
+   "TU Career Center",
+   3377
+  ],
+  [
+   "FH Technikum Wien",
+   3430
+  ],
+  [
+   "Applied Tech & AI",
+   3449
+  ],
+  [
+   "Post",
+   3476
+  ],
+  [
+   "FH",
+   3547
+  ],
+  [
+   "Bachelor",
+   3612
+  ],
+  [
+   "Master",
+   3621
+  ],
+  [
+   "University of Vienna & WU Vienna",
+   3695
+  ],
+  [
+   "Uniport",
+   3739
+  ],
+  [
+   "Uni Wien",
+   3787
+  ],
+  [
+   "Data Science",
+   3803
+  ],
+  [
+   "Computer Science",
+   3816
+  ],
+  [
+   "WU ZBP Career Center",
+   3848
+  ],
+  [
+   "WU Wien",
+   3894
+  ],
+  [
+   "AI",
+   3958
+  ],
+  [
+   "B",
+   3991
+  ],
+  [
+   "Student Clubs & Builder Meetups",
+   3994
+  ],
+  [
+   "Where the Most Motivated Students Hang",
+   4027
+  ],
+  [
+   "Out",
+   4066
+  ],
+  [
+   "AI Society Vienna",
+   4076
+  ],
+  [
+   "A",
+   4159
+  ],
+  [
+   "WU Wien",
+   4205
+  ],
+  [
+   "AI",
+   4232
+  ],
+  [
+   "Reach",
+   4261
+  ],
+  [
+   "TU Wien Robotics Club",
+   4374
+  ],
+  [
+   "Student-led",
+   4419
+  ],
+  [
+   "ML",
+   4465
+  ],
+  [
+   "Local Builder Meetups",
+   4518
+  ],
+  [
+   "Show",
+   4543
+  ],
+  [
+   "AI Tinkerers Vienna",
+   4613
+  ],
+  [
+   "Vienna Data Science Group",
+   4665
+  ],
+  [
+   "VDSG",
+   4692
+  ],
+  [
+   "AI Austria",
+   4740
+  ],
+  [
+   "PyLadies Vienna",
+   4792
+  ],
+  [
+   "Students",
+   4833
+  ],
+  [
+   "C",
+   4941
+  ],
+  [
+   "Sponsor",
+   4944
+  ],
+  [
+   "Paid Master's Thesis",
+   4954
+  ],
+  [
+   "Project Course\nAt TU Wien",
+   4978
+  ],
+  [
+   "CAIML",
+   5039
+  ],
+  [
+   "Faculty of Informatics",
+   5049
+  ],
+  [
+   "FH Technikum Wien",
+   5077
+  ],
+  [
+   "Master",
+   5141
+  ],
+  [
+   "You",
+   5182
+  ],
+  [
+   "Werkstudent",
+   5243
+  ],
+  [
+   "A",
+   5293
+  ],
+  [
+   "AI",
+   5401
+  ],
+  [
+   "For",
+   5440
+  ],
+  [
+   "TU Wien",
+   5451
+  ],
+  [
+   "Quick Tip for Your Outreach Message",
+   5550
+  ],
+  [
+   "Motivated AI",
+   5586
+  ],
+  [
+   "AI",
+   5630
+  ],
+  [
+   "You",
+   5657
+  ],
+  [
+   "The",
+   5715
+  ],
+  [
+   "RAG",
+   5802
+  ],
+  [
+   "PDFs",
+   5833
+  ],
+  [
+   "AI",
+   5867
+  ],
+  [
+   "Autonomy",
+   5879
+  ],
+  [
+   "Transparent",
+   5975
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (info@aisocietyvienna.tech) — A very active student-run non-profit based at WU Wien that runs hands-on AI workshops and hackathons. Reach out about sponsoring a small hackathon challenge or pitching a real company proble",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

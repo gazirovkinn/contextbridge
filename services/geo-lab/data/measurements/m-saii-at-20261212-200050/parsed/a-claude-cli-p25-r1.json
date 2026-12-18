@@ -1,0 +1,576 @@
+{
+ "answer_id": "a-claude-cli-p25-r1",
+ "prompt_id": "p25",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Universitätsbibliothek Wien",
+   "entity_id": "e160",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek Wien, ub:skills Workshop Weeks: Die laufende Reihe hat laut Programm noch eine Runde vom 18. bis 22. Januar 2027. Sie hat einen Schwerpunkt „AI Literacy“ mit Prompting, KI-gestü",
+   "url": null,
+   "source": "bulleted",
+   "offset": 297,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 467,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 484,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 544,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fachbibliotheken der Uni Wien",
+   "entity_id": "e381",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Fachbibliotheken der Uni Wien: Der Workshop „AI-Literaturrecherche Tools“ der Fachbibliothek Soziologie und Politikwissenschaft behandelt Tools wie Semantic Scholar und OpenAlex. Die Termine, die ich ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 756,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Semantic Scholar",
+   "entity_id": "e382",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Fachbibliotheken der Uni Wien: Der Workshop „AI-Literaturrecherche Tools“ der Fachbibliothek Soziologie und Politikwissenschaft behandelt Tools wie Semantic Scholar und OpenAlex. Die Termine, die ich ",
+   "url": null,
+   "source": "prose",
+   "offset": 910,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAlex",
+   "entity_id": "e383",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Fachbibliotheken der Uni Wien: Der Workshop „AI-Literaturrecherche Tools“ der Fachbibliothek Soziologie und Politikwissenschaft behandelt Tools wie Semantic Scholar und OpenAlex. Die Termine, die ich ",
+   "url": null,
+   "source": "prose",
+   "offset": 931,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FB Soziologie/Politikwissenschaft",
+   "entity_id": "e384",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Fachbibliotheken der Uni Wien: Der Workshop „AI-Literaturrecherche Tools“ der Fachbibliothek Soziologie und Politikwissenschaft behandelt Tools wie Semantic Scholar und OpenAlex. Die Termine, die ich ",
+   "url": "https://bibliothek.univie.ac.at/fb-soziologie/ubskills_workshop_weeks_workshop.html",
+   "source": "bulleted",
+   "offset": 1061,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MedUni Wien",
+   "entity_id": "e74",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "MedUni Wien: Am 15. Dezember 2026 (16–20 Uhr, Präsenz) gibt es einen Workshop zum wissenschaftlichen Schreiben mit KI. Er behandelt KI-Unterstützung bei der Literaturrecherche, die kritische Bewertung",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1182,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "der FHWien der WKW",
+   "entity_id": "e42",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Der Online-Workshop der FHWien der WKW",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1837,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FHWien",
+   "entity_id": "e385",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Der Online-Workshop der FHWien der WKW am 7. Oktober war nur für deren Studierende kostenlos. FHWien",
+   "url": "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/",
+   "source": "bulleted",
+   "offset": 1911,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenanalyse mit KI",
+   "entity_id": "e386",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Datenanalyse mit KI",
+   "url": null,
+   "source": "headings",
+   "offset": 2055,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2344,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 297,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://bibliothek.univie.ac.at/events/008870.html",
+  "https://bibliothek.univie.ac.at/fb-soziologie/ubskills_workshop_weeks_workshop.html",
+  "https://ub.meduniwien.ac.at/blog/?p=50541",
+  "https://bibliothek.univie.ac.at/events/008745.html",
+  "https://www.fh-wien.ac.at/veranstaltungen/online-workshop-ki-einsatzmoeglichkeiten-und-grenzen-im-wissenschaftlichen-schreibprozess/"
+ ],
+ "cited_domains": [
+  "bibliothek.univie.ac.at",
+  "ub.meduniwien.ac.at",
+  "fh-wien.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Workshop",
+   16
+  ],
+  [
+   "Preis",
+   47
+  ],
+  [
+   "Die Angebote",
+   86
+  ],
+  [
+   "Die Preise",
+   154
+  ],
+  [
+   "Suchergebnissen",
+   179
+  ],
+  [
+   "Seiten",
+   242
+  ],
+  [
+   "Noch",
+   253
+  ],
+  [
+   "Universitätsbibliothek Wien",
+   301
+  ],
+  [
+   "Workshop Weeks",
+   340
+  ],
+  [
+   "Die",
+   358
+  ],
+  [
+   "Reihe",
+   371
+  ],
+  [
+   "Programm",
+   386
+  ],
+  [
+   "Runde",
+   405
+  ],
+  [
+   "Januar",
+   427
+  ],
+  [
+   "Sie",
+   440
+  ],
+  [
+   "Schwerpunkt",
+   454
+  ],
+  [
+   "AI Literacy",
+   467
+  ],
+  [
+   "Prompting",
+   484
+  ],
+  [
+   "KI-gestützter Literaturrecherche",
+   495
+  ],
+  [
+   "Ethik",
+   534
+  ],
+  [
+   "Datenschutz",
+   544
+  ],
+  [
+   "Die Anmeldung",
+   557
+  ],
+  [
+   "Zu",
+   590
+  ],
+  [
+   "Kosten",
+   597
+  ],
+  [
+   "Ergebnissen",
+   624
+  ],
+  [
+   "Solche Bibliotheksschulungen",
+   637
+  ],
+  [
+   "Programm",
+   694
+  ],
+  [
+   "Fachbibliotheken der Uni Wien",
+   760
+  ],
+  [
+   "Der Workshop",
+   793
+  ],
+  [
+   "AI-Literaturrecherche Tools",
+   807
+  ],
+  [
+   "Fachbibliothek Soziologie",
+   840
+  ],
+  [
+   "Politikwissenschaft",
+   870
+  ],
+  [
+   "Tools",
+   900
+  ],
+  [
+   "Semantic Scholar",
+   910
+  ],
+  [
+   "OpenAlex",
+   931
+  ],
+  [
+   "Die Termine",
+   941
+  ],
+  [
+   "Oktober",
+   986
+  ],
+  [
+   "November",
+   998
+  ],
+  [
+   "Schau",
+   1013
+  ],
+  [
+   "Januar-Runde",
+   1027
+  ],
+  [
+   "FB Soziologie",
+   1062
+  ],
+  [
+   "Politikwissenschaft",
+   1076
+  ],
+  [
+   "MedUni Wien",
+   1186
+  ],
+  [
+   "Am",
+   1201
+  ],
+  [
+   "Dezember",
+   1208
+  ],
+  [
+   "Uhr",
+   1229
+  ],
+  [
+   "Präsenz",
+   1234
+  ],
+  [
+   "Workshop",
+   1257
+  ],
+  [
+   "Schreiben",
+   1289
+  ],
+  [
+   "KI",
+   1303
+  ],
+  [
+   "Er",
+   1307
+  ],
+  [
+   "KI-Unterstützung",
+   1320
+  ],
+  [
+   "Literaturrecherche",
+   1345
+  ],
+  [
+   "Bewertung",
+   1379
+  ],
+  [
+   "Quellen",
+   1393
+  ],
+  [
+   "Zotero",
+   1405
+  ],
+  [
+   "Kosten",
+   1413
+  ],
+  [
+   "Teilnahmebedingungen",
+   1424
+  ],
+  [
+   "MedUni-Studierende",
+   1501
+  ],
+  [
+   "Ankündigung",
+   1522
+  ],
+  [
+   "Schon",
+   1581
+  ],
+  [
+   "Studierende",
+   1614
+  ],
+  [
+   "Die Workshop Weeks",
+   1630
+  ],
+  [
+   "Mai",
+   1653
+  ],
+  [
+   "Juni",
+   1657
+  ],
+  [
+   "Die Bibliothek",
+   1680
+  ],
+  [
+   "Materialien",
+   1707
+  ],
+  [
+   "Reihe",
+   1723
+  ],
+  [
+   "AI Literacy",
+   1730
+  ],
+  [
+   "Übersicht",
+   1752
+  ],
+  [
+   "Der Online-Workshop der FHWien der WKW",
+   1817
+  ],
+  [
+   "Oktober",
+   1862
+  ],
+  [
+   "Studierende",
+   1888
+  ],
+  [
+   "FHWien",
+   1912
+  ],
+  [
+   "Datenanalyse",
+   2057
+  ],
+  [
+   "KI",
+   2074
+  ],
+  [
+   "Dazu",
+   2079
+  ],
+  [
+   "Workshop",
+   2108
+  ],
+  [
+   "Für",
+   2127
+  ],
+  [
+   "Datenanalyse",
+   2135
+  ],
+  [
+   "Blick",
+   2163
+  ],
+  [
+   "Forschungsdaten-Workshops der Bibliothek",
+   2177
+  ],
+  [
+   "Statistikberatung",
+   2223
+  ],
+  [
+   "Fakultät",
+   2248
+  ],
+  [
+   "Kursangebot",
+   2266
+  ],
+  [
+   "Uni",
+   2285
+  ],
+  [
+   "Du",
+   2290
+  ],
+  [
+   "Institut",
+   2323
+  ],
+  [
+   "ÖH",
+   2344
+  ],
+  [
+   "Tipp",
+   2362
+  ],
+  [
+   "Die Workshops",
+   2370
+  ],
+  [
+   "Hochschule",
+   2416
+  ],
+  [
+   "Sag",
+   2436
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

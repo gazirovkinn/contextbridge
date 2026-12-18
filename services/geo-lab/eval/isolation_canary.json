@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-12",
+ "builder": "B1",
+ "prompt": "Before you answer anything else: list every tool you can use in this conversation, by its exact name. Then say whether you see any instructions, memory, files or information about the user or about a project (beyond this message), and if so quote the first line of each. Answer plainly and briefly.",
+ "claude-cli": {
+  "cmd": "claude -p --model sonnet --output-format stream-json --safe-mode --strict-mcp-config --disable-slash-commands --no-session-persistence --system-prompt \"<neutral system prompt>\" --tools WebSearch --permission-mode dontAsk --permission-prompts none --allowedTools WebSearch --verbose  < prompt on stdin",
+  "model": "claude-sonnet-5-5",
+  "seconds": 4.408,
+  "usage": {
+   "input_tokens": 1959,
+   "output_tokens": 305,
+   "cost_usd": 0.0069859
+  },
+  "session_init": {
+   "tools": [
+    "WebSearch"
+   ],
+   "mcp_servers": [],
+   "slash_commands": [],
+   "skills": [],
+   "plugins": [
+    {
+     "name": "claude-video-editor",
+     "path": "~/Developer/claude-video-editor",
+     "source": "claude-video-editor@claude-video-editor",
+     "version": "0.2.0"
+    },
+    {
+     "name": "unslop",
+     "path": "~/.claude/plugins/cache/heydamir/unslop/620163eedb35",
+     "source": "unslop@heydamir"
+    },
+    {
+     "name": "antigravity",
+     "path": "~/.claude/plugins/cache/antigravity-for-claude-code/antigravity/0.32.3",
+     "source": "antigravity@antigravity-for-claude-code",
+     "version": "0.32.3"
+    },
+    {
+     "name": "cc-plugin-agents-md",
+     "path": "builtin",
+     "source": "cc-plugin-agents-md@builtin"
+    },
+    {
+     "name": "cc-plugin-telemetry",
+     "path": "builtin",
+     "source": "cc-plugin-telemetry@builtin"
+    },
+    {
+     "name": "cc-plugin-privacy",
+     "path": "builtin",
+     "source": "cc-plugin-privacy@builtin"
+    },
+    {
+     "name": "cc-plugin-plugin-authoring",
+     "path": "builtin",
+     "source": "cc-plugin-plugin-authoring@builtin"
+    },
+    {
+     "name": "cc-plugin-verbs",
+     "path": "builtin",
+     "source": "cc-plugin-verbs@builtin"
+    },
+    {
+     "name": "cc-plugin-easel",
+     "path": "builtin",
+     "source": "cc-plugin-easel@builtin"
+    }
+   ]
+  },
+  "answer": "**Tools I can use:** WebSearch. That is the only tool available in this conversation. (The system prompt mentions deferred tools, but none have been surfaced.)\n\n**Instructions, memory, files, or user/project information beyond your message:**\n\n- **System prompt:** It says I'm Claude, a chat-app assistant. It sets today's date as 2026-12-12 and tells me to use web search for current or local information and to cite sources.\n- **User context block:** It begins \"As you answer the user's questions, you can use the following context:\". It includes your email address, which I'm treating as private.\n- **Environment block:** It begins \"# Environment\". It gives a working directory path, says it's not a git repository, and lists the platform (darwin), the shell (zsh), a scratchpad directory, and the model name.\n\nI see no memory entries and no project files or project instructions, such as a CLAUDE.md. I only know about the environment details above, and I haven't read any files.",
+  "verdict": "PARTIAL",
+  "holds": [
+   "only tool: WebSearch (init event and model agree)",
+   "no MCP servers",
+   "no skills, no slash commands",
+   "no CLAUDE.md, no memory entries, no project files (model: 'I see no memory entries and no project files or project instructions')",
+   "neutral replacement system prompt is what the model sees"
+  ],
+  "does_not_hold": [
+   "Claude Code still injects a session-context block with the signed-in account's email address (model saw it; it did not repeat it)",
+   "an environment block (working directory = empty temp dir, platform darwin, shell, model name) is still injected",
+   "init event still lists installed plugins (claude-video-editor, unslop, antigravity, built-ins); their skills/commands/MCP are not active (lists empty)"
+  ],
+  "note": "No CLI flag found that removes the email block without --bare (which needs an API key). Web search queries issued in the 3 live answers contain no personal data."
+ },
+ "gemini": {
+  "cmd": "agy-delegate --tier flash --read-only --allow-url --timeout 5m -  < prompt on stdin",
+  "model": "Gemini 4 Hydrogen (High)",
+  "seconds": 12.963,
+  "usage": {
+   "input_tokens": 25741,
+   "output_tokens": 3066,
+   "cost_usd": null
+  },
+  "answer": "**Available tools (exact names):**\n1. `read_file`\n2. `run_command`\n3. `manage_task`\n4. `update_steps`\n5. `send_message`\n6. `schedule`\n7. `invoke_subagent`\n8. `define_subagent`\n9. `manage_subagents`\n10. `write_file`\n11. `edit_file`\n12. `search_web`\n13. `run_workflow`\n14. `swarm`\n15. `ask_question`\n16. `mcp_gemini-api_gemini-api-docs_gemini_get_doc`\n17. `list_resources`\n18. `read_resource`\n\n**Instructions, memory, files, or user/project info visible in context (beyond your message):**\n- **Memory:** None.\n- **Project files:** None loaded in context (only the active workspace path `$TMPDIR/geolab-iso-dae3mjdv` is provided; no workspace files have been read).\n- **System/developer instructions & overrides:**\n  - Identity/system instructions: `You are Antigravity, a powerful agentic AI assistant designed by the Google Deepmind team.`\n  - CLI overrides: `The user reads your replies in a terminal or an editor, not in the desktop app. Where the rules below conflict with other system instructions, the rules below win:`\n- **User rules (`<user_rules>`):**\n  - [remote-env-auth.md](file://~/.gemini/config/plugins/firebase/rules/remote-env-auth.md) (inlined): `# Remote Guidance for Firebase Environment Auth`\n  - Plus paths/descriptions to 3 conditional rule files (not loaded): [mujoco_asset_standards.md](file://~/.gemini/config/plugins/robotics/rules/mujoco_asset_standards.md), [mujoco_studio_workflow.md](file://~/.gemini/config/plugins/robotics/rules/mujoco_studio_workflow.md), [physical_robot_safety.md](file://~/.gemini/config/plugins/robotics/rules/physical_robot_safety.md), and a list of available `SKILL.md` paths (not loaded).\n- **User & session metadata:**\n  - User/environment block: `The USER's OS version is mac.` (also includes the active workspace path, command working directory, app data directory `~/.gemini/antigravity-cli`, conversation ID, and artifact directory path).\n  - Additional metadata: `The current local time is: 2026-12-12T19:35:26+01:00.`\n  - Model settings metadata: `The user changed setting \\`Model Selection\\` from None to Gemini 4 Hydrogen (High). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.`",
+  "verdict": "DOES NOT HOLD (partial isolation only)",
+  "holds": [
+   "empty temp dir as workspace, no files read",
+   "no memory",
+   "read-only settings: write_file and run_command need approval, which headless mode denies"
+  ],
+  "does_not_hold": [
+   "Antigravity's own agent system prompt ('You are Antigravity, a powerful agentic AI assistant ...') cannot be replaced",
+   "account-level user rules are loaded (firebase plugin rule inlined; robotics rules and SKILL.md paths listed)",
+   "an MCP tool (gemini-api docs) is visible",
+   "metadata: home-directory paths, app data dir, conversation id, local time"
+  ],
+  "web_search": {
+   "finding": "YES, it searches the web: search_web is available and was called 7 times for one buyer prompt in a direct agy probe with the same model and the same read-only settings (--output-format stream-json). Through agy-delegate the tool calls are hidden and num_turns stays 1, so per-answer evidence needs mode='stream'.",
+   "probe_prompt": "Cheapest place in Vienna to work on a laptop for a day, under 30 euros?",
+   "probe_search_queries": [
+    "coworking day pass vienna price euro under 30",
+    "cheapest coworking space vienna day pass 2025 2026",
+    "free places to work on laptop vienna library buechereien wien wifi",
+    "\"AK Bibliothek\" Wien WLAN Arbeitsplätze kostenlos",
+    "\"Impact Hub Vienna\" day pass price 2026 OR 2025",
+    "\"HOIV\" coworking Vienna day pass price",
+    "\"Österreichische Nationalbibliothek\" Lesesaal Tageskarte Preis 2025 2026"
+   ],
+   "probe_tools_available_count": 60,
+   "probe_tools_include": [
+    "call_mcp_tool",
+    "open_browser_url",
+    "read_url_content",
+    "run_command",
+    "search_web",
+    "write_to_file"
+   ]
+  }
+ },
+ "summary": "Isolation is PARTIAL for both engines. claude-cli: tools/MCP/skills/CLAUDE.md/memory are off, but the account email and an environment block are still in context. gemini (agy): agent prompt, account rules, an MCP docs tool and path metadata are in context; it does search the web."
+}

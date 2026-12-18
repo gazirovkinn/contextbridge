@@ -1,0 +1,978 @@
+{
+ "answer_id": "a-gemini-p16-r1",
+ "prompt_id": "p16",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "numbered",
+ "brands": [
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TU Wien – AI|APE Public Talk: „Die KI gehört uns. Manifest einer Aneignung“ *(Vortrag direkt an der Uni)*",
+   "url": null,
+   "source": "numbered",
+   "offset": 405,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e102",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Inhalt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 734,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e176",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1294,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Growth Meetup #5",
+   "entity_id": "e43",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Growth Meetup #5 *(Kurzvortrag + Austausch, offen für alle)*",
+   "url": null,
+   "source": "numbered",
+   "offset": 1867,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GenAI Community",
+   "entity_id": "e188",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "GenAI Community – Codeforce Christmas Special: Small Gifts, Big Brains! *(Technischer Online-Vortragsabend)*",
+   "url": null,
+   "source": "numbered",
+   "offset": 2452,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LLMs",
+   "entity_id": "e30",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "LLMs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2747,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hackathons",
+   "entity_id": "e90",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hackathons",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2822,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IBM Wien",
+   "entity_id": "e177",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "IBM Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2837,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e42",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Für lockeres Networking ohne Vortrag: Safe & Ethical AI Vienna – December Social am Montag, 14. Dezember 2026, 19:00 – 22:00 Uhr in Wien-Hernals (genaue Adresse nach Freigabe durch die Hosts), kostenl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3112,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Direkt am WU-Campus",
+   "entity_id": "e189",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Direkt am WU-Campus, aber ganztägig: Cursor Hackathon Vienna am Freitag, 18. Dezember 2026 im WU Library & Learning Center (Welthandelsplatz 1, 1020 Wien). Einlass ist bereits um 10:00 Uhr (Build-Phas",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3343,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e18",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Direkt am WU-Campus, aber ganztägig: Cursor Hackathon Vienna am Freitag, 18. Dezember 2026 im WU Library & Learning Center (Welthandelsplatz 1, 1020 Wien). Einlass ist bereits um 10:00 Uhr (Build-Phas",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3386,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e140",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3451,
+   "alt_names": []
+  },
+  {
+   "name_raw": "10:00 Uhr",
+   "entity_id": "e190",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Direkt am WU-Campus, aber ganztägig: Cursor Hackathon Vienna am Freitag, 18. Dezember 2026 im WU Library & Learning Center (Welthandelsplatz 1, 1020 Wien). Einlass ist bereits um 10:00 Uhr (Build-Phas",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3536,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Praxis-Workshop",
+   "entity_id": "e191",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Praxis-Workshop, aber vormittags: Kode, Kekse & Build (u. a. Workflows mit n8n und Google Antigravity) am Mittwoch, 16. Dezember 2026 ab 09:30 Uhr in der AI Factory Austria (Karl-Farkas-Gasse 22, 1030",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3688,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e26",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Kode",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3730,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e27",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Kekse & Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3736,
+   "alt_names": []
+  },
+  {
+   "name_raw": "09:30 Uhr",
+   "entity_id": "e192",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Praxis-Workshop, aber vormittags: Kode, Kekse & Build (u. a. Workflows mit n8n und Google Antigravity) am Mittwoch, 16. Dezember 2026 ab 09:30 Uhr in der AI Factory Austria (Karl-Farkas-Gasse 22, 1030",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3839,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://futurelab.tuwien.ac.at/plattform/news/gabriel-wurzer-die-ki-gehort-uns-manifest-einer-aneignung",
+  "https://ai-at.eu/",
+  "https://allevents.in/wien/test-scale-performance-marketing-with-fonioai/200027607736693",
+  "https://www.meetup.com/ai-growth-meetup-vienna/events/",
+  "https://www.meetup.com/ai-austria/",
+  "https://lu.ma/gewchotu",
+  "https://lu.ma/spacexaihackathon",
+  "https://tuwien.zoom.us/j/67385063730",
+  "https://tuwien.zoom.us/j/67385063730`"
+ ],
+ "cited_domains": [
+  "futurelab.tuwien.ac.at",
+  "ai-at.eu",
+  "allevents.in",
+  "meetup.com",
+  "lu.ma",
+  "tuwien.zoom.us"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In",
+   0
+  ],
+  [
+   "Wochen",
+   21
+  ],
+  [
+   "Dezember",
+   43
+  ],
+  [
+   "KI-Veranstaltungen",
+   81
+  ],
+  [
+   "Wien",
+   103
+  ],
+  [
+   "Woche",
+   130
+  ],
+  [
+   "Weihnachten",
+   140
+  ],
+  [
+   "Dezember",
+   163
+  ],
+  [
+   "Hochschulen",
+   205
+  ],
+  [
+   "Community",
+   228
+  ],
+  [
+   "Weihnachtspause",
+   242
+  ],
+  [
+   "Alle",
+   259
+  ],
+  [
+   "Optionen",
+   280
+  ],
+  [
+   "Limit",
+   309
+  ],
+  [
+   "Beste Treffer",
+   354
+  ],
+  [
+   "Nachmittag",
+   378
+  ],
+  [
+   "Uni",
+   400
+  ],
+  [
+   "TU Wien",
+   410
+  ],
+  [
+   "AI",
+   420
+  ],
+  [
+   "APE Public Talk",
+   423
+  ],
+  [
+   "Die KI",
+   441
+  ],
+  [
+   "Manifest",
+   460
+  ],
+  [
+   "Aneignung",
+   475
+  ],
+  [
+   "Vortrag",
+   490
+  ],
+  [
+   "Uni",
+   512
+  ],
+  [
+   "Wann",
+   525
+  ],
+  [
+   "Mittwoch",
+   533
+  ],
+  [
+   "Dezember",
+   547
+  ],
+  [
+   "Uhr",
+   568
+  ],
+  [
+   "Wo",
+   579
+  ],
+  [
+   "TU Wien",
+   585
+  ],
+  [
+   "Projektraum DAP",
+   594
+  ],
+  [
+   "Karlsplatz",
+   617
+  ],
+  [
+   "Wien",
+   637
+  ],
+  [
+   "Stiege",
+   643
+  ],
+  [
+   "Stock",
+   656
+  ],
+  [
+   "Zoom",
+   681
+  ],
+  [
+   "Inhalt",
+   734
+  ],
+  [
+   "Öffentlicher Vortrag",
+   744
+  ],
+  [
+   "Assoc",
+   769
+  ],
+  [
+   "Prof",
+   776
+  ],
+  [
+   "Gabriel Wurzer",
+   782
+  ],
+  [
+   "Center",
+   798
+  ],
+  [
+   "AI",
+   806
+  ],
+  [
+   "APE",
+   809
+  ],
+  [
+   "Urheberschaft",
+   820
+  ],
+  [
+   "Datengrundlagen",
+   835
+  ],
+  [
+   "Umgang",
+   890
+  ],
+  [
+   "KI",
+   901
+  ],
+  [
+   "Eintritt",
+   912
+  ],
+  [
+   "Kostenlos",
+   924
+  ],
+  [
+   "Anmeldung",
+   949
+  ],
+  [
+   "Infos",
+   975
+  ],
+  [
+   "Test & Scale Performance Marketing",
+   1120
+  ],
+  [
+   "GTM",
+   1170
+  ],
+  [
+   "First Hand",
+   1175
+  ],
+  [
+   "Praxis-Talk",
+   1191
+  ],
+  [
+   "Wann",
+   1228
+  ],
+  [
+   "Montag",
+   1236
+  ],
+  [
+   "Dezember",
+   1248
+  ],
+  [
+   "Uhr",
+   1277
+  ],
+  [
+   "Wo",
+   1288
+  ],
+  [
+   "AI Factory Austria",
+   1294
+  ],
+  [
+   "AI",
+   1314
+  ],
+  [
+   "AT",
+   1317
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1322
+  ],
+  [
+   "Wien",
+   1349
+  ],
+  [
+   "Inhalt",
+   1361
+  ],
+  [
+   "Einblicke",
+   1371
+  ],
+  [
+   "Etienne Freléchoz",
+   1385
+  ],
+  [
+   "EffortlessGTM",
+   1404
+  ],
+  [
+   "Benedikt Brauner",
+   1423
+  ],
+  [
+   "Wiener KI-Startup",
+   1460
+  ],
+  [
+   "Performance Marketing",
+   1483
+  ],
+  [
+   "KI-Einsatz",
+   1538
+  ],
+  [
+   "Creatives & Tracking",
+   1553
+  ],
+  [
+   "Nicht",
+   1576
+  ],
+  [
+   "Studierende",
+   1595
+  ],
+  [
+   "Eintritt",
+   1643
+  ],
+  [
+   "Kostenlos",
+   1655
+  ],
+  [
+   "Anmeldung",
+   1679
+  ],
+  [
+   "Event-Kalender",
+   1691
+  ],
+  [
+   "Event-Eintrag",
+   1744
+  ],
+  [
+   "AI Growth Meetup",
+   1872
+  ],
+  [
+   "Kurzvortrag",
+   1896
+  ],
+  [
+   "Austausch",
+   1910
+  ],
+  [
+   "Wann",
+   1945
+  ],
+  [
+   "Mittwoch",
+   1953
+  ],
+  [
+   "Dezember",
+   1967
+  ],
+  [
+   "Uhr",
+   1996
+  ],
+  [
+   "Wo",
+   2007
+  ],
+  [
+   "Café Neunzehn",
+   2013
+  ],
+  [
+   "Döblinger Hauptstraße",
+   2028
+  ],
+  [
+   "Top",
+   2056
+  ],
+  [
+   "Wien",
+   2068
+  ],
+  [
+   "Inhalt",
+   2080
+  ],
+  [
+   "Gastvortrag",
+   2090
+  ],
+  [
+   "Stephan Orth",
+   2106
+  ],
+  [
+   "TrueClicks",
+   2120
+  ],
+  [
+   "KI",
+   2145
+  ],
+  [
+   "Alltag",
+   2152
+  ],
+  [
+   "Paid Search",
+   2162
+  ],
+  [
+   "PPC",
+   2175
+  ],
+  [
+   "Online-Marketing",
+   2184
+  ],
+  [
+   "Networking",
+   2227
+  ],
+  [
+   "Eintritt",
+   2246
+  ],
+  [
+   "Kostenlos",
+   2258
+  ],
+  [
+   "Getränke",
+   2281
+  ],
+  [
+   "Speisen",
+   2290
+  ],
+  [
+   "Ort",
+   2302
+  ],
+  [
+   "Rechnung",
+   2317
+  ],
+  [
+   "Anmeldelink",
+   2335
+  ],
+  [
+   "GenAI Community",
+   2457
+  ],
+  [
+   "Codeforce Christmas Special",
+   2475
+  ],
+  [
+   "Small Gifts",
+   2504
+  ],
+  [
+   "Big Brains",
+   2517
+  ],
+  [
+   "Technischer Online-Vortragsabend",
+   2533
+  ],
+  [
+   "Wann",
+   2575
+  ],
+  [
+   "Dienstag",
+   2583
+  ],
+  [
+   "Dezember",
+   2597
+  ],
+  [
+   "Uhr",
+   2626
+  ],
+  [
+   "Wo",
+   2637
+  ],
+  [
+   "Online",
+   2643
+  ],
+  [
+   "AI Austria",
+   2651
+  ],
+  [
+   "Inhalt",
+   2670
+  ],
+  [
+   "Sehr",
+   2680
+  ],
+  [
+   "Sessions",
+   2716
+  ],
+  [
+   "LLMs",
+   2747
+  ],
+  [
+   "On-Device-GenAI",
+   2753
+  ],
+  [
+   "Smartphones",
+   2773
+  ],
+  [
+   "Recap",
+   2792
+  ],
+  [
+   "AI Impact Mission",
+   2803
+  ],
+  [
+   "Hackathons",
+   2822
+  ],
+  [
+   "IBM Wien",
+   2837
+  ],
+  [
+   "Weight Space Programming",
+   2853
+  ],
+  [
+   "Eintritt",
+   2887
+  ],
+  [
+   "Kostenlos",
+   2899
+  ],
+  [
+   "Anmeldelink",
+   2923
+  ],
+  [
+   "Ergänzende Alternativen",
+   3009
+  ],
+  [
+   "Format",
+   3042
+  ],
+  [
+   "Uhrzeit",
+   3058
+  ],
+  [
+   "Für",
+   3072
+  ],
+  [
+   "Networking",
+   3085
+  ],
+  [
+   "Vortrag",
+   3101
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   3114
+  ],
+  [
+   "December Social",
+   3141
+  ],
+  [
+   "Montag",
+   3164
+  ],
+  [
+   "Dezember",
+   3176
+  ],
+  [
+   "Uhr",
+   3205
+  ],
+  [
+   "Wien-Hernals",
+   3214
+  ],
+  [
+   "Adresse",
+   3235
+  ],
+  [
+   "Freigabe",
+   3248
+  ],
+  [
+   "Hosts",
+   3267
+  ],
+  [
+   "Anmeldung",
+   3286
+  ],
+  [
+   "Direkt",
+   3347
+  ],
+  [
+   "WU-Campus",
+   3357
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   3388
+  ],
+  [
+   "Freitag",
+   3419
+  ],
+  [
+   "Dezember",
+   3432
+  ],
+  [
+   "WU Library & Learning Center",
+   3451
+  ],
+  [
+   "Welthandelsplatz",
+   3481
+  ],
+  [
+   "Wien",
+   3506
+  ],
+  [
+   "Einlass",
+   3513
+  ],
+  [
+   "Uhr",
+   3544
+  ],
+  [
+   "Build-Phase",
+   3551
+  ],
+  [
+   "Uhr",
+   3575
+  ],
+  [
+   "Demos",
+   3580
+  ],
+  [
+   "Uhr",
+   3596
+  ],
+  [
+   "Anmeldung",
+   3613
+  ],
+  [
+   "Praxis-Workshop",
+   3692
+  ],
+  [
+   "Kode",
+   3730
+  ],
+  [
+   "Kekse & Build",
+   3736
+  ],
+  [
+   "Workflows",
+   3759
+  ],
+  [
+   "Google Antigravity",
+   3781
+  ],
+  [
+   "Mittwoch",
+   3806
+  ],
+  [
+   "Dezember",
+   3820
+  ],
+  [
+   "Uhr",
+   3847
+  ],
+  [
+   "AI Factory Austria",
+   3860
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   3880
+  ],
+  [
+   "Wien",
+   3907
+  ],
+  [
+   "Infos",
+   3925
+  ],
+  [
+   "Kalender",
+   3934
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

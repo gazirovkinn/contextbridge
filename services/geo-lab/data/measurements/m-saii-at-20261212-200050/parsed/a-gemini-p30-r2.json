@@ -1,0 +1,758 @@
+{
+ "answer_id": "a-gemini-p30-r2",
+ "prompt_id": "p30",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech | info@aisocietyvienna.tech) — A student-led non-profit association based out of WU Vienna with reach across Vienna universities. They run hands-on AI workshops",
+   "url": null,
+   "source": "bulleted",
+   "offset": 681,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 842,
+   "alt_names": []
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "START Vienna (start-vienna.com) — Part of the START Global network; brings together technical, design, and business students from multiple Vienna universities. They organize *START Hack Vienna* and ha",
+   "url": null,
+   "source": "bulleted",
+   "offset": 963,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Hack Vienna",
+   "entity_id": "e430",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "START Hack Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1172,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (tuwrc.at) — A student-led deep-tech club at TU Wien focused on AI/ML, robotics, and hardware engineering. Great if you want hands-on engineering students.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1288,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Impact Mission",
+   "entity_id": "e78",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Impact Mission (AIM) (ai-mission.eu) — A Vienna-based/pan-European non-profit community that organizes agentic and responsible AI hackathons and workshops with students and young professionals.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1492,
+   "alt_names": [
+    "AIM"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Computer Science",
+   "entity_id": "e210",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "If you want to reach Computer Science or Data Science students directly on campus, *Fachschaften* are the elected student bodies that run community events, study spaces, and occasional company worksho",
+   "url": null,
+   "source": "prose",
+   "offset": 1821,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien – Fachschaft Informatik (FSInf) (fsinf.at) — Represents Computer Science / Informatics students at TU Wien and collaborates with companies on workshops and community events.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2004,
+   "alt_names": [
+    "FSInf",
+    "FSWinf"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fachschaft Informatik",
+   "entity_id": "e100",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Fachschaft Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2018,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business Informatics",
+   "entity_id": "e742",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "TU Wien – Fachschaft Wirtschaftsinformatik und Data Science (FSWinf) (winf.at) — Specifically represents Business Informatics and Data Science students at TU Wien.",
+   "url": null,
+   "source": "prose",
+   "offset": 2348,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "FV Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2443,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien (technikum-wien.at) — Has an applied *AI & Data Science* master's program and runs *Master AI Student Showcase Nights* and clinical/applied AI hackathons; worth contacting the progra",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2582,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IAESTE Vienna",
+   "entity_id": "e743",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "*(For context: IAESTE Vienna (iaeste.at) organizes the large TECONOMY career fair at TU Wien/BOKU plus smaller CV/application workshops, though their main fair packages typically target larger recruit",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2886,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "BOKU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2993,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) (viennadatasciencegroup.at) — Volunteer-run non-profit since 2015 bridging students (they offer discounted student memberships), researchers, and industry. They regula",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3332,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI Austria (aiaustria.com | office@aiaustria.com) — Runs regular *AI Austria Meetups*, *AI Afterworks*, and *AI Breakfasts* in Vienna, and co-promotes local hackathons.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3673,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Women in AI Austria (womeninai.at) — Non-profit organizing AI panels, workshops, and diversity initiatives, frequently alongside TU Wien Informatics.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3875,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4038,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Best Fit for Co-Hosting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 536,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 19,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 681,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://start-vienna.com",
+  "https://tuwrc.at",
+  "https://ai-mission.eu",
+  "https://www.fsinf.at/",
+  "https://winf.at/",
+  "https://www.technikum-wien.at",
+  "https://www.iaeste.at",
+  "https://viennadatasciencegroup.at",
+  "https://aiaustria.com",
+  "https://www.womeninai.at"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "start-vienna.com",
+  "tuwrc.at",
+  "ai-mission.eu",
+  "fsinf.at",
+  "winf.at",
+  "technikum-wien.at",
+  "iaeste.at",
+  "viennadatasciencegroup.at",
+  "aiaustria.com",
+  "womeninai.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "With",
+   0
+  ],
+  [
+   "Vienna",
+   52
+  ],
+  [
+   "IAESTE",
+   96
+  ],
+  [
+   "TECONOMY",
+   106
+  ],
+  [
+   "AI",
+   235
+  ],
+  [
+   "That",
+   246
+  ],
+  [
+   "Here",
+   420
+  ],
+  [
+   "Vienna",
+   448
+  ],
+  [
+   "Student-Led AI & Tech Clubs",
+   502
+  ],
+  [
+   "Best Fit for Co-Hosting",
+   531
+  ],
+  [
+   "Sponsoring",
+   557
+  ],
+  [
+   "These",
+   569
+  ],
+  [
+   "AI Society Vienna",
+   685
+  ],
+  [
+   "A",
+   792
+  ],
+  [
+   "WU Vienna",
+   842
+  ],
+  [
+   "Vienna",
+   870
+  ],
+  [
+   "They",
+   891
+  ],
+  [
+   "AI",
+   909
+  ],
+  [
+   "START Vienna",
+   967
+  ],
+  [
+   "Part",
+   1031
+  ],
+  [
+   "START Global",
+   1043
+  ],
+  [
+   "Vienna",
+   1136
+  ],
+  [
+   "They",
+   1157
+  ],
+  [
+   "START Hack Vienna",
+   1172
+  ],
+  [
+   "TU Wien Robotics Club",
+   1292
+  ],
+  [
+   "A",
+   1349
+  ],
+  [
+   "TU Wien",
+   1381
+  ],
+  [
+   "AI",
+   1400
+  ],
+  [
+   "ML",
+   1403
+  ],
+  [
+   "Great",
+   1443
+  ],
+  [
+   "AI Impact Mission",
+   1496
+  ],
+  [
+   "AIM",
+   1515
+  ],
+  [
+   "A Vienna-based",
+   1565
+  ],
+  [
+   "European",
+   1584
+  ],
+  [
+   "AI",
+   1653
+  ],
+  [
+   "University Student Unions",
+   1733
+  ],
+  [
+   "Fachschaften",
+   1761
+  ],
+  [
+   "Studienvertretungen",
+   1778
+  ],
+  [
+   "If",
+   1800
+  ],
+  [
+   "Computer Science",
+   1821
+  ],
+  [
+   "Data Science",
+   1841
+  ],
+  [
+   "Fachschaften",
+   1884
+  ],
+  [
+   "TU Wien",
+   2008
+  ],
+  [
+   "Fachschaft Informatik",
+   2018
+  ],
+  [
+   "FSInf",
+   2041
+  ],
+  [
+   "Represents Computer Science",
+   2088
+  ],
+  [
+   "Informatics",
+   2118
+  ],
+  [
+   "TU Wien",
+   2142
+  ],
+  [
+   "TU Wien",
+   2221
+  ],
+  [
+   "Fachschaft Wirtschaftsinformatik",
+   2231
+  ],
+  [
+   "Data Science",
+   2268
+  ],
+  [
+   "FSWinf",
+   2282
+  ],
+  [
+   "Specifically",
+   2324
+  ],
+  [
+   "Business Informatics",
+   2348
+  ],
+  [
+   "Data Science",
+   2373
+  ],
+  [
+   "TU Wien",
+   2398
+  ],
+  [
+   "University of Vienna",
+   2411
+  ],
+  [
+   "StV",
+   2434
+  ],
+  [
+   "FV Informatik",
+   2440
+  ],
+  [
+   "Official",
+   2458
+  ],
+  [
+   "Computer Science",
+   2494
+  ],
+  [
+   "Business Informatics",
+   2512
+  ],
+  [
+   "Data Science",
+   2538
+  ],
+  [
+   "Uni Wien",
+   2572
+  ],
+  [
+   "FH Technikum Wien",
+   2586
+  ],
+  [
+   "Has",
+   2661
+  ],
+  [
+   "AI & Data Science",
+   2677
+  ],
+  [
+   "Master AI Student Showcase Nights",
+   2723
+  ],
+  [
+   "AI",
+   2779
+  ],
+  [
+   "FH",
+   2856
+  ],
+  [
+   "For",
+   2873
+  ],
+  [
+   "IAESTE Vienna",
+   2888
+  ],
+  [
+   "TECONOMY",
+   2961
+  ],
+  [
+   "TU Wien",
+   2985
+  ],
+  [
+   "BOKU",
+   2993
+  ],
+  [
+   "CV",
+   3011
+  ],
+  [
+   "Broader Vienna AI Meetups",
+   3128
+  ],
+  [
+   "Heavy Student Attendance",
+   3155
+  ],
+  [
+   "These",
+   3181
+  ],
+  [
+   "BSc",
+   3253
+  ],
+  [
+   "MSc",
+   3257
+  ],
+  [
+   "PhD",
+   3261
+  ],
+  [
+   "Vienna Data Science Group",
+   3336
+  ],
+  [
+   "VDSG",
+   3363
+  ],
+  [
+   "Volunteer-run",
+   3438
+  ],
+  [
+   "They",
+   3564
+  ],
+  [
+   "ML",
+   3658
+  ],
+  [
+   "AI",
+   3661
+  ],
+  [
+   "AI Austria",
+   3677
+  ],
+  [
+   "Runs",
+   3758
+  ],
+  [
+   "AI Austria Meetups",
+   3772
+  ],
+  [
+   "AI Afterworks",
+   3794
+  ],
+  [
+   "AI Breakfasts",
+   3815
+  ],
+  [
+   "Vienna",
+   3833
+  ],
+  [
+   "Women",
+   3879
+  ],
+  [
+   "AI Austria",
+   3888
+  ],
+  [
+   "Non-profit",
+   3946
+  ],
+  [
+   "AI",
+   3968
+  ],
+  [
+   "TU Wien Informatics",
+   4038
+  ],
+  [
+   "How",
+   4069
+  ],
+  [
+   "Host",
+   4104
+  ],
+  [
+   "Pizza & AI",
+   4133
+  ],
+  [
+   "Offer",
+   4153
+  ],
+  [
+   "Fachschaft",
+   4188
+  ],
+  [
+   "AI Society Vienna",
+   4202
+  ],
+  [
+   "Q&A",
+   4327
+  ],
+  [
+   "Co-sponsor",
+   4350
+  ],
+  [
+   "Reach",
+   4390
+  ],
+  [
+   "AI Society Vienna",
+   4404
+  ],
+  [
+   "START Vienna",
+   4425
+  ],
+  [
+   "AIM",
+   4444
+  ],
+  [
+   "API",
+   4485
+  ],
+  [
+   "Mentoring",
+   4567
+  ],
+  [
+   "Lead",
+   4653
+  ],
+  [
+   "Vienna CS",
+   4697
+  ],
+  [
+   "DS",
+   4707
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech | info@aisocietyvienna.tech) — A student-led non-profit association based out of WU Vienna with reach across Vienna universities. They run hands-on AI workshops, speaker nights, and student hackatho",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

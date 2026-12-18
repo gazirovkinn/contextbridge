@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p04-r3",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p04",
+ "rep": 3,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:25:35+00:00",
+ "seconds": 70.76,
+ "ok": true,
+ "error": null,
+ "prompt_text": "next AI workshop for students in Vienna this month, free entry, near WU campus?",
+ "raw_text": "As of **December 12, 2026**, the two WU-campus AI events earlier this month (Dec 10 and Dec 11) have already passed. The **next free AI workshops** in Vienna near WU campus for the rest of December 2026 are:\n\n### 1. Next Free Beginner Workshop (Closest Upcoming Date)\n**AI Workshop for Beginners: try AI on your own work** *(NoCrastination)*\n* **When:** Tuesday, December 15, 2026, at 6:00 PM CET\n* **Where:** District Living, Donau-City-Straße 3, 1220 Vienna (just across the Danube near Kaisermühlen/VIC, ~10–15 min from WU)\n* **Cost:** Free (registration required via AllEvents, Eventbrite, the *NoCrastination Club* Meetup page, or `nocrastination.app`)\n* **Details:** Beginner-friendly, hands-on session where you bring your laptop and apply AI directly to your own tasks/studies (no prior AI experience needed). Confirm the exact room/venue on the registration page when booking, as the organizer uses multiple Vienna venues.\n\n### 2. Next Free Technical / Hands-On Workshop\n**Kode, Kekse & Build** *(AI Factory Austria – AI:AT)*\n* **When:** Wednesday, December 16, 2026, 9:30 AM – 6:00 PM CET\n* **Where:** AI Factory Austria (AI:AT), Karl-Farkas-Gasse 22, 1030 Vienna (Neu Marx / Erdberg, ~15–20 min from WU)\n* **Cost:** Free (Eventbrite registration; spots were flagged as *\"Almost full\"*, so check for remaining tickets or a waitlist)\n* **Details:** Two hands-on AI build workshops (covering n8n workflow automation and Google developer tools) followed by a winter community get-together.\n\n### 3. Directly on WU Campus (Hackathon Format)\n**Grok Build Hackathon Vienna / Cursor Hackathon Vienna** *(SpaceXSI Vienna)*\n* **When:** Friday, December 18, 2026, 10:00 AM – 9:00 PM CET\n* **Where:** WU Library & Learning Center, Welthandelsplatz 1, 1020 Vienna (directly on WU campus)\n* **Cost:** Free (application/approval required via [luma.com/spacexai-vienna](https://luma.com/spacexai-vienna))\n* **Details:** More of a full-day builder hackathon than an introductory workshop—solo builders or teams of up to 4 build and demo working AI agents (on-site model credits provided).\n\n---\n\n**Other free options later in December:**\n* **Digital Überall (Federal Free AI Workshops):** Check `digitalaustria.gv.at/kompetenzen/workshops.html` for free 3-unit introductory AI workshops at Vienna adult-education centers (e.g., VHS/BFI) throughout the month.\n* **Student-specific follow-up at WU:** **AI Society Vienna** (`aisocietyvienna.tech`) is the student AI society based at WU; their December hackathon ran on Dec 11, and WS 2026/27 membership applications remain open for future student workshops.",
+ "citations": [
+  {
+   "url": "https://luma.com/spacexai-vienna",
+   "title": "luma.com/spacexai-vienna"
+  }
+ ],
+ "usage": {
+  "input_tokens": 47047,
+  "output_tokens": 7801,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 68.525519,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

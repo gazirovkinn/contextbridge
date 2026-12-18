@@ -1,0 +1,94 @@
+{
+ "answer_id": "a-claude-cli-p09-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p09",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:16:39+00:00",
+ "seconds": 16.925,
+ "ok": true,
+ "error": null,
+ "prompt_text": "SAII or TU Wien: which is better for a WU business student who wants to learn AI tools hands-on in Vienna?",
+ "raw_text": "I couldn't find what \"SAII\" refers to, so I can't compare it with TU Wien directly. The search returned nothing under that name. If you tell me what it stands for or send a link, I'll compare them properly. It may be a student initiative, a course, or a private program.\n\n**What I found for TU Wien**\n- TU Wien's continuing-education arm (ACE) runs AI programs for non-technical people. The [Certified AI Manager](https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager) program says it needs no programming or AI background. It teaches you to evaluate and steer AI projects, not to build models.\n- [Data Literacy & AI Essentials](https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials) is open to people with or without a technical background who work with data.\n- These are paid professional courses, not regular degree courses. I found no fee or student-eligibility details.\n- TU Wien's regular AI teaching is in the [Informatics AI area](https://informatics.tuwien.ac.at/ai/). That is technical and aimed at its own degree students. I didn't confirm whether WU students can take those courses for credit.\n\n**What I found for WU**\n- WU has its own AI offerings, such as the [Applied AI network](https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events) with events and student groups. The [AI Manager certificate](https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business) is an executive program.\n- You may be able to get AI and data content inside your own degree. Check your WU course catalog before looking elsewhere.\n\n**How I'd decide**\n- **Hands-on use of AI tools in business** (prompting, automation, analytics): pick whichever option has project work and tool practice. That is often a student initiative or a short workshop, not a TU Wien course.\n- **Real technical depth** (machine learning, coding): TU Wien is stronger, but expect a steep learning curve and possible access limits for a WU student.\n- **A credential for managers:** TU Wien's ACE programs and WU's executive certificate fit, but they cost money.\n\nWhich is SAII, and do you need ECTS credit or just skills? With that I can give a firmer recommendation.\n\nSources:\n- [TU Wien Certified AI Manager](https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager)\n- [TU Wien Data Literacy & AI Essentials](https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials)\n- [TU Wien Informatics: Artificial Intelligence](https://informatics.tuwien.ac.at/ai/)\n- [WU Applied AI events](https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events)\n- [WU Executive Academy AI Manager](https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business)",
+ "citations": [
+  {
+   "url": "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "title": "Certified AI Manager"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+   "title": "Data Literacy & AI Essentials"
+  },
+  {
+   "url": "https://informatics.tuwien.ac.at/ai/",
+   "title": "Informatics AI area"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "title": "Applied AI network"
+  },
+  {
+   "url": "https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business",
+   "title": "AI Manager certificate"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7361,
+  "output_tokens": 1373,
+  "cost_usd": 0.055237
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "SAII Vienna AI students WU",
+   "TU Wien AI courses for non-technical students WU students exchange"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.wu.ac.at/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.bmimi.gv.at/en/service/press/releases/2026/0706-ai-school.html",
+   "https://blog.wu.ac.at/en/wp-json/wp/v2/posts/6113",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://executiveacademy.at/en/programs/continuing-education/digitalization-technology/ai-transforming-business",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://www.wu.ac.at/en/research/research-portal/news/details-news/detail/ai-strength-in-austrian-businesses",
+   "https://www.wu.ac.at/en/research/research-portal/news/archive-news/detail/ai-strength-in-austrian-businesses",
+   "https://at.linkedin.com/in/karin-dudziak-60414b338",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/",
+   "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://caiml.dbai.tuwien.ac.at/news/34",
+   "https://aic.ai.wu.ac.at/~polleres/presentations/20250625_WU_ISOM.pdf",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://blog.wu.ac.at/en/2026/05/ai-controversies-do-we-still-need-education/",
+   "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/masterclass-innovation-management-entrepreneurship-1",
+   "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/data-literacy-ai-essentials",
+   "https://wu.ac.at/incoming-students/exchange-semester/academics/kursangebot",
+   "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "https://tuwien.at/en/ace/testbereich/home/news/leadership-in-transition-understanding-artificial-intelligence-as-a-leader",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/idx-26895-1-3-2-1-1",
+   "https://www.tuwien.at/ace/ki-innovation",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://learn-lti.wu-wien.ac.at/vvz/25s/4918",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://www.wu.ac.at/en/incoming-students/exchange-semester/academics",
+   "https://www.wu.ac.at/incoming-students/exchange-semester/academics",
+   "https://www.technikum-wien.at/mad-deutsch/",
+   "https://www.tuwien.at/en/ace/programs/compact-programs/management-technology/management-technology-essentials"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "comparison",
+ "intent_id": "i1",
+ "language": "en"
+}

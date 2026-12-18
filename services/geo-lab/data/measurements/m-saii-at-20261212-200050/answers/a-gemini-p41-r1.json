@@ -1,0 +1,58 @@
+{
+ "answer_id": "a-gemini-p41-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p41",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:19:01+00:00",
+ "seconds": 29.279,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there an AI society for business students at WU Vienna?",
+ "raw_text": "Yes — there are two student-led AI organizations specifically geared toward students at **WU Vienna (Vienna University of Economics and Business)**, both designed to make AI practical for business and non-technical students:\n\n1. **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech))\n   * **Focus:** A registered, non-profit student association at WU Vienna (founded in 2026) aimed at helping students from business, economics, law, and other non-coding backgrounds engage with AI practically and critically.\n   * **Activities:** Hands-on workshops (prompt engineering, workflow automation, AI tools for studying/research, and prototyping/\"vibe-coding\" with tools like Lovable, Claude, and Cursor), speaker nights with founders and researchers, and interdisciplinary hackathons.\n   * **Membership:** Free for WU students, with campus events, a WhatsApp community, and international partnerships (such as *AI @ Penn*).\n\n2. **SAII – Solutions for AI Integration** ([saii.at](https://saii.at))\n   * **Focus:** A WU student AI club centered on testing emerging AI tools and bridging business students with Austria's broader AI and startup ecosystem (including collaborations with *AI Factory Austria / AI:AT*).\n   * **Activities:** Level-based hands-on workshops (from basic prompting to advanced automation) with certifications, career-track applications (marketing, finance, consulting, HR, entrepreneurship), and founder/practitioner talks (*SAII Talks*).\n\n### Other WU Resources\n* **Applied AI Network (WU):** At the institutional level, WU also hosts the Applied AI Network for campus-wide AI events, research exchange, and collaborative hackathons (such as events with corporate partners like IBM).\n* **WU Student Clubs Directory:** You can browse recognized clubs and contact details on the official [WU Student Clubs page](https://www.wu.ac.at/en/students/campus-life/student-clubs).",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/students/campus-life/student-clubs",
+   "title": "WU Student Clubs page"
+  }
+ ],
+ "usage": {
+  "input_tokens": 11832,
+  "output_tokens": 1622,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 27.044083,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

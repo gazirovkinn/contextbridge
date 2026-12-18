@@ -1,0 +1,378 @@
+{
+ "answer_id": "a-claude-cli-p14-r1",
+ "prompt_id": "p14",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "numbered",
+ "brands": [
+  {
+   "name_raw": "Digital Everywhere",
+   "entity_id": "e144",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Digital Everywhere: This is a free workshop offer for digital beginners, including an introduction to AI. It runs across Austria, and I couldn't confirm Vienna evening dates.",
+   "url": "https://www.vhsktn.at/en/k/23062",
+   "source": "bulleted",
+   "offset": 738,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1013,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1436,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "VHS Wien: Search \"KI\" or \"ChatGPT\" at the Wiener Volkshochschulen, and filter for evening courses. Most paid courses cost more than €30, but some short ones may fit.",
+   "url": null,
+   "source": "numbered",
+   "offset": 1568,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1601,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK Wien Digi-Bonus",
+   "entity_id": "e36",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AK Wien Digi-Bonus: If you work and are an AK member, the AK Kursbuch lists a subsidy of up to €150 for digital courses. That could bring a paid VHS course under your limit.",
+   "url": null,
+   "source": "numbered",
+   "offset": 1741,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK",
+   "entity_id": "e84",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AK",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1791,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK Kursbuch",
+   "entity_id": "e300",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AK Wien Digi-Bonus: If you work and are an AK member, the AK Kursbuch lists a subsidy of up to €150 for digital courses. That could bring a paid VHS course under your limit.",
+   "url": "https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Herbst_2025.pdf",
+   "source": "numbered",
+   "offset": 1806,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Urania",
+   "entity_id": "e43",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "VHS Urania",
+   "url": null,
+   "source": "known_entity",
+   "offset": 350,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 738,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.weiterbildungsdatenbank.at/seminar/27589608",
+  "https://www.vhsktn.at/en/k/23062",
+  "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+  "https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Herbst_2025.pdf"
+ ],
+ "cited_domains": [
+  "weiterbildungsdatenbank.at",
+  "vhsktn.at",
+  "tuwien.at",
+  "wien.arbeiterkammer.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna",
+   16
+  ],
+  [
+   "The",
+   157
+  ],
+  [
+   "I",
+   218
+  ],
+  [
+   "Closest",
+   236
+  ],
+  [
+   "KI",
+   259
+  ],
+  [
+   "Ausprobieren",
+   266
+  ],
+  [
+   "Frauen",
+   283
+  ],
+  [
+   "VHS Urania",
+   350
+  ],
+  [
+   "This",
+   365
+  ],
+  [
+   "AI",
+   389
+  ],
+  [
+   "Thursday",
+   411
+  ],
+  [
+   "It",
+   443
+  ],
+  [
+   "Einführung",
+   515
+  ],
+  [
+   "Generieren",
+   533
+  ],
+  [
+   "Bildern",
+   548
+  ],
+  [
+   "KI",
+   560
+  ],
+  [
+   "VHS Wien",
+   622
+  ],
+  [
+   "It",
+   635
+  ],
+  [
+   "It",
+   688
+  ],
+  [
+   "Digital Everywhere",
+   743
+  ],
+  [
+   "This",
+   800
+  ],
+  [
+   "AI",
+   882
+  ],
+  [
+   "It",
+   886
+  ],
+  [
+   "Austria",
+   901
+  ],
+  [
+   "I",
+   914
+  ],
+  [
+   "Vienna",
+   933
+  ],
+  [
+   "Where I'd",
+   958
+  ],
+  [
+   "Your",
+   985
+  ],
+  [
+   "TU Wien",
+   1013
+  ],
+  [
+   "AI",
+   1030
+  ],
+  [
+   "Check",
+   1289
+  ],
+  [
+   "University of Vienna",
+   1323
+  ],
+  [
+   "AI",
+   1359
+  ],
+  [
+   "These",
+   1373
+  ],
+  [
+   "ÖH",
+   1436
+  ],
+  [
+   "The ÖH",
+   1461
+  ],
+  [
+   "AI",
+   1511
+  ],
+  [
+   "Ask",
+   1530
+  ],
+  [
+   "Studienvertretung",
+   1549
+  ],
+  [
+   "VHS Wien",
+   1573
+  ],
+  [
+   "Search",
+   1585
+  ],
+  [
+   "KI",
+   1593
+  ],
+  [
+   "ChatGPT",
+   1601
+  ],
+  [
+   "Wiener Volkshochschulen",
+   1617
+  ],
+  [
+   "Most",
+   1674
+  ],
+  [
+   "AK Wien Digi-Bonus",
+   1746
+  ],
+  [
+   "If",
+   1768
+  ],
+  [
+   "AK",
+   1791
+  ],
+  [
+   "AK Kursbuch",
+   1807
+  ],
+  [
+   "That",
+   1959
+  ],
+  [
+   "VHS",
+   1983
+  ],
+  [
+   "If",
+   2013
+  ],
+  [
+   "German",
+   2085
+  ],
+  [
+   "English",
+   2095
+  ],
+  [
+   "I",
+   2105
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

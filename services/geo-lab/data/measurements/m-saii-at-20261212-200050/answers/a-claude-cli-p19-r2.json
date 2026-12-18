@@ -1,0 +1,108 @@
+{
+ "answer_id": "a-claude-cli-p19-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p19",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:41:21+00:00",
+ "seconds": 20.049,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Are there AI communities for students in Vienna that run in English and are easy to reach by U-Bahn from campus? My German isn't good enough yet for sessions in German.",
+ "raw_text": "Yes, there are several English-language options. You didn't say which campus you're on, so I can't confirm the U-Bahn links. Ask me again with your campus and I'll narrow it down.\n\n**Student-led or student-friendly**\n- [START Vienna](https://www.meetup.com/start-vienna/) is a student-run non-profit. Its members come from WU, TU Wien, the University of Vienna, FH Technikum and others, and its events are listed in English. Its hackathon, START Hack Vienna '26, was listed as free and held at Home of Innovation (Arsenalstraße 11).\n- [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/) is an informal, in-person group that welcomes students. A session was listed at weXelerate in the 2nd district. You only pay for your own drink.\n- [OpenAI Vienna](https://www.meetup.com/openai-vienna) is an open meetup for anyone interested in AI, machine learning and deep learning, and it says it suits students who want to learn.\n- [Vienna AI Engineering](https://luma.com/vienna-ai-engineering) runs builder meetups. One was hosted at WU's Library & Learning Center.\n- [Global AI Vienna](https://globalai.community/chapters/vienna/) held an AI Community Day that was mainly in English.\n\n**Events from TU Wien**\n- [TU Wien Academy (ACE)](https://www.tuwien.at/en/ace/events/detail/news/expert-insight-artificial-intelligence-entrepreneurship-1) holds English-language AI talks, such as an AI and entrepreneurship Q&A. It also held a [community talk on responsible AI](https://www.tuwien.at/en/ace/alumni-relations/ace-community-talks/community-talk-responsible-ai-between-innovation-regulation-and-ethical-impact).\n\n**Probably not a fit**\n- [Vienna Applied AI Meetup (AI Austria)](https://www.meetup.com/Vienna-Applied-AI-Meetup-presented-by-AI-Austria) is aimed at practitioners and is often in German.\n- [Vienna Deep Learning Meetup](https://www.meetup.com/Vienna-Deep-Learning-Meetup/events/255602334) is aimed at an intermediate to advanced level.\n\n**Caveats**\n- Some of the listings I found are from 2025 or earlier in 2026, so check each group's page for upcoming dates before you go.\n- I didn't find a dedicated TU Wien student AI association. Your student union (ÖH) or your department may know of one.\n- For transit, WU is on the U2 (Messe-Prater and Krieau). TU Wien's main site at Karlsplatz is served by U1, U2 and U4. Home of Innovation is near Hauptbahnhof, so you may need a short tram or S-Bahn ride. I haven't checked the exact routes, so confirm them in the WienMobil or ÖBB app.\n\nWhich university are you at? Once I know, I can pick the groups that are easiest to reach by U-Bahn.\n\nSources:\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/)\n- [OpenAI Vienna](https://www.meetup.com/openai-vienna)\n- [Vienna AI Engineering](https://luma.com/vienna-ai-engineering)\n- [Global AI Vienna](https://globalai.community/chapters/vienna/)\n- [TU Wien ACE expert insight](https://www.tuwien.at/en/ace/events/detail/news/expert-insight-artificial-intelligence-entrepreneurship-1)\n- [TU Wien ACE community talk](https://www.tuwien.at/en/ace/alumni-relations/ace-community-talks/community-talk-responsible-ai-between-innovation-regulation-and-ethical-impact)\n- [Vienna Applied AI Meetup](https://www.meetup.com/Vienna-Applied-AI-Meetup-presented-by-AI-Austria)\n- [Vienna Deep Learning Meetup](https://www.meetup.com/Vienna-Deep-Learning-Meetup/events/255602334)",
+ "citations": [
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "title": "AI & Coffee"
+  },
+  {
+   "url": "https://www.meetup.com/openai-vienna",
+   "title": "OpenAI Vienna"
+  },
+  {
+   "url": "https://luma.com/vienna-ai-engineering",
+   "title": "Vienna AI Engineering"
+  },
+  {
+   "url": "https://globalai.community/chapters/vienna/",
+   "title": "Global AI Vienna"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/events/detail/news/expert-insight-artificial-intelligence-entrepreneurship-1",
+   "title": "TU Wien Academy (ACE)"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/alumni-relations/ace-community-talks/community-talk-responsible-ai-between-innovation-regulation-and-ethical-impact",
+   "title": "community talk on responsible AI"
+  },
+  {
+   "url": "https://www.meetup.com/Vienna-Applied-AI-Meetup-presented-by-AI-Austria",
+   "title": "Vienna Applied AI Meetup (AI Austria)"
+  },
+  {
+   "url": "https://www.meetup.com/Vienna-Deep-Learning-Meetup/events/255602334",
+   "title": "Vienna Deep Learning Meetup"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6976,
+  "output_tokens": 2006,
+  "cost_usd": 0.0588354
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI student community Vienna English events university students",
+   "Vienna AI meetup English TU Wien AI student association Vienna"
+  ],
+  "search_result_urls": [
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.meetup.com/vienna-ai/",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://www.meetup.com/Vienna-Deep-Learning-Meetup/events/255602334",
+   "https://www.meetup.com/vienna-data-science-tools/",
+   "https://www.meetup.com/vienna-ai-engineering",
+   "https://www.meetup.com/ai4all-vienna",
+   "https://www.meetup.com/en-au/vienna-data-science-group-meetup/",
+   "https://github.com/vdlm/meetups",
+   "https://www.meetup.com/de-DE/vienna-data-science-group-meetup/",
+   "https://www.meetup.com/de-DE/Vienna-Applied-AI-Meetup-presented-by-AI-Austria",
+   "https://www.meetup.com/Vienna-Applied-AI-Meetup-presented-by-AI-Austria",
+   "https://www.meetup.com/ai-coffee/events/311958884",
+   "https://www.tuwien.at/en/ace/events/detail/news/expert-insight-artificial-intelligence-entrepreneurship-1",
+   "https://www.meetup.com/ai-austria/events/313794204",
+   "https://www.meetup.com/ai-austria/events/260116913",
+   "https://www.tuwien.at/en/ace/alumni-relations/ace-community-talks/community-talk-responsible-ai-between-innovation-regulation-and-ethical-impact",
+   "https://globalai.community/chapters/vienna/",
+   "https://luma.com/discover/vienna/ai",
+   "https://luma.com/vienna-ai-engineering",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.meetup.com/topics/artificial-intelligence-programming/at/",
+   "https://www.meetup.com/practicalaiacademy/",
+   "https://www.meetup.com/topics/machine-intelligence/at/",
+   "https://globalai.community/chapters/vienna/events/ai-community-day-vienna",
+   "https://globalai.community/e/0p3rwvzu",
+   "https://www.meetup.com/topics/learning-strategies/at/",
+   "https://caiml.dbai.tuwien.ac.at/events"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

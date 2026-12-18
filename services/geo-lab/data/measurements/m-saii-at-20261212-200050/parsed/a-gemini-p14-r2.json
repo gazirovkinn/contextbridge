@@ -1,0 +1,936 @@
+{
+ "answer_id": "a-gemini-p14-r2",
+ "prompt_id": "p14",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "1. Best Match for Step-by-Step Progression: SAII (Solutions for AI Integration)",
+   "url": null,
+   "source": "headings",
+   "offset": 285,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Structured",
+   "entity_id": "e592",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Structured",
+   "url": null,
+   "source": "known_entity",
+   "offset": 471,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "User Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 591,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Assistants",
+   "entity_id": "e559",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Advanced Assistants",
+   "url": null,
+   "source": "known_entity",
+   "offset": 665,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Automations",
+   "entity_id": "e560",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Developer Automations",
+   "url": null,
+   "source": "known_entity",
+   "offset": 735,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Catch",
+   "entity_id": "e586",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Catch: Primarily aimed at WU Vienna students (check directly with the club if you are enrolled at another university and want to join the full leveled track rather than open *SAII Talks*).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 780,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna students",
+   "entity_id": "e587",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Catch: Primarily aimed at WU Vienna students (check directly with the club if you are enrolled at another university and want to join the full leveled track rather than open *SAII Talks*).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 812,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "2. Best Open-to-All-Universities Option: AI Society Vienna",
+   "url": null,
+   "source": "headings",
+   "offset": 1030,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1552,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "3. Free City-Wide Hands-On Workshops (Any Student / Resident): Digital Überall",
+   "url": null,
+   "source": "headings",
+   "offset": 1887,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e39",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Where: Various Vienna locations (via partners like WIFI Wien, BFI Wien, and bit schulungscenter) — workshops.digitalekompetenzen.gv.at / digitalaustria.gv.at",
+   "url": null,
+   "source": "prose",
+   "offset": 1975,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2334,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Catch: Mostly standalone introductory workshops rather than a multi-month progressive curriculum, and you need to filter the portal by Wien + Künstliche Intelligenz to find evening timeslots.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2586,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Caveats",
+   "entity_id": "e151",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "With Caveats",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2689,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Local Evening Build Nights & Meetups",
+   "entity_id": "e589",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Local Evening Build Nights & Meetups (AI:AT / AI Austria / VDSG): Free evening sessions (around 18:00+) hosted around Vienna hubs (e.g., AI Factory Austria at ai-at.eu or listed via aiaustria.com and ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2698,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2751,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VDSG",
+   "entity_id": "e9",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "VDSG",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2766,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2847,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "AllEvents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2960,
+   "alt_names": []
+  },
+  {
+   "name_raw": "University Initiatives",
+   "entity_id": "e590",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "University Initiatives (TU Wien AI4all, WU SkillsLAB, ÖH): If you are already enrolled at a Vienna university, check your own university's offerings (covered by your regular enrollment/ÖH contribution",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3137,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "TU Wien AI4all",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3166,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU SkillsLAB",
+   "entity_id": "e79",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "WU SkillsLAB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3184,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3200,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SkillsLAB",
+   "entity_id": "e689",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "SkillsLAB",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3576,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Agentic AI",
+   "entity_id": "e203",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Agentic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3693,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH Uni Wien",
+   "entity_id": "e37",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "ÖH Uni Wien / HTU Wien: Periodically run free evening workshops on AI for studying/research.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3757,
+   "alt_names": [
+    "HTU Wien:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at): Standard VHS evening AI courses usually exceed €30 (~€37–€50 for short beginner sessions, ~€149 for multi-evening progressive courses; the VHS Science Card is €36/semester and mainl",
+   "url": "https://www.vhs.at",
+   "source": "bulleted",
+   "offset": 3856,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Science Card",
+   "entity_id": "e195",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at): Standard VHS evening AI courses usually exceed €30 (~€37–€50 for short beginner sessions, ~€149 for multi-evening progressive courses; the VHS Science Card is €36/semester and mainl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4050,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien",
+   "entity_id": "e84",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at): Standard VHS evening AI courses usually exceed €30 (~€37–€50 for short beginner sessions, ~€149 for multi-evening progressive courses; the VHS Science Card is €36/semester and mainl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4168,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Bildungsgutschein",
+   "entity_id": "e36",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at): Standard VHS evening AI courses usually exceed €30 (~€37–€50 for short beginner sessions, ~€149 for multi-evening progressive courses; the VHS Science Card is €36/semester and mainl",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4241,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Recommended Next Step",
+   "entity_id": "e591",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Recommended Next Step",
+   "url": null,
+   "source": "headings",
+   "offset": 4374,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "If you are at WU (or can attend there), check SAII (saii.at) first for the clearest Level 1 → 3 progression.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4417,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 32,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 285,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://saii.at",
+  "https://aisocietyvienna.tech",
+  "https://workshops.digitalekompetenzen.gv.at",
+  "https://www.digitalaustria.gv.at",
+  "https://ai-at.eu",
+  "https://aiaustria.com",
+  "https://www.vhs.at"
+ ],
+ "cited_domains": [
+  "saii.at",
+  "aisocietyvienna.tech",
+  "workshops.digitalekompetenzen.gv.at",
+  "digitalaustria.gv.at",
+  "ai-at.eu",
+  "aiaustria.com",
+  "vhs.at"
+ ],
+ "offer_cited": true,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is at WU Vienna, evenings typically around 18:00",
+   "kind": "location",
+   "status": "matches",
+   "claim_id": "c5",
+   "note": "Talks have doors at 18:00 and start at 18:30",
+   "source": "llm"
+  },
+  {
+   "text": "Free for students",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "Talks are free; the level test is free",
+   "source": "llm"
+  },
+  {
+   "text": "Level 1 (User Prompting): AI basics and using AI for studying",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Level 2 (Advanced Assistants) and Level 3 (Developer Automations / vibe coding)",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Only L1 is in the claims",
+   "source": "llm"
+  },
+  {
+   "text": "Open SAII Talks event exists",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Primarily aimed at WU Vienna students",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "Consistent with the WU AI club description",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "The",
+   0
+  ],
+  [
+   "Vienna",
+   20
+  ],
+  [
+   "AI",
+   66
+  ],
+  [
+   "Best Match for Step-by-Step Progression",
+   244
+  ],
+  [
+   "SAII",
+   287
+  ],
+  [
+   "Solutions for AI Integration",
+   293
+  ],
+  [
+   "Where",
+   329
+  ],
+  [
+   "WU Vienna",
+   338
+  ],
+  [
+   "Cost",
+   425
+  ],
+  [
+   "Free",
+   433
+  ],
+  [
+   "How",
+   455
+  ],
+  [
+   "Structured",
+   471
+  ],
+  [
+   "Level",
+   577
+  ],
+  [
+   "User Prompting",
+   586
+  ],
+  [
+   "AI",
+   605
+  ],
+  [
+   "AI",
+   625
+  ],
+  [
+   "Level",
+   647
+  ],
+  [
+   "Advanced Assistants",
+   656
+  ],
+  [
+   "Video",
+   680
+  ],
+  [
+   "Level",
+   716
+  ],
+  [
+   "Developer Automations",
+   725
+  ],
+  [
+   "Automation",
+   751
+  ],
+  [
+   "Catch",
+   784
+  ],
+  [
+   "Primarily",
+   793
+  ],
+  [
+   "WU Vienna",
+   814
+  ],
+  [
+   "SAII Talks",
+   965
+  ],
+  [
+   "Best Open-to-All-Universities Option",
+   992
+  ],
+  [
+   "AI Society Vienna",
+   1032
+  ],
+  [
+   "Where",
+   1056
+  ],
+  [
+   "Based",
+   1065
+  ],
+  [
+   "WU Vienna",
+   1074
+  ],
+  [
+   "Vienna",
+   1113
+  ],
+  [
+   "Other",
+   1150
+  ],
+  [
+   "Cost",
+   1252
+  ],
+  [
+   "How",
+   1308
+  ],
+  [
+   "Runs",
+   1324
+  ],
+  [
+   "AI",
+   1338
+  ],
+  [
+   "Events",
+   1525
+  ],
+  [
+   "Luma",
+   1552
+  ],
+  [
+   "Catch",
+   1614
+  ],
+  [
+   "Sessions",
+   1623
+  ],
+  [
+   "Free City-Wide Hands-On Workshops",
+   1827
+  ],
+  [
+   "Any Student",
+   1862
+  ],
+  [
+   "Resident",
+   1876
+  ],
+  [
+   "Digital Überall",
+   1889
+  ],
+  [
+   "Where",
+   1911
+  ],
+  [
+   "Various Vienna",
+   1920
+  ],
+  [
+   "WIFI Wien",
+   1964
+  ],
+  [
+   "BFI Wien",
+   1975
+  ],
+  [
+   "Cost",
+   2158
+  ],
+  [
+   "How",
+   2196
+  ],
+  [
+   "In-person",
+   2212
+  ],
+  [
+   "ChatGPT",
+   2334
+  ],
+  [
+   "She",
+   2412
+  ],
+  [
+   "AI",
+   2421
+  ],
+  [
+   "Catch",
+   2438
+  ],
+  [
+   "Mostly",
+   2447
+  ],
+  [
+   "Wien",
+   2577
+  ],
+  [
+   "Künstliche Intelligenz",
+   2588
+  ],
+  [
+   "Other Low-Cost",
+   2653
+  ],
+  [
+   "Free Options",
+   2670
+  ],
+  [
+   "With Caveats",
+   2684
+  ],
+  [
+   "Local Evening Build Nights & Meetups",
+   2702
+  ],
+  [
+   "AI",
+   2741
+  ],
+  [
+   "AT",
+   2744
+  ],
+  [
+   "AI Austria",
+   2751
+  ],
+  [
+   "VDSG",
+   2766
+  ],
+  [
+   "Free",
+   2776
+  ],
+  [
+   "Vienna",
+   2828
+  ],
+  [
+   "AI Factory Austria",
+   2847
+  ],
+  [
+   "Luma",
+   2955
+  ],
+  [
+   "AllEvents",
+   2960
+  ],
+  [
+   "Great",
+   2972
+  ],
+  [
+   "University Initiatives",
+   3141
+  ],
+  [
+   "TU Wien AI4all",
+   3166
+  ],
+  [
+   "WU SkillsLAB",
+   3184
+  ],
+  [
+   "ÖH",
+   3200
+  ],
+  [
+   "If",
+   3208
+  ],
+  [
+   "Vienna",
+   3241
+  ],
+  [
+   "ÖH",
+   3334
+  ],
+  [
+   "TU Wien",
+   3358
+  ],
+  [
+   "AI4all",
+   3367
+  ],
+  [
+   "Built",
+   3378
+  ],
+  [
+   "CS",
+   3392
+  ],
+  [
+   "WU",
+   3572
+  ],
+  [
+   "SkillsLAB",
+   3576
+  ],
+  [
+   "Free",
+   3590
+  ],
+  [
+   "AI Skills",
+   3636
+  ],
+  [
+   "From Chatbot",
+   3648
+  ],
+  [
+   "Personal AI Coworker",
+   3664
+  ],
+  [
+   "Agentic AI",
+   3693
+  ],
+  [
+   "ÖH Uni Wien",
+   3761
+  ],
+  [
+   "HTU Wien",
+   3775
+  ],
+  [
+   "Periodically",
+   3787
+  ],
+  [
+   "AI",
+   3830
+  ],
+  [
+   "VHS Wien",
+   3860
+  ],
+  [
+   "Standard VHS",
+   3903
+  ],
+  [
+   "AI",
+   3924
+  ],
+  [
+   "VHS Science Card",
+   4052
+  ],
+  [
+   "Exception",
+   4134
+  ],
+  [
+   "If",
+   4147
+  ],
+  [
+   "AK Wien",
+   4170
+  ],
+  [
+   "AK Bildungsgutschein",
+   4243
+  ],
+  [
+   "AK Digi-Bonus",
+   4284
+  ],
+  [
+   "VHS",
+   4331
+  ],
+  [
+   "BFI",
+   4338
+  ],
+  [
+   "Recommended Next Step",
+   4378
+  ],
+  [
+   "If",
+   4403
+  ],
+  [
+   "WU",
+   4419
+  ],
+  [
+   "SAII",
+   4455
+  ],
+  [
+   "Level",
+   4514
+  ],
+  [
+   "Regardless",
+   4542
+  ],
+  [
+   "Vienna",
+   4562
+  ],
+  [
+   "AI Society Vienna",
+   4610
+  ],
+  [
+   "Digital Überall",
+   4735
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

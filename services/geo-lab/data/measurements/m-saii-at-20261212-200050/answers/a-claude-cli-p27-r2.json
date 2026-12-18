@@ -1,0 +1,126 @@
+{
+ "answer_id": "a-claude-cli-p27-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p27",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:50:37+00:00",
+ "seconds": 25.679,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wer kann in Wien einen halbtägigen KI-Workshop für unser Team mit 15 Leuten machen? Budget ca. 2.000 €, und das Thema Datenschutz muss abgedeckt sein.",
+ "raw_text": "Ich habe in Wien keinen Anbieter gefunden, der einen halbtägigen Inhouse-Workshop mit Datenschutz öffentlich für rund 2.000 € anbietet. Die Preise, die ich gefunden habe, liegen deutlich darüber.\n\n**Wiener Anbieter mit Preisangabe**\n- [blckalpaca](https://blckalpaca.at/de/services/ki-workshop): KI-Workshop zu Copilot, ChatGPT und Claude, auch bei euch vor Ort, **ab 5.000 € netto**.\n- [timetoact](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf): ganztägiger Prompt-Engineering-Workshop, online oder vor Ort, **5.000 €**.\n- [TÜV SÜD Akademie Österreich](https://akademie.tuv.com/weiterbildungen/praktischer-einsatz-von-microsoft-copilot-und-chatgpt-im-unternehmen-32160965): Offenes Seminar zu Copilot und ChatGPT ab 750 € netto pro Person. Für 15 Personen wären das etwa 11.000 €. Ein Inhouse-Angebot gibt es separat, den Preis habe ich nicht gefunden.\n\n**Anbieter mit Datenschutz-Schwerpunkt, aber ohne Preis**\n- [ÖPWZ](https://www.opwz.com/programme/AI612435.pdf): „KI kompakt für Anwender:innen“ mit AI Act, DSGVO und Kennzeichnungspflichten.\n- [TÜV SÜD: Datenschutz & EU AI Act](https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042): zweitägig, mit anpassbarem Inhouse-Angebot.\n- [Haufe Akademie](https://www.haufe-akademie.de/36148?slt=true): ChatGPT und Copilot als Inhouse-Format.\n\n**Wie ihr auf etwa 2.000 € kommt**\n1. **Anfrage klar zuschneiden.** Schreibt „4 Stunden, 15 Personen, bei uns vor Ort, Modul zu DSGVO und AI Act“ und fragt direkt nach einem Festpreis. Die genannten ~5.000 € beziehen sich auf Ganztags- oder Standardformate. Ein gekürztes Format kann günstiger sein, das müssen die Anbieter bestätigen.\n2. **Selbstständige Trainer:innen anfragen.** Sie sind oft günstiger als größere Anbieter. Das ist meine Erfahrung und kein Ergebnis der Suche. Eine Anlaufstelle ist die [WKO Wien](https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz), die auch Beratungs- und Trainingsangebote zu KI listet.\n3. **Zwei Teile trennen.** Ein Praxis-Workshop zu KI-Tools plus ein kurzes Datenschutz-Modul, etwa ein Vortrag von 60 bis 90 Minuten durch eine Datenschutzjuristin oder einen Datenschutzjuristen, kann zusammen günstiger sein als ein Rundum-Paket.\n\n**Zum Thema Datenschutz**\n- Klärt vorab, welche Tools ihr nutzt (z. B. Microsoft Copilot, ChatGPT Team/Enterprise). Der Workshop sollte genau darauf eingehen: Auftragsverarbeitung, welche Daten nicht in Prompts gehören, interne Richtlinie.\n- Die Pflicht zur KI-Kompetenz nach Art. 4 AI Act gilt seit 2. Februar 2025. Laut [TÜV](https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act) sind 2–4 Stunden Grundlagenschulung ein üblicher Richtwert. Ein Halbtag passt dazu. Ob die Pflicht inzwischen abgeschwächt wurde, konnte ich nicht klären.\n\nSoll ich eine Anfrage-Mail an die Anbieter entwerfen oder gezielt nach Einzeltrainer:innen in Wien suchen?\n\nSources:\n- [WKO Wien: Künstliche Intelligenz](https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz)\n- [blckalpaca KI-Workshop](https://blckalpaca.at/de/services/ki-workshop)\n- [timetoact KI-Workshop Angebot](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf)\n- [TÜV SÜD Akademie: Copilot und ChatGPT](https://akademie.tuv.com/weiterbildungen/praktischer-einsatz-von-microsoft-copilot-und-chatgpt-im-unternehmen-32160965)\n- [TÜV SÜD Akademie AT: Datenschutz & EU AI Act](https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042)\n- [ÖPWZ KI kompakt](https://www.opwz.com/programme/AI612435.pdf)\n- [Haufe Akademie KI-Tools](https://www.haufe-akademie.de/36148?slt=true)\n- [TÜV: KI-Kompetenz nach Art. 4](https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act)",
+ "citations": [
+  {
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "title": "blckalpaca"
+  },
+  {
+   "url": "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "title": "timetoact"
+  },
+  {
+   "url": "https://akademie.tuv.com/weiterbildungen/praktischer-einsatz-von-microsoft-copilot-und-chatgpt-im-unternehmen-32160965",
+   "title": "TÜV SÜD Akademie Österreich"
+  },
+  {
+   "url": "https://www.opwz.com/programme/AI612435.pdf",
+   "title": "ÖPWZ"
+  },
+  {
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "title": "TÜV SÜD: Datenschutz & EU AI Act"
+  },
+  {
+   "url": "https://www.haufe-akademie.de/36148?slt=true",
+   "title": "Haufe Akademie"
+  },
+  {
+   "url": "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "title": "WKO Wien"
+  },
+  {
+   "url": "https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act",
+   "title": "TÜV"
+  }
+ ],
+ "usage": {
+  "input_tokens": 10719,
+  "output_tokens": 2771,
+  "cost_usd": 0.0948784
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Team Inhouse Wien Datenschutz DSGVO AI Act Schulung Unternehmen",
+   "ChatGPT Copilot Workshop Firmen Wien halbtags Inhouse Preis",
+   "KI-Kompetenz Schulung Wien AI Act Artikel 4 Workshop Anbieter"
+  ],
+  "search_result_urls": [
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "https://at.linkedin.com/in/gunther-pany",
+   "https://www.tuvsud.com/de-ch/store/akademie-ch/unser-trainingsangebot/managementsysteme/1711042",
+   "https://www.wko.at/information-consulting/kuenstliche-intelligenz",
+   "https://www.tuvsud.com/de-de/store/akademie/seminare-management/datenschutz/datenschutzausbildung/1711042",
+   "https://akademie.tuv.com/themen/kuenstliche-intelligenz/compliance-ai-act-datenschutz?date=-&p=2",
+   "https://akademie.tuv.com/themen/kuenstliche-intelligenz/compliance-ai-act-datenschutz",
+   "https://akademie.tuv.com/themen/kuenstliche-intelligenz/compliance-ai-act-datenschutz?p=2",
+   "https://akademie.tuv.com/weiterbildungen/kompakteinstieg-ethik-und-ki-9557739",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/kuenstliche-intelligenz-ki/prd-1716114",
+   "https://www.osgs.at/wp-content/uploads/media/6d6/fva-folien-spendengutesiegel-2024.pdf",
+   "https://akademie.tuv.com/weiterbildungen/kompakteinstieg-datenschutz-und-ki-11500278",
+   "https://www.dqsglobal.com/de/wissen/academy/schulung-eu-ai-act",
+   "https://bitkom-akademie.de/sites/default/files/Bitkom-Akademie_Datenschutz-KI-Vertiefungsworkshop.pdf",
+   "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "https://www.opwz.com/programme/AI612435.pdf",
+   "https://www.sba-research.org/?p=33912",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://akademie.tuv.com/seminar/29878",
+   "https://blckalpaca.at/en/services/ai-workshop.md",
+   "https://www.opwz.com/programme/EB710703.pdf",
+   "https://www.haufe-akademie.de/36148?slt=true",
+   "https://www.haufe-akademie.de/skill-it/products/36148",
+   "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "https://akademie.tuv.com/weiterbildungen/praktischer-einsatz-von-microsoft-copilot-und-chatgpt-im-unternehmen-32160965",
+   "https://blckalpaca.at/de/services/ki-workshop.md",
+   "https://marketplace.microsoft.com/de-at/product/ipi.copilot",
+   "https://blckalpaca.at/en/services/ai-workshop",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/kuenstliche-intelligenz-ki/prd-14-010-25",
+   "https://blckalpaca.at/de/services/ki-workshop",
+   "https://www.haufe-akademie.de/en/skill-it/products/36148",
+   "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "https://collectivebrain.de/ki-workshops/?quelle=kontakt",
+   "https://www.ihk.de/bodensee-oberschwaben/innovation/e-commerce-und-e-business/kuenstliche-intelligenz/ai-act-verpflichtet-6785586",
+   "https://www.wko.at/veranstaltungen/fa289b77-2325-4aa0-a4e1-d2ea0d712feb",
+   "https://www.wko.at/wien/information-consulting/digitale-arbeitswelten-praesentation-ai-act-thomas-schreiber.pdf",
+   "https://wien.arbeiterkammer.at/interessenvertretung/arbeitdigital/stellungnahmen/AK-Info-KI_Kompetenz.pdf",
+   "https://consulting.tuv.com/?p=20421",
+   "https://www.ihk.de/erfurt/service/digitalisierung-it/ai-act-verpflichtet-6942064",
+   "https://consulting.tuv.com/aktuelles/ki-im-fokus/ki-kompetenz-art-4-eu-ai-act",
+   "https://blog.academy.fraunhofer.de/?p=2964",
+   "https://www.wko.at/stmk/kostenlose-online-ki-basisschulung",
+   "https://www.bfi-ooe.at/de/kurssuche/2026wewe176201.pdf",
+   "https://blog.academy.fraunhofer.de/tag/ki-schulungen/",
+   "https://www.wko.at/digitalisierung/ki-guidelines/schulungen-und-weiterbildungen",
+   "https://www.wko.at/handeldigital/ki-verordnung-was-der-ai-act-fuer-den-handel-bedeutet",
+   "https://artificialintelligenceact.eu/de/ai-literacy-programs/",
+   "https://www.uni-flensburg.de/fileadmin/content/spezial-einrichtungen/digitalisierung/dokumente/folien-werkstattgespraeche/thuer-artikel-4-ki-schulung.pdf"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "de"
+}

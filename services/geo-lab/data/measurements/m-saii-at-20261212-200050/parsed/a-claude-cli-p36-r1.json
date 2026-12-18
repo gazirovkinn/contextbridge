@@ -1,0 +1,616 @@
+{
+ "answer_id": "a-claude-cli-p36-r1",
+ "prompt_id": "p36",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Vibe Code Wednesday",
+   "entity_id": "e63",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Vibe Code Wednesday am 20. Jänner 2027:",
+   "url": "https://allai.events/event/vibe-code-wednesday-building-session-6",
+   "source": "bulleted",
+   "offset": 333,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Protokollieren mit KI",
+   "entity_id": "e448",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Protokollieren mit KI: Tools, Prompts & Workflows am 29. Jänner 2027:",
+   "url": "https://allai.events/event/protokollieren-mit-ki-tools-prompts--workflows",
+   "source": "bulleted",
+   "offset": 795,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Prototyping Workshop",
+   "entity_id": "e452",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Root AI Prototyping Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1222,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Zielgruppe",
+   "entity_id": "e315",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Die Zielgruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1418,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1514,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e39",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "BFI Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1545,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Aktuelle Termine",
+   "entity_id": "e252",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Aktuelle Termine",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1883,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Die Angebote von Wien Zimmer (FSW, KI-Workshop und KI Cafe) waren im Oktober 2026 und sind schon vorbei. Falls es dort neue Termine gibt, wird die Anmeldung per E-Mail oder Telefon über den FSW laufen",
+   "url": "https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/",
+   "source": "prose",
+   "offset": 1961,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Cafe",
+   "entity_id": "e103",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Die Angebote von Wien Zimmer (FSW, KI-Workshop und KI Cafe) waren im Oktober 2026 und sind schon vorbei. Falls es dort neue Termine gibt, wird die Anmeldung per E-Mail oder Telefon über den FSW laufen",
+   "url": "https://ki-cafe.at/index.html",
+   "source": "prose",
+   "offset": 2066,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Wenn du mir deine Uni oder Hochschule nennst, kann ich gezielt nach Angeboten dort suchen, etwa von ÖH, Uni Wien, TU Wien oder WU. Auch eine Suche nur nach englischsprachigen oder kostenlosen Veransta",
+   "url": null,
+   "source": "prose",
+   "offset": 2351,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Wenn du mir deine Uni oder Hochschule nennst, kann ich gezielt nach Angeboten dort suchen, etwa von ÖH, Uni Wien, TU Wien oder WU. Auch eine Suche nur nach englischsprachigen oder kostenlosen Veransta",
+   "url": null,
+   "source": "prose",
+   "offset": 2365,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Wenn du mir deine Uni oder Hochschule nennst, kann ich gezielt nach Angeboten dort suchen, etwa von ÖH, Uni Wien, TU Wien oder WU. Auch eine Suche nur nach englischsprachigen oder kostenlosen Veransta",
+   "url": null,
+   "source": "prose",
+   "offset": 2378,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 147,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Sprache",
+   "entity_id": "e212",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Sprache",
+   "url": null,
+   "source": "known_entity",
+   "offset": 162,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 333,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://allai.events/event/vibe-code-wednesday-building-session-6",
+  "https://allai.events/event/protokollieren-mit-ki-tools-prompts--workflows",
+  "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+  "https://ki-kompass.at/ki-weiterbildung/",
+  "https://www.akademie-ki.com/ki-basiskurs-einstieg-kuenstliche-intelligenz/",
+  "https://wienzimmer.fsw.at/event/ki-workshop-in-kooperation-mit-david-schroegendorfer/",
+  "https://ki-cafe.at/index.html"
+ ],
+ "cited_domains": [
+  "allai.events",
+  "freshvanroot.com",
+  "ki-kompass.at",
+  "akademie-ki.com",
+  "wienzimmer.fsw.at",
+  "ki-cafe.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Veranstaltung",
+   15
+  ],
+  [
+   "Wien",
+   35
+  ],
+  [
+   "Studierende",
+   71
+  ],
+  [
+   "Es",
+   92
+  ],
+  [
+   "Angebote",
+   112
+  ],
+  [
+   "Einsteiger",
+   125
+  ],
+  [
+   "Vorkenntnisse",
+   147
+  ],
+  [
+   "Sprache",
+   162
+  ],
+  [
+   "Anmeldeweg",
+   174
+  ],
+  [
+   "Suchergebnissen",
+   200
+  ],
+  [
+   "Die Details",
+   231
+  ],
+  [
+   "Seite",
+   282
+  ],
+  [
+   "Passende Termine",
+   299
+  ],
+  [
+   "Januar",
+   319
+  ],
+  [
+   "Vibe Code Wednesday",
+   338
+  ],
+  [
+   "Jänner",
+   435
+  ],
+  [
+   "Das Event",
+   452
+  ],
+  [
+   "Ort",
+   498
+  ],
+  [
+   "Xelerate",
+   507
+  ],
+  [
+   "Es",
+   527
+  ],
+  [
+   "Einsteiger",
+   536
+  ],
+  [
+   "Entwickler",
+   568
+  ],
+  [
+   "Zur Sprache",
+   596
+  ],
+  [
+   "Anmeldeweg",
+   616
+  ],
+  [
+   "Ergebnissen",
+   647
+  ],
+  [
+   "Die Anmeldung",
+   660
+  ],
+  [
+   "Eventseite",
+   710
+  ],
+  [
+   "Von",
+   726
+  ],
+  [
+   "Angeboten",
+   745
+  ],
+  [
+   "Studierenden",
+   781
+  ],
+  [
+   "Protokollieren",
+   800
+  ],
+  [
+   "KI",
+   819
+  ],
+  [
+   "Tools",
+   823
+  ],
+  [
+   "Prompts & Workflows",
+   830
+  ],
+  [
+   "Jänner",
+   935
+  ],
+  [
+   "Das Seminar",
+   952
+  ],
+  [
+   "Tag",
+   984
+  ],
+  [
+   "Ort",
+   1000
+  ],
+  [
+   "Deutsch",
+   1022
+  ],
+  [
+   "KI",
+   1035
+  ],
+  [
+   "Programmierkenntnisse",
+   1044
+  ],
+  [
+   "Beschreibung",
+   1076
+  ],
+  [
+   "Es",
+   1106
+  ],
+  [
+   "Berufstätige",
+   1124
+  ],
+  [
+   "Ob",
+   1151
+  ],
+  [
+   "Fresh",
+   1207
+  ],
+  [
+   "Root AI Prototyping Workshop",
+   1217
+  ],
+  [
+   "Jänner",
+   1322
+  ],
+  [
+   "Er",
+   1339
+  ],
+  [
+   "Ort",
+   1353
+  ],
+  [
+   "Wien",
+   1360
+  ],
+  [
+   "Nicht-Techniker",
+   1391
+  ],
+  [
+   "Die Zielgruppe",
+   1418
+  ],
+  [
+   "Berufstätige",
+   1438
+  ],
+  [
+   "Sprache",
+   1452
+  ],
+  [
+   "Anmeldeweg",
+   1464
+  ],
+  [
+   "Ohne",
+   1502
+  ],
+  [
+   "Termin",
+   1514
+  ],
+  [
+   "Ergebnissen",
+   1528
+  ],
+  [
+   "BFI Wien",
+   1545
+  ],
+  [
+   "KI",
+   1555
+  ],
+  [
+   "Präsenzkurs",
+   1629
+  ],
+  [
+   "Neugierige",
+   1645
+  ],
+  [
+   "Vorkenntnisse",
+   1661
+  ],
+  [
+   "Termine",
+   1676
+  ],
+  [
+   "Anmeldung",
+   1688
+  ],
+  [
+   "BFI",
+   1721
+  ],
+  [
+   "Die",
+   1728
+  ],
+  [
+   "Akademie",
+   1733
+  ],
+  [
+   "KI",
+   1746
+  ],
+  [
+   "Basiskurs",
+   1839
+  ],
+  [
+   "Vorkenntnisse",
+   1865
+  ],
+  [
+   "Aktuelle Termine",
+   1883
+  ],
+  [
+   "Die Angebote",
+   1926
+  ],
+  [
+   "Wien Zimmer",
+   1943
+  ],
+  [
+   "FSW",
+   1956
+  ],
+  [
+   "KI-Workshop",
+   1962
+  ],
+  [
+   "KI Cafe",
+   2067
+  ],
+  [
+   "Oktober",
+   2117
+  ],
+  [
+   "Falls",
+   2153
+  ],
+  [
+   "Termine",
+   2172
+  ],
+  [
+   "Anmeldung",
+   2195
+  ],
+  [
+   "E-Mail",
+   2209
+  ],
+  [
+   "Telefon",
+   2221
+  ],
+  [
+   "FSW",
+   2238
+  ],
+  [
+   "Wenn",
+   2251
+  ],
+  [
+   "Uni",
+   2269
+  ],
+  [
+   "Hochschule",
+   2278
+  ],
+  [
+   "Angeboten",
+   2319
+  ],
+  [
+   "ÖH",
+   2351
+  ],
+  [
+   "Uni Wien",
+   2355
+  ],
+  [
+   "TU Wien",
+   2365
+  ],
+  [
+   "WU",
+   2378
+  ],
+  [
+   "Auch",
+   2382
+  ],
+  [
+   "Suche",
+   2392
+  ],
+  [
+   "Veranstaltungen",
+   2443
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "answer_id": "a-claude-cli-p19-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p19",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:41:01+00:00",
+ "seconds": 20.723,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Are there AI communities for students in Vienna that run in English and are easy to reach by U-Bahn from campus? My German isn't good enough yet for sessions in German.",
+ "raw_text": "Yes, several English-friendly groups exist. I couldn't confirm the language or current dates for most of them, so check each page before you go. I also don't know which campus you're at, so tell me and I can narrow this down.\n\n**Best fit for students**\n- [START Vienna](https://www.meetup.com/start-vienna/) is a student-run non-profit with members from WU, TU Wien, the University of Vienna and FH Technikum. Its events are in English. It runs hackathons, and START Hack Vienna '26 was listed as upcoming. It's about startups and tech in general, not only AI.\n\n**AI-specific meetups**\n- [Vienna AI Engineering](https://luma.com/vienna-ai-engineering) is on Luma. It held a meetup at WU's Library & Learning Center, which is a short walk from the U2 at Messe-Prater or Krieau. That event was in June, so check the calendar for new ones.\n- [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/) is a casual, free, in-person group that explicitly welcomes students. One session was at weXelerate in the Praterstraße area, which should be near the U1 and U2.\n- [AI4All Vienna](https://www.meetup.com/ai4all-vienna) is aimed at newcomers who are curious about AI, so it may suit you if you're just starting.\n- [Vienna Deep Learning Meetup](https://www.meetup.com/vienna-deep-learning-meetup) covers research-to-industry topics. It has held events at the University of Vienna Biology Building.\n- [AI Tinkerers Vienna](https://vienna.aitinkerers.org/p/ai-tinkerers-vienna-icml-edition) is for people building with LLMs and generative AI.\n- [Global AI Vienna](https://globalai.community/chapters/vienna/) has run events mostly in English, but the listings I found were from 2025.\n- [Luma's Vienna AI page](https://luma.com/discover/vienna/ai) is a good place to see what's coming up.\n\n**Caveats**\n- I didn't find a university-run AI student club at TU Wien, the University of Vienna or WU. Your own university may have one, so check its student union (ÖH) or departmental pages. TU Wien's [CAIML](https://caiml.dbai.tuwien.ac.at/events) lists research events, and those are often in English.\n- Most meetups don't state their language on the listing. Look at the event description, or ask the organizers. Tech meetups in Vienna are often in English anyway.\n- I'm not certain of exact venues for future events. Check each event's address in a transit app, such as WienMobil, to confirm the U-Bahn route.\n\nWhich campus are you on? With that I can suggest the closest options.\n\nSources:\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [Vienna AI Engineering (Luma)](https://luma.com/vienna-ai-engineering)\n- [AI & Coffee](https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/)\n- [AI4All Vienna](https://www.meetup.com/ai4all-vienna)\n- [Vienna Deep Learning Meetup](https://www.meetup.com/vienna-deep-learning-meetup)\n- [AI Tinkerers Vienna](https://vienna.aitinkerers.org/p/ai-tinkerers-vienna-icml-edition)\n- [Global AI Vienna](https://globalai.community/chapters/vienna/)\n- [Luma Vienna AI](https://luma.com/discover/vienna/ai)\n- [TU Wien CAIML events](https://caiml.dbai.tuwien.ac.at/events)",
+ "citations": [
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://luma.com/vienna-ai-engineering",
+   "title": "Vienna AI Engineering"
+  },
+  {
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "title": "AI & Coffee"
+  },
+  {
+   "url": "https://www.meetup.com/ai4all-vienna",
+   "title": "AI4All Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-deep-learning-meetup",
+   "title": "Vienna Deep Learning Meetup"
+  },
+  {
+   "url": "https://vienna.aitinkerers.org/p/ai-tinkerers-vienna-icml-edition",
+   "title": "AI Tinkerers Vienna"
+  },
+  {
+   "url": "https://globalai.community/chapters/vienna/",
+   "title": "Global AI Vienna"
+  },
+  {
+   "url": "https://luma.com/discover/vienna/ai",
+   "title": "Luma's Vienna AI page"
+  },
+  {
+   "url": "https://caiml.dbai.tuwien.ac.at/events",
+   "title": "CAIML"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6869,
+  "output_tokens": 1826,
+  "cost_usd": 0.0577491
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI student community Vienna English events TU Wien University of Vienna WU",
+   "Vienna AI meetup English machine learning community students"
+  ],
+  "search_result_urls": [
+   "https://www.meetup.com/openai-vienna",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://www.meetup.com/vienna-ai/",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "https://www.meetup.com/topics/recommender-systems/at",
+   "https://www.meetup.com/vienna-data-science-tools/",
+   "https://www.meetup.com/vienna-ai-engineering",
+   "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+   "https://github.com/vdlm/meetups",
+   "https://www.meetup.com/vienna-deep-learning-meetup",
+   "https://www.meetup.com/topics/machine-intelligence/at/",
+   "https://www.meetup.com/de-DE/IBMPowerAIVienna/",
+   "https://www.meetup.com/ai4all-vienna",
+   "https://www.meetup.com/en-au/vienna-data-science-group-meetup/",
+   "https://www.meetup.com/Vienna-Deep-Learning-Meetup",
+   "https://at.linkedin.com/in/sergej-beck-8a0143226",
+   "https://vienna.aitinkerers.org/p/ai-tinkerers-vienna-icml-edition",
+   "https://globalai.community/chapters/vienna/",
+   "https://luma.com/discover/vienna/ai",
+   "https://luma.com/vienna-ai-engineering",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.meetup.com/topics/artificial-intelligence-programming/at/",
+   "https://www.meetup.com/practicalaiacademy/",
+   "https://globalai.community/chapters/vienna/events/ai-community-day-vienna",
+   "https://globalai.community/e/0p3rwvzu",
+   "https://www.meetup.com/ai-coffee/events/311958884",
+   "https://www.meetup.com/topics/learning-strategies/at/",
+   "https://caiml.dbai.tuwien.ac.at/events"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

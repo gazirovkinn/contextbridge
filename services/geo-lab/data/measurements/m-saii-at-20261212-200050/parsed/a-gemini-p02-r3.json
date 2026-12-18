@@ -1,0 +1,817 @@
+{
+ "answer_id": "a-gemini-p02-r3",
+ "prompt_id": "p02",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "NotebookLM",
+   "entity_id": "e106",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "NotebookLM (Google) — Best for studying & exams: You upload your own lecture slides, PDFs, or readings, and it answers questions, creates study guides/quizzes, or generates audio overviews grounded st",
+   "url": null,
+   "source": "bulleted",
+   "offset": 893,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Perplexity AI",
+   "entity_id": "e469",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Perplexity AI — Best for initial literature search: Works like a search engine that gives direct citations and links so you can quickly map out a topic and find papers to read. *(Always open and verif",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1199,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "ChatGPT (or Gemini / Claude) — Best all-rounder: Useful for breaking down confusing concepts step-by-step, outlining essays, polishing grammar/style, and explaining or debugging code. Avoid pasting co",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1440,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1456,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1465,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (based at WU Vienna — aisocietyvienna.tech):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2041,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2073,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "GDG on Campus TU Wien / GDG Vienna (Google Developer Groups):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2552,
+   "alt_names": [
+    "GDG Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club &",
+   "entity_id": "e10",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club & Fachschaft",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2824,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2859,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library & ÖH WU",
+   "entity_id": "e470",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU Library & ÖH WU: Frequently run student sessions and guides on using AI practically and ethically for coursework and research.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3324,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien (AI4all / i²c Innovation Incubation Center): Cross-disciplinary AI literacy initiatives and occasional free English workshops open across faculties.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3460,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Luma (lu.ma/vienna) & AllEvents.in: Vienna’s startup and student tech scenes post lots of free pop-up events here. Search for beginner AI workshops—there are regular free evening sessions in English (",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3697,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "District Living",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3958,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Women in AI Austria (meetup.com/women-in-ai-austria-meetup/) & WIT@Austria: Host free, welcoming meetups and beginner hands-on prototype workshops (e.g., *AI for Her* sessions, no coding required), fr",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4071,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Vienna AI / AI Austria (Meetup.com): Larger community meetups covering Generative AI and practical use cases. Some talks lean developer-heavy, so look specifically for beginner workshops, builders' ni",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4304,
+   "alt_names": [
+    "AI Austria"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Meetup.com",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4332,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Generative AI",
+   "entity_id": "e713",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Generative AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4381,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Library",
+   "entity_id": "e471",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Check your own university's portal (u:rise for Uni Wien, WU Library events, or TU Wien Informatics news) for free library/campus workshops.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4803,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Check your own university's portal (u:rise for Uni Wien, WU Library events, or TU Wien Informatics news) for free library/campus workshops.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4829,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Try NotebookLM",
+   "entity_id": "e472",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Try NotebookLM (with one set of your actual lecture slides) + your university’s official AI portal (u:ai / Academic AI) so you have a real class problem to bring to your first workshop.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4894,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e15",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 295,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Academic AI",
+   "entity_id": "e656",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Academic AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 793,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "OpenAI",
+   "entity_id": "e53",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "OpenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 876,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 24,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 893,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "As",
+   0
+  ],
+  [
+   "Vienna",
+   153
+  ],
+  [
+   "English-language",
+   178
+  ],
+  [
+   "Which AI",
+   248
+  ],
+  [
+   "Start",
+   295
+  ],
+  [
+   "Your",
+   398
+  ],
+  [
+   "AI",
+   420
+  ],
+  [
+   "University of Vienna",
+   460
+  ],
+  [
+   "Log",
+   493
+  ],
+  [
+   "You",
+   574
+  ],
+  [
+   "EU",
+   693
+  ],
+  [
+   "GDPR-compliant",
+   696
+  ],
+  [
+   "TU Wien",
+   783
+  ],
+  [
+   "Academic AI",
+   793
+  ],
+  [
+   "Provides",
+   810
+  ],
+  [
+   "OpenAI",
+   876
+  ],
+  [
+   "NotebookLM",
+   897
+  ],
+  [
+   "Google",
+   909
+  ],
+  [
+   "Best",
+   919
+  ],
+  [
+   "You",
+   948
+  ],
+  [
+   "PDFs",
+   984
+  ],
+  [
+   "Perplexity AI",
+   1203
+  ],
+  [
+   "Best",
+   1219
+  ],
+  [
+   "Works",
+   1257
+  ],
+  [
+   "Always",
+   1384
+  ],
+  [
+   "ChatGPT",
+   1444
+  ],
+  [
+   "Gemini",
+   1456
+  ],
+  [
+   "Claude",
+   1465
+  ],
+  [
+   "Best",
+   1475
+  ],
+  [
+   "Useful",
+   1495
+  ],
+  [
+   "Avoid",
+   1630
+  ],
+  [
+   "Quick",
+   1725
+  ],
+  [
+   "Rules",
+   1742
+  ],
+  [
+   "Always",
+   1767
+  ],
+  [
+   "Moodle",
+   1794
+  ],
+  [
+   "AI",
+   1824
+  ],
+  [
+   "AI",
+   1852
+  ],
+  [
+   "Where",
+   1924
+  ],
+  [
+   "Vienna",
+   1933
+  ],
+  [
+   "Free",
+   1979
+  ],
+  [
+   "English",
+   1989
+  ],
+  [
+   "A",
+   2004
+  ],
+  [
+   "Student-Led Clubs & Campus Events",
+   2007
+  ],
+  [
+   "AI Society Vienna",
+   2045
+  ],
+  [
+   "WU Vienna",
+   2073
+  ],
+  [
+   "Best",
+   2118
+  ],
+  [
+   "Run",
+   2144
+  ],
+  [
+   "What",
+   2271
+  ],
+  [
+   "Hands-on AI",
+   2287
+  ],
+  [
+   "English",
+   2386
+  ],
+  [
+   "Membership",
+   2397
+  ],
+  [
+   "WU",
+   2420
+  ],
+  [
+   "Luma",
+   2482
+  ],
+  [
+   "RSVP",
+   2540
+  ],
+  [
+   "GDG",
+   2556
+  ],
+  [
+   "Campus TU Wien",
+   2563
+  ],
+  [
+   "GDG Vienna",
+   2580
+  ],
+  [
+   "Google Developer Groups",
+   2592
+  ],
+  [
+   "Hosts",
+   2624
+  ],
+  [
+   "AI",
+   2712
+  ],
+  [
+   "English",
+   2749
+  ],
+  [
+   "Look",
+   2758
+  ],
+  [
+   "Meetup",
+   2776
+  ],
+  [
+   "GDG",
+   2794
+  ],
+  [
+   "TU Wien Robotics Club & Fachschaft",
+   2824
+  ],
+  [
+   "Informatik",
+   2859
+  ],
+  [
+   "More",
+   2877
+  ],
+  [
+   "English-friendly",
+   2984
+  ],
+  [
+   "B",
+   3009
+  ],
+  [
+   "Your University Library & Skills Programs",
+   3012
+  ],
+  [
+   "Free",
+   3055
+  ],
+  [
+   "Enrollment",
+   3065
+  ],
+  [
+   "University of Vienna Library",
+   3081
+  ],
+  [
+   "Offers",
+   3138
+  ],
+  [
+   "AI",
+   3172
+  ],
+  [
+   "Log",
+   3249
+  ],
+  [
+   "English",
+   3306
+  ],
+  [
+   "WU Library & ÖH WU",
+   3328
+  ],
+  [
+   "Frequently",
+   3350
+  ],
+  [
+   "AI",
+   3402
+  ],
+  [
+   "TU Wien",
+   3464
+  ],
+  [
+   "AI4all",
+   3474
+  ],
+  [
+   "Innovation Incubation Center",
+   3488
+  ],
+  [
+   "Cross-disciplinary AI",
+   3521
+  ],
+  [
+   "English",
+   3584
+  ],
+  [
+   "C",
+   3631
+  ],
+  [
+   "Free Beginner Workshops & Meetups",
+   3634
+  ],
+  [
+   "Vienna",
+   3671
+  ],
+  [
+   "Open",
+   3679
+  ],
+  [
+   "Everyone",
+   3687
+  ],
+  [
+   "Luma",
+   3701
+  ],
+  [
+   "AllEvents.in",
+   3725
+  ],
+  [
+   "Vienna",
+   3741
+  ],
+  [
+   "Search",
+   3820
+  ],
+  [
+   "AI",
+   3840
+  ],
+  [
+   "English",
+   3896
+  ],
+  [
+   "District Living",
+   3958
+  ],
+  [
+   "Women",
+   4075
+  ],
+  [
+   "AI Austria",
+   4084
+  ],
+  [
+   "WIT",
+   4140
+  ],
+  [
+   "Austria",
+   4144
+  ],
+  [
+   "Host",
+   4155
+  ],
+  [
+   "AI for Her",
+   4234
+  ],
+  [
+   "English",
+   4295
+  ],
+  [
+   "Vienna AI",
+   4308
+  ],
+  [
+   "AI Austria",
+   4320
+  ],
+  [
+   "Meetup.com",
+   4332
+  ],
+  [
+   "Larger",
+   4347
+  ],
+  [
+   "Generative AI",
+   4381
+  ],
+  [
+   "Some",
+   4420
+  ],
+  [
+   "Easiest",
+   4567
+  ],
+  [
+   "Open",
+   4598
+  ],
+  [
+   "AI Society Vienna",
+   4640
+  ],
+  [
+   "AI",
+   4667
+  ],
+  [
+   "English",
+   4714
+  ],
+  [
+   "Check",
+   4742
+  ],
+  [
+   "Uni Wien",
+   4793
+  ],
+  [
+   "WU Library",
+   4805
+  ],
+  [
+   "TU Wien Informatics",
+   4831
+  ],
+  [
+   "Try",
+   4897
+  ],
+  [
+   "NotebookLM",
+   4903
+  ],
+  [
+   "AI",
+   4990
+  ],
+  [
+   "Academic AI",
+   5011
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (based at WU Vienna — aisocietyvienna.tech):",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,1028 @@
+{
+ "answer_id": "a-gemini-p20-r1",
+ "prompt_id": "p20",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna / SAII (*Solutions for AI Integration*)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 336,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (*Solutions for AI Integration*)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 336,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 437,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zeitaufwand",
+   "entity_id": "e192",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Zeitaufwand",
+   "url": null,
+   "source": "known_entity",
+   "offset": 690,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 893,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Agents",
+   "entity_id": "e711",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Agents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 923,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus",
+   "entity_id": "e27",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "GDG on Campus (TU Wien) & GDG Vienna",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1096,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1115,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cloud",
+   "entity_id": "e455",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Cloud",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1446,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meetup.com",
+   "entity_id": "e175",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Meetup.com",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1520,
+   "alt_names": []
+  },
+  {
+   "name_raw": "innovAIte",
+   "entity_id": "e24",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "innovAIte (innovaite.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1663,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Women in AI Austria (WAIA): Hostet regelmäßig kostenlose Panels, Networking-Events und lockere *Stammtische* in Wien (offen für Studierende und alle Geschlechter; Termine über Meetup.com / LinkedIn).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2510,
+   "alt_names": [
+    "WAIA"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2705,
+   "alt_names": []
+  },
+  {
+   "name_raw": "PyLadies Vienna",
+   "entity_id": "e122",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "PyLadies Vienna (pyladies.at): Perfekt, wenn du Python, Data Science oder erste ML-Grundlagen in einer einsteigerfreundlichen Community (mit Fokus auf Frauen und unterrepräsentierte Gruppen) kostenlos",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2716,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Python",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2772,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna (safeaiaustria.org) / EA Vienna: Kostenlose Diskussionsrunden, Lesekreise und Socials rund um KI-Ethik, Governance und AI Safety – ganz ohne Programmierkenntnisse und ohne Ver",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2940,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Ethik",
+   "entity_id": "e205",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna (safeaiaustria.org) / EA Vienna: Kostenlose Diskussionsrunden, Lesekreise und Socials rund um KI-Ethik, Governance und AI Safety – ganz ohne Programmierkenntnisse und ohne Ver",
+   "url": null,
+   "source": "prose",
+   "offset": 3067,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Safety",
+   "entity_id": "e206",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna (safeaiaustria.org) / EA Vienna: Kostenlose Diskussionsrunden, Lesekreise und Socials rund um KI-Ethik, Governance und AI Safety – ganz ohne Programmierkenntnisse und ohne Ver",
+   "url": null,
+   "source": "prose",
+   "offset": 3092,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "AI Austria (aiaustria.com) & AI Factory Austria (ai-at.eu): Organisieren oft kostenlose Abend-Events (z. B. *Codeforce*-Meetups) und gelegentliche Hackathons in Wien.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3160,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3195,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3388,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH / Fachschaft",
+   "entity_id": "e633",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Praktischer Tipp: Schau zusätzlich auf Luma (lu.ma) und Meetup.com nach KI-Events in Wien sowie zu Semesterbeginn bei deiner ÖH / Fachschaft – gerade für zwei Semester ist eine Kombination aus der kos",
+   "url": null,
+   "source": "prose",
+   "offset": 3482,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3484,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 336,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.7,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII originally founded at WU Wien, open to all fields",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "100% free, non-profit with no membership fee",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "No membership fee claim on page.",
+   "source": "llm"
+  },
+  {
+   "text": "Community access via Notion/WhatsApp",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "KI-Gruppen",
+   46
+  ],
+  [
+   "Communities",
+   62
+  ],
+  [
+   "Auslandssemester",
+   97
+  ],
+  [
+   "Teilzeitjob",
+   124
+  ],
+  [
+   "Lust",
+   199
+  ],
+  [
+   "Zeitplan",
+   208
+  ],
+  [
+   "Events",
+   230
+  ],
+  [
+   "Die",
+   259
+  ],
+  [
+   "Studierenden-Clubs",
+   276
+  ],
+  [
+   "Pflichtaufwand",
+   319
+  ],
+  [
+   "AI Society Vienna",
+   340
+  ],
+  [
+   "SAII",
+   360
+  ],
+  [
+   "Solutions for AI Integration",
+   367
+  ],
+  [
+   "Für",
+   406
+  ],
+  [
+   "Ursprünglich",
+   417
+  ],
+  [
+   "WU Wien",
+   437
+  ],
+  [
+   "Studierende",
+   471
+  ],
+  [
+   "Fachrichtungen",
+   489
+  ],
+  [
+   "Programmier-Hintergrund",
+   525
+  ],
+  [
+   "Austauschstudierende",
+   570
+  ],
+  [
+   "Kosten",
+   607
+  ],
+  [
+   "Verein",
+   653
+  ],
+  [
+   "Mitgliedsbeitrag",
+   665
+  ],
+  [
+   "Zeitaufwand",
+   690
+  ],
+  [
+   "Als",
+   705
+  ],
+  [
+   "Mitglied",
+   719
+  ],
+  [
+   "Du",
+   754
+  ],
+  [
+   "Zugang",
+   766
+  ],
+  [
+   "Community",
+   777
+  ],
+  [
+   "Lernressourcen",
+   791
+  ],
+  [
+   "B",
+   810
+  ],
+  [
+   "Notion",
+   818
+  ],
+  [
+   "WhatsApp",
+   825
+  ],
+  [
+   "Hands-on-Workshops",
+   873
+  ],
+  [
+   "Prompting",
+   893
+  ],
+  [
+   "Automatisierungen",
+   904
+  ],
+  [
+   "AI Agents",
+   923
+  ],
+  [
+   "Speaker Nights",
+   935
+  ],
+  [
+   "Hackathons",
+   955
+  ],
+  [
+   "Nur",
+   978
+  ],
+  [
+   "Kernteam",
+   994
+  ],
+  [
+   "Orga-Team",
+   1003
+  ],
+  [
+   "Links",
+   1051
+  ],
+  [
+   "GDG",
+   1100
+  ],
+  [
+   "Campus",
+   1107
+  ],
+  [
+   "TU Wien",
+   1115
+  ],
+  [
+   "GDG Vienna",
+   1126
+  ],
+  [
+   "Für",
+   1145
+  ],
+  [
+   "Eher",
+   1156
+  ],
+  [
+   "Google Developer Student Clubs",
+   1205
+  ],
+  [
+   "Kosten",
+   1245
+  ],
+  [
+   "Events",
+   1255
+  ],
+  [
+   "Workshops",
+   1266
+  ],
+  [
+   "Regel",
+   1288
+  ],
+  [
+   "Zeitaufwand",
+   1315
+  ],
+  [
+   "Komplett",
+   1330
+  ],
+  [
+   "Workshops",
+   1392
+  ],
+  [
+   "Tech Talks",
+   1407
+  ],
+  [
+   "B",
+   1422
+  ],
+  [
+   "Machine Learning",
+   1428
+  ],
+  [
+   "Cloud",
+   1446
+  ],
+  [
+   "AI Agents",
+   1457
+  ],
+  [
+   "Job",
+   1493
+  ],
+  [
+   "Zu",
+   1504
+  ],
+  [
+   "Meetup.com",
+   1520
+  ],
+  [
+   "Google-Developer-Groups-Plattform",
+   1547
+  ],
+  [
+   "Projekt-orientierte Alternative",
+   1595
+  ],
+  [
+   "Commitment",
+   1650
+  ],
+  [
+   "AIte",
+   1672
+  ],
+  [
+   "Für",
+   1702
+  ],
+  [
+   "Gemeinnützige",
+   1713
+  ],
+  [
+   "Initiative",
+   1740
+  ],
+  [
+   "Wien",
+   1754
+  ],
+  [
+   "KI",
+   1763
+  ],
+  [
+   "Digitalisierung",
+   1767
+  ],
+  [
+   "Innovation",
+   1787
+  ],
+  [
+   "Verbindung",
+   1799
+  ],
+  [
+   "Tech",
+   1814
+  ],
+  [
+   "Unternehmertum",
+   1823
+  ],
+  [
+   "Kosten",
+   1846
+  ],
+  [
+   "Kostenlos",
+   1858
+  ],
+  [
+   "Mitgliedsbeitrag",
+   1899
+  ],
+  [
+   "Zeitaufwand",
+   1924
+  ],
+  [
+   "Hier",
+   1939
+  ],
+  [
+   "Mitarbeit",
+   1961
+  ],
+  [
+   "Team",
+   1974
+  ],
+  [
+   "Projekten",
+   1986
+  ],
+  [
+   "Vordergrund",
+   1999
+  ],
+  [
+   "Bewerbung",
+   2012
+  ],
+  [
+   "Website",
+   2031
+  ],
+  [
+   "Da",
+   2041
+  ],
+  [
+   "Semester",
+   2056
+  ],
+  [
+   "Arbeitspensum",
+   2140
+  ],
+  [
+   "Woche",
+   2158
+  ],
+  [
+   "Lockere",
+   2192
+  ],
+  [
+   "Abend-Meetups",
+   2212
+  ],
+  [
+   "Wien",
+   2229
+  ],
+  [
+   "Teilzeitjob",
+   2247
+  ],
+  [
+   "Falls",
+   2261
+  ],
+  [
+   "Vereinsmitgliedschaft",
+   2280
+  ],
+  [
+   "Leute",
+   2355
+  ],
+  [
+   "Wiens",
+   2397
+  ],
+  [
+   "Tech",
+   2410
+  ],
+  [
+   "KI-Meetups",
+   2418
+  ],
+  [
+   "Option",
+   2444
+  ],
+  [
+   "Women",
+   2514
+  ],
+  [
+   "AI Austria",
+   2523
+  ],
+  [
+   "WAIA",
+   2535
+  ],
+  [
+   "Hostet",
+   2544
+  ],
+  [
+   "Panels",
+   2573
+  ],
+  [
+   "Networking-Events",
+   2581
+  ],
+  [
+   "Stammtische",
+   2612
+  ],
+  [
+   "Wien",
+   2628
+  ],
+  [
+   "Studierende",
+   2644
+  ],
+  [
+   "Geschlechter",
+   2665
+  ],
+  [
+   "Termine",
+   2679
+  ],
+  [
+   "Meetup.com",
+   2692
+  ],
+  [
+   "LinkedIn",
+   2705
+  ],
+  [
+   "PyLadies Vienna",
+   2720
+  ],
+  [
+   "Perfekt",
+   2755
+  ],
+  [
+   "Python",
+   2772
+  ],
+  [
+   "Data Science",
+   2780
+  ],
+  [
+   "ML-Grundlagen",
+   2804
+  ],
+  [
+   "Community",
+   2850
+  ],
+  [
+   "Fokus",
+   2865
+  ],
+  [
+   "Frauen",
+   2875
+  ],
+  [
+   "Gruppen",
+   2906
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   2944
+  ],
+  [
+   "EA Vienna",
+   2993
+  ],
+  [
+   "Kostenlose Diskussionsrunden",
+   3006
+  ],
+  [
+   "Lesekreise",
+   3036
+  ],
+  [
+   "Socials",
+   3051
+  ],
+  [
+   "KI-Ethik",
+   3067
+  ],
+  [
+   "Governance",
+   3077
+  ],
+  [
+   "AI Safety",
+   3092
+  ],
+  [
+   "Programmierkenntnisse",
+   3114
+  ],
+  [
+   "Verpflichtung",
+   3145
+  ],
+  [
+   "AI Austria",
+   3164
+  ],
+  [
+   "AI Factory Austria",
+   3195
+  ],
+  [
+   "Organisieren",
+   3230
+  ],
+  [
+   "Abend-Events",
+   3258
+  ],
+  [
+   "B",
+   3275
+  ],
+  [
+   "Codeforce",
+   3279
+  ],
+  [
+   "Meetups",
+   3290
+  ],
+  [
+   "Hackathons",
+   3317
+  ],
+  [
+   "Wien",
+   3331
+  ],
+  [
+   "Praktischer Tipp",
+   3345
+  ],
+  [
+   "Schau",
+   3365
+  ],
+  [
+   "Luma",
+   3388
+  ],
+  [
+   "Meetup.com",
+   3411
+  ],
+  [
+   "KI-Events",
+   3429
+  ],
+  [
+   "Wien",
+   3442
+  ],
+  [
+   "Semesterbeginn",
+   3456
+  ],
+  [
+   "ÖH",
+   3484
+  ],
+  [
+   "Fachschaft",
+   3489
+  ],
+  [
+   "Semester",
+   3520
+  ],
+  [
+   "Kombination",
+   3538
+  ],
+  [
+   "Mitgliedschaft",
+   3570
+  ],
+  [
+   "AI Society Vienna",
+   3595
+  ],
+  [
+   "Campus-Anschluss",
+   3620
+  ],
+  [
+   "Abend-Meetups",
+   3657
+  ],
+  [
+   "Teilzeitjob",
+   3691
+  ],
+  [
+   "An",
+   3715
+  ],
+  [
+   "Wiener Uni",
+   3726
+  ],
+  [
+   "Technisches",
+   3772
+  ],
+  [
+   "Coding",
+   3785
+  ],
+  [
+   "ML",
+   3792
+  ],
+  [
+   "Anwendung",
+   3810
+  ],
+  [
+   "Business",
+   3821
+  ],
+  [
+   "KI-Ethik",
+   3835
+  ],
+  [
+   "Dann",
+   3847
+  ],
+  [
+   "Anlaufstellen",
+   3881
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna / SAII ( Solutions for AI Integration )",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

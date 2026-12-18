@@ -1,0 +1,577 @@
+{
+ "answer_id": "a-claude-cli-p20-r2",
+ "prompt_id": "p20",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e27",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "GDG on Campus TU Wien: Das ist die Studierendengruppe an der TU Wien, die am ehesten passt. Sie dreht sich um Technik allgemein, nicht nur um KI. Du trittst über „Join us“ bei und bekommst dann die Ev",
+   "url": "https://gdg.community.dev/gdg-on-campus-vienna-university-of-technology",
+   "source": "bulleted",
+   "offset": 374,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Campus TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 391,
+   "alt_names": []
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "START Vienna: Das ist eine studentische Non-Profit-Initiative. Das Hackathon im Juni 2026 war kostenlos, ist aber schon vorbei. Schau, ob es neue Events gibt.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 702,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Offene Communities",
+   "entity_id": "e334",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Offene Communities",
+   "url": null,
+   "source": "known_entity",
+   "offset": 906,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna School of AI",
+   "entity_id": "e99",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Vienna School of AI: Sie will KI-Bildung kostenlos anbieten und steht allen offen, die lernen wollen.",
+   "url": "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "source": "bulleted",
+   "offset": 956,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee",
+   "entity_id": "e5",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI & Coffee: Das ist ein lockeres Treffen, bei dem Studierende ausdrücklich willkommen sind. Die WhatsApp-Gruppe gibt es nach dem ersten besuchten Event.",
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+   "source": "bulleted",
+   "offset": 1123,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Governance Exchange Vienna",
+   "entity_id": "e338",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI Governance Exchange Vienna: Die Events sind auf Englisch und kostenlos, die Plätze vor Ort sind aber begrenzt. Das passt, wenn du dich für Regulierung und Ethik von KI interessierst.",
+   "url": "https://www.meetup.com/ai-governance-exchange-vienna/",
+   "source": "bulleted",
+   "offset": 1352,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Global AI Vienna",
+   "entity_id": "e71",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Global AI Vienna und OpenAI Vienna Meetup: Beide sind Meetups für KI-Interessierte. Zu den Kosten stand nichts auf den Seiten.",
+   "url": "https://globalai.community/chapters/vienna/",
+   "source": "bulleted",
+   "offset": 1597,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna Meetup",
+   "entity_id": "e152",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Global AI Vienna und OpenAI Vienna Meetup: Beide sind Meetups für KI-Interessierte. Zu den Kosten stand nichts auf den Seiten.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 1667,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ESN Buddynetwork der TU Wien",
+   "entity_id": "e339",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Das ESN Buddynetwork der TU Wien bringt Austauschstudierende mit Studierenden vor Ort zusammen. Darüber lassen sich Leute für KI-Themen finden.",
+   "url": "https://www.tuwien.at/en/studies/international/incoming-exchange-students/arrival-and-stay/esn-buddynetwork-tu-wien",
+   "source": "bulleted",
+   "offset": 1845,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TUna",
+   "entity_id": "e46",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Die Uni Wien bietet Studierenden mit u:ai ein eigenes KI-Tool an. Du meldest dich mit dem u:account an. Ob es kostenlos ist, geht aus den Quellen nicht hervor. An der TU Wien wird mit TUna ein KI-Assi",
+   "url": "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "source": "bulleted",
+   "offset": 2397,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zeit",
+   "entity_id": "e147",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Zeit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2656,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 374,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://gdg.community.dev/gdg-on-campus-vienna-university-of-technology",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/",
+  "https://www.meetup.com/ai-governance-exchange-vienna/",
+  "https://globalai.community/chapters/vienna/",
+  "https://www.meetup.com/openai-vienna",
+  "https://www.tuwien.at/en/studies/international/incoming-exchange-students/arrival-and-stay/esn-buddynetwork-tu-wien",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+  "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien"
+ ],
+ "cited_domains": [
+  "gdg.community.dev",
+  "meetup.com",
+  "globalai.community",
+  "tuwien.at",
+  "studieren.univie.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Studierendengruppe",
+   21
+  ],
+  [
+   "Austauschstudierende",
+   47
+  ],
+  [
+   "Es",
+   78
+  ],
+  [
+   "Gruppen",
+   106
+  ],
+  [
+   "Teilzeitjob",
+   132
+  ],
+  [
+   "Die",
+   152
+  ],
+  [
+   "Mitgliedschaft",
+   204
+  ],
+  [
+   "Nach",
+   236
+  ],
+  [
+   "Preisen",
+   245
+  ],
+  [
+   "Bitte",
+   285
+  ],
+  [
+   "Seite",
+   324
+  ],
+  [
+   "Studentische Gruppen",
+   351
+  ],
+  [
+   "GDG",
+   377
+  ],
+  [
+   "Campus TU Wien",
+   384
+  ],
+  [
+   "Das",
+   474
+  ],
+  [
+   "Studierendengruppe",
+   486
+  ],
+  [
+   "TU Wien",
+   512
+  ],
+  [
+   "Sie",
+   543
+  ],
+  [
+   "Technik",
+   561
+  ],
+  [
+   "KI",
+   593
+  ],
+  [
+   "Du",
+   597
+  ],
+  [
+   "Join",
+   614
+  ],
+  [
+   "Event-Infos",
+   649
+  ],
+  [
+   "Auf der Seite",
+   662
+  ],
+  [
+   "Gebühren",
+   692
+  ],
+  [
+   "START Vienna",
+   705
+  ],
+  [
+   "Das",
+   758
+  ],
+  [
+   "Non-Profit-Initiative",
+   784
+  ],
+  [
+   "Das Hackathon",
+   807
+  ],
+  [
+   "Juni",
+   824
+  ],
+  [
+   "Schau",
+   872
+  ],
+  [
+   "Events",
+   890
+  ],
+  [
+   "Offene Communities",
+   906
+  ],
+  [
+   "Mitgliedschaft",
+   938
+  ],
+  [
+   "Vienna School of AI",
+   959
+  ],
+  [
+   "Sie",
+   1042
+  ],
+  [
+   "KI-Bildung",
+   1051
+  ],
+  [
+   "AI & Coffee",
+   1126
+  ],
+  [
+   "Das",
+   1211
+  ],
+  [
+   "Treffen",
+   1232
+  ],
+  [
+   "Studierende",
+   1249
+  ],
+  [
+   "Die WhatsApp-Gruppe",
+   1291
+  ],
+  [
+   "Event",
+   1345
+  ],
+  [
+   "AI Governance Exchange Vienna",
+   1355
+  ],
+  [
+   "Die Events",
+   1442
+  ],
+  [
+   "Englisch",
+   1462
+  ],
+  [
+   "Plätze",
+   1490
+  ],
+  [
+   "Ort",
+   1501
+  ],
+  [
+   "Das",
+   1525
+  ],
+  [
+   "Regulierung",
+   1553
+  ],
+  [
+   "Ethik",
+   1569
+  ],
+  [
+   "KI",
+   1579
+  ],
+  [
+   "Global AI Vienna",
+   1600
+  ],
+  [
+   "OpenAI Vienna Meetup",
+   1668
+  ],
+  [
+   "Beide",
+   1729
+  ],
+  [
+   "Meetups",
+   1740
+  ],
+  [
+   "KI-Interessierte",
+   1752
+  ],
+  [
+   "Zu",
+   1770
+  ],
+  [
+   "Kosten",
+   1777
+  ],
+  [
+   "Seiten",
+   1805
+  ],
+  [
+   "Zusätzlich",
+   1816
+  ],
+  [
+   "Das",
+   1841
+  ],
+  [
+   "ESN Buddynetwork der TU Wien",
+   1846
+  ],
+  [
+   "Austauschstudierende",
+   2000
+  ],
+  [
+   "Studierenden",
+   2025
+  ],
+  [
+   "Ort",
+   2042
+  ],
+  [
+   "Darüber",
+   2056
+  ],
+  [
+   "Leute",
+   2076
+  ],
+  [
+   "KI-Themen",
+   2086
+  ],
+  [
+   "Die Uni Wien",
+   2106
+  ],
+  [
+   "Studierenden",
+   2126
+  ],
+  [
+   "KI-Tool",
+   2267
+  ],
+  [
+   "Du",
+   2279
+  ],
+  [
+   "Ob",
+   2317
+  ],
+  [
+   "Quellen",
+   2351
+  ],
+  [
+   "An der TU Wien",
+   2373
+  ],
+  [
+   "TUna",
+   2398
+  ],
+  [
+   "KI-Assistent",
+   2518
+  ],
+  [
+   "Studierende",
+   2535
+  ],
+  [
+   "Mein Tipp",
+   2562
+  ],
+  [
+   "Geh",
+   2575
+  ],
+  [
+   "AI-&-Coffee",
+   2595
+  ],
+  [
+   "Vienna-School-of-AI-Event",
+   2613
+  ],
+  [
+   "Das",
+   2640
+  ],
+  [
+   "Zeit",
+   2656
+  ],
+  [
+   "Verpflichtung",
+   2683
+  ],
+  [
+   "Frag",
+   2711
+  ],
+  [
+   "Fachschaft",
+   2733
+  ],
+  [
+   "Studiengangs",
+   2751
+  ],
+  [
+   "Dort",
+   2770
+  ],
+  [
+   "Lern",
+   2794
+  ],
+  [
+   "Projektgruppen",
+   2805
+  ],
+  [
+   "Wenn",
+   2851
+  ],
+  [
+   "Uni",
+   2881
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

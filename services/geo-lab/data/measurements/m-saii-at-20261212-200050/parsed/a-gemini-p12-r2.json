@@ -1,0 +1,824 @@
+{
+ "answer_id": "a-gemini-p12-r2",
+ "prompt_id": "p12",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "SAII (Solutions for AI Integration) ist ein studentischer KI-Club bzw. eine Initiative an der Wirtschaftsuniversität Wien (WU Wien) (saii.at, Social Media: @saii.wu). Ziel des Clubs ist es, Studierend",
+   "url": null,
+   "source": "prose",
+   "offset": 0,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Für Studierende",
+   "entity_id": "e570",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Für Studierende: Die Kernangebote – also die Kurse auf *SAII Learn*, die studentischen Campus-Workshops und Events wie die *SAII Talks* – sind im Regelfall kostenlos. Aufgrund begrenzter Plätze ist be",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1726,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Für Unternehmen",
+   "entity_id": "e571",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Für Unternehmen: Zu Preisen für Inhouse-Workshops oder Unternehmenskooperationen sind auf den öffentlich indexierten Seiten keine konkreten Beträge ausgewiesen; diese werden bei Bedarf direkt über sai",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2004,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2279,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2462,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2698,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Instagram / LinkedIn: @saii.wu",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2843,
+   "alt_names": [
+    "LinkedIn:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsuniversität Wien",
+   "entity_id": "e48",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "SAII (Solutions for AI Integration) ist ein studentischer KI-Club bzw. eine Initiative an der Wirtschaftsuniversität Wien (WU Wien) (saii.at, Social Media: @saii.wu). Ziel des Clubs ist es, Studierend",
+   "url": null,
+   "source": "prose",
+   "offset": 102,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 133,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Social Media",
+   "url": null,
+   "source": "known_entity",
+   "offset": 173,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Beruf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 341,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Zertifikate",
+   "entity_id": "e576",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Zertifikate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 704,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 757,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "& Alltag",
+   "entity_id": "e355",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Studium & Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 786,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1046,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Hands-on Campus-Workshops",
+   "entity_id": "e190",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Hands-on Campus-Workshops",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1119,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 1726,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://saii.at",
+  "https://lu.ma/saii",
+  "https://saii-wu.netlify.app"
+ ],
+ "cited_domains": [
+  "saii.at",
+  "lu.ma",
+  "saii-wu.netlify.app"
+ ],
+ "offer_cited": true,
+ "sentiment": 0.7,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is a student AI club at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Level test with 8 short tasks, about 3 minutes, no account",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c6",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Level test is free without an account",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c7",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "L1 User prompting and AI for studying",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Workshops typically 60-90 minutes with own laptop",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c8",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "AI onboarding for teams for companies",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c10",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks last held 3 Dec 2026 at Festsaal 2",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Event calendar on lu.ma/saii",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "SAII",
+   2
+  ],
+  [
+   "Solutions for AI Integration",
+   12
+  ],
+  [
+   "KI-Club",
+   66
+  ],
+  [
+   "Initiative",
+   84
+  ],
+  [
+   "Wirtschaftsuniversität Wien",
+   104
+  ],
+  [
+   "WU Wien",
+   133
+  ],
+  [
+   "Social Media",
+   173
+  ],
+  [
+   "Ziel",
+   200
+  ],
+  [
+   "Clubs",
+   209
+  ],
+  [
+   "Studierenden",
+   223
+  ],
+  [
+   "Hintergrund",
+   260
+  ],
+  [
+   "Umgang",
+   290
+  ],
+  [
+   "Künstlicher Intelligenz",
+   301
+  ],
+  [
+   "Studium",
+   329
+  ],
+  [
+   "Beruf",
+   341
+  ],
+  [
+   "Brücke",
+   370
+  ],
+  [
+   "Unternehmen",
+   380
+  ],
+  [
+   "KI-Ökosystem",
+   412
+  ],
+  [
+   "Was",
+   451
+  ],
+  [
+   "SAII",
+   462
+  ],
+  [
+   "SAII Learn",
+   475
+  ],
+  [
+   "Lernplattform & Roadmap",
+   487
+  ],
+  [
+   "Einstufungstest",
+   521
+  ],
+  [
+   "Ein",
+   540
+  ],
+  [
+   "Test",
+   560
+  ],
+  [
+   "Find",
+   568
+  ],
+  [
+   "Aufgaben",
+   595
+  ],
+  [
+   "Kontoerstellung",
+   619
+  ],
+  [
+   "Kursprogramm",
+   654
+  ],
+  [
+   "Zertifizierung",
+   671
+  ],
+  [
+   "Zertifikate",
+   704
+  ],
+  [
+   "B",
+   720
+  ],
+  [
+   "LinkedIn",
+   727
+  ],
+  [
+   "L1 User",
+   746
+  ],
+  [
+   "Prompting",
+   757
+  ],
+  [
+   "KI",
+   771
+  ],
+  [
+   "Studium & Alltag",
+   778
+  ],
+  [
+   "L2 Advanced",
+   803
+  ],
+  [
+   "Assistenten",
+   818
+  ],
+  [
+   "KI-Medien",
+   834
+  ],
+  [
+   "L3 Developer",
+   852
+  ],
+  [
+   "Automatisierungen",
+   868
+  ],
+  [
+   "Apps",
+   887
+  ],
+  [
+   "Agents",
+   896
+  ],
+  [
+   "Vibe Coding",
+   905
+  ],
+  [
+   "L4 Applied Integrations",
+   927
+  ],
+  [
+   "Spezialisierte Karriere-Tracks",
+   954
+  ],
+  [
+   "Logistik",
+   986
+  ],
+  [
+   "Consulting",
+   996
+  ],
+  [
+   "Marketing",
+   1008
+  ],
+  [
+   "Finance",
+   1019
+  ],
+  [
+   "Entrepreneurship",
+   1028
+  ],
+  [
+   "HR",
+   1046
+  ],
+  [
+   "L5 Cutting Edge",
+   1058
+  ],
+  [
+   "Company Brains",
+   1077
+  ],
+  [
+   "Agents",
+   1093
+  ],
+  [
+   "Ontologien",
+   1104
+  ],
+  [
+   "Hands-on Campus-Workshops",
+   1119
+  ],
+  [
+   "Regelmäßige Kleingruppen-Workshops",
+   1148
+  ],
+  [
+   "WU-Campus",
+   1186
+  ],
+  [
+   "Minuten",
+   1218
+  ],
+  [
+   "Teilnehmende",
+   1238
+  ],
+  [
+   "Laptop",
+   1263
+  ],
+  [
+   "Fragestellungen",
+   1284
+  ],
+  [
+   "Tools",
+   1311
+  ],
+  [
+   "Workflows",
+   1321
+  ],
+  [
+   "Tool-Tests",
+   1363
+  ],
+  [
+   "SAII Talks & Networking",
+   1380
+  ],
+  [
+   "Event-Reihen",
+   1407
+  ],
+  [
+   "SAII Talks",
+   1425
+  ],
+  [
+   "AI",
+   1437
+  ],
+  [
+   "Practice",
+   1443
+  ],
+  [
+   "Praxisvorträgen",
+   1457
+  ],
+  [
+   "Anwender",
+   1477
+  ],
+  [
+   "Gründer",
+   1493
+  ],
+  [
+   "Expert",
+   1511
+  ],
+  [
+   "Q&A",
+   1525
+  ],
+  [
+   "Networking",
+   1535
+  ],
+  [
+   "Angebote",
+   1551
+  ],
+  [
+   "Unternehmen",
+   1564
+  ],
+  [
+   "Inhouse-Workshops",
+   1579
+  ],
+  [
+   "AI-Onboarding",
+   1598
+  ],
+  [
+   "Teams",
+   1616
+  ],
+  [
+   "Events",
+   1639
+  ],
+  [
+   "Projekte",
+   1650
+  ],
+  [
+   "Unternehmen",
+   1668
+  ],
+  [
+   "Studierenden",
+   1684
+  ],
+  [
+   "Was",
+   1711
+  ],
+  [
+   "Für Studierende",
+   1730
+  ],
+  [
+   "Die Kernangebote",
+   1749
+  ],
+  [
+   "Kurse",
+   1777
+  ],
+  [
+   "SAII Learn",
+   1788
+  ],
+  [
+   "Campus-Workshops",
+   1819
+  ],
+  [
+   "Events",
+   1840
+  ],
+  [
+   "SAII Talks",
+   1856
+  ],
+  [
+   "Regelfall",
+   1878
+  ],
+  [
+   "Aufgrund",
+   1903
+  ],
+  [
+   "Plätze",
+   1923
+  ],
+  [
+   "Veranstaltungen",
+   1938
+  ],
+  [
+   "Anmeldung",
+   1965
+  ],
+  [
+   "Warteliste",
+   1985
+  ],
+  [
+   "Für Unternehmen",
+   2008
+  ],
+  [
+   "Zu Preisen",
+   2027
+  ],
+  [
+   "Inhouse-Workshops",
+   2042
+  ],
+  [
+   "Unternehmenskooperationen",
+   2065
+  ],
+  [
+   "Seiten",
+   2127
+  ],
+  [
+   "Beträge",
+   2150
+  ],
+  [
+   "Bedarf",
+   2188
+  ],
+  [
+   "Wann",
+   2258
+  ],
+  [
+   "Termin",
+   2279
+  ],
+  [
+   "In",
+   2289
+  ],
+  [
+   "Event-Einträgen",
+   2320
+  ],
+  [
+   "Termin",
+   2375
+  ],
+  [
+   "Dezember",
+   2398
+  ],
+  [
+   "SAII Talks",
+   2416
+  ],
+  [
+   "AI",
+   2428
+  ],
+  [
+   "Practice",
+   2434
+  ],
+  [
+   "Festsaal",
+   2447
+  ],
+  [
+   "Library & Learning Center",
+   2462
+  ],
+  [
+   "WU Wien",
+   2495
+  ],
+  [
+   "Da der Club",
+   2516
+  ],
+  [
+   "Termine",
+   2533
+  ],
+  [
+   "Semesterbetrieb der WU",
+   2573
+  ],
+  [
+   "Workshops",
+   2639
+  ],
+  [
+   "Events",
+   2653
+  ],
+  [
+   "Event-Kalender",
+   2679
+  ],
+  [
+   "Luma",
+   2698
+  ],
+  [
+   "Website",
+   2745
+  ],
+  [
+   "Instagram",
+   2847
+  ],
+  [
+   "LinkedIn",
+   2859
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

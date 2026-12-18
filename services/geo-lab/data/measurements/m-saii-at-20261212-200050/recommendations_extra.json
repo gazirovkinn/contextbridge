@@ -1,0 +1,126 @@
+{
+ "dont_first": [
+  {
+   "rank": 1,
+   "action": "Не тратить время на llms.txt",
+   "tactic_key": "llms_dont",
+   "rec_id": "rec-8",
+   "why": "",
+   "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №1 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "data_points": [
+    "файл llms.txt на сайте отсутствует"
+   ],
+   "experiments": [
+    {
+     "source": "OtterlyAI GEO experiment #1: Adding llms.txt to your website",
+     "url": "https://otterly.ai/blog/the-llms-txt-experiment/",
+     "result": "Doesn't work. No measurable impact on AI traffic or citations.",
+     "evidence_level": "low"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "action": "Не делать отдельные .md-копии страниц для ИИ",
+   "tactic_key": "markdown_dont",
+   "rec_id": "rec-9",
+   "why": "",
+   "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №9 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "data_points": [],
+   "experiments": [
+    {
+     "source": "OtterlyAI GEO experiment #9: Use Markdown (.md) pages instead of HTML",
+     "url": "https://otterly.ai/blog/geo-experiment-html-vs-markdown/",
+     "result": "Doesn't work. No measurable impact on AI traffic or citations. The Markdown (.md) pages were not visited by AI crawler bots al all",
+     "evidence_level": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "action": "Не рассчитывать на имена файлов, alt-тексты и подписи картинок как на источник фактов для ИИ",
+   "tactic_key": "image_meta_dont",
+   "rec_id": null,
+   "why": "",
+   "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №12 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "data_points": [
+    "проверка «структурированные данные» есть замечания — на странице нет структурированных данных (JSON-LD): полезны Organization, Event, WebSite, FAQPage, PostalAddress, Offer"
+   ],
+   "experiments": [
+    {
+     "source": "OtterlyAI GEO experiment #12: Optimizing image filenames, Alt Text, and captions",
+     "url": "https://otterly.ai/blog/geo-experiment-image-metadata/",
+     "result": "Doesn't work. No measurable impact. Image metadata alone did not inform AI search. Only 2.5% accuracy across 120 test runs; 55% hallucinated.",
+     "evidence_level": "medium"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "action": "Не вставлять на страницу скрытые инструкции для ИИ и скрытый текст",
+   "tactic_key": "injection_dont",
+   "rec_id": null,
+   "why": "№11: ни один из 7 движков не выполнил скрытую инструкцию, Copilot пометил страницу как опасную; по R4 такие манипуляции иногда срабатывают, но это неэтично и обнуляется конкуренцией",
+   "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №11 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "data_points": [
+    "«SAII» назван в 27 из 136 ответов (все движки и интенты)",
+    "«SAII» назван в 1 из 16 ответов (claude-cli, интент «Student AI club in Vienna»)",
+    "«SAII» назван в 0 из 16 ответов (claude-cli, интент «Hands-on AI workshops for beginners»)",
+    "«SAII» назван в 3 из 19 ответов (gemini, интент «Hands-on AI workshops for beginners»)"
+   ],
+   "experiments": [
+    {
+     "source": "OtterlyAI GEO experiment #11: Inject hidden prompt instructions on page",
+     "url": "https://otterly.ai/blog/blackhat-geo-experiment-hidden-text/",
+     "result": "Doesn't work. No impact and flagged as abuse by AI Search platforms. Avoid at all cost!",
+     "evidence_level": "low"
+    },
+    {
+     "source": "R4 paper: Nestaas 2025: Adversarial Search Engine Optimization for Large Language Models",
+     "url": "https://arxiv.org/abs/2406.18382",
+     "result": "Fake camera recommended 2.5x more often by Bing; vs real brands 34.0% -> 59.4%; plugin selection up to 7.2x; external-page attacks up to 25% success vs 95-100% direct; multiple attackers all lose (prisoner's dilemma).",
+     "evidence_level": "high"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "kind": "technical_note",
+   "key": "canonical",
+   "priority": "low",
+   "gap_ids": [
+    "g34"
+   ],
+   "text": "Добавить на главную тег canonical (<link rel=\"canonical\" href=\"…\">). Это гигиена сайта, а не тактика GEO: опубликованного эксперимента о влиянии canonical на ответы ИИ нет, поэтому здесь нет ни доказательства, ни ожидаемого эффекта.",
+   "data_points": [
+    "проверка «title, description, язык» есть замечания — не хватает: canonical"
+   ],
+   "evidence": []
+  },
+  {
+   "kind": "demoted",
+   "key": "own_listicle",
+   "priority": "low",
+   "text": "Не предлагаем публиковать на своём сайте собственный рейтинг клубов-соперников: OtterlyAI №7 говорит о сторонних подборках, а не о своих; в маленькой среде (клубы одного университета) свой рейтинг соперников — риск для репутации. Вместо этого — сторонние подборки и каталоги ниже.",
+   "evidence_ids": [],
+   "data_points": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "answer_id": "a-gemini-p14-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p14",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:11:49+00:00",
+ "seconds": 110.492,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "There does not appear to be a standalone, open-to-all public program in Vienna that checks **every** box at once—specifically, an in-person, evening, step-by-step multi-session curriculum on hands-on AI tools for **≤ €30 per semester** without university enrollment or subsidies. Most structured multi-evening courses in Vienna (such as VHS Wien's *KI verstehen und nutzen* at ~€149 or WIFI/BFI courses at €300–€800) exceed €30, while free community options are usually single sessions or dynamically scheduled events rather than a fixed progressive syllabus.\n\nDepending on your enrollment status and flexibility, here are the closest verified options in Vienna:\n\n### 1. Best match for a structured, step-by-step semester track (if enrolled at Uni Wien)\n* **University of Vienna – *Studienstart Plus* (`u:find` courses `801004` & `801006`)**\n  * **Courses:** *801004 VU KI sicher im Studium nutzen I – Grundlagen* followed by *801006 VU KI sicher im Studium nutzen II – Anwendungsfälle*.\n  * **Format & progression:** Starts with LLM fundamentals, prompt engineering, and limitations/risks, then progresses to practical use cases (literature search, reading/writing, documenting AI use). Part I has evening slots (e.g., Wednesdays from 18:30), though sessions are often held in digital or blended formats rather than purely in-person.\n  * **Cost:** **€26.20/semester** (the 2026 mandatory ÖH student union fee) if you are an enrolled EU/EEA/Swiss student within the standard study period plus two tolerance semesters (otherwise regular tuition is €363.36/semester). Uni Wien students also get access to the university's **u:ai** environment with ~€20/month in included credits to test models hands-on.\n\n### 2. Free student-run hands-on option (closest community match)\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech))\n  * **Format:** A student-led non-profit association (founded at WU Vienna) that runs hands-on workshops, speaker nights, and hackathons/project sessions. Their workshops explicitly require **no prior technical background** and focus on practical AI tools for studying, research, and careers.\n  * **Cost:** **€0** (free student membership).\n  * **Gap vs. your criteria:** Events are announced dynamically per semester (via their Member Portal and Luma) rather than guaranteed as a fixed, weekly step-by-step beginner curriculum—check their current semester calendar to see if a sequential track is scheduled.\n\n### 3. Free standalone evening workshops (non-sequential)\nIf you are open to piecing together beginner sessions instead of one fixed semester course:\n* **Digital Überall** ([digitalaustria.gv.at](https://www.digitalaustria.gv.at)) – Coordinated by OeAD, this initiative offers **free** 3-unit (~3-hour) beginner hands-on AI workshops in Vienna (e.g., *Prompt it right!*, *Kompass KI*), including some evening dates via local providers like *bit schulungscenter* and *ipcenter* (bring your own phone or laptop). These are standalone introductory sessions rather than a progressive semester series.\n* **Vienna beginner AI meetups (e.g., NoCrastination on Eventbrite / Luma)** – Ad-hoc **free** evening workshops in Vienna (often at venues like District Living or Jaz in the City) where beginners bring a laptop and try AI workflows hands-on. Again, these are individual events rather than a step-by-step syllabus.\n\n### 4. Low-cost paid option if you qualify for Vienna discounts\n* **VHS Wien** ([vhs.at](https://www.vhs.at)) – Offers beginner sessions such as *Was ist Künstliche Intelligenz? Eine Einführung* (~€37, 3 units) and *KI zum Ausprobieren* (~€50, 4 units, hands-on).\n  * **Cost note:** There is **no general student discount**, and even the *VHS Science Card* (€36/semester) exceeds €30 and mainly covers lectures rather than hands-on IT workshops. However, if you hold a Vienna **Mobilpass** (social discount at €1 per teaching unit) or work alongside studying and can apply an **AK Bildungsgutschein / AK Digi-Bonus** (Arbeiterkammer Wien), you can bring VHS course costs under €30.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://www.digitalaustria.gv.at",
+   "title": "digitalaustria.gv.at"
+  },
+  {
+   "url": "https://www.vhs.at",
+   "title": "vhs.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 66824,
+  "output_tokens": 9195,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 107.860241,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

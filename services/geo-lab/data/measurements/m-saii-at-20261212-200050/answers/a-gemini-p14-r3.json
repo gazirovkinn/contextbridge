@@ -1,0 +1,50 @@
+{
+ "answer_id": "a-gemini-p14-r3",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p14",
+ "rep": 3,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:23:50+00:00",
+ "seconds": 105.144,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Looking for beginner-friendly evening sessions in Vienna where students try AI tools hands-on, starting with the basics and moving up step by step. Max €30 per semester, please.",
+ "raw_text": "I could not find a single public program in Vienna that meets **all** of your criteria at once—specifically, an open, **step-by-step semester-long evening series** for **≤ €30 per semester** without subsidies or university enrollment. \n\nThe main gap is between **structure** and **price**:\n- **Structured, step-by-step evening courses** (like at VHS Wien) normally cost **€37–€149** unless you qualify for a subsidy or social discount.\n- **Free / ≤ €30 options** (student clubs, government workshops, and meetups) are either **one-off/event-based** rather than a progressive semester syllabus, or **restricted to enrolled university students**.\n\nHere are the closest options in Vienna and how each fits:\n\n### 1. Best Student Option (Free): AI Society Vienna\n* **Cost:** **€0** (free membership; student-run non-profit based at WU Vienna, open to students from all fields).\n* **Fit:** Specifically aimed at beginners **without a technical or coding background**, running hands-on workshops (e.g., prompting, AI tools for studying/research, no-code/low-code app building) as well as evening speaker nights and hackathons.\n* **Gap:** Events are scheduled ad hoc across the semester (via [aisocietyvienna.tech](https://aisocietyvienna.tech) and Luma) rather than as a fixed weekly, step-by-step curriculum.\n\n### 2. Structured Step-by-Step Evening Courses (Under €30 only with subsidies): VHS Wien\n* **Fit:** The **Wiener Volkshochschulen** ([vhs.at](https://www.vhs.at)) offer beginner-friendly, step-by-step evening classes (e.g., 18:00–20:00 or 18:00–21:00) where participants test AI tools like ChatGPT and image generators hands-on:\n  * *„Was ist Künstliche Intelligenz? Eine Einführung“*: ~**€37** (1–2 evening sessions)\n  * *„KI zum Ausprobieren – Praktische Übungen für Einsteiger:innen“*: ~**€50** (evening, 4 units)\n  * *„KI im Alltag“* / *„KI verstehen und nutzen“*: ~**€99–€149** (multi-evening courses)\n* **Gap (Cost):** Standard fees exceed €30, and the **VHS Science Card (€36/semester)** covers science lectures/webinars rather than free admission to hands-on courses (though it offers partial discounts on select special formats).\n* **Way to get under €30:** If you work part-time/marginally alongside studying and are eligible with **AK Wien**, you can apply the **AK Bildungsgutschein (€150)** or **AK Digi-Bonus (€150)** at VHS Wien (reducing eligible courses to **€0**). Holders of Vienna’s **Mobilpass** also pay **€1 per teaching unit** on qualifying courses.\n\n### 3. Free Standalone Hands-On Workshops: „Digital Überall“ (Digital Austria)\n* **Cost:** **€0**.\n* **Fit:** Beginner in-person workshops in Vienna (~3 units) covering ChatGPT basics, prompting, everyday tasks, image analysis, and data privacy (including *„She goes AI“* sessions for women), listed at [digitalaustria.gv.at](https://www.digitalaustria.gv.at/) and [workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at/).\n* **Gap:** Each workshop is a standalone introductory session rather than a multi-week progressive series, and time slots vary by provider (not exclusively evenings).\n\n### 4. If You Are Enrolled at a Viennese University (Within the €26.20 ÖH Fee)\n* If you are already matriculated at a public university in Vienna (where the statutory ÖH fee is **€26.20/semester**, assuming no extra tuition applies), check your university's internal offerings:\n  * **University of Vienna:** Free training/webinars via ZID (`u:rise`) for **u:ai** (its privacy-compliant AI platform with €20/month student credit) and beginner electives like *„Einführung in die Künstliche Intelligenz“*.\n* **Gap:** Only open to enrolled students, and regular semester lectures are often daytime rather than evening hands-on tool sessions.\n\n### 5. Community Evening Meetups (Free, Ad Hoc)\n* **AI Factory Austria (AI:AT)**, **Women in AI Austria**, **AI Nights Vienna**, and the **AI Austria Event Calendar** regularly list free evening talks, demos, and occasional hands-on builder nights in Vienna, though these are event-based rather than structured step-by-step beginner courses.\n\n### Practical Workaround for ≤ €30/Semester\nIf you do not qualify for the **AK Digi-Bonus** or **Mobilpass** at VHS Wien, the closest way to build a step-by-step progression for €0 is to start with a free **Digital Überall** beginner workshop for the basics, then join **AI Society Vienna** (free) for ongoing hands-on student workshops and low-code/AI building sessions throughout the semester.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://www.vhs.at",
+   "title": "vhs.at"
+  },
+  {
+   "url": "https://www.digitalaustria.gv.at/",
+   "title": "digitalaustria.gv.at"
+  },
+  {
+   "url": "https://workshops.digitalekompetenzen.gv.at/",
+   "title": "workshops.digitalekompetenzen.gv.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 68573,
+  "output_tokens": 8016,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 102.834135,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

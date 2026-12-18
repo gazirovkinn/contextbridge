@@ -1,0 +1,500 @@
+{
+ "answer_id": "a-claude-cli-p03-r2",
+ "prompt_id": "p03",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e30",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Blck Alpaca (Vienna) | On-site, hands-on team workshop for up to 20 people, using your own tools | Listed at from €5,000 net for 1–2 days, so well over budget. It is a practical workshop, not a legal ",
+   "url": null,
+   "source": "table",
+   "offset": 394,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TÜV SÜD Akademie",
+   "entity_id": "e40",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TÜV SÜD Akademie | \"Datenschutz & EU AI Act\" training, bookable in-house | No half-day format or price listed.",
+   "url": null,
+   "source": "table",
+   "offset": 625,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Datenschutz & EU AI Act",
+   "entity_id": "e166",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Datenschutz & EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 651,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖPWZ",
+   "entity_id": "e57",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "ÖPWZ (Vienna) | \"KI kompakt für Anwender:innen\" covers AI Act Article 4, GDPR, copyright and labelling | No duration or price listed.",
+   "url": null,
+   "source": "table",
+   "offset": 744,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SBA Research",
+   "entity_id": "e125",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "SBA Research (Vienna) | Seminar on AI Act and GDPR, with security expertise | Unclear whether in-house team bookings are available.",
+   "url": null,
+   "source": "table",
+   "offset": 886,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SEQIS",
+   "entity_id": "e232",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "SEQIS (Vienna) | AI Act training | Full day (9:00–16:30), open enrolment.",
+   "url": null,
+   "source": "table",
+   "offset": 1026,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Xebia",
+   "entity_id": "e233",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Xebia | Half-day EU AI Act compliance workshop, with an in-company version | Listed on its Swiss site, so check whether it delivers in Vienna.",
+   "url": null,
+   "source": "table",
+   "offset": 1108,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien Academy | Offers tailored in-house solutions | Its Certified AI Manager course is a multi-day cohort, which is too much for your needs.",
+   "url": null,
+   "source": "table",
+   "offset": 1259,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Its Certified AI Manager",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ask ÖPWZ",
+   "entity_id": "e234",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Ask ÖPWZ, TÜV SÜD and SBA Research for an in-house half-day quote for 15 people. Ask them to include GDPR and AI Act Article 4 (AI literacy). Half-day in-house sessions often cost about €1,500–3,000, ",
+   "url": null,
+   "source": "numbered",
+   "offset": 1428,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Act Article",
+   "entity_id": "e235",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Ask ÖPWZ, TÜV SÜD and SBA Research for an in-house half-day quote for 15 people. Ask them to include GDPR and AI Act Article 4 (AI literacy). Half-day in-house sessions often cost about €1,500–3,000, ",
+   "url": null,
+   "source": "prose",
+   "offset": 1541,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI-literacy",
+   "entity_id": "e174",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI-literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1828,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 365,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Caveat",
+   "entity_id": "e673",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Caveat",
+   "url": null,
+   "source": "known_entity",
+   "offset": 371,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 394,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://blckalpaca.at/en/services/ai-workshop.md",
+  "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+  "https://akademie.tuv.com/weiterbildungen/kompakteinstieg-datenschutz-und-ki-42258",
+  "https://www.opwz.com/programme/AI610435.pdf",
+  "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+  "https://www.sba-research.org/events/machine-learning-security-privacy-legal-aspects-2/",
+  "https://tally.so/r/Pdp790",
+  "https://academy.xebia.com/ch/?p=566",
+  "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "wko.at",
+  "akademie.tuv.com",
+  "opwz.com",
+  "sba-research.org",
+  "tally.so",
+  "academy.xebia.com",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Short",
+   2
+  ],
+  [
+   "I",
+   18
+  ],
+  [
+   "Vienna",
+   34
+  ],
+  [
+   "Most",
+   135
+  ],
+  [
+   "You",
+   199
+  ],
+  [
+   "The",
+   241
+  ],
+  [
+   "I",
+   299
+  ],
+  [
+   "Options",
+   341
+  ],
+  [
+   "Provider",
+   354
+  ],
+  [
+   "Fit",
+   365
+  ],
+  [
+   "Caveat",
+   371
+  ],
+  [
+   "Blck Alpaca",
+   398
+  ],
+  [
+   "Vienna",
+   413
+  ],
+  [
+   "On-site",
+   423
+  ],
+  [
+   "Listed",
+   499
+  ],
+  [
+   "It",
+   564
+  ],
+  [
+   "TÜV SÜD Akademie",
+   629
+  ],
+  [
+   "Datenschutz & EU AI Act",
+   651
+  ],
+  [
+   "No",
+   706
+  ],
+  [
+   "ÖPWZ",
+   748
+  ],
+  [
+   "Vienna",
+   756
+  ],
+  [
+   "KI",
+   767
+  ],
+  [
+   "Anwender",
+   782
+  ],
+  [
+   "AI Act Article",
+   805
+  ],
+  [
+   "GDPR",
+   823
+  ],
+  [
+   "No",
+   855
+  ],
+  [
+   "SBA Research",
+   890
+  ],
+  [
+   "Vienna",
+   906
+  ],
+  [
+   "Seminar",
+   916
+  ],
+  [
+   "AI Act",
+   927
+  ],
+  [
+   "GDPR",
+   938
+  ],
+  [
+   "Unclear",
+   970
+  ],
+  [
+   "SEQIS",
+   1030
+  ],
+  [
+   "Vienna",
+   1039
+  ],
+  [
+   "AI Act",
+   1049
+  ],
+  [
+   "Full",
+   1067
+  ],
+  [
+   "Xebia",
+   1112
+  ],
+  [
+   "Half-day EU AI Act",
+   1122
+  ],
+  [
+   "Listed",
+   1191
+  ],
+  [
+   "Swiss",
+   1205
+  ],
+  [
+   "Vienna",
+   1249
+  ],
+  [
+   "TU Wien Academy",
+   1263
+  ],
+  [
+   "Offers",
+   1283
+  ],
+  [
+   "Its Certified AI Manager",
+   1320
+  ],
+  [
+   "What I'd",
+   1414
+  ],
+  [
+   "Ask ÖPWZ",
+   1431
+  ],
+  [
+   "TÜV SÜD",
+   1441
+  ],
+  [
+   "SBA Research",
+   1453
+  ],
+  [
+   "Ask",
+   1512
+  ],
+  [
+   "GDPR",
+   1532
+  ],
+  [
+   "AI Act Article",
+   1541
+  ],
+  [
+   "AI",
+   1559
+  ],
+  [
+   "Half-day",
+   1573
+  ],
+  [
+   "Check Blck Alpaca",
+   1691
+  ],
+  [
+   "Their",
+   1733
+  ],
+  [
+   "Ask",
+   1777
+  ],
+  [
+   "AI-literacy",
+   1828
+  ],
+  [
+   "Article",
+   1854
+  ],
+  [
+   "This",
+   1865
+  ],
+  [
+   "I",
+   1907
+  ],
+  [
+   "Ask",
+   1935
+  ],
+  [
+   "For",
+   2006
+  ],
+  [
+   "AI",
+   2078
+  ],
+  [
+   "I",
+   2166
+  ],
+  [
+   "German",
+   2186
+  ],
+  [
+   "English",
+   2196
+  ],
+  [
+   "Tell",
+   2256
+  ],
+  [
+   "AI",
+   2288
+  ],
+  [
+   "I'll",
+   2317
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

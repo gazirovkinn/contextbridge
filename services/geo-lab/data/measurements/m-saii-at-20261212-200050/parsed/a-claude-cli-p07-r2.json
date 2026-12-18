@@ -1,0 +1,853 @@
+{
+ "answer_id": "a-claude-cli-p07-r2",
+ "prompt_id": "p07",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Marktpreise",
+   "entity_id": "e262",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Marktpreise: In Deutschland kostet ein Inhouse-KI-Workshop laut jeanhinz.io 1.900 bis 4.300 € pro Tag zzgl. MwSt. Ein Tag unter 3.000 € ist also realistisch, wenn Sie einen Einzeltrainer oder ein klei",
+   "url": null,
+   "source": "bulleted",
+   "offset": 505,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Anfragen",
+   "entity_id": "e263",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Anfragen: Holen Sie 3 bis 4 Angebote ein. Sie können dafür die KI-Werkstatt der WKO Wien fragen. Sie sitzt in der AI Factory Austria im dritten Bezirk und berät zu konkreten Anwendungsfällen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 838,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Werkstatt der WKO Wien",
+   "entity_id": "e264",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Anfragen: Holen Sie 3 bis 4 Angebote ein. Sie können dafür die KI-Werkstatt der WKO Wien fragen. Sie sitzt in der AI Factory Austria im dritten Bezirk und berät zu konkreten Anwendungsfällen.",
+   "url": "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "source": "bulleted",
+   "offset": 907,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1014,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Offene Alternative",
+   "entity_id": "e265",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Offene Alternative: Die WKO listet KI-Veranstaltungen in Wien. Das sind offene Termine, keine Inhouse-Workshops, und Preise nannten die Ergebnisse nicht. Für den Einstieg einzelner Personen kann das g",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1092,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Veranstaltungen in Wien",
+   "entity_id": "e266",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Offene Alternative: Die WKO listet KI-Veranstaltungen in Wien. Das sind offene Termine, keine Inhouse-Workshops, und Preise nannten die Ergebnisse nicht. Für den Einstieg einzelner Personen kann das g",
+   "url": "https://www.wko.at/veranstaltungen/cd31d9b7-13ce-4482-b0a3-92da1fb270f7",
+   "source": "bulleted",
+   "offset": 1133,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL wird laut WKO ab 2027 nicht fortgeführt. Ob dort noch Mittel frei sind, sollten Sie jetzt direkt bei der WKO klären.",
+   "url": "https://www.wko.at/stmk/foerderung/faqs-zu-kmu.digital2027",
+   "source": "bulleted",
+   "offset": 1638,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Die Wirtschaftsagentur Wien fördert Digitalisierungsprojekte zu 50 %. Die Mindestprojektgröße liegt aber bei 10.000 €, ein reiner Workshop passt dort wohl nicht. Die kostenlose Beratung der Agentur is",
+   "url": "https://www.wko.at/wien/praesentation-waw-foerderungen.pdf",
+   "source": "bulleted",
+   "offset": 1837,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Praktikumsbörsen",
+   "entity_id": "e267",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Praktikumsbörsen: Das Jobportal der FH Technikum Wien und karriere.at sind gängige Kanäle. Die FH Technikum hat einen Master „AI Engineering“.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2304,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Praktikumsbörsen: Das Jobportal der FH Technikum Wien und karriere.at sind gängige Kanäle. Die FH Technikum hat einen Master „AI Engineering“.",
+   "url": "https://jobs.technikum-wien.at/job.php?id=8581",
+   "source": "bulleted",
+   "offset": 2346,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Engineering",
+   "entity_id": "e14",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Engineering",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2537,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FH Wien der WKW",
+   "entity_id": "e133",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "FH Wien der WKW: Das Programm WILKOP (Work Integrated Learning) bringt Studierende und Unternehmen zusammen. Das ist für kleine Firmen gut passend.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2554,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WILKOP",
+   "entity_id": "e268",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "FH Wien der WKW: Das Programm WILKOP (Work Integrated Learning) bringt Studierende und Unternehmen zusammen. Das ist für kleine Firmen gut passend.",
+   "url": "https://www.fh-wien.ac.at/en/research/research-at-fhwien-der-wkw/wilkop-work-integrated-learning/",
+   "source": "bulleted",
+   "offset": 2590,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO-Betriebspraktika",
+   "entity_id": "e269",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "WKO-Betriebspraktika: Die WKO Wien hat ein Infoblatt zu Betriebspraktika. Es klärt die rechtliche Seite.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2809,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Career Services von Uni Wien, TU Wien und WU (aus meinem allgemeinen Wissen, nicht aus der Suche): Dort können Sie kostenlos Stellen ausschreiben.",
+   "url": null,
+   "source": "prose",
+   "offset": 3029,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Career Services von Uni Wien, TU Wien und WU (aus meinem allgemeinen Wissen, nicht aus der Suche): Dort können Sie kostenlos Stellen ausschreiben.",
+   "url": null,
+   "source": "prose",
+   "offset": 3041,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Abschlussarbeiten",
+   "entity_id": "e270",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Abschlussarbeiten: Bieten Sie ein konkretes Thema an, etwa „KI im Angebotsprozess“. Das motiviert, weil Studierende dafür Betreuung und reale Daten bekommen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3146,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Praktikum",
+   "entity_id": "e257",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Praktikum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3390,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mein Vorschlag",
+   "entity_id": "e134",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag",
+   "url": null,
+   "source": "headings",
+   "offset": 3457,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 505,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://jeanhinz.io/ki-workshop-kosten/",
+  "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+  "https://www.wko.at/veranstaltungen/cd31d9b7-13ce-4482-b0a3-92da1fb270f7",
+  "https://www.leadersnet.at/news/102417,103-millionen-euro-innovations-foerderung-fuer-wiener-kmu.html",
+  "https://www.wko.at/stmk/foerderung/faqs-zu-kmu.digital2027",
+  "https://www.wko.at/wien/praesentation-waw-foerderungen.pdf",
+  "https://jobs.technikum-wien.at/job.php?id=8581",
+  "https://www.karriere.at/jobs/praktikum-man/wien",
+  "https://www.fh-wien.ac.at/en/research/research-at-fhwien-der-wkw/wilkop-work-integrated-learning/",
+  "https://www.wko.at/wien/bildungspoltik/betriebspraktika-infoblatt.pdf",
+  "https://www.leadersnet.at/news/102417"
+ ],
+ "cited_domains": [
+  "blckalpaca.at",
+  "jeanhinz.io",
+  "wko.at",
+  "leadersnet.at",
+  "jobs.technikum-wien.at",
+  "karriere.at",
+  "fh-wien.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "KI-Workshop",
+   2
+  ],
+  [
+   "Wien",
+   17
+  ],
+  [
+   "Studierende",
+   40
+  ],
+  [
+   "Einen Wiener Anbieter",
+   62
+  ],
+  [
+   "Preisliste",
+   95
+  ],
+  [
+   "Die",
+   145
+  ],
+  [
+   "Punkte",
+   159
+  ],
+  [
+   "Stand",
+   175
+  ],
+  [
+   "Recherche",
+   188
+  ],
+  [
+   "Workshop",
+   206
+  ],
+  [
+   "Ort",
+   219
+  ],
+  [
+   "Büro",
+   250
+  ],
+  [
+   "Wien",
+   258
+  ],
+  [
+   "Inhouse-Workshops",
+   274
+  ],
+  [
+   "Der Preis",
+   296
+  ],
+  [
+   "Anbieterseite",
+   320
+  ],
+  [
+   "Ihrem Budget",
+   417
+  ],
+  [
+   "Verhandeln",
+   431
+  ],
+  [
+   "Halbtages-Zuschnitt",
+   484
+  ],
+  [
+   "Marktpreise",
+   509
+  ],
+  [
+   "In Deutschland",
+   524
+  ],
+  [
+   "Inhouse-KI-Workshop",
+   550
+  ],
+  [
+   "Tag",
+   652
+  ],
+  [
+   "MwSt",
+   662
+  ],
+  [
+   "Ein Tag",
+   668
+  ],
+  [
+   "Sie",
+   717
+  ],
+  [
+   "Einzeltrainer",
+   727
+  ],
+  [
+   "Beratungsunternehmen",
+   758
+  ],
+  [
+   "Die Zahlen",
+   787
+  ],
+  [
+   "Deutschland",
+   809
+  ],
+  [
+   "Wien",
+   832
+  ],
+  [
+   "Anfragen",
+   842
+  ],
+  [
+   "Holen Sie",
+   854
+  ],
+  [
+   "Angebote",
+   872
+  ],
+  [
+   "Sie",
+   886
+  ],
+  [
+   "KI-Werkstatt der WKO Wien",
+   908
+  ],
+  [
+   "Sie",
+   997
+  ],
+  [
+   "AI Factory Austria",
+   1014
+  ],
+  [
+   "Bezirk",
+   1044
+  ],
+  [
+   "Anwendungsfällen",
+   1074
+  ],
+  [
+   "Offene Alternative",
+   1096
+  ],
+  [
+   "Die WKO",
+   1118
+  ],
+  [
+   "KI-Veranstaltungen",
+   1134
+  ],
+  [
+   "Wien",
+   1156
+  ],
+  [
+   "Das",
+   1236
+  ],
+  [
+   "Termine",
+   1252
+  ],
+  [
+   "Inhouse-Workshops",
+   1267
+  ],
+  [
+   "Preise",
+   1290
+  ],
+  [
+   "Ergebnisse",
+   1309
+  ],
+  [
+   "Für",
+   1327
+  ],
+  [
+   "Einstieg",
+   1335
+  ],
+  [
+   "Personen",
+   1354
+  ],
+  [
+   "Förderung\n\nHier",
+   1395
+  ],
+  [
+   "Zeitdruck",
+   1419
+  ],
+  [
+   "Die",
+   1438
+  ],
+  [
+   "Innovationsförderung",
+   1447
+  ],
+  [
+   "KI-Projekte",
+   1472
+  ],
+  [
+   "August",
+   1516
+  ],
+  [
+   "WKO",
+   1724
+  ],
+  [
+   "Ob",
+   1755
+  ],
+  [
+   "Mittel",
+   1768
+  ],
+  [
+   "Sie",
+   1794
+  ],
+  [
+   "WKO",
+   1819
+  ],
+  [
+   "Die",
+   1833
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   1838
+  ],
+  [
+   "Digitalisierungsprojekte",
+   1931
+  ],
+  [
+   "Die Mindestprojektgröße",
+   1965
+  ],
+  [
+   "Workshop",
+   2025
+  ],
+  [
+   "Die",
+   2057
+  ],
+  [
+   "Beratung der Agentur",
+   2072
+  ],
+  [
+   "Motivierte Studierende\n\nEin",
+   2123
+  ],
+  [
+   "Programm",
+   2161
+  ],
+  [
+   "Wiener Hochschulen",
+   2175
+  ],
+  [
+   "Firmen",
+   2198
+  ],
+  [
+   "KI-Projekte",
+   2209
+  ],
+  [
+   "Diese Wege",
+   2262
+  ],
+  [
+   "Praktikumsbörsen",
+   2308
+  ],
+  [
+   "Das Jobportal",
+   2328
+  ],
+  [
+   "FH Technikum Wien",
+   2347
+  ],
+  [
+   "Kanäle",
+   2494
+  ],
+  [
+   "Die FH Technikum",
+   2502
+  ],
+  [
+   "Master",
+   2529
+  ],
+  [
+   "AI Engineering",
+   2537
+  ],
+  [
+   "FH Wien der WKW",
+   2558
+  ],
+  [
+   "Das Programm",
+   2577
+  ],
+  [
+   "WILKOP",
+   2591
+  ],
+  [
+   "Work Integrated Learning",
+   2599
+  ],
+  [
+   "Studierende",
+   2732
+  ],
+  [
+   "Unternehmen",
+   2748
+  ],
+  [
+   "Das",
+   2770
+  ],
+  [
+   "Firmen",
+   2789
+  ],
+  [
+   "WKO-Betriebspraktika",
+   2813
+  ],
+  [
+   "Die WKO Wien",
+   2837
+  ],
+  [
+   "Infoblatt",
+   2859
+  ],
+  [
+   "Betriebspraktika",
+   2872
+  ],
+  [
+   "Es",
+   2962
+  ],
+  [
+   "Seite",
+   2986
+  ],
+  [
+   "Career Services",
+   2997
+  ],
+  [
+   "Uni Wien",
+   3019
+  ],
+  [
+   "TU Wien",
+   3029
+  ],
+  [
+   "WU",
+   3041
+  ],
+  [
+   "Wissen",
+   3068
+  ],
+  [
+   "Suche",
+   3090
+  ],
+  [
+   "Dort",
+   3098
+  ],
+  [
+   "Sie",
+   3110
+  ],
+  [
+   "Stellen",
+   3124
+  ],
+  [
+   "Abschlussarbeiten",
+   3150
+  ],
+  [
+   "Bieten Sie",
+   3171
+  ],
+  [
+   "Thema",
+   3196
+  ],
+  [
+   "KI",
+   3212
+  ],
+  [
+   "Angebotsprozess",
+   3218
+  ],
+  [
+   "Das",
+   3236
+  ],
+  [
+   "Studierende",
+   3256
+  ],
+  [
+   "Betreuung",
+   3274
+  ],
+  [
+   "Daten",
+   3294
+  ],
+  [
+   "Fairness",
+   3314
+  ],
+  [
+   "Bezahlen Sie",
+   3326
+  ],
+  [
+   "Kollektivvertrag",
+   3344
+  ],
+  [
+   "Klären Sie",
+   3362
+  ],
+  [
+   "Praktikum",
+   3390
+  ],
+  [
+   "Werkvertrag",
+   3405
+  ],
+  [
+   "Anstellung",
+   3440
+  ],
+  [
+   "Mein Vorschlag",
+   3460
+  ],
+  [
+   "Buchen Sie",
+   3479
+  ],
+  [
+   "Halb",
+   3496
+  ],
+  [
+   "Ganztagesworkshop",
+   3507
+  ],
+  [
+   "Anbieter",
+   3543
+  ],
+  [
+   "Suchen Sie",
+   3581
+  ],
+  [
+   "Studierende",
+   3609
+  ],
+  [
+   "KI-Champions",
+   3638
+  ],
+  [
+   "Anwendungsfälle",
+   3661
+  ],
+  [
+   "Ihrem Team",
+   3680
+  ],
+  [
+   "Prüfen Sie",
+   3704
+  ],
+  [
+   "Woche",
+   3721
+  ],
+  [
+   "Förderung",
+   3741
+  ],
+  [
+   "Wenn Sie",
+   3760
+  ],
+  [
+   "Branche",
+   3773
+  ],
+  [
+   "Teamgröße",
+   3785
+  ],
+  [
+   "Anbietern",
+   3838
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

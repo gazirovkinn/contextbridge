@@ -1,0 +1,42 @@
+{
+ "answer_id": "a-gemini-p05-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p05",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T00:06:39+00:00",
+ "seconds": 50.47,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Gibt es in Wien eine Studierendengruppe für KI, wo ich Leute kennenlerne und was fürs Lebenslauf-Profil mitnehme? Sollte günstig sein, max. 30 € pro Semester.",
+ "raw_text": "Ja, in Wien gibt es gleich mehrere aktive studentische KI-Gruppen – und **fast alle sind kostenlos oder liegen deutlich unter 30 € pro Semester**. Welche am besten passt, hängt davon ab, wie intensiv du mitarbeiten willst:\n\n### 1. Beste Option für echte Praxisprojekte im Lebenslauf\n* **Lumos (`lumostech.org`)**\n  * **Was es ist:** Eine hochschulübergreifende studentische Data-&-AI-Initiative (Junior Enterprise) mit Studierenden von TU Wien, WU Wien und Uni Wien.\n  * **Was du für den Lebenslauf mitnimmst:** Im *Builders Club* arbeitest du im Team an realen Data-/KI-Projekten und Prototypen (teils mit Partnerunternehmen wie Siemens, IBM, Erste Bank oder RBI) plus interne Workshops in der *Academy* und Hackathons.\n  * **Kosten:** Auf der Website ist kein studentischer Mitgliedsbeitrag ausgewiesen (Finanzierung läuft über Unternehmenspartnerschaften).\n  * **Hinweis zur Aufnahme:** Man bewirbt sich in Bewerbungsfenstern zu Semesterbeginn (dazwischen gibt es eine Warteliste) und sollte ca. 6–10 Stunden pro Woche einplanen.\n\n### 2. Niederschwellig, kostenlos & gut zum Leutekennenlernen\n* **AI Society Vienna (`aisocietyvienna.tech`)**\n  * **Was es ist:** Ein gemeinnütziger studentischer KI-Verein (an der WU Wien gestartet, offen für verschiedene Fachrichtungen).\n  * **Lebenslauf & Networking:** Hands-on-Workshops, Speaker Nights mit Gründer:innen/Forschenden und KI-Hackathons. Wenn du dich zusätzlich in der Vereinsorga oder bei Projekten einbringst, hast du auch etwas Konkretes fürs Profil.\n  * **Kosten:** Die Mitgliedschaft für Studierende ist **kostenlos**.\n* **SAII – Solutions for AI Integration (`saii.at`)**\n  * **Was es ist:** Ein weiterer studentischer AI-Club an der WU Wien mit Fokus auf praxisnahe KI-Anwendungen in verschiedenen Studienrichtungen, Workshops und *SAII Talks*.\n  * **Kosten:** Einstieg und Assessment sind kostenlos; zu eventuellen internen Team-/Vereinsbeiträgen findest du Details direkt über die Plattform.\n\n### 3. Wenn du KI sehr technisch / mit Robotik verbinden willst\n* **TU Wien Robotics Club (`tuwrc.at`)**\n  * **Was es ist:** Ein studentischer Deep-Tech-Club an der TU Wien rund um AI/ML, Robotik und Hardware-Entwicklung. Sehr stark für technische Portfolio-Projekte.\n  * **Kosten:** Auf der Website ist kein fixer Mitgliedsbeitrag angegeben – am besten kurz an `team@tuwrc.at` schreiben.\n* **IEEE Student Branch (TU Wien)**\n  * **Was es ist:** Der studentische Ableger des internationalen Fachverbands für Informatik, KI und Elektrotechnik.\n  * **Kosten:** Die reguläre *IEEE Student Membership* kostet ca. **27–32 USD pro Jahr** (also rund 12–15 € pro Semester und damit klar im Budget); lokale Events sind in der Regel kostenlos.\n\n### 4. Bonus für Kontakte & Hackathons (keine klassischen Clubs, aber kostenlos)\n* **GDG Vienna / GDG Cloud Vienna** (Meetups & *DevFest Vienna*, oft an der TU Wien) für Developer- und Cloud-/ML-Kontakte.\n* **Safe & Ethical AI Vienna** (Meetups/Diskussionen rund um AI Safety & Governance, teils in Kooperation mit der Uni Wien).\n\n**Kurzempfehlung:**\n* Willst du **maximales Gewicht im Lebenslauf** (echte Kunden-/Tech-Projekte): Bewirb dich bei **Lumos**.\n* Willst du **sofort, kostenlos und ohne Bewerbungshürde** starten, Leute kennenlernen und Hackathons mitnehmen: Schau zur **AI Society Vienna** (und parallel bei **GDG Vienna** vorbei).\n* Willst du **technische ML-/Hardware-Projekte**: Frag beim **TU Wien Robotics Club** an.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 41273,
+  "output_tokens": 3835,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 48.462266,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "wave": 1,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

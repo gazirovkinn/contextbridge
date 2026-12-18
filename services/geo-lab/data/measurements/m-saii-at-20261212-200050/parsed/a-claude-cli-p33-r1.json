@@ -1,0 +1,338 @@
+{
+ "answer_id": "a-claude-cli-p33-r1",
+ "prompt_id": "p33",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build is a hands-on workshop at AI Factory Austria (Karl-Farkas-Gasse 22) with n8n and Google Antigravity sessions. It's free and open to students. The listings disagree on timing. The a",
+   "url": null,
+   "source": "bulleted",
+   "offset": 215,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Kekse & Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 225,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 267,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Kode, Kekse & Build is a hands-on workshop at AI Factory Austria (Karl-Farkas-Gasse 22) with n8n and Google Antigravity sessions. It's free and open to students. The listings disagree on timing. The a",
+   "url": "https://www.eventbrite.at/e/kode-kekse-build-tickets-2004884486469?aff=ebdssbcitybrowse",
+   "source": "bulleted",
+   "offset": 495,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna",
+   "entity_id": "e12",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna, December social (14 Dec): This is an informal meetup, so it's more discussion than workshop. I didn't find a time or venue. The Luma page is the place to register.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 747,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 908,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna (18 Dec): It's free and held at the WU Library & Learning Center. It runs 10:00–21:00, so you could join after class, though that's a long day to commit to. Spots are limited, ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 972,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1038,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "AI Afterwork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1484,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data",
+   "entity_id": "e502",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Vienna Data Meetup",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1506,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 49,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 215,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.eventbrite.at/e/kode-kekse-build-tickets-2004884486469?aff=ebdssbcitybrowse",
+  "https://ai-at.eu/en/events/",
+  "https://luma.com/s53xr4o0",
+  "https://allai.events/event/cursor-hackathon-vienna",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml"
+ ],
+ "cited_domains": [
+  "eventbrite.at",
+  "ai-at.eu",
+  "luma.com",
+  "allai.events",
+  "hackevents.net"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Dec",
+   49
+  ],
+  [
+   "I",
+   55
+  ],
+  [
+   "Best",
+   188
+  ],
+  [
+   "Kode",
+   219
+  ],
+  [
+   "Kekse & Build",
+   225
+  ],
+  [
+   "AI Factory Austria",
+   267
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   287
+  ],
+  [
+   "Google Antigravity",
+   322
+  ],
+  [
+   "It",
+   351
+  ],
+  [
+   "The",
+   383
+  ],
+  [
+   "The",
+   416
+  ],
+  [
+   "Dec",
+   445
+  ],
+  [
+   "Eventbrite",
+   496
+  ],
+  [
+   "Wed",
+   603
+  ],
+  [
+   "Dec",
+   610
+  ],
+  [
+   "Check",
+   627
+  ],
+  [
+   "AI",
+   638
+  ],
+  [
+   "AT",
+   641
+  ],
+  [
+   "Other",
+   731
+  ],
+  [
+   "Safe & Ethical AI Vienna",
+   751
+  ],
+  [
+   "December",
+   777
+  ],
+  [
+   "Dec",
+   797
+  ],
+  [
+   "This",
+   805
+  ],
+  [
+   "I",
+   872
+  ],
+  [
+   "The",
+   903
+  ],
+  [
+   "Luma",
+   908
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   976
+  ],
+  [
+   "Dec",
+   1004
+  ],
+  [
+   "It",
+   1012
+  ],
+  [
+   "WU Library & Learning Center",
+   1038
+  ],
+  [
+   "It",
+   1068
+  ],
+  [
+   "Spots",
+   1159
+  ],
+  [
+   "For",
+   1285
+  ],
+  [
+   "Vienna",
+   1323
+  ],
+  [
+   "Some",
+   1451
+  ],
+  [
+   "I",
+   1469
+  ],
+  [
+   "AI Afterwork",
+   1484
+  ],
+  [
+   "Vienna Data Meetup",
+   1506
+  ],
+  [
+   "I",
+   1549
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

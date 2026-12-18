@@ -1,0 +1,88 @@
+{
+ "answer_id": "a-claude-cli-p17-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p17",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:39:44+00:00",
+ "seconds": 17.248,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there a student group in Vienna where people get into AI together? I'd like to meet others and have something to put on my CV, and it shouldn't cost more than €30 a semester.",
+ "raw_text": "Yes, there's at least one. I couldn't confirm fees for any of them, so check that before you commit.\n\n**Best match: AI Society Vienna (WU).** WU's student club listing describes it as a group that offers hands-on workshops, speaker nights and community-built projects. That fits both meeting people and having something concrete for your CV. It's run through WU, so I don't know whether students from other universities can join. I also found no fee information.\n\n**Other options I found:**\n- **TU Wien Robotics Club** is robotics rather than AI, but it overlaps with machine learning and is project-based, which looks good on a CV.\n- **TUna, TU Wien's AI study assistant** is an official university project with paid student positions, not a club. It could be worth a look if you study at TU Wien.\n- **Meetup groups** such as [start vienna](https://www.meetup.com/start-vienna/) are usually free or cheap. They aren't student groups, but they're good for meeting people.\n\n**What I'd do next:**\n1. Message AI Society Vienna and ask whether non-WU students can join and what the semester fee is. Student clubs like this are often free or only a few euros.\n2. Ask your own university's student union (ÖH or HTU) or your computer science Fachschaft. Many smaller AI or ML groups only show up there.\n3. Ask about a role, such as organizing events, running a workshop or leading a project. That reads much better on a CV than \"member\".\n\nI didn't find a complete list of Vienna AI student groups, so there may be others. Which university are you at? I can search more specifically.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [TU Wien Robotics Club (Trending Topics)](https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/)\n- [TU Wien Student Support news](https://www.tuwien.at/studium/student-support/news/news/ehrenamt-mit-herzblut)\n- [start vienna on Meetup](https://www.meetup.com/start-vienna/)",
+ "citations": [
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "start vienna"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU Student Clubs"
+  },
+  {
+   "url": "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "title": "TU Wien Robotics Club (Trending Topics)"
+  },
+  {
+   "url": "https://www.tuwien.at/studium/student-support/news/news/ehrenamt-mit-herzblut",
+   "title": "TU Wien Student Support news"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6821,
+  "output_tokens": 1302,
+  "cost_usd": 0.056020600000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI group Vienna university students association artificial intelligence membership",
+   "TU Wien AI student initiative Vienna \"AI\" Studierendeninitiative Mitgliedsbeitrag"
+  ],
+  "search_result_urls": [
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies/ai-in-your-studies-what-is-permitted",
+   "https://studieren.univie.ac.at/en/using-ai-in-your-studies",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://studieren.univie.ac.at/en/studying-and-learning/using-ai-in-your-studies/uai-das-ki-tool-der-universitaet-wien",
+   "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Press-Release-–-Use-of-AI-in-Education.pdf",
+   "https://zid.univie.ac.at/en/uai/terms-of-use",
+   "https://zid.univie.ac.at/en/uai/",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/digitally-supported-teaching/artificial-intelligence-in-education",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/",
+   "https://blog.univie.ac.at/en/?p=18369",
+   "https://zid.univie.ac.at/en/article/your-study-aid-uai-for-students",
+   "https://zid.univie.ac.at/en/software-for-employees/terms-of-use/artificial-intelligence",
+   "https://zid.univie.ac.at/en/article/uai-picks-up-speed/",
+   "https://jobs.tuwien.ac.at/Job/260775",
+   "https://www.trendingtopics.eu/tu-wien-robotics-club-studierende-bauen-an-europas-deeptech-zukunft/",
+   "https://htu.at/wp-content/uploads/htu_info_202402_web.pdf",
+   "https://www.ai.study.fau.eu/student-unions/",
+   "https://www.tuwien.at/studium/student-support/news/news/ehrenamt-mit-herzblut",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.tuwien.at/en/all-news/news/erstattung-von-lizenzgebuehren-fuer-ki-tools-fuer-forschungszwecke",
+   "https://www.ai.study.fau.eu/?p=189",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.tuwien.at/en/index.php?id=107504",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.tuwien.at/en/community",
+   "https://www.tuwien.at/fileadmin/Assets/dienstleister/studienabteilung/Formulare_2025/2025_Erlassantrag-Leitungstaetigkeit.pdf",
+   "https://www.tuwien.at/fileadmin/Assets/dienstleister/studienabteilung/Formulare_2025/2025-Erlassantrag-Leitungstaetigkeit.pdf"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

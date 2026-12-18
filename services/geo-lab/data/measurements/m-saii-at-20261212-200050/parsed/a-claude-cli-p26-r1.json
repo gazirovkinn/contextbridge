@@ -1,0 +1,306 @@
+{
+ "answer_id": "a-claude-cli-p26-r1",
+ "prompt_id": "p26",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna: This is a student society that runs workshops, speaker nights and hackathons for students from all fields. Its hackathon listing shows free general admission. I couldn't find a memb",
+   "url": "https://luma.com/qa3gdhhk",
+   "source": "bulleted",
+   "offset": 203,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "\"Digital Überall\": This is an Austrian national program of about 1,000 free AI workshops, each with 3 learning units, starting 30 November. It isn't a student initiative or a semester series, and I ha",
+   "url": "https://austrianownews.com/en/59814/austria-launches-around-1000-free-ai-workshops-starting-30-november-under-digital-ueberall/",
+   "source": "bulleted",
+   "offset": 526,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos Consulting",
+   "entity_id": "e126",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lumos Consulting: This is a student-run data and AI club with members from TU Wien, WU and Uni Wien. I found no fee and no beginner workshop series.",
+   "url": "https://lumostech.org/",
+   "source": "bulleted",
+   "offset": 955,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Lumos Consulting: This is a student-run data and AI club with members from TU Wien, WU and Uni Wien. I found no fee and no beginner workshop series.",
+   "url": null,
+   "source": "prose",
+   "offset": 1062,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Lumos Consulting: This is a student-run data and AI club with members from TU Wien, WU and Uni Wien. I found no fee and no beginner workshop series.",
+   "url": null,
+   "source": "prose",
+   "offset": 1071,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "START Vienna: Membership is €15 per semester, but the program is about entrepreneurship, not AI.",
+   "url": "https://www.start-vienna.com/",
+   "source": "bulleted",
+   "offset": 1136,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1726,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 203,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://luma.com/qa3gdhhk",
+  "https://austrianownews.com/en/59814/austria-launches-around-1000-free-ai-workshops-starting-30-november-under-digital-ueberall/",
+  "https://lumostech.org/",
+  "https://www.start-vienna.com/",
+  "https://freshvanroot.com/ai/prototyping-workshop-vienna/",
+  "https://www.franzai.com/"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "austrianownews.com",
+  "lumostech.org",
+  "start-vienna.com",
+  "freshvanroot.com",
+  "franzai.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "AI",
+   25
+  ],
+  [
+   "Vienna",
+   47
+  ],
+  [
+   "A",
+   104
+  ],
+  [
+   "Most",
+   164
+  ],
+  [
+   "AI Society Vienna",
+   208
+  ],
+  [
+   "This",
+   257
+  ],
+  [
+   "Its",
+   364
+  ],
+  [
+   "I",
+   416
+  ],
+  [
+   "Digital Überall",
+   532
+  ],
+  [
+   "This",
+   682
+  ],
+  [
+   "Austrian",
+   693
+  ],
+  [
+   "AI",
+   739
+  ],
+  [
+   "November",
+   793
+  ],
+  [
+   "It",
+   803
+  ],
+  [
+   "I",
+   859
+  ],
+  [
+   "It",
+   896
+  ],
+  [
+   "Less",
+   940
+  ],
+  [
+   "Lumos Consulting",
+   960
+  ],
+  [
+   "This",
+   1005
+  ],
+  [
+   "AI",
+   1036
+  ],
+  [
+   "TU Wien",
+   1062
+  ],
+  [
+   "WU",
+   1071
+  ],
+  [
+   "Uni Wien",
+   1078
+  ],
+  [
+   "I",
+   1088
+  ],
+  [
+   "START Vienna",
+   1141
+  ],
+  [
+   "Membership",
+   1189
+  ],
+  [
+   "AI",
+   1268
+  ],
+  [
+   "Paid",
+   1275
+  ],
+  [
+   "Fresh",
+   1316
+  ],
+  [
+   "Root",
+   1326
+  ],
+  [
+   "January",
+   1412
+  ],
+  [
+   "Franz Enzenhofer",
+   1475
+  ],
+  [
+   "They",
+   1556
+  ],
+  [
+   "What I'd",
+   1591
+  ],
+  [
+   "Message AI Society Vienna",
+   1608
+  ],
+  [
+   "Check",
+   1679
+  ],
+  [
+   "ÖH",
+   1726
+  ],
+  [
+   "AI",
+   1753
+  ],
+  [
+   "I",
+   1766
+  ],
+  [
+   "Sign",
+   1796
+  ],
+  [
+   "Digital Überall",
+   1810
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna: This is a student society that runs workshops, speaker nights and hackathons for students from all fields. Its hackathon listing shows free general admission. I couldn't find a membership fee or confirm that it offers a",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

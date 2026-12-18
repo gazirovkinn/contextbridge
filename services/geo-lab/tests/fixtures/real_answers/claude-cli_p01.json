@@ -1,0 +1,143 @@
+{
+ "answer_id": "a-claude-cli-p01-r1",
+ "measurement_id": "fixture-real-20261212",
+ "prompt_id": "p01",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T18:31:46+00:00",
+ "seconds": 15.563,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which coworking spaces in Vienna are good for a single day of work?",
+ "raw_text": "Vienna has several good options for a single day. Prices vary a lot, and the listings I found sometimes disagree, so check the booking page before you go.\n\n**Good options for a day pass**\n- **Regus**: It has many locations across the city, so you can pick one near you or your meetings. Day rates start around €29. Some individual locations list €59 to €95 for a full day.\n- **Spaces**: This is a similar business-style option, with a Cowork Day Pass from about €29.\n- **Zoku Vienna**: It has a rooftop coworking space and a more design-led, relaxed feel. A day pass is about €38 and includes lunch and tea and coffee. That makes it good value if you want a nicer environment.\n- **The Social Hub Vienna**: It has a lively, hotel-style atmosphere. It's the priciest option I found, at about €112 for a day pass.\n- **Vienna Airport coworking**: This is handy if you're traveling or have a layover. I didn't check its pricing.\n\n**Tips**\n- Aggregators like OneCoworking and Workin.space let you compare and book several spaces. OneCoworking advertises passes from about €20, but its own listings show higher prices (about €33 to €40), so don't count on the lowest figure.\n- Prices may exclude VAT, and hot desks usually cost less than reserved desks.\n- Ask whether Wi-Fi, meeting rooms, and printing are included, and book ahead if you need a quiet spot.\n\nIf you tell me your area (for example, the city center or near Hauptbahnhof), your budget, and whether you need calls or meeting rooms, I can narrow this down.\n\nSources:\n- [Regus Vienna coworking](https://www.regus.com/en/at/wien/vienna/coworking)\n- [Zoku Vienna rooftop coworking](https://livezoku.com/vienna/cowork/)\n- [Spaces Vienna coworking](https://www.spacesworks.com/en/at/wien/coworking)\n- [Workin.space Vienna day pass](https://book.workin.space/en/austria/vienna/day-pass)\n- [OneCoworking Vienna day pass](https://www.onecoworking.com/cities/vienna/day-pass)\n- [The Social Hub coworking Vienna](https://www.onecoworking.com/venues/the-social-hub-coworking-vienna)\n- [Vienna Airport coworking](https://viennaairport.com/en/coworking)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/coworking",
+   "title": "Regus Vienna coworking"
+  },
+  {
+   "url": "https://livezoku.com/vienna/cowork/",
+   "title": "Zoku Vienna rooftop coworking"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/coworking",
+   "title": "Spaces Vienna coworking"
+  },
+  {
+   "url": "https://book.workin.space/en/austria/vienna/day-pass",
+   "title": "Workin.space Vienna day pass"
+  },
+  {
+   "url": "https://www.onecoworking.com/cities/vienna/day-pass",
+   "title": "OneCoworking Vienna day pass"
+  },
+  {
+   "url": "https://www.onecoworking.com/venues/the-social-hub-coworking-vienna",
+   "title": "The Social Hub coworking Vienna"
+  },
+  {
+   "url": "https://viennaairport.com/en/coworking",
+   "title": "Vienna Airport coworking"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5003,
+  "output_tokens": 1032,
+  "cost_usd": 0.034753
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Vienna coworking day pass price"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/offices/austria/vienna/coworking-space",
+   "https://www.regus.com/en-gb/austria/vienna/coworking",
+   "https://www.regus.com/en/at/wien/vienna/coworking",
+   "https://www.regus.com/en-us/austria/vienna/coworking",
+   "https://www.regus.com/en/at/wien/coworking",
+   "https://livezoku.com/vienna/cowork/",
+   "https://viennaairport.com/en/coworking",
+   "https://livezoku.com/vienna/?p=11818",
+   "https://book.workin.space/en/austria/vienna/day-pass",
+   "https://www.spacesworks.com/en/at/wien/coworking",
+   "https://www.onecoworking.com/cities/vienna/day-pass",
+   "https://www.onecoworking.com/cities/vienna/hot-desks",
+   "https://www.onecoworking.com/cities/vienna",
+   "https://www.onecoworking.com/cities/vienna?page=2",
+   "https://hubblehq.com/en-us/coworking/vienna",
+   "https://www.thesocialhub.co/test-pages/membership-prasath",
+   "https://www.viennaairport.com/en/coworking/packages",
+   "https://www.onecoworking.com/venues/the-social-hub-coworking-vienna"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "isolation": {
+   "tools": [
+    "WebSearch"
+   ],
+   "mcp_servers": [],
+   "slash_commands": [],
+   "skills": [],
+   "plugins": [
+    {
+     "name": "claude-video-editor",
+     "path": "~/Developer/claude-video-editor",
+     "source": "claude-video-editor@claude-video-editor",
+     "version": "0.2.0"
+    },
+    {
+     "name": "unslop",
+     "path": "~/.claude/plugins/cache/heydamir/unslop/620163eedb35",
+     "source": "unslop@heydamir"
+    },
+    {
+     "name": "antigravity",
+     "path": "~/.claude/plugins/cache/antigravity-for-claude-code/antigravity/0.32.3",
+     "source": "antigravity@antigravity-for-claude-code",
+     "version": "0.32.3"
+    },
+    {
+     "name": "cc-plugin-agents-md",
+     "path": "builtin",
+     "source": "cc-plugin-agents-md@builtin"
+    },
+    {
+     "name": "cc-plugin-telemetry",
+     "path": "builtin",
+     "source": "cc-plugin-telemetry@builtin"
+    },
+    {
+     "name": "cc-plugin-privacy",
+     "path": "builtin",
+     "source": "cc-plugin-privacy@builtin"
+    },
+    {
+     "name": "cc-plugin-plugin-authoring",
+     "path": "builtin",
+     "source": "cc-plugin-plugin-authoring@builtin"
+    },
+    {
+     "name": "cc-plugin-verbs",
+     "path": "builtin",
+     "source": "cc-plugin-verbs@builtin"
+    },
+    {
+     "name": "cc-plugin-easel",
+     "path": "builtin",
+     "source": "cc-plugin-easel@builtin"
+    }
+   ]
+  },
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1,
+  "cmd": "claude -p --model sonnet --output-format stream-json --safe-mode --strict-mcp-config --disable-slash-commands --no-session-persistence --system-prompt \"<neutral system prompt>\" --tools WebSearch --permission-mode dontAsk --permission-prompts none --allowedTools WebSearch --verbose  < prompt on stdin"
+ },
+ "family": "non_branded",
+ "language": "en"
+}

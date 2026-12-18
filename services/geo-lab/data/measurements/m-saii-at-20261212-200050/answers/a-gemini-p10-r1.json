@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p10-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p10",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:18:05+00:00",
+ "seconds": 59.854,
+ "ok": true,
+ "error": null,
+ "prompt_text": "SAII oder TU Wien: was passt besser für Einsteiger, die in Wien KI-Tools praktisch lernen wollen?",
+ "raw_text": "Für **Einsteiger, die schnell und praktisch den Umgang mit KI-Tools lernen wollen**, kommt es vor allem darauf an, ob du **studiert bist bzw. im studentischen Umfeld lernst** oder ob du **berufstätig bist und ein offizielles Zertifikat suchst**:\n\n* **Kurzfassung:** **SAII** ist deutlich praxisorientierter auf konkrete KI-Tools im Alltag zugeschnitten und für Studierende der bessere, niederschwellige Einstieg. Die **TU Wien** ist dagegen primär eine technische Universität für wissenschaftliche Grundlagen; praktische Einsteiger-Kurse für Externe und Berufstätige gibt es dort vor allem über die kostenpflichtige **TU Wien Academy (ACE)**.\n\n---\n\n### 1. SAII (Solutions for AI Integration – WU Wien)\nSAII ist kein klassisches Hochschulinstitut, sondern eine **studentische KI-Initiative bzw. ein KI-Club an der Wirtschaftsuniversität Wien (WU)**.\n\n* **Was du dort lernst:** Praxisnahe Anwendung bestehender KI-Tools – von den ersten Prompts über Produktivitäts-Workflows bis hin zu Automatisierungen und AI Agents. Die Inhalte sind stufenweise aufgebaut (Workshops, offene Lernplattform *SAII Learn* und Praxis-Events wie *SAII Talks*).\n* **Vorkenntnisse:** Keine technischen oder Programmier-Vorkenntnisse nötig.\n* **Für wen es passt:** Ideal, wenn du **Student:in in Wien** bist (oder gezielt die studentische Community rund um die WU suchst) und unkompliziert, praxisnah und ohne hohe Kursgebühren Tools testen möchtest.\n* **Einschränkung:** Als studentischer Verein richtet sich das Angebot primär an Studierende; je nach Workshop oder Event solltest du vorab auf [saii.at](https://saii.at) oder den Event-Seiten prüfen, ob die Teilnahme auch für Externe/Nicht-WU-Studierende offen ist.\n\n---\n\n### 2. TU Wien (Studium vs. TU Wien Academy)\nBei der **TU Wien** muss man zwei völlig unterschiedliche Schienen unterscheiden:\n\n1. **Reguläres Studium & Modul *AI4all*:**\n   * Die TU Wien steht für tiefgehende technisch-wissenschaftliche Ausbildung (z. B. Informatik, Data Science, *Logic and Artificial Intelligence*) und Forschung.\n   * Selbst das interdisziplinäre Einstiegsmodul *AI4all* richtet sich an regulär inskribierte Studierende der TU Wien (12 ECTS).\n   * **Für reine Tool-Anwender ohne technisches Studienziel ungeeignet.**\n\n2. **TU Wien Academy for Continuing Education (ACE) – Weiterbildung:**\n   * Hier gibt es gezielte Kompaktformate für **Berufstätige, Fach- und Führungskräfte**, die explizit **keine technischen Vorkenntnisse** voraussetzen:\n     * **AI:Advanced:** Kompaktformat zu LLM-Grundlagen (z. B. ChatGPT), Prompt Engineering, Praxisbeispielen, Datenschutz und EU AI Act (Kosten je nach Tarif meist einige hundert Euro).\n     * **Zertifizierte:r KI-Manager:in:** Mehrtägiger Lehrgang (ca. 4,5 Tage) inklusive eigenem Praxisprojekt und optionaler ISO/IEC-17024-Zertifizierung.\n     * **Data Literacy & AI Essentials:** Umfangreicheres Zertifikatsprogramm (3.250 EUR).\n   * **Für wen es passt:** Ideal, wenn du **im Beruf stehst**, strukturierte Weiterbildung mit renommiertem Universitätszertifikat sowie rechtlichen/strategischen Kontext (z. B. EU AI Act) brauchst und ggf. Förderungen (z. B. über **waff** oder **AMS**) nutzen kannst.\n\n---\n\n### Entscheidungshilfe auf einen Blick\n\n| Kriterium | SAII (WU Wien) | TU Wien (Regulär) | TU Wien Academy (ACE) |\n| :--- | :--- | :--- | :--- |\n| **Format** | Studentischer KI-Club / Workshops | Universitätsstudium | Berufsbegleitende Weiterbildung |\n| **Fokus** | Praktische KI-Tools & Workflows | Technik, Informatik & Forschung | Praxis + Strategie, Recht (EU AI Act) |\n| **Einstieg ohne Technik-Vorwissen** | Ja | Eher nein (MINT-Fokus) | Ja (bei den Einsteiger-Modulen) |\n| **Kosten** | Niedrigschwellig / Community-basiert | Reguläre Studienbeiträge | Mehrere hundert bis > 3.000 € |\n| **Beste Wahl für…** | Studierende & Community-Lerner | Angehende KI-Entwickler:innen | Berufstätige mit Zertifikatswunsch |\n\n### Falls beides nicht ganz passt (Wiener Alternativen für Berufstätige & Einsteiger)\nWenn du **nicht mehr studierst**, aber auch nicht die Preise der TU Wien Academy zahlen möchtest, sind für praktische KI-Tools in Wien oft diese Anbieter passender:\n* **WKO Wien / AI:AT (AI Factory Austria):** Kostenlose Webinare und praxisnahe Tool-Sessions (besonders für EPU/KMU).\n* **WIFI Wien:** Praxis-Seminare wie *KI-Basis* oder *KI-Führerschein*.\n* **Technikum Wien Academy:** Kompaktseminare wie *AI Essentials* (Prompting, ChatGPT und Büro-Automatisierung).",
+ "citations": [
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 81759,
+  "output_tokens": 4518,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 57.600064,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "comparison",
+ "intent_id": "i2",
+ "language": "de"
+}

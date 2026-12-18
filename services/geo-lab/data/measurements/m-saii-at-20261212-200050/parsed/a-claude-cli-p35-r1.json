@@ -1,0 +1,514 @@
+{
+ "answer_id": "a-claude-cli-p35-r1",
+ "prompt_id": "p35",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna: The date is unclear. One source says 18 Dec, another says 22 Dec and a third says 12 Jan. A hackathon is also a bigger commitment than a meetup, and I couldn't confirm that it",
+   "url": null,
+   "source": "bulleted",
+   "offset": 480,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria \"AI Afterwork",
+   "entity_id": "e442",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Austria \"AI Afterwork\": These are informal evenings, but the Dec 2 listing looks outdated. Check their event calendar for the next one.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 695,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 699,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Afterwork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 711,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI for Consulting Professions",
+   "entity_id": "e135",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI for Consulting Professions (13 Jan, 18:00): Registration is listed as free, but it targets professionals rather than students, and I couldn't confirm the language.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 910,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The WU student AI club's SAII Talks",
+   "entity_id": "e1",
+   "position": 6,
+   "is_offer": true,
+   "snippet": "The WU student AI club's SAII Talks (3 Dec) and an AI Factory Austria student event (10 Dec). SAII runs events at WU, so follow them for the next one.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1101,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "The WU",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "The WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1103,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1154,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Language",
+   "entity_id": "e179",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Language",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1456,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Christmas",
+   "entity_id": "e443",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Also, many events pause over Christmas and New Year, so there may be little between about 20 Dec and 5 Jan.",
+   "url": null,
+   "source": "prose",
+   "offset": 1531,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "New Year",
+   "entity_id": "e444",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Also, many events pause over Christmas and New Year, so there may be little between about 20 Dec and 5 Jan.",
+   "url": null,
+   "source": "prose",
+   "offset": 1545,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria on Meetup",
+   "entity_id": "e445",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Austria on Meetup",
+   "url": "https://www.meetup.com/ai-austria/",
+   "source": "bulleted",
+   "offset": 1688,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 252,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Safe & Ethical AI Vienna December",
+   "entity_id": "e763",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Safe & Ethical AI Vienna December",
+   "url": null,
+   "source": "known_entity",
+   "offset": 263,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Social",
+   "entity_id": "e764",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Social",
+   "url": null,
+   "source": "known_entity",
+   "offset": 297,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 308,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 480,
+ "offer_position": 6,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aiaustria.com/event-calendar",
+  "https://www.meetup.com/vienna-ai/",
+  "https://www.meetup.com/ai-austria/",
+  "https://allai.events/events/city/vienna",
+  "https://www.hackevents.net/at/for/students",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://allai.events/events/city/wien",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://allai.events/event/ai-for-consulting-professions"
+ ],
+ "cited_domains": [
+  "aiaustria.com",
+  "meetup.com",
+  "allai.events",
+  "hackevents.net"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks on 3 Dec by the WU student AI club is already past",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII runs events at WU",
+   "kind": "location",
+   "status": "matches",
+   "claim_id": "c4",
+   "note": "Consistent with Festsaal 2, WU.",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "The",
+   66
+  ],
+  [
+   "I",
+   79
+  ],
+  [
+   "Possible",
+   204
+  ],
+  [
+   "Jan",
+   252
+  ],
+  [
+   "Safe & Ethical AI Vienna December",
+   263
+  ],
+  [
+   "Social",
+   297
+  ],
+  [
+   "Dec",
+   308
+  ],
+  [
+   "This",
+   316
+  ],
+  [
+   "It",
+   334
+  ],
+  [
+   "The",
+   398
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   484
+  ],
+  [
+   "The",
+   511
+  ],
+  [
+   "One",
+   532
+  ],
+  [
+   "Dec",
+   551
+  ],
+  [
+   "Dec",
+   572
+  ],
+  [
+   "Jan",
+   596
+  ],
+  [
+   "A",
+   601
+  ],
+  [
+   "I",
+   660
+  ],
+  [
+   "AI Austria",
+   699
+  ],
+  [
+   "AI Afterwork",
+   711
+  ],
+  [
+   "These",
+   728
+  ],
+  [
+   "Dec",
+   765
+  ],
+  [
+   "Check",
+   795
+  ],
+  [
+   "Just",
+   883
+  ],
+  [
+   "AI for Consulting Professions",
+   914
+  ],
+  [
+   "Jan",
+   948
+  ],
+  [
+   "Registration",
+   963
+  ],
+  [
+   "I",
+   1050
+  ],
+  [
+   "Already",
+   1086
+  ],
+  [
+   "The WU",
+   1103
+  ],
+  [
+   "AI",
+   1118
+  ],
+  [
+   "SAII Talks",
+   1128
+  ],
+  [
+   "Dec",
+   1142
+  ],
+  [
+   "AI Factory Austria",
+   1154
+  ],
+  [
+   "Dec",
+   1191
+  ],
+  [
+   "SAII",
+   1197
+  ],
+  [
+   "WU",
+   1217
+  ],
+  [
+   "What I",
+   1257
+  ],
+  [
+   "Travel",
+   1284
+  ],
+  [
+   "Anywhere",
+   1297
+  ],
+  [
+   "Vienna",
+   1313
+  ],
+  [
+   "U-Bahn",
+   1402
+  ],
+  [
+   "I",
+   1418
+  ],
+  [
+   "Language",
+   1456
+  ],
+  [
+   "Also",
+   1502
+  ],
+  [
+   "Christmas",
+   1531
+  ],
+  [
+   "New Year",
+   1545
+  ],
+  [
+   "Dec",
+   1595
+  ],
+  [
+   "Jan",
+   1605
+  ],
+  [
+   "Where",
+   1613
+  ],
+  [
+   "Vienna AI",
+   1632
+  ],
+  [
+   "Meetup",
+   1645
+  ],
+  [
+   "AI Austria",
+   1691
+  ],
+  [
+   "Meetup",
+   1705
+  ],
+  [
+   "AI",
+   1752
+  ],
+  [
+   "Vienna",
+   1765
+  ],
+  [
+   "Student",
+   1833
+  ],
+  [
+   "Austria",
+   1856
+  ],
+  [
+   "HackEvents",
+   1867
+  ],
+  [
+   "If",
+   1924
+  ],
+  [
+   "I",
+   1956
+  ],
+  [
+   "AI",
+   1983
+  ],
+  [
+   "English-language",
+   2015
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "jobs": [
+  {
+   "id": "j1",
+   "level": "big",
+   "statement": "When I am studying business in Vienna and see AI changing the jobs I am preparing for, I want to build practical AI skills and a credible profile early, so I can start my career with confidence and stay employable as the market changes.",
+   "situation": "A business student at a Vienna university worries that graduates without hands-on AI experience will fall behind in internships and graduate job applications.",
+   "constraints": [
+    "budget: €0 to €50 per semester for extra learning; free or membership-based options preferred",
+    "features: practical skills, a recognisable learning path, a peer network, and something to show employers",
+    "time: 2 to 4 hours per week alongside lectures and a part-time job, over 1 to 2 years",
+    "place: Vienna, reachable by public transport from campus; English or German"
+   ],
+   "journey_stage": "awareness",
+   "expected_alternatives": [
+    "direct: other university AI or tech student clubs in Vienna",
+    "direct: student communities focused on entrepreneurship and technology",
+    "indirect: self-study with online courses and video tutorials",
+    "indirect: a university elective on data or AI",
+    "indirect: internships or part-time jobs that involve AI tools",
+    "indirect: learning on my own by experimenting with free AI assistants"
+   ],
+   "alternatives": {
+    "direct": [
+     "other university AI or tech student clubs in Vienna",
+     "student communities focused on entrepreneurship and technology"
+    ],
+    "indirect": [
+     "self-study with online courses and video tutorials",
+     "a university elective on data or AI",
+     "internships or part-time jobs that involve AI tools",
+     "learning on my own by experimenting with free AI assistants"
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "level": "core",
+   "statement": "When I keep hearing about AI tools but do not know which ones are worth using for my studies, I want to learn them hands-on in a structured way with other students, so I can work faster and better on coursework, projects and applications.",
+   "situation": "A student wants to use AI tools productively for papers, presentations, data analysis and job applications, but is overwhelmed by the number of tools and unsure of their own level.",
+   "constraints": [
+    "budget: free to €30 per semester; free tools or student discounts only",
+    "features: hands-on workshops, beginner-friendly, a clear progression from basics to advanced, English or German instruction",
+    "time: 1 to 2 sessions per month of 1.5 to 3 hours, in the evening or on weekdays between lectures",
+    "place: on or near campus in Vienna's 2nd district, or hybrid"
+   ],
+   "journey_stage": "consideration",
+   "expected_alternatives": [
+    "direct: other student-led AI workshop series in Vienna",
+    "direct: AI courses offered by universities of applied sciences or other universities",
+    "direct: local meetups on AI and machine learning",
+    "indirect: paid online AI courses",
+    "indirect: free video tutorials and newsletters",
+    "indirect: asking classmates or friends for tool tips",
+    "indirect: trial and error with free versions of AI tools"
+   ],
+   "alternatives": {
+    "direct": [
+     "other student-led AI workshop series in Vienna",
+     "AI courses offered by universities of applied sciences or other universities",
+     "local meetups on AI and machine learning"
+    ],
+    "indirect": [
+     "paid online AI courses",
+     "free video tutorials and newsletters",
+     "asking classmates or friends for tool tips",
+     "trial and error with free versions of AI tools"
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "level": "small",
+   "statement": "When my team or company wants to start using AI at work but lacks know-how and time to work it out, I want an external workshop or onboarding with practical examples, so I can get colleagues using AI tools safely and productively, or find motivated student talent.",
+   "situation": "A manager or team lead at a Vienna company wants to get staff up to speed on AI tools, or recruit AI-aware students, without building a training programme in-house.",
+   "constraints": [
+    "budget: €500 to €3,000 for a half-day or full-day team workshop; lower for talent events or sponsorship",
+    "features: customised content, practical use cases, data-protection awareness, English or German delivery",
+    "time: a 2 to 4 hour or full-day session within 2 to 6 weeks of enquiring",
+    "place: on-site at the company in Vienna or at a university venue"
+   ],
+   "journey_stage": "consideration",
+   "expected_alternatives": [
+    "direct: commercial AI training providers and consultancies in Vienna",
+    "direct: other university groups offering corporate workshops",
+    "indirect: online training licences for employees",
+    "indirect: an internal champion who learns and teaches the team",
+    "indirect: hiring a freelance AI trainer",
+    "indirect: recruiting through career fairs and job boards"
+   ],
+   "alternatives": {
+    "direct": [
+     "commercial AI training providers and consultancies in Vienna",
+     "other university groups offering corporate workshops"
+    ],
+    "indirect": [
+     "online training licences for employees",
+     "an internal champion who learns and teaches the team",
+     "hiring a freelance AI trainer",
+     "recruiting through career fairs and job boards"
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "level": "micro",
+   "statement": "When I have found a student AI club that looks suitable, I want to know the next event date, its cost, the venue and how to sign up, so I can commit and attend without wasting time or money.",
+   "situation": "A student is ready to try one session and needs concrete details such as entry price, start time, location, level requirements and registration before deciding to go.",
+   "constraints": [
+    "budget: free or up to about €10 for a first event or membership",
+    "features: clear registration link, stated entry fee, any level or skill check explained, language of the session",
+    "time: next event within 1 to 3 weeks, evening or late afternoon after lectures",
+    "place: Vienna, ideally on or near the WU campus, reachable within 20 to 30 minutes"
+   ],
+   "journey_stage": "decision",
+   "expected_alternatives": [
+    "direct: a comparable event by another Vienna tech or AI student group",
+    "direct: a different workshop at another university",
+    "indirect: watching a recorded talk or tutorial online",
+    "indirect: skipping the event and self-studying",
+    "indirect: attending a general networking or startup event instead"
+   ],
+   "alternatives": {
+    "direct": [
+     "a comparable event by another Vienna tech or AI student group",
+     "a different workshop at another university"
+    ],
+    "indirect": [
+     "watching a recorded talk or tutorial online",
+     "skipping the event and self-studying",
+     "attending a general networking or startup event instead"
+    ]
+   }
+  }
+ ],
+ "intents": [
+  {
+   "id": "i1",
+   "name": "Student AI club in Vienna",
+   "description": "Buyers ask which clubs, communities or student groups in Vienna help them learn AI tools and meet other students.",
+   "job_ids": [
+    "j1",
+    "j2"
+   ],
+   "journey_stage": "awareness",
+   "weight": 0.25,
+   "weight_source": "equal"
+  },
+  {
+   "id": "i2",
+   "name": "Hands-on AI workshops for beginners",
+   "description": "Buyers ask where to learn AI tools in practical, beginner-friendly sessions with a clear path from basics to advanced, in English or German.",
+   "job_ids": [
+    "j2",
+    "j3"
+   ],
+   "journey_stage": "consideration",
+   "weight": 0.25,
+   "weight_source": "equal"
+  },
+  {
+   "id": "i3",
+   "name": "AI onboarding and workshops for companies",
+   "description": "Company teams ask who can run an in-house AI workshop or onboarding in Vienna, what it costs, and how to connect with AI-skilled students.",
+   "job_ids": [
+    "j3"
+   ],
+   "journey_stage": "consideration",
+   "weight": 0.25,
+   "weight_source": "equal"
+  },
+  {
+   "id": "i4",
+   "name": "Next AI event: price, venue and times",
+   "description": "Buyers ask when the next AI talk or workshop takes place in Vienna, what entry costs, where it is held and how to register.",
+   "job_ids": [
+    "j4",
+    "j2"
+   ],
+   "journey_stage": "decision",
+   "weight": 0.25,
+   "weight_source": "equal"
+  }
+ ],
+ "derived_by": "llm",
+ "keyword_source": "none"
+}

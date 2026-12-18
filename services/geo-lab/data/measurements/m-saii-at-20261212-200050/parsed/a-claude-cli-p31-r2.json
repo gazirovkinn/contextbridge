@@ -1,0 +1,895 @@
+{
+ "answer_id": "a-claude-cli-p31-r2",
+ "prompt_id": "p31",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Hernstein und die WKO-Übersicht",
+   "entity_id": "e423",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Hernstein und die WKO-Übersicht",
+   "url": null,
+   "source": "numbered",
+   "offset": 1331,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Private Anbieter mit Inhouse-Format",
+   "entity_id": "e424",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Private Anbieter mit Inhouse-Format",
+   "url": null,
+   "source": "numbered",
+   "offset": 1568,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e59",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Haufe Akademie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1621,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fragen an die Anbieter",
+   "entity_id": "e425",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Fragen an die Anbieter",
+   "url": null,
+   "source": "headings",
+   "offset": 2015,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2236,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Rechtlicher Hintergrund",
+   "entity_id": "e168",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Rechtlicher Hintergrund",
+   "url": null,
+   "source": "headings",
+   "offset": 2520,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "derStandard",
+   "entity_id": "e426",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Die WKO sagt, die Pflicht zur KI-Kompetenz nach AI Act gelte unabhängig von Unternehmensgröße und Risikoklasse. Die Quellen nennen unterschiedliche Startdaten. Ich kenne Februar 2025 als Beginn, prüfe",
+   "url": "https://www.derstandard.at/story/3000000256074/ki-systeme-im-unternehmen-neue-pflichten-durch-den-ai-act",
+   "source": "prose",
+   "offset": 2828,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Förderungen",
+   "entity_id": "e427",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Förderungen",
+   "url": null,
+   "source": "headings",
+   "offset": 3129,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Nachweis",
+   "entity_id": "e421",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Nachweis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4213,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKO",
+   "entity_id": "e6",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WKO",
+   "url": null,
+   "source": "known_entity",
+   "offset": 199,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "KI-Führerschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 234,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 401,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 802,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 814,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 838,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1125,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1331,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wko.at/wien/news/fit-fuer-die-digitale-zukunft--mit-dem-wifi-ki-fuehrerschein-",
+  "https://www.wko.at/wien/gewerbe-handwerk/gewerbliche-dienstleister/personaldienstleister/veranstaltungen-personaldienstleister-rueckblick-2025",
+  "https://wko.at/wien/praesentation-fuer-den-kasten-rechts.pdf",
+  "https://www.wifi-ooe.at/fileadmin/content/ZN/4_KI_Revolution_im_B%C3%BCro.pdf",
+  "https://www.wko.at/digitalisierung/ki-guidelines/schulungen-und-weiterbildungen",
+  "https://www.haufe-akademie.de/ki-inhouse",
+  "https://www.taylorwessing.com/de/insights-and-events/insights/2025/02/online-schulung-ki-kompetenz",
+  "https://www.wko.at/oe/digitalisierung/ai-act-eu",
+  "https://www.derstandard.at/story/3000000256074/ki-systeme-im-unternehmen-neue-pflichten-durch-den-ai-act",
+  "https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf",
+  "https://www.wko.at/wien/foerderungen/bildung/weiterbildung-mitarbeiter/aus-und-weiterbildung-fuer-mitarbeitende"
+ ],
+ "cited_domains": [
+  "wko.at",
+  "wifi-ooe.at",
+  "haufe-akademie.de",
+  "taylorwessing.com",
+  "derstandard.at",
+  "waff.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Unternehmen Ihrer Größe",
+   8
+  ],
+  [
+   "Wien",
+   35
+  ],
+  [
+   "Arten",
+   52
+  ],
+  [
+   "Anbietern",
+   62
+  ],
+  [
+   "Frage",
+   75
+  ],
+  [
+   "Konkrete Preise",
+   82
+  ],
+  [
+   "Termine",
+   102
+  ],
+  [
+   "Sie",
+   146
+  ],
+  [
+   "Mögliche Anbieter",
+   164
+  ],
+  [
+   "WIFI Wien",
+   188
+  ],
+  [
+   "WKO",
+   199
+  ],
+  [
+   "Das WIFI",
+   211
+  ],
+  [
+   "KI-Führerschein",
+   234
+  ],
+  [
+   "Er",
+   347
+  ],
+  [
+   "Unternehmen",
+   355
+  ],
+  [
+   "KI-Kompetenz",
+   401
+  ],
+  [
+   "Mitarbeitenden",
+   420
+  ],
+  [
+   "Die WKO Wien",
+   454
+  ],
+  [
+   "Workshops",
+   480
+  ],
+  [
+   "KI-Einsatz",
+   506
+  ],
+  [
+   "HR-Bereich",
+   520
+  ],
+  [
+   "Eine",
+   695
+  ],
+  [
+   "WIFI-Wien-Präsentation",
+   701
+  ],
+  [
+   "Copilot",
+   802
+  ],
+  [
+   "ChatGPT",
+   814
+  ],
+  [
+   "Lizenzen",
+   828
+  ],
+  [
+   "Datenschutz",
+   838
+  ],
+  [
+   "Schulung",
+   854
+  ],
+  [
+   "Voraussetzungen",
+   867
+  ],
+  [
+   "Sie",
+   884
+  ],
+  [
+   "Angebot",
+   905
+  ],
+  [
+   "Schulungen",
+   931
+  ],
+  [
+   "Das WIFI Oberösterreich",
+   948
+  ],
+  [
+   "Inhouse-Kurs",
+   986
+  ],
+  [
+   "KI",
+   1000
+  ],
+  [
+   "Büro-Alltag",
+   1006
+  ],
+  [
+   "Er",
+   1103
+  ],
+  [
+   "ChatGPT",
+   1116
+  ],
+  [
+   "Gemini",
+   1125
+  ],
+  [
+   "Copilot",
+   1136
+  ],
+  [
+   "Tage",
+   1184
+  ],
+  [
+   "Das",
+   1190
+  ],
+  [
+   "Wien",
+   1204
+  ],
+  [
+   "Format",
+   1238
+  ],
+  [
+   "Fragen Sie",
+   1260
+  ],
+  [
+   "WIFI Wien",
+   1275
+  ],
+  [
+   "Angebot",
+   1321
+  ],
+  [
+   "Hernstein",
+   1336
+  ],
+  [
+   "WKO-Übersicht",
+   1354
+  ],
+  [
+   "Die WKO",
+   1375
+  ],
+  [
+   "Schulungen",
+   1391
+  ],
+  [
+   "Weiterbildungen",
+   1406
+  ],
+  [
+   "KI",
+   1425
+  ],
+  [
+   "Das",
+   1511
+  ],
+  [
+   "Ausgangspunkt",
+   1529
+  ],
+  [
+   "Marktvergleich",
+   1551
+  ],
+  [
+   "Private Anbieter",
+   1573
+  ],
+  [
+   "Inhouse-Format",
+   1594
+  ],
+  [
+   "Die",
+   1616
+  ],
+  [
+   "Haufe Akademie",
+   1621
+  ],
+  [
+   "Inhouse-Schulungen",
+   1686
+  ],
+  [
+   "Ihre Tools",
+   1722
+  ],
+  [
+   "Praxisfälle",
+   1737
+  ],
+  [
+   "Sie",
+   1769
+  ],
+  [
+   "Auch Kanzleien",
+   1821
+  ],
+  [
+   "Beratungen",
+   1840
+  ],
+  [
+   "Taylor Wessing",
+   1856
+  ],
+  [
+   "Schulungen",
+   1979
+  ],
+  [
+   "AI Act",
+   1993
+  ],
+  [
+   "DSGVO",
+   2004
+  ],
+  [
+   "Fragen",
+   2018
+  ],
+  [
+   "Anbieter",
+   2032
+  ],
+  [
+   "Arbeiten Sie",
+   2043
+  ],
+  [
+   "HR-Fällen",
+   2069
+  ],
+  [
+   "Stellenanzeigen",
+   2082
+  ],
+  [
+   "Bewerbungsprozess",
+   2099
+  ],
+  [
+   "Mitarbeitergespräche",
+   2118
+  ],
+  [
+   "Policies",
+   2140
+  ],
+  [
+   "Wie",
+   2153
+  ],
+  [
+   "Sie",
+   2167
+  ],
+  [
+   "Datenschutz",
+   2173
+  ],
+  [
+   "Das",
+   2188
+  ],
+  [
+   "Personaldaten",
+   2201
+  ],
+  [
+   "Bewerberdaten",
+   2219
+  ],
+  [
+   "KI-Tools",
+   2236
+  ],
+  [
+   "Auftragsverarbeitung",
+   2246
+  ],
+  [
+   "Einwilligungen",
+   2268
+  ],
+  [
+   "Betriebsvereinbarungen",
+   2287
+  ],
+  [
+   "Stellen Sie",
+   2313
+  ],
+  [
+   "Ende",
+   2328
+  ],
+  [
+   "Teilnahmebestätigungen",
+   2335
+  ],
+  [
+   "Sie",
+   2369
+  ],
+  [
+   "Nachweis der KI-Kompetenz",
+   2377
+  ],
+  [
+   "Wird",
+   2421
+  ],
+  [
+   "Schulung",
+   2430
+  ],
+  [
+   "Tools",
+   2447
+  ],
+  [
+   "Sie",
+   2472
+  ],
+  [
+   "Beispiel Copilot",
+   2500
+  ],
+  [
+   "Rechtlicher Hintergrund\nDie WKO",
+   2523
+  ],
+  [
+   "Pflicht",
+   2565
+  ],
+  [
+   "KI-Kompetenz",
+   2577
+  ],
+  [
+   "AI Act",
+   2596
+  ],
+  [
+   "Unternehmensgröße",
+   2674
+  ],
+  [
+   "Risikoklasse",
+   2696
+  ],
+  [
+   "Die Quellen",
+   2710
+  ],
+  [
+   "Startdaten",
+   2746
+  ],
+  [
+   "Ich",
+   2758
+  ],
+  [
+   "Februar",
+   2768
+  ],
+  [
+   "Beginn",
+   2785
+  ],
+  [
+   "Sie",
+   2800
+  ],
+  [
+   "Laut",
+   2823
+  ],
+  [
+   "Standard",
+   2832
+  ],
+  [
+   "AI Act",
+   2958
+  ],
+  [
+   "Sanktionen",
+   2984
+  ],
+  [
+   "Fehlende Kompetenz",
+   3000
+  ],
+  [
+   "DSGVO",
+   3040
+  ],
+  [
+   "Die RTR-Servicestelle",
+   3063
+  ],
+  [
+   "Fragen",
+   3109
+  ],
+  [
+   "AI Act",
+   3120
+  ],
+  [
+   "Förderungen",
+   3132
+  ],
+  [
+   "Der",
+   3146
+  ],
+  [
+   "Innovationsförderung",
+   3170
+  ],
+  [
+   "KMU",
+   3195
+  ],
+  [
+   "Sie",
+   3305
+  ],
+  [
+   "Weiterbildung",
+   3332
+  ],
+  [
+   "Beratung",
+   3369
+  ],
+  [
+   "Laut",
+   3383
+  ],
+  [
+   "Quelle",
+   3395
+  ],
+  [
+   "Antragsfrist",
+   3413
+  ],
+  [
+   "August",
+   3433
+  ],
+  [
+   "Fragen Sie",
+   3446
+  ],
+  [
+   "Runde",
+   3484
+  ],
+  [
+   "Die WKO Wien",
+   3519
+  ],
+  [
+   "Förderung der Weiterbildung",
+   3549
+  ],
+  [
+   "Mitarbeitende",
+   3581
+  ],
+  [
+   "Danach",
+   3710
+  ],
+  [
+   "Kurskosten",
+   3733
+  ],
+  [
+   "Schulungsträgern",
+   3757
+  ],
+  [
+   "Die Bedingungen",
+   3785
+  ],
+  [
+   "Sie",
+   3809
+  ],
+  [
+   "Antrags-Check der WKO",
+   3858
+  ],
+  [
+   "Klären Sie",
+   3903
+  ],
+  [
+   "Förderung",
+   3918
+  ],
+  [
+   "Buchung",
+   3938
+  ],
+  [
+   "Maßnahmen",
+   3954
+  ],
+  [
+   "Antragstellung",
+   3984
+  ],
+  [
+   "Nächste Schritte\nHolen Sie Angebote",
+   4020
+  ],
+  [
+   "WIFI Wien",
+   4060
+  ],
+  [
+   "Anbietern",
+   4096
+  ],
+  [
+   "Schicken Sie",
+   4111
+  ],
+  [
+   "Anfrage",
+   4139
+  ],
+  [
+   "Personen",
+   4151
+  ],
+  [
+   "Praxisfälle",
+   4161
+  ],
+  [
+   "Personalarbeit",
+   4181
+  ],
+  [
+   "Datenschutz",
+   4197
+  ],
+  [
+   "Nachweis",
+   4213
+  ],
+  [
+   "Dann",
+   4223
+  ],
+  [
+   "Angebote",
+   4244
+  ],
+  [
+   "Ich",
+   4270
+  ],
+  [
+   "Ihnen",
+   4279
+  ],
+  [
+   "Anfragetext",
+   4296
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

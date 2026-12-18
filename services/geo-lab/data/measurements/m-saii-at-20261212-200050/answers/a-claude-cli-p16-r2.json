@@ -1,0 +1,76 @@
+{
+ "answer_id": "a-claude-cli-p16-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p16",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:12:52+00:00",
+ "seconds": 20.225,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wo finde ich in Wien einen KI-Workshop oder Vortrag für Studierende in den nächsten zwei Wochen, am besten am späten Nachmittag nach der Uni und mit Anmeldelink? Eintritt maximal 10 €.",
+ "raw_text": "Ich habe zwei Veranstaltungen gefunden, die zu Ihren Kriterien passen könnten. Bei beiden sind Preis und Anmeldelink nicht bestätigt.\n\n**Beste Option: „Wissenschaftlich Schreiben mit KI“ (MedUni Wien)**\n- **Termin:** Dienstag, 15.12.2026, 16:00–20:00 Uhr, also am späten Nachmittag und Abend.\n- **Ort:** Mehrzweckraum der Universitätsbibliothek im AKH, Ebene 5, in Präsenz.\n- **Inhalt:** verantwortungsvoller KI-Einsatz bei wissenschaftlichen Abschlussarbeiten.\n- **Anmeldung:** Die Seite nennt einen Anmeldelink, den ich in den Suchergebnissen nicht als URL gesehen habe. Sie finden ihn auf der [Veranstaltungsseite der UB MedUni Wien](https://ub.meduniwien.ac.at/blog/?p=50541).\n- **Preis:** Dazu habe ich nichts gefunden. Solche Bibliotheksworkshops sind oft kostenlos, das ist aber nicht bestätigt.\n- **Zielgruppe:** Der Workshop richtet sich vermutlich an MedUni-Studierende. Ob andere Studierende teilnehmen dürfen, habe ich nicht geprüft.\n\n**Weitere Möglichkeiten (weniger sicher)**\n- **Safe & Ethical AI Vienna, December Social am 14.12.:** Das ist ein informelles Treffen. Ich habe weder Uhrzeit noch Preis noch Anmeldelink gefunden. Details stehen in den Listen bei [allai.events](https://allai.events/events/city/wien) und [hackevents.net](https://www.hackevents.net/at/cities/vienna/topics/ai-ml).\n- **Cursor Hackathon Vienna am 18.12.:** Dazu gab es nur eine kurze Erwähnung ohne Angaben zu Kosten oder Zielgruppe. Das sollten Sie auf der Veranstaltungsseite prüfen.\n\n**Nicht mehr aktuell oder nicht passend**\n- Die Termine „SAII Talks“ (3.12., WU), „Vienna Agentics Meetup“ (3.12.) und „Codex Community Build“ (28.11., TU Wien) sind schon vorbei. Die Organisatoren wiederholen solche Formate oft, deshalb lohnt sich ein Blick auf ihre Seiten.\n- Der Workshop für Jus-Studierende bei [Benn-Ibler](https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/) war am 23.11.\n- Die Workshops der Wirtschaftsagentur Wien sind für Schulklassen und im Dezember ausgebucht.\n- Der ÖPWZ-Kurs ist kostenpflichtig und für Führungskräfte.\n\nViele Unis veranstalten kurz vor Weihnachten kaum noch etwas. Fragen Sie deshalb direkt bei Ihrer Uni-Bibliothek, der ÖH oder den Studierendenclubs (z. B. SAII an der WU) nach. Dort laufen die Anmeldungen oft über Instagram, Discord oder Luma.\n\nWenn Sie mir Ihre Uni und Ihr Fach nennen, suche ich gezielter.\n\nSources:\n- [SAVE THE DATE: Workshop für Studierende: Wissenschaftlich Schreiben mit KI (UB MedUni Wien)](https://ub.meduniwien.ac.at/blog/?p=50541)\n- [40 AI events in Vienna (hackevents.net)](https://www.hackevents.net/at/cities/vienna/topics/ai-ml)\n- [AI Events in Wien 2026–2027 (allai.events)](https://allai.events/events/city/wien)\n- [KI verstehen Wien (Benn-Ibler)](https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/)",
+ "citations": [
+  {
+   "url": "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "title": "Veranstaltungsseite der UB MedUni Wien"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "allai.events"
+  },
+  {
+   "url": "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "title": "hackevents.net"
+  },
+  {
+   "url": "https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/",
+   "title": "Benn-Ibler"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6948,
+  "output_tokens": 1769,
+  "cost_usd": 0.0567328
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Vortrag Studierende Wien Dezember 2026 Anmeldung",
+   "AI meetup Vienna December 2026 students free event"
+  ],
+  "search_result_urls": [
+   "https://www.hackevents.net/at/for/students",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://codex-events.com/events/codex-build-vienna-2026-11-28",
+   "https://allai.events/event/vienna-agentics-meetup-the-terminal-is-the-engine",
+   "https://allai.events/events/city/wien",
+   "https://foundercal.com/events/fair-ai-impact-summit-wu-wien-317379969",
+   "https://allai.events/events/austria/vienna",
+   "https://allai.events/events/city/vienna",
+   "https://ub.meduniwien.ac.at/blog/?p=50541",
+   "https://www.opwz.com/kurse-lehrgaenge/kuenstliche-intelligenz-ki-artificial-intelligence-ai.html",
+   "https://anmeldung-workshop.wien-event.at/anmeldung/workshops/ahs_ms_pts/kime",
+   "https://www.benn-ibler.com/de/events/workshop-ki-verstehen-wien-261123/",
+   "https://ub.meduniwien.ac.at/services/teaching-library/veranstaltungen-hochschulschriften-erfolgreich-verfassen/",
+   "https://wienerbezirksblatt.at/kostenlose-ki-workshops-1-000-kurse-fuer-einsteiger/",
+   "https://ai-at.eu/training/ki-praxis-mit-academicai-fuer-die-verwaltung-von-forschungseinrichtungen-2/",
+   "https://ai-at.eu/en/events/",
+   "https://ub.meduniwien.ac.at/en/services/plagiarism-review/veranstaltungen-hochschulschriften-erfolgreich-verfassen-1/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

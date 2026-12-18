@@ -1,0 +1,715 @@
+{
+ "answer_id": "a-claude-cli-p21-r1",
+ "prompt_id": "p21",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Universität Wien",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Universität Wien: Es gibt KI-Kurse und Workshops über u:rise. Die Universitätsbibliothek bietet die Reihe „AI Literacy\" an. Das sind aber einzelne Termine ohne durchgehenden Lernpfad. (Uni Wien: KI im",
+   "url": null,
+   "source": "bulleted",
+   "offset": 376,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Die Universitätsbibliothek",
+   "entity_id": "e160",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Die Universitätsbibliothek",
+   "url": null,
+   "source": "known_entity",
+   "offset": 444,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Literacy",
+   "entity_id": "e174",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Literacy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 489,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien: Das Projekt AI4All läuft von Oktober 2025 bis August 2028. Geplant ist ein fakultätsübergreifendes KI-Modul mit 12 ECTS für Studiengänge außerhalb der Informatik. Es ist aber ein Lehrprojekt ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 751,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ECTS",
+   "entity_id": "e541",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "ECTS",
+   "url": null,
+   "source": "known_entity",
+   "offset": 937,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 973,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TUna",
+   "entity_id": "e46",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien: Das Projekt AI4All läuft von Oktober 2025 bis August 2028. Geplant ist ein fakultätsübergreifendes KI-Modul mit 12 ECTS für Studiengänge außerhalb der Informatik. Es ist aber ein Lehrprojekt ",
+   "url": "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "source": "bulleted",
+   "offset": 1066,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Campus Wien",
+   "entity_id": "e42",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "FH Campus Wien: Das „Prompt Labor\" ist ein Experimentierraum für KI-Literacy. Es ist ein Einzelformat.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1182,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: Das Master-Programm AI & Data Science ist nach Semestern aufgebaut. Das ist ein Studium und kein Verein.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1291,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Master-Programm AI & Data Science",
+   "entity_id": "e340",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien: Das Master-Programm AI & Data Science ist nach Semestern aufgebaut. Das ist ein Studium und kein Verein.",
+   "url": "https://technikum-wien.at/en/programs/master-ai-engineering",
+   "source": "bulleted",
+   "offset": 1320,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU Wien: Das Applied AI Network und der AI in Action Hackathon sind Veranstaltungen. Ob es dazu eine studentische Gruppe gibt, habe ich nicht geprüft.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1484,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WU Wien: Das Applied AI Network und der AI in Action Hackathon sind Veranstaltungen. Ob es dazu eine studentische Gruppe gibt, habe ich nicht geprüft.",
+   "url": "https://wu.ac.at/applied-ai-network/events/past-events",
+   "source": "bulleted",
+   "offset": 1503,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WU Wien: Das Applied AI Network und der AI in Action Hackathon sind Veranstaltungen. Ob es dazu eine studentische Gruppe gibt, habe ich nicht geprüft.",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025",
+   "source": "bulleted",
+   "offset": 1588,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Bei der HTU Wien",
+   "entity_id": "e341",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Bei der HTU Wien (TU Wien) und den Fachschaften Informatik nach Referaten oder Hochschulgruppen zu KI.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1837,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HTU Wien",
+   "entity_id": "e37",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Bei der HTU Wien (TU Wien) und den Fachschaften Informatik nach Referaten oder Hochschulgruppen zu KI.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1847,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fachschaften Informatik",
+   "entity_id": "e100",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Bei der HTU Wien (TU Wien) und den Fachschaften Informatik nach Referaten oder Hochschulgruppen zu KI.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1878,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Bei der ÖH der jeweiligen Uni nach Initiativen und Vereinen. Die ÖH führt oft Listen studentischer Gruppen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1960,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Im Vereinsregister",
+   "entity_id": "e342",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Im Vereinsregister (ZVR) und auf Plattformen wie Meetup oder LinkedIn mit Stichworten wie „AI Club Wien\" oder „Machine Learning Student Society Vienna\".",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2064,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2131,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bei Instituten und Lehrenden",
+   "entity_id": "e343",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Bei Instituten und Lehrenden. Studentische KI-Gruppen hängen oft an einem Institut, und eine Anfrage dort führt schneller zum Ziel.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2223,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2485,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 376,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://urise.univie.ac.at/mod/booking/optionview.php?optionid=2412&cmid=11287",
+  "https://www.tuwien.at/en/mwbw/im/pim/projects/ai4all",
+  "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+  "https://technikum-wien.at/en/programs/master-ai-engineering",
+  "https://wu.ac.at/applied-ai-network/events/past-events",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "urise.univie.ac.at",
+  "tuwien.at",
+  "technikum-wien.at",
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Wien",
+   12
+  ],
+  [
+   "Studierendenverein",
+   24
+  ],
+  [
+   "KI",
+   57
+  ],
+  [
+   "Semester",
+   73
+  ],
+  [
+   "Lernweg",
+   110
+  ],
+  [
+   "Drei Suchen",
+   128
+  ],
+  [
+   "Angebote der Hochschulen",
+   150
+  ],
+  [
+   "Workshops",
+   208
+  ],
+  [
+   "Leitfäden",
+   219
+  ],
+  [
+   "Studiengänge",
+   233
+  ],
+  [
+   "Das",
+   247
+  ],
+  [
+   "Verein",
+   281
+  ],
+  [
+   "Kleine Initiativen",
+   300
+  ],
+  [
+   "Was",
+   352
+  ],
+  [
+   "Universität Wien",
+   380
+  ],
+  [
+   "Es",
+   400
+  ],
+  [
+   "KI-Kurse",
+   408
+  ],
+  [
+   "Workshops",
+   421
+  ],
+  [
+   "Die Universitätsbibliothek",
+   444
+  ],
+  [
+   "Reihe",
+   482
+  ],
+  [
+   "AI Literacy",
+   489
+  ],
+  [
+   "Das",
+   506
+  ],
+  [
+   "Termine",
+   529
+  ],
+  [
+   "Lernpfad",
+   556
+  ],
+  [
+   "Uni Wien",
+   568
+  ],
+  [
+   "KI",
+   578
+  ],
+  [
+   "Studium",
+   584
+  ],
+  [
+   "TU Wien",
+   755
+  ],
+  [
+   "Das Projekt",
+   766
+  ],
+  [
+   "AI4All",
+   779
+  ],
+  [
+   "Oktober",
+   851
+  ],
+  [
+   "August",
+   868
+  ],
+  [
+   "Geplant",
+   881
+  ],
+  [
+   "KI-Modul",
+   921
+  ],
+  [
+   "ECTS",
+   937
+  ],
+  [
+   "Studiengänge",
+   946
+  ],
+  [
+   "Informatik",
+   973
+  ],
+  [
+   "Es",
+   985
+  ],
+  [
+   "Lehrprojekt",
+   1001
+  ],
+  [
+   "Verein",
+   1022
+  ],
+  [
+   "Außerdem",
+   1030
+  ],
+  [
+   "KI-Assistenten",
+   1051
+  ],
+  [
+   "TUna",
+   1067
+  ],
+  [
+   "FH Campus Wien",
+   1186
+  ],
+  [
+   "Das",
+   1204
+  ],
+  [
+   "Prompt Labor",
+   1209
+  ],
+  [
+   "Experimentierraum",
+   1231
+  ],
+  [
+   "KI-Literacy",
+   1253
+  ],
+  [
+   "Es",
+   1266
+  ],
+  [
+   "Einzelformat",
+   1277
+  ],
+  [
+   "FH Technikum Wien",
+   1295
+  ],
+  [
+   "Das",
+   1316
+  ],
+  [
+   "Master-Programm AI & Data Science",
+   1321
+  ],
+  [
+   "Semestern",
+   1426
+  ],
+  [
+   "Das",
+   1447
+  ],
+  [
+   "Studium",
+   1459
+  ],
+  [
+   "Verein",
+   1476
+  ],
+  [
+   "WU Wien",
+   1488
+  ],
+  [
+   "Das",
+   1499
+  ],
+  [
+   "Applied AI Network",
+   1504
+  ],
+  [
+   "AI",
+   1589
+  ],
+  [
+   "Action Hackathon",
+   1595
+  ],
+  [
+   "Veranstaltungen",
+   1723
+  ],
+  [
+   "Ob",
+   1740
+  ],
+  [
+   "Gruppe",
+   1769
+  ],
+  [
+   "Wo",
+   1809
+  ],
+  [
+   "Bei",
+   1839
+  ],
+  [
+   "HTU Wien",
+   1849
+  ],
+  [
+   "TU Wien",
+   1861
+  ],
+  [
+   "Fachschaften Informatik",
+   1880
+  ],
+  [
+   "Referaten",
+   1911
+  ],
+  [
+   "Hochschulgruppen",
+   1926
+  ],
+  [
+   "KI",
+   1946
+  ],
+  [
+   "Bei",
+   1952
+  ],
+  [
+   "ÖH",
+   1962
+  ],
+  [
+   "Uni",
+   1982
+  ],
+  [
+   "Initiativen",
+   1991
+  ],
+  [
+   "Vereinen",
+   2007
+  ],
+  [
+   "Die ÖH",
+   2017
+  ],
+  [
+   "Listen",
+   2034
+  ],
+  [
+   "Gruppen",
+   2055
+  ],
+  [
+   "Im",
+   2066
+  ],
+  [
+   "Vereinsregister",
+   2071
+  ],
+  [
+   "ZVR",
+   2088
+  ],
+  [
+   "Plattformen",
+   2103
+  ],
+  [
+   "Meetup",
+   2119
+  ],
+  [
+   "LinkedIn",
+   2131
+  ],
+  [
+   "Stichworten",
+   2144
+  ],
+  [
+   "AI Club Wien",
+   2161
+  ],
+  [
+   "Machine Learning Student Society Vienna",
+   2181
+  ],
+  [
+   "Bei Instituten",
+   2225
+  ],
+  [
+   "Lehrenden",
+   2244
+  ],
+  [
+   "Studentische KI-Gruppen",
+   2255
+  ],
+  [
+   "Institut",
+   2299
+  ],
+  [
+   "Anfrage",
+   2318
+  ],
+  [
+   "Ziel",
+   2351
+  ],
+  [
+   "Wenn",
+   2358
+  ],
+  [
+   "Uni",
+   2388
+  ],
+  [
+   "FH",
+   2397
+  ],
+  [
+   "ML",
+   2439
+  ],
+  [
+   "Programmieren",
+   2443
+  ],
+  [
+   "KI-Kompetenz",
+   2485
+  ],
+  [
+   "Studium",
+   2501
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

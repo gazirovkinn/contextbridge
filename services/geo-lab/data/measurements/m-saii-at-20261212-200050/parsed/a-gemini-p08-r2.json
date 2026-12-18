@@ -1,0 +1,751 @@
+{
+ "answer_id": "a-gemini-p08-r2",
+ "prompt_id": "p08",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Grok Build",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Grok Build / Cursor Hackathon Vienna",
+   "url": null,
+   "source": "bulleted",
+   "offset": 230,
+   "alt_names": [
+    "Cursor Hackathon Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 411,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsuniversität Wien",
+   "entity_id": "e48",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Wirtschaftsuniversität Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 420,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 450,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 555,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Agenten",
+   "entity_id": "e411",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "KI-Agenten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 710,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "*(Hinweis: Der jüngste reine Studi-Hackathon der AI Society Vienna an der WU fand bereits gestern, am 11. Dezember 2026, statt.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 786,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Kode",
+   "url": null,
+   "source": "known_entity",
+   "offset": 995,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kekse & Build",
+   "entity_id": "e114",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Kekse & Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1001,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1030,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Inhalt",
+   "entity_id": "e313",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Inhalt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1096,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1300,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2250,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Afterwork #8",
+   "entity_id": "e107",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Für den Jahresbeginn lohnt sich außerdem der Blick auf das AI Afterwork #8 von AI Austria am 12. Januar 2027 (sophie7, 1070 Wien) zum lockeren Vernetzen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2509,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2533,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Je",
+   0
+  ],
+  [
+   "Event",
+   22
+  ],
+  [
+   "Uni",
+   44
+  ],
+  [
+   "Community",
+   69
+  ],
+  [
+   "Praxis-Event",
+   80
+  ],
+  [
+   "KI-Termine",
+   125
+  ],
+  [
+   "Wien",
+   139
+  ],
+  [
+   "Stand",
+   145
+  ],
+  [
+   "Dezember",
+   155
+  ],
+  [
+   "Nächstes",
+   179
+  ],
+  [
+   "Hands-on-Event",
+   195
+  ],
+  [
+   "Uni",
+   226
+  ],
+  [
+   "Grok Build",
+   234
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   247
+  ],
+  [
+   "Wann",
+   279
+  ],
+  [
+   "Freitag",
+   287
+  ],
+  [
+   "Dezember",
+   302
+  ],
+  [
+   "Einlass",
+   319
+  ],
+  [
+   "Uhr",
+   336
+  ],
+  [
+   "Coding",
+   341
+  ],
+  [
+   "Uhr",
+   360
+  ],
+  [
+   "Demos & Networking",
+   365
+  ],
+  [
+   "Uhr",
+   394
+  ],
+  [
+   "Wo",
+   405
+  ],
+  [
+   "WU Wien",
+   411
+  ],
+  [
+   "Wirtschaftsuniversität Wien",
+   420
+  ],
+  [
+   "Library & Learning Center",
+   450
+  ],
+  [
+   "Eintritt",
+   482
+  ],
+  [
+   "Kostenlos",
+   496
+  ],
+  [
+   "Anmeldung",
+   519
+  ],
+  [
+   "Freischaltung",
+   534
+  ],
+  [
+   "Luma",
+   555
+  ],
+  [
+   "Plätze",
+   576
+  ],
+  [
+   "Für",
+   604
+  ],
+  [
+   "Studierende",
+   615
+  ],
+  [
+   "Entwickler",
+   628
+  ],
+  [
+   "Tüftler",
+   649
+  ],
+  [
+   "Teams",
+   671
+  ],
+  [
+   "Personen",
+   683
+  ],
+  [
+   "KI-Agenten",
+   710
+  ],
+  [
+   "Hinweis",
+   739
+  ],
+  [
+   "Der",
+   748
+  ],
+  [
+   "Studi-Hackathon",
+   766
+  ],
+  [
+   "AI Society Vienna",
+   788
+  ],
+  [
+   "WU",
+   815
+  ],
+  [
+   "Dezember",
+   847
+  ],
+  [
+   "Frühere Alternativen",
+   884
+  ],
+  [
+   "Woche",
+   913
+  ],
+  [
+   "Studierende",
+   930
+  ],
+  [
+   "Mittwoch",
+   947
+  ],
+  [
+   "Dezember",
+   961
+  ],
+  [
+   "Uhr",
+   988
+  ],
+  [
+   "Kode",
+   995
+  ],
+  [
+   "Kekse & Build",
+   1001
+  ],
+  [
+   "Wo",
+   1024
+  ],
+  [
+   "AI Factory Austria",
+   1030
+  ],
+  [
+   "AI",
+   1050
+  ],
+  [
+   "AT",
+   1053
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   1058
+  ],
+  [
+   "Wien",
+   1085
+  ],
+  [
+   "Inhalt",
+   1096
+  ],
+  [
+   "Praxisnahe KI-Workshops",
+   1106
+  ],
+  [
+   "Workflows",
+   1144
+  ],
+  [
+   "Google Antigravity",
+   1158
+  ],
+  [
+   "Community-Ausklang",
+   1195
+  ],
+  [
+   "Studierende",
+   1223
+  ],
+  [
+   "Eintritt",
+   1252
+  ],
+  [
+   "Kostenlos",
+   1266
+  ],
+  [
+   "Registrierung",
+   1279
+  ],
+  [
+   "Eventbrite",
+   1300
+  ],
+  [
+   "Dienstag",
+   1332
+  ],
+  [
+   "Dezember",
+   1346
+  ],
+  [
+   "Uhr",
+   1377
+  ],
+  [
+   "CeSCoS & ID Law Talk",
+   1383
+  ],
+  [
+   "Welcome",
+   1407
+  ],
+  [
+   "New Era of Digital Health",
+   1422
+  ],
+  [
+   "Power",
+   1449
+  ],
+  [
+   "Politics",
+   1456
+  ],
+  [
+   "Fight for Justice",
+   1473
+  ],
+  [
+   "Age of AI",
+   1498
+  ],
+  [
+   "Wo",
+   1517
+  ],
+  [
+   "Universität Wien",
+   1523
+  ],
+  [
+   "Universitätsstraße",
+   1541
+  ],
+  [
+   "Stock",
+   1566
+  ],
+  [
+   "Wien",
+   1579
+  ],
+  [
+   "Inhalt",
+   1590
+  ],
+  [
+   "Akademischer Vortrag",
+   1600
+  ],
+  [
+   "Diskussion",
+   1625
+  ],
+  [
+   "Macht",
+   1639
+  ],
+  [
+   "Politik",
+   1646
+  ],
+  [
+   "Gerechtigkeit",
+   1658
+  ],
+  [
+   "KI-Zeitalter",
+   1675
+  ],
+  [
+   "Eintritt",
+   1695
+  ],
+  [
+   "Öffentliche Vorträge",
+   1707
+  ],
+  [
+   "Reihe",
+   1735
+  ],
+  [
+   "Uni Wien",
+   1748
+  ],
+  [
+   "Regel",
+   1769
+  ],
+  [
+   "Anmeldeinfos",
+   1797
+  ],
+  [
+   "Veranstaltungsseite",
+   1829
+  ],
+  [
+   "CeSCoS",
+   1853
+  ],
+  [
+   "Universität Wien",
+   1862
+  ],
+  [
+   "Montag",
+   1885
+  ],
+  [
+   "Dezember",
+   1897
+  ],
+  [
+   "Uhr",
+   1924
+  ],
+  [
+   "Test & Scale Performance Marketing",
+   1931
+  ],
+  [
+   "Wo",
+   1989
+  ],
+  [
+   "AI Factory Austria",
+   1995
+  ],
+  [
+   "AI",
+   2015
+  ],
+  [
+   "AT",
+   2018
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   2023
+  ],
+  [
+   "Wien",
+   2050
+  ],
+  [
+   "Inhalt",
+   2061
+  ],
+  [
+   "Praxisabend",
+   2071
+  ],
+  [
+   "Thema KI-Startup & Performance Marketing",
+   2087
+  ],
+  [
+   "Studierende",
+   2148
+  ],
+  [
+   "Eintritt",
+   2180
+  ],
+  [
+   "Kostenlos",
+   2194
+  ],
+  [
+   "Tipp",
+   2217
+  ],
+  [
+   "Studi-Events",
+   2234
+  ],
+  [
+   "Jänner",
+   2250
+  ],
+  [
+   "Auf der Seite",
+   2259
+  ],
+  [
+   "AI Society Vienna",
+   2279
+  ],
+  [
+   "Luma",
+   2336
+  ],
+  [
+   "Suche",
+   2344
+  ],
+  [
+   "AI Events Vienna",
+   2356
+  ],
+  [
+   "Workshops",
+   2418
+  ],
+  [
+   "Build-Sessions",
+   2432
+  ],
+  [
+   "Für",
+   2450
+  ],
+  [
+   "Jahresbeginn",
+   2458
+  ],
+  [
+   "Blick",
+   2495
+  ],
+  [
+   "AI Afterwork",
+   2511
+  ],
+  [
+   "AI Austria",
+   2533
+  ],
+  [
+   "Januar",
+   2553
+  ],
+  [
+   "Wien",
+   2582
+  ],
+  [
+   "Vernetzen",
+   2601
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "*(Hinweis: Der jüngste reine Studi-Hackathon der AI Society Vienna an der WU fand bereits gestern, am 11. Dezember 2026, statt.)*",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

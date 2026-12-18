@@ -1,0 +1,440 @@
+{
+ "answer_id": "a-claude-cli-p17-r1",
+ "prompt_id": "p17",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "WU's student clubs page also lists innovAIte and Solutions for AI Integration",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "WU's student clubs page also lists innovAIte and Solutions for AI Integration. Both are student-led AI initiatives.",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "bulleted",
+   "offset": 818,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "innovAIte",
+   "entity_id": "e24",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU's student clubs page also lists innovAIte and Solutions for AI Integration. Both are student-led AI initiatives.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 905,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien: The CAIML Generative AI group had an \"AI Builder initiative\" for students, with workshops and meetups. Its activities page doesn't say whether it's still running. The coordinators listed are ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1019,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Bernhard Krüpl-Sypien",
+   "entity_id": "e321",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien: The CAIML Generative AI group had an \"AI Builder initiative\" for students, with workshops and meetups. Its activities page doesn't say whether it's still running. The coordinators listed are ",
+   "url": null,
+   "source": "prose",
+   "offset": 1299,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Julia Neidhardt",
+   "entity_id": "e322",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien: The CAIML Generative AI group had an \"AI Builder initiative\" for students, with workshops and meetups. Its activities page doesn't say whether it's still running. The coordinators listed are ",
+   "url": null,
+   "source": "prose",
+   "offset": 1325,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CAIML site",
+   "entity_id": "e323",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien: The CAIML Generative AI group had an \"AI Builder initiative\" for students, with workshops and meetups. Its activities page doesn't say whether it's still running. The coordinators listed are ",
+   "url": "https://caiml.org/",
+   "source": "bulleted",
+   "offset": 1368,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Uni Wien and BOKU",
+   "entity_id": "e324",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Uni Wien and BOKU: I found no student-run AI club at either. Ask your ÖH faculty representation, because small groups often aren't listed online.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1416,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "BOKU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1433,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1492,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Yes. The clearest match is AI Society Vienna at WU (Vienna University of Economics and Business).",
+   "url": null,
+   "source": "prose",
+   "offset": 27,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 52,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Vienna University of Economics",
+   "entity_id": null,
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Yes. The clearest match is AI Society Vienna at WU (Vienna University of Economics and Business).",
+   "url": null,
+   "source": "prose",
+   "offset": 56,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 818,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://luma.com/qa3gdhhk",
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+  "https://caiml.org/"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "wu.ac.at",
+  "caiml.dbai.tuwien.ac.at",
+  "caiml.org"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "WU student clubs page lists Solutions for AI Integration as a student-led AI initiative",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "Consistent with SAII being the AI club at WU, though described only briefly.",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "The",
+   5
+  ],
+  [
+   "AI Society Vienna",
+   29
+  ],
+  [
+   "WU",
+   52
+  ],
+  [
+   "Vienna University of Economics",
+   56
+  ],
+  [
+   "Business",
+   91
+  ],
+  [
+   "AI Society Vienna",
+   105
+  ],
+  [
+   "WU",
+   124
+  ],
+  [
+   "It",
+   132
+  ],
+  [
+   "AI",
+   179
+  ],
+  [
+   "WU",
+   185
+  ],
+  [
+   "It",
+   189
+  ],
+  [
+   "It",
+   270
+  ],
+  [
+   "CS",
+   329
+  ],
+  [
+   "It",
+   346
+  ],
+  [
+   "AI",
+   413
+  ],
+  [
+   "Penn",
+   418
+  ],
+  [
+   "CV",
+   467
+  ],
+  [
+   "It",
+   473
+  ],
+  [
+   "Lovable",
+   497
+  ],
+  [
+   "WU",
+   512
+  ],
+  [
+   "December",
+   528
+  ],
+  [
+   "So",
+   564
+  ],
+  [
+   "I",
+   592
+  ],
+  [
+   "Check",
+   628
+  ],
+  [
+   "WU",
+   734
+  ],
+  [
+   "I",
+   780
+  ],
+  [
+   "WU",
+   820
+  ],
+  [
+   "AIte",
+   912
+  ],
+  [
+   "Solutions for AI Integration",
+   925
+  ],
+  [
+   "Both",
+   957
+  ],
+  [
+   "AI",
+   978
+  ],
+  [
+   "If",
+   997
+  ],
+  [
+   "WU",
+   1014
+  ],
+  [
+   "TU Wien",
+   1023
+  ],
+  [
+   "The CAIML Generative AI",
+   1034
+  ],
+  [
+   "AI Builder",
+   1072
+  ],
+  [
+   "Its",
+   1137
+  ],
+  [
+   "The",
+   1271
+  ],
+  [
+   "Bernhard Krüpl-Sypien",
+   1299
+  ],
+  [
+   "Julia Neidhardt",
+   1325
+  ],
+  [
+   "The",
+   1364
+  ],
+  [
+   "CAIML",
+   1369
+  ],
+  [
+   "Uni Wien",
+   1420
+  ],
+  [
+   "BOKU",
+   1433
+  ],
+  [
+   "I",
+   1441
+  ],
+  [
+   "AI",
+   1464
+  ],
+  [
+   "Ask",
+   1483
+  ],
+  [
+   "ÖH",
+   1492
+  ],
+  [
+   "Other",
+   1571
+  ],
+  [
+   "CV",
+   1591
+  ],
+  [
+   "If",
+   1603
+  ],
+  [
+   "Many",
+   1683
+  ],
+  [
+   "CV",
+   1758
+  ],
+  [
+   "Active",
+   1786
+  ],
+  [
+   "That",
+   1846
+  ],
+  [
+   "CV",
+   1895
+  ],
+  [
+   "Which",
+   1906
+  ],
+  [
+   "I",
+   1935
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

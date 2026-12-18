@@ -1,0 +1,1117 @@
+{
+ "answer_id": "a-gemini-p21-r2",
+ "prompt_id": "p21",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna / SAII (*Solutions for AI Integration*, aisocietyvienna.tech / saii.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 529,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (*Solutions for AI Integration*, aisocietyvienna.tech / saii.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 529,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 702,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting &",
+   "entity_id": "e558",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Prompting & KI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 990,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1328,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Computer Vision",
+   "entity_id": "e182",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Wenn du tiefes technisches Machine Learning, Computer Vision oder Reinforcement Learning über mehrere Semester hinweg lernen willst, läuft das in Wien eher über langfristige Engineering-Teams statt üb",
+   "url": null,
+   "source": "prose",
+   "offset": 1718,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Reinforcement Learning",
+   "entity_id": "e639",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Wenn du tiefes technisches Machine Learning, Computer Vision oder Reinforcement Learning über mehrere Semester hinweg lernen willst, läuft das in Wien eher über langfristige Engineering-Teams statt üb",
+   "url": null,
+   "source": "prose",
+   "offset": 1739,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (TUWRC) (tuwrc.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1900,
+   "alt_names": [
+    "TUWRC"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2001,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Racing",
+   "entity_id": "e115",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Racing (Driverless) & F1TENTH / TU Wien Space Team (tuwienracing.at, spaceteam.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2451,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Weitere Formate",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2903,
+   "alt_names": []
+  },
+  {
+   "name_raw": "innovAIte",
+   "entity_id": "e24",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "innovAIte (innovaite.at): Studentische Initiative / Verein in Wien rund um KI und digitale Innovation. Statt Einzelvorträgen arbeitest du dort kontinuierlich in internen Departments an laufenden Proje",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2961,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Safe AI Austria",
+   "entity_id": "e12",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Safe AI Austria (safeaiaustria.org) / Effective Altruism Austria (ea-austria.org): Wenn es um AI Safety & Alignment geht – in Wien gibt es Symposien und Reading Groups (Lesekreise zu Safety-Papern) so",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3288,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Safety & Alignment",
+   "entity_id": "e640",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Safe AI Austria (safeaiaustria.org) / Effective Altruism Austria (ea-austria.org): Wenn es um AI Safety & Alignment geht – in Wien gibt es Symposien und Reading Groups (Lesekreise zu Safety-Papern) so",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3396,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e16",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria – Vienna Hub (youngaileaders.at): Nachwuchsnetzwerk (18–30 Jahre, u. a. beim Hub von *AI Factory Austria / AI:AT*), das längerfristige Projekte in den Bereichen KI-Bildung, Go",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3608,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3727,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bereichen KI-Bildung",
+   "entity_id": "e641",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria – Vienna Hub (youngaileaders.at): Nachwuchsnetzwerk (18–30 Jahre, u. a. beim Hub von *AI Factory Austria / AI:AT*), das längerfristige Projekte in den Bereichen KI-Bildung, Go",
+   "url": null,
+   "source": "prose",
+   "offset": 3792,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU-Praxis",
+   "entity_id": "e642",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria – Vienna Hub (youngaileaders.at): Nachwuchsnetzwerk (18–30 Jahre, u. a. beim Hub von *AI Factory Austria / AI:AT*), das längerfristige Projekte in den Bereichen KI-Bildung, Go",
+   "url": null,
+   "source": "prose",
+   "offset": 3829,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Levels KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3943,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business/Anwendung/Agents",
+   "entity_id": "e643",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Wenn du sagst, in welche Richtung es gehen soll (eher Business/Anwendung/Agents oder technisches ML/Deep Learning) und an welcher Uni du bist, kann ich das noch genauer eingrenzen.",
+   "url": null,
+   "source": "prose",
+   "offset": 4268,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Deep Learning",
+   "entity_id": "e335",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Deep Learning",
+   "url": null,
+   "source": "known_entity",
+   "offset": 166,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 529,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.6,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is a student association at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Level 1 (User) covers prompting and AI in everyday studying",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "Matches the L1 User Prompting / AI for studying roadmap level.",
+   "source": "llm"
+  },
+  {
+   "text": "A 5-level roadmap system exists, with Level 2 Advanced, Level 3 Developer (n8n, vibe coding), Level 4 Applied Integrations tracks, and Level 5 Cutting Edge (multi-agent systems)",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Only L1 is covered by the claims.",
+   "source": "llm"
+  },
+  {
+   "text": "Membership is free",
+   "kind": "price",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Claims cover free talks and level test, not membership.",
+   "source": "llm"
+  },
+  {
+   "text": "The association was founded in 2026 and is a registered non-profit",
+   "kind": "other",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Accompanying hands-on workshops and hackathons",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "Workshops exist on the site (c8), but hackathons are not covered.",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ehrlich",
+   0
+  ],
+  [
+   "Einen",
+   16
+  ],
+  [
+   "Wiener Studierendenverein",
+   34
+  ],
+  [
+   "Lehrplan",
+   110
+  ],
+  [
+   "B",
+   125
+  ],
+  [
+   "Semester",
+   128
+  ],
+  [
+   "Grundlagen",
+   141
+  ],
+  [
+   "Semester",
+   153
+  ],
+  [
+   "Deep Learning",
+   166
+  ],
+  [
+   "Semester",
+   181
+  ],
+  [
+   "Spezialisierung",
+   194
+  ],
+  [
+   "Wien",
+   225
+  ],
+  [
+   "Kursform",
+   260
+  ],
+  [
+   "Es",
+   272
+  ],
+  [
+   "Richtungen",
+   292
+  ],
+  [
+   "Einzelvorträge",
+   320
+  ],
+  [
+   "Stufen-Lernpfad",
+   375
+  ],
+  [
+   "Progression",
+   420
+  ],
+  [
+   "Projekte",
+   443
+  ],
+  [
+   "Klarer Stufen-Lernweg",
+   475
+  ],
+  [
+   "AI Society Vienna",
+   533
+  ],
+  [
+   "SAII",
+   553
+  ],
+  [
+   "Solutions for AI Integration",
+   562
+  ],
+  [
+   "Basis",
+   635
+  ],
+  [
+   "Eingetragener",
+   644
+  ],
+  [
+   "Studierendenverein",
+   674
+  ],
+  [
+   "WU Wien",
+   702
+  ],
+  [
+   "Mitgliedschaft",
+   729
+  ],
+  [
+   "Der Lernweg",
+   762
+  ],
+  [
+   "Kommt",
+   777
+  ],
+  [
+   "Curriculum",
+   804
+  ],
+  [
+   "Semestern",
+   851
+  ],
+  [
+   "Level-System",
+   883
+  ],
+  [
+   "Hands-on-Workshops",
+   929
+  ],
+  [
+   "Hackathons",
+   952
+  ],
+  [
+   "Level",
+   972
+  ],
+  [
+   "User",
+   981
+  ],
+  [
+   "Prompting & KI",
+   990
+  ],
+  [
+   "Studienalltag",
+   1008
+  ],
+  [
+   "Level",
+   1030
+  ],
+  [
+   "Advanced",
+   1039
+  ],
+  [
+   "Fortgeschrittene Assistenten & KI-Videotools",
+   1052
+  ],
+  [
+   "Level",
+   1105
+  ],
+  [
+   "Developer",
+   1114
+  ],
+  [
+   "Workflow-Automatisierungen",
+   1128
+  ],
+  [
+   "B",
+   1159
+  ],
+  [
+   "Apps",
+   1172
+  ],
+  [
+   "Vibe Coding",
+   1180
+  ],
+  [
+   "Level",
+   1201
+  ],
+  [
+   "Applied Integrations",
+   1210
+  ],
+  [
+   "Spezialisierte Tracks",
+   1235
+  ],
+  [
+   "Marketing",
+   1262
+  ],
+  [
+   "Finance",
+   1273
+  ],
+  [
+   "Consulting",
+   1282
+  ],
+  [
+   "Logistics",
+   1294
+  ],
+  [
+   "Entrepreneurship",
+   1305
+  ],
+  [
+   "HR",
+   1328
+  ],
+  [
+   "Level",
+   1340
+  ],
+  [
+   "Cutting Edge",
+   1349
+  ],
+  [
+   "Multi-Agent-Systeme",
+   1366
+  ],
+  [
+   "Ontologien & Company Brains",
+   1387
+  ],
+  [
+   "Geeignet",
+   1421
+  ],
+  [
+   "Studierende",
+   1437
+  ],
+  [
+   "Informatik-Hintergrund",
+   1460
+  ],
+  [
+   "Alltagsnutzung",
+   1510
+  ],
+  [
+   "Automatisierungen",
+   1540
+  ],
+  [
+   "Agenten",
+   1558
+  ],
+  [
+   "Mehrsemestriger Lernweg",
+   1596
+  ],
+  [
+   "Praxisprojekte",
+   1625
+  ],
+  [
+   "ML & Engineering",
+   1653
+  ],
+  [
+   "Wenn",
+   1671
+  ],
+  [
+   "Machine Learning",
+   1700
+  ],
+  [
+   "Computer Vision",
+   1718
+  ],
+  [
+   "Reinforcement Learning",
+   1739
+  ],
+  [
+   "Semester",
+   1777
+  ],
+  [
+   "Wien",
+   1821
+  ],
+  [
+   "Engineering-Teams",
+   1851
+  ],
+  [
+   "Workshop-Serien",
+   1882
+  ],
+  [
+   "TU Wien Robotics Club",
+   1904
+  ],
+  [
+   "TUWRC",
+   1927
+  ],
+  [
+   "Ansatz",
+   1955
+  ],
+  [
+   "Studentischer Deep-Tech-Club",
+   1965
+  ],
+  [
+   "TU Wien",
+   2001
+  ],
+  [
+   "Fokus",
+   2013
+  ],
+  [
+   "AI",
+   2025
+  ],
+  [
+   "ML",
+   2028
+  ],
+  [
+   "Robotik",
+   2032
+  ],
+  [
+   "Hardware",
+   2044
+  ],
+  [
+   "Makerspace",
+   2070
+  ],
+  [
+   "Lab-Zugang",
+   2081
+  ],
+  [
+   "Struktur",
+   2100
+  ],
+  [
+   "Aktive Mitglieder",
+   2112
+  ],
+  [
+   "Semesterbeginn",
+   2145
+  ],
+  [
+   "Onboarding",
+   2164
+  ],
+  [
+   "Auswahlverfahren",
+   2175
+  ],
+  [
+   "Semester",
+   2229
+  ],
+  [
+   "Teams",
+   2250
+  ],
+  [
+   "B",
+   2260
+  ],
+  [
+   "Robotern",
+   2277
+  ],
+  [
+   "Drohnen",
+   2287
+  ],
+  [
+   "Systemen",
+   2306
+  ],
+  [
+   "Virtual Robotics",
+   2320
+  ],
+  [
+   "Reinforcement Learning & Vision-Language-Action-Modellen",
+   2341
+  ],
+  [
+   "Workshops",
+   2426
+  ],
+  [
+   "Mentoring",
+   2440
+  ],
+  [
+   "TU Wien Racing",
+   2455
+  ],
+  [
+   "Driverless",
+   2471
+  ],
+  [
+   "F1TENTH",
+   2485
+  ],
+  [
+   "TU Wien Space Team",
+   2495
+  ],
+  [
+   "Ansatz",
+   2558
+  ],
+  [
+   "Studentische Wettbewerbs",
+   2568
+  ],
+  [
+   "Rennteams",
+   2598
+  ],
+  [
+   "Im Driverless",
+   2609
+  ],
+  [
+   "Autonomie-Bereich",
+   2629
+  ],
+  [
+   "Semester",
+   2675
+  ],
+  [
+   "Subteams",
+   2703
+  ],
+  [
+   "B",
+   2716
+  ],
+  [
+   "Sensorik",
+   2719
+  ],
+  [
+   "Computer Vision",
+   2728
+  ],
+  [
+   "Pfadplanung",
+   2745
+  ],
+  [
+   "Steuerung",
+   2758
+  ],
+  [
+   "KI",
+   2775
+  ],
+  [
+   "Autonomie-Pipelines",
+   2783
+  ],
+  [
+   "TU-Lehrveranstaltungen",
+   2829
+  ],
+  [
+   "Autonomous Racing Cars",
+   2857
+  ],
+  [
+   "Weitere Formate",
+   2895
+  ],
+  [
+   "Struktur",
+   2915
+  ],
+  [
+   "AIte",
+   2970
+  ],
+  [
+   "Studentische Initiative",
+   2995
+  ],
+  [
+   "Verein",
+   3021
+  ],
+  [
+   "Wien",
+   3031
+  ],
+  [
+   "KI",
+   3044
+  ],
+  [
+   "Innovation",
+   3060
+  ],
+  [
+   "Statt Einzelvorträgen",
+   3072
+  ],
+  [
+   "Departments",
+   3141
+  ],
+  [
+   "Projekten",
+   3168
+  ],
+  [
+   "Case Studies",
+   3179
+  ],
+  [
+   "Workshops",
+   3196
+  ],
+  [
+   "Fokus",
+   3207
+  ],
+  [
+   "Anwendung",
+   3223
+  ],
+  [
+   "Innovation",
+   3237
+  ],
+  [
+   "ML-Programmierung",
+   3268
+  ],
+  [
+   "Safe AI Austria",
+   3292
+  ],
+  [
+   "Effective Altruism Austria",
+   3336
+  ],
+  [
+   "Wenn",
+   3385
+  ],
+  [
+   "AI Safety & Alignment",
+   3398
+  ],
+  [
+   "Wien",
+   3432
+  ],
+  [
+   "Symposien",
+   3445
+  ],
+  [
+   "Reading Groups",
+   3459
+  ],
+  [
+   "Lesekreise",
+   3475
+  ],
+  [
+   "Safety-Papern",
+   3489
+  ],
+  [
+   "Anschluss",
+   3514
+  ],
+  [
+   "Remote",
+   3554
+  ],
+  [
+   "Europa-Fellowships",
+   3562
+  ],
+  [
+   "ARENA",
+   3587
+  ],
+  [
+   "SPAR",
+   3600
+  ],
+  [
+   "Young AI Leaders Austria",
+   3612
+  ],
+  [
+   "Vienna Hub",
+   3639
+  ],
+  [
+   "Nachwuchsnetzwerk",
+   3675
+  ],
+  [
+   "Jahre",
+   3700
+  ],
+  [
+   "Hub",
+   3718
+  ],
+  [
+   "AI Factory Austria",
+   3727
+  ],
+  [
+   "AI",
+   3748
+  ],
+  [
+   "AT",
+   3751
+  ],
+  [
+   "Projekte",
+   3776
+  ],
+  [
+   "Bereichen KI-Bildung",
+   3792
+  ],
+  [
+   "Governance",
+   3814
+  ],
+  [
+   "KMU-Praxis",
+   3829
+  ],
+  [
+   "Kurz",
+   3857
+  ],
+  [
+   "Einordnung",
+   3866
+  ],
+  [
+   "Willst",
+   3884
+  ],
+  [
+   "Mathe",
+   3908
+  ],
+  [
+   "CS-Fokus",
+   3915
+  ],
+  [
+   "Levels KI-Tools",
+   3936
+  ],
+  [
+   "Automatisierungen",
+   3953
+  ],
+  [
+   "Agenten",
+   3975
+  ],
+  [
+   "AI Society Vienna",
+   4004
+  ],
+  [
+   "SAII",
+   4024
+  ],
+  [
+   "Willst",
+   4039
+  ],
+  [
+   "ML",
+   4069
+  ],
+  [
+   "Code",
+   4072
+  ],
+  [
+   "Robotik",
+   4077
+  ],
+  [
+   "Semester",
+   4115
+  ],
+  [
+   "System",
+   4133
+  ],
+  [
+   "TUWRC",
+   4162
+  ],
+  [
+   "TU Wien Racing",
+   4177
+  ],
+  [
+   "Driverless",
+   4193
+  ],
+  [
+   "Wenn",
+   4214
+  ],
+  [
+   "Richtung",
+   4239
+  ],
+  [
+   "Business",
+   4270
+  ],
+  [
+   "Anwendung",
+   4279
+  ],
+  [
+   "Agents",
+   4289
+  ],
+  [
+   "ML",
+   4317
+  ],
+  [
+   "Deep Learning",
+   4320
+  ],
+  [
+   "Uni",
+   4352
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna / SAII ( Solutions for AI Integration , aisocietyvienna.tech / saii.at )",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

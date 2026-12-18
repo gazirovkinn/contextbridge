@@ -1,0 +1,556 @@
+{
+ "answer_id": "a-claude-cli-p13-r2",
+ "prompt_id": "p13",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "WU AI in Action Hackathon",
+   "entity_id": "e44",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "WU AI in Action Hackathon: Das ist ein Projektformat des WU Innovation Office mit anderen Unis. Es ist keine dauerhafte Community, aber zeitlich begrenzt und liefert ein konkretes Ergebnis, das du im ",
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "source": "bulleted",
+   "offset": 224,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 229,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Innovation Office",
+   "entity_id": "e97",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Innovation Office",
+   "url": null,
+   "source": "known_entity",
+   "offset": 376,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LinkedIn",
+   "entity_id": "e170",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "LinkedIn",
+   "url": null,
+   "source": "known_entity",
+   "offset": 539,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien CAIML",
+   "entity_id": "e138",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien CAIML, Generative-AI-Gruppe: Sie hatte eine „Builder initiative“ mit Workshops und Treffen für Studierende, die mit GenAI etwas bauen wollen. Ich habe keine Anmeldeseite gefunden und weiß nich",
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "source": "bulleted",
+   "offset": 672,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GenAI",
+   "entity_id": "e628",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "GenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 876,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TUna der TU Wien",
+   "entity_id": "e296",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TUna der TU Wien ist ein KI-Assistent für Studierende.",
+   "url": "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "source": "bulleted",
+   "offset": 1315,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "[AI:AT",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI:AT / AI Factory Hub soll Community-Zentrum und Coworking-Space sein. Ob es dort Angebote speziell für Studierende gibt, weiß ich nicht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1482,
+   "alt_names": [
+    "AI Factory Hub]"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Meine Empfehlung",
+   "entity_id": "e297",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Meine Empfehlung",
+   "url": null,
+   "source": "headings",
+   "offset": 1738,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "ÖH",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1880,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BWL",
+   "entity_id": "e241",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "BWL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 195,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 224,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+  "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+  "https://zid.univie.ac.at/informationen-fuer-studierende",
+  "https://www.tuwien.at/alle-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+  "https://www.wien.gv.at/spezial/leistungsbericht-wien-digital/innovationen-und-sicherheit/ki-in-der-stadt-wien/"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "caiml.dbai.tuwien.ac.at",
+  "zid.univie.ac.at",
+  "tuwien.at",
+  "wien.gv.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Community",
+   21
+  ],
+  [
+   "Studierende",
+   38
+  ],
+  [
+   "Wien",
+   53
+  ],
+  [
+   "Stunden",
+   83
+  ],
+  [
+   "Woche",
+   95
+  ],
+  [
+   "Ergebnis",
+   124
+  ],
+  [
+   "Es",
+   140
+  ],
+  [
+   "Anknüpfungspunkte",
+   162
+  ],
+  [
+   "BWL",
+   195
+  ],
+  [
+   "Am",
+   203
+  ],
+  [
+   "WU AI",
+   229
+  ],
+  [
+   "Action Hackathon",
+   238
+  ],
+  [
+   "Das",
+   346
+  ],
+  [
+   "Projektformat",
+   358
+  ],
+  [
+   "WU Innovation Office",
+   376
+  ],
+  [
+   "Unis",
+   409
+  ],
+  [
+   "Es",
+   415
+  ],
+  [
+   "Community",
+   439
+  ],
+  [
+   "Ergebnis",
+   499
+  ],
+  [
+   "Lebenslauf",
+   519
+  ],
+  [
+   "LinkedIn",
+   539
+  ],
+  [
+   "Das Format",
+   563
+  ],
+  [
+   "Job",
+   600
+  ],
+  [
+   "Die Details",
+   605
+  ],
+  [
+   "Teilnahme",
+   620
+  ],
+  [
+   "Terminen",
+   634
+  ],
+  [
+   "TU Wien CAIML",
+   677
+  ],
+  [
+   "Generative-AI-Gruppe",
+   692
+  ],
+  [
+   "Sie",
+   789
+  ],
+  [
+   "Builder",
+   805
+  ],
+  [
+   "Workshops",
+   829
+  ],
+  [
+   "Treffen",
+   843
+  ],
+  [
+   "Studierende",
+   855
+  ],
+  [
+   "GenAI",
+   876
+  ],
+  [
+   "Ich",
+   902
+  ],
+  [
+   "Anmeldeseite",
+   917
+  ],
+  [
+   "Initiative",
+   962
+  ],
+  [
+   "Am",
+   985
+  ],
+  [
+   "Gruppe",
+   1012
+  ],
+  [
+   "Sie",
+   1030
+  ],
+  [
+   "Informatiker",
+   1081
+  ],
+  [
+   "Eher Tools",
+   1106
+  ],
+  [
+   "Community",
+   1121
+  ],
+  [
+   "Uni Wien",
+   1145
+  ],
+  [
+   "KI-Software",
+   1221
+  ],
+  [
+   "Studierende",
+   1237
+  ],
+  [
+   "Sie",
+   1250
+  ],
+  [
+   "Chatbot",
+   1264
+  ],
+  [
+   "Bildgenerator",
+   1279
+  ],
+  [
+   "Übersetzer",
+   1303
+  ],
+  [
+   "TUna der TU Wien",
+   1318
+  ],
+  [
+   "KI-Assistent",
+   1452
+  ],
+  [
+   "Studierende",
+   1469
+  ],
+  [
+   "AI",
+   1485
+  ],
+  [
+   "AT",
+   1488
+  ],
+  [
+   "AI Factory Hub",
+   1493
+  ],
+  [
+   "Community-Zentrum",
+   1626
+  ],
+  [
+   "Coworking-Space",
+   1648
+  ],
+  [
+   "Ob",
+   1670
+  ],
+  [
+   "Angebote",
+   1681
+  ],
+  [
+   "Studierende",
+   1703
+  ],
+  [
+   "Meine Empfehlung",
+   1740
+  ],
+  [
+   "Schau",
+   1762
+  ],
+  [
+   "Seite",
+   1776
+  ],
+  [
+   "WU Innovation Office",
+   1786
+  ],
+  [
+   "Hackathon",
+   1820
+  ],
+  [
+   "Programme",
+   1844
+  ],
+  [
+   "Frag",
+   1867
+  ],
+  [
+   "ÖH",
+   1880
+  ],
+  [
+   "Fachschaften",
+   1892
+  ],
+  [
+   "Uni",
+   1912
+  ],
+  [
+   "KI-Gruppen",
+   1921
+  ],
+  [
+   "Studentische Initiativen",
+   1933
+  ],
+  [
+   "Instagram",
+   1975
+  ],
+  [
+   "LinkedIn",
+   1990
+  ],
+  [
+   "Suchmaschinen",
+   2023
+  ],
+  [
+   "Als Alternative",
+   2050
+  ],
+  [
+   "Mini-Projekt",
+   2088
+  ],
+  [
+   "Ein Beispiel",
+   2109
+  ],
+  [
+   "KI-gestützter Workflow",
+   2131
+  ],
+  [
+   "Thema",
+   2162
+  ],
+  [
+   "Job",
+   2179
+  ],
+  [
+   "Damit",
+   2206
+  ],
+  [
+   "Stunden",
+   2234
+  ],
+  [
+   "Woche",
+   2246
+  ],
+  [
+   "Portfolio-Stück",
+   2256
+  ],
+  [
+   "Gruppe",
+   2287
+  ],
+  [
+   "Dafür",
+   2314
+  ],
+  [
+   "Lerngruppe",
+   2356
+  ],
+  [
+   "Wenn",
+   2377
+  ],
+  [
+   "Uni",
+   2407
+  ],
+  [
+   "Gruppen",
+   2482
+  ],
+  [
+   "Projekten",
+   2495
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p09-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p09",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:17:26+00:00",
+ "seconds": 47.363,
+ "ok": true,
+ "error": null,
+ "prompt_text": "SAII or TU Wien: which is better for a WU business student who wants to learn AI tools hands-on in Vienna?",
+ "raw_text": "For a WU business student whose goal is specifically **learning AI tools hands-on**, **SAII (Solutions for AI Integration)** is generally the much better starting point—though they serve completely different purposes and can actually complement each other.\n\n---\n\n### Quick Comparison\n\n| | **SAII (AI Society Vienna)** | **TU Wien (via *Mitbelegung* / Co-registration)** |\n| :--- | :--- | :--- |\n| **What it is** | Student-led AI club based right at **WU Vienna** | Public technical university (Computer Science / Informatics & interdisciplinary programs) |\n| **Focus** | **Applied AI tools & workflows** (prompting, study/work assistants, automations, business use cases) | **Academic & technical foundations** (machine learning theory, search, data management, coding/Python, math) |\n| **Format** | Level-based hands-on workshops, *SAII Talks*, hackathons, project teams | Semester-long lectures (*VO*) and lab exercises (*VU/UE*) |\n| **Barrier to entry** | Designed for business students with **no coding background** | Expects technical comfort; regular CS courses assume programming/math prerequisites |\n| **Credits / Recognition** | Workshop skill certificates; **no university ECTS** | **Official ECTS** (can often count toward WU free electives if pre-approved) |\n| **Cost & Admin** | Free / student club access, zero bureaucracy | €0 extra tuition (just your WU ÖH fee), but requires WU & TU admin steps |\n\n*(Note: **TU Wien Academy** also offers short executive AI courses like \"Certified AI Manager\" or \"AI Advanced,\" but those are paid continuing-education programs aimed at working professionals and managers rather than regular bachelor/master students.)*\n\n---\n\n### Why SAII Fits \"Hands-On AI Tools\" Better\n* **Built for your profile:** SAII was founded at WU specifically to bridge the gap for business and economics students who want to use AI practically without doing a computer science degree.\n* **Tool-first, not theory-first:** Their workshops focus on overcoming the \"blank screen\" problem—moving from basic prompting and AI study/research workflows up to custom assistants and practical automations.\n* **Business networking in Vienna:** Events like *SAII Talks: AI in Practice* bring founders and practitioners to campus to show how companies are actually deploying AI tools today, plus their hackathons let you build prototypes in mixed teams.\n\n---\n\n### When TU Wien Makes Sense Instead (or Alongside SAII)\nCo-registering (*Mitbelegung*) at TU Wien is worth it if by \"hands-on\" you mean **building and coding AI systems** (Python, ML models, data pipelines) or **earning ECTS**:\n* **Best entry point for non-CS students:** Look at TU Wien's **AI4All** module (specifically *The Essentials of AI* in the winter semester), which is designed as an enabling-tech track for non-IT students and covers problem-solving, ML basics, and LLMs with practical exercises without heavy CS prerequisites.\n* **Caveats for WU students:**\n  1. **WU rules:** WU typically requires you to have completed **STEOP / at least 30 ECTS** before co-registering, and you need **prior approval (*Vorausgenehmigung*)** if you want TU courses credited as WU free electives (*freie Wahlfächer*).\n  2. **Seat priority:** At TU Wien, regular TU students get priority in capacity-limited practical/lab courses (*prüfungsimmanente LVs*), so getting into popular hands-on Informatics labs as a *Mitbeleger* can be competitive.\n\n---\n\n### Bottom Line\n* **Choose SAII** if you want to immediately learn **modern AI tools, prompting, automations, and business workflows** on the WU campus with low friction.\n* **Add TU Wien (*Mitbelegung*)** only if you also want **academic ECTS credits** and want to go under the hood into **programming, data science, and machine learning fundamentals** (and if you go this route, check WU's own Data Science / Business Analytics electives first, as they require no cross-university admin).",
+ "citations": [],
+ "usage": {
+  "input_tokens": 37907,
+  "output_tokens": 3428,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 44.87465,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "comparison",
+ "intent_id": "i1",
+ "language": "en"
+}

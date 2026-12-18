@@ -1,0 +1,1026 @@
+{
+ "answer_id": "a-gemini-p10-r2",
+ "prompt_id": "p10",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Für Einsteiger, die vor allem praktische KI-Tools im Alltag anwenden wollen, passt SAII deutlich besser als ein klassisches TU-Wien-Studium – allerdings kommt es stark auf deine Situation (Studium vs.",
+   "url": null,
+   "source": "prose",
+   "offset": 87,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Formate",
+   "entity_id": "e551",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Formate: Praxis-Workshops in Kleingruppen, Networking-Events (*„SAII Talks: AI in Practice“*) und die Online-Lernplattform SAII Learn.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 787,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Zugang & Kosten",
+   "entity_id": "e552",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Zugang & Kosten: Die Online-Lernplattform und Einstufungstests sind kostenlos und sogar ohne Account nutzbar. Die Events und der Club richten sich primär an Studierende (v. a. an der WU), sind aber se",
+   "url": null,
+   "source": "bulleted",
+   "offset": 932,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vorteil",
+   "entity_id": "e553",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Vorteil: Schnell, aktuell, praxisnah, kostenlos.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1159,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Nachteil",
+   "entity_id": "e554",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Nachteil: Kein offizielles Hochschul- oder Berufszertifikat; Community und Präsenzworkshops sind auf Studierende ausgerichtet.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1214,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "2. TU Wien (Weiterbildung über ACE & reguläres Studium)",
+   "url": null,
+   "source": "headings",
+   "offset": 1353,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ACE",
+   "entity_id": "e7",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ACE",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1388,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Advanced",
+   "entity_id": "e70",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Advanced: 1-tägige Intensivschulung ohne Vorkenntnisse (ab ca. 390 €, inkl. TU-Wien-Zertifikat) – vermittelt Funktionsweise von Sprachmodellen (LLMs), Praxisanwendungen und rechtliche Grundlagen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1681,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1731,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Data Literacy & AI Essentials: Kompaktprogramm (ca. 1 Semester) rund um Datenkompetenz, Visualisierung und KI-Anwendung im Beruf.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1886,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Bachelor Informatik",
+   "entity_id": "e555",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Bachelor Informatik / Master Logic & AI: Hier lernst du keine Endanwender-Tools, sondern wie man KI selbst entwickelt, programmiert und mathematisch versteht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2693,
+   "alt_names": [
+    "Master Logic & AI:"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Berufliche Weiterbildung mit Zertifikat",
+   "entity_id": "e556",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Berufliche Weiterbildung mit Zertifikat (inkl. Strategie & EU AI Act) | TU Wien ACE (z. B. *AI Advanced* als kompakter Einstieg)",
+   "url": null,
+   "source": "table",
+   "offset": 3111,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien ACE",
+   "entity_id": "e153",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Berufliche Weiterbildung mit Zertifikat (inkl. Strategie & EU AI Act) | TU Wien ACE (z. B. *AI Advanced* als kompakter Einstieg)",
+   "url": null,
+   "source": "table",
+   "offset": 3112,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Studium",
+   "entity_id": "e557",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "KI technisch von Grund auf verstehen & selbst programmieren | TU Wien Studium (Informatik bzw. *AI4all* für TU-Studierende)",
+   "url": null,
+   "source": "table",
+   "offset": 3253,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3341,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 43,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 55,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Beruf",
+   "entity_id": "e356",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Beruf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 209,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 357,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Wirtschaftsuniversität Wien",
+   "entity_id": "e48",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Wirtschaftsuniversität Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 415,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 651,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "HR",
+   "url": null,
+   "source": "known_entity",
+   "offset": 782,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 787,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": 0.8,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII is a student AI club at WU Vienna",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Level tests are free and need no account",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c7",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Workshops in small groups plus SAII Talks: AI in Practice",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Stepwise path from prompting to assistants and automations",
+   "kind": "feature",
+   "status": "matches",
+   "claim_id": "c9",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "Career tracks such as Marketing, Finance, Consulting, HR",
+   "kind": "feature",
+   "status": "not_on_page",
+   "claim_id": null,
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": {
+  "winner": "offer",
+  "competitor": "TU Wien"
+ },
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Einsteiger",
+   6
+  ],
+  [
+   "KI-Tools",
+   43
+  ],
+  [
+   "Alltag",
+   55
+  ],
+  [
+   "SAII",
+   89
+  ],
+  [
+   "TU-Wien-Studium",
+   132
+  ],
+  [
+   "Situation",
+   186
+  ],
+  [
+   "Studium",
+   197
+  ],
+  [
+   "Beruf",
+   209
+  ],
+  [
+   "Budget",
+   225
+  ],
+  [
+   "Die",
+   236
+  ],
+  [
+   "Angebote",
+   247
+  ],
+  [
+   "Ligen",
+   300
+  ],
+  [
+   "SAII",
+   320
+  ],
+  [
+   "Solutions for AI Integration",
+   326
+  ],
+  [
+   "WU Wien",
+   357
+  ],
+  [
+   "Was",
+   368
+  ],
+  [
+   "Ein",
+   382
+  ],
+  [
+   "KI-Club",
+   400
+  ],
+  [
+   "Wirtschaftsuniversität Wien",
+   415
+  ],
+  [
+   "WU",
+   444
+  ],
+  [
+   "KI-Tools",
+   490
+  ],
+  [
+   "Fokus",
+   557
+  ],
+  [
+   "Reines",
+   566
+  ],
+  [
+   "Learning",
+   574
+  ],
+  [
+   "Doing",
+   586
+  ],
+  [
+   "Anwender",
+   597
+  ],
+  [
+   "Es",
+   613
+  ],
+  [
+   "Prompting",
+   651
+  ],
+  [
+   "KI-Assistenten",
+   666
+  ],
+  [
+   "Automatisierungen",
+   685
+  ],
+  [
+   "Berufsfeld-Tracks",
+   724
+  ],
+  [
+   "B",
+   746
+  ],
+  [
+   "Marketing",
+   749
+  ],
+  [
+   "Finanzen",
+   760
+  ],
+  [
+   "Consulting",
+   770
+  ],
+  [
+   "HR",
+   782
+  ],
+  [
+   "Formate",
+   791
+  ],
+  [
+   "Praxis-Workshops",
+   802
+  ],
+  [
+   "Kleingruppen",
+   822
+  ],
+  [
+   "Networking-Events",
+   836
+  ],
+  [
+   "SAII Talks",
+   857
+  ],
+  [
+   "AI",
+   869
+  ],
+  [
+   "Practice",
+   875
+  ],
+  [
+   "Online-Lernplattform",
+   895
+  ],
+  [
+   "SAII Learn",
+   918
+  ],
+  [
+   "Zugang & Kosten",
+   936
+  ],
+  [
+   "Die Online-Lernplattform",
+   955
+  ],
+  [
+   "Einstufungstests",
+   984
+  ],
+  [
+   "Account",
+   1031
+  ],
+  [
+   "Die Events",
+   1048
+  ],
+  [
+   "Club",
+   1067
+  ],
+  [
+   "Studierende",
+   1095
+  ],
+  [
+   "WU",
+   1121
+  ],
+  [
+   "Vorteil",
+   1163
+  ],
+  [
+   "Schnell",
+   1174
+  ],
+  [
+   "Nachteil",
+   1218
+  ],
+  [
+   "Kein",
+   1230
+  ],
+  [
+   "Hochschul",
+   1247
+  ],
+  [
+   "Berufszertifikat",
+   1263
+  ],
+  [
+   "Community",
+   1281
+  ],
+  [
+   "Präsenzworkshops",
+   1295
+  ],
+  [
+   "Studierende",
+   1321
+  ],
+  [
+   "TU Wien",
+   1360
+  ],
+  [
+   "Weiterbildung",
+   1369
+  ],
+  [
+   "ACE",
+   1388
+  ],
+  [
+   "Studium",
+   1404
+  ],
+  [
+   "Die TU Wien",
+   1413
+  ],
+  [
+   "Schienen",
+   1459
+  ],
+  [
+   "SAII",
+   1507
+  ],
+  [
+   "A",
+   1519
+  ],
+  [
+   "Für Berufstätige & Externe",
+   1522
+  ],
+  [
+   "TU Wien ACE",
+   1550
+  ],
+  [
+   "Academy for Continuing Education",
+   1563
+  ],
+  [
+   "Das Weiterbildungszentrum der TU Wien",
+   1597
+  ],
+  [
+   "Berufstätige",
+   1651
+  ],
+  [
+   "IT-Studium",
+   1669
+  ],
+  [
+   "AI Advanced",
+   1685
+  ],
+  [
+   "Intensivschulung",
+   1709
+  ],
+  [
+   "Vorkenntnisse",
+   1731
+  ],
+  [
+   "TU-Wien-Zertifikat",
+   1766
+  ],
+  [
+   "Funktionsweise",
+   1799
+  ],
+  [
+   "Sprachmodellen",
+   1818
+  ],
+  [
+   "LLMs",
+   1834
+  ],
+  [
+   "Praxisanwendungen",
+   1841
+  ],
+  [
+   "Grundlagen",
+   1874
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   1890
+  ],
+  [
+   "Kompaktprogramm",
+   1923
+  ],
+  [
+   "Semester",
+   1946
+  ],
+  [
+   "Datenkompetenz",
+   1964
+  ],
+  [
+   "Visualisierung",
+   1980
+  ],
+  [
+   "KI-Anwendung",
+   1999
+  ],
+  [
+   "Beruf",
+   2015
+  ],
+  [
+   "Zertifizierte",
+   2026
+  ],
+  [
+   "KI-Manager",
+   2042
+  ],
+  [
+   "Tage Fokus",
+   2063
+  ],
+  [
+   "KI-Projekte",
+   2078
+  ],
+  [
+   "Governance",
+   2091
+  ],
+  [
+   "Strategie",
+   2103
+  ],
+  [
+   "EU AI Act",
+   2123
+  ],
+  [
+   "ISO",
+   2153
+  ],
+  [
+   "IEC-17024-Personenzertifizierung",
+   2157
+  ],
+  [
+   "Fazit",
+   2196
+  ],
+  [
+   "ACE",
+   2205
+  ],
+  [
+   "Ideal",
+   2212
+  ],
+  [
+   "Zertifikat",
+   2264
+  ],
+  [
+   "Praxisbeispielen",
+   2294
+  ],
+  [
+   "Management",
+   2316
+  ],
+  [
+   "Daten",
+   2329
+  ],
+  [
+   "Rechtsfragen",
+   2340
+  ],
+  [
+   "EU AI Act",
+   2354
+  ],
+  [
+   "Für",
+   2384
+  ],
+  [
+   "Ausprobieren",
+   2395
+  ],
+  [
+   "Tools",
+   2412
+  ],
+  [
+   "B",
+   2474
+  ],
+  [
+   "Reguläres Studium",
+   2477
+  ],
+  [
+   "AI4all",
+   2498
+  ],
+  [
+   "Studierende",
+   2511
+  ],
+  [
+   "AI4all",
+   2528
+  ],
+  [
+   "Ein",
+   2538
+  ],
+  [
+   "ECTS-Blended-Learning-Modul",
+   2566
+  ],
+  [
+   "TU-Studierende",
+   2598
+  ],
+  [
+   "Fachrichtungen",
+   2621
+  ],
+  [
+   "B",
+   2640
+  ],
+  [
+   "Maschinenbau",
+   2643
+  ],
+  [
+   "Chemie",
+   2657
+  ],
+  [
+   "KI-Zusatzqualifikation",
+   2669
+  ],
+  [
+   "Bachelor Informatik",
+   2697
+  ],
+  [
+   "Master Logic & AI",
+   2719
+  ],
+  [
+   "Hier",
+   2740
+  ],
+  [
+   "Endanwender-Tools",
+   2761
+  ],
+  [
+   "KI",
+   2796
+  ],
+  [
+   "Kurz-Check",
+   2868
+  ],
+  [
+   "Was",
+   2880
+  ],
+  [
+   "Dein Ziel",
+   2901
+  ],
+  [
+   "Bessere Wahl",
+   2913
+  ],
+  [
+   "Kostenlos",
+   2948
+  ],
+  [
+   "KI-Tools",
+   2968
+  ],
+  [
+   "Alltag",
+   2980
+  ],
+  [
+   "Prompts",
+   2997
+  ],
+  [
+   "Workflows",
+   3006
+  ],
+  [
+   "Praxistipps",
+   3017
+  ],
+  [
+   "SAII",
+   3034
+  ],
+  [
+   "SAII Learn",
+   3061
+  ],
+  [
+   "SAII Talks",
+   3089
+  ],
+  [
+   "Berufliche Weiterbildung",
+   3115
+  ],
+  [
+   "Zertifikat",
+   3144
+  ],
+  [
+   "Strategie & EU AI Act",
+   3164
+  ],
+  [
+   "TU Wien ACE",
+   3191
+  ],
+  [
+   "B",
+   3209
+  ],
+  [
+   "AI Advanced",
+   3213
+  ],
+  [
+   "Einstieg",
+   3240
+  ],
+  [
+   "KI",
+   3256
+  ],
+  [
+   "Grund",
+   3273
+  ],
+  [
+   "TU Wien Studium",
+   3322
+  ],
+  [
+   "Informatik",
+   3341
+  ],
+  [
+   "AI4all",
+   3358
+  ],
+  [
+   "TU-Studierende",
+   3370
+  ],
+  [
+   "Tipp",
+   3391
+  ],
+  [
+   "Falls",
+   3397
+  ],
+  [
+   "Zertifikat der TU Wien",
+   3447
+  ],
+  [
+   "Präsenzkurs",
+   3522
+  ],
+  [
+   "Büro",
+   3538
+  ],
+  [
+   "Praxis-Tools",
+   3548
+  ],
+  [
+   "Wien",
+   3583
+  ],
+  [
+   "Blick",
+   3597
+  ],
+  [
+   "Anbieter",
+   3625
+  ],
+  [
+   "WIFI Wien",
+   3644
+  ],
+  [
+   "Akademie",
+   3667
+  ],
+  [
+   "KI",
+   3680
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

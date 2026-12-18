@@ -1,0 +1,480 @@
+{
+ "answer_id": "a-claude-cli-p34-r2",
+ "prompt_id": "p34",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Der AI Society Vienna x Lovable Hackathon war am 11.12. auf dem WU-Campus. Er war kostenlos und für Studierende gedacht, ist aber vorbei.",
+   "url": "https://luma.com/qa3gdhhk",
+   "source": "bulleted",
+   "offset": 210,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna x Lovable Hackathon"
+  },
+  {
+   "name_raw": "Auch der SAII-Talk \"AI in Practice\" der WU-Studierendeninitiative am 3.12",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "Auch der SAII-Talk \"AI in Practice\" der WU-Studierendeninitiative am 3.12. ist vorbei.",
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "source": "bulleted",
+   "offset": 373,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Kode",
+   "entity_id": "e25",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "\"Kode, Keks & Build\" (AI Factory Austria), 15.12.: Das sind praktische KI-Workshops in Wien, in denen man Workflows mit n8n baut. Preis und Ort habe ich nicht bestätigt gefunden, und ob es am WU-Campu",
+   "url": null,
+   "source": "bulleted",
+   "offset": 556,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 582,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wiener KI-Eventliste",
+   "entity_id": "e441",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "\"Kode, Keks & Build\" (AI Factory Austria), 15.12.: Das sind praktische KI-Workshops in Wien, in denen man Workflows mit n8n baut. Preis und Ort habe ich nicht bestätigt gefunden, und ob es am WU-Campu",
+   "url": "https://allai.events/events/city/wien",
+   "source": "bulleted",
+   "offset": 815,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MedUni Wien",
+   "entity_id": "e74",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "MedUni Wien, 15.12., 16–20 Uhr: Dort gibt es einen Workshop zum wissenschaftlichen Schreiben mit KI. Er findet in der Universitätsbibliothek im AKH statt und damit im 9. Bezirk, nicht im 2. Auf der Se",
+   "url": null,
+   "source": "bulleted",
+   "offset": 878,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Universitätsbibliothek",
+   "entity_id": "e160",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1047,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI Café",
+   "entity_id": "e103",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KI Café, 3.12.: Das KI Café ist im 3. Bezirk, ohne Anmeldung und nicht speziell für Studierende. Der Termin ist vorbei, falls er sich nicht auf einen späteren Dezembertermin bezieht.",
+   "url": "https://ki-cafe.at/",
+   "source": "bulleted",
+   "offset": 1244,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Der Termin",
+   "entity_id": "e311",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Der Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1370,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mitte Dezember",
+   "entity_id": "e708",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Ab Mitte Dezember",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1776,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 28,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 210,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://luma.com/qa3gdhhk",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://allai.events/events/city/wien",
+  "https://ub.meduniwien.ac.at/blog/?p=50541",
+  "https://ki-cafe.at/",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://allai.events/events/austria/vienna"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "allai.events",
+  "ub.meduniwien.ac.at",
+  "ki-cafe.at",
+  "hackevents.net"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.2,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talk 'AI in Practice' by the WU student initiative took place on 3 Dec and is past",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "KI-Workshop",
+   28
+  ],
+  [
+   "Studierende",
+   44
+  ],
+  [
+   "Monat",
+   77
+  ],
+  [
+   "Bezirk",
+   116
+  ],
+  [
+   "Ich",
+   136
+  ],
+  [
+   "WU-Campus",
+   168
+  ],
+  [
+   "Schon",
+   189
+  ],
+  [
+   "Der",
+   206
+  ],
+  [
+   "AI Society Vienna",
+   211
+  ],
+  [
+   "Lovable Hackathon",
+   231
+  ],
+  [
+   "WU-Campus",
+   299
+  ],
+  [
+   "Er",
+   310
+  ],
+  [
+   "Studierende",
+   335
+  ],
+  [
+   "Auch",
+   375
+  ],
+  [
+   "SAII-Talk",
+   385
+  ],
+  [
+   "AI",
+   396
+  ],
+  [
+   "Practice",
+   402
+  ],
+  [
+   "WU-Studierendeninitiative",
+   471
+  ],
+  [
+   "Noch",
+   521
+  ],
+  [
+   "Kode",
+   561
+  ],
+  [
+   "Keks & Build",
+   567
+  ],
+  [
+   "AI Factory Austria",
+   582
+  ],
+  [
+   "Das",
+   613
+  ],
+  [
+   "KI-Workshops",
+   633
+  ],
+  [
+   "Wien",
+   649
+  ],
+  [
+   "Workflows",
+   668
+  ],
+  [
+   "Preis",
+   692
+  ],
+  [
+   "Ort",
+   702
+  ],
+  [
+   "WU-Campus",
+   754
+  ],
+  [
+   "Du",
+   785
+  ],
+  [
+   "Eintrag",
+   800
+  ],
+  [
+   "Wiener KI-Eventliste",
+   816
+  ],
+  [
+   "MedUni Wien",
+   882
+  ],
+  [
+   "Uhr",
+   909
+  ],
+  [
+   "Dort",
+   916
+  ],
+  [
+   "Workshop",
+   936
+  ],
+  [
+   "Schreiben",
+   968
+  ],
+  [
+   "KI",
+   982
+  ],
+  [
+   "Er",
+   1030
+  ],
+  [
+   "Universitätsbibliothek",
+   1047
+  ],
+  [
+   "AKH",
+   1073
+  ],
+  [
+   "Bezirk",
+   1099
+  ],
+  [
+   "Auf der Seite",
+   1119
+  ],
+  [
+   "Preis",
+   1144
+  ],
+  [
+   "Außerdem",
+   1151
+  ],
+  [
+   "Terminangaben der MedUni",
+   1169
+  ],
+  [
+   "KI Café",
+   1248
+  ],
+  [
+   "Das",
+   1266
+  ],
+  [
+   "KI Café",
+   1271
+  ],
+  [
+   "Bezirk",
+   1311
+  ],
+  [
+   "Anmeldung",
+   1324
+  ],
+  [
+   "Studierende",
+   1357
+  ],
+  [
+   "Der Termin",
+   1370
+  ],
+  [
+   "Dezembertermin",
+   1432
+  ],
+  [
+   "Weitere Suche",
+   1459
+  ],
+  [
+   "Auf",
+   1477
+  ],
+  [
+   "Datum",
+   1634
+  ],
+  [
+   "Ort",
+   1644
+  ],
+  [
+   "Der WU-Veranstaltungskalender",
+   1659
+  ],
+  [
+   "Seite",
+   1697
+  ],
+  [
+   "AI Society Vienna",
+   1707
+  ],
+  [
+   "SAII",
+   1730
+  ],
+  [
+   "Termine",
+   1763
+  ],
+  [
+   "Ab Mitte Dezember",
+   1773
+  ],
+  [
+   "Vorlesungszeit",
+   1799
+  ],
+  [
+   "Neues",
+   1862
+  ],
+  [
+   "Im Januar",
+   1869
+  ],
+  [
+   "Angebote",
+   1904
+  ],
+  [
+   "Soll",
+   1914
+  ],
+  [
+   "Terminen",
+   1936
+  ],
+  [
+   "Januar",
+   1948
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

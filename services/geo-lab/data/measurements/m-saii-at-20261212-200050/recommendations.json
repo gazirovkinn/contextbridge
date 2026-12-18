@@ -1,0 +1,511 @@
+[
+ {
+  "id": "rec-1",
+  "action": "Обновить событие на главной saii.at: убрать прошедшее событие «3 DEC · THU Free · 70 seats» из блока ближайших (дата 03.12.2026 прошла, кнопка «Save my seat» ещё висит) и поставить следующее событие с датой, местом и ссылкой на регистрацию; в тот же день выложить его там, где движки находят клуб: allai.events, hackevents.net, allevents.in (их цитирует Claude в ответах, где назван клуб)",
+  "why": "Данные замера: на странице saii.at, загруженной 12.12.2026, ближайшим событием стоит «3 DEC · THU Free · 70 seats» (SAII Talks: AI in Practice) с кнопкой «Save my seat»: дата 03.12.2026 уже прошла; Claude: в 11 из 13 ответов, где «SAII» назван, событие названо прошедшим или неподходящим; примеры: «SAII Talks: AI in Practice, the WU student AI club's free event, took place on 3 December.» (a-claude-cli-p04-r1); «SAII Talks: AI in Practice (Dec 3): SAII is the student AI club. Listing» (a-claude-cli-p04-r2). Основание: OtterlyAI №37 «Update Content to a Recent Last Published Date» — в условиях источника наблюдался рост: Directional positive result. Publication-date-only updates were followed by +31.5% AI citations vs. -10.6% for controls, with citing prompts increasing from 205 to 246. Effect vari [уровень доказательности: низкий; условия: 10 updated articles vs 2 unmatched controls, 320 prompts, 7 engines, ~67,200 answers, 30 days pre vs 30 days post (Jul-Sep 2026).]; OtterlyAI №22 «Updating outdated pages/PDFs (Dead Citation Experiment)» — наблюдение без вывода о тактике: Confirmed. 35% of the removed pages' citations came after deletion, peaking at +27% two days after takedown. Claude was most persistent (78% post-removal). [уровень доказательности: средний; условия: anonymized brand deleted 15 comparison pages in 3 batches, 7 engines, US, 37 days, citations indexed to pre-removal average, no untreated control.]; OtterlyAI №3 «Placing key facts in your website's footer» — в условиях источника наблюдался рост: Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]. Почему «do»: ваша страница сама показывает прошедшее событие как ближайшее: это ошибка факта, которую движки читают и пересказывают; исправить её — условие, а не тактика. №37 и №22 — косвенная опора (обновлённые и устаревшие страницы), прямого эксперимента про события нет.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #37: Update Content to a Recent Last Published Date",
+    "url": "https://otterly.ai/blog/publication-date-ai-citations-experiment/",
+    "result": "Directional positive result. Publication-date-only updates were followed by +31.5% AI citations vs. -10.6% for controls, with citing prompts increasing from 205 to 246. Effect varied by engine; directional, not conclusive.",
+    "evidence_id": "otterly-exp-037",
+    "evidence_level": "low",
+    "evidence_setting": "10 updated articles vs 2 unmatched controls, 320 prompts, 7 engines, ~67,200 answers, 30 days pre vs 30 days post (Jul-Sep 2026).",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #22: Updating outdated pages/PDFs (Dead Citation Experiment)",
+    "url": "https://otterly.ai/blog/geo-experiment-dead-citations/",
+    "result": "Confirmed. 35% of the removed pages' citations came after deletion, peaking at +27% two days after takedown. Claude was most persistent (78% post-removal).",
+    "evidence_id": "otterly-exp-022",
+    "evidence_level": "medium",
+    "evidence_setting": "anonymized brand deleted 15 comparison pages in 3 batches, 7 engines, US, 37 days, citations indexed to pre-removal average, no untreated control.",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #3: Placing key facts in your website's footer",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity.",
+    "evidence_id": "otterly-exp-003",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Это исправление факта на вашем сайте, а не тактика GEO. Размер эффекта для «SAII» неизвестен до повторного замера через 14 дней.",
+  "remeasure_after_days": 14,
+  "evidence_ids": [
+   "otterly-exp-037",
+   "otterly-exp-022",
+   "otterly-exp-003"
+  ],
+  "gap_ids": [
+   "g9"
+  ],
+  "data_points": [
+   "на странице saii.at, загруженной 12.12.2026, ближайшим событием стоит «3 DEC · THU Free · 70 seats» (SAII Talks: AI in Practice) с кнопкой «Save my seat»: дата 03.12.2026 уже прошла",
+   "Claude: в 11 из 13 ответов, где «SAII» назван, событие названо прошедшим или неподходящим",
+   "примеры: «SAII Talks: AI in Practice, the WU student AI club's free event, took place on 3 December.» (a-claude-cli-p04-r1); «SAII Talks: AI in Practice (Dec 3): SAII is the student AI club. Listing» (a-claude-cli-p04-r2)"
+  ],
+  "priority": 1,
+  "kind": "do",
+  "kind_reason": "ваша страница сама показывает прошедшее событие как ближайшее: это ошибка факта, которую движки читают и пересказывают; исправить её — условие, а не тактика. №37 и №22 — косвенная опора (обновлённые и устаревшие страницы), прямого эксперимента про события нет",
+  "tactic_key": "event_update_own_page",
+  "group": "own_data",
+  "tier": 0,
+  "applies_to_engines": [
+   "claude-cli"
+  ],
+  "engines": [
+   "claude-cli"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli",
+  "data_source": "measurement",
+  "evidence_level": "low",
+  "evidence_setting": "10 updated articles vs 2 unmatched controls, 320 prompts, 7 engines, ~67,200 answers, 30 days pre vs 30 days post (Jul-Sep 2026).",
+  "planned_refs": []
+ },
+ {
+  "id": "rec-2",
+  "action": "Заполнить страницу saii.at/impressum: полное официальное название (у объединения: название из реестра и номер ZVR), адрес и контакт; то же одной строкой в футер всех страниц: так у движков будет официальный источник, который отделяет «SAII» от «AI Society Vienna»",
+  "why": "Данные замера: страница saii.at/impressum загружена 2026-12-12: 0 знаков текста без JavaScript (официального имени владельца, адреса и контакта на ней нет); на главной того же сайта прошедшее событие «3 DEC · THU Free · 70 seats» стоит как ближайшее (отдельная рекомендация про событие). Основание: OtterlyAI №3 «Placing key facts in your website's footer» — в условиях источника наблюдался рост: Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]. Почему «do»: страница, где по смыслу стоит официальное имя владельца сайта, пуста: это пробел в фактах на вашем сайте, а не тактика; №3 (ясные факты в футере) — косвенная опора.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #3: Placing key facts in your website's footer",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity.",
+    "evidence_id": "otterly-exp-003",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Это исправление факта на вашем сайте, а не тактика GEO. Размер эффекта для «SAII» неизвестен до повторного замера через 14 дней.",
+  "remeasure_after_days": 14,
+  "evidence_ids": [
+   "otterly-exp-003"
+  ],
+  "gap_ids": [],
+  "data_points": [
+   "страница saii.at/impressum загружена 2026-12-12: 0 знаков текста без JavaScript (официального имени владельца, адреса и контакта на ней нет)",
+   "на главной того же сайта прошедшее событие «3 DEC · THU Free · 70 seats» стоит как ближайшее (отдельная рекомендация про событие)"
+  ],
+  "priority": 2,
+  "kind": "do",
+  "kind_reason": "страница, где по смыслу стоит официальное имя владельца сайта, пуста: это пробел в фактах на вашем сайте, а не тактика; №3 (ясные факты в футере) — косвенная опора",
+  "tactic_key": "impressum_fill",
+  "group": "own_data",
+  "tier": 0,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "относится к сайту целиком; в замере были движки: claude-cli, gemini",
+  "data_source": "measurement",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": []
+ },
+ {
+  "id": "rec-3",
+  "action": "Для движка Claude: попасть на страницы, которые он цитирует, когда называет «AI Austria» вместо «SAII»: tuwien.at (25 из 51 отв.), meetup.com (22 из 51 отв.), wu.ac.at (19 из 51 отв.), wko.at (18 из 51 отв.) (счёт: ответы Claude без «SAII», где назван конкурент, всего 51; домен считается один раз на ответ, если он есть среди ссылок ответа); на главной одной фразой сказать, чем «SAII» отличается от «AI Austria»",
+  "why": "Данные замера: Claude: в 51 из 65 ответов на вопросы без бренда назван «AI Austria» (12), «AI Society Vienna» (11), «KI-Workshop» (8), а «SAII» не назван; Gemini: в 56 из 71 ответов на вопросы без бренда назван «AI Society Vienna» (39), «AI Austria» (26), «Vienna Data Science Group» (19), а «SAII» не назван; примеры: a-gemini-p35-r1, a-gemini-p32-r1; это победа конкурента, а не путаница имён: путаница (слияние) — отдельный разрыв «идентичность». Основание: OtterlyAI №7 «Get your brand into Top 10 listicles blogs» — в условиях источника наблюдался рост: Confirmed. Highly effective. Listicle mentions strongly correlate with AI-generated answer visibility. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; OtterlyAI №6 «List your brand on directory websites» — в условиях источника наблюдался рост: Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]. Почему «test»: в этом замере Claude называет вместо вас «AI Austria»; №7 (подборки) и №6 (каталоги) — опора в условиях OtterlyAI; сайты конкурентов и двойника в адресаты не входят.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #7: Get your brand into Top 10 listicles blogs",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Highly effective. Listicle mentions strongly correlate with AI-generated answer visibility.",
+    "evidence_id": "otterly-exp-007",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #6: List your brand on directory websites",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more.",
+    "evidence_id": "otterly-exp-006",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Направление для проверки: OtterlyAI №7 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «SAII» неизвестен до повторного замера через 28 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 28,
+  "evidence_ids": [
+   "otterly-exp-007",
+   "otterly-exp-006"
+  ],
+  "gap_ids": [
+   "g11"
+  ],
+  "data_points": [
+   "Claude: в 51 из 65 ответов на вопросы без бренда назван «AI Austria» (12), «AI Society Vienna» (11), «KI-Workshop» (8), а «SAII» не назван",
+   "Gemini: в 56 из 71 ответов на вопросы без бренда назван «AI Society Vienna» (39), «AI Austria» (26), «Vienna Data Science Group» (19), а «SAII» не назван",
+   "примеры: a-gemini-p35-r1, a-gemini-p32-r1",
+   "это победа конкурента, а не путаница имён: путаница (слияние) — отдельный разрыв «идентичность»"
+  ],
+  "priority": 3,
+  "kind": "test",
+  "kind_reason": "в этом замере Claude называет вместо вас «AI Austria»; №7 (подборки) и №6 (каталоги) — опора в условиях OtterlyAI; сайты конкурентов и двойника в адресаты не входят",
+  "tactic_key": "competitor_instead_sources",
+  "group": "own_data",
+  "tier": 1,
+  "applies_to_engines": [
+   "claude-cli"
+  ],
+  "engines": [
+   "claude-cli"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli",
+  "data_source": "measurement",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #108 (planned)"
+  ]
+ },
+ {
+  "id": "rec-4",
+  "action": "Для движка Gemini: попасть на страницы, которые он цитирует, когда называет «AI Society Vienna» вместо «SAII»: ai-at.eu (8 из 56 отв.), vhs.at (6 из 56 отв.), akademie-ki.com (5 из 56 отв.), wifiwien.at (5 из 56 отв.) (счёт: ответы Gemini без «SAII», где назван конкурент, всего 56; домен считается один раз на ответ, если он есть среди ссылок ответа)",
+  "why": "Данные замера: Claude: в 51 из 65 ответов на вопросы без бренда назван «AI Austria» (12), «AI Society Vienna» (11), «KI-Workshop» (8), а «SAII» не назван; Gemini: в 56 из 71 ответов на вопросы без бренда назван «AI Society Vienna» (39), «AI Austria» (26), «Vienna Data Science Group» (19), а «SAII» не назван; примеры: a-gemini-p35-r1, a-gemini-p32-r1; это победа конкурента, а не путаница имён: путаница (слияние) — отдельный разрыв «идентичность». Основание: OtterlyAI №7 «Get your brand into Top 10 listicles blogs» — в условиях источника наблюдался рост: Confirmed. Highly effective. Listicle mentions strongly correlate with AI-generated answer visibility. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; OtterlyAI №6 «List your brand on directory websites» — в условиях источника наблюдался рост: Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]. Почему «test»: в этом замере Gemini называет вместо вас «AI Society Vienna»; №7 (подборки) и №6 (каталоги) — опора в условиях OtterlyAI; сайты конкурентов и двойника в адресаты не входят.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #7: Get your brand into Top 10 listicles blogs",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Highly effective. Listicle mentions strongly correlate with AI-generated answer visibility.",
+    "evidence_id": "otterly-exp-007",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #6: List your brand on directory websites",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more.",
+    "evidence_id": "otterly-exp-006",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Направление для проверки: OtterlyAI №7 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «SAII» неизвестен до повторного замера через 28 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 28,
+  "evidence_ids": [
+   "otterly-exp-007",
+   "otterly-exp-006"
+  ],
+  "gap_ids": [
+   "g11"
+  ],
+  "data_points": [
+   "Claude: в 51 из 65 ответов на вопросы без бренда назван «AI Austria» (12), «AI Society Vienna» (11), «KI-Workshop» (8), а «SAII» не назван",
+   "Gemini: в 56 из 71 ответов на вопросы без бренда назван «AI Society Vienna» (39), «AI Austria» (26), «Vienna Data Science Group» (19), а «SAII» не назван",
+   "примеры: a-gemini-p35-r1, a-gemini-p32-r1",
+   "это победа конкурента, а не путаница имён: путаница (слияние) — отдельный разрыв «идентичность»"
+  ],
+  "priority": 4,
+  "kind": "test",
+  "kind_reason": "в этом замере Gemini называет вместо вас «AI Society Vienna»; №7 (подборки) и №6 (каталоги) — опора в условиях OtterlyAI; сайты конкурентов и двойника в адресаты не входят",
+  "tactic_key": "competitor_instead_sources",
+  "group": "own_data",
+  "tier": 1,
+  "applies_to_engines": [
+   "gemini"
+  ],
+  "engines": [
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: gemini",
+  "data_source": "measurement",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #108 (planned)"
+  ]
+ },
+ {
+  "id": "rec-5",
+  "action": "Держать актуальными записи «SAII» на площадках, через которые Claude находит клуб: allai.events (12 из 13), hackevents.net (11 из 13), allevents.in (5 из 13), ai-at.eu (4 из 13); каждое новое событие публиковать там в день анонса, с полным названием и ссылкой на saii.at",
+  "why": "Данные замера: Claude называет «SAII» в 13 ответах на вопросы без бренда и при этом ссылается на: allai.events (12 из 13), hackevents.net (11 из 13), allevents.in (5 из 13), ai-at.eu (4 из 13); не адресаты для писем: aiaustria.com (конкурент «AI Austria & AI Hub Vienna»), ki-cafe.at (конкурент «KI Cafe»), aisocietyvienna.tech (двойник «AI Society Vienna»). Основание: OtterlyAI №6 «List your brand on directory websites» — в условиях источника наблюдался рост: Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; R4: Chen 2025: Generative Engine Optimization: How to Dominate AI Search «Presence in third-party earned media for unbranded 'best X' queries» — в условиях источника наблюдался рост: US automotive: AI 81.9% earned / 18.1% brand / 0% social vs Google 45.1% / 39.5% / 15.4%; AI-Google domain overlap often below 33% at top-5, 0.1-20.6% for local services; GPT cross [уровень доказательности: средний; условия: Production engines (ChatGPT gpt-4o-search, Perplexity sonar-pro, Gemini 2.5 flash grounded, Claude) vs Google top-10, 1,000 ranking prompts (10 categories x 100, US and Canada), 100 base queries x 6 languages, 7 paraphrase styles, sources…]. Почему «test»: площадки взяты из этого замера: их цитирует Claude в ответах, где назван «SAII»; №6 (каталоги) показал рост в условиях OtterlyAI, для вас эффект не измерен.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #6: List your brand on directory websites",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more.",
+    "evidence_id": "otterly-exp-006",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "R4 paper: Chen 2025: Generative Engine Optimization: How to Dominate AI Search",
+    "url": "https://arxiv.org/abs/2509.08919",
+    "result": "US automotive: AI 81.9% earned / 18.1% brand / 0% social vs Google 45.1% / 39.5% / 15.4%; AI-Google domain overlap often below 33% at top-5, 0.1-20.6% for local services; GPT cross-language domain overlap near zero; paraphrases move results less than language; cola test: major brands 56-68% of mentions, niche 6-12%; Claude-cited pages median age 62 days (electronics).",
+    "evidence_id": "paper-chen2025_dominate",
+    "evidence_level": "medium",
+    "evidence_setting": "Production engines (ChatGPT gpt-4o-search, Perplexity sonar-pro, Gemini 2.5 flash grounded, Claude) vs Google top-10, 1,000 ranking prompts (10 categories x 100, US and Canada), 100 base queries x 6 languages, 7 paraphrase styles, sources…",
+    "source_type": "preprint"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №6 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «SAII» неизвестен до повторного замера через 21 день с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 21,
+  "evidence_ids": [
+   "otterly-exp-006",
+   "paper-chen2025_dominate"
+  ],
+  "gap_ids": [
+   "g13"
+  ],
+  "data_points": [
+   "Claude называет «SAII» в 13 ответах на вопросы без бренда и при этом ссылается на: allai.events (12 из 13), hackevents.net (11 из 13), allevents.in (5 из 13), ai-at.eu (4 из 13)",
+   "не адресаты для писем: aiaustria.com (конкурент «AI Austria & AI Hub Vienna»), ki-cafe.at (конкурент «KI Cafe»), aisocietyvienna.tech (двойник «AI Society Vienna»)"
+  ],
+  "priority": 5,
+  "kind": "test",
+  "kind_reason": "площадки взяты из этого замера: их цитирует Claude в ответах, где назван «SAII»; №6 (каталоги) показал рост в условиях OtterlyAI, для вас эффект не измерен",
+  "tactic_key": "listings_current",
+  "group": "own_data",
+  "tier": 1,
+  "applies_to_engines": [
+   "claude-cli"
+  ],
+  "engines": [
+   "claude-cli"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli",
+  "data_source": "measurement",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #104 (planned)"
+  ]
+ },
+ {
+  "id": "rec-6",
+  "action": "Написать на главной saii.at короткое и длинное имя вместе: «SAII (Solutions for AI Integration)» — в первом экране и в футере; попросить страницу wu.ac.at/en/programs/student-clubs указать оба имени и ссылку на saii.at",
+  "why": "Данные замера: длинное имя «Solutions for AI Integration» на главной saii.at не встречается ни разу; в ответах оно есть: Claude 1, Gemini 17; сторонняя страница wu.ac.at/en/programs/student-clubs называет так клуб (ответ a-claude-cli-p17-r1). Основание: OtterlyAI №3 «Placing key facts in your website's footer» — в условиях источника наблюдался рост: Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; OtterlyAI №6 «List your brand on directory websites» — в условиях источника наблюдался рост: Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]. Почему «test»: имя взято из этого замера: сторонняя страница и ответы называют клуб длинным именем, а главная — нет; №3 (факты в футере) и №6 (каталоги) — опора в условиях OtterlyAI, эффект для вас не измерен.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #3: Placing key facts in your website's footer",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity.",
+    "evidence_id": "otterly-exp-003",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #6: List your brand on directory websites",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more.",
+    "evidence_id": "otterly-exp-006",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №3 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «SAII» неизвестен до повторного замера через 21 день с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 21,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "otterly-exp-006"
+  ],
+  "gap_ids": [
+   "g14"
+  ],
+  "data_points": [
+   "длинное имя «Solutions for AI Integration» на главной saii.at не встречается ни разу",
+   "в ответах оно есть: Claude 1, Gemini 17",
+   "сторонняя страница wu.ac.at/en/programs/student-clubs называет так клуб (ответ a-claude-cli-p17-r1)"
+  ],
+  "priority": 6,
+  "kind": "test",
+  "kind_reason": "имя взято из этого замера: сторонняя страница и ответы называют клуб длинным именем, а главная — нет; №3 (факты в футере) и №6 (каталоги) — опора в условиях OtterlyAI, эффект для вас не измерен",
+  "tactic_key": "name_both",
+  "group": "own_data",
+  "tier": 1,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "measurement",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #73 (planned)"
+  ]
+ },
+ {
+  "id": "rec-7",
+  "action": "Называть «SAII» одинаково везде: в футере сайта короткое название, полное название «Solutions for AI Integration», университет или город и адрес сайта; те же факты — на сторонних страницах, которые движки цитировали в ответах с путаницей",
+  "why": "Данные замера: Gemini называет «SAII» и «AI Society Vienna» одной организацией в 11 из 14 ответов, где «SAII» назван; источники в этих ответах: https://aisocietyvienna.tech (в 6 из 11), https://saii.at (в 5 из 11), https://youngaileaders.at (в 4 из 11), https://viennadatasciencegroup.at (в 3 из 11), https://lumostech.org (в 3 из 11); стоят ли оба имени на процитированных страницах: не проверено (ни одна страница не проверена); дословно (a-gemini-p13-r2): «Worum geht’s: AI Society Vienna (auch unter der Marke SAII – Solutions for AI Integration) ist ein kostenloser, studentischer Verein an der WU Wien, steh». Основание: OtterlyAI №3 «Placing key facts in your website's footer» — в условиях источника наблюдался рост: Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; OtterlyAI №6 «List your brand on directory websites» — в условиях источника наблюдался рост: Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]. Почему «test»: ни один опубликованный эксперимент не проверял, как развести в ответах ИИ две похожие организации: это кандидат для собственного эксперимента (зарегистрирован в реестре); №3 (факты в футере) и №6 (каталоги) — косвенная опора. Разметку schema.org здесь не предлагаем: в №8 после разметки цитаты в Gemini упали на 35%, а путаница найдена именно у Gemini.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #3: Placing key facts in your website's footer",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity.",
+    "evidence_id": "otterly-exp-003",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #6: List your brand on directory websites",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more.",
+    "evidence_id": "otterly-exp-006",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №3 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «SAII» неизвестен до повторного замера через 21 день с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 21,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "otterly-exp-006"
+  ],
+  "gap_ids": [
+   "g12"
+  ],
+  "data_points": [
+   "Gemini называет «SAII» и «AI Society Vienna» одной организацией в 11 из 14 ответов, где «SAII» назван",
+   "источники в этих ответах: https://aisocietyvienna.tech (в 6 из 11), https://saii.at (в 5 из 11), https://youngaileaders.at (в 4 из 11), https://viennadatasciencegroup.at (в 3 из 11), https://lumostech.org (в 3 из 11)",
+   "стоят ли оба имени на процитированных страницах: не проверено (ни одна страница не проверена)",
+   "дословно (a-gemini-p13-r2): «Worum geht’s: AI Society Vienna (auch unter der Marke SAII – Solutions for AI Integration) ist ein kostenloser, studentischer Verein an der WU Wien, steh»"
+  ],
+  "priority": 7,
+  "kind": "test",
+  "kind_reason": "ни один опубликованный эксперимент не проверял, как развести в ответах ИИ две похожие организации: это кандидат для собственного эксперимента (зарегистрирован в реестре); №3 (факты в футере) и №6 (каталоги) — косвенная опора. Разметку schema.org здесь не предлагаем: в №8 после разметки цитаты в Gemini упали на 35%, а путаница найдена именно у Gemini",
+  "tactic_key": "identity_disambiguation",
+  "group": "identity",
+  "tier": 1.2,
+  "applies_to_engines": [
+   "gemini"
+  ],
+  "engines": [
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": []
+ },
+ {
+  "id": "rec-8",
+  "action": "Не тратить время на llms.txt",
+  "why": "Данные замера: файл llms.txt на сайте отсутствует. Основание: OtterlyAI №1 «Adding llms.txt to your website» — не сработало: Doesn't work. No measurable impact on AI traffic or citations. [уровень доказательности: низкий; условия: 1 site, server logs over 90 days, /llms.txt vs average content page, AI bots identified by user agent/IP, no control site, no citation measurement.].",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #1: Adding llms.txt to your website",
+    "url": "https://otterly.ai/blog/the-llms-txt-experiment/",
+    "result": "Doesn't work. No measurable impact on AI traffic or citations.",
+    "evidence_id": "otterly-exp-001",
+    "evidence_level": "low",
+    "evidence_setting": "1 site, server logs over 90 days, /llms.txt vs average content page, AI bots identified by user agent/IP, no control site, no citation measurement.",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №1 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+  "remeasure_after_days": 0,
+  "evidence_ids": [
+   "otterly-exp-001"
+  ],
+  "gap_ids": [],
+  "data_points": [
+   "файл llms.txt на сайте отсутствует"
+  ],
+  "priority": 8,
+  "kind": "dont",
+  "kind_reason": "",
+  "tactic_key": "llms_dont",
+  "group": "dont",
+  "tier": 3,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "относится к сайту целиком; в замере были движки: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "1 site, server logs over 90 days, /llms.txt vs average content page, AI bots identified by user agent/IP, no control site, no citation measurement.",
+  "planned_refs": [],
+  "dont_rank": 1
+ },
+ {
+  "id": "rec-9",
+  "action": "Не делать отдельные .md-копии страниц для ИИ",
+  "why": "Основание: OtterlyAI №9 «Use Markdown (.md) pages instead of HTML» — не сработало: Doesn't work. No measurable impact on AI traffic or citations. The Markdown (.md) pages were not visited by AI crawler bots al all [уровень доказательности: средний; условия: 2 page pairs (HTML + identical .md) on otterly.ai, footer-linked, Mar 2026 test plus Sep-Nov 2026 follow-up, Agent Analytics + citation tracking, 7 engines.].",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #9: Use Markdown (.md) pages instead of HTML",
+    "url": "https://otterly.ai/blog/geo-experiment-html-vs-markdown/",
+    "result": "Doesn't work. No measurable impact on AI traffic or citations. The Markdown (.md) pages were not visited by AI crawler bots al all",
+    "evidence_id": "otterly-exp-009",
+    "evidence_level": "medium",
+    "evidence_setting": "2 page pairs (HTML + identical .md) on otterly.ai, footer-linked, Mar 2026 test plus Sep-Nov 2026 follow-up, Agent Analytics + citation tracking, 7 engines.",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №9 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+  "remeasure_after_days": 0,
+  "evidence_ids": [
+   "otterly-exp-009"
+  ],
+  "gap_ids": [],
+  "data_points": [],
+  "priority": 9,
+  "kind": "dont",
+  "kind_reason": "",
+  "tactic_key": "markdown_dont",
+  "group": "dont",
+  "tier": 3,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "относится к сайту целиком; в замере были движки: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "medium",
+  "evidence_setting": "2 page pairs (HTML + identical .md) on otterly.ai, footer-linked, Mar 2026 test plus Sep-Nov 2026 follow-up, Agent Analytics + citation tracking, 7 engines.",
+  "planned_refs": [],
+  "dont_rank": 2
+ }
+]

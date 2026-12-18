@@ -1,0 +1,891 @@
+{
+ "answer_id": "a-claude-cli-p06-r1",
+ "prompt_id": "p06",
+ "engine": "claude-cli",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "VHS Wien: Dort lief zuletzt \"KI zum Ausprobieren für Frauen\". Er fand donnerstags von 18 bis 20 Uhr statt und kostete 50 €. Der Kurs richtet sich nur an Frauen, und die Termine im Herbst 2026 sind vor",
+   "url": null,
+   "source": "bulleted",
+   "offset": 343,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Experteach",
+   "entity_id": "e64",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Der Kurs \"KI-Tools und LLMs\" braucht keine Vorkenntnisse. Er ist ein zweitägiger Tageskurs und eher teuer, also nur bedingt eine Abendoption.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 726,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools und LLMs",
+   "entity_id": "e65",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Der Kurs \"KI-Tools und LLMs\" braucht keine Vorkenntnisse. Er ist ein zweitägiger Tageskurs und eher teuer, also nur bedingt eine Abendoption.",
+   "url": "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+   "source": "bulleted",
+   "offset": 760,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e66",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Der Kurs \"KI-Tools und LLMs\" braucht keine Vorkenntnisse. Er ist ein zweitägiger Tageskurs und eher teuer, also nur bedingt eine Abendoption.",
+   "url": null,
+   "source": "prose",
+   "offset": 762,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LLMs",
+   "entity_id": "e30",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Experteach (Wien): Der Kurs \"KI-Tools und LLMs\" braucht keine Vorkenntnisse. Er ist ein zweitägiger Tageskurs und eher teuer, also nur bedingt eine Abendoption.",
+   "url": null,
+   "source": "prose",
+   "offset": 775,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e16",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "BFI Wien: Der Diplomlehrgang KI und Data Science ist online und jederzeit startbar. Er umfasst 400 Unterrichtseinheiten und kostet 990 €. Das passt eher für Fortgeschrittene, die sich tief einarbeiten",
+   "url": null,
+   "source": "bulleted",
+   "offset": 982,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Diplomlehrgang KI und Data Science",
+   "entity_id": "e67",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "BFI Wien: Der Diplomlehrgang KI und Data Science ist online und jederzeit startbar. Er umfasst 400 Unterrichtseinheiten und kostet 990 €. Das passt eher für Fortgeschrittene, die sich tief einarbeiten",
+   "url": "https://ausbildungskompass.at/pdf/pdf109168-bfi-diplomlehrgang-kuenstliche-intelligenz-und-data-science",
+   "source": "bulleted",
+   "offset": 1002,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Diplomlehrgang KI",
+   "entity_id": "e68",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "BFI Wien: Der Diplomlehrgang KI und Data Science ist online und jederzeit startbar. Er umfasst 400 Unterrichtseinheiten und kostet 990 €. Das passt eher für Fortgeschrittene, die sich tief einarbeiten",
+   "url": null,
+   "source": "prose",
+   "offset": 1003,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Science",
+   "entity_id": "e29",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "BFI Wien: Der Diplomlehrgang KI und Data Science ist online und jederzeit startbar. Er umfasst 400 Unterrichtseinheiten und kostet 990 €. Das passt eher für Fortgeschrittene, die sich tief einarbeiten",
+   "url": null,
+   "source": "prose",
+   "offset": 1025,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO Wien",
+   "entity_id": "e11",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Reihe \"KI Power im Unternehmen\" läuft online. Sie richtet sich an Gründer:innen, EPUs und WK-Mitglieder.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1345,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Power im Unternehmen",
+   "entity_id": "e69",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Reihe \"KI Power im Unternehmen\" läuft online. Sie richtet sich an Gründer:innen, EPUs und WK-Mitglieder.",
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "source": "bulleted",
+   "offset": 1371,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EPUs",
+   "entity_id": "e70",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Reihe \"KI Power im Unternehmen\" läuft online. Sie richtet sich an Gründer:innen, EPUs und WK-Mitglieder.",
+   "url": null,
+   "source": "prose",
+   "offset": 1551,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WK-Mitglieder",
+   "entity_id": "e71",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "WKO Wien: Die Reihe \"KI Power im Unternehmen\" läuft online. Sie richtet sich an Gründer:innen, EPUs und WK-Mitglieder.",
+   "url": null,
+   "source": "prose",
+   "offset": 1560,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WIFI Wien und AK Wien",
+   "entity_id": "e72",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "WIFI Wien und AK Wien: Einen konkreten KI-Abendkurs habe ich beim WIFI nicht gefunden. Das Programm ist trotzdem einen Blick wert. Das AK-Kursbuch kann ebenfalls Kurse enthalten.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1575,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien",
+   "entity_id": "e149",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "AK Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1593,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AK-Kursbuch",
+   "entity_id": "e73",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "WIFI Wien und AK Wien: Einen konkreten KI-Abendkurs habe ich beim WIFI nicht gefunden. Das Programm ist trotzdem einen Blick wert. Das AK-Kursbuch kann ebenfalls Kurse enthalten.",
+   "url": "https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Fruehling_2027.pdf",
+   "source": "bulleted",
+   "offset": 1716,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI4ALL Vienna",
+   "entity_id": "e20",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AI4ALL Vienna: ein 90-minütiger Praxisworkshop zu KI-Tools für Produktivität, auch für Nicht-Techniker.",
+   "url": "https://www.meetup.com/ai4all-vienna/events/310838673",
+   "source": "bulleted",
+   "offset": 1906,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Practical AI Academy Vienna",
+   "entity_id": "e74",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Practical AI Academy Vienna: praxisnahe Workshops, teils hybrid. Einer kostete 45 €.",
+   "url": "https://www.meetup.com/practicalaiacademy/",
+   "source": "bulleted",
+   "offset": 2069,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "n8n Starter Workshop",
+   "entity_id": "e75",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "n8n Starter Workshop: auf Englisch, vom Einstieg bis zum ersten KI-Agenten. Das passt für Automatisierung und ist eher mittleres Niveau.",
+   "url": "https://luma.com/pdjrjhrm",
+   "source": "bulleted",
+   "offset": 2202,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Skills Academy \"AI Skills",
+   "entity_id": "e76",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "WU Skills Academy \"AI Skills\": auf Englisch. Ob die Teilnahme offen ist, musst du prüfen.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 2370,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Skills Academy",
+   "entity_id": "e48",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "WU Skills Academy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2373,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Individuell",
+   "entity_id": "e77",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Individuell",
+   "url": null,
+   "source": "headings",
+   "offset": 2711,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Mein Vorschlag",
+   "entity_id": "e31",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Mein Vorschlag",
+   "url": null,
+   "source": "headings",
+   "offset": 3067,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e86",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3537,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 24,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.weiterbildungsdatenbank.at/seminar/27661152/",
+  "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-ToolsundLLMserfo_LLM1.pdf",
+  "https://ausbildungskompass.at/pdf/pdf109168-bfi-diplomlehrgang-kuenstliche-intelligenz-und-data-science",
+  "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+  "https://wien.arbeiterkammer.at/service/broschueren/Bildung/AK_Kursbuch_Fruehling_2027.pdf",
+  "https://www.meetup.com/ai4all-vienna/events/310838673",
+  "https://www.meetup.com/practicalaiacademy/",
+  "https://luma.com/pdjrjhrm",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.superprof.de/chatgpt-wien-oder-online-arbeiten-lernen-und-alltag-mit-einfacher-automatisieren.html"
+ ],
+ "cited_domains": [
+  "weiterbildungsdatenbank.at",
+  "experteach.eu",
+  "ausbildungskompass.at",
+  "wko.at",
+  "wien.arbeiterkammer.at",
+  "meetup.com",
+  "luma.com",
+  "wu.ac.at",
+  "superprof.de"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Wien",
+   12
+  ],
+  [
+   "Angebot",
+   32
+  ],
+  [
+   "Anfänger",
+   54
+  ],
+  [
+   "Fortgeschrittene",
+   67
+  ],
+  [
+   "Es",
+   116
+  ],
+  [
+   "Anlaufstellen",
+   137
+  ],
+  [
+   "Ich",
+   181
+  ],
+  [
+   "Suchtreffer",
+   194
+  ],
+  [
+   "Daten",
+   215
+  ],
+  [
+   "Uhrzeiten",
+   222
+  ],
+  [
+   "Preise",
+   236
+  ],
+  [
+   "Seiten der Anbieter",
+   271
+  ],
+  [
+   "Kurse",
+   303
+  ],
+  [
+   "Weiterbildung",
+   313
+  ],
+  [
+   "Deutsch",
+   334
+  ],
+  [
+   "VHS Wien",
+   347
+  ],
+  [
+   "Dort",
+   359
+  ],
+  [
+   "KI",
+   378
+  ],
+  [
+   "Ausprobieren",
+   385
+  ],
+  [
+   "Frauen",
+   402
+  ],
+  [
+   "Er",
+   411
+  ],
+  [
+   "Uhr",
+   445
+  ],
+  [
+   "Der Kurs",
+   473
+  ],
+  [
+   "Frauen",
+   502
+  ],
+  [
+   "Termine",
+   518
+  ],
+  [
+   "Herbst",
+   529
+  ],
+  [
+   "Auf",
+   554
+  ],
+  [
+   "Termine",
+   563
+  ],
+  [
+   "Bildgenerierungs-Kurse",
+   575
+  ],
+  [
+   "Beides",
+   621
+  ],
+  [
+   "Weiterbildungsdatenbank",
+   642
+  ],
+  [
+   "Experteach",
+   730
+  ],
+  [
+   "Wien",
+   742
+  ],
+  [
+   "Der Kurs",
+   751
+  ],
+  [
+   "KI-Tools",
+   762
+  ],
+  [
+   "LLMs",
+   775
+  ],
+  [
+   "Vorkenntnisse",
+   883
+  ],
+  [
+   "Er",
+   898
+  ],
+  [
+   "Tageskurs",
+   921
+  ],
+  [
+   "Abendoption",
+   969
+  ],
+  [
+   "BFI Wien",
+   986
+  ],
+  [
+   "Der",
+   998
+  ],
+  [
+   "Diplomlehrgang KI",
+   1003
+  ],
+  [
+   "Data Science",
+   1025
+  ],
+  [
+   "Er",
+   1179
+  ],
+  [
+   "Unterrichtseinheiten",
+   1194
+  ],
+  [
+   "Das",
+   1233
+  ],
+  [
+   "Fortgeschrittene",
+   1252
+  ],
+  [
+   "Du",
+   1304
+  ],
+  [
+   "Zeit",
+   1322
+  ],
+  [
+   "WKO Wien",
+   1349
+  ],
+  [
+   "Die Reihe",
+   1361
+  ],
+  [
+   "KI Power",
+   1373
+  ],
+  [
+   "Unternehmen",
+   1385
+  ],
+  [
+   "Sie",
+   1516
+  ],
+  [
+   "Gründer",
+   1536
+  ],
+  [
+   "EPUs",
+   1551
+  ],
+  [
+   "WK-Mitglieder",
+   1560
+  ],
+  [
+   "WIFI Wien",
+   1579
+  ],
+  [
+   "AK Wien",
+   1593
+  ],
+  [
+   "Einen",
+   1604
+  ],
+  [
+   "KI-Abendkurs",
+   1620
+  ],
+  [
+   "WIFI",
+   1647
+  ],
+  [
+   "Das Programm",
+   1668
+  ],
+  [
+   "Blick",
+   1700
+  ],
+  [
+   "Das",
+   1712
+  ],
+  [
+   "AK-Kursbuch",
+   1717
+  ],
+  [
+   "Kurse",
+   1836
+  ],
+  [
+   "Workshops",
+   1857
+  ],
+  [
+   "Meetups",
+   1871
+  ],
+  [
+   "Englisch",
+   1884
+  ],
+  [
+   "AI4ALL Vienna",
+   1909
+  ],
+  [
+   "Praxisworkshop",
+   1997
+  ],
+  [
+   "KI-Tools",
+   2015
+  ],
+  [
+   "Produktivität",
+   2028
+  ],
+  [
+   "Nicht-Techniker",
+   2052
+  ],
+  [
+   "Practical AI Academy Vienna",
+   2072
+  ],
+  [
+   "Workshops",
+   2157
+  ],
+  [
+   "Einer",
+   2182
+  ],
+  [
+   "Starter Workshop",
+   2209
+  ],
+  [
+   "Englisch",
+   2259
+  ],
+  [
+   "Einstieg",
+   2273
+  ],
+  [
+   "KI-Agenten",
+   2297
+  ],
+  [
+   "Das",
+   2309
+  ],
+  [
+   "Automatisierung",
+   2323
+  ],
+  [
+   "Niveau",
+   2362
+  ],
+  [
+   "WU Skills Academy",
+   2373
+  ],
+  [
+   "AI Skills",
+   2392
+  ],
+  [
+   "Englisch",
+   2496
+  ],
+  [
+   "Ob",
+   2506
+  ],
+  [
+   "Teilnahme",
+   2513
+  ],
+  [
+   "Auf Eventbrite",
+   2553
+  ],
+  [
+   "Einsteigerformate",
+   2576
+  ],
+  [
+   "Make AI Do Your Work",
+   2599
+  ],
+  [
+   "AI Stack Lab",
+   2631
+  ],
+  [
+   "Anfänger",
+   2649
+  ],
+  [
+   "Erfahrene",
+   2662
+  ],
+  [
+   "Zu Zeit",
+   2673
+  ],
+  [
+   "Sprache",
+   2685
+  ],
+  [
+   "Angaben",
+   2701
+  ],
+  [
+   "Individuell\nAuf",
+   2714
+  ],
+  [
+   "Superprof",
+   2731
+  ],
+  [
+   "Privatlehrkräfte",
+   2862
+  ],
+  [
+   "Wien",
+   2882
+  ],
+  [
+   "Stunde",
+   2925
+  ],
+  [
+   "Die",
+   2933
+  ],
+  [
+   "Stunde",
+   2943
+  ],
+  [
+   "Abendtermine",
+   2973
+  ],
+  [
+   "Niveau",
+   3041
+  ],
+  [
+   "Mein Vorschlag",
+   3070
+  ],
+  [
+   "Fang",
+   3088
+  ],
+  [
+   "Meetup",
+   3103
+  ],
+  [
+   "AI4ALL",
+   3114
+  ],
+  [
+   "Practical AI Academy",
+   3126
+  ],
+  [
+   "Das",
+   3149
+  ],
+  [
+   "Leute",
+   3182
+  ],
+  [
+   "Wenn",
+   3192
+  ],
+  [
+   "Struktur",
+   3200
+  ],
+  [
+   "VHS",
+   3227
+  ],
+  [
+   "WIFI",
+   3235
+  ],
+  [
+   "Terminen",
+   3251
+  ],
+  [
+   "Für Fortgeschrittene",
+   3264
+  ],
+  [
+   "Automatisierung",
+   3297
+  ],
+  [
+   "Agenten",
+   3317
+  ],
+  [
+   "BFI-Lehrgang",
+   3340
+  ],
+  [
+   "Wenn",
+   3358
+  ],
+  [
+   "Ziel",
+   3375
+  ],
+  [
+   "Geht",
+   3415
+  ],
+  [
+   "Beruf",
+   3430
+  ],
+  [
+   "Programmieren",
+   3437
+  ],
+  [
+   "Bildgenerierung",
+   3452
+  ],
+  [
+   "Automatisierung",
+   3473
+  ],
+  [
+   "Ich",
+   3490
+  ],
+  [
+   "Terminen",
+   3525
+  ],
+  [
+   "Jänner",
+   3537
+  ],
+  [
+   "Februar",
+   3548
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

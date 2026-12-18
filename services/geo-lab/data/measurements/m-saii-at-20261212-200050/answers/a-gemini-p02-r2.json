@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p02-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p02",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:03:18+00:00",
+ "seconds": 55.7,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+ "raw_text": "Vienna has several active, student-friendly places where you can learn AI tools hands-on for free and in English—without needing a coding background.\n\n### 1. Best Student Communities & Campus Workshops (Free & English)\n\n* **AI Society Vienna** ([aisocietyvienna.tech](https://aisocietyvienna.tech))\n  * **Best for:** Meeting other beginners and learning by doing.\n  * A free, student-run non-profit founded at WU Wien that is open to students from *any* university and non-technical field. They run beginner-friendly hands-on workshops, speaker nights, and no-code/\"vibe coding\" hackathons (often posted on their Luma calendar) where you build study tools or simple apps in an afternoon using tools like ChatGPT, Claude, Cursor, or Lovable.\n* **WU SkillsLAB (WU Entrepreneurship Center)**\n  * **Best for:** Structured, practical workshops with a certificate.\n  * Free extracurricular workshops for students, several explicitly taught in English (`[EN]`), such as *\"AI Skills – From Chatbot to Personal AI Coworker\"* and joint sessions with TU Wien's Innovation Incubation Center like *\"Agentic AI – Shaping the Future of Work and Student Life @ TU\"*. Spots fill up fast, so check the WU SkillsLAB page at the start of the semester.\n* **BOKU:BASE (`BASE:academy`)**\n  * **Best for:** Intro prompting and LLM basics.\n  * BOKU regularly offers introductory workshops on machine learning and *ChatGPT & LLM Prompting* that are free for students and often held in English.\n* **42 Vienna & Central European University (CEU)**\n  * **42 Vienna** (Muthgasse 26) is a tuition-free, English-first peer-learning tech campus that hosts open campus events and data/AI meetups.\n  * **CEU** (10th district) operates in English and hosts public AI seminars, analytics jamborees, and free learning initiatives like **CEU-FOCUS**.\n* **University-Specific Portals & Library Support**\n  * **University of Vienna:** Gives students free, EU privacy-compliant access to models like ChatGPT via **u:ai** (`uai.univie.ac.at`, login with your `u:account` for a monthly credit allowance), alongside library guides on using AI for academic reading and English-taught courses in `u:find`.\n  * **TU Wien:** Offers the interdisciplinary **AI4all** program and **TU Wien Bibliothek** workshops on literature research and digital tools (with English support/options).\n  * **Your ÖH (Students' Union):** Check your local ÖH newsletter or social channels at the start of each semester for free skill-sharing workshops.\n\n---\n\n### 2. Off-Campus Meetups & Event Calendars (English)\n\nIf you want evening or drop-in workshops outside campus:\n* **Vienna Data Science Group (VDSG):** Austria's largest nonprofit data/AI community; hosts English talks, *Data Science Cafés*, and student-friendly jamborees (often at CEU, 42 Vienna, or TU Wien).\n* **AI Austria (`aiaustria.com` / `ai-at.eu`):** Keeps an up-to-date Vienna AI event calendar and hosts casual **AI Afterwork** meetups.\n* **Luma, Meetup.com & Eventbrite:** Search for *\"AI workshop Vienna English\"* to find free, laptop-based beginner sessions (frequently hosted at coworking spaces like **Impact Hub Vienna** or **District Living**).\n\n---\n\n### 3. Which AI Tools Are Actually Worth It for Uni (as a Beginner)?\n\nDon't pay for subscriptions right away—stick to free tiers or your university's internal platform first:\n\n1. **One general chatbot for studying & explaining concepts:** **ChatGPT**, **Claude**, or **Gemini** (or **u:ai** if you're at Uni Wien). Use them as a tutor to break down difficult lecture slides, quiz yourself before exams, or brainstorm essay outlines.\n2. **Tools built for academic PDFs & papers:** Rather than copy-pasting long readings into a basic chat, look at research/reading tools like **Elicit** (for finding and summarizing papers) or **ChatPDF** (for asking questions directly about a PDF).\n3. **Rule of thumb for uni:** Always check your course syllabus before using AI on graded assignments, and avoid uploading sensitive personal data or copyrighted course packs into public free-tier chatbots when your university provides a privacy-safe portal.\n\nIf you'd like, share which university you attend or what you're studying—I can suggest what to check first for your faculty and study tasks.",
+ "citations": [
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  }
+ ],
+ "usage": {
+  "input_tokens": 43250,
+  "output_tokens": 5146,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 53.051192,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

@@ -1,0 +1,1203 @@
+{
+ "answer_id": "a-gemini-p22-r2",
+ "prompt_id": "p22",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "VHS Wien (Wiener Volkshochschulen) *(German)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 278,
+   "alt_names": [
+    "Wiener Volkshochschulen"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e15",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 527,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Practical AI Academy",
+   "entity_id": "e58",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Practical AI Academy / NoCrastination Vienna *(English)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 779,
+   "alt_names": [
+    "NoCrastination Vienna"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Jaz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 960,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "District Living",
+   "url": null,
+   "source": "known_entity",
+   "offset": 981,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1067,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1075,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1227,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WIFI Wien & BFI Wien",
+   "entity_id": "e652",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WIFI Wien & BFI Wien *(German)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1357,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "KI-Führerschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1665,
+   "alt_names": []
+  },
+  {
+   "name_raw": "APA-Campus",
+   "entity_id": "e101",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "APA-Campus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1951,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2067,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Automations",
+   "entity_id": "e560",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Automations",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "CodeFactory Vienna",
+   "entity_id": "e33",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "CodeFactory Vienna — AI Engineer Programme *(English)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2362,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2587,
+   "alt_names": []
+  },
+  {
+   "name_raw": "APIs",
+   "entity_id": "e510",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "APIs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2744,
+   "alt_names": []
+  },
+  {
+   "name_raw": "OpenAI",
+   "entity_id": "e53",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "OpenAI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2750,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2769,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ETC",
+   "entity_id": "e72",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "ETC (Enterprise Training Center) / NobleProg Österreich *(German / English)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2864,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Enterprise Training Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2873,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NobleProg Österreich",
+   "entity_id": "e54",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "NobleProg Österreich",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2903,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Python",
+   "entity_id": "e548",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Python for AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2991,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "TU Wien Academy / FH Technikum Wien *(German / English)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3070,
+   "alt_names": [
+    "FH Technikum Wien"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Certified AI Manager",
+   "entity_id": "e137",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Certified AI Manager",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3229,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Advanced",
+   "entity_id": "e70",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "AI Advanced",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3254,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Artificial Intelligence &",
+   "entity_id": "e347",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Artificial Intelligence & Data Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3329,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Austria Meetup",
+   "entity_id": "e26",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "AI Austria Meetup (*AI Afterwork*, *AI Salons*, *Codeforce*) — Vienna’s largest AI hub, covering everything from practical use cases to technical sessions.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3594,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "AI Afterwork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3620,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Growth Meetup Vienna",
+   "entity_id": "e121",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "AI Growth Meetup Vienna — Casual evening talks and practical use cases for business, marketing, content, and daily workflows.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3756,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Engineering",
+   "entity_id": "e14",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering, Vienna Data Science Group (VDSG) & Vienna Deep Learning Meetup — Great once you move toward intermediate/advanced topics (code labs, agentic AI, LLMs in production, Data Science",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3888,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e9",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering, Vienna Data Science Group (VDSG) & Vienna Deep Learning Meetup — Great once you move toward intermediate/advanced topics (code labs, agentic AI, LLMs in production, Data Science",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3917,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna Deep Learning Meetup",
+   "entity_id": "e47",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering, Vienna Data Science Group (VDSG) & Vienna Deep Learning Meetup — Great once you move toward intermediate/advanced topics (code labs, agentic AI, LLMs in production, Data Science",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3956,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering, Vienna Data Science Group (VDSG) & Vienna Deep Learning Meetup — Great once you move toward intermediate/advanced topics (code labs, agentic AI, LLMs in production, Data Science",
+   "url": null,
+   "source": "prose",
+   "offset": 4066,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Metalab",
+   "entity_id": "e653",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Metalab — Vienna’s hackerspace, hosting grassroots tech/open-source project nights.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4111,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "AI Factory Austria (AI:AT) (ai-at.eu) — Useful event calendar aggregating Vienna AI workshops, trainings, and hackathons.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4201,
+   "alt_names": [
+    "AI:AT"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Recommended Path & Funding Tip",
+   "entity_id": "e654",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "Recommended Path & Funding Tip",
+   "url": null,
+   "source": "headings",
+   "offset": 4337,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CodeFactory’s evening AI Engineer Programme",
+   "entity_id": "e655",
+   "position": 37,
+   "is_offer": false,
+   "snippet": "Suggested sequence: Start with 1–2 NoCrastination evenings or a VHS Wien evening course to get comfortable → take a WIFI/BFI practical course (or CodeFactory’s evening AI Engineer Programme if you wan",
+   "url": null,
+   "source": "numbered",
+   "offset": 4537,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 38,
+   "is_offer": false,
+   "snippet": "Suggested sequence: Start with 1–2 NoCrastination evenings or a VHS Wien evening course to get comfortable → take a WIFI/BFI practical course (or CodeFactory’s evening AI Engineer Programme if you wan",
+   "url": null,
+   "source": "numbered",
+   "offset": 4678,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien",
+   "entity_id": "e84",
+   "position": 39,
+   "is_offer": false,
+   "snippet": "Check Vienna funding before paying: If you live or work in Vienna, check the waff Bildungskonto and AK Wien (AK Bildungsgutschein / AK Digi-Bonus)—they frequently subsidize VHS, WIFI, BFI, and qualify",
+   "url": null,
+   "source": "numbered",
+   "offset": 4843,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Bildungsgutschein",
+   "entity_id": "e36",
+   "position": 40,
+   "is_offer": false,
+   "snippet": "AK Bildungsgutschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4854,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BFI",
+   "entity_id": "e39",
+   "position": 41,
+   "is_offer": false,
+   "snippet": "Check Vienna funding before paying: If you live or work in Vienna, check the waff Bildungskonto and AK Wien (AK Bildungsgutschein / AK Digi-Bonus)—they frequently subsidize VHS, WIFI, BFI, and qualify",
+   "url": null,
+   "source": "prose",
+   "offset": 4931,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 41,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 278,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.vhs.at",
+  "https://www.nocrastination.app",
+  "https://www.wifiwien.at",
+  "https://www.bfi.wien"
+ ],
+ "cited_domains": [
+  "vhs.at",
+  "nocrastination.app",
+  "wifiwien.at",
+  "bfi.wien"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "In Vienna",
+   0
+  ],
+  [
+   "AI",
+   189
+  ],
+  [
+   "Stage",
+   211
+  ],
+  [
+   "Complete Beginner",
+   220
+  ],
+  [
+   "No Tech Background",
+   239
+  ],
+  [
+   "Learning",
+   259
+  ],
+  [
+   "Doing",
+   271
+  ],
+  [
+   "VHS Wien",
+   282
+  ],
+  [
+   "Wiener Volkshochschulen",
+   292
+  ],
+  [
+   "German",
+   321
+  ],
+  [
+   "Why",
+   336
+  ],
+  [
+   "Low-cost",
+   351
+  ],
+  [
+   "Vienna",
+   397
+  ],
+  [
+   "Meidling",
+   421
+  ],
+  [
+   "Mariahilf",
+   431
+  ],
+  [
+   "What",
+   507
+  ],
+  [
+   "Start",
+   527
+  ],
+  [
+   "KI",
+   570
+  ],
+  [
+   "Ausprobieren",
+   577
+  ],
+  [
+   "Praktische Übungen",
+   592
+  ],
+  [
+   "Einsteiger",
+   615
+  ],
+  [
+   "KI",
+   674
+  ],
+  [
+   "ICDL AI",
+   707
+  ],
+  [
+   "Filter",
+   724
+  ],
+  [
+   "Abend",
+   737
+  ],
+  [
+   "Practical AI Academy",
+   783
+  ],
+  [
+   "NoCrastination Vienna",
+   806
+  ],
+  [
+   "English",
+   832
+  ],
+  [
+   "Why",
+   848
+  ],
+  [
+   "Bring-your-own-laptop",
+   863
+  ],
+  [
+   "Jaz",
+   960
+  ],
+  [
+   "City",
+   971
+  ],
+  [
+   "District Living",
+   981
+  ],
+  [
+   "Progression",
+   1006
+  ],
+  [
+   "Starts",
+   1021
+  ],
+  [
+   "ChatGPT",
+   1067
+  ],
+  [
+   "Claude",
+   1075
+  ],
+  [
+   "AI",
+   1168
+  ],
+  [
+   "Check Meetup",
+   1213
+  ],
+  [
+   "Eventbrite",
+   1227
+  ],
+  [
+   "Stage",
+   1306
+  ],
+  [
+   "Practical Workplace & Productivity Skills",
+   1315
+  ],
+  [
+   "WIFI Wien & BFI Wien",
+   1361
+  ],
+  [
+   "German",
+   1386
+  ],
+  [
+   "Why",
+   1401
+  ],
+  [
+   "Both",
+   1416
+  ],
+  [
+   "Progression",
+   1628
+  ],
+  [
+   "WIFI Wien",
+   1651
+  ],
+  [
+   "KI-Führerschein",
+   1665
+  ],
+  [
+   "KI-Basis",
+   1685
+  ],
+  [
+   "Prompt Engineering",
+   1697
+  ],
+  [
+   "AI for Office Management",
+   1717
+  ],
+  [
+   "Marketing",
+   1743
+  ],
+  [
+   "Content",
+   1753
+  ],
+  [
+   "GDPR",
+   1766
+  ],
+  [
+   "EU AI Act",
+   1773
+  ],
+  [
+   "BFI Wien",
+   1803
+  ],
+  [
+   "KI-Crashkurse",
+   1816
+  ],
+  [
+   "AI",
+   1844
+  ],
+  [
+   "Diplomlehrgänge",
+   1885
+  ],
+  [
+   "AI & Data Science",
+   1909
+  ],
+  [
+   "Akademie",
+   1933
+  ],
+  [
+   "KI",
+   1946
+  ],
+  [
+   "APA-Campus",
+   1951
+  ],
+  [
+   "Train",
+   1967
+  ],
+  [
+   "German",
+   1977
+  ],
+  [
+   "Small-group",
+   1990
+  ],
+  [
+   "Vienna",
+   2025
+  ],
+  [
+   "Prompt Engineering",
+   2033
+  ],
+  [
+   "Microsoft",
+   2053
+  ],
+  [
+   "Copilot",
+   2067
+  ],
+  [
+   "AI",
+   2103
+  ],
+  [
+   "Most",
+   2108
+  ],
+  [
+   "Stage",
+   2289
+  ],
+  [
+   "Intermediate",
+   2298
+  ],
+  [
+   "Advanced",
+   2314
+  ],
+  [
+   "Automations",
+   2324
+  ],
+  [
+   "Agents & Building Tools",
+   2337
+  ],
+  [
+   "CodeFactory Vienna",
+   2366
+  ],
+  [
+   "AI Engineer Programme",
+   2387
+  ],
+  [
+   "English",
+   2413
+  ],
+  [
+   "Format",
+   2429
+  ],
+  [
+   "Part-time",
+   2439
+  ],
+  [
+   "What",
+   2554
+  ],
+  [
+   "Takes",
+   2572
+  ],
+  [
+   "LLM",
+   2587
+  ],
+  [
+   "Flowise",
+   2686
+  ],
+  [
+   "LangChain",
+   2695
+  ],
+  [
+   "RAG",
+   2706
+  ],
+  [
+   "Retrieval-Augmented Generation",
+   2711
+  ],
+  [
+   "APIs",
+   2744
+  ],
+  [
+   "OpenAI",
+   2750
+  ],
+  [
+   "Anthropic",
+   2758
+  ],
+  [
+   "Gemini",
+   2769
+  ],
+  [
+   "AI",
+   2782
+  ],
+  [
+   "Logical",
+   2796
+  ],
+  [
+   "ETC",
+   2868
+  ],
+  [
+   "Enterprise Training Center",
+   2873
+  ],
+  [
+   "NobleProg Österreich",
+   2903
+  ],
+  [
+   "German",
+   2928
+  ],
+  [
+   "English",
+   2937
+  ],
+  [
+   "Good",
+   2951
+  ],
+  [
+   "Python for AI",
+   2991
+  ],
+  [
+   "Azure AI",
+   3006
+  ],
+  [
+   "Machine Learning",
+   3016
+  ],
+  [
+   "LLMs",
+   3051
+  ],
+  [
+   "Ollama",
+   3061
+  ],
+  [
+   "TU Wien Academy",
+   3074
+  ],
+  [
+   "FH Technikum Wien",
+   3092
+  ],
+  [
+   "German",
+   3114
+  ],
+  [
+   "English",
+   3123
+  ],
+  [
+   "For",
+   3137
+  ],
+  [
+   "TU Wien Academy",
+   3172
+  ],
+  [
+   "Certified AI Manager",
+   3229
+  ],
+  [
+   "AI Advanced",
+   3254
+  ],
+  [
+   "FH Technikum Wien",
+   3275
+  ],
+  [
+   "MSc",
+   3322
+  ],
+  [
+   "Artificial Intelligence & Data Science",
+   3329
+  ],
+  [
+   "Stage",
+   3428
+  ],
+  [
+   "Ongoing Practice",
+   3437
+  ],
+  [
+   "Vienna’s Evening AI Communities",
+   3458
+  ],
+  [
+   "Mostly English",
+   3492
+  ],
+  [
+   "Once",
+   3509
+  ],
+  [
+   "AI Austria Meetup",
+   3598
+  ],
+  [
+   "AI Afterwork",
+   3620
+  ],
+  [
+   "AI Salons",
+   3636
+  ],
+  [
+   "Codeforce",
+   3649
+  ],
+  [
+   "Vienna",
+   3663
+  ],
+  [
+   "AI",
+   3680
+  ],
+  [
+   "AI Growth Meetup Vienna",
+   3760
+  ],
+  [
+   "Casual",
+   3788
+  ],
+  [
+   "Vienna AI Engineering",
+   3892
+  ],
+  [
+   "Vienna Data Science Group",
+   3919
+  ],
+  [
+   "VDSG",
+   3946
+  ],
+  [
+   "Vienna Deep Learning Meetup",
+   3958
+  ],
+  [
+   "Great",
+   3990
+  ],
+  [
+   "AI",
+   4066
+  ],
+  [
+   "LLMs",
+   4070
+  ],
+  [
+   "Data Science Cafés",
+   4090
+  ],
+  [
+   "Metalab",
+   4115
+  ],
+  [
+   "Vienna",
+   4127
+  ],
+  [
+   "AI Factory Austria",
+   4205
+  ],
+  [
+   "AI",
+   4225
+  ],
+  [
+   "AT",
+   4228
+  ],
+  [
+   "Useful",
+   4249
+  ],
+  [
+   "Vienna AI",
+   4283
+  ],
+  [
+   "Recommended Path & Funding Tip",
+   4341
+  ],
+  [
+   "Suggested",
+   4377
+  ],
+  [
+   "Start",
+   4399
+  ],
+  [
+   "NoCrastination",
+   4416
+  ],
+  [
+   "VHS Wien",
+   4449
+  ],
+  [
+   "WIFI",
+   4505
+  ],
+  [
+   "BFI",
+   4510
+  ],
+  [
+   "CodeFactory",
+   4539
+  ],
+  [
+   "AI Engineer Programme",
+   4561
+  ],
+  [
+   "APIs",
+   4649
+  ],
+  [
+   "AI Austria",
+   4680
+  ],
+  [
+   "Vienna AI Engineering",
+   4699
+  ],
+  [
+   "Check Vienna",
+   4737
+  ],
+  [
+   "If",
+   4775
+  ],
+  [
+   "Vienna",
+   4798
+  ],
+  [
+   "Bildungskonto",
+   4823
+  ],
+  [
+   "AK Wien",
+   4845
+  ],
+  [
+   "AK Bildungsgutschein",
+   4854
+  ],
+  [
+   "AK Digi-Bonus",
+   4877
+  ],
+  [
+   "VHS",
+   4920
+  ],
+  [
+   "WIFI",
+   4925
+  ],
+  [
+   "BFI",
+   4931
+  ],
+  [
+   "AI",
+   4956
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

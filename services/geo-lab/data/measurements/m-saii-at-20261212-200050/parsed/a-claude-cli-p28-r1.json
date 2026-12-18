@@ -1,0 +1,638 @@
+{
+ "answer_id": "a-claude-cli-p28-r1",
+ "prompt_id": "p28",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Haufe",
+   "entity_id": "e395",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Larger trainers: Haufe Akademie offers in-house AI training and charges a €150 per day surcharge per participant from the 12th person. (Haufe)",
+   "url": "https://www.haufe-akademie.de/ki-inhouse",
+   "source": "bulleted",
+   "offset": 852,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Request quotes from 3–4 independent trainers and ask for a fixed price. Specify your tools (such as Microsoft 365 Copilot or ChatGPT), team size and use cases.",
+   "url": null,
+   "source": "prose",
+   "offset": 1100,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Request quotes from 3–4 independent trainers and ask for a fixed price. Specify your tools (such as Microsoft 365 Copilot or ChatGPT), team size and use cases.",
+   "url": null,
+   "source": "prose",
+   "offset": 1111,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Funding for Vienna SMEs",
+   "entity_id": "e396",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Funding for Vienna SMEs (conditions change, so confirm with the offices):",
+   "url": null,
+   "source": "prose",
+   "offset": 1208,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Wirtschaftsagentur Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1290,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WKW presentation",
+   "entity_id": "e397",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Wirtschaftsagentur Wien digitalisation funding: 50% rate, but the minimum project volume is €10,000, so it only fits a larger package. (WKW presentation)",
+   "url": "https://www.wko.at/wien/12052026-wirtschaftsagentur-wien-2026.pdf",
+   "source": "bulleted",
+   "offset": 1428,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL: 30% subsidy, up to €6,000, for implementation. The consulting module is valid until 31.12.2027.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1515,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WK Wien",
+   "entity_id": "e402",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "WK Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1634,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Funding",
+   "entity_id": "e154",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Funding",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1748,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ORF Wien",
+   "entity_id": "e399",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "waff: funds AI-related innovation and employment at SMEs, with larger amounts. (ORF Wien)",
+   "url": "https://wien.orf.at/stories/3264170/",
+   "source": "bulleted",
+   "offset": 1976,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Werkstatt Wien",
+   "entity_id": "e93",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Free WK Wien offers: The KI Werkstatt Wien gave 20 companies one-to-one AI consulting. Their workshop series are free for members. The October 2026 dates I found have passed, so check the WK Wien even",
+   "url": "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "source": "bulleted",
+   "offset": 2057,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WK Wien events",
+   "entity_id": "e163",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Free WK Wien offers: The KI Werkstatt Wien gave 20 companies one-to-one AI consulting. Their workshop series are free for members. The October 2026 dates I found have passed, so check the WK Wien even",
+   "url": "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+   "source": "bulleted",
+   "offset": 2276,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Erste Bank",
+   "entity_id": "e164",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Job boards: Post a part-time student job or internship on studium.at and karriere.at. Companies such as Erste Bank, Semperit and a Vienna law firm already advertise AI-related student roles this way. ",
+   "url": null,
+   "source": "prose",
+   "offset": 2755,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Semperit",
+   "entity_id": "e400",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Job boards: Post a part-time student job or internship on studium.at and karriere.at. Companies such as Erste Bank, Semperit and a Vienna law firm already advertise AI-related student roles this way. ",
+   "url": null,
+   "source": "prose",
+   "offset": 2767,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "University job portals: TU Wien, Uni Wien, WU and BOKU all run job or career portals where companies can post for free. FH Technikum Wien, FH Campus Wien and the FH Wiener Neustadt (which is close to ",
+   "url": null,
+   "source": "prose",
+   "offset": 2988,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "University job portals: TU Wien, Uni Wien, WU and BOKU all run job or career portals where companies can post for free. FH Technikum Wien, FH Campus Wien and the FH Wiener Neustadt (which is close to ",
+   "url": null,
+   "source": "prose",
+   "offset": 3007,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BOKU",
+   "entity_id": "e42",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "University job portals: TU Wien, Uni Wien, WU and BOKU all run job or career portals where companies can post for free. FH Technikum Wien, FH Campus Wien and the FH Wiener Neustadt (which is close to ",
+   "url": null,
+   "source": "prose",
+   "offset": 3014,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e7",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "University job portals: TU Wien, Uni Wien, WU and BOKU all run job or career portals where companies can post for free. FH Technikum Wien, FH Campus Wien and the FH Wiener Neustadt (which is close to ",
+   "url": null,
+   "source": "prose",
+   "offset": 3084,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Pay",
+   "entity_id": "e401",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Pay: Listings I saw ranged from about €1,415 gross per month (AIT internship) to about €2,745 (Erste Bank, full-time). A part-time student role would cost less.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3402,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Haufe Akademie",
+   "entity_id": "e59",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Haufe Akademie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 733,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 852,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://jeanhinz.io/ki-workshop-kosten/",
+  "https://blckalpaca.at/de/services/ki-workshop",
+  "https://www.haufe-akademie.de/ki-inhouse",
+  "https://www.wko.at/wien/12052026-wirtschaftsagentur-wien-2026.pdf",
+  "https://www.wko.at/wien/netzwerke/freie-lokale/fl-merkblatt-f-rderungen.pdf",
+  "https://wien.orf.at/stories/3264170/",
+  "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+  "https://www.wko.at/wien/veranstaltungen/ki-im-business",
+  "https://www.studium.at/jobs/studentenjobs?bundesland=wien",
+  "https://www.studium.at/job/44532676-studentische-mitarbeit-front-office-und-ki-projekte-m-w-d"
+ ],
+ "cited_domains": [
+  "jeanhinz.io",
+  "blckalpaca.at",
+  "haufe-akademie.de",
+  "wko.at",
+  "wien.orf.at",
+  "studium.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "AI",
+   2
+  ],
+  [
+   "AI",
+   18
+  ],
+  [
+   "Vienna",
+   33
+  ],
+  [
+   "Workshop",
+   44
+  ],
+  [
+   "I",
+   66
+  ],
+  [
+   "Vienna",
+   83
+  ],
+  [
+   "Here",
+   134
+  ],
+  [
+   "Market",
+   176
+  ],
+  [
+   "One DACH-region",
+   193
+  ],
+  [
+   "VAT",
+   262
+  ],
+  [
+   "A",
+   267
+  ],
+  [
+   "That",
+   336
+  ],
+  [
+   "Germany",
+   380
+  ],
+  [
+   "Vienna",
+   450
+  ],
+  [
+   "One Vienna",
+   469
+  ],
+  [
+   "That",
+   634
+  ],
+  [
+   "Larger",
+   714
+  ],
+  [
+   "Haufe Akademie",
+   733
+  ],
+  [
+   "AI",
+   764
+  ],
+  [
+   "Haufe",
+   853
+  ],
+  [
+   "A",
+   904
+  ],
+  [
+   "Request",
+   986
+  ],
+  [
+   "Specify",
+   1058
+  ],
+  [
+   "Microsoft",
+   1086
+  ],
+  [
+   "Copilot",
+   1100
+  ],
+  [
+   "ChatGPT",
+   1111
+  ],
+  [
+   "Check",
+   1149
+  ],
+  [
+   "Funding for Vienna SMEs",
+   1210
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   1290
+  ],
+  [
+   "WKW",
+   1429
+  ],
+  [
+   "KMU.DIGITAL",
+   1519
+  ],
+  [
+   "The",
+   1581
+  ],
+  [
+   "WK Wien",
+   1634
+  ],
+  [
+   "Their",
+   1690
+  ],
+  [
+   "Funding",
+   1748
+  ],
+  [
+   "WKW",
+   1790
+  ],
+  [
+   "AI-related",
+   1908
+  ],
+  [
+   "SMEs",
+   1948
+  ],
+  [
+   "ORF Wien",
+   1977
+  ],
+  [
+   "Free WK Wien",
+   2030
+  ],
+  [
+   "The",
+   2053
+  ],
+  [
+   "KI Werkstatt Wien",
+   2058
+  ],
+  [
+   "AI",
+   2160
+  ],
+  [
+   "Their",
+   2175
+  ],
+  [
+   "The October",
+   2219
+  ],
+  [
+   "I",
+   2242
+  ],
+  [
+   "WK Wien",
+   2277
+  ],
+  [
+   "Reaching",
+   2367
+  ],
+  [
+   "AI",
+   2386
+  ],
+  [
+   "The",
+   2398
+  ],
+  [
+   "Vienna",
+   2427
+  ],
+  [
+   "It",
+   2448
+  ],
+  [
+   "I",
+   2558
+  ],
+  [
+   "Job",
+   2588
+  ],
+  [
+   "Post",
+   2602
+  ],
+  [
+   "Companies",
+   2737
+  ],
+  [
+   "Erste Bank",
+   2755
+  ],
+  [
+   "Semperit",
+   2767
+  ],
+  [
+   "Vienna",
+   2782
+  ],
+  [
+   "AI-related",
+   2816
+  ],
+  [
+   "University",
+   2962
+  ],
+  [
+   "TU Wien",
+   2988
+  ],
+  [
+   "Uni Wien",
+   2997
+  ],
+  [
+   "WU",
+   3007
+  ],
+  [
+   "BOKU",
+   3014
+  ],
+  [
+   "FH Technikum Wien",
+   3084
+  ],
+  [
+   "FH Campus Wien",
+   3103
+  ],
+  [
+   "FH Wiener Neustadt",
+   3126
+  ],
+  [
+   "Vienna",
+   3164
+  ],
+  [
+   "AI",
+   3193
+  ],
+  [
+   "Projects",
+   3201
+  ],
+  [
+   "Offer",
+   3224
+  ],
+  [
+   "Contact",
+   3282
+  ],
+  [
+   "Pay",
+   3406
+  ],
+  [
+   "Listings I",
+   3413
+  ],
+  [
+   "AIT",
+   3470
+  ],
+  [
+   "Erste Bank",
+   3503
+  ],
+  [
+   "A",
+   3527
+  ],
+  [
+   "Suggested",
+   3572
+  ],
+  [
+   "Send",
+   3594
+  ],
+  [
+   "WK Wien",
+   3651
+  ],
+  [
+   "In",
+   3706
+  ],
+  [
+   "A",
+   3757
+  ],
+  [
+   "I",
+   3823
+  ],
+  [
+   "Tell",
+   3887
+  ],
+  [
+   "AI",
+   3933
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

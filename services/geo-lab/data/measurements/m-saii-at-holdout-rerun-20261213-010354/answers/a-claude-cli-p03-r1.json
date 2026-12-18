@@ -1,0 +1,99 @@
+{
+ "answer_id": "a-claude-cli-p03-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:04:33+00:00",
+ "seconds": 21.133,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+ "raw_text": "I couldn't find any provider that advertises a half-day, in-house generative AI workshop in Vienna with data protection included. These are the best leads, and each needs a quote request.\n\n**Shortlist**\n- **[SBA Research](https://www.sba-research.org/professional-services/security-training/machine-learning-security/) (Vienna):** This is the best local fit. It offers AI compliance and security training covering the AI Act, the GDPR and AI literacy. Its public seminar costs €480 excluding VAT per person, and in-house training is priced individually. Its page doesn't mention a half-day format or a generative AI focus, so ask for a custom half-day.\n- **[TÜV SÜD Akademie Austria](https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042):** It runs commercial seminars combining the AI Act and the GDPR, and in-house options are possible. I didn't confirm a half-day format or pricing.\n- **[Haufe Akademie](https://www.haufe-akademie.de/en/42018?showInhTab=1):** Its \"AI Update: Regulation of GenAI in the EU AI Act\" course can be booked in-house, on site or online. I didn't confirm that it delivers in Vienna.\n- **[WKO / WIFI](https://www.wko.at/oe/oesterreich/ki-in-der-praxis):** WKO points to the WIFI \"KI-Führerschein\" and runs events such as \"KI, aber korrekt\". The one I found was aimed at founders and has already taken place. Check their calendars for current offers.\n\n**Budget**\n€2,000 is tight but plausible for a half-day with 15 people. That's my estimate, not a quoted price. A tailored in-house session from a specialist may cost more. A public seminar at around €480 per person would cost about €7,200 for 15 people, so in-house is likely cheaper.\n\n**Data protection**\n- According to WKO, the AI Act's remaining obligations have applied since 2 August 2026. They include training affected staff and documenting it. Ask whether the provider issues attendance or competence records.\n- Ask what the workshop covers: GDPR rules for using tools like ChatGPT, Copilot or Claude, what data staff may enter, and your internal AI policy.\n- If participants will use real company data in exercises, ask whether the provider signs a data processing agreement (DPA). Using anonymized or sample data avoids the issue.\n\n**Next step**\nSend SBA Research, TÜV SÜD and one or two independent trainers the same brief: 15 people, half a day, in Vienna, language, tools used, GDPR and AI Act content, and the €2,000 cap. Comparing the replies will be easier that way.\n\nI can draft that brief in English or German if you'd like.\n\nSources:\n- [SBA Research – AI compliance & security training](https://www.sba-research.org/professional-services/security-training/machine-learning-security/)\n- [TÜV SÜD Akademie Austria – Datenschutz seminars](https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042)\n- [Haufe Akademie – AI Update: Regulation of GenAI](https://www.haufe-akademie.de/en/42018?showInhTab=1)\n- [WKO – KI in der Praxis](https://www.wko.at/oe/oesterreich/ki-in-der-praxis)",
+ "citations": [
+  {
+   "url": "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "title": "SBA Research"
+  },
+  {
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "title": "TÜV SÜD Akademie Austria"
+  },
+  {
+   "url": "https://www.haufe-akademie.de/en/42018?showInhTab=1",
+   "title": "Haufe Akademie"
+  },
+  {
+   "url": "https://www.wko.at/oe/oesterreich/ki-in-der-praxis",
+   "title": "WKO / WIFI"
+  }
+ ],
+ "usage": {
+  "input_tokens": 8055,
+  "output_tokens": 1684,
+  "cost_usd": 0.061718300000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI workshop Wien Team Workshop KI Schulung Datenschutz DSGVO AI Act Unternehmen",
+   "Vienna in-house generative AI workshop for teams half-day GDPR AI Act training provider"
+  ],
+  "search_result_urls": [
+   "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "https://www.sba-research.org/?p=33912",
+   "https://tally.so/r/Pdp790",
+   "https://pretix.eu/ri/ML-Law-2025-03-25",
+   "https://www.ffg.at/sites/default/files/2025-10/V03_Agenda_Workshop%202_AI%20Act%20in%20der%20Angewandten%20Forschung.pdf",
+   "https://www.rtr.at/rtr/service/ki-servicestelle/faq",
+   "https://www.gdd.de/en/workshops-training/training-for-ai-privacy-experts/",
+   "https://www.ffg.at/sites/default/files/2025-10/PPT%20Moderation_Ursula%20Eysin_Workshop-Wettbewerbsvorteil-Regulierung-Der-AI-Act-als-Innovationsmotor_0.pdf",
+   "https://www.appliedai-institute.de/en/workshops-trainings/der-ai-act-fuer-generative-und-agentische-ki-auf-englisch/",
+   "https://edpb.europa.eu/system/files/2025-06/spe-training-on-ai-and-data-protection-legal_en.pdf",
+   "https://www.appliedai-institute.de/en/workshops-trainings/ai-act-und-dsgvo-im-arbeitsalltag/",
+   "https://zid.univie.ac.at/en/ai/datenschutz-schulungen-und-arbeitsgruppen",
+   "https://www.haufe-akademie.de/en/42018?showInhTab=1",
+   "https://lifelong-learning.lu/formation/generative-ai-chatgpt-gdpr-and-the-eu-ai-act-ex/de",
+   "https://digitales.wien.gv.at/wp-content/uploads/sites/47/2025/07/20250407_AI-Compass_engl.pdf",
+   "https://www.edpb.europa.eu/our-work-tools/our-documents/support-pool-experts-projects/law-compliance-ai-security-data_ga",
+   "https://www.wko.at/oe/oesterreich/ki-in-der-praxis",
+   "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "https://www.wko.at/veranstaltungen/9b6d4310-1274-4655-9d2d-53acf3388499",
+   "https://www.wko.at/veranstaltungen/4be74d73-9e93-4ea5-ab70-12a0497a5b91",
+   "https://www.wko.at/oe/information-consulting/kuenstliche-intelligenz",
+   "https://www.wko.at/oe/digitalisierung/ai-act-eu",
+   "https://www.wko.at/information-consulting/kuenstliche-intelligenz",
+   "https://akademie.tuv.com/seminar/42258",
+   "https://www.ffg.at/WorkshopAIAct",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda.pdf",
+   "https://akademie.tuv.com/themen/kuenstliche-intelligenz/compliance-ai-act-datenschutz?date=-&p=2",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda_Nov52026.pdf",
+   "https://akademie.tuv.com/themen/kuenstliche-intelligenz/compliance-ai-act-datenschutz?p=2",
+   "https://businesscircle.at/images/_pdf/datenschutz_24_herbst-9.pdf",
+   "https://bitkom-akademie.de/sites/default/files/Bitkom-Akademie_Datenschutz-KI-Vertiefungsworkshop.pdf"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

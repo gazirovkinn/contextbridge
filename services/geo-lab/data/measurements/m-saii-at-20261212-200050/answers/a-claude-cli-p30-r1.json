@@ -1,0 +1,117 @@
+{
+ "answer_id": "a-claude-cli-p30-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p30",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:53:28+00:00",
+ "seconds": 21.368,
+ "ok": true,
+ "error": null,
+ "prompt_text": "We'd like to co-host or sponsor an AI event with students in Vienna to meet possible interns, with a budget under €1,000. Who organises that kind of thing?",
+ "raw_text": "For under €1,000, your best route is to co-host with an existing student group. That means paying for pizza, drinks and a speaker slot, and the group handles the audience and the venue. Here are the groups that came up in my search, plus some other routes.\n\n**Student-run groups**\n- **[AI Society Vienna](https://www.wu.ac.at/en/programs/student-clubs)** is a WU (Vienna University of Economics and Business) student club. It runs workshops, speaker nights and community projects, so it's probably the closest fit for a co-hosted evening. It is WU-only, so you'd reach business students more than engineers.\n- **[START Vienna](https://www.meetup.com/start-vienna/)** is a student-run non-profit that connects students from several Vienna universities with startups and companies. It runs hackathons with prize pools over €10,000, so its main events are probably beyond your budget. A smaller side event or workshop may be possible, so ask them.\n- **[HTU (TU Wien's student union)](https://www.tuwien.at/en/community)** and **BEST** (a European network for technology students) are the general student bodies at TU Wien. They weren't listed as AI-focused, but they can point you to the right people or help with room bookings.\n\n**University and community events**\n- **TU Wien Informatics** runs institutional AI events, such as an AI Festival in December 2025 and the [EULiST Codex Community Build](https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien) in November 2026. Contact the faculty or career-services side about being a small partner.\n- **[Vienna AI Engineering Meetup](https://www.meetup.com/vienna-ai-engineering/events/313419529)** is hosted and sponsored by local companies. Hosting or sponsoring an evening there is a low-cost way to be seen, though the audience is mostly professionals.\n- **[AI Tinkerers Vienna](https://vienna.aitinkerers.org/sponsors)** has sponsorship tiers aimed at large partners. The global tier starts at $100k per quarter, so it's likely out of reach. Local meetups may still take smaller sponsors, so ask them directly.\n- **[OpenAI Vienna](https://www.meetup.com/openai-vienna)** and **[Vienna AI](https://www.meetup.com/vienna-ai/)** are Meetup communities that may welcome a co-host.\n- **[Luma's Vienna AI listings](https://luma.com/discover/vienna/ai)** show who is running AI events right now, including hackathons like [HACK_002](https://luma.com/1ka4b1nm). They're a good way to find organisers to approach.\n\n**Tips for the outreach**\n- Offer something concrete: for example, \"€500–800 for food, drinks and a venue, plus a 10-minute talk and a Q&A about internships.\"\n- Ask about the university's rules on company events and recruiting. Room booking and approval are usually handled by the student group or the faculty.\n- Offer a small practical add-on, such as a mini-challenge or a project showcase. Students engage more with that than with a pitch.\n- Plan around exam periods. January and early February are usually bad for turnout, and March to April or October to November tend to be better.\n\nMost of these pages were only skimmed, so check each group's current contact details and whether it takes outside sponsors. I can draft a short outreach email to these groups if you'd like.\n\nSources:\n- [WU Student Clubs (AI Society Vienna)](https://www.wu.ac.at/en/programs/student-clubs)\n- [START Vienna on Meetup](https://www.meetup.com/start-vienna/)\n- [TU Wien community](https://www.tuwien.at/en/community)\n- [EULiST Codex Community Build](https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien)\n- [Vienna AI Engineering Meetup](https://www.meetup.com/vienna-ai-engineering/events/313419529)\n- [AI Tinkerers Vienna sponsors](https://vienna.aitinkerers.org/sponsors)\n- [OpenAI Vienna Meetup](https://www.meetup.com/openai-vienna)\n- [Vienna AI Meetup](https://www.meetup.com/vienna-ai/)\n- [Luma Vienna AI events](https://luma.com/discover/vienna/ai)\n- [HACK_002](https://luma.com/1ka4b1nm)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "AI Society Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://www.tuwien.at/en/community",
+   "title": "HTU (TU Wien's student union)"
+  },
+  {
+   "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "title": "EULiST Codex Community Build"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-ai-engineering/events/313419529",
+   "title": "Vienna AI Engineering Meetup"
+  },
+  {
+   "url": "https://vienna.aitinkerers.org/sponsors",
+   "title": "AI Tinkerers Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/openai-vienna",
+   "title": "OpenAI Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-ai/",
+   "title": "Vienna AI"
+  },
+  {
+   "url": "https://luma.com/discover/vienna/ai",
+   "title": "Luma's Vienna AI listings"
+  },
+  {
+   "url": "https://luma.com/1ka4b1nm",
+   "title": "HACK_002"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7436,
+  "output_tokens": 1989,
+  "cost_usd": 0.0619985
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Vienna student AI organisations sponsor events TU Wien University of Vienna AI student group",
+   "Vienna AI meetup hackathon student community sponsorship"
+  ],
+  "search_result_urls": [
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://zid.univie.ac.at/en/ai/data-protection-help-and-working-groups",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.meetup.com/start-vienna/",
+   "https://at.linkedin.com/in/johannes-pulkrab-67636a25b",
+   "https://www.tuwien.at/forschung/vienna-research-group-leader",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025/as/cards",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://at.linkedin.com/in/julian-lemmel-446115223",
+   "https://www.tuwien.at/en/community",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence",
+   "https://luma.com/37954ppi",
+   "https://vienna.aitinkerers.org/sponsors",
+   "https://at.linkedin.com/in/michael-guggenbichler",
+   "https://at.linkedin.com/in/pierochiussi",
+   "https://at.linkedin.com/in/patriziaburgerdiallo",
+   "https://www.meetup.com/ai-austria/events/313786003",
+   "https://www.meetup.com/ja-JP/vienna-ai-engineering/events/314235497/",
+   "https://at.linkedin.com/in/merlin-kratky-6007a814b",
+   "https://luma.com/1ka4b1nm",
+   "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "https://luma.com/discover/vienna/ai",
+   "https://posthog.com/events/235",
+   "https://www.meetup.com/vienna-ai/",
+   "https://www.meetup.com/start-vienna/events/314697832/",
+   "https://www.meetup.com/vienna-ai-engineering/events/313419529",
+   "https://vienna.aitinkerers.org/?tab=home"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

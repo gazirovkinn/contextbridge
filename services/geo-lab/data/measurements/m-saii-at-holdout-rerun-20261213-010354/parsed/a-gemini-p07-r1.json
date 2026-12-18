@@ -1,0 +1,1488 @@
+{
+ "answer_id": "a-gemini-p07-r1",
+ "prompt_id": "p07",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Aisha Gstöttner",
+   "entity_id": "e152",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Aisha Gstöttner / KORU.wien (aisha-gstoettner.at, koru.wien): Halbtägige Inhouse-Workshops in Wien (ca. 4 Stunden; praktisches Arbeiten an Team-Aufgaben, Prompting, Quellenprüfung, Datenschutz) – 1.05",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1035,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e6",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1395,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Marsel Nenaj",
+   "entity_id": "e153",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Marsel Nenaj (nenaj.at): Modulare Team-Workshops (Grundlagen, Prompting, Kontextsteuerung, KI-Agenten) – ab 1.900 € netto.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1530,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Labs",
+   "entity_id": "e154",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spezialisierte Wiener Anbieter wie AI Labs (ailabs.at), KI Dialog (ki-dialog.at) oder Dotbite (dotbite.at).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1804,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI Dialog",
+   "entity_id": "e155",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Spezialisierte Wiener Anbieter wie AI Labs (ailabs.at), KI Dialog (ki-dialog.at) oder Dotbite (dotbite.at).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1831,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Institutionell",
+   "entity_id": "e156",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Institutionell: WIFI Wien (wifiwien.at) über „Firmen-Intern-Trainings (FIT)“.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1895,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "APA-Campus",
+   "entity_id": "e157",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "*Alternative bei sehr kleinem Team (1–4 Personen):* Offene Tages- oder Praxisworkshops vor Ort in Wien kosten pro Person meist ca. 480 € bis 680 € (z. B. beim APA-Campus apa-campus.at oder beim Büro f",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2146,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WAFF",
+   "entity_id": "e158",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Förderungen prüfen (vor Auftragsvergabe!): Wiener KMU (mind. 12 Monate am Markt) können je nach Ausrichtung beim WAFF („Innovation und Beschäftigung“) oder bei der Wirtschaftsagentur Wien (Programm „D",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2447,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e39",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Förderungen prüfen (vor Auftragsvergabe!): Wiener KMU (mind. 12 Monate am Markt) können je nach Ausrichtung beim WAFF („Innovation und Beschäftigung“) oder bei der Wirtschaftsagentur Wien (Programm „D",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2502,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act",
+   "entity_id": "e25",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "EU AI Act (Art. 4): Lassen Sie sich am Ende direkt Teilnahmebestätigungen für das Team ausstellen, um die gesetzliche Schulungspflicht nachzuweisen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2710,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Schwarzes Brett der ÖH",
+   "entity_id": "e159",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Schwarzes Brett der ÖH (schwarzesbrett.oeh.ac.at): Für Unternehmen komplett kostenlos (nach Registrierung eines ÖH-Accounts). Hohe Reichweite bei Studierenden aller Wiener Unis und FHs. *Wichtig:* Kon",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3132,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wiener Unis",
+   "entity_id": "e160",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Schwarzes Brett der ÖH (schwarzesbrett.oeh.ac.at): Für Unternehmen komplett kostenlos (nach Registrierung eines ÖH-Accounts). Hohe Reichweite bei Studierenden aller Wiener Unis und FHs. *Wichtig:* Kon",
+   "url": null,
+   "source": "prose",
+   "offset": 3309,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FHs",
+   "entity_id": "e161",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Schwarzes Brett der ÖH (schwarzesbrett.oeh.ac.at): Für Unternehmen komplett kostenlos (nach Registrierung eines ÖH-Accounts). Hohe Reichweite bei Studierenden aller Wiener Unis und FHs. *Wichtig:* Kon",
+   "url": null,
+   "source": "prose",
+   "offset": 3325,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3583,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FSINF",
+   "entity_id": "e162",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Fachschaften direkt ansprechen: Für technisch versierte Studierende lohnt eine kurze, konkrete Ausschreibung über die Studienvertretungen an der TU Wien – etwa FSINF (Informatik, fsinf.at) oder FSWinf",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3598,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FSWinf",
+   "entity_id": "e163",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Fachschaften direkt ansprechen: Für technisch versierte Studierende lohnt eine kurze, konkrete Ausschreibung über die Studienvertretungen an der TU Wien – etwa FSINF (Informatik, fsinf.at) oder FSWinf",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3638,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "& Data Science",
+   "entity_id": "e29",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Wirtschaftsinformatik & Data Science",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3672,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Career Center",
+   "entity_id": "e32",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "TU Career Center (tucareer.com) – Technik, Informatik, Data Science: Basic-Inserat 290 € netto, Premium 350 € netto (jeweils 60 Tage Laufzeit). Falls Sie ein junges Unternehmen/Start-up sind, lohnt ei",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3782,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU ZBP Career Center",
+   "entity_id": "e164",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "WU ZBP Career Center (zbp.at / my.zbp.at) – Wirtschaft, Prozess-, Marketing- & Business-Umsetzung: Einzelinserat 330 € netto (6–8 Wochen Laufzeit). Für Start-ups in den ersten 3 Jahren gibt es teils S",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4067,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Technikum Wien",
+   "entity_id": "e17",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "FH Technikum Wien (technikum-wien.at) & Uni Wien Career Center (univie.ac.at): Eigene Jobportale; am Technikum gibt es zudem Firmenpartnerschaften und duale Studiengänge (z. B. Informatik Dual).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4319,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hackathons",
+   "entity_id": "e90",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Hackathons",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4645,
+   "alt_names": []
+  },
+  {
+   "name_raw": "FHWien der WKW",
+   "entity_id": "e165",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Praxisprojekte an Wiener FHs beauftragen: An der FHWien der WKW (Wirtschaft, Kommunikation, Entrepreneurship), der FH Technikum Wien (Technik/Digitalisierung) und der FH Campus Wien (hcw.ac.at) bearbe",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4778,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FH Campus Wien",
+   "entity_id": "e166",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Praxisprojekte an Wiener FHs beauftragen: An der FHWien der WKW (Wirtschaft, Kommunikation, Entrepreneurship), der FH Technikum Wien (Technik/Digitalisierung) und der FH Campus Wien (hcw.ac.at) bearbe",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4904,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Studentische Unternehmensberatungen",
+   "entity_id": "e167",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Studentische Unternehmensberatungen: Organisationen wie icons – consulting by students (icons.at) oder 180 Degrees Consulting (Sektion Wien) arbeiten mit sehr motivierten Studierenden an realen Projek",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5253,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "180 Degrees Consulting",
+   "entity_id": "e168",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Studentische Unternehmensberatungen: Organisationen wie icons – consulting by students (icons.at) oder 180 Degrees Consulting (Sektion Wien) arbeiten mit sehr motivierten Studierenden an realen Projek",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5368,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Community & Events in Wien",
+   "entity_id": "e169",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "KI-Community & Events in Wien: Über das Netzwerk AI Austria (aiaustria.com) (z. B. *AI Breakfast Vienna*), studentische KI-Hackathons oder das Umfeld des WU Entrepreneurship Centers (*Entrepreneurship",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5519,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Breakfast Vienna",
+   "entity_id": "e33",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "AI Breakfast Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5615,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Entrepreneurship Centers",
+   "entity_id": "e170",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "KI-Community & Events in Wien: Über das Netzwerk AI Austria (aiaustria.com) (z. B. *AI Breakfast Vienna*), studentische KI-Hackathons oder das Umfeld des WU Entrepreneurship Centers (*Entrepreneurship",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5685,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Planbare Flexibilität",
+   "entity_id": "e171",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Planbare Flexibilität: 10–20 Stunden/Woche mit Rücksicht auf Prüfungsphasen.",
+   "url": null,
+   "source": "numbered",
+   "offset": 5955,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Transparente Bezahlung",
+   "entity_id": "e172",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Transparente Bezahlung: In Österreich gesetzlich verpflichtend – ein faires, klar beziffertes Stunden-/Monatsgehalt hebt Sie sofort von unverbindlichen Anfragen ab.",
+   "url": null,
+   "source": "numbered",
+   "offset": 6271,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 30,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Unternehmen",
+   16
+  ],
+  [
+   "Wien",
+   31
+  ],
+  [
+   "Ziele",
+   54
+  ],
+  [
+   "Hut",
+   76
+  ],
+  [
+   "Ein",
+   89
+  ],
+  [
+   "Inhouse-Workshop",
+   105
+  ],
+  [
+   "Wiens Hochschul-Ökosystem",
+   167
+  ],
+  [
+   "Sie",
+   200
+  ],
+  [
+   "Studierende",
+   212
+  ],
+  [
+   "KI",
+   244
+  ],
+  [
+   "KI-Workshops",
+   272
+  ],
+  [
+   "Ort",
+   289
+  ],
+  [
+   "Wien",
+   296
+  ],
+  [
+   "Im Budget",
+   320
+  ],
+  [
+   "Sie",
+   357
+  ],
+  [
+   "Wien",
+   364
+  ],
+  [
+   "Inhouse-Workshop",
+   404
+  ],
+  [
+   "Stunden",
+   430
+  ],
+  [
+   "Ihrem Büro",
+   451
+  ],
+  [
+   "Vorab-Bedarfsanalyse",
+   481
+  ],
+  [
+   "Übungen",
+   503
+  ],
+  [
+   "Ihren",
+   514
+  ],
+  [
+   "Arbeitsabläufen",
+   528
+  ],
+  [
+   "Anfahrt",
+   548
+  ],
+  [
+   "Wiener Stadtgebiet",
+   559
+  ],
+  [
+   "Ganztägige Maßanfertigungen",
+   580
+  ],
+  [
+   "Beratungen",
+   617
+  ],
+  [
+   "Wiener",
+   676
+  ],
+  [
+   "Anbieter",
+   701
+  ],
+  [
+   "Preisen",
+   728
+  ],
+  [
+   "Website",
+   762
+  ],
+  [
+   "GmbH",
+   788
+  ],
+  [
+   "Halbtägiger KI-Workshop",
+   813
+  ],
+  [
+   "Ort",
+   841
+  ],
+  [
+   "Reisekosten",
+   852
+  ],
+  [
+   "Identifikation Ihres",
+   869
+  ],
+  [
+   "Anwendungsfalls",
+   907
+  ],
+  [
+   "Aufwandsschätzung",
+   927
+  ],
+  [
+   "PoC-Beauftragung",
+   1000
+  ],
+  [
+   "Aisha Gstöttner",
+   1039
+  ],
+  [
+   "KORU.wien",
+   1057
+  ],
+  [
+   "Halbtägige Inhouse-Workshops",
+   1107
+  ],
+  [
+   "Wien",
+   1139
+  ],
+  [
+   "Stunden",
+   1151
+  ],
+  [
+   "Arbeiten",
+   1172
+  ],
+  [
+   "Team-Aufgaben",
+   1184
+  ],
+  [
+   "Prompting",
+   1199
+  ],
+  [
+   "Quellenprüfung",
+   1210
+  ],
+  [
+   "Datenschutz",
+   1226
+  ],
+  [
+   "Einstiegsworkshops",
+   1281
+  ],
+  [
+   "Matthias Strafinger",
+   1345
+  ],
+  [
+   "U",
+   1367
+  ],
+  [
+   "KMU-Workshops",
+   1374
+  ],
+  [
+   "B",
+   1392
+  ],
+  [
+   "ChatGPT",
+   1395
+  ],
+  [
+   "Claude-Setup",
+   1403
+  ],
+  [
+   "Prozessworkshops",
+   1417
+  ],
+  [
+   "Schulungsnachweis",
+   1445
+  ],
+  [
+   "KI-Kompetenzpflicht",
+   1471
+  ],
+  [
+   "EU AI Act",
+   1496
+  ],
+  [
+   "Marsel Nenaj",
+   1534
+  ],
+  [
+   "Modulare Team-Workshops",
+   1563
+  ],
+  [
+   "Grundlagen",
+   1588
+  ],
+  [
+   "Prompting",
+   1600
+  ],
+  [
+   "Kontextsteuerung",
+   1611
+  ],
+  [
+   "KI-Agenten",
+   1629
+  ],
+  [
+   "Weitere Anlaufstellen",
+   1668
+  ],
+  [
+   "Angebot",
+   1708
+  ],
+  [
+   "Budget",
+   1717
+  ],
+  [
+   "Erstgespräch",
+   1741
+  ],
+  [
+   "Spezialisierte Wiener Anbieter",
+   1769
+  ],
+  [
+   "AI Labs",
+   1806
+  ],
+  [
+   "KI Dialog",
+   1833
+  ],
+  [
+   "Dotbite",
+   1869
+  ],
+  [
+   "Institutionell",
+   1897
+  ],
+  [
+   "WIFI Wien",
+   1915
+  ],
+  [
+   "Firmen-Intern-Trainings",
+   1949
+  ],
+  [
+   "FIT",
+   1974
+  ],
+  [
+   "Alternative",
+   1984
+  ],
+  [
+   "Team",
+   2013
+  ],
+  [
+   "Personen",
+   2023
+  ],
+  [
+   "Offene Tages",
+   2035
+  ],
+  [
+   "Praxisworkshops",
+   2054
+  ],
+  [
+   "Ort",
+   2074
+  ],
+  [
+   "Wien",
+   2081
+  ],
+  [
+   "Person",
+   2097
+  ],
+  [
+   "B",
+   2138
+  ],
+  [
+   "APA-Campus",
+   2148
+  ],
+  [
+   "Büro",
+   2189
+  ],
+  [
+   "Interaktion",
+   2198
+  ],
+  [
+   "Ab",
+   2231
+  ],
+  [
+   "Personen",
+   2242
+  ],
+  [
+   "Inhouse-Termin",
+   2266
+  ],
+  [
+   "Praxis-Tipps",
+   2296
+  ],
+  [
+   "Buchung",
+   2317
+  ],
+  [
+   "Förderungen",
+   2332
+  ],
+  [
+   "Auftragsvergabe",
+   2356
+  ],
+  [
+   "Wiener KMU",
+   2377
+  ],
+  [
+   "Monate",
+   2398
+  ],
+  [
+   "Markt",
+   2408
+  ],
+  [
+   "Ausrichtung",
+   2430
+  ],
+  [
+   "WAFF",
+   2449
+  ],
+  [
+   "Innovation",
+   2456
+  ],
+  [
+   "Beschäftigung",
+   2471
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   2504
+  ],
+  [
+   "Programm",
+   2529
+  ],
+  [
+   "Digitalisierung",
+   2539
+  ],
+  [
+   "Zuschüsse",
+   2559
+  ],
+  [
+   "Weiterbildung",
+   2599
+  ],
+  [
+   "Digitalisierungsberatung",
+   2618
+  ],
+  [
+   "Anträge",
+   2653
+  ],
+  [
+   "Beauftragung",
+   2680
+  ],
+  [
+   "EU AI Act",
+   2714
+  ],
+  [
+   "Art",
+   2725
+  ],
+  [
+   "Lassen Sie",
+   2736
+  ],
+  [
+   "Ende",
+   2755
+  ],
+  [
+   "Teilnahmebestätigungen",
+   2767
+  ],
+  [
+   "Team",
+   2798
+  ],
+  [
+   "Schulungspflicht",
+   2834
+  ],
+  [
+   "Wie Sie",
+   2878
+  ],
+  [
+   "Studierende",
+   2900
+  ],
+  [
+   "Wien",
+   2915
+  ],
+  [
+   "Wenn Sie",
+   2928
+  ],
+  [
+   "KI-affine Studierende",
+   2962
+  ],
+  [
+   "Mischung",
+   3008
+  ],
+  [
+   "Tech-Kanälen",
+   3030
+  ],
+  [
+   "Praxisprojekten",
+   3044
+  ],
+  [
+   "Jobportalen",
+   3076
+  ],
+  [
+   "A",
+   3095
+  ],
+  [
+   "Kostenlos",
+   3098
+  ],
+  [
+   "Zielgruppe",
+   3121
+  ],
+  [
+   "Schwarzes Brett der ÖH",
+   3136
+  ],
+  [
+   "Für Unternehmen",
+   3191
+  ],
+  [
+   "Registrierung",
+   3236
+  ],
+  [
+   "ÖH-Accounts",
+   3256
+  ],
+  [
+   "Hohe Reichweite",
+   3270
+  ],
+  [
+   "Studierenden",
+   3290
+  ],
+  [
+   "Wiener Unis",
+   3309
+  ],
+  [
+   "FHs",
+   3325
+  ],
+  [
+   "Wichtig",
+   3331
+  ],
+  [
+   "Konkrete Mindestgehaltsangabe",
+   3341
+  ],
+  [
+   "Pflicht",
+   3375
+  ],
+  [
+   "Vereinbarung",
+   3390
+  ],
+  [
+   "Fachschaften",
+   3436
+  ],
+  [
+   "Für",
+   3470
+  ],
+  [
+   "Studierende",
+   3494
+  ],
+  [
+   "Ausschreibung",
+   3533
+  ],
+  [
+   "Studienvertretungen",
+   3556
+  ],
+  [
+   "TU Wien",
+   3583
+  ],
+  [
+   "FSINF",
+   3600
+  ],
+  [
+   "Informatik",
+   3609
+  ],
+  [
+   "FSWinf",
+   3640
+  ],
+  [
+   "Wirtschaftsinformatik & Data Science",
+   3650
+  ],
+  [
+   "B",
+   3706
+  ],
+  [
+   "Career Center der Wiener Hochschulen",
+   3709
+  ],
+  [
+   "TU Career Center",
+   3786
+  ],
+  [
+   "Technik",
+   3824
+  ],
+  [
+   "Informatik",
+   3833
+  ],
+  [
+   "Data Science",
+   3845
+  ],
+  [
+   "Basic-Inserat",
+   3859
+  ],
+  [
+   "Premium",
+   3890
+  ],
+  [
+   "Tage Laufzeit",
+   3926
+  ],
+  [
+   "Falls Sie",
+   3942
+  ],
+  [
+   "Unternehmen",
+   3963
+  ],
+  [
+   "Start-up",
+   3975
+  ],
+  [
+   "Nachfrage",
+   4007
+  ],
+  [
+   "Sonderkonditionen",
+   4022
+  ],
+  [
+   "WU ZBP Career Center",
+   4071
+  ],
+  [
+   "Wirtschaft",
+   4121
+  ],
+  [
+   "Prozess",
+   4133
+  ],
+  [
+   "Marketing",
+   4143
+  ],
+  [
+   "Business-Umsetzung",
+   4156
+  ],
+  [
+   "Einzelinserat",
+   4176
+  ],
+  [
+   "Wochen Laufzeit",
+   4211
+  ],
+  [
+   "Für Start-ups",
+   4229
+  ],
+  [
+   "Jahren",
+   4259
+  ],
+  [
+   "Sonderkonditionen",
+   4280
+  ],
+  [
+   "FH Technikum Wien",
+   4323
+  ],
+  [
+   "Uni Wien Career Center",
+   4365
+  ],
+  [
+   "Eigene Jobportale",
+   4408
+  ],
+  [
+   "Technikum",
+   4430
+  ],
+  [
+   "Firmenpartnerschaften",
+   4454
+  ],
+  [
+   "Studiengänge",
+   4486
+  ],
+  [
+   "B",
+   4503
+  ],
+  [
+   "Informatik Dual",
+   4506
+  ],
+  [
+   "C",
+   4530
+  ],
+  [
+   "Besonders",
+   4533
+  ],
+  [
+   "Talente",
+   4554
+  ],
+  [
+   "Praxisprojekte & Communities",
+   4567
+  ],
+  [
+   "Wer",
+   4605
+  ],
+  [
+   "Projekten",
+   4623
+  ],
+  [
+   "Clubs",
+   4634
+  ],
+  [
+   "Hackathons",
+   4645
+  ],
+  [
+   "Eigeninitiative",
+   4702
+  ],
+  [
+   "Praxisprojekte",
+   4727
+  ],
+  [
+   "Wiener FHs",
+   4745
+  ],
+  [
+   "An",
+   4771
+  ],
+  [
+   "FHWien der WKW",
+   4780
+  ],
+  [
+   "Wirtschaft",
+   4798
+  ],
+  [
+   "Kommunikation",
+   4810
+  ],
+  [
+   "Entrepreneurship",
+   4825
+  ],
+  [
+   "FH Technikum Wien",
+   4850
+  ],
+  [
+   "Technik",
+   4871
+  ],
+  [
+   "Digitalisierung",
+   4879
+  ],
+  [
+   "FH Campus Wien",
+   4906
+  ],
+  [
+   "Studierendenteams",
+   4948
+  ],
+  [
+   "Rahmen",
+   4969
+  ],
+  [
+   "Lehrveranstaltungen",
+   4980
+  ],
+  [
+   "Firmenaufträge",
+   5006
+  ],
+  [
+   "Semester",
+   5035
+  ],
+  [
+   "So",
+   5046
+  ],
+  [
+   "Sie Talente",
+   5056
+  ],
+  [
+   "Zusammenarbeit",
+   5075
+  ],
+  [
+   "Studierende",
+   5117
+  ],
+  [
+   "Werkstudierende",
+   5140
+  ],
+  [
+   "Vorlauf",
+   5170
+  ],
+  [
+   "Monate",
+   5187
+  ],
+  [
+   "Semesterstart",
+   5198
+  ],
+  [
+   "Sept",
+   5215
+  ],
+  [
+   "Okt",
+   5221
+  ],
+  [
+   "Feb",
+   5231
+  ],
+  [
+   "März",
+   5236
+  ],
+  [
+   "Studentische Unternehmensberatungen",
+   5257
+  ],
+  [
+   "Organisationen",
+   5296
+  ],
+  [
+   "Degrees Consulting",
+   5374
+  ],
+  [
+   "Sektion Wien",
+   5396
+  ],
+  [
+   "Studierenden",
+   5440
+  ],
+  [
+   "Projekten",
+   5463
+  ],
+  [
+   "IT",
+   5480
+  ],
+  [
+   "Digitalisierungs",
+   5485
+  ],
+  [
+   "KI-Themen",
+   5507
+  ],
+  [
+   "KI-Community & Events",
+   5523
+  ],
+  [
+   "Wien",
+   5548
+  ],
+  [
+   "Über",
+   5556
+  ],
+  [
+   "Netzwerk",
+   5565
+  ],
+  [
+   "AI Austria",
+   5576
+  ],
+  [
+   "B",
+   5611
+  ],
+  [
+   "AI Breakfast Vienna",
+   5615
+  ],
+  [
+   "KI-Hackathons",
+   5651
+  ],
+  [
+   "Umfeld",
+   5674
+  ],
+  [
+   "WU Entrepreneurship Centers",
+   5687
+  ],
+  [
+   "Entrepreneurship Avenue",
+   5719
+  ],
+  [
+   "Sie Studierende",
+   5753
+  ],
+  [
+   "Antrieb",
+   5791
+  ],
+  [
+   "KI",
+   5803
+  ],
+  [
+   "D",
+   5826
+  ],
+  [
+   "Kurz-Check",
+   5829
+  ],
+  [
+   "Ihre Ausschreibung\nGerade",
+   5844
+  ],
+  [
+   "Unternehmen",
+   5881
+  ],
+  [
+   "Punkte",
+   5910
+  ],
+  [
+   "Studierende",
+   5933
+  ],
+  [
+   "Planbare Flexibilität",
+   5960
+  ],
+  [
+   "Stunden",
+   5991
+  ],
+  [
+   "Woche",
+   5999
+  ],
+  [
+   "Rücksicht",
+   6009
+  ],
+  [
+   "Prüfungsphasen",
+   6023
+  ],
+  [
+   "Konkretes KI-Problem",
+   6044
+  ],
+  [
+   "Buzzwords",
+   6071
+  ],
+  [
+   "Beschreiben Sie",
+   6084
+  ],
+  [
+   "Aufgaben",
+   6110
+  ],
+  [
+   "B",
+   6123
+  ],
+  [
+   "Automatisierung",
+   6128
+  ],
+  [
+   "Angebots-Workflows",
+   6148
+  ],
+  [
+   "Aufbau",
+   6172
+  ],
+  [
+   "Wissens-Assistenten",
+   6194
+  ],
+  [
+   "Prompting-Standards",
+   6223
+  ],
+  [
+   "Team",
+   6251
+  ],
+  [
+   "Transparente Bezahlung",
+   6276
+  ],
+  [
+   "In Österreich",
+   6302
+  ],
+  [
+   "Stunden",
+   6372
+  ],
+  [
+   "Monatsgehalt",
+   6381
+  ],
+  [
+   "Sie",
+   6399
+  ],
+  [
+   "Anfragen",
+   6430
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

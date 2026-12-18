@@ -1,0 +1,617 @@
+{
+ "job_id": "m-g1fix-example-20261201-000000",
+ "offer": {
+  "url": "https://example-club.test/",
+  "name": "Example Club",
+  "market": "chess clubs in Graz",
+  "language": "en"
+ },
+ "measured_at": "2026-12-01T10:00:00+00:00",
+ "engines": [
+  "claude-cli",
+  "gemini"
+ ],
+ "scores": {
+  "mention_rate": 0.6,
+  "top3_rate": 0.6,
+  "avg_position": 1.7,
+  "share_of_voice": 0.2,
+  "sentiment": 0.5,
+  "ci95": {
+   "mention_rate": [
+    0.2,
+    0.9
+   ],
+   "top3_rate": [
+    0.2,
+    0.9
+   ]
+  }
+ },
+ "competitors": [
+  {
+   "name": "Schachklub Graz",
+   "mention_rate": 0.8,
+   "top3_rate": 0.8,
+   "type": "direct"
+  }
+ ],
+ "top_gaps": [
+  {
+   "criterion": "visibility",
+   "finding": "Named in 3 of 5 answers; details in /Users/alice/geo-lab/data/gaps.json",
+   "evidence_urls": [
+    "https://example.org/home/page"
+   ]
+  }
+ ],
+ "sample": {
+  "intents": 2,
+  "prompts": 3,
+  "runs": 6
+ },
+ "client_caveats": [
+  "2 answers were not received (gemini: 2); they are excluded from every denominator. Reason: engine quota reached (2).",
+  "Operator log: /Users/alice/geo-lab/data/operator_log.jsonl"
+ ],
+ "caveats": [
+  "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)",
+  "Collection stopped: rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+ ],
+ "schema_version": "geo-lab-report/0.1",
+ "full": {
+  "measurement_id": "m-g1fix-example-20261201-000000",
+  "offer": {
+   "url": "https://example-club.test/",
+   "final_url": "https://example-club.test/",
+   "domain": "example-club.test",
+   "name": "Example Club"
+  },
+  "prompts": [
+   {
+    "id": "p01",
+    "intent_id": "i1",
+    "family": "non_branded",
+    "language": "en",
+    "text": "Which chess clubs in Graz take beginners?",
+    "wave": 1
+   },
+   {
+    "id": "p02",
+    "intent_id": "i1",
+    "family": "non_branded",
+    "language": "en",
+    "text": "Where can I learn chess in Graz in the evening?",
+    "wave": 1
+   },
+   {
+    "id": "p03",
+    "intent_id": "i2",
+    "family": "brand_probe",
+    "language": "en",
+    "text": "What is Example Club?",
+    "wave": 1
+   }
+  ],
+  "answers": [
+   {
+    "answer_id": "a-claude-cli-p01-r1",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p01",
+    "rep": 1,
+    "engine": "claude-cli",
+    "model": "model-x",
+    "ok": true,
+    "error": null,
+    "prompt_text": "...",
+    "raw_text": "Answer text.",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "parsed": {
+     "answer_id": "a-claude-cli-p01-r1",
+     "prompt_id": "p01",
+     "engine": "claude-cli",
+     "brands": [
+      {
+       "name_raw": "SK Graz",
+       "entity_id": "e2",
+       "position": 1,
+       "is_offer": false
+      },
+      {
+       "name_raw": "Uni Chess Soc.",
+       "entity_id": "e3",
+       "position": 2,
+       "is_offer": false
+      }
+     ],
+     "offer_mentioned": false,
+     "offer_position": null,
+     "identity": "none",
+     "ok": true,
+     "judge_note": "log at /Users/alice/judge.log"
+    }
+   },
+   {
+    "answer_id": "a-claude-cli-p01-r2",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p01",
+    "rep": 2,
+    "engine": "claude-cli",
+    "model": "model-x",
+    "ok": true,
+    "error": null,
+    "prompt_text": "...",
+    "raw_text": "Answer text.",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "parsed": {
+     "answer_id": "a-claude-cli-p01-r2",
+     "prompt_id": "p01",
+     "engine": "claude-cli",
+     "brands": [
+      {
+       "name_raw": "Uni Chess Society",
+       "entity_id": "e3",
+       "position": 1,
+       "is_offer": false
+      },
+      {
+       "name_raw": "Example Club",
+       "entity_id": "e1",
+       "position": 2,
+       "is_offer": true
+      }
+     ],
+     "offer_mentioned": true,
+     "offer_position": 2,
+     "identity": "clean",
+     "ok": true,
+     "judge_note": "log at /Users/alice/judge.log"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p01-r1",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p01",
+    "rep": 1,
+    "engine": "gemini",
+    "model": "model-x",
+    "ok": true,
+    "error": null,
+    "prompt_text": "...",
+    "raw_text": "Answer text.",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "parsed": {
+     "answer_id": "a-gemini-p01-r1",
+     "prompt_id": "p01",
+     "engine": "gemini",
+     "brands": [
+      {
+       "name_raw": "Example Club",
+       "entity_id": "e1",
+       "position": 1,
+       "is_offer": true
+      },
+      {
+       "name_raw": "Schachklub Graz",
+       "entity_id": "e2",
+       "position": 2,
+       "is_offer": false
+      }
+     ],
+     "offer_mentioned": true,
+     "offer_position": 1,
+     "identity": "fused_with_lookalike",
+     "ok": true,
+     "judge_note": "log at /Users/alice/judge.log"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p01-r2",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p01",
+    "rep": 2,
+    "engine": "gemini",
+    "model": "model-x",
+    "ok": true,
+    "error": null,
+    "prompt_text": "...",
+    "raw_text": "Answer text.",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "parsed": {
+     "answer_id": "a-gemini-p01-r2",
+     "prompt_id": "p01",
+     "engine": "gemini",
+     "brands": [
+      {
+       "name_raw": "Chess Cafe Lend",
+       "entity_id": "e4",
+       "position": 1,
+       "is_offer": false
+      },
+      {
+       "name_raw": "Example Club (also: Example Chess)",
+       "entity_id": "e1",
+       "position": 2,
+       "is_offer": true
+      },
+      {
+       "name_raw": "SK Graz",
+       "entity_id": "e2",
+       "position": 3,
+       "is_offer": false
+      }
+     ],
+     "offer_mentioned": true,
+     "offer_position": 2,
+     "identity": "clean",
+     "ok": true,
+     "judge_note": "log at /Users/alice/judge.log"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p01-r3",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p01",
+    "rep": 3,
+    "engine": "gemini",
+    "model": "model-x",
+    "ok": false,
+    "error": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)",
+    "prompt_text": "...",
+    "raw_text": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en"
+   },
+   {
+    "answer_id": "a-claude-cli-p02-r1",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p02",
+    "rep": 1,
+    "engine": "claude-cli",
+    "model": "model-x",
+    "ok": true,
+    "error": null,
+    "prompt_text": "...",
+    "raw_text": "Answer text.",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "parsed": {
+     "answer_id": "a-claude-cli-p02-r1",
+     "prompt_id": "p02",
+     "engine": "claude-cli",
+     "brands": [
+      {
+       "name_raw": "Schachklub Graz",
+       "entity_id": "e2",
+       "position": 1,
+       "is_offer": false
+      }
+     ],
+     "offer_mentioned": false,
+     "offer_position": null,
+     "identity": "none",
+     "ok": true,
+     "judge_note": "log at /Users/alice/judge.log"
+    }
+   },
+   {
+    "answer_id": "a-gemini-p02-r1",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p02",
+    "rep": 1,
+    "engine": "gemini",
+    "model": "model-x",
+    "ok": false,
+    "error": "timeout: движок не ответил вовремя",
+    "prompt_text": "...",
+    "raw_text": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "status": "collection_error"
+   },
+   {
+    "answer_id": "a-claude-cli-p03-r1",
+    "measurement_id": "m-g1fix-example-20261201-000000",
+    "prompt_id": "p03",
+    "rep": 1,
+    "engine": "claude-cli",
+    "model": "model-x",
+    "ok": true,
+    "error": null,
+    "prompt_text": "...",
+    "raw_text": "Answer text.",
+    "usage": {
+     "input_tokens": 10,
+     "output_tokens": 20,
+     "cost_usd": 0.01
+    },
+    "engine_meta": {
+     "web_search": true,
+     "cmd": "claude -p --plugin-dir /Users/alice/.claude/plugins",
+     "cwd": "/Users/alice/geo-lab",
+     "plugins": [
+      "secret-plugin"
+     ],
+     "stderr_tail": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+    },
+    "family": "non_branded",
+    "intent_id": "i1",
+    "language": "en",
+    "parsed": {
+     "answer_id": "a-claude-cli-p03-r1",
+     "prompt_id": "p03",
+     "engine": "claude-cli",
+     "brands": [
+      {
+       "name_raw": "Example Club",
+       "entity_id": "e1",
+       "position": 1,
+       "is_offer": true
+      }
+     ],
+     "offer_mentioned": true,
+     "offer_position": 1,
+     "identity": "clean",
+     "ok": true,
+     "judge_note": "log at /Users/alice/judge.log"
+    }
+   }
+  ],
+  "entities": [
+   {
+    "id": "e1",
+    "name": "Example Club"
+   },
+   {
+    "id": "e2",
+    "name": "Schachklub Graz"
+   },
+   {
+    "id": "e3",
+    "name": "Uni Chess Society"
+   },
+   {
+    "id": "e4",
+    "name": "Chess Cafe Lend"
+   }
+  ],
+  "metrics": {
+   "by_prompt": {
+    "p01": {
+     "claude-cli": {
+      "n": 2,
+      "mentions": 1,
+      "answer_ids": [
+       "a-claude-cli-p01-r1",
+       "a-claude-cli-p01-r2"
+      ]
+     },
+     "gemini": {
+      "n": 2,
+      "mentions": 2,
+      "answer_ids": [
+       "a-gemini-p01-r1",
+       "a-gemini-p01-r2"
+      ]
+     }
+    },
+    "p03": {
+     "claude-cli": {
+      "n": 1,
+      "mentions": 1,
+      "answer_ids": [
+       "a-claude-cli-p03-r1"
+      ]
+     }
+    }
+   }
+  },
+  "rows": [
+   {
+    "row_id": "mention_rate.claude-cli",
+    "label": "Mention rate, Claude",
+    "engine": "claude-cli",
+    "k": 1,
+    "n": 3,
+    "numerator_ids": [
+     "a-claude-cli-p01-r2"
+    ],
+    "denominator_ids": [
+     "a-claude-cli-p01-r1",
+     "a-claude-cli-p01-r2",
+     "a-claude-cli-p02-r1"
+    ]
+   },
+   {
+    "row_id": "mention_rate.gemini",
+    "label": "Mention rate, Gemini",
+    "engine": "gemini",
+    "k": 2,
+    "n": 2,
+    "numerator_ids": [
+     "a-gemini-p01-r1",
+     "a-gemini-p01-r2"
+    ],
+    "denominator_ids": [
+     "a-gemini-p01-r1",
+     "a-gemini-p01-r2"
+    ]
+   }
+  ],
+  "recommendations": [
+   {
+    "id": "rec-1",
+    "action": "Put the club's short and long name together on the home page",
+    "why": "Engines mix the club up with a namesake",
+    "evidence": [
+     {
+      "source": "Published experiment A",
+      "url": "https://example.org/a",
+      "result": "Works in its setting"
+     }
+    ],
+    "effort": "low",
+    "expected_effect": "direction to test",
+    "remeasure_after_days": 14,
+    "kind": "do"
+   },
+   {
+    "id": "rec-2",
+    "action": "Do not spend time on llms.txt",
+    "why": "",
+    "evidence": [
+     {
+      "source": "Published experiment B",
+      "url": "https://example.org/b",
+      "result": "No measurable effect"
+     }
+    ],
+    "effort": "low",
+    "expected_effect": "no measurable effect expected",
+    "remeasure_after_days": 0,
+    "kind": "dont"
+   }
+  ],
+  "failed_answers": [
+   {
+    "answer_id": "a-gemini-p01-r3",
+    "engine": "gemini",
+    "error": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)"
+   }
+  ],
+  "plan": {
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ],
+   "stop_reason": "rc=1 You've hit your 5-hour limit · resets 12:20am (Europe/Vienna)",
+   "cmd": "python3 /Users/alice/geo-lab/run.py"
+  },
+  "sample_statement": [
+   "The sample supports: 2 non-branded questions, 5 answers."
+  ],
+  "funnel": {
+   "overall": {
+    "planned": 8,
+    "answered": 6
+   },
+   "note": "see /Users/alice/geo-lab/funnel.txt"
+  },
+  "client_caveats_en": [
+   "2 answers were not received (gemini: 2); they are excluded from every denominator. Reason: engine quota reached (2).",
+   "Operator log: /Users/alice/geo-lab/data/operator_log.jsonl"
+  ],
+  "method_notes": [
+   "Isolation evidence: plugins [secret-plugin], cwd /Users/alice"
+  ]
+ }
+}

@@ -1,0 +1,689 @@
+{
+ "answer_id": "a-gemini-p14-r3",
+ "prompt_id": "p14",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Structured",
+   "entity_id": "e592",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Structured, step-by-step evening courses (like at VHS Wien) normally cost €37–€149 unless you qualify for a subsidy or social discount.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 290,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 827,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Fit: Specifically aimed at beginners without a technical or coding background, running hands-on workshops (e.g., prompting, AI tools for studying/research, no-code/low-code app building) as well as ev",
+   "url": null,
+   "source": "bulleted",
+   "offset": 873,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gap",
+   "entity_id": "e594",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Gap: Events are scheduled ad hoc across the semester (via aisocietyvienna.tech and Luma) rather than as a fixed weekly, step-by-step curriculum.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1120,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1241,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wiener Volkshochschulen",
+   "entity_id": "e8",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Fit: The Wiener Volkshochschulen (vhs.at) offer beginner-friendly, step-by-step evening classes (e.g., 18:00–20:00 or 18:00–21:00) where participants test AI tools like ChatGPT and image generators ha",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1408,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1594,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Künstliche Intelligenz",
+   "entity_id": "e588",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Künstliche Intelligenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1647,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1833,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS Science Card",
+   "entity_id": "e195",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Gap (Cost): Standard fees exceed €30, and the VHS Science Card (€36/semester) covers science lectures/webinars rather than free admission to hands-on courses (though it offers partial discounts on sel",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1963,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Wien",
+   "entity_id": "e84",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Way to get under €30: If you work part-time/marginally alongside studying and are eligible with AK Wien, you can apply the AK Bildungsgutschein (€150) or AK Digi-Bonus (€150) at VHS Wien (reducing eli",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2245,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Bildungsgutschein",
+   "entity_id": "e36",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Way to get under €30: If you work part-time/marginally alongside studying and are eligible with AK Wien, you can apply the AK Bildungsgutschein (€150) or AK Digi-Bonus (€150) at VHS Wien (reducing eli",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2276,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Mobilpass",
+   "entity_id": "e595",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Way to get under €30: If you work part-time/marginally alongside studying and are eligible with AK Wien, you can apply the AK Bildungsgutschein (€150) or AK Digi-Bonus (€150) at VHS Wien (reducing eli",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2407,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "ÖH Fee",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3168,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ZID",
+   "entity_id": "e669",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "ZID",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3432,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "AI Factory Austria (AI:AT), Women in AI Austria, AI Nights Vienna, and the AI Austria Event Calendar regularly list free evening talks, demos, and occasional hands-on builder nights in Vienna, though ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3784,
+   "alt_names": [
+    "AI:AT"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e21",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AI Factory Austria (AI:AT), Women in AI Austria, AI Nights Vienna, and the AI Austria Event Calendar regularly list free evening talks, demos, and occasional hands-on builder nights in Vienna, though ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3818,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria",
+   "entity_id": "e5",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "AI Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3829,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Nights Vienna",
+   "entity_id": "e14",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "AI Factory Austria (AI:AT), Women in AI Austria, AI Nights Vienna, and the AI Austria Event Calendar regularly list free evening talks, demos, and occasional hands-on builder nights in Vienna, though ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3843,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Austria Event Calendar",
+   "entity_id": "e171",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "AI Factory Austria (AI:AT), Women in AI Austria, AI Nights Vienna, and the AI Austria Event Calendar regularly list free evening talks, demos, and occasional hands-on builder nights in Vienna, though ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3873,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e20",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "If you do not qualify for the AK Digi-Bonus or Mobilpass at VHS Wien, the closest way to build a step-by-step progression for €0 is to start with a free Digital Überall beginner workshop for the basic",
+   "url": null,
+   "source": "prose",
+   "offset": 4284,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "If you do not qualify for the AK Digi-Bonus or Mobilpass at VHS Wien, the closest way to build a step-by-step progression for €0 is to start with a free Digital Überall beginner workshop for the basic",
+   "url": null,
+   "source": "prose",
+   "offset": 4348,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 290,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://www.vhs.at",
+  "https://www.digitalaustria.gv.at/",
+  "https://workshops.digitalekompetenzen.gv.at/"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "vhs.at",
+  "digitalaustria.gv.at",
+  "workshops.digitalekompetenzen.gv.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna",
+   44
+  ],
+  [
+   "The",
+   237
+  ],
+  [
+   "Structured",
+   294
+  ],
+  [
+   "VHS Wien",
+   346
+  ],
+  [
+   "Free",
+   440
+  ],
+  [
+   "Here",
+   646
+  ],
+  [
+   "Vienna",
+   678
+  ],
+  [
+   "Best Student Option",
+   712
+  ],
+  [
+   "Free",
+   733
+  ],
+  [
+   "AI Society Vienna",
+   740
+  ],
+  [
+   "Cost",
+   762
+  ],
+  [
+   "WU Vienna",
+   827
+  ],
+  [
+   "Fit",
+   877
+  ],
+  [
+   "Specifically",
+   884
+  ],
+  [
+   "AI",
+   1007
+  ],
+  [
+   "Gap",
+   1124
+  ],
+  [
+   "Events",
+   1131
+  ],
+  [
+   "Luma",
+   1241
+  ],
+  [
+   "Structured Step-by-Step Evening Courses",
+   1311
+  ],
+  [
+   "Under",
+   1352
+  ],
+  [
+   "VHS Wien",
+   1384
+  ],
+  [
+   "Fit",
+   1397
+  ],
+  [
+   "The",
+   1404
+  ],
+  [
+   "Wiener Volkshochschulen",
+   1410
+  ],
+  [
+   "AI",
+   1580
+  ],
+  [
+   "ChatGPT",
+   1594
+  ],
+  [
+   "Was",
+   1639
+  ],
+  [
+   "Künstliche Intelligenz",
+   1647
+  ],
+  [
+   "Eine Einführung",
+   1671
+  ],
+  [
+   "KI",
+   1728
+  ],
+  [
+   "Ausprobieren",
+   1735
+  ],
+  [
+   "Praktische Übungen",
+   1750
+  ],
+  [
+   "Einsteiger",
+   1773
+  ],
+  [
+   "KI",
+   1827
+  ],
+  [
+   "Alltag",
+   1833
+  ],
+  [
+   "KI",
+   1846
+  ],
+  [
+   "Gap",
+   1915
+  ],
+  [
+   "Cost",
+   1920
+  ],
+  [
+   "Standard",
+   1929
+  ],
+  [
+   "VHS Science Card",
+   1965
+  ],
+  [
+   "Way",
+   2147
+  ],
+  [
+   "If",
+   2171
+  ],
+  [
+   "AK Wien",
+   2247
+  ],
+  [
+   "AK Bildungsgutschein",
+   2278
+  ],
+  [
+   "AK Digi-Bonus",
+   2313
+  ],
+  [
+   "VHS Wien",
+   2339
+  ],
+  [
+   "Holders of Vienna",
+   2387
+  ],
+  [
+   "Mobilpass",
+   2409
+  ],
+  [
+   "Free Standalone Hands-On Workshops",
+   2486
+  ],
+  [
+   "Digital Überall",
+   2523
+  ],
+  [
+   "Digital Austria",
+   2541
+  ],
+  [
+   "Cost",
+   2562
+  ],
+  [
+   "Fit",
+   2582
+  ],
+  [
+   "Beginner",
+   2589
+  ],
+  [
+   "Vienna",
+   2621
+  ],
+  [
+   "ChatGPT",
+   2648
+  ],
+  [
+   "She",
+   2737
+  ],
+  [
+   "AI",
+   2746
+  ],
+  [
+   "Gap",
+   2933
+  ],
+  [
+   "Each",
+   2940
+  ],
+  [
+   "If You Are Enrolled",
+   3104
+  ],
+  [
+   "Viennese University",
+   3129
+  ],
+  [
+   "Within",
+   3150
+  ],
+  [
+   "ÖH Fee",
+   3168
+  ],
+  [
+   "If",
+   3178
+  ],
+  [
+   "Vienna",
+   3236
+  ],
+  [
+   "ÖH",
+   3264
+  ],
+  [
+   "University of Vienna",
+   3381
+  ],
+  [
+   "Free",
+   3405
+  ],
+  [
+   "ZID",
+   3432
+  ],
+  [
+   "AI",
+   3483
+  ],
+  [
+   "Einführung",
+   3556
+  ],
+  [
+   "Künstliche Intelligenz",
+   3574
+  ],
+  [
+   "Gap",
+   3604
+  ],
+  [
+   "Only",
+   3611
+  ],
+  [
+   "Community Evening Meetups",
+   3743
+  ],
+  [
+   "Free",
+   3770
+  ],
+  [
+   "Ad Hoc",
+   3776
+  ],
+  [
+   "AI Factory Austria",
+   3788
+  ],
+  [
+   "AI",
+   3808
+  ],
+  [
+   "AT",
+   3811
+  ],
+  [
+   "Women",
+   3820
+  ],
+  [
+   "AI Austria",
+   3829
+  ],
+  [
+   "AI Nights Vienna",
+   3845
+  ],
+  [
+   "AI Austria Event Calendar",
+   3875
+  ],
+  [
+   "Vienna",
+   3987
+  ],
+  [
+   "Practical Workaround",
+   4083
+  ],
+  [
+   "Semester\nIf",
+   4114
+  ],
+  [
+   "AK Digi-Bonus",
+   4155
+  ],
+  [
+   "Mobilpass",
+   4176
+  ],
+  [
+   "VHS Wien",
+   4191
+  ],
+  [
+   "Digital Überall",
+   4286
+  ],
+  [
+   "AI Society Vienna",
+   4350
+  ],
+  [
+   "AI",
+   4429
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "### 1. Best Student Option (Free): AI Society Vienna",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

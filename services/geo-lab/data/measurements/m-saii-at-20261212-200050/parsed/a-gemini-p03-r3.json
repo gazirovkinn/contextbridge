@@ -1,0 +1,789 @@
+{
+ "answer_id": "a-gemini-p03-r3",
+ "prompt_id": "p03",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Lumetria",
+   "entity_id": "e51",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Lumetria (lumetria.at, Vienna)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1061,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1330,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1338,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "EU AI Act Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1433,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wimmer Webservices",
+   "entity_id": "e112",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Wimmer Webservices (wimmer-webservices.com, Vienna)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1453,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SPiNNWERK",
+   "entity_id": "e81",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "SPiNNWERK (spinnwerk.at, Vienna)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1918,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz Ihrer Mitarbeiter",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1999,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MYDEA",
+   "entity_id": "e65",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "MYDEA (mydea.at, Vienna 1230): Half-day on-site team workshops combining hands-on prompting with GDPR and EU AI Act rules.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2780,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KORU.wien",
+   "entity_id": "e80",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "KORU.wien (koru.wien, Vienna): ~4-hour team workshops explicitly emphasizing responsibility, data protection, and sensitive company data.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2911,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI",
+   "entity_id": null,
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Akademie für KI (akademie-ki.com, Vienna 1010): Delivers corporate on-site trainings in Vienna (including English-language sessions) on AI, GDPR, cybersecurity, and the EU AI Act.",
+   "url": null,
+   "source": "prose",
+   "offset": 3205,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Value Design",
+   "entity_id": "e485",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "*(Options like Value Design at €490/person + VAT, Blck Alpaca at ~€5,000+ net, or AI Pirates at ~€8,400 will generally exceed a €2,000 group budget unless scoped down.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 3679,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Blck Alpaca",
+   "entity_id": "e30",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "*(Options like Value Design at €490/person + VAT, Blck Alpaca at ~€5,000+ net, or AI Pirates at ~€8,400 will generally exceed a €2,000 group budget unless scoped down.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 3718,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Pirates",
+   "entity_id": "e486",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "*(Options like Value Design at €490/person + VAT, Blck Alpaca at ~€5,000+ net, or AI Pirates at ~€8,400 will generally exceed a €2,000 group budget unless scoped down.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 3754,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Language",
+   "entity_id": "e179",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Language",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3899,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EU AI Act Proof",
+   "entity_id": "e487",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "EU AI Act Proof: Ask for individual participation certificates or training documentation to satisfy Article 4 (AI literacy) compliance.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4290,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Funding",
+   "entity_id": "e154",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Funding (Förderungen): If your company is an SME (*KMU*) in Vienna, check Wirtschaftsagentur Wien or KMU.DIGITAL *before* signing a contract—subsidies generally must be applied for prior to commission",
+   "url": null,
+   "source": "numbered",
+   "offset": 4437,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Förderungen",
+   "entity_id": "e427",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Förderungen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4451,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Funding (Förderungen): If your company is an SME (*KMU*) in Vienna, check Wirtschaftsagentur Wien or KMU.DIGITAL *before* signing a contract—subsidies generally must be applied for prior to commission",
+   "url": null,
+   "source": "numbered",
+   "offset": 4518,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4551,
+   "alt_names": []
+  },
+  {
+   "name_raw": "10–12 people",
+   "entity_id": "e176",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "One quick note on headcount: several Vienna trainers cap standard hands-on workshops at 10–12 people and either accommodate 15 on request or in an impulse/interactive format, so confirm the 15-person ",
+   "url": null,
+   "source": "prose",
+   "offset": 304,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Fit",
+   "entity_id": "e593",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Fit",
+   "url": null,
+   "source": "known_entity",
+   "offset": 680,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1061,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "A",
+   0
+  ],
+  [
+   "Vienna",
+   46
+  ],
+  [
+   "AI",
+   90
+  ],
+  [
+   "GDPR",
+   144
+  ],
+  [
+   "DSGVO",
+   150
+  ],
+  [
+   "EU AI Act",
+   165
+  ],
+  [
+   "Article",
+   176
+  ],
+  [
+   "AI",
+   186
+  ],
+  [
+   "One",
+   216
+  ],
+  [
+   "Vienna",
+   253
+  ],
+  [
+   "Also",
+   459
+  ],
+  [
+   "Austrian B2B",
+   474
+  ],
+  [
+   "VAT",
+   532
+  ],
+  [
+   "Best Direct Fits",
+   553
+  ],
+  [
+   "Vienna",
+   573
+  ],
+  [
+   "Published Pricing Around Your Budget",
+   581
+  ],
+  [
+   "KI Agentur",
+   630
+  ],
+  [
+   "Vienna",
+   666
+  ],
+  [
+   "Fit",
+   680
+  ],
+  [
+   "Explicitly",
+   701
+  ],
+  [
+   "Price",
+   863
+  ],
+  [
+   "Half-day",
+   872
+  ],
+  [
+   "Data",
+   933
+  ],
+  [
+   "Covers GDPR",
+   952
+  ],
+  [
+   "EU AI Act",
+   976
+  ],
+  [
+   "Lumetria",
+   1065
+  ],
+  [
+   "Vienna",
+   1092
+  ],
+  [
+   "Format & Price",
+   1106
+  ],
+  [
+   "Half-day",
+   1124
+  ],
+  [
+   "AI",
+   1139
+  ],
+  [
+   "EU AI Act",
+   1199
+  ],
+  [
+   "Data",
+   1283
+  ],
+  [
+   "Strong",
+   1302
+  ],
+  [
+   "ChatGPT",
+   1330
+  ],
+  [
+   "Copilot",
+   1338
+  ],
+  [
+   "GDPR",
+   1347
+  ],
+  [
+   "EU AI Act Art",
+   1423
+  ],
+  [
+   "Wimmer Webservices",
+   1457
+  ],
+  [
+   "Vienna",
+   1505
+  ],
+  [
+   "Format & Price",
+   1519
+  ],
+  [
+   "Half-day",
+   1537
+  ],
+  [
+   "VAT",
+   1641
+  ],
+  [
+   "Austria",
+   1651
+  ],
+  [
+   "Kleinunternehmerregelung",
+   1662
+  ],
+  [
+   "Data",
+   1728
+  ],
+  [
+   "Explicitly",
+   1747
+  ],
+  [
+   "AI",
+   1803
+  ],
+  [
+   "EU AI Act Art",
+   1840
+  ],
+  [
+   "Do's & Don'ts",
+   1900
+  ],
+  [
+   "SPiNNWERK",
+   1922
+  ],
+  [
+   "Vienna",
+   1951
+  ],
+  [
+   "Format & Price",
+   1965
+  ],
+  [
+   "Their",
+   1983
+  ],
+  [
+   "KI-Kompetenz Ihrer Mitarbeiter",
+   1999
+  ],
+  [
+   "Vienna",
+   2104
+  ],
+  [
+   "Data",
+   2214
+  ],
+  [
+   "Covers GDPR",
+   2233
+  ],
+  [
+   "EU AI Act",
+   2257
+  ],
+  [
+   "AI",
+   2293
+  ],
+  [
+   "Vienna",
+   2339
+  ],
+  [
+   "Format & Price",
+   2353
+  ],
+  [
+   "On-site",
+   2371
+  ],
+  [
+   "AI",
+   2384
+  ],
+  [
+   "Vienna",
+   2400
+  ],
+  [
+   "Confirm",
+   2507
+  ],
+  [
+   "Vienna Providers Worth Asking",
+   2596
+  ],
+  [
+   "Custom Quote\nThese",
+   2632
+  ],
+  [
+   "MYDEA",
+   2784
+  ],
+  [
+   "Vienna",
+   2805
+  ],
+  [
+   "Half-day",
+   2819
+  ],
+  [
+   "GDPR",
+   2885
+  ],
+  [
+   "EU AI Act",
+   2894
+  ],
+  [
+   "KORU.wien",
+   2915
+  ],
+  [
+   "Vienna",
+   2941
+  ],
+  [
+   "Akademie",
+   3061
+  ],
+  [
+   "KI",
+   3074
+  ],
+  [
+   "Vienna",
+   3099
+  ],
+  [
+   "Delivers",
+   3113
+  ],
+  [
+   "Vienna",
+   3153
+  ],
+  [
+   "English-language",
+   3173
+  ],
+  [
+   "AI",
+   3205
+  ],
+  [
+   "GDPR",
+   3209
+  ],
+  [
+   "EU AI Act",
+   3238
+  ],
+  [
+   "Vienna",
+   3280
+  ],
+  [
+   "Runs",
+   3289
+  ],
+  [
+   "Vienna",
+   3322
+  ],
+  [
+   "English",
+   3345
+  ],
+  [
+   "GDPR",
+   3368
+  ],
+  [
+   "WIFI Wien",
+   3450
+  ],
+  [
+   "Firmen-Intern-Training",
+   3462
+  ],
+  [
+   "Institutional",
+   3504
+  ],
+  [
+   "AI",
+   3571
+  ],
+  [
+   "GDPR",
+   3581
+  ],
+  [
+   "EU AI Act",
+   3595
+  ],
+  [
+   "Options",
+   3666
+  ],
+  [
+   "Value Design",
+   3681
+  ],
+  [
+   "VAT",
+   3713
+  ],
+  [
+   "Blck Alpaca",
+   3720
+  ],
+  [
+   "AI Pirates",
+   3756
+  ],
+  [
+   "Practical Checklist Before Booking",
+   3859
+  ],
+  [
+   "Language",
+   3899
+  ],
+  [
+   "If",
+   3911
+  ],
+  [
+   "English",
+   3948
+  ],
+  [
+   "German",
+   3970
+  ],
+  [
+   "Akademie",
+   3991
+  ],
+  [
+   "KI",
+   4004
+  ],
+  [
+   "Wimmer Webservices",
+   4010
+  ],
+  [
+   "English-language",
+   4069
+  ],
+  [
+   "Vienna",
+   4108
+  ],
+  [
+   "German",
+   4153
+  ],
+  [
+   "Net",
+   4183
+  ],
+  [
+   "Gross",
+   4191
+  ],
+  [
+   "Clarify",
+   4200
+  ],
+  [
+   "VAT",
+   4258
+  ],
+  [
+   "EU AI Act Proof",
+   4295
+  ],
+  [
+   "Ask",
+   4314
+  ],
+  [
+   "Article",
+   4401
+  ],
+  [
+   "AI",
+   4412
+  ],
+  [
+   "Funding",
+   4442
+  ],
+  [
+   "Förderungen",
+   4451
+  ],
+  [
+   "If",
+   4467
+  ],
+  [
+   "SME",
+   4489
+  ],
+  [
+   "KMU",
+   4495
+  ],
+  [
+   "Vienna",
+   4504
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   4520
+  ],
+  [
+   "KMU.DIGITAL",
+   4551
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

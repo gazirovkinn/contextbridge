@@ -1,0 +1,441 @@
+{
+ "answer_id": "a-claude-cli-p32-r1",
+ "prompt_id": "p32",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Tuesday workshop at Comunio.Space",
+   "entity_id": "e428",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Tuesday workshop at Comunio.Space: It's listed for Wed 16 Dec in Vienna. That's the closest one, but I found no price and no sign that it's student-specific.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 177,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cursor Hackathon Vienna",
+   "entity_id": "e11",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon Vienna: One listing gives Tue 12 Jan 2027. Another listing seems to give a different date, so check the organizer's page. I found no ticket details.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 344,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 400,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Nights Vienna",
+   "entity_id": "e14",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "AI Nights Vienna: The premiere is on 11 March 2027. The venue isn't announced and I found no price.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 516,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAII Talks",
+   "entity_id": "e1",
+   "position": 5,
+   "is_offer": true,
+   "snippet": "SAII Talks (WU Vienna student AI club): The 3 Dec event has already happened. Their next event could be a good fit, but I found no price.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 643,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Vienna",
+   "entity_id": "e4",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WU Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 659,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Codex Community Build",
+   "url": null,
+   "source": "known_entity",
+   "offset": 859,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nov",
+   "entity_id": "e429",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Nov",
+   "url": null,
+   "source": "known_entity",
+   "offset": 895,
+   "alt_names": []
+  },
+  {
+   "name_raw": "START Hack",
+   "entity_id": "e430",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Free student events: Recent Vienna student AI events, such as the TU Wien Codex Community Build on 28 Nov and START Hack, were free. Student-run events here often are, but I can't confirm that for the",
+   "url": null,
+   "source": "prose",
+   "offset": 903,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "UNSOLVED 2027",
+   "entity_id": "e431",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "UNSOLVED 2027 (Hofburg, 29 Sep–1 Oct 2027): This is a big conference. It's listed as 16+ rather than student-focused, and I didn't see its ticket prices.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1006,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna Meetup group",
+   "entity_id": "e432",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "To get exact prices, check the listings on hackevents.net and allai.events. The START Vienna Meetup group is also worth a look.",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "prose",
+   "offset": 1336,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "START Vienna Meetup",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1337,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 51,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 164,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 177,
+ "offer_position": 5,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.hackevents.net/at/for/students",
+  "https://allai.events/events/city/vienna",
+  "https://www.meetup.com/start-vienna/",
+  "https://ainights.ai/en/countries/austria/",
+  "https://unsolved.how/events/2027conference",
+  "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien"
+ ],
+ "cited_domains": [
+  "hackevents.net",
+  "allai.events",
+  "meetup.com",
+  "ainights.ai",
+  "unsolved.how",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.1,
+ "sentiment_label": "neutral",
+ "offer_facts": [
+  {
+   "text": "SAII Talks is run by a WU Vienna student AI club",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks event on 3 Dec has already happened",
+   "kind": "date",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Date matches 3 Dec; correctly treated as past given today is 13 Dec.",
+   "source": "llm"
+  },
+  {
+   "text": "No price found for SAII's next event",
+   "kind": "price",
+   "status": "unknown",
+   "claim_id": "c3",
+   "note": "Answer did not state a price.",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna AI",
+   51
+  ],
+  [
+   "I",
+   89
+  ],
+  [
+   "Possible",
+   130
+  ],
+  [
+   "Dec",
+   164
+  ],
+  [
+   "AI Tuesday",
+   181
+  ],
+  [
+   "Comunio.Space",
+   204
+  ],
+  [
+   "It",
+   221
+  ],
+  [
+   "Wed",
+   237
+  ],
+  [
+   "Dec",
+   244
+  ],
+  [
+   "Vienna",
+   251
+  ],
+  [
+   "That",
+   259
+  ],
+  [
+   "I",
+   287
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   348
+  ],
+  [
+   "One",
+   375
+  ],
+  [
+   "Tue",
+   393
+  ],
+  [
+   "Jan",
+   400
+  ],
+  [
+   "Another",
+   410
+  ],
+  [
+   "I",
+   489
+  ],
+  [
+   "AI Nights Vienna",
+   520
+  ],
+  [
+   "The",
+   540
+  ],
+  [
+   "March",
+   562
+  ],
+  [
+   "The",
+   574
+  ],
+  [
+   "I",
+   604
+  ],
+  [
+   "Other",
+   625
+  ],
+  [
+   "SAII Talks",
+   647
+  ],
+  [
+   "WU Vienna",
+   659
+  ],
+  [
+   "AI",
+   677
+  ],
+  [
+   "The",
+   689
+  ],
+  [
+   "Dec",
+   695
+  ],
+  [
+   "Their",
+   727
+  ],
+  [
+   "I",
+   769
+  ],
+  [
+   "Free",
+   791
+  ],
+  [
+   "Recent Vienna",
+   814
+  ],
+  [
+   "AI",
+   836
+  ],
+  [
+   "TU Wien Codex Community Build",
+   859
+  ],
+  [
+   "Nov",
+   895
+  ],
+  [
+   "START Hack",
+   903
+  ],
+  [
+   "Student-run",
+   926
+  ],
+  [
+   "I",
+   965
+  ],
+  [
+   "UNSOLVED",
+   1010
+  ],
+  [
+   "Hofburg",
+   1025
+  ],
+  [
+   "Sep",
+   1037
+  ],
+  [
+   "Oct",
+   1043
+  ],
+  [
+   "This",
+   1056
+  ],
+  [
+   "It",
+   1082
+  ],
+  [
+   "I",
+   1134
+  ],
+  [
+   "To",
+   1167
+  ],
+  [
+   "The",
+   1332
+  ],
+  [
+   "START Vienna Meetup",
+   1337
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

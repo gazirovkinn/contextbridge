@@ -1,0 +1,970 @@
+{
+ "answer_id": "a-gemini-p36-r1",
+ "prompt_id": "p36",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Jänner",
+   "entity_id": "e275",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Jänner",
+   "url": null,
+   "source": "known_entity",
+   "offset": 47,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vorkenntnisse",
+   "entity_id": "e189",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Vorkenntnisse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 124,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Universitätsbibliothek Wien",
+   "entity_id": "e160",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Universitätsbibliothek Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 431,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Kompetenz für Studierende",
+   "entity_id": "e779",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Im Rahmen der *ub:skills Workshop Weeks* (18.–22. Jänner 2027) bietet die Universitätsbibliothek Wien mehrere Workshops zur KI-Kompetenz für Studierende an, für die in der Regel keine speziellen Vorke",
+   "url": null,
+   "source": "prose",
+   "offset": 481,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 483,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Data Protection",
+   "entity_id": "e780",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "20. Jänner 2027, 10:30–12:30 Uhr: *AI in Your Studies: Focus on Data Protection, Law & Ethics* (Vor Ort)",
+   "url": null,
+   "source": "prose",
+   "offset": 653,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Law & Ethics",
+   "entity_id": "e781",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "20. Jänner 2027, 10:30–12:30 Uhr: *AI in Your Studies: Focus on Data Protection, Law & Ethics* (Vor Ort)",
+   "url": null,
+   "source": "prose",
+   "offset": 670,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Sprache",
+   "entity_id": "e212",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Sprache",
+   "url": null,
+   "source": "known_entity",
+   "offset": 700,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 935,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studierende der Universität Wien",
+   "entity_id": "e211",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Studierende der Universität Wien loggen sich dort mit ihrem u:account ein und buchen den gewünschten Termin in der Veranstaltungsansicht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1278,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1389,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hands-on-Workshop",
+   "entity_id": "e493",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Hands-on-Workshop der Community",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1887,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e58",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "NoCrastination",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1920,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alltag",
+   "entity_id": "e355",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Alltag",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2083,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Eventbrite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2301,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2317,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AllEvents",
+   "entity_id": "e113",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Wie man sich anmeldet: Kostenlose Ticket-Registrierung online über Eventbrite, Luma oder AllEvents (Suche nach *„AI Workshop for Beginners in Vienna: try AI on your own work“*).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2329,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Jaz",
+   "entity_id": "e585",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Jaz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2499,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District Living",
+   "entity_id": "e108",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "District Living",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2588,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Donau-City-Straße",
+   "entity_id": "e492",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Donau-City-Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2607,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VHS-Einsteigerkurse",
+   "entity_id": "e782",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "3. Alternative falls du nicht an der Uni Wien studierst: VHS-Einsteigerkurse",
+   "url": null,
+   "source": "headings",
+   "offset": 2796,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wiener Volkshochschulen",
+   "entity_id": "e8",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Die Wiener Volkshochschulen (VHS) bieten laufend das Kompaktformat „KI zum Ausprobieren“ (ca. 50 €) sowie Grundlagenkurse ohne Vorkenntnisse an, z. B. am 15.–17.12.2026 (VHS Mariahilf), 19.12.2026 (VH",
+   "url": null,
+   "source": "prose",
+   "offset": 2824,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI zum Ausprobieren",
+   "entity_id": "e155",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Die Wiener Volkshochschulen (VHS) bieten laufend das Kompaktformat „KI zum Ausprobieren“ (ca. 50 €) sowie Grundlagenkurse ohne Vorkenntnisse an, z. B. am 15.–17.12.2026 (VHS Mariahilf), 19.12.2026 (VH",
+   "url": null,
+   "source": "prose",
+   "offset": 2891,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Tipp: Für weitere kostenlose, kurzfristig angekündigte Studierenden-Workshops lohnt sich außerdem ein Blick auf die Kanäle der AI Society Vienna (studentische Initiative an der WU Wien) sowie der jewe",
+   "url": null,
+   "source": "prose",
+   "offset": 3387,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3441,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Tipp: Für weitere kostenlose, kurzfristig angekündigte Studierenden-Workshops lohnt sich außerdem ein Blick auf die Kanäle der AI Society Vienna (studentische Initiative an der WU Wien) sowie der jewe",
+   "url": null,
+   "source": "prose",
+   "offset": 3492,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HTU",
+   "entity_id": "e37",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Tipp: Für weitere kostenlose, kurzfristig angekündigte Studierenden-Workshops lohnt sich außerdem ein Blick auf die Kanäle der AI Society Vienna (studentische Initiative an der WU Wien) sowie der jewe",
+   "url": null,
+   "source": "prose",
+   "offset": 3501,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://urise.univie.ac.at/",
+  "https://urise.univie.ac.at/`"
+ ],
+ "cited_domains": [
+  "urise.univie.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "Dezember",
+   25
+  ],
+  [
+   "Jänner",
+   47
+  ],
+  [
+   "KI-Veranstaltungen",
+   78
+  ],
+  [
+   "Studierende",
+   107
+  ],
+  [
+   "Vorkenntnisse",
+   124
+  ],
+  [
+   "Praxis-Meetup",
+   192
+  ],
+  [
+   "Universitäts-Workshop",
+   227
+  ],
+  [
+   "Universitäts-Workshops",
+   270
+  ],
+  [
+   "Studierende",
+   304
+  ],
+  [
+   "Workshop Weeks",
+   329
+  ],
+  [
+   "Uni Wien",
+   345
+  ],
+  [
+   "Im Rahmen",
+   357
+  ],
+  [
+   "Workshop Weeks",
+   382
+  ],
+  [
+   "Jänner",
+   407
+  ],
+  [
+   "Universitätsbibliothek Wien",
+   431
+  ],
+  [
+   "Workshops",
+   467
+  ],
+  [
+   "KI-Kompetenz",
+   483
+  ],
+  [
+   "Studierende",
+   500
+  ],
+  [
+   "Regel",
+   533
+  ],
+  [
+   "Vorkenntnisse",
+   556
+  ],
+  [
+   "Jänner",
+   591
+  ],
+  [
+   "Uhr",
+   616
+  ],
+  [
+   "AI",
+   624
+  ],
+  [
+   "Your Studies",
+   630
+  ],
+  [
+   "Focus",
+   644
+  ],
+  [
+   "Data Protection",
+   653
+  ],
+  [
+   "Law & Ethics",
+   670
+  ],
+  [
+   "Vor Ort",
+   685
+  ],
+  [
+   "Sprache",
+   700
+  ],
+  [
+   "Englisch",
+   713
+  ],
+  [
+   "Jänner",
+   732
+  ],
+  [
+   "Uhr",
+   757
+  ],
+  [
+   "KI",
+   765
+  ],
+  [
+   "Studium",
+   771
+  ],
+  [
+   "Rechtliche Grundlagen",
+   794
+  ],
+  [
+   "Zitierregeln",
+   820
+  ],
+  [
+   "Vor Ort",
+   835
+  ],
+  [
+   "Sprache",
+   850
+  ],
+  [
+   "Deutsch",
+   863
+  ],
+  [
+   "Jänner",
+   881
+  ],
+  [
+   "Uhr",
+   906
+  ],
+  [
+   "KI",
+   914
+  ],
+  [
+   "Studienalltag",
+   920
+  ],
+  [
+   "Datenschutz",
+   935
+  ],
+  [
+   "Recht & Ethik",
+   948
+  ],
+  [
+   "Fokus",
+   965
+  ],
+  [
+   "Vor Ort",
+   973
+  ],
+  [
+   "Sprache",
+   988
+  ],
+  [
+   "Deutsch",
+   1001
+  ],
+  [
+   "Zusätzlich",
+   1014
+  ],
+  [
+   "Englisch",
+   1054
+  ],
+  [
+   "Deutsch Aufbauworkshops",
+   1089
+  ],
+  [
+   "KI-Literaturrecherche-Tools",
+   1116
+  ],
+  [
+   "Wie",
+   1158
+  ],
+  [
+   "Die Anmeldung",
+   1187
+  ],
+  [
+   "Portal",
+   1225
+  ],
+  [
+   "Studierende der Universität Wien",
+   1282
+  ],
+  [
+   "Termin",
+   1389
+  ],
+  [
+   "Veranstaltungsansicht",
+   1403
+  ],
+  [
+   "Externe Studierende",
+   1432
+  ],
+  [
+   "Auf",
+   1455
+  ],
+  [
+   "Angebote",
+   1505
+  ],
+  [
+   "Gastkonto",
+   1525
+  ],
+  [
+   "E-Mail",
+   1541
+  ],
+  [
+   "Workshops",
+   1573
+  ],
+  [
+   "Studierende der Universität Wien",
+   1611
+  ],
+  [
+   "Portal",
+   1655
+  ],
+  [
+   "Veranstaltung",
+   1694
+  ],
+  [
+   "Buchung",
+   1716
+  ],
+  [
+   "Gastkonto",
+   1728
+  ],
+  [
+   "Kurzfristiges",
+   1771
+  ],
+  [
+   "Praxis-Event",
+   1794
+  ],
+  [
+   "Studierende",
+   1817
+  ],
+  [
+   "AI Workshop for Beginners",
+   1833
+  ],
+  [
+   "Vienna",
+   1862
+  ],
+  [
+   "Ein",
+   1871
+  ],
+  [
+   "Hands-on-Workshop der Community",
+   1887
+  ],
+  [
+   "NoCrastination",
+   1920
+  ],
+  [
+   "Anfänger",
+   1971
+  ],
+  [
+   "Hintergrund",
+   2003
+  ],
+  [
+   "Studierende",
+   2034
+  ],
+  [
+   "KI",
+   2051
+  ],
+  [
+   "Aufgaben",
+   2058
+  ],
+  [
+   "Studium",
+   2070
+  ],
+  [
+   "Alltag",
+   2083
+  ],
+  [
+   "Laptop",
+   2114
+  ],
+  [
+   "Wann",
+   2141
+  ],
+  [
+   "Dienstag",
+   2149
+  ],
+  [
+   "Dezember",
+   2165
+  ],
+  [
+   "Uhr",
+   2194
+  ],
+  [
+   "Sprache",
+   2202
+  ],
+  [
+   "Englisch",
+   2215
+  ],
+  [
+   "Wie",
+   2230
+  ],
+  [
+   "Kostenlose Ticket-Registrierung",
+   2255
+  ],
+  [
+   "Eventbrite",
+   2301
+  ],
+  [
+   "Luma",
+   2317
+  ],
+  [
+   "AllEvents",
+   2331
+  ],
+  [
+   "Suche",
+   2344
+  ],
+  [
+   "AI Workshop for Beginners",
+   2357
+  ],
+  [
+   "Vienna",
+   2386
+  ],
+  [
+   "AI",
+   2398
+  ],
+  [
+   "Hinweis",
+   2427
+  ],
+  [
+   "Ort",
+   2439
+  ],
+  [
+   "In",
+   2445
+  ],
+  [
+   "Einträgen",
+   2452
+  ],
+  [
+   "Eventbrite",
+   2466
+  ],
+  [
+   "HackEvents",
+   2477
+  ],
+  [
+   "Jaz",
+   2499
+  ],
+  [
+   "City Vienna",
+   2510
+  ],
+  [
+   "Windmühlgasse",
+   2525
+  ],
+  [
+   "Wien",
+   2548
+  ],
+  [
+   "AllEvents",
+   2567
+  ],
+  [
+   "District Living",
+   2588
+  ],
+  [
+   "Donau-City-Straße",
+   2607
+  ],
+  [
+   "Wien",
+   2633
+  ],
+  [
+   "Ticketbuchung",
+   2662
+  ],
+  [
+   "Adresse",
+   2720
+  ],
+  [
+   "Alternative",
+   2742
+  ],
+  [
+   "Uni Wien",
+   2776
+  ],
+  [
+   "VHS-Einsteigerkurse",
+   2798
+  ],
+  [
+   "Die",
+   2820
+  ],
+  [
+   "Wiener Volkshochschulen",
+   2826
+  ],
+  [
+   "VHS",
+   2851
+  ],
+  [
+   "Kompaktformat",
+   2877
+  ],
+  [
+   "KI",
+   2894
+  ],
+  [
+   "Ausprobieren",
+   2901
+  ],
+  [
+   "Grundlagenkurse",
+   2934
+  ],
+  [
+   "Vorkenntnisse",
+   2955
+  ],
+  [
+   "B",
+   2976
+  ],
+  [
+   "VHS Mariahilf",
+   3002
+  ],
+  [
+   "VHS Floridsdorf",
+   3034
+  ],
+  [
+   "VHS",
+   3072
+  ],
+  [
+   "Sophienpark",
+   3079
+  ],
+  [
+   "Grundlagenkurs",
+   3092
+  ],
+  [
+   "VHS",
+   3133
+  ],
+  [
+   "Sophienpark",
+   3140
+  ],
+  [
+   "Sprache",
+   3159
+  ],
+  [
+   "Deutsch",
+   3172
+  ],
+  [
+   "Anmeldung",
+   3186
+  ],
+  [
+   "Direkt",
+   3199
+  ],
+  [
+   "Kurstermin",
+   3238
+  ],
+  [
+   "Tipp",
+   3258
+  ],
+  [
+   "Für",
+   3266
+  ],
+  [
+   "Studierenden-Workshops",
+   3315
+  ],
+  [
+   "Blick",
+   3362
+  ],
+  [
+   "Kanäle",
+   3376
+  ],
+  [
+   "AI Society Vienna",
+   3389
+  ],
+  [
+   "Initiative",
+   3423
+  ],
+  [
+   "WU Wien",
+   3441
+  ],
+  [
+   "Hochschulvertretung",
+   3471
+  ],
+  [
+   "ÖH",
+   3494
+  ],
+  [
+   "HTU",
+   3503
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "Tipp: Für weitere kostenlose, kurzfristig angekündigte Studierenden-Workshops lohnt sich außerdem ein Blick auf die Kanäle der AI Society Vienna (studentische Initiative an der WU Wien) sowie der jeweiligen Hochschulvertretung (ÖH / HTU).",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

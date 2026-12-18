@@ -1,0 +1,759 @@
+{
+ "answer_id": "a-gemini-p35-r2",
+ "prompt_id": "p35",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Grok Build",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "2. Grok Build / Cursor Hackathon Vienna *(closest to a student-campus event)*",
+   "url": null,
+   "source": "headings",
+   "offset": 1069,
+   "alt_names": [
+    "Cursor Hackathon Vienna *"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna University of Economics",
+   "entity_id": null,
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Where: WU (Vienna University of Economics and Business) Library & Learning Center, Welthandelsplatz 1, 1020 Wien (~15–18 min from Stephansplatz via U1 + bus 82A)",
+   "url": null,
+   "source": "prose",
+   "offset": 1247,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Library & Learning Center",
+   "entity_id": "e66",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Where: WU (Vienna University of Economics and Business) Library & Learning Center, Welthandelsplatz 1, 1020 Wien (~15–18 min from Stephansplatz via U1 + bus 82A)",
+   "url": null,
+   "source": "prose",
+   "offset": 1292,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Welthandelsplatz",
+   "entity_id": "e181",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Where: WU (Vienna University of Economics and Business) Library & Learning Center, Welthandelsplatz 1, 1020 Wien (~15–18 min from Stephansplatz via U1 + bus 82A)",
+   "url": null,
+   "source": "prose",
+   "offset": 1319,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VIBE CODE WEDNESDAY",
+   "entity_id": "e63",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "VIBE CODE WEDNESDAY",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1678,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Plaza",
+   "entity_id": "e776",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Where: weXelerate Plaza, Praterstraße 1, 1020 Wien (~5–8 min from Stephansplatz via U1 to Schwedenplatz, or ~8–10 min walk)",
+   "url": null,
+   "source": "prose",
+   "offset": 1828,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Praterstraße",
+   "entity_id": "e777",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Where: weXelerate Plaza, Praterstraße 1, 1020 Wien (~5–8 min from Stephansplatz via U1 to Schwedenplatz, or ~8–10 min walk)",
+   "url": null,
+   "source": "prose",
+   "offset": 1835,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e16",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria (youngaileaders.at) — connects students and young professionals across TU Wien, Uni Wien, WU, and CEU.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2518,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria (youngaileaders.at) — connects students and young professionals across TU Wien, Uni Wien, WU, and CEU.",
+   "url": null,
+   "source": "prose",
+   "offset": 2622,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria (youngaileaders.at) — connects students and young professionals across TU Wien, Uni Wien, WU, and CEU.",
+   "url": null,
+   "source": "prose",
+   "offset": 2641,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "CEU",
+   "entity_id": "e64",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria (youngaileaders.at) — connects students and young professionals across TU Wien, Uni Wien, WU, and CEU.",
+   "url": null,
+   "source": "prose",
+   "offset": 2649,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Afterwork",
+   "entity_id": "e107",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Afterwork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2764,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VDSG",
+   "entity_id": "e9",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "VDSG",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2796,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 93,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Jan",
+   "entity_id": "e433",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Jan",
+   "url": null,
+   "source": "known_entity",
+   "offset": 108,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "There is no student-exclusive AI meetup scheduled in Vienna over the next three weeks (Dec 13, 2026 – Jan 3, 2027) — Vienna's student-run AI Society Vienna (at WU) just held its December event on Dec ",
+   "url": null,
+   "source": "prose",
+   "offset": 146,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "NLPunch",
+   "entity_id": "e760",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "NLPunch",
+   "url": null,
+   "source": "known_entity",
+   "offset": 532,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "ART ADVENT Christmas Market",
+   "entity_id": "e773",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Where: ART ADVENT Christmas Market, Karlsplatz 13, 1040 Wien (~5 min from Stephansplatz via U1; right next to TU Wien)",
+   "url": null,
+   "source": "prose",
+   "offset": 634,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Karlsplatz",
+   "entity_id": "e774",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Where: ART ADVENT Christmas Market, Karlsplatz 13, 1040 Wien (~5 min from Stephansplatz via U1; right next to TU Wien)",
+   "url": null,
+   "source": "prose",
+   "offset": 663,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cost & Language",
+   "entity_id": "e775",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Cost & Language",
+   "url": null,
+   "source": "known_entity",
+   "offset": 750,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 794,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Vienna AI Events",
+   "url": null,
+   "source": "known_entity",
+   "offset": 806,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "LLM",
+   "entity_id": "e630",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "LLM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 904,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Christmas",
+   "entity_id": "e443",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Christmas",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1033,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 24,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1069,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "There",
+   0
+  ],
+  [
+   "AI",
+   32
+  ],
+  [
+   "Vienna",
+   57
+  ],
+  [
+   "Dec",
+   93
+  ],
+  [
+   "Jan",
+   108
+  ],
+  [
+   "Vienna",
+   125
+  ],
+  [
+   "AI Society Vienna",
+   148
+  ],
+  [
+   "WU",
+   172
+  ],
+  [
+   "December",
+   190
+  ],
+  [
+   "Dec",
+   208
+  ],
+  [
+   "Dec",
+   282
+  ],
+  [
+   "January",
+   299
+  ],
+  [
+   "However",
+   309
+  ],
+  [
+   "AI",
+   346
+  ],
+  [
+   "English-friendly",
+   415
+  ],
+  [
+   "Stephansplatz",
+   506
+  ],
+  [
+   "NLPunch",
+   532
+  ],
+  [
+   "When",
+   579
+  ],
+  [
+   "Friday",
+   587
+  ],
+  [
+   "Dec",
+   595
+  ],
+  [
+   "Where",
+   625
+  ],
+  [
+   "ART ADVENT Christmas Market",
+   634
+  ],
+  [
+   "Karlsplatz",
+   663
+  ],
+  [
+   "Wien",
+   683
+  ],
+  [
+   "Stephansplatz",
+   701
+  ],
+  [
+   "U1",
+   719
+  ],
+  [
+   "TU Wien",
+   737
+  ],
+  [
+   "Cost & Language",
+   750
+  ],
+  [
+   "Free",
+   769
+  ],
+  [
+   "RSVP",
+   785
+  ],
+  [
+   "Luma",
+   794
+  ],
+  [
+   "Vienna AI Events",
+   806
+  ],
+  [
+   "English-speaking",
+   866
+  ],
+  [
+   "AI",
+   897
+  ],
+  [
+   "NLP",
+   900
+  ],
+  [
+   "LLM",
+   904
+  ],
+  [
+   "Note",
+   919
+  ],
+  [
+   "Open",
+   927
+  ],
+  [
+   "Vienna AI",
+   945
+  ],
+  [
+   "Christmas",
+   1033
+  ],
+  [
+   "Grok Build",
+   1076
+  ],
+  [
+   "Cursor Hackathon Vienna",
+   1089
+  ],
+  [
+   "When",
+   1155
+  ],
+  [
+   "Friday",
+   1163
+  ],
+  [
+   "Dec",
+   1171
+  ],
+  [
+   "Where",
+   1234
+  ],
+  [
+   "WU",
+   1243
+  ],
+  [
+   "Vienna University of Economics",
+   1247
+  ],
+  [
+   "Business",
+   1282
+  ],
+  [
+   "Library & Learning Center",
+   1292
+  ],
+  [
+   "Welthandelsplatz",
+   1319
+  ],
+  [
+   "Wien",
+   1344
+  ],
+  [
+   "Stephansplatz",
+   1366
+  ],
+  [
+   "U1",
+   1384
+  ],
+  [
+   "A",
+   1395
+  ],
+  [
+   "Cost & Language",
+   1402
+  ],
+  [
+   "Free",
+   1421
+  ],
+  [
+   "Luma",
+   1461
+  ],
+  [
+   "SpaceXSI Vienna",
+   1471
+  ],
+  [
+   "English",
+   1490
+  ],
+  [
+   "Note",
+   1503
+  ],
+  [
+   "Hosted",
+   1511
+  ],
+  [
+   "WU",
+   1527
+  ],
+  [
+   "AI-agent",
+   1608
+  ],
+  [
+   "VIBE CODE WEDNESDAY",
+   1678
+  ],
+  [
+   "Building Session",
+   1699
+  ],
+  [
+   "When",
+   1753
+  ],
+  [
+   "Wednesday",
+   1761
+  ],
+  [
+   "Dec",
+   1772
+  ],
+  [
+   "Where",
+   1808
+  ],
+  [
+   "Xelerate Plaza",
+   1819
+  ],
+  [
+   "Praterstraße",
+   1835
+  ],
+  [
+   "Wien",
+   1856
+  ],
+  [
+   "Stephansplatz",
+   1876
+  ],
+  [
+   "U1",
+   1894
+  ],
+  [
+   "Schwedenplatz",
+   1900
+  ],
+  [
+   "Cost & Language",
+   1938
+  ],
+  [
+   "Free",
+   1957
+  ],
+  [
+   "English",
+   1997
+  ],
+  [
+   "German",
+   2005
+  ],
+  [
+   "Note",
+   2053
+  ],
+  [
+   "General",
+   2061
+  ],
+  [
+   "What",
+   2179
+  ],
+  [
+   "Jan",
+   2222
+  ],
+  [
+   "Between",
+   2232
+  ],
+  [
+   "Dec",
+   2242
+  ],
+  [
+   "Jan",
+   2253
+  ],
+  [
+   "English AI",
+   2275
+  ],
+  [
+   "Vienna",
+   2308
+  ],
+  [
+   "For",
+   2316
+  ],
+  [
+   "January",
+   2377
+  ],
+  [
+   "AI Society Vienna",
+   2406
+  ],
+  [
+   "AI",
+   2465
+  ],
+  [
+   "WU",
+   2479
+  ],
+  [
+   "Young AI Leaders Austria",
+   2522
+  ],
+  [
+   "TU Wien",
+   2622
+  ],
+  [
+   "Uni Wien",
+   2631
+  ],
+  [
+   "WU",
+   2641
+  ],
+  [
+   "CEU",
+   2649
+  ],
+  [
+   "AI Austria & Vienna Data Science",
+   2658
+  ],
+  [
+   "Group",
+   2691
+  ],
+  [
+   "Meetup",
+   2700
+  ],
+  [
+   "AI Afterwork",
+   2764
+  ],
+  [
+   "Jan",
+   2784
+  ],
+  [
+   "VDSG",
+   2796
+  ],
+  [
+   "Xelerate",
+   2807
+  ],
+  [
+   "Jan",
+   2819
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "There is no student-exclusive AI meetup scheduled in Vienna over the next three weeks (Dec 13, 2026 – Jan 3, 2027) — Vienna's student-run AI Society Vienna (at WU) just held its December event on Dec 11, and university/tech calendars go qui",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

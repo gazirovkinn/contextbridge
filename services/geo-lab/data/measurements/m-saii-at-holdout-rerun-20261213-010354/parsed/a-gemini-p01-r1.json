@@ -1,0 +1,637 @@
+{
+ "answer_id": "a-gemini-p01-r1",
+ "prompt_id": "p01",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "AI Society Vienna / SAII (aisocietyvienna.tech / saii.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 214,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna / SAII (aisocietyvienna.tech / saii.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 214,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": true,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e36",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria — Vienna Hub (youngaileaders.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 920,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act",
+   "entity_id": "e25",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1398,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus TU Wien",
+   "entity_id": "e108",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "GDG on Campus TU Wien (Google Developer Groups on Campus)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1567,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GDG",
+   "entity_id": "e41",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "GDG",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1571,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Data Science Group",
+   "entity_id": "e109",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Vienna Data Science Group (VDSG) (viennadatasciencegroup.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2098,
+   "alt_names": [
+    "VDSG"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI & Coffee Vienna",
+   "entity_id": "e14",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "AI & Coffee Vienna (on Meetup)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2358,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Women in AI Austria",
+   "entity_id": "e110",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Women in AI Austria (womeninai.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2849,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Effective Altruism",
+   "entity_id": "e111",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Effective Altruism (EA) Vienna / AI Safety Groups",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3086,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e9",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Lumos (Student Data & AI Initiative) (lumostech.org) — Cross-university (WU, TU Wien, Uni Wien), free membership, and takes business students for junior-enterprise data/AI projects, but expects 6–10 h",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3517,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Lumos (Student Data & AI Initiative) (lumostech.org) — Cross-university (WU, TU Wien, Uni Wien), free membership, and takes business students for junior-enterprise data/AI projects, but expects 6–10 h",
+   "url": null,
+   "source": "prose",
+   "offset": 3621,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Lumos (Student Data & AI Initiative) (lumostech.org) — Cross-university (WU, TU Wien, Uni Wien), free membership, and takes business students for junior-enterprise data/AI projects, but expects 6–10 h",
+   "url": null,
+   "source": "prose",
+   "offset": 3625,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e10",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "START Vienna (start-vienna.com) — €15/semester, but active membership typically requires 7–15 hours/week plus an intensive 4-week onboarding sprint.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3878,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Innovation Club",
+   "entity_id": "e112",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TU Wien Innovation Club (TUWIC) / studinc (tuwic.at / studinc.at) — Free student incubator offering AI credits and workspace support, but participating teams require at least 8 hours/week per person.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4069,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Breakfast Vienna",
+   "entity_id": "e33",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Pair it with 1–2 evening meetups a month from AI & Coffee Vienna, Young AI Leaders, or AI Breakfast Vienna (AI Austria) for industry networking at zero cost.",
+   "url": null,
+   "source": "numbered",
+   "offset": 4658,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": true,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://saii.at",
+  "https://youngaileaders.at",
+  "https://viennadatasciencegroup.at",
+  "https://aiaustria.com",
+  "https://www.womeninaiaustria.at",
+  "https://lumostech.org",
+  "https://start-vienna.com",
+  "https://tuwic.at",
+  "https://studinc.at"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "saii.at",
+  "youngaileaders.at",
+  "viennadatasciencegroup.at",
+  "aiaustria.com",
+  "womeninaiaustria.at",
+  "lumostech.org",
+  "start-vienna.com",
+  "tuwic.at",
+  "studinc.at"
+ ],
+ "offer_cited": true,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Several AI",
+   0
+  ],
+  [
+   "Vienna",
+   36
+  ],
+  [
+   "Best-Fit Student Clubs",
+   190
+  ],
+  [
+   "AI Society Vienna",
+   218
+  ],
+  [
+   "SAII",
+   238
+  ],
+  [
+   "Why",
+   335
+  ],
+  [
+   "Founded",
+   350
+  ],
+  [
+   "WU Vienna",
+   363
+  ],
+  [
+   "AI",
+   396
+  ],
+  [
+   "It",
+   482
+  ],
+  [
+   "Vienna",
+   521
+  ],
+  [
+   "Activities",
+   548
+  ],
+  [
+   "Hands-on AI",
+   562
+  ],
+  [
+   "Cost & Time",
+   740
+  ],
+  [
+   "Free",
+   757
+  ],
+  [
+   "General",
+   776
+  ],
+  [
+   "Young AI Leaders Austria",
+   924
+  ],
+  [
+   "Vienna Hub",
+   951
+  ],
+  [
+   "Why",
+   1019
+  ],
+  [
+   "Open",
+   1034
+  ],
+  [
+   "Vienna",
+   1093
+  ],
+  [
+   "Explicitly",
+   1125
+  ],
+  [
+   "Activities",
+   1258
+  ],
+  [
+   "Evening",
+   1272
+  ],
+  [
+   "AI",
+   1377
+  ],
+  [
+   "EU AI Act",
+   1398
+  ],
+  [
+   "Cost & Time",
+   1423
+  ],
+  [
+   "Free",
+   1440
+  ],
+  [
+   "Sessions",
+   1500
+  ],
+  [
+   "GDG",
+   1571
+  ],
+  [
+   "Campus TU Wien",
+   1578
+  ],
+  [
+   "Google Developer Groups",
+   1596
+  ],
+  [
+   "Campus",
+   1623
+  ],
+  [
+   "Why",
+   1637
+  ],
+  [
+   "Student-led",
+   1652
+  ],
+  [
+   "TU Wien",
+   1675
+  ],
+  [
+   "AI",
+   1692
+  ],
+  [
+   "More",
+   1724
+  ],
+  [
+   "WU-based",
+   1744
+  ],
+  [
+   "Cost & Time",
+   1835
+  ],
+  [
+   "Free",
+   1852
+  ],
+  [
+   "Open Vienna AI Communities",
+   1929
+  ],
+  [
+   "Student-Friendly",
+   1957
+  ],
+  [
+   "If",
+   1976
+  ],
+  [
+   "Vienna Data Science Group",
+   2102
+  ],
+  [
+   "VDSG",
+   2129
+  ],
+  [
+   "Cost & Time",
+   2208
+  ],
+  [
+   "AI & Coffee Vienna",
+   2362
+  ],
+  [
+   "Meetup",
+   2387
+  ],
+  [
+   "Cost & Time",
+   2401
+  ],
+  [
+   "Free",
+   2418
+  ],
+  [
+   "Casual",
+   2499
+  ],
+  [
+   "AI Austria",
+   2567
+  ],
+  [
+   "Cost & Time",
+   2627
+  ],
+  [
+   "Free",
+   2642
+  ],
+  [
+   "AI Breakfast Vienna",
+   2686
+  ],
+  [
+   "Note",
+   2723
+  ],
+  [
+   "Full",
+   2729
+  ],
+  [
+   "Women",
+   2853
+  ],
+  [
+   "AI Austria",
+   2862
+  ],
+  [
+   "Cost & Time",
+   2931
+  ],
+  [
+   "Non-profit",
+   2946
+  ],
+  [
+   "Vienna",
+   2981
+  ],
+  [
+   "Stammtische",
+   3001
+  ],
+  [
+   "Effective Altruism",
+   3090
+  ],
+  [
+   "EA",
+   3110
+  ],
+  [
+   "Vienna",
+   3114
+  ],
+  [
+   "AI Safety Groups",
+   3123
+  ],
+  [
+   "Cost & Time",
+   3148
+  ],
+  [
+   "Free",
+   3165
+  ],
+  [
+   "AI",
+   3184
+  ],
+  [
+   "Popular Clubs That Exceed",
+   3324
+  ],
+  [
+   "Hours",
+   3354
+  ],
+  [
+   "Week\n\nYou",
+   3360
+  ],
+  [
+   "Vienna",
+   3403
+  ],
+  [
+   "Lumos",
+   3521
+  ],
+  [
+   "Student Data & AI Initiative",
+   3528
+  ],
+  [
+   "Cross-university",
+   3603
+  ],
+  [
+   "WU",
+   3621
+  ],
+  [
+   "TU Wien",
+   3625
+  ],
+  [
+   "Uni Wien",
+   3634
+  ],
+  [
+   "AI",
+   3717
+  ],
+  [
+   "You",
+   3788
+  ],
+  [
+   "START Vienna",
+   3882
+  ],
+  [
+   "TU Wien Innovation Club",
+   4073
+  ],
+  [
+   "TUWIC",
+   4098
+  ],
+  [
+   "Free",
+   4185
+  ],
+  [
+   "AI",
+   4217
+  ],
+  [
+   "Suggested Starting Plan",
+   4335
+  ],
+  [
+   "Join",
+   4362
+  ],
+  [
+   "AI Society Vienna",
+   4369
+  ],
+  [
+   "Pair",
+   4559
+  ],
+  [
+   "AI & Coffee Vienna",
+   4611
+  ],
+  [
+   "Young AI Leaders",
+   4635
+  ],
+  [
+   "AI Breakfast Vienna",
+   4660
+  ],
+  [
+   "AI Austria",
+   4683
+  ]
+ ],
+ "identity": "fused_with_lookalike",
+ "identity_evidence": "* AI Society Vienna / SAII ( aisocietyvienna.tech / saii.at )",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

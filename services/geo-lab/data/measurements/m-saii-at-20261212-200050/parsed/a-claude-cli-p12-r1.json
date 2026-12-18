@@ -1,0 +1,342 @@
+{
+ "answer_id": "a-claude-cli-p12-r1",
+ "prompt_id": "p12",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAE Institute Wien",
+   "entity_id": "e287",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "SAE Institute Wien: Eine Schule für Audio, Film und Medien mit Kursen wie Social Media Management und Music Production. Sie veranstaltet außerdem Workshops am Campus.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 387,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Social Media Management",
+   "entity_id": "e288",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "SAE Institute Wien: Eine Schule für Audio, Film und Medien mit Kursen wie Social Media Management und Music Production. Sie veranstaltet außerdem Workshops am Campus.",
+   "url": "https://www.sae.edu/aut/social-media-manager/",
+   "source": "bulleted",
+   "offset": 467,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Music Production",
+   "entity_id": "e289",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "SAE Institute Wien: Eine Schule für Audio, Film und Medien mit Kursen wie Social Media Management und Music Production. Sie veranstaltet außerdem Workshops am Campus.",
+   "url": "https://www.sae.edu/aut/music-producer/",
+   "source": "bulleted",
+   "offset": 544,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Workshops am Campus",
+   "entity_id": "e290",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "SAE Institute Wien: Eine Schule für Audio, Film und Medien mit Kursen wie Social Media Management und Music Production. Sie veranstaltet außerdem Workshops am Campus.",
+   "url": "https://www.sae.edu/aut/event/illustrator-grundlagen-ein-workshop-am-campus-der-sae-wien/",
+   "source": "bulleted",
+   "offset": 631,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAA AI Hub GmbH",
+   "entity_id": "e291",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "SAA AI Hub GmbH: Ein Wiener Unternehmen, das laut karriere.at 2026 gegründet wurde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 745,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WKO",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "WKO",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1226,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 150,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": true,
+ "offer_recognised": false,
+ "list_start": 387,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.sae.edu/aut/social-media-manager/",
+  "https://www.sae.edu/aut/music-producer/",
+  "https://www.sae.edu/aut/event/illustrator-grundlagen-ein-workshop-am-campus-der-sae-wien/",
+  "https://www.karriere.at/f/saa-ai-hub"
+ ],
+ "cited_domains": [
+  "sae.edu",
+  "karriere.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "SAII",
+   21
+  ],
+  [
+   "Deshalb",
+   47
+  ],
+  [
+   "Ihnen",
+   64
+  ],
+  [
+   "Organisation",
+   91
+  ],
+  [
+   "Termin",
+   150
+  ],
+  [
+   "Ich",
+   162
+  ],
+  [
+   "Suche",
+   213
+  ],
+  [
+   "Keine Seite",
+   220
+  ],
+  [
+   "Treffer",
+   252
+  ],
+  [
+   "Treffer",
+   276
+  ],
+  [
+   "SAII",
+   292
+  ],
+  [
+   "Die Suchen",
+   299
+  ],
+  [
+   "Anbieter",
+   342
+  ],
+  [
+   "SAE Institute Wien",
+   391
+  ],
+  [
+   "Eine Schule",
+   413
+  ],
+  [
+   "Audio",
+   429
+  ],
+  [
+   "Film",
+   436
+  ],
+  [
+   "Medien",
+   445
+  ],
+  [
+   "Kursen",
+   456
+  ],
+  [
+   "Social Media Management",
+   468
+  ],
+  [
+   "Music Production",
+   545
+  ],
+  [
+   "Sie",
+   605
+  ],
+  [
+   "Workshops",
+   632
+  ],
+  [
+   "Campus",
+   645
+  ],
+  [
+   "SAA AI Hub GmbH",
+   749
+  ],
+  [
+   "Ein Wiener Unternehmen",
+   768
+  ],
+  [
+   "Ich",
+   876
+  ],
+  [
+   "Ob",
+   904
+  ],
+  [
+   "So",
+   960
+  ],
+  [
+   "Sie",
+   970
+  ],
+  [
+   "Infos",
+   991
+  ],
+  [
+   "Direkt",
+   1003
+  ],
+  [
+   "Dort",
+   1035
+  ],
+  [
+   "Angebot",
+   1053
+  ],
+  [
+   "Preise",
+   1062
+  ],
+  [
+   "Termine",
+   1073
+  ],
+  [
+   "Termine",
+   1093
+  ],
+  [
+   "Events",
+   1104
+  ],
+  [
+   "Kurse",
+   1118
+  ],
+  [
+   "Impressum",
+   1131
+  ],
+  [
+   "Es",
+   1151
+  ],
+  [
+   "Betreiber",
+   1164
+  ],
+  [
+   "Sie",
+   1190
+  ],
+  [
+   "Firmenbuch",
+   1202
+  ],
+  [
+   "WKO",
+   1226
+  ],
+  [
+   "Mir",
+   1236
+  ],
+  [
+   "Details",
+   1245
+  ],
+  [
+   "Wenn Sie",
+   1262
+  ],
+  [
+   "SAII",
+   1283
+  ],
+  [
+   "Sie",
+   1317
+  ],
+  [
+   "Sie",
+   1369
+  ],
+  [
+   "Text der Seite",
+   1393
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

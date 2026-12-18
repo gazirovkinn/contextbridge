@@ -1,0 +1,1123 @@
+{
+ "answer_id": "a-gemini-p13-r1",
+ "prompt_id": "p13",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "SAII",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "SAII – Solutions for AI Integration (WU Wien) – saii.at",
+   "url": null,
+   "source": "bulleted",
+   "offset": 369,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (WU Wien / wienweit offen) – aisocietyvienna.tech",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1154,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Young AI Leaders Austria",
+   "entity_id": "e36",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Young AI Leaders Austria – Vienna Hub (youngaileaders.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2016,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "EU AI Act",
+   "entity_id": "e25",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "EU AI Act",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2700,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e176",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "AI Factory Austria (AI:AT) – Volunteer-Programm (ai-at.eu)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2730,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Hackathons",
+   "entity_id": "e90",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Hackathons",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3032,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e9",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Lumos",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3267,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Bei der Recherche stößt man in Wien schnell auf Lumos, eine bekannte studentische Data-&-AI-Beratung/Initiative (offen für Studierende von WU, Uni Wien, TU Wien – ausdrücklich auch BWL). Dort arbeites",
+   "url": null,
+   "source": "prose",
+   "offset": 3436,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Bei der Recherche stößt man in Wien schnell auf Lumos, eine bekannte studentische Data-&-AI-Beratung/Initiative (offen für Studierende von WU, Uni Wien, TU Wien – ausdrücklich auch BWL). Dort arbeites",
+   "url": null,
+   "source": "prose",
+   "offset": 3450,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "IBM",
+   "entity_id": "e177",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Bei der Recherche stößt man in Wien schnell auf Lumos, eine bekannte studentische Data-&-AI-Beratung/Initiative (offen für Studierende von WU, Uni Wien, TU Wien – ausdrücklich auch BWL). Dort arbeites",
+   "url": null,
+   "source": "prose",
+   "offset": 3558,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Erste Bank",
+   "entity_id": "e178",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Bei der Recherche stößt man in Wien schnell auf Lumos, eine bekannte studentische Data-&-AI-Beratung/Initiative (offen für Studierende von WU, Uni Wien, TU Wien – ausdrücklich auch BWL). Dort arbeites",
+   "url": null,
+   "source": "prose",
+   "offset": 3576,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start",
+   "entity_id": "e10",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Start",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3905,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Elements of AI",
+   "entity_id": "e179",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Ein vorzeigbares Ergebnis bauen: Nimm dir in diesem Semester ein konkretes Format vor – z. B. ein Level-Zertifikat bei SAII oder ein Wochenend-Hackathon (bei AI Society Vienna oder über AI:AT), bei de",
+   "url": null,
+   "source": "numbered",
+   "offset": 4359,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Campus",
+   "entity_id": "e180",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Ein vorzeigbares Ergebnis bauen: Nimm dir in diesem Semester ein konkretes Format vor – z. B. ein Level-Zertifikat bei SAII oder ein Wochenend-Hackathon (bei AI Society Vienna oder über AI:AT), bei de",
+   "url": null,
+   "source": "numbered",
+   "offset": 4437,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": true,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "Anlaufstellen",
+   37
+  ],
+  [
+   "BWL-Studierende",
+   70
+  ],
+  [
+   "Programmierhintergrund",
+   98
+  ],
+  [
+   "Bei",
+   122
+  ],
+  [
+   "Stunden",
+   134
+  ],
+  [
+   "Woche",
+   146
+  ],
+  [
+   "Formate",
+   177
+  ],
+  [
+   "Vorzeigestück",
+   239
+  ],
+  [
+   "Zertifikat",
+   255
+  ],
+  [
+   "Projekt",
+   267
+  ],
+  [
+   "Vereinsrolle",
+   280
+  ],
+  [
+   "Lebenslauf",
+   302
+  ],
+  [
+   "Die",
+   330
+  ],
+  [
+   "Optionen",
+   341
+  ],
+  [
+   "Std",
+   357
+  ],
+  [
+   "Woche",
+   362
+  ],
+  [
+   "SAII",
+   373
+  ],
+  [
+   "Solutions for AI Integration",
+   380
+  ],
+  [
+   "WU Wien",
+   410
+  ],
+  [
+   "Warum",
+   439
+  ],
+  [
+   "Eine",
+   461
+  ],
+  [
+   "KI-Initiative",
+   479
+  ],
+  [
+   "WU Wien",
+   500
+  ],
+  [
+   "Fokus",
+   512
+  ],
+  [
+   "BWL-Anwendungen",
+   533
+  ],
+  [
+   "B",
+   553
+  ],
+  [
+   "Marketing",
+   556
+  ],
+  [
+   "Finance",
+   567
+  ],
+  [
+   "Consulting",
+   576
+  ],
+  [
+   "Logistik",
+   588
+  ],
+  [
+   "HR",
+   598
+  ],
+  [
+   "Zeitaufwand",
+   609
+  ],
+  [
+   "Sehr",
+   624
+  ],
+  [
+   "Workshops",
+   643
+  ],
+  [
+   "SAII Talks",
+   655
+  ],
+  [
+   "Lernplattform",
+   682
+  ],
+  [
+   "SAII Learn",
+   699
+  ],
+  [
+   "Level",
+   727
+  ],
+  [
+   "Prompting",
+   737
+  ],
+  [
+   "Automationen",
+   758
+  ],
+  [
+   "Agenten-Workflows",
+   775
+  ],
+  [
+   "Was",
+   801
+  ],
+  [
+   "Bewerbungen",
+   812
+  ],
+  [
+   "Für",
+   837
+  ],
+  [
+   "Stufen",
+   853
+  ],
+  [
+   "Workshops",
+   860
+  ],
+  [
+   "SAII",
+   877
+  ],
+  [
+   "Zertifikate",
+   884
+  ],
+  [
+   "LinkedIn",
+   923
+  ],
+  [
+   "Lebenslauf",
+   939
+  ],
+  [
+   "Hinweis",
+   970
+  ],
+  [
+   "Primär",
+   980
+  ],
+  [
+   "WU-Studierende",
+   991
+  ],
+  [
+   "Uni Wien",
+   1037
+  ],
+  [
+   "FH",
+   1057
+  ],
+  [
+   "Workshops",
+   1104
+  ],
+  [
+   "Plattform",
+   1114
+  ],
+  [
+   "AI Society Vienna",
+   1158
+  ],
+  [
+   "WU Wien",
+   1177
+  ],
+  [
+   "Warum",
+   1236
+  ],
+  [
+   "Ein",
+   1258
+  ],
+  [
+   "Studierendenverein",
+   1291
+  ],
+  [
+   "Mitgliedschaft",
+   1311
+  ],
+  [
+   "KI",
+   1342
+  ],
+  [
+   "Fachrichtungen",
+   1367
+  ],
+  [
+   "Coding-Vorkenntnisse",
+   1387
+  ],
+  [
+   "Zeitaufwand",
+   1430
+  ],
+  [
+   "Als",
+   1445
+  ],
+  [
+   "Mitglied",
+   1459
+  ],
+  [
+   "Workshops",
+   1487
+  ],
+  [
+   "Speaker Nights",
+   1498
+  ],
+  [
+   "Prototyping-Hackathons",
+   1531
+  ],
+  [
+   "B",
+   1558
+  ],
+  [
+   "No-Code",
+   1565
+  ],
+  [
+   "AI-Tools",
+   1574
+  ],
+  [
+   "Wer",
+   1585
+  ],
+  [
+   "CV",
+   1619
+  ],
+  [
+   "Absatz",
+   1631
+  ],
+  [
+   "Core-Team",
+   1681
+  ],
+  [
+   "B",
+   1704
+  ],
+  [
+   "Events & Partnerships",
+   1708
+  ],
+  [
+   "Marketing",
+   1733
+  ],
+  [
+   "Finance",
+   1746
+  ],
+  [
+   "Legal",
+   1757
+  ],
+  [
+   "IT",
+   1770
+  ],
+  [
+   "Std",
+   1800
+  ],
+  [
+   "Woche",
+   1805
+  ],
+  [
+   "Was",
+   1827
+  ],
+  [
+   "Bewerbungen",
+   1838
+  ],
+  [
+   "Entweder",
+   1863
+  ],
+  [
+   "KI-Prototypen",
+   1887
+  ],
+  [
+   "Cases",
+   1901
+  ],
+  [
+   "Hackathon",
+   1919
+  ],
+  [
+   "Projekt",
+   1950
+  ],
+  [
+   "CV",
+   1961
+  ],
+  [
+   "Vereinsmitarbeit",
+   1984
+  ],
+  [
+   "Core-Team",
+   2004
+  ],
+  [
+   "Young AI Leaders Austria",
+   2020
+  ],
+  [
+   "Vienna Hub",
+   2047
+  ],
+  [
+   "Warum",
+   2088
+  ],
+  [
+   "Teil",
+   2110
+  ],
+  [
+   "AI for Good",
+   2129
+  ],
+  [
+   "Initiative",
+   2142
+  ],
+  [
+   "Talente",
+   2163
+  ],
+  [
+   "Jahre",
+   2178
+  ],
+  [
+   "Sitz",
+   2189
+  ],
+  [
+   "AI Factory Austria",
+   2198
+  ],
+  [
+   "Wien",
+   2223
+  ],
+  [
+   "Es",
+   2230
+  ],
+  [
+   "Tech-Profile",
+   2263
+  ],
+  [
+   "Leute",
+   2298
+  ],
+  [
+   "Kommunikation",
+   2308
+  ],
+  [
+   "Organisation",
+   2323
+  ],
+  [
+   "Program Execution",
+   2336
+  ],
+  [
+   "Governance",
+   2360
+  ],
+  [
+   "Business",
+   2371
+  ],
+  [
+   "B",
+   2384
+  ],
+  [
+   "Teams",
+   2387
+  ],
+  [
+   "Community & Events",
+   2398
+  ],
+  [
+   "Skills & Education",
+   2424
+  ],
+  [
+   "Bewerbung",
+   2452
+  ],
+  [
+   "Über",
+   2465
+  ],
+  [
+   "Portal",
+   2474
+  ],
+  [
+   "Website",
+   2489
+  ],
+  [
+   "Lebenslauf",
+   2501
+  ],
+  [
+   "Was",
+   2519
+  ],
+  [
+   "Bewerbungen",
+   2530
+  ],
+  [
+   "Engagement",
+   2555
+  ],
+  [
+   "Initiative",
+   2602
+  ],
+  [
+   "AI for Good",
+   2615
+  ],
+  [
+   "Einblicke",
+   2634
+  ],
+  [
+   "Schnittstelle",
+   2651
+  ],
+  [
+   "Wirtschaft",
+   2669
+  ],
+  [
+   "Regulierung",
+   2681
+  ],
+  [
+   "B",
+   2697
+  ],
+  [
+   "EU AI Act",
+   2700
+  ],
+  [
+   "KI-Projekten",
+   2715
+  ],
+  [
+   "AI Factory Austria",
+   2734
+  ],
+  [
+   "AI",
+   2754
+  ],
+  [
+   "AT",
+   2757
+  ],
+  [
+   "Volunteer-Programm",
+   2763
+  ],
+  [
+   "Warum",
+   2803
+  ],
+  [
+   "Der",
+   2825
+  ],
+  [
+   "KI-Hub",
+   2839
+  ],
+  [
+   "Wien",
+   2849
+  ],
+  [
+   "Karl-Farkas-Gasse",
+   2855
+  ],
+  [
+   "Wien",
+   2882
+  ],
+  [
+   "Volunteer-Programm",
+   2911
+  ],
+  [
+   "Deutsch & Englisch",
+   2940
+  ],
+  [
+   "Vorerfahrung",
+   2966
+  ],
+  [
+   "Du",
+   2987
+  ],
+  [
+   "Events",
+   3011
+  ],
+  [
+   "Meetups",
+   3019
+  ],
+  [
+   "Hackathons",
+   3032
+  ],
+  [
+   "Was",
+   3054
+  ],
+  [
+   "Bewerbungen",
+   3065
+  ],
+  [
+   "Kontakte",
+   3090
+  ],
+  [
+   "Wiener KI",
+   3106
+  ],
+  [
+   "Startup-Szene",
+   3121
+  ],
+  [
+   "Event",
+   3141
+  ],
+  [
+   "Ökosystem-Erfahrung",
+   3148
+  ],
+  [
+   "Pflichtstunden",
+   3193
+  ],
+  [
+   "Worauf",
+   3222
+  ],
+  [
+   "Zeitbudget",
+   3237
+  ],
+  [
+   "Lumos",
+   3267
+  ],
+  [
+   "Bei der Recherche",
+   3293
+  ],
+  [
+   "Wien",
+   3324
+  ],
+  [
+   "Lumos",
+   3343
+  ],
+  [
+   "Data-&-AI-Beratung",
+   3379
+  ],
+  [
+   "Initiative",
+   3398
+  ],
+  [
+   "Studierende",
+   3420
+  ],
+  [
+   "WU",
+   3436
+  ],
+  [
+   "Uni Wien",
+   3440
+  ],
+  [
+   "TU Wien",
+   3450
+  ],
+  [
+   "BWL",
+   3478
+  ],
+  [
+   "Dort",
+   3484
+  ],
+  [
+   "Unternehmensprojekten",
+   3512
+  ],
+  [
+   "Partnern",
+   3545
+  ],
+  [
+   "IBM",
+   3558
+  ],
+  [
+   "Siemens",
+   3563
+  ],
+  [
+   "Erste Bank",
+   3576
+  ],
+  [
+   "Zeitaufwand",
+   3624
+  ],
+  [
+   "Stunden",
+   3651
+  ],
+  [
+   "Woche",
+   3663
+  ],
+  [
+   "Bewerbung",
+   3678
+  ],
+  [
+   "Assessment Center",
+   3697
+  ],
+  [
+   "Mit Nebenjob",
+   3717
+  ],
+  [
+   "Stunden Budget",
+   3736
+  ],
+  [
+   "Semester",
+   3830
+  ],
+  [
+   "Luft",
+   3853
+  ],
+  [
+   "Konkrete Empfehlung",
+   3874
+  ],
+  [
+   "Start",
+   3905
+  ],
+  [
+   "Mitgliedschaft",
+   3916
+  ],
+  [
+   "Zertifikat",
+   3933
+  ],
+  [
+   "Projekt",
+   3944
+  ],
+  [
+   "Melde",
+   3967
+  ],
+  [
+   "AI Society Vienna",
+   3984
+  ],
+  [
+   "SAII",
+   4015
+  ],
+  [
+   "Ein",
+   4031
+  ],
+  [
+   "Ergebnis",
+   4048
+  ],
+  [
+   "Nimm",
+   4066
+  ],
+  [
+   "Semester",
+   4085
+  ],
+  [
+   "Format",
+   4112
+  ],
+  [
+   "B",
+   4128
+  ],
+  [
+   "Level-Zertifikat",
+   4135
+  ],
+  [
+   "SAII",
+   4158
+  ],
+  [
+   "Wochenend-Hackathon",
+   4176
+  ],
+  [
+   "AI Society Vienna",
+   4203
+  ],
+  [
+   "AI",
+   4231
+  ],
+  [
+   "AT",
+   4234
+  ],
+  [
+   "Team",
+   4253
+  ],
+  [
+   "Business-Use-Case",
+   4272
+  ],
+  [
+   "Prototyp",
+   4295
+  ],
+  [
+   "Ergänzend",
+   4311
+  ],
+  [
+   "Grundlagenzertifikate",
+   4333
+  ],
+  [
+   "Elements of AI",
+   4361
+  ],
+  [
+   "Deutsch",
+   4413
+  ],
+  [
+   "Kurse",
+   4427
+  ],
+  [
+   "KI-Campus",
+   4439
+  ],
+  [
+   "Std",
+   4465
+  ],
+  [
+   "Woche",
+   4470
+  ],
+  [
+   "So",
+   4498
+  ],
+  [
+   "Ende",
+   4512
+  ],
+  [
+   "Semesters",
+   4521
+  ],
+  [
+   "Mitgliedschaft",
+   4542
+  ],
+  [
+   "Projekt",
+   4581
+  ],
+  [
+   "Nachweis",
+   4599
+  ],
+  [
+   "Bewerbungen",
+   4618
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

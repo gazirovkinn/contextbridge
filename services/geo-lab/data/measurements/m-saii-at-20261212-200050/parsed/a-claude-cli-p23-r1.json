@@ -1,0 +1,650 @@
+{
+ "answer_id": "a-claude-cli-p23-r1",
+ "prompt_id": "p23",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Zum Ausprobieren",
+   "entity_id": "e155",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Zum Ausprobieren (kostenlos)",
+   "url": null,
+   "source": "headings",
+   "offset": 246,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Umgang mit KI im Studium",
+   "entity_id": "e363",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "u:ai der Uni Wien: Das ist eine KI-Plattform der Universität mit Zugang zu verschiedenen Modellen. Sie gilt als datenschutzkonform, falls du an der Uni Wien studierst. Auf der Seite der Uni Wien steht",
+   "url": "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+   "source": "bulleted",
+   "offset": 634,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort läuft ein AI Festival. Es ist laut Eintrag öffentlich und kostenlos, du musst dich aber anmelden. Das Datum konnte ich nicht erkennen. Das kostenpflichtige AI:Advanced der TU Wien Academ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 861,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Festival",
+   "entity_id": "e364",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort läuft ein AI Festival. Es ist laut Eintrag öffentlich und kostenlos, du musst dich aber anmelden. Das Datum konnte ich nicht erkennen. Das kostenpflichtige AI:Advanced der TU Wien Academ",
+   "url": "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/ai-festival",
+   "source": "bulleted",
+   "offset": 891,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI:Advanced",
+   "entity_id": "e70",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "TU Wien: Dort läuft ein AI Festival. Es ist laut Eintrag öffentlich und kostenlos, du musst dich aber anmelden. Das Datum konnte ich nicht erkennen. Das kostenpflichtige AI:Advanced der TU Wien Academ",
+   "url": "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+   "source": "bulleted",
+   "offset": 1120,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Academy",
+   "entity_id": "e7",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien Academy",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1238,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Coffee",
+   "entity_id": "e5",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Meetups: Auf meetup.com gibt es in Wien eine Gruppe AI Coffee, die sich persönlich trifft. Außerdem gibt es AI Austria, mit einem Termin an der FH Technikum Wien. Diese Treffen sind eher locker und ni",
+   "url": "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+   "source": "bulleted",
+   "offset": 1347,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Termin",
+   "entity_id": "e311",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Termin",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1569,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die WKO-Workshops",
+   "entity_id": "e302",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Die WKO-Workshops",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1770,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Der KI-Workshop",
+   "entity_id": "e450",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Der KI-Workshop der Uni-Bibliothek Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1836,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weitere Anlaufstellen",
+   "entity_id": "e365",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Weitere Anlaufstellen",
+   "url": null,
+   "source": "headings",
+   "offset": 1908,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ÖH",
+   "entity_id": "e32",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Frag bei deiner ÖH und deiner Studienvertretung nach, ob es KI-Einsteigerabende oder Workshops gibt. Solche Angebote stehen oft nur dort oder in Newslettern.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1952,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Schau in die Veranstaltungskalender von Uni Wien, TU Wien, WU und deiner Bibliothek. Bibliotheken bieten oft Schulungen zu KI-Tools für wissenschaftliches Arbeiten an.",
+   "url": null,
+   "source": "prose",
+   "offset": 2165,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2231,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2297,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Claude",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2306,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Gemini",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2318,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 246,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium/uai-das-ki-tool-der-universitaet-wien",
+  "https://studieren.univie.ac.at/studieren-und-lernen/ki-im-studium",
+  "https://www.tuwien.at/tu-wien/aktuelles/veranstaltungskalender/news/ai-festival",
+  "https://www.tuwien.at/alle-news/news/aiadvanced-2026-warum-ki-kompetenz-kein-nice-to-have-mehr-ist",
+  "https://www.meetup.com/ai-coffee-1-in-person-community-in-the-vienna/events/314738857/",
+  "https://www.meetup.com/ai-austria/events/260116913"
+ ],
+ "cited_domains": [
+  "studieren.univie.ac.at",
+  "tuwien.at",
+  "meetup.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Einsteiger-Angebot",
+   26
+  ],
+  [
+   "Studierende",
+   80
+  ],
+  [
+   "Wien",
+   95
+  ],
+  [
+   "Die",
+   109
+  ],
+  [
+   "Möglichkeiten",
+   123
+  ],
+  [
+   "Anhaltspunkte",
+   142
+  ],
+  [
+   "Liste",
+   172
+  ],
+  [
+   "Termine",
+   179
+  ],
+  [
+   "Preise",
+   191
+  ],
+  [
+   "Hingehen",
+   218
+  ],
+  [
+   "Zum Ausprobieren",
+   248
+  ],
+  [
+   "Uni Wien",
+   292
+  ],
+  [
+   "Das",
+   304
+  ],
+  [
+   "KI-Plattform der Universität",
+   317
+  ],
+  [
+   "Zugang",
+   350
+  ],
+  [
+   "Modellen",
+   374
+  ],
+  [
+   "Sie",
+   384
+  ],
+  [
+   "Uni Wien",
+   433
+  ],
+  [
+   "Auf",
+   453
+  ],
+  [
+   "Seite der Uni Wien",
+   462
+  ],
+  [
+   "Die Seite",
+   624
+  ],
+  [
+   "Umgang",
+   635
+  ],
+  [
+   "KI",
+   646
+  ],
+  [
+   "Studium",
+   652
+  ],
+  [
+   "Prüfungen",
+   745
+  ],
+  [
+   "Hausarbeiten",
+   759
+  ],
+  [
+   "Das",
+   785
+  ],
+  [
+   "Anfänger",
+   805
+  ],
+  [
+   "Zum Ausprobieren",
+   830
+  ],
+  [
+   "TU Wien",
+   865
+  ],
+  [
+   "Dort",
+   876
+  ],
+  [
+   "AI Festival",
+   892
+  ],
+  [
+   "Es",
+   987
+  ],
+  [
+   "Eintrag",
+   999
+  ],
+  [
+   "Das Datum",
+   1062
+  ],
+  [
+   "Das",
+   1099
+  ],
+  [
+   "AI",
+   1121
+  ],
+  [
+   "Advanced",
+   1124
+  ],
+  [
+   "TU Wien Academy",
+   1238
+  ],
+  [
+   "Berufstätige",
+   1267
+  ],
+  [
+   "Meetups",
+   1293
+  ],
+  [
+   "Auf",
+   1304
+  ],
+  [
+   "Wien",
+   1330
+  ],
+  [
+   "Gruppe",
+   1340
+  ],
+  [
+   "AI Coffee",
+   1348
+  ],
+  [
+   "Außerdem",
+   1476
+  ],
+  [
+   "AI Austria",
+   1494
+  ],
+  [
+   "Termin",
+   1569
+  ],
+  [
+   "FH Technikum Wien",
+   1583
+  ],
+  [
+   "Diese Treffen",
+   1602
+  ],
+  [
+   "Studierende",
+   1647
+  ],
+  [
+   "Kosten",
+   1674
+  ],
+  [
+   "Termine",
+   1685
+  ],
+  [
+   "Seite",
+   1721
+  ],
+  [
+   "Was",
+   1738
+  ],
+  [
+   "Die WKO-Workshops",
+   1770
+  ],
+  [
+   "Unternehmen",
+   1804
+  ],
+  [
+   "Berufstätige",
+   1820
+  ],
+  [
+   "Der KI-Workshop der Uni-Bibliothek Wien",
+   1836
+  ],
+  [
+   "Schüler",
+   1884
+  ],
+  [
+   "Weitere Anlaufstellen",
+   1910
+  ],
+  [
+   "Frag",
+   1936
+  ],
+  [
+   "ÖH",
+   1954
+  ],
+  [
+   "Studienvertretung",
+   1972
+  ],
+  [
+   "KI-Einsteigerabende",
+   2004
+  ],
+  [
+   "Workshops",
+   2029
+  ],
+  [
+   "Solche Angebote",
+   2045
+  ],
+  [
+   "Newslettern",
+   2089
+  ],
+  [
+   "Schau",
+   2104
+  ],
+  [
+   "Veranstaltungskalender",
+   2117
+  ],
+  [
+   "Uni Wien",
+   2146
+  ],
+  [
+   "TU Wien",
+   2156
+  ],
+  [
+   "WU",
+   2165
+  ],
+  [
+   "Bibliothek",
+   2179
+  ],
+  [
+   "Bibliotheken",
+   2193
+  ],
+  [
+   "Schulungen",
+   2217
+  ],
+  [
+   "KI-Tools",
+   2231
+  ],
+  [
+   "Arbeiten",
+   2263
+  ],
+  [
+   "Viele Chatbots",
+   2278
+  ],
+  [
+   "ChatGPT",
+   2297
+  ],
+  [
+   "Claude",
+   2306
+  ],
+  [
+   "Gemini",
+   2318
+  ],
+  [
+   "Basisversionen",
+   2342
+  ],
+  [
+   "Probiere",
+   2358
+  ],
+  [
+   "Aufgabe",
+   2376
+  ],
+  [
+   "Zusammenfassung",
+   2395
+  ],
+  [
+   "Skripts",
+   2417
+  ],
+  [
+   "Lernfragen",
+   2430
+  ],
+  [
+   "Tools",
+   2460
+  ],
+  [
+   "Ergebnisse",
+   2489
+  ],
+  [
+   "Prüfe",
+   2501
+  ],
+  [
+   "Antworten",
+   2511
+  ],
+  [
+   "Chatbots",
+   2538
+  ],
+  [
+   "Quellen",
+   2565
+  ],
+  [
+   "Wenn",
+   2575
+  ],
+  [
+   "Uni",
+   2605
+  ],
+  [
+   "FH",
+   2614
+  ],
+  [
+   "Lernen",
+   2657
+  ],
+  [
+   "Schreiben",
+   2665
+  ],
+  [
+   "Programmieren",
+   2676
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

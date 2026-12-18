@@ -1,0 +1,84 @@
+{
+ "answer_id": "a-claude-cli-p33-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p33",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:56:43+00:00",
+ "seconds": 17.009,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Where can I find an AI workshop or talk for students in Vienna in the next two weeks, ideally late afternoon after class, with a sign-up link? Entry €10 max.",
+ "raw_text": "I didn't find a student-focused AI event in Vienna in the next two weeks that I could confirm meets all three of your criteria: late afternoon, €10 or less, and a sign-up link. These are the closest matches. I couldn't verify the price or the exact start time for any of them.\n\n**Possible fits (check each page before you go)**\n- **Safe & Ethical AI Vienna, December Social (Mon 14 Dec):** This is an informal networking evening. The listing I found didn't give a start time or price, but community socials like this are usually free or cheap.\n- **Kode, Keks & Build (AI:AT, Wed 16 Dec):** It's in person, but I couldn't see the price, time or whether it targets students.\n- **Platform Engineering Vienna (Thu 17 Dec, 17:30, Dynatrace):** The time fits, but it's about DevOps, not AI.\n\n**Probably not a fit**\n- **Grok Build Hackathon (Fri 18 Dec, 10:00, WU Library & Learning Center):** It's a daytime event.\n- **BIZtrain \"Agentic Software Development\" (from 16 Dec):** This is a two-day professional workshop, so it's likely well over €10.\n- **Lovable hackathon at WU (11 Dec) and SAII Talks (3 Dec):** Both have already happened.\n\n**Where to find sign-up links**\n- [AI events in Vienna on allai.events](https://allai.events/events/city/vienna)\n- [AI events in Wien on allai.events](https://allai.events/events/city/wien)\n- [AI:AT events](https://ai-at.eu/en/events/)\n- [AI events in Vienna on hackevents.net](https://www.hackevents.net/at/cities/vienna/topics/ai-ml)\n- [Tech events for students in Austria](https://www.hackevents.net/at/for/students)\n\nThe listings sometimes contradict each other on dates. Because of that, confirm the date, time and price on the Meetup or Luma registration page. Many university AI societies, such as AI Society Vienna at WU, also post free events on Instagram or LinkedIn.\n\nMid-to-late December is a quiet period because of the holidays and exams. Events will thin out after about 18 December, and January usually has more.\n\nSources:\n- [AI Society Vienna x Lovable Hackathon (allevents.in)](https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108)\n- [SAII Talks: AI in Practice](https://allai.events/event/saii-talks-ai-in-practice)\n- [AI Events in Wien 2026–2027](https://allai.events/events/city/wien)\n- [AI Events in Vienna 2026–2027](https://allai.events/events/city/vienna)\n- [AI Events & Meetups in Austria](https://ai-at.eu/en/events/)\n- [40 AI events in Vienna (2026)](https://www.hackevents.net/at/cities/vienna/topics/ai-ml)\n- [25 tech events for students in Austria (2026)](https://www.hackevents.net/at/for/students)",
+ "citations": [
+  {
+   "url": "https://allai.events/events/city/vienna",
+   "title": "AI events in Vienna on allai.events"
+  },
+  {
+   "url": "https://allai.events/events/city/wien",
+   "title": "AI events in Wien on allai.events"
+  },
+  {
+   "url": "https://ai-at.eu/en/events/",
+   "title": "AI:AT events"
+  },
+  {
+   "url": "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "title": "AI events in Vienna on hackevents.net"
+  },
+  {
+   "url": "https://www.hackevents.net/at/for/students",
+   "title": "Tech events for students in Austria"
+  },
+  {
+   "url": "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "title": "AI Society Vienna x Lovable Hackathon (allevents.in)"
+  },
+  {
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "title": "SAII Talks: AI in Practice"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6083,
+  "output_tokens": 1467,
+  "cost_usd": 0.050314700000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI workshop talk students Vienna December 2026 free registration",
+   "Vienna AI meetup event December 2026 students evening"
+  ],
+  "search_result_urls": [
+   "https://www.hackevents.net/at/for/students",
+   "https://en.wikipedia.org/wiki/University_of_Applied_Sciences_Technikum_Wien",
+   "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+   "https://foundercal.com/events/fair-ai-impact-summit-wu-wien-317379969",
+   "https://en.wikipedia.org/wiki/University_of_Vienna",
+   "https://allai.events/event/saii-talks-ai-in-practice",
+   "https://allai.events/events/city/wien",
+   "https://allai.events/events/austria/vienna",
+   "https://allai.events/events/city/vienna",
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://mybzz.com/business-events/r4oex2",
+   "https://oazis.app/en/event/build-the-future-of-learning-ai-society-vienna-x-lovable",
+   "https://ai-at.eu/en/events/",
+   "https://ai-at.eu/en/trainings/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

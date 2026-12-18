@@ -1,0 +1,455 @@
+{
+ "answer_id": "a-claude-cli-p30-r1",
+ "prompt_id": "p30",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is a WU (Vienna University of Economics and Business) student club. It runs workshops, speaker nights and community projects, so it's probably the closest fit for a co-hosted evening",
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "source": "bulleted",
+   "offset": 281,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 360,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna University of Economics",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is a WU (Vienna University of Economics and Business) student club. It runs workshops, speaker nights and community projects, so it's probably the closest fit for a co-hosted evening",
+   "url": null,
+   "source": "prose",
+   "offset": 364,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "START Vienna",
+   "entity_id": "e15",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "START Vienna is a student-run non-profit that connects students from several Vienna universities with startups and companies. It runs hackathons with prize pools over €10,000, so its main events are p",
+   "url": "https://www.meetup.com/start-vienna/",
+   "source": "bulleted",
+   "offset": 608,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HTU",
+   "entity_id": "e37",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "HTU (TU Wien's student union) and BEST (a European network for technology students) are the general student bodies at TU Wien. They weren't listed as AI-focused, but they can point you to the right pe",
+   "url": "https://www.tuwien.at/en/community",
+   "source": "bulleted",
+   "offset": 945,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 955,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Informatics",
+   "entity_id": "e45",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics runs institutional AI events, such as an AI Festival in December 2025 and the EULiST Codex Community Build in November 2026. Contact the faculty or career-services side about being",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1263,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Festival",
+   "entity_id": "e364",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Festival",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1330,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EULiST Codex Community Build",
+   "entity_id": "e157",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "TU Wien Informatics runs institutional AI events, such as an AI Festival in December 2025 and the EULiST Codex Community Build in November 2026. Contact the faculty or career-services side about being",
+   "url": "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "source": "bulleted",
+   "offset": 1367,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI Engineering Meetup",
+   "entity_id": "e26",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Vienna AI Engineering Meetup is hosted and sponsored by local companies. Hosting or sponsoring an evening there is a low-cost way to be seen, though the audience is mostly professionals.",
+   "url": "https://www.meetup.com/vienna-ai-engineering/events/313419529",
+   "source": "bulleted",
+   "offset": 1637,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Tinkerers Vienna",
+   "entity_id": "e14",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "AI Tinkerers Vienna has sponsorship tiers aimed at large partners. The global tier starts at $100k per quarter, so it's likely out of reach. Local meetups may still take smaller sponsors, so ask them ",
+   "url": "https://vienna.aitinkerers.org/sponsors",
+   "source": "bulleted",
+   "offset": 1895,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "OpenAI Vienna",
+   "entity_id": "e53",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna and Vienna AI are Meetup communities that may welcome a co-host.",
+   "url": "https://www.meetup.com/openai-vienna",
+   "source": "bulleted",
+   "offset": 2154,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "OpenAI Vienna and Vienna AI are Meetup communities that may welcome a co-host.",
+   "url": "https://www.meetup.com/vienna-ai/",
+   "source": "bulleted",
+   "offset": 2218,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HACK_002",
+   "entity_id": "e413",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Luma's Vienna AI listings show who is running AI events right now, including hackathons like HACK_002. They're a good way to find organisers to approach.",
+   "url": "https://luma.com/1ka4b1nm",
+   "source": "bulleted",
+   "offset": 2458,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 14,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 281,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.meetup.com/start-vienna/",
+  "https://www.tuwien.at/en/community",
+  "https://www.tuwien.at/en/partnerships/eulist/opportunities-and-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+  "https://www.meetup.com/vienna-ai-engineering/events/313419529",
+  "https://vienna.aitinkerers.org/sponsors",
+  "https://www.meetup.com/openai-vienna",
+  "https://www.meetup.com/vienna-ai/",
+  "https://luma.com/discover/vienna/ai",
+  "https://luma.com/1ka4b1nm"
+ ],
+ "cited_domains": [
+  "wu.ac.at",
+  "meetup.com",
+  "tuwien.at",
+  "vienna.aitinkerers.org",
+  "luma.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "That",
+   80
+  ],
+  [
+   "Here",
+   186
+  ],
+  [
+   "Student-run",
+   260
+  ],
+  [
+   "AI Society Vienna",
+   286
+  ],
+  [
+   "WU",
+   360
+  ],
+  [
+   "Vienna University of Economics",
+   364
+  ],
+  [
+   "Business",
+   399
+  ],
+  [
+   "It",
+   423
+  ],
+  [
+   "It",
+   539
+  ],
+  [
+   "WU-only",
+   545
+  ],
+  [
+   "START Vienna",
+   613
+  ],
+  [
+   "Vienna",
+   731
+  ],
+  [
+   "It",
+   780
+  ],
+  [
+   "A",
+   882
+  ],
+  [
+   "HTU",
+   950
+  ],
+  [
+   "TU Wien",
+   955
+  ],
+  [
+   "BEST",
+   1025
+  ],
+  [
+   "European",
+   1035
+  ],
+  [
+   "TU Wien",
+   1111
+  ],
+  [
+   "They",
+   1120
+  ],
+  [
+   "AI-focused",
+   1143
+  ],
+  [
+   "University",
+   1229
+  ],
+  [
+   "TU Wien Informatics",
+   1267
+  ],
+  [
+   "AI",
+   1308
+  ],
+  [
+   "AI Festival",
+   1330
+  ],
+  [
+   "December",
+   1345
+  ],
+  [
+   "EULiST Codex Community Build",
+   1368
+  ],
+  [
+   "November",
+   1549
+  ],
+  [
+   "Contact",
+   1564
+  ],
+  [
+   "Vienna AI Engineering Meetup",
+   1642
+  ],
+  [
+   "Hosting",
+   1781
+  ],
+  [
+   "AI Tinkerers Vienna",
+   1900
+  ],
+  [
+   "The",
+   2011
+  ],
+  [
+   "Local",
+   2085
+  ],
+  [
+   "OpenAI Vienna",
+   2159
+  ],
+  [
+   "Vienna AI",
+   2221
+  ],
+  [
+   "Meetup",
+   2273
+  ],
+  [
+   "Luma's Vienna AI",
+   2325
+  ],
+  [
+   "AI",
+   2411
+  ],
+  [
+   "HACK_002",
+   2459
+  ],
+  [
+   "They're",
+   2497
+  ],
+  [
+   "Tips",
+   2551
+  ],
+  [
+   "Offer",
+   2577
+  ],
+  [
+   "Q&A",
+   2684
+  ],
+  [
+   "Ask",
+   2710
+  ],
+  [
+   "Room",
+   2777
+  ],
+  [
+   "Offer",
+   2862
+  ],
+  [
+   "Students",
+   2942
+  ],
+  [
+   "Plan",
+   2994
+  ],
+  [
+   "January",
+   3020
+  ],
+  [
+   "February",
+   3038
+  ],
+  [
+   "March",
+   3080
+  ],
+  [
+   "April",
+   3089
+  ],
+  [
+   "October",
+   3098
+  ],
+  [
+   "November",
+   3109
+  ],
+  [
+   "Most",
+   3138
+  ],
+  [
+   "I",
+   3262
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna is a WU (Vienna University of Economics and Business) student club. It runs workshops, speaker nights and community projects, so it's probably the closest fit for a co-hosted evening. It is WU-only, so you'd reach busine",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

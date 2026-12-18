@@ -1,0 +1,1415 @@
+{
+ "answer_id": "a-gemini-p31-r1",
+ "prompt_id": "p31",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Große Bildungshäuser & Akademien",
+   "entity_id": "e745",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Große Bildungshäuser & Akademien (sehr stark bei Recht, DSGVO & Nachweisen):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 596,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "ChatGPT",
+   "url": null,
+   "source": "known_entity",
+   "offset": 818,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 826,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datenschutz",
+   "entity_id": "e167",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Datenschutz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 877,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Führerschein",
+   "entity_id": "e127",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "KI-Führerschein",
+   "url": null,
+   "source": "known_entity",
+   "offset": 966,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e39",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "BFI Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1346,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ETC",
+   "entity_id": "e72",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ETC",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1500,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MYDEA",
+   "entity_id": "e65",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "MYDEA",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2145,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Aufteilung in 2–3 Praxisgruppen",
+   "entity_id": "e746",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Aufteilung in 2–3 Praxisgruppen (je ca. 12–15 Personen): Idealerweise nach Tätigkeitsfeld gebündelt – z. B. *Gruppe A: Verwaltung, HR, Assistenz & Finanzen*, *Gruppe B: Vertrieb, Marketing & Kundenser",
+   "url": null,
+   "source": "numbered",
+   "offset": 2549,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "HR",
+   "entity_id": "e747",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Aufteilung in 2–3 Praxisgruppen (je ca. 12–15 Personen): Idealerweise nach Tätigkeitsfeld gebündelt – z. B. *Gruppe A: Verwaltung, HR, Assistenz & Finanzen*, *Gruppe B: Vertrieb, Marketing & Kundenser",
+   "url": null,
+   "source": "prose",
+   "offset": 2687,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Assistenz & Finanzen",
+   "entity_id": "e748",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Aufteilung in 2–3 Praxisgruppen (je ca. 12–15 Personen): Idealerweise nach Tätigkeitsfeld gebündelt – z. B. *Gruppe A: Verwaltung, HR, Assistenz & Finanzen*, *Gruppe B: Vertrieb, Marketing & Kundenser",
+   "url": null,
+   "source": "prose",
+   "offset": 2691,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Tools",
+   "entity_id": "e128",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "KI-Tools",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3472,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lizenz-Unterschiede",
+   "entity_id": "e749",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Lizenz-Unterschiede: Erklärung, warum geschäftliche Daten nur in Business-/Enterprise-Versionen mit Auftragsverarbeitungsvertrag (z. B. Microsoft 365 Copilot oder ChatGPT Team/Enterprise ohne Modell-T",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3622,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT Team",
+   "entity_id": "e482",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "ChatGPT Team",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3791,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3804,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EU AI Act & Arbeitsrecht",
+   "entity_id": "e750",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "EU AI Act & Arbeitsrecht: Erfüllung und schriftliche Bestätigung der Schulungspflicht (Art. 4 EU AI Act), Transparenzregeln sowie HR-spezifische Grenzen (keine unkontrollierte automatisierte Entscheid",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3862,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Greifbares Ergebnis",
+   "entity_id": "e751",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Greifbares Ergebnis: Eine kurze, alltagstaugliche 1- bis 2-seitige KI-Nutzungsrichtlinie für Ihr Team am Ende des Workshops.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4109,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AMS Wien",
+   "entity_id": "e752",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "waff (Wiener Arbeitnehmer\\*innen Förderungsfonds): Unterstützt Wiener KMU u. a. über die Schiene *„Innovation und Beschäftigung“* (wenn die Schulung Teil eines breiteren KI-/Digitalisierungsvorhabens ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4930,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wirtschaftsagentur Wien",
+   "entity_id": "e31",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Wirtschaftsagentur Wien (Förderung „Digitalisierung“): Bezuschusst Digitalisierungsprojekte inkl. externer Beratung und Mitarbeiterschulungen (bis zu 50 %; allerdings erst ab einer Mindestprojektgröße",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4944,
+   "alt_names": [
+    "Förderung „Digitalisierung“"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "FFG Skills Scheck",
+   "entity_id": "e111",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "FFG Skills Scheck: Fördert bis zu 50 % (max. 5.000 €) der Weiterbildungskosten zur digitalen Transformation für bis zu 5 Personen – ideal, falls Sie zunächst ein kleines Kernteam („KI-Champions“ / HR ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5244,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ARS Akademie",
+   "entity_id": "e38",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Nächster Schritt: Holen Sie am besten 2–3 Vergleichsangebote ein (z. B. ein klassisches Haus wie WIFI Wien oder ARS Akademie sowie einen spezialisierten Wiener KMU-Workshop-Anbieter) und klären Sie im",
+   "url": null,
+   "source": "prose",
+   "offset": 5612,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz nach Art",
+   "entity_id": "e744",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Für ein Wiener KMU mit 40 Beschäftigten ist ein maßgeschneidertes Inhouse-Training in kleineren Gruppen (statt eines allgemeinen Online-Kurses) der effektivste Weg. So wird genau an Ihren Tools und Al",
+   "url": null,
+   "source": "prose",
+   "offset": 271,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Kompetenz",
+   "entity_id": "e178",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "KI-Kompetenz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 273,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Art",
+   "entity_id": "e476",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Art",
+   "url": null,
+   "source": "known_entity",
+   "offset": 291,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 25,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 596,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Wiener KMU",
+   8
+  ],
+  [
+   "Beschäftigten",
+   26
+  ],
+  [
+   "Inhouse-Training",
+   68
+  ],
+  [
+   "Gruppen",
+   100
+  ],
+  [
+   "Online-Kurses",
+   133
+  ],
+  [
+   "Weg",
+   164
+  ],
+  [
+   "So",
+   169
+  ],
+  [
+   "Ihren Tools",
+   186
+  ],
+  [
+   "Alltagsaufgaben",
+   202
+  ],
+  [
+   "Sie",
+   229
+  ],
+  [
+   "Pflicht",
+   259
+  ],
+  [
+   "KI-Kompetenz",
+   273
+  ],
+  [
+   "Art",
+   291
+  ],
+  [
+   "EU AI Act",
+   302
+  ],
+  [
+   "Schulungsnachweis",
+   321
+  ],
+  [
+   "Dokumentation",
+   347
+  ],
+  [
+   "Konkrete Anlaufstellen & Anbieter",
+   376
+  ],
+  [
+   "Wien\n\nJe",
+   413
+  ],
+  [
+   "Sie",
+   434
+  ],
+  [
+   "Bildungshaus",
+   459
+  ],
+  [
+   "Rechtsfokus",
+   484
+  ],
+  [
+   "KMU-Workshop-Anbieter",
+   523
+  ],
+  [
+   "Wien",
+   568
+  ],
+  [
+   "Adressen",
+   582
+  ],
+  [
+   "Große Bildungshäuser & Akademien",
+   600
+  ],
+  [
+   "Recht",
+   649
+  ],
+  [
+   "DSGVO & Nachweisen",
+   656
+  ],
+  [
+   "WIFI Wien",
+   685
+  ],
+  [
+   "Firmen-Intern-Trainings",
+   696
+  ],
+  [
+   "Management Forum",
+   722
+  ],
+  [
+   "Bietet",
+   743
+  ],
+  [
+   "Inhouse-Workshops",
+   767
+  ],
+  [
+   "Ort",
+   790
+  ],
+  [
+   "Wien",
+   797
+  ],
+  [
+   "ChatGPT",
+   818
+  ],
+  [
+   "Copilot",
+   826
+  ],
+  [
+   "Module",
+   847
+  ],
+  [
+   "KI-Kompetenz",
+   860
+  ],
+  [
+   "Datenschutz",
+   877
+  ],
+  [
+   "DSGVO",
+   892
+  ],
+  [
+   "EU AI Act",
+   899
+  ],
+  [
+   "Datenschutz-Folgenabschätzung",
+   910
+  ],
+  [
+   "KI-Führerschein",
+   966
+  ],
+  [
+   "ARS Akademie",
+   991
+  ],
+  [
+   "Wien",
+   1005
+  ],
+  [
+   "Spezialisiert",
+   1014
+  ],
+  [
+   "Verbindung",
+   1036
+  ],
+  [
+   "Praxis",
+   1051
+  ],
+  [
+   "Recht",
+   1062
+  ],
+  [
+   "Compliance",
+   1068
+  ],
+  [
+   "Inhouse-Trainings",
+   1080
+  ],
+  [
+   "Expertinnen",
+   1109
+  ],
+  [
+   "Experten",
+   1125
+  ],
+  [
+   "IT-Recht",
+   1138
+  ],
+  [
+   "Datenschutz",
+   1148
+  ],
+  [
+   "KI-Praxis",
+   1164
+  ],
+  [
+   "Themen",
+   1218
+  ],
+  [
+   "B",
+   1229
+  ],
+  [
+   "HR",
+   1232
+  ],
+  [
+   "Recruiting",
+   1235
+  ],
+  [
+   "Entscheidungen",
+   1262
+  ],
+  [
+   "Betriebsrat",
+   1283
+  ],
+  [
+   "Erstellung",
+   1304
+  ],
+  [
+   "KI-Richtlinien",
+   1324
+  ],
+  [
+   "BFI Wien",
+   1346
+  ],
+  [
+   "Bietet",
+   1358
+  ],
+  [
+   "Firmenkundenservice",
+   1374
+  ],
+  [
+   "Digitalisierungs",
+   1415
+  ],
+  [
+   "KI-Schulungen",
+   1437
+  ],
+  [
+   "Fokus",
+   1455
+  ],
+  [
+   "Praxisprozesse",
+   1478
+  ],
+  [
+   "ETC",
+   1500
+  ],
+  [
+   "Education Training Center",
+   1506
+  ],
+  [
+   "Wien",
+   1533
+  ],
+  [
+   "Besonders",
+   1542
+  ],
+  [
+   "Ihr Unternehmen",
+   1573
+  ],
+  [
+   "Microsoft",
+   1601
+  ],
+  [
+   "Copilot",
+   1615
+  ],
+  [
+   "IT-Security",
+   1646
+  ],
+  [
+   "Governance-Fragen",
+   1663
+  ],
+  [
+   "Spezialisierte KI-Trainer & KMU-Beratungen",
+   1703
+  ],
+  [
+   "Wien",
+   1749
+  ],
+  [
+   "Praxis",
+   1766
+  ],
+  [
+   "Prompting-Fokus",
+   1776
+  ],
+  [
+   "In Wien",
+   1800
+  ],
+  [
+   "KMU-Anbieter",
+   1842
+  ],
+  [
+   "Halbtages",
+   1869
+  ],
+  [
+   "Tagesworkshops",
+   1885
+  ],
+  [
+   "Ihren",
+   1910
+  ],
+  [
+   "Arbeitsabläufen",
+   1923
+  ],
+  [
+   "Vorlage",
+   1968
+  ],
+  [
+   "Ihre",
+   1980
+  ],
+  [
+   "KI-Policy",
+   1995
+  ],
+  [
+   "Teilnehmerzertifikate",
+   2013
+  ],
+  [
+   "EU AI Act",
+   2043
+  ],
+  [
+   "B",
+   2069
+  ],
+  [
+   "Akademie",
+   2078
+  ],
+  [
+   "KI",
+   2091
+  ],
+  [
+   "Digitalisierung",
+   2098
+  ],
+  [
+   "Wien",
+   2117
+  ],
+  [
+   "AI Workshop",
+   2128
+  ],
+  [
+   "MYDEA",
+   2145
+  ],
+  [
+   "Kompass Consulting",
+   2156
+  ],
+  [
+   "Solutionbox",
+   2180
+  ],
+  [
+   "KI Schmiede",
+   2197
+  ],
+  [
+   "IT-Partner",
+   2216
+  ],
+  [
+   "Cyberatelier",
+   2233
+  ],
+  [
+   "Consult",
+   2255
+  ],
+  [
+   "Microsoft-SharePoint-Berechtigungen",
+   2301
+  ],
+  [
+   "Empfohlenes Format",
+   2374
+  ],
+  [
+   "Beschäftigte",
+   2400
+  ],
+  [
+   "Personen",
+   2417
+  ],
+  [
+   "Workshop",
+   2448
+  ],
+  [
+   "Frontalvorträgen",
+   2477
+  ],
+  [
+   "Besser",
+   2495
+  ],
+  [
+   "Unternehmensgröße",
+   2529
+  ],
+  [
+   "Aufteilung",
+   2554
+  ],
+  [
+   "Praxisgruppen",
+   2572
+  ],
+  [
+   "Personen",
+   2600
+  ],
+  [
+   "Idealerweise",
+   2613
+  ],
+  [
+   "Tätigkeitsfeld",
+   2631
+  ],
+  [
+   "B",
+   2661
+  ],
+  [
+   "Gruppe A",
+   2665
+  ],
+  [
+   "Verwaltung",
+   2675
+  ],
+  [
+   "HR",
+   2687
+  ],
+  [
+   "Assistenz & Finanzen",
+   2691
+  ],
+  [
+   "Gruppe B",
+   2715
+  ],
+  [
+   "Vertrieb",
+   2725
+  ],
+  [
+   "Marketing & Kundenservice",
+   2735
+  ],
+  [
+   "Gruppe C",
+   2764
+  ],
+  [
+   "Fachabteilungen",
+   2774
+  ],
+  [
+   "Projektarbeit",
+   2790
+  ],
+  [
+   "Vorab-Abfrage",
+   2811
+  ],
+  [
+   "Alltagsbeispiele",
+   2832
+  ],
+  [
+   "Sammeln Sie",
+   2852
+  ],
+  [
+   "Training",
+   2872
+  ],
+  [
+   "Bereich",
+   2885
+  ],
+  [
+   "Aufgaben",
+   2906
+  ],
+  [
+   "B",
+   2919
+  ],
+  [
+   "HR",
+   2925
+  ],
+  [
+   "Stelleninserate",
+   2929
+  ],
+  [
+   "Bewerberkommunikation",
+   2956
+  ],
+  [
+   "Einarbeitungspläne",
+   2993
+  ],
+  [
+   "Büro",
+   3026
+  ],
+  [
+   "Besprechungsprotokolle",
+   3032
+  ],
+  [
+   "E-Mail-Entwürfe",
+   3056
+  ],
+  [
+   "Excel",
+   3073
+  ],
+  [
+   "Textzusammenfassungen",
+   3080
+  ],
+  [
+   "Kurzes Briefing",
+   3109
+  ],
+  [
+   "Geschäftsführung & Führungskräfte",
+   3129
+  ],
+  [
+   "Min",
+   3170
+  ],
+  [
+   "Fokus",
+   3179
+  ],
+  [
+   "Tool-Lizenzen",
+   3189
+  ],
+  [
+   "Haftung",
+   3204
+  ],
+  [
+   "Risikoklassen",
+   3213
+  ],
+  [
+   "EU AI Act",
+   3236
+  ],
+  [
+   "Freigabeprozess",
+   3250
+  ],
+  [
+   "Was",
+   3280
+  ],
+  [
+   "Briefing",
+   3287
+  ],
+  [
+   "Anbieter",
+   3303
+  ],
+  [
+   "Datenschutz & Praxis",
+   3327
+  ],
+  [
+   "Achten Sie",
+   3350
+  ],
+  [
+   "Angeboten",
+   3365
+  ],
+  [
+   "Punkte",
+   3394
+  ],
+  [
+   "Klare",
+   3426
+  ],
+  [
+   "Rote Linien",
+   3433
+  ],
+  [
+   "DSGVO",
+   3451
+  ],
+  [
+   "Was",
+   3460
+  ],
+  [
+   "KI-Tools",
+   3472
+  ],
+  [
+   "Kundendaten",
+   3538
+  ],
+  [
+   "Bewerbungsunterlagen",
+   3551
+  ],
+  [
+   "Gehaltsdaten",
+   3577
+  ],
+  [
+   "Consumer-Konten",
+   3604
+  ],
+  [
+   "Lizenz-Unterschiede",
+   3626
+  ],
+  [
+   "Erklärung",
+   3649
+  ],
+  [
+   "Daten",
+   3680
+  ],
+  [
+   "Business",
+   3693
+  ],
+  [
+   "Enterprise-Versionen",
+   3703
+  ],
+  [
+   "Auftragsverarbeitungsvertrag",
+   3728
+  ],
+  [
+   "B",
+   3761
+  ],
+  [
+   "Microsoft",
+   3764
+  ],
+  [
+   "Copilot",
+   3778
+  ],
+  [
+   "ChatGPT Team",
+   3791
+  ],
+  [
+   "Enterprise",
+   3804
+  ],
+  [
+   "Modell-Training",
+   3820
+  ],
+  [
+   "Ihren Daten",
+   3840
+  ],
+  [
+   "EU AI Act & Arbeitsrecht",
+   3866
+  ],
+  [
+   "Erfüllung",
+   3894
+  ],
+  [
+   "Bestätigung der Schulungspflicht",
+   3921
+  ],
+  [
+   "Art",
+   3955
+  ],
+  [
+   "EU AI Act",
+   3962
+  ],
+  [
+   "Transparenzregeln",
+   3974
+  ],
+  [
+   "HR-spezifische Grenzen",
+   3998
+  ],
+  [
+   "Entscheidung",
+   4059
+  ],
+  [
+   "Bewerbungen",
+   4076
+  ],
+  [
+   "Art",
+   4093
+  ],
+  [
+   "DSGVO",
+   4101
+  ],
+  [
+   "Greifbares Ergebnis",
+   4113
+  ],
+  [
+   "Eine",
+   4136
+  ],
+  [
+   "KI-Nutzungsrichtlinie",
+   4184
+  ],
+  [
+   "Ihr Team",
+   4212
+  ],
+  [
+   "Ende",
+   4224
+  ],
+  [
+   "Workshops",
+   4233
+  ],
+  [
+   "Fördermöglichkeiten",
+   4257
+  ],
+  [
+   "Wien",
+   4280
+  ],
+  [
+   "Da",
+   4293
+  ],
+  [
+   "Bundesprogramm",
+   4308
+  ],
+  [
+   "KMU.DIGITAL",
+   4324
+  ],
+  [
+   "Wiener Betriebe",
+   4397
+  ],
+  [
+   "Blick",
+   4423
+  ],
+  [
+   "Stellen",
+   4442
+  ],
+  [
+   "Konditionen",
+   4451
+  ],
+  [
+   "Einreichfristen",
+   4476
+  ],
+  [
+   "Buchung",
+   4496
+  ],
+  [
+   "Wiener Arbeitnehmer",
+   4533
+  ],
+  [
+   "Förderungsfonds",
+   4560
+  ],
+  [
+   "Unterstützt Wiener KMU",
+   4580
+  ],
+  [
+   "Schiene",
+   4618
+  ],
+  [
+   "Innovation",
+   4628
+  ],
+  [
+   "Beschäftigung",
+   4643
+  ],
+  [
+   "Schulung Teil",
+   4669
+  ],
+  [
+   "KI",
+   4699
+  ],
+  [
+   "Digitalisierungsvorhabens",
+   4703
+  ],
+  [
+   "Beschäftigte",
+   4740
+  ],
+  [
+   "Hauptwohnsitz",
+   4757
+  ],
+  [
+   "Wien",
+   4774
+  ],
+  [
+   "Bildungskonto",
+   4795
+  ],
+  [
+   "Schwerpunkt Digitalisierung",
+   4812
+  ],
+  [
+   "KI",
+   4840
+  ],
+  [
+   "Für",
+   4845
+  ],
+  [
+   "Qualifizierungen",
+   4877
+  ],
+  [
+   "Kooperationen",
+   4908
+  ],
+  [
+   "AMS Wien",
+   4932
+  ],
+  [
+   "Wirtschaftsagentur Wien",
+   4948
+  ],
+  [
+   "Förderung",
+   4973
+  ],
+  [
+   "Digitalisierung",
+   4984
+  ],
+  [
+   "Bezuschusst Digitalisierungsprojekte",
+   5005
+  ],
+  [
+   "Beratung",
+   5057
+  ],
+  [
+   "Mitarbeiterschulungen",
+   5070
+  ],
+  [
+   "Mindestprojektgröße",
+   5131
+  ],
+  [
+   "Sie Tool-Einführung",
+   5191
+  ],
+  [
+   "Beratung",
+   5212
+  ],
+  [
+   "Training",
+   5225
+  ],
+  [
+   "FFG Skills Scheck",
+   5248
+  ],
+  [
+   "Fördert",
+   5269
+  ],
+  [
+   "Weiterbildungskosten",
+   5308
+  ],
+  [
+   "Transformation",
+   5343
+  ],
+  [
+   "Personen",
+   5371
+  ],
+  [
+   "Sie",
+   5395
+  ],
+  [
+   "Kernteam",
+   5420
+  ],
+  [
+   "KI-Champions",
+   5431
+  ],
+  [
+   "HR",
+   5447
+  ],
+  [
+   "Leitung",
+   5452
+  ],
+  [
+   "Nächster Schritt",
+   5494
+  ],
+  [
+   "Holen Sie",
+   5514
+  ],
+  [
+   "Vergleichsangebote",
+   5538
+  ],
+  [
+   "B",
+   5565
+  ],
+  [
+   "Haus",
+   5584
+  ],
+  [
+   "WIFI Wien",
+   5595
+  ],
+  [
+   "ARS Akademie",
+   5614
+  ],
+  [
+   "Wiener KMU-Workshop-Anbieter",
+   5657
+  ],
+  [
+   "Sie",
+   5698
+  ],
+  [
+   "Erstgespräch",
+   5717
+  ],
+  [
+   "KI-Tools",
+   5744
+  ],
+  [
+   "Lizenzen",
+   5758
+  ],
+  [
+   "B",
+   5771
+  ],
+  [
+   "Microsoft",
+   5774
+  ],
+  [
+   "ChatGPT",
+   5793
+  ],
+  [
+   "Ihnen",
+   5806
+  ],
+  [
+   "Haus",
+   5815
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

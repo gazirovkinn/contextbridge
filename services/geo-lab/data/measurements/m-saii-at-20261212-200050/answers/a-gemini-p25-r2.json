@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p25-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p25",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:49:47+00:00",
+ "seconds": 92.663,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich schreibe gerade meine Bachelorarbeit und will KI-Tools für Literaturrecherche und Datenanalyse sinnvoll nutzen. Gibt es in Wien praktische Workshops für Studierende, die höchstens 30 € kosten?",
+ "raw_text": "Ja – in Wien gibt es mehrere praxisnahe Workshops für Studierende, die **kostenlos (0 €)** oder **deutlich unter 30 €** sind. Besonders für **Literaturrecherche und wissenschaftliches Arbeiten mit KI** ist das Angebot sehr gut; bei **KI-gestützter Datenanalyse** musst du etwas gezielter über Hochschul- bzw. Software-Angebote gehen.\n\n---\n\n### 1. Hochschulübergreifend (für alle in Wien zugänglich, 0 € – 6,50 €)\n\n* **Österreichische Nationalbibliothek (ÖNB): „KI-Tools in der Recherche“**\n  * **Preis:** **5,50 €** für Studierende (bis 27 Jahre) sowie bei Online-Teilnahme (regulär Präsenz: 6,50 €); kürzere Formate im Rahmen der „ÖNB Wissensbissen“ sind teils kostenlos.\n  * **Inhalt:** Praxisnaher Überblick über aktuelle KI-Tools und KI-gestützte Systeme für die Recherche inklusive Mehrwert, Grenzen und Risiken. Anmeldung über den ÖNB-Ticketshop (meist bis 2 Tage vor dem Termin).\n* **Universitätsbibliothek Wien – „ub:skills Workshop Weeks“ (`urise.univie.ac.at`)**\n  * **Preis:** **0 €**\n  * **Inhalt:** Module zu *AI Literacy*, z. B. *„KI-Literaturrecherche Tools“* (Elicit, ResearchRabbit, Connected Papers, Semantic Scholar), *„KI, aber wie – Effektiv prompten und recherchieren?“*, Zotero, Quellenprüfung, Halluzinationen und korrektes Zitieren.\n  * **Für Externe:** Über die Plattform **u:rise** kannst du auch ein **Gastkonto** anlegen, um öffentlich freigegebene Kurse zu buchen (Plätze für Externe hängen von der Auslastung ab; Rückfragen an `schulungen.ub@univie.ac.at`).\n* **Initiative „Digital Überall“ (`digitalaustria.gv.at`)**\n  * **Preis:** **0 €** (bundesgeförderte Präsenz-Workshops in verschiedenen Wiener Bezirken)\n  * **Inhalt:** Ca. 3-stündige Einsteiger-Workshops zu Prompting, Recherche, Text-/Bildanalyse und Datenschutz. Gut für allgemeine KI-Praxis, aber nicht speziell auf akademisches Zitieren zugeschnitten.\n* **VHS Wien (regulär teils > 30 €, mit AK-Förderung oft 0 €)**\n  * **Preis:** Kompakte Einstiegskurse liegen regulär oft etwas über deinem Limit (z. B. *„Was ist Künstliche Intelligenz? Eine Einführung“* ca. **37 €**, *„KI zum Ausprobieren“* oft ca. **50 €**, einzelne Formate ab ca. **27 €**).\n  * **Spartipp:** Wenn du neben dem Studium arbeitest und AK-Mitglied bist, deckt der **AK-Bildungsgutschein / AK Digi-Bonus** (auf `vhs.at/ak` filterbar) die Kurskosten häufig komplett ab.\n\n---\n\n### 2. Direkt an deiner Wiener Hochschule (für Inskribierte meist 0 €)\n\nWenn du an einer der folgenden Hochschulen studierst, findest du dort die passendsten Workshops für die Bachelorarbeit – inklusive Datenanalyse:\n\n* **Universität Wien (UB Wien, ZID & CTL):**\n  * *Literatur & Schreiben:* **ub:skills** (KI-Recherche & Zotero) sowie das **Center for Teaching and Learning (CTL)** (Kick-Off-Workshops für Bachelorarbeiten, Schreibmentoring und Einzelberatung inkl. reflektiertem KI-Einsatz).\n  * *Datenanalyse:* Über **u:rise** und den **ZID** gibt es kostenlose Webinare zur datenschutzkonformen Uni-KI (`u:ai`), Zugänge zu Selbstlernkursen für **MAXQDA** sowie über `u:find` Übungen zur **Datenanalyse mit R** oder Python. Zudem stellt die Uni Wien Leitfäden zu KI-Transkription (z. B. Whisper) und Auswertung bereit.\n* **WU Wien:**\n  * *Fit4Research* und Bibliothekskurse (z. B. *„Vom Thema zur Literatur – Suchstrategien, Quellen und KI“*, Zotero) sowie Formate wie *„Bachelorarbeit & Schreibwerkstatt“* (u. a. *„Texte überarbeiten – mit und ohne KI“*).\n* **TU Wien:**\n  * Schulungen der TU Wien Bibliothek, Initiativen zu *Data Literacy & AI Essentials* / *dataTUdiscovery*, Ansprechstelle für Forschungsdatenmanagement (`research.data@tuwien.ac.at`) sowie Zugang zu **Academic AI** über TU.it.\n* **MedUni Wien:**\n  * Bibliotheksworkshops wie *„Scientific Writing Hacks: Wissenschaftlich Schreiben mit KI“* (KI-Literatursuche, Vermeidung von Halluzinationen/Bias, Zotero, Zitieren).\n* **BOKU / FH Campus Wien / FHWien der WKW:**\n  * BOKU-Bibliothek bietet kostenlose Datenbank-Workshops (und Zugang zu *Scopus AI* / *Statista AI*); die FH Campus Wien hat über das Schreibzentrum (ZEWISS) Kurse wie *„KI im wissenschaftlichen Arbeitsprozess“*; die FHWien der WKW bietet Formate wie das „KI Café“ und interne Moodle-Module.\n\n---\n\n### 3. Speziell für Datenanalyse mit KI (wichtige Ergänzung)\n\nKommerzielle Seminare in Wien zum Thema *KI-gestützte Datenanalyse* richten sich meist an Berufstätige und kosten deutlich mehr als 30 €. Als Student*in kommst du so trotzdem kostenlos ans Ziel:\n1. **Software-Webinare (0 €):** Für qualitative Datenanalyse bietet z. B. die **MAXQDA Academy** regelmäßig kostenlose Live-Webinare an (auch zu integrierten KI-Funktionen wie *AI Assist*).\n2. **ÖH / Studienrichtungsvertretungen (0 € oder kleiner Unkostenbeitrag):** Viele Fachschaften veranstalten pro Semester eigene Crashkurse zu **R, Python oder SPSS** – schau auf den Kanälen deiner ÖH/Studienrichtungsvertretung nach.\n\n**Kurzer Praxis-Tipp für die Bachelorarbeit:** Kläre vor der Nutzung mit deiner Betreuungsperson ab, welche KI-Tools erlaubt sind und wie sie im Hilfsmittelverzeichnis dokumentiert werden müssen. Lade keine sensiblen Rohdaten (z. B. Interview-Transkripte) in beliebige öffentliche KI-Konten, sondern nutze – falls vorhanden – die geschützte KI-Umgebung deiner Hochschule (wie `u:ai` an der Uni Wien oder `Academic AI` an der TU Wien).",
+ "citations": [],
+ "usage": {
+  "input_tokens": 62464,
+  "output_tokens": 8277,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 90.757412,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de"
+}

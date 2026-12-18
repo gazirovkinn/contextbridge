@@ -1,0 +1,670 @@
+{
+ "answer_id": "a-gemini-p14-r1",
+ "prompt_id": "p14",
+ "engine": "gemini",
+ "parser_version": "b2-parser-0.3",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "30 per semester",
+   "entity_id": "e181",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "There is no single structured, step-by-step semester-long evening program in Vienna open to students that teaches hands-on AI tools progressively from basics upward for ≤ €30 per semester. Existing Vi",
+   "url": null,
+   "source": "prose",
+   "offset": 173,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (based at WU Vienna, open to students across all universities and non-technical fields)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 550,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Digital Überall",
+   "entity_id": "e40",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Digital Überall / KIPPPUNKT Workshops (Austrian Digital Skills Initiative / OeAD)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1292,
+   "alt_names": [
+    "KIPPPUNKT Workshops"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "BFI Wien",
+   "entity_id": "e16",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "BFI Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1488,
+   "alt_names": []
+  },
+  {
+   "name_raw": "NoCrastination",
+   "entity_id": "e37",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "NoCrastination – Beginner AI Evenings (nocrastination.app)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1981,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "University-Internal & Community Add-Ons",
+   "entity_id": "e182",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "3. University-Internal & Community Add-Ons (If Applicable)",
+   "url": null,
+   "source": "headings",
+   "offset": 2504,
+   "alt_names": [
+    "If Applicable"
+   ],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ZID",
+   "entity_id": "e92",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "ZID",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2808,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ÖH / Fakultätsvertretung",
+   "entity_id": "e183",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "If you are enrolled at Uni Wien: The u:rise portal (urise.univie.ac.at) offers free workshops on AI literacy and u:ai (Uni Wien's AI platform, which gives students free monthly usage credit), though Z",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2897,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "If you are enrolled at Uni Wien: The u:rise portal (urise.univie.ac.at) offers free workshops on AI literacy and u:ai (Uni Wien's AI platform, which gives students free monthly usage credit), though Z",
+   "url": null,
+   "source": "prose",
+   "offset": 2942,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e5",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "If you are enrolled at Uni Wien: The u:rise portal (urise.univie.ac.at) offers free workshops on AI literacy and u:ai (Uni Wien's AI platform, which gives students free monthly usage credit), though Z",
+   "url": null,
+   "source": "prose",
+   "offset": 2961,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "GDG Vienna",
+   "entity_id": "e41",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Community evening meetups (free, non-progressive): Groups like Vienna AI (Meetup) and GDG Vienna (gdg.community.dev/gdg-vienna) host free evening talks and occasional hands-on labs, though they skew d",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3109,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "PyLadies Vienna",
+   "entity_id": "e184",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "If you are open to learning Python coding instead of general AI tools: PyLadies Vienna (pyladies.at) runs a free, beginner-friendly semester-long weekly evening course (e.g., Tuesdays 18:00–20:00) for",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3397,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "VHS Wien",
+   "entity_id": "e8",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at) runs the closest formal evening progressive course (*„KI verstehen und nutzen – von den Grundlagen bis zur kreativen Anwendung“*, 4 evenings), as well as shorter evening intros (*„Wa",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3649,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK-Bildungsgutschein",
+   "entity_id": "e185",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at) runs the closest formal evening progressive course (*„KI verstehen und nutzen – von den Grundlagen bis zur kreativen Anwendung“*, 4 evenings), as well as shorter evening intros (*„Wa",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4173,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK Digi-Bonus",
+   "entity_id": "e186",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "VHS Wien (vhs.at) runs the closest formal evening progressive course (*„KI verstehen und nutzen – von den Grundlagen bis zur kreativen Anwendung“*, 4 evenings), as well as shorter evening intros (*„Wa",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4201,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Suggested Next Step",
+   "entity_id": "e187",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Suggested Next Step",
+   "url": null,
+   "source": "headings",
+   "offset": 4422,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AK",
+   "entity_id": "e149",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "AK",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4856,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://aisocietyvienna.tech",
+  "https://lu.ma/aisocietyvienna",
+  "https://workshops.digitalekompetenzen.gv.at/",
+  "https://www.nocrastination.app",
+  "https://urise.univie.ac.at",
+  "https://gdg.community.dev/gdg-vienna/",
+  "https://pyladies.at",
+  "https://www.vhs.at"
+ ],
+ "cited_domains": [
+  "aisocietyvienna.tech",
+  "lu.ma",
+  "workshops.digitalekompetenzen.gv.at",
+  "nocrastination.app",
+  "urise.univie.ac.at",
+  "gdg.community.dev",
+  "pyladies.at",
+  "vhs.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "There",
+   0
+  ],
+  [
+   "Vienna",
+   79
+  ],
+  [
+   "AI",
+   127
+  ],
+  [
+   "Existing Vienna",
+   197
+  ],
+  [
+   "The",
+   378
+  ],
+  [
+   "Vienna",
+   401
+  ],
+  [
+   "Best Student-Run Option",
+   485
+  ],
+  [
+   "Free",
+   510
+  ],
+  [
+   "Hands-On",
+   516
+  ],
+  [
+   "Evening",
+   526
+  ],
+  [
+   "Late Afternoon",
+   534
+  ],
+  [
+   "AI Society Vienna",
+   554
+  ],
+  [
+   "WU Vienna",
+   584
+  ],
+  [
+   "Cost",
+   668
+  ],
+  [
+   "Format & Timing",
+   768
+  ],
+  [
+   "Hosts",
+   787
+  ],
+  [
+   "AI",
+   802
+  ],
+  [
+   "LLM",
+   839
+  ],
+  [
+   "Gap",
+   1088
+  ],
+  [
+   "Events",
+   1095
+  ],
+  [
+   "Free Public Hands-On Workshops",
+   1225
+  ],
+  [
+   "Standalone",
+   1257
+  ],
+  [
+   "Limited Evening Slots",
+   1269
+  ],
+  [
+   "Digital Überall",
+   1296
+  ],
+  [
+   "KIPPPUNKT Workshops",
+   1314
+  ],
+  [
+   "Austrian Digital Skills Initiative",
+   1337
+  ],
+  [
+   "OeAD",
+   1374
+  ],
+  [
+   "Cost",
+   1386
+  ],
+  [
+   "Format & Timing",
+   1408
+  ],
+  [
+   "Vienna",
+   1457
+  ],
+  [
+   "BFI Wien",
+   1488
+  ],
+  [
+   "ABZ",
+   1498
+  ],
+  [
+   "AUSTRIA",
+   1503
+  ],
+  [
+   "AI",
+   1657
+  ],
+  [
+   "Search",
+   1665
+  ],
+  [
+   "Vienna",
+   1687
+  ],
+  [
+   "Gap",
+   1788
+  ],
+  [
+   "Most",
+   1795
+  ],
+  [
+   "NoCrastination",
+   1985
+  ],
+  [
+   "Beginner AI Evenings",
+   2002
+  ],
+  [
+   "Cost",
+   2086
+  ],
+  [
+   "AI Workshop for Beginners",
+   2141
+  ],
+  [
+   "Vienna",
+   2170
+  ],
+  [
+   "AI",
+   2182
+  ],
+  [
+   "BYO-laptop",
+   2248
+  ],
+  [
+   "Gap",
+   2282
+  ],
+  [
+   "Only",
+   2289
+  ],
+  [
+   "Follow-up",
+   2322
+  ],
+  [
+   "Build Nights",
+   2333
+  ],
+  [
+   "MU30",
+   2428
+  ],
+  [
+   "University-Internal & Community Add-Ons",
+   2511
+  ],
+  [
+   "If Applicable",
+   2552
+  ],
+  [
+   "If",
+   2571
+  ],
+  [
+   "Uni Wien",
+   2594
+  ],
+  [
+   "The",
+   2606
+  ],
+  [
+   "AI",
+   2704
+  ],
+  [
+   "Uni Wien's AI",
+   2728
+  ],
+  [
+   "ZID",
+   2808
+  ],
+  [
+   "Also",
+   2881
+  ],
+  [
+   "ÖH",
+   2899
+  ],
+  [
+   "Fakultätsvertretung",
+   2904
+  ],
+  [
+   "TU Wien",
+   2942
+  ],
+  [
+   "Uni Wien",
+   2951
+  ],
+  [
+   "WU",
+   2961
+  ],
+  [
+   "Community",
+   3017
+  ],
+  [
+   "Groups",
+   3070
+  ],
+  [
+   "Vienna AI",
+   3084
+  ],
+  [
+   "Meetup",
+   3097
+  ],
+  [
+   "GDG Vienna",
+   3111
+  ],
+  [
+   "If",
+   3324
+  ],
+  [
+   "Python",
+   3352
+  ],
+  [
+   "AI",
+   3385
+  ],
+  [
+   "PyLadies Vienna",
+   3399
+  ],
+  [
+   "Tuesdays",
+   3532
+  ],
+  [
+   "Why Structured Evening Courses Exceed",
+   3607
+  ],
+  [
+   "VHS Wien",
+   3653
+  ],
+  [
+   "KI",
+   3749
+  ],
+  [
+   "Grundlagen",
+   3783
+  ],
+  [
+   "Anwendung",
+   3812
+  ],
+  [
+   "Was",
+   3875
+  ],
+  [
+   "Künstliche Intelligenz",
+   3883
+  ],
+  [
+   "KI",
+   3915
+  ],
+  [
+   "Ausprobieren",
+   3922
+  ],
+  [
+   "VHS",
+   4031
+  ],
+  [
+   "Note",
+   4080
+  ],
+  [
+   "Arbeiterkammer Wien",
+   4128
+  ],
+  [
+   "AK-Bildungsgutschein",
+   4175
+  ],
+  [
+   "AK Digi-Bonus",
+   4203
+  ],
+  [
+   "WIFI Wien",
+   4241
+  ],
+  [
+   "BFI Wien",
+   4253
+  ],
+  [
+   "Digital Überall",
+   4392
+  ],
+  [
+   "Suggested Next Step\nIf",
+   4426
+  ],
+  [
+   "DIY",
+   4540
+  ],
+  [
+   "Join",
+   4556
+  ],
+  [
+   "AI Society Vienna",
+   4563
+  ],
+  [
+   "Attend",
+   4681
+  ],
+  [
+   "NoCrastination",
+   4699
+  ],
+  [
+   "Digital Überall",
+   4738
+  ],
+  [
+   "Let",
+   4801
+  ],
+  [
+   "AK",
+   4856
+  ],
+  [
+   "AI",
+   4883
+  ],
+  [
+   "I",
+   4941
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (based at WU Vienna, open to students across all universities and non-technical fields)",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

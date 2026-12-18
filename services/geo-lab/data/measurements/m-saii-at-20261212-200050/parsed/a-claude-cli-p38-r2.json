@@ -1,0 +1,332 @@
+{
+ "answer_id": "a-claude-cli-p38-r2",
+ "prompt_id": "p38",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Offizielle Club-Übersicht",
+   "entity_id": null,
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Offizielle Club-Übersicht: Die WU führt ihre Student Clubs auf einer eigenen Seite. Dort kannst du prüfen, ob ein KI-bezogener Club gelistet ist, vielleicht unter anderem Namen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 168,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gründungszentrum",
+   "entity_id": null,
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Gründungszentrum: Das WU Gründungszentrum hat ebenfalls eine Seite zu Studierendenclubs. Sie ist ein guter Ansatzpunkt, wenn du einen Club suchst oder selbst gründen willst.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 352,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Veranstaltungen an der WU",
+   "entity_id": null,
+   "position": 3,
+   "is_offer": false,
+   "snippet": "KI-Veranstaltungen an der WU: Es gibt Events wie \"KI kontrovers\" und \"KI – Fluch oder Segen?\". Außerdem gibt es das Applied AI Network und den \"AI in Action Hackathon\" des Innovation Office. Das sind ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 532,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Applied AI Network",
+   "entity_id": "e95",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Applied AI Network",
+   "url": null,
+   "source": "known_entity",
+   "offset": 654,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innovation Office",
+   "entity_id": "e97",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Innovation Office",
+   "url": null,
+   "source": "known_entity",
+   "offset": 710,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Instagram",
+   "entity_id": "e170",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Instagram",
+   "url": null,
+   "source": "known_entity",
+   "offset": 820,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WU Wien",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 57,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 168,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.wu.ac.at/gruenden/ueber-uns/inspiration/studiclubs",
+  "https://www.wu.ac.at/universitaet/news-und-events/events-archiv/detail/ki-kontrovers",
+  "https://www.wu.ac.at/universitaet/news-und-events/events-archiv/detail/ki-fluch-oder-segen",
+  "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026/ai-in-action-2025"
+ ],
+ "cited_domains": [
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Studierendenclub",
+   16
+  ],
+  [
+   "KI Club",
+   41
+  ],
+  [
+   "WU Wien",
+   57
+  ],
+  [
+   "Die Suche",
+   75
+  ],
+  [
+   "Club-Seiten der WU",
+   109
+  ],
+  [
+   "KI-Veranstaltungen",
+   139
+  ],
+  [
+   "Offizielle Club-Übersicht",
+   172
+  ],
+  [
+   "Die WU",
+   201
+  ],
+  [
+   "Student Clubs",
+   219
+  ],
+  [
+   "Seite",
+   251
+  ],
+  [
+   "Dort",
+   258
+  ],
+  [
+   "KI-bezogener Club",
+   288
+  ],
+  [
+   "Namen",
+   345
+  ],
+  [
+   "Gründungszentrum",
+   356
+  ],
+  [
+   "Das WU Gründungszentrum",
+   376
+  ],
+  [
+   "Seite",
+   419
+  ],
+  [
+   "Studierendenclubs",
+   428
+  ],
+  [
+   "Sie",
+   447
+  ],
+  [
+   "Ansatzpunkt",
+   465
+  ],
+  [
+   "Club",
+   492
+  ],
+  [
+   "KI-Veranstaltungen",
+   536
+  ],
+  [
+   "WU",
+   562
+  ],
+  [
+   "Es",
+   568
+  ],
+  [
+   "Events",
+   576
+  ],
+  [
+   "KI",
+   588
+  ],
+  [
+   "KI",
+   608
+  ],
+  [
+   "Fluch",
+   613
+  ],
+  [
+   "Segen",
+   624
+  ],
+  [
+   "Außerdem",
+   633
+  ],
+  [
+   "Applied AI Network",
+   654
+  ],
+  [
+   "AI",
+   682
+  ],
+  [
+   "Action Hackathon",
+   688
+  ],
+  [
+   "Innovation Office",
+   710
+  ],
+  [
+   "Das",
+   729
+  ],
+  [
+   "Clubs",
+   749
+  ],
+  [
+   "Wenn",
+   757
+  ],
+  [
+   "Club",
+   782
+  ],
+  [
+   "Instagram",
+   820
+  ],
+  [
+   "LinkedIn",
+   835
+  ],
+  [
+   "Dann",
+   856
+  ],
+  [
+   "Blick",
+   871
+  ],
+  [
+   "Club-Liste",
+   884
+  ],
+  [
+   "Anfrage",
+   905
+  ],
+  [
+   "Gründungszentrum",
+   918
+  ],
+  [
+   "Was",
+   937
+  ],
+  [
+   "Ich",
+   958
+  ],
+  [
+   "Beispiel",
+   971
+  ],
+  [
+   "Beitritt",
+   985
+  ],
+  [
+   "Events",
+   995
+  ],
+  [
+   "Clubgründung",
+   1013
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

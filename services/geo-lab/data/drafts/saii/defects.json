@@ -1,0 +1,55 @@
+{
+ "offer_domain": "saii.at",
+ "note": "Real defects of SAII named by the team on 12.12; registered first by experiments.Registry.propose. Checked by C3 on 13.12 00:35 with GeoLab's polite fetcher (honest User-Agent).",
+ "lookalikes": [
+  "AI Society Vienna",
+  "AI Society Vienna Tech",
+  "aisocietyvienna.tech"
+ ],
+ "defects": [
+  {
+   "key": "agent_readiness_403_530",
+   "title": "Проверка готовности для агентов (Cloudflare «Is it agent ready») падает с 403/530",
+   "observed": "Команда 12.12 (встреча, строки 266-272 и итог 599) запустила проверку Cloudflare «Is it agent ready» на saii.at и получила ошибку 403 или 530. Наш честный запрос (GeoLab-research/0.1) 13.12 получил HTTP 200 на https://saii.at/. Блокировку на уровне файрвола (WAF / bot management) для агентов ИИ мы не проверяли: для этого пришлось бы выдавать себя за этих агентов.",
+   "change": "Найти в настройках хостинга/Cloudflare правило, которое отвечает 403/530 автоматическим проверкам и агентам ИИ (Bot Fight Mode, WAF, AI crawler block), разрешить поисковым и пользовательским агентам ИИ (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-User и т.п.) чтение страниц; затем повторить проверку Cloudflare.",
+   "hypothesis": "Команда 12.12 получила 403/530 в проверке Cloudflare «Is it agent ready»; наш честный запрос 13.12 получил HTTP 200, а блокировку агентов ИИ на уровне файрвола никто не проверял. Гипотеза в два шага: (1) проверить, отвечает ли saii.at агентам ИИ ошибкой (повторить проверку Cloudflare и посмотреть журнал WAF / bot management); (2) только если блокировка найдена и снята, доля ответов без бренда, где назван «SAII», вырастет на движках с поиском по вебу. Если блокировки нет, эксперимент закрывается без изменения сайта.",
+   "scope": {
+    "intent_ids": [],
+    "engines": []
+   },
+   "metric": "mention_rate",
+   "family": "non_branded",
+   "days": 14,
+   "evidence": [
+    21,
+    "paper:c_seo_bench-retrieval"
+   ],
+   "status_of_fact": "403/530 reported by the team, not reproduced by us; firewall level not tested",
+   "url": "https://saii.at/",
+   "hypothesis_revised_by": "D3b 13.12: no firewall block is presumed (GAPS row 8)"
+  },
+  {
+   "key": "learn_platform_not_indexed",
+   "title": "Учебная платформа SAII Learn не индексируется",
+   "observed": "На главной saii.at есть ссылка «Go to the learning platform» на https://saii-learn-v2.netlify.app/ (и «Create your roadmap» на https://saii-level.netlify.app/). Проверено 13.12: страница публична (HTTP 200, сервер Netlify), robots.txt нет (404, значит всё разрешено), meta robots noindex и X-Robots-Tag нет, sitemap.xml нет (404); без JavaScript в HTML только «SAII Learn is loading» (24 символа текста): содержимое рисуется скриптом. Платформа живёт на чужом поддомене netlify.app, а не на saii.at. Команда на встрече: «Learn нет» (строки 155-158).",
+   "change": "Перенести платформу на поддомен saii.at (например learn.saii.at) или дать ссылку с saii.at на её содержимое; отдавать текст курсов в HTML без JavaScript (пререндер или статические страницы курсов); опубликовать sitemap.xml и указать его в robots.txt.",
+   "hypothesis": "Если тексты курсов платформы станут видны в HTML на домене saii.at, то на вопросы о практическом обучении ИИ в Вене движки чаще назовут «SAII»; на другие интенты (компании, мероприятия) это не влияет.",
+   "scope_intent_match": [
+    "hands-on",
+    "workshop",
+    "beginner",
+    "learn"
+   ],
+   "metric": "mention_rate",
+   "family": "non_branded",
+   "days": 21,
+   "evidence": [
+    39,
+    "paper:c_seo_bench-retrieval",
+    24
+   ],
+   "status_of_fact": "linked and public; client-rendered shell, no sitemap; indexing itself not checked (no search-engine API)",
+   "url": "https://saii-learn-v2.netlify.app/"
+  }
+ ]
+}

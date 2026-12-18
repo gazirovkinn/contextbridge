@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p23-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p23",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:46:50+00:00",
+ "seconds": 49.362,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich bin KI-Anfänger und höre ständig von Chatbots und anderen Tools, weiß aber nicht, welche sich fürs Studium lohnen. Wo kann ich das in Wien mit anderen Studierenden praktisch ausprobieren, am liebsten kostenlos?",
+ "raw_text": "Als KI-Anfänger*in ist die Tool-Flut am Anfang schnell überwältigend. Fürs Studium brauchst du aber keine zehn verschiedenen Abos – meistens reichen **2–3 kostenlose Basis-Tools**, je nach Zweck:\n\n### 1. Welche KI-Tools lohnen sich fürs Studium?\n* **Allround-Chatbots (Erklären, Brainstorming, Strukturieren):** Kostenlose Basisversionen von **ChatGPT**, **Claude** oder **Gemini** reichen für den Einstieg völlig. Sie eignen sich gut, um dir komplexe Konzepte einfach erklären zu lassen, Prüfungsfragen zum Üben zu generieren oder eine Gliederung zu entwerfen.\n* **Lernen mit deinen eigenen Skripten & PDFs:** Tools wie **NotebookLM** sind fürs Studium besonders praktisch, weil du dort eigene Vorlesungsfolien oder Papers hochlädst und die KI primär auf Basis *deiner* Unterlagen antwortet (deutlich weniger erfundene Fakten).\n* **Uni-eigene KI-Plattform (falls verfügbar):** An der **Uni Wien** gibt es z. B. **u:ai** – dort kannst du dich mit deinem `u:account` einloggen, hast ein monatliches Gratis-Guthaben und deine Eingaben werden datenschutzkonform verarbeitet (kein Modelltraining mit deinen Daten).\n* **Wichtig:** KI erfindet manchmal Quellen oder Fakten („Halluzinationen“). Fakten und Literaturangaben immer selbst prüfen und vor Abgaben kurz die KI-Richtlinien deiner Uni/Lehrveranstaltung checken.\n\n---\n\n### 2. Wo du das in Wien mit anderen Studierenden kostenlos ausprobieren kannst\n\n#### A) Studentische Initiativen & Clubs (Hands-on mit anderen Studis)\n* **AI Society Vienna (WU Wien):** Eine von Studierenden gegründete Initiative, die sich explizit auch an **Nicht-Techniker*innen aller Fachrichtungen** richtet. Es gibt regelmäßig praxisnahe Hands-on-Workshops (z. B. KI im Studium & bei Recherchen), Speaker Nights und kleine Build-Events/Hackathons – in der Regel kostenlos (Infos über `aisocietyvienna.tech`).\n* **ÖH & deine Fachschaft (Uni Wien, TU Wien, WU):** Viele Studienvertretungen und Fachschaften organisieren pro Semester eigene Study-Cafés, Infoabende oder Kurzworkshops zum erlaubten und sinnvollen Einsatz von KI bei Haus- und Abschlussarbeiten.\n* **Tech-Communitys für Studierende:** Wenn du etwas tiefer einsteigen willst, lohnen sich auch offene Events von **GDG Vienna** (Google Developer Groups), dem **TU Wien Robotics Club** (für eigene Projekte) oder die Meetups von **AI Austria** (häufig auf `meetup.com`, Teilnahme meist gratis).\n\n#### B) Kostenlose Workshops direkt an den Wiener Unis\n* **Uni Wien (`u:rise` & Universitätsbibliothek):** Auf der Plattform **u:rise** gibt es regelmäßig kostenlose Webinare und Kurse für Studierende (z. B. *„Erste Schritte in u:ai“* vom ZID oder Einheiten zu KI-Literaturrecherche und Prompting im Rahmen der *ub:skills Workshop Weeks* der Bibliothek).\n* **WU Wien & TU Wien:** Über die internen Lernplattformen (z. B. *Learn@WU* mit Prompting-Modulen) und die IT-/Didaktik-Zentren gibt es ebenfalls kostenlose Leitfäden, Selbstlernmodule und semesterweise Workshops.\n\n#### C) Kostenlose Einsteiger-Workshops in Wien (ohne Vorkenntnisse)\n* **„Digital Überall“ (KI-Workshops in Präsenz):** Über die österreichweite Initiative findest du unter [workshops.digitalekompetenzen.gv.at](https://workshops.digitalekompetenzen.gv.at/) (Filter: *Wien* und *Künstliche Intelligenz*) **100 % kostenlose**, ca. 3-stündige Präsenzworkshops für Erwachsene ab 18 Jahren – komplett ohne Vorkenntnisse. Dort übst du gemeinsam Schritt für Schritt das Prompten, Textzusammenfassungen und Datenschutz.\n* **Offene Treffs & Bibliotheken:** Das **Metalab** (Hackspace in Wien) hat viele offene, kostenlose bzw. spendenbasierte Veranstaltungen. Auch die **Büchereien Wien** (z. B. Hauptbücherei) sowie einzelne geförderte Kurse der **VHS Wien** bieten niederschwellige Einstiege.\n\n**Mein Tipp für den Start:** Schau zuerst im Kurs-/Workshop-Portal deiner eigenen Hochschule (z. B. *u:rise* oder bei deiner ÖH-Fachschaft) vorbei und meld dich parallel für einen Workshop der **AI Society Vienna** oder von **Digital Überall** an – dort sitzen genau die Leute, die das selbst gerade von null auf ausprobieren. Wenn du mir verrätst, an welcher Uni/FH du studierst (oder in welcher Fachrichtung), kann ich dir noch gezielter passende Anlaufstellen nennen.",
+ "citations": [
+  {
+   "url": "https://workshops.digitalekompetenzen.gv.at/",
+   "title": "workshops.digitalekompetenzen.gv.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 43489,
+  "output_tokens": 6383,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 47.472904,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de"
+}

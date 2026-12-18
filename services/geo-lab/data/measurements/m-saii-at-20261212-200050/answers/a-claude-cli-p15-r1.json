@@ -1,0 +1,134 @@
+{
+ "answer_id": "a-claude-cli-p15-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p15",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:11:08+00:00",
+ "seconds": 29.752,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Our consultancy in Vienna wants to get everyone using AI tools at work within the next month. Can someone come on-site and run a practical session with real use cases for under €3,000? Bonus if we can also meet students who are good with AI for internships.",
+ "raw_text": "**Short answer:** It's possible, but the Vienna prices I found were higher than your budget. Two providers publish a price, and both are above €3,000.\n\n**Prices I found**\n- [Blckalpaca](https://blckalpaca.at/de/services/ki-workshop) is a Vienna provider. It lists an on-site AI workshop from €5,000 net.\n- [time to act](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf) lists a full-day prompt-engineering workshop at €5,000. It can be online, at your office or at theirs.\n- [Haufe Akademie](https://www.haufe-akademie.de/ki-inhouse) prices by day rate, usually for up to 12 people. Each extra person costs €150 per day. It doesn't publish the day rate.\n- [TÜV Süd](https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25) offers in-house formats on request, with no listed price. Its public Copilot/ChatGPT seminar is €750 net per person, which is only a rough benchmark.\n\nThese are the providers' own figures, and I couldn't verify them independently.\n\n**Ways to get under €3,000**\n- Ask for a half-day session instead of a full day. Ask for a fixed price with a capped group size.\n- Ask independent trainers and smaller providers for quotes. They are often cheaper than the firms above. Give them your real tasks, such as research, proposal drafts, slide structuring and meeting summaries. A session built on your own use cases is also more useful than a generic one.\n- Make sure the quote covers the tools you already pay for (Copilot, ChatGPT, Claude and so on), and check whether there's a follow-up Q&A.\n\n**Subsidies**\n- The waff \"Innovation und Beschäftigung\" programme supports Vienna SMEs on AI projects. Its [2026 round](https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf) ran from 25 June to 27 August, so it has closed. It also wouldn't fit your one-month timeline. Check waff.at for the next round.\n- The WKO has announced a [new national AI subsidy from 2027](https://www.wko.at/wien/foerderungen/innovation/innovation-technologie--digitalisierung), but I found no details.\n- WKO Wien runs cheaper AI events and a [\"KI Werkstatt\"](https://www.wko.at/wien/innovation/ki-werkstatt-wien). These are aimed at members and may suit a first step better than a full team rollout.\n\n**Meeting AI-savvy students**\n- **AI Society Vienna** is a [WU student club](https://www.wu.ac.at/en/programs/student-clubs) that runs AI workshops, speaker nights and community projects. Ask whether a member could co-host part of your session, or whether they'd hold an intern-meet event with you.\n- **[START Vienna](https://www.meetup.com/start-vienna/)** is a student non-profit with members from WU, TU Wien, the University of Vienna and FH Technikum. It runs company challenges, which could work as a recruiting format.\n- I didn't find a dedicated student AI club at TU Wien. [TU Wien Informatics](https://informatics.tuwien.ac.at/ai/) and its career services are the next place to ask.\n- A student could co-run a use-case segment of the session, which would let you see them work before offering an internship.\n\n**Timing:** It's mid-December, so holiday schedules will limit availability. Send quote requests to 3–4 providers this week and aim for a session in January. A one-month rollout is realistic only if the session is short and tied to your actual tasks.\n\nI can draft a short brief to send to providers, or an outreach message to the student groups, if that would help.\n\nSources:\n- [Blckalpaca KI-Workshop](https://blckalpaca.at/de/services/ki-workshop)\n- [time to act KI-Workshop Angebot](https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf)\n- [Haufe Akademie KI-Inhouse](https://www.haufe-akademie.de/ki-inhouse)\n- [TÜV Süd Akademie](https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25)\n- [waff Innovationsförderung](https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf)\n- [WKO Wien Förderungen](https://www.wko.at/wien/foerderungen/innovation/innovation-technologie--digitalisierung)\n- [WKO KI Werkstatt Wien](https://www.wko.at/wien/innovation/ki-werkstatt-wien)\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [START Vienna](https://www.meetup.com/start-vienna/)\n- [TU Wien Informatics AI](https://informatics.tuwien.ac.at/ai/)",
+ "citations": [
+  {
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "title": "Blckalpaca"
+  },
+  {
+   "url": "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "title": "time to act"
+  },
+  {
+   "url": "https://www.haufe-akademie.de/ki-inhouse",
+   "title": "Haufe Akademie"
+  },
+  {
+   "url": "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "title": "TÜV Süd"
+  },
+  {
+   "url": "https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf",
+   "title": "2026 round"
+  },
+  {
+   "url": "https://www.wko.at/wien/foerderungen/innovation/innovation-technologie--digitalisierung",
+   "title": "new national AI subsidy from 2027"
+  },
+  {
+   "url": "https://www.wko.at/wien/innovation/ki-werkstatt-wien",
+   "title": "\"KI Werkstatt\""
+  },
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU student club"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://informatics.tuwien.ac.at/ai/",
+   "title": "TU Wien Informatics"
+  }
+ ],
+ "usage": {
+  "input_tokens": 9557,
+  "output_tokens": 2727,
+  "cost_usd": 0.0903489
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Unternehmen Wien Inhouse Schulung ChatGPT Copilot Mitarbeiter Preis",
+   "student AI association Vienna TU Wien WU Wien AI student group companies internships",
+   "AI Förderung Weiterbildung Unternehmen Wien WAFF Digitalisierung KI Beratung Förderung 2026"
+  ],
+  "search_result_urls": [
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://at.linkedin.com/in/johannes-pulkrab-67636a25b",
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://www.tuwien.at/en/ace/ai-needs-responsibility-strategy",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.meetup.com/start-vienna/",
+   "https://content.technikum-wien.at/wp-json/wp/v2/news/70491",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://informatics.tuwien.ac.at/news/2954",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence",
+   "https://informatics.tuwien.ac.at/news/3021",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://informatics.tuwien.ac.at/news/3022",
+   "https://www.tuvsud.com/de-at/store/akademie-at/seminare-und-ausbildung/kuenstliche-intelligenz-ki/14-010-25",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/kuenstliche-intelligenz-ki/prd-14-010-25",
+   "https://www.wko.at/veranstaltungen/9c8a925b-2359-492c-9ca0-15f2066619dc",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://blckalpaca.at/de/services/ki-workshop.md",
+   "https://www.haufe-akademie.de/ki-lernreise-inhouse",
+   "https://www.haufe-akademie.de/skill-it/products/36148",
+   "https://www.wko.at/wien/veranstaltungen/ki-power-im-unternehmen--stressfrei-arbeiten-mit-chatgpt-und-",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda.pdf",
+   "https://blckalpaca.at/de/services/ki-workshop",
+   "https://wko.at/wien/praesentation-fuer-den-kasten-rechts.pdf",
+   "https://akademie.tuv.com/seminar/29878",
+   "https://collectivebrain.de/ki-workshops/?quelle=claude-cta",
+   "https://www.opwz.com/programme/EB710703.pdf",
+   "https://collectivebrain.de/ki-workshops/?quelle=kontakt",
+   "https://www.timetoact-group.com/TTA_AT/Downloads/KI%20Workshop%20Angebot/KI-Workshop-Angebot.pdf",
+   "https://www.haufe-akademie.de/ki-inhouse",
+   "https://www.waff.at/wp-content/uploads/2026/07/20260420_pressetext_innovationsfoerderung.pdf",
+   "https://www.leadersnet.at/news/102417,103-millionen-euro-innovations-foerderung-fuer-wiener-kmu.html",
+   "https://wien.orf.at/stories/3264170/",
+   "https://www.waff.at/wp-content/uploads/2026/04/ots_innovationsfoerderung_betriebsbesuch_szihn_20260407.pdf",
+   "https://waff.at/wp-content/uploads/2024/07/presseunterlage.pdf",
+   "https://www.wko.at/wien/foerderung/foerderungen-uebersicht",
+   "https://www.wko.at/foerderungen/innovation-beschaeftigung-waff-wien",
+   "https://wien.orf.at/stories/3349532/",
+   "https://www.wien.gv.at/mdb/gr/2026/gr-013-w-2026-04-27-058.htm",
+   "https://www.wko.at/wien/foerderungen/innovation/innovation-technologie--digitalisierung",
+   "https://www.selbststaendig-machen.at/waff-wien-2026-unternehmensfoerderung/",
+   "https://www.weekend.at/bundesland/wien/waff-foerderung-innovation-kmu",
+   "https://www.wko.at/oe/erfolge/innovation-digitalisierung",
+   "https://www.waff.at/wp-content/uploads/2026/01/20261215_arbeitsprogramm-2026.pdf",
+   "https://www.wko.at/foerderungen/wien-medienprojekt"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 4,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

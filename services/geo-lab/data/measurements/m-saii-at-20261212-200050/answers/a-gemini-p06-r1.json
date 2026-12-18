@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p06-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p06",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:07:08+00:00",
+ "seconds": 55.984,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wo kann ich in Wien KI-Tools praxisnah lernen, vom Anfänger bis fortgeschritten? Am besten abends und auf Deutsch oder Englisch.",
+ "raw_text": "In Wien gibt es je nach Vorwissen und Ziel (reine Tool-Anwendung im Job vs. Automatisierung & Coding) sehr gute praxisnahe Optionen – viele davon abends und auf Deutsch oder Englisch:\n\n---\n\n### 1. Einstieg bis Büro- & Praxisalltag (ohne Programmieren, meist Deutsch)\n* **VHS Wien (Wiener Volkshochschulen):** Ideal für einen günstigen, niederschwelligen Einstieg. Auf [vhs.at](https://www.vhs.at) kannst du gezielt nach der Tageszeit **„Abend“** (z. B. ab 18:00 Uhr) filtern. Angeboten werden u. a. Kurse wie *„KI zum Ausprobieren“*, *„KI verstehen und nutzen“* (ChatGPT, Claude, Copilot, Canva) sowie *„Programmieren lernen mit KI“*.\n* **WIFI Wien (KI-Akademie) & BFI Wien:** Klassische berufsbegleitende Abend- und Modulformate.\n  * **WIFI:** z. B. *KI-Führerschein*, *KI für effizientes Office Management* und Prompt-Engineering-Workshops.\n  * **BFI:** von kompakten *KI-Crashkursen* bis zu umfassenderen Lehrgängen (*KI-Spezialist:in* oder *Diplomlehrgang KI & Data Science*).\n* **Akademie für KI / tecTrain / Wonderwerk Consulting:** Sehr hoher Praxisanteil (kleine Gruppen in Wien, Fokus auf ChatGPT, Claude, Copilot, Midjourney und tägliche Arbeitsabläufe). *Hinweis:* Dies sind häufig 1- bis 2-tägige Intensivseminare oder Nachmittags-/Randzeiten-Blöcke (z. B. über die Digitalakademie ab 15:00/16:00 Uhr) – hier lohnt sich ein Blick auf die aktuellen Abendtermine.\n\n---\n\n### 2. Fortgeschritten, Automatisierung & AI Engineering (Deutsch & Englisch)\n* **CodeFactory Vienna – AI Engineer Programme (Englisch, Abendkurs):**\n  * **Format:** Berufsbegleitend **abends** (8 Wochen, i. d. R. 2× wöchentlich 18:00–20:30 Uhr als Live-Online-Kurs), geeignet für Einsteiger mit Tech-Interesse bis Fortgeschrittene.\n  * **Praxis:** Arbeit mit APIs (OpenAI, Anthropic, Google Gemini), Prompt-Frameworks, RAG & Vektordatenbanken sowie Automatisierungs- und Agent-Tools (**n8n, Flowise, LangChain**).\n* **ETC (Enterprise Training Center), PC-COLLEGE Wien & NobleProg Austria:**\n  * Bieten praxisorientierte Kurse für Anwender bis Entwickler – von Workflow-Automatisierung (z. B. *n8n*) bis zu Python/ML, lokalen Modellen (*Ollama*) oder Frameworks wie *LangGraph*. (Meist Tagesseminare, teils auch als Block-/Abend- oder Live-Online-Format.)\n* **TU Wien Academy / Technikum Wien Academy:**\n  * Berufsbegleitende, modulare Weiterbildungen (*AI Advanced* bzw. Data-Science-/KI-Seminare) mit starkem Technik-, Architektur- und Compliance-Fokus (z. B. EU AI Act).\n\n---\n\n### 3. Hands-on-Workshops & Communitys am Abend (meist Englisch, oft kostenlos)\nWenn du direkt mit Laptop an echten Tools und Workflows tüfteln möchtest, ist die Wiener Tech-Szene abends sehr aktiv (zu finden über **Meetup.com**, **Luma** oder den Eventkalender von **AI Factory Austria**):\n* **Vienna AI Engineering Meetup:** Praxisnahe Sessions zu LLM-Anwendungen, Agenten und produktiven AI-Workflows.\n* **Vibecoding Vienna / AI Builders Vienna:** Abend-Meetups und Build-Sessions rund um modernes Prototyping mit AI-Coding-Tools (z. B. Cursor, Claude Code, Terminal-Agents).\n* **AI Austria / AI:AT Workshops & Hackathons:** Regelmäßige Hands-on-Build-Days und Tool-Deep-Dives (z. B. an Orten wie TU Wien oder weXelerate).\n\n---\n\n### Tipp zu Förderungen in Wien\n* **waff Bildungskonto (Schwerpunkt Digitalisierung & Klimaschutz):** Hat den früheren *Digi-Winner* abgelöst und fördert KI- und Machine-Learning-Kurse bei anerkannten Wiener Anbietern (für Wiener Berufstätige bis max. 2.800 € netto/Monat, bis zu 50 % Kurskosten bzw. max. 5.000 € insgesamt).\n* **AK-Bildungsgutschein / AK Digi-Bonus:** Lässt sich bei vielen Kursen von VHS, WIFI und BFI direkt anrechnen.\n\n---\n\n**Welcher Fokus passt am besten zu dir?**\n* **Prompting & Alltagstools** (ChatGPT, Claude, Copilot, Bild-KI) → starte bei **VHS Wien**, **WIFI** oder **Akademie für KI**.\n* **Workflows, APIs & eigene KI-Agenten bauen** → schau dir das **CodeFactory AI Engineer Programme** (abends auf Englisch) und die **Vienna AI Engineering / Vibecoding Meetups** an.",
+ "citations": [
+  {
+   "url": "https://www.vhs.at",
+   "title": "vhs.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 45196,
+  "output_tokens": 3958,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 53.609191,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de"
+}

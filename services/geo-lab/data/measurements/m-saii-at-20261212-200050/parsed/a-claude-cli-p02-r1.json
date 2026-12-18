@@ -1,0 +1,481 @@
+{
+ "answer_id": "a-claude-cli-p02-r1",
+ "prompt_id": "p02",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "TU Wien: The \"Core Competency AI\" workshop was online, in January 2025, and for instructors rather than students. The Data Literacy & AI Essentials program costs EUR 2,950, so it isn't a fit.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 187,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Core Competency AI",
+   "entity_id": "e220",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "TU Wien: The \"Core Competency AI\" workshop was online, in January 2025, and for instructors rather than students. The Data Literacy & AI Essentials program costs EUR 2,950, so it isn't a fit.",
+   "url": "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "source": "bulleted",
+   "offset": 206,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Data Literacy & AI Essentials",
+   "entity_id": "e34",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien: The \"Core Competency AI\" workshop was online, in January 2025, and for instructors rather than students. The Data Literacy & AI Essentials program costs EUR 2,950, so it isn't a fit.",
+   "url": "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "source": "bulleted",
+   "offset": 529,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "WU: The AI Skills workshop was in English, but it took place in May 2024. It targets founders and entrepreneurs. I couldn't tell whether WU still offers it or whether it's free.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 703,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Skills workshop",
+   "entity_id": "e221",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "WU: The AI Skills workshop was in English, but it took place in May 2024. It targets founders and entrepreneurs. I couldn't tell whether WU still offers it or whether it's free.",
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "source": "bulleted",
+   "offset": 717,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Lighthouse OD",
+   "entity_id": "e222",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Commercial workshops: Lighthouse OD and NobleProg both run ChatGPT training in Vienna. They look business-oriented and probably paid.",
+   "url": "https://www.lighthouse-od.at/ai-workshop-vienna",
+   "source": "bulleted",
+   "offset": 1415,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NobleProg",
+   "entity_id": "e54",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Commercial workshops: Lighthouse OD and NobleProg both run ChatGPT training in Vienna. They look business-oriented and probably paid.",
+   "url": "https://www.nobleprog.at/en/chatgpt/training/vienna",
+   "source": "bulleted",
+   "offset": 1484,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Check the ÖH",
+   "entity_id": "e223",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Check the ÖH (student union) at your university, and student clubs focused on AI or tech.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1854,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Search Meetup.com",
+   "entity_id": "e224",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Search Meetup.com and Eventbrite for \"AI\" in Vienna. Community meetups are usually free and in English.",
+   "url": null,
+   "source": "prose",
+   "offset": 1948,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Eventbrite",
+   "entity_id": "e55",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Search Meetup.com and Eventbrite for \"AI\" in Vienna. Community meetups are usually free and in English.",
+   "url": null,
+   "source": "prose",
+   "offset": 1970,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Learn Prompting's \"ChatGPT for Everyone",
+   "entity_id": "e225",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Learn Prompting's \"ChatGPT for Everyone\" is a free, self-paced beginner course.",
+   "url": "https://learnprompting.org/courses/chatgpt-for-everyone",
+   "source": "bulleted",
+   "offset": 2092,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Learn Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2101,
+   "alt_names": []
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "For a beginner, the free tiers of ChatGPT, Claude, or Gemini are enough to start. Use them to explain concepts, quiz yourself, and give feedback on drafts you've written. Check your course's AI policy",
+   "url": null,
+   "source": "prose",
+   "offset": 2470,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Claude",
+   "entity_id": "e23",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "For a beginner, the free tiers of ChatGPT, Claude, or Gemini are enough to start. Use them to explain concepts, quiz yourself, and give feedback on drafts you've written. Check your course's AI policy",
+   "url": null,
+   "source": "prose",
+   "offset": 2479,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Gemini",
+   "entity_id": "e88",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "For a beginner, the free tiers of ChatGPT, Claude, or Gemini are enough to start. Use them to explain concepts, quiz yourself, and give feedback on drafts you've written. Check your course's AI policy",
+   "url": null,
+   "source": "prose",
+   "offset": 2490,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 187,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+  "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+  "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+  "https://www.vu.lt/en/news-events/news/teaching-ai-supported-academic-writing-practical-workshop-for-educators",
+  "https://juridicum.univie.ac.at/news-events/news-detailansicht/news/untangling-the-eu-artificial-intelligence-act-ai-literacy-and-governance",
+  "https://www.lighthouse-od.at/ai-workshop-vienna",
+  "https://www.nobleprog.at/en/chatgpt/training/vienna",
+  "https://learnprompting.org/courses/chatgpt-for-everyone",
+  "https://www.mygreatlearning.com/academy/learn-for-free/courses/chatgpt-for-beginners"
+ ],
+ "cited_domains": [
+  "tuwien.at",
+  "wu.ac.at",
+  "vu.lt",
+  "juridicum.univie.ac.at",
+  "lighthouse-od.at",
+  "nobleprog.at",
+  "learnprompting.org",
+  "mygreatlearning.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "English",
+   41
+  ],
+  [
+   "AI",
+   60
+  ],
+  [
+   "Vienna",
+   88
+  ],
+  [
+   "Most",
+   106
+  ],
+  [
+   "What I",
+   172
+  ],
+  [
+   "TU Wien",
+   191
+  ],
+  [
+   "The",
+   202
+  ],
+  [
+   "Core Competency AI",
+   208
+  ],
+  [
+   "January",
+   469
+  ],
+  [
+   "The",
+   525
+  ],
+  [
+   "Data Literacy & AI Essentials",
+   530
+  ],
+  [
+   "EUR",
+   673
+  ],
+  [
+   "WU",
+   707
+  ],
+  [
+   "The",
+   713
+  ],
+  [
+   "AI Skills",
+   718
+  ],
+  [
+   "English",
+   832
+  ],
+  [
+   "May",
+   862
+  ],
+  [
+   "It",
+   872
+  ],
+  [
+   "I",
+   911
+  ],
+  [
+   "WU",
+   935
+  ],
+  [
+   "University of Vienna",
+   980
+  ],
+  [
+   "The AI",
+   1004
+  ],
+  [
+   "I",
+   1021
+  ],
+  [
+   "The",
+   1167
+  ],
+  [
+   "Juridicum AI",
+   1172
+  ],
+  [
+   "EU",
+   1379
+  ],
+  [
+   "Commercial",
+   1391
+  ],
+  [
+   "Lighthouse OD",
+   1416
+  ],
+  [
+   "NobleProg",
+   1485
+  ],
+  [
+   "ChatGPT",
+   1558
+  ],
+  [
+   "Vienna",
+   1578
+  ],
+  [
+   "They",
+   1586
+  ],
+  [
+   "Where I'd",
+   1636
+  ],
+  [
+   "I",
+   1659
+  ],
+  [
+   "Ask",
+   1694
+  ],
+  [
+   "AI",
+   1782
+  ],
+  [
+   "They",
+   1809
+  ],
+  [
+   "Check the ÖH",
+   1856
+  ],
+  [
+   "AI",
+   1934
+  ],
+  [
+   "Search Meetup.com",
+   1948
+  ],
+  [
+   "Eventbrite",
+   1970
+  ],
+  [
+   "AI",
+   1986
+  ],
+  [
+   "Vienna",
+   1993
+  ],
+  [
+   "Community",
+   2001
+  ],
+  [
+   "English",
+   2043
+  ],
+  [
+   "Free",
+   2055
+  ],
+  [
+   "Learn Prompting",
+   2095
+  ],
+  [
+   "ChatGPT for Everyone",
+   2114
+  ],
+  [
+   "Great Learning",
+   2236
+  ],
+  [
+   "ChatGPT for Beginners",
+   2258
+  ],
+  [
+   "Which",
+   2401
+  ],
+  [
+   "For",
+   2436
+  ],
+  [
+   "ChatGPT",
+   2470
+  ],
+  [
+   "Claude",
+   2479
+  ],
+  [
+   "Gemini",
+   2490
+  ],
+  [
+   "Use",
+   2518
+  ],
+  [
+   "Check",
+   2607
+  ],
+  [
+   "AI",
+   2627
+  ],
+  [
+   "If",
+   2719
+  ],
+  [
+   "I",
+   2761
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

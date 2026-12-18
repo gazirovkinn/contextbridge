@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "measurement_id": "m-g1fix-example-20261201-000000",
+ "offers": [
+  {
+   "offer_id": "offer",
+   "name": "Example Club",
+   "aliases": [
+    "Example Club"
+   ]
+  }
+ ],
+ "answers_labelled": [
+  "a-claude-cli-p01-r2",
+  "a-gemini-p01-r1",
+  "a-gemini-p01-r2",
+  "a-claude-cli-p03-r1"
+ ],
+ "facts": [],
+ "per_answer": {
+  "a-claude-cli-p01-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": "listed",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [],
+    "valid": true
+   }
+  },
+  "a-gemini-p01-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "recommended",
+    "recommended": true,
+    "place": 1,
+    "fact_ids": [],
+    "valid": true
+   }
+  },
+  "a-gemini-p01-r2": {
+   "offer": {
+    "mentioned": true,
+    "role": null,
+    "recommended": false,
+    "place": null,
+    "fact_ids": [],
+    "valid": false
+   }
+  },
+  "a-claude-cli-p03-r1": {
+   "offer": {
+    "mentioned": true,
+    "role": "past_or_not_applicable",
+    "recommended": false,
+    "place": null,
+    "fact_ids": [],
+    "valid": true
+   }
+  }
+ }
+}

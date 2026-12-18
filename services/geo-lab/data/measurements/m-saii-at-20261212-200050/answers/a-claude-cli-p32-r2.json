@@ -1,0 +1,85 @@
+{
+ "answer_id": "a-claude-cli-p32-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p32",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:55:42+00:00",
+ "seconds": 14.618,
+ "ok": true,
+ "error": null,
+ "prompt_text": "when's the next AI event for students in Vienna and how much does it cost to get in?",
+ "raw_text": "I couldn't find a clearly student-focused AI event in Vienna with a confirmed date and price. Here is what turned up.\n\n**Next likely events**\n- **Cursor Hackathon Vienna (January 2027):** This is probably the next AI event open to students. The sources disagree on the date (Tue 12 Jan or Wed 6 Jan), and I didn't find a ticket price. Check the organizer's page before planning around it.\n- **AI Nights Wien (11 March 2027):** This is an AI afterwork event, and its first Vienna edition. The venue isn't announced yet, and I found no price.\n- **UNSOLVED 2027 Global AI Conference (29 Sep–1 Oct 2027, Hofburg):** This is the only event with published prices. Early tickets are €1,000 plus VAT and standard tickets are €1,500 plus VAT. That price comes from a secondary listing because the ticket shop didn't load for me. I found no student rate.\n\n**Already past**\n- The AI Society Vienna x Lovable hackathon at WU Vienna was free for students and took place on 11 Dec 2026.\n- SAII Talks: AI in Practice, run by the WU student AI club, took place on 3 Dec 2026.\n\nStudent clubs like AI Society Vienna and SAII tend to run free or cheap events, so their pages are the best place to watch for new dates.\n\nSources:\n- [AI Events in Vienna 2026–2027](https://allai.events/events/city/vienna)\n- [AI Nights in Austria](https://ainights.ai/en/countries/austria/)\n- [UNSOLVED 2027 Global AI Conference tickets](https://unsolved.how/events/2027conference/tickets)\n- [UNSOLVED 2027 Global AI Conference](https://unsolved.how/events/2027conference)\n- [AI Society Vienna x Lovable Hackathon (allevents)](https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108)\n- [AI Society Vienna: Build the Future of Learning](https://www.aisocietyvienna.tech/news/build-the-future-of-learning)",
+ "citations": [
+  {
+   "url": "https://allai.events/events/city/vienna",
+   "title": "AI Events in Vienna 2026–2027"
+  },
+  {
+   "url": "https://ainights.ai/en/countries/austria/",
+   "title": "AI Nights in Austria"
+  },
+  {
+   "url": "https://unsolved.how/events/2027conference/tickets",
+   "title": "UNSOLVED 2027 Global AI Conference tickets"
+  },
+  {
+   "url": "https://unsolved.how/events/2027conference",
+   "title": "UNSOLVED 2027 Global AI Conference"
+  },
+  {
+   "url": "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "title": "AI Society Vienna x Lovable Hackathon (allevents)"
+  },
+  {
+   "url": "https://www.aisocietyvienna.tech/news/build-the-future-of-learning",
+   "title": "AI Society Vienna: Build the Future of Learning"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6304,
+  "output_tokens": 1055,
+  "cost_usd": 0.0471841
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "AI event students Vienna December 2026 OR January 2027 tickets",
+   "AI hackathon meetup students Vienna upcoming free admission"
+  ],
+  "search_result_urls": [
+   "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108",
+   "https://www.aisocietyvienna.tech/news/build-the-future-of-learning",
+   "https://austriahackathons.com/en/",
+   "https://brainberg.eu/events/in/austria/vienna",
+   "https://zero-one.lumos-consulting.at/",
+   "https://hackathonhub.eu/events/zero-one-hack-vienna-2026",
+   "https://oazis.app/en/event/build-the-future-of-learning-ai-society-vienna-x-lovable",
+   "https://austrianstartups-hackathon.zite.so/",
+   "https://hack.start-vienna.com/",
+   "https://www.cybervisiontech.com/blog/top-ai-conferences-and-events-to-attend-in-2027/",
+   "https://www.hackevents.net/at/for/students",
+   "https://unsolved.how/events/2027conference/tickets",
+   "https://unsolved.how/events/2027conference",
+   "https://ainights.ai/en/countries/austria/",
+   "https://dscdach.com/",
+   "https://allai.events/events/city/wien",
+   "https://ai-at.eu/en/events/",
+   "https://allai.events/events/city/vienna",
+   "https://allai.events/events/austria/vienna"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en"
+}

@@ -1,0 +1,306 @@
+{
+ "answer_id": "a-claude-cli-p11-r2",
+ "prompt_id": "p11",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Safe AI Vienna",
+   "entity_id": "e12",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Safe AI Vienna is a community of professionals from academia, industry and policy who work on AI risks. It has held social meetups and other events on Luma.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 339,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Luma",
+   "entity_id": "e28",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Luma",
+   "url": null,
+   "source": "known_entity",
+   "offset": 497,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VAIA",
+   "entity_id": "e284",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "VAIA (Vienna AI Alignment Group) is a network for AI alignment professionals in Vienna and Austria. It's listed on GitHub, with Matthias Samwald of MedUni Vienna as the contact.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 531,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Vienna AI Alignment Group",
+   "url": null,
+   "source": "known_entity",
+   "offset": 541,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GitHub",
+   "entity_id": "e285",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "VAIA (Vienna AI Alignment Group) is a network for AI alignment professionals in Vienna and Austria. It's listed on GitHub, with Matthias Samwald of MedUni Vienna as the contact.",
+   "url": "https://github.com/ViennaAI/info",
+   "source": "bulleted",
+   "offset": 652,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "MedUni Vienna",
+   "entity_id": "e74",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Matthias Samwald of MedUni Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 721,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sai CookArt",
+   "entity_id": "e96",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Sai CookArt is an Asian restaurant and grocery in Vienna, not an AI group. It's listed on Wolt.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 751,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Wolt",
+   "entity_id": "e286",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Sai CookArt is an Asian restaurant and grocery in Vienna, not an AI group. It's listed on Wolt.",
+   "url": "https://wolt.com/en/aut/vienna/restaurant/sai-cookart",
+   "source": "bulleted",
+   "offset": 847,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "SAI Immobilien Investment GesmbH",
+   "entity_id": "e142",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "SAI Immobilien Investment GesmbH is a Vienna real-estate company, and its register entry is the only trace of it I found.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 910,
+   "alt_names": [],
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": false,
+ "list_start": 339,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://luma.com/s53xr4o0",
+  "https://github.com/ViennaAI/info",
+  "https://wolt.com/en/aut/vienna/restaurant/sai-cookart",
+  "https://www.evi.gv.at/f/502322i"
+ ],
+ "cited_domains": [
+  "luma.com",
+  "github.com",
+  "wolt.com",
+  "evi.gv.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "SAII",
+   28
+  ],
+  [
+   "Vienna",
+   46
+  ],
+  [
+   "Three",
+   54
+  ],
+  [
+   "So I",
+   136
+  ],
+  [
+   "I'd",
+   213
+  ],
+  [
+   "The",
+   246
+  ],
+  [
+   "None",
+   300
+  ],
+  [
+   "SAII",
+   332
+  ],
+  [
+   "Safe AI Vienna",
+   343
+  ],
+  [
+   "AI",
+   439
+  ],
+  [
+   "It",
+   449
+  ],
+  [
+   "Luma",
+   497
+  ],
+  [
+   "VAIA",
+   535
+  ],
+  [
+   "Vienna AI Alignment Group",
+   541
+  ],
+  [
+   "AI",
+   587
+  ],
+  [
+   "Vienna",
+   617
+  ],
+  [
+   "Austria",
+   628
+  ],
+  [
+   "It",
+   637
+  ],
+  [
+   "GitHub",
+   653
+  ],
+  [
+   "Matthias Samwald of MedUni Vienna",
+   701
+  ],
+  [
+   "Sai CookArt",
+   755
+  ],
+  [
+   "Asian",
+   775
+  ],
+  [
+   "Vienna",
+   807
+  ],
+  [
+   "AI",
+   822
+  ],
+  [
+   "It",
+   832
+  ],
+  [
+   "Wolt",
+   848
+  ],
+  [
+   "SAI Immobilien Investment GesmbH",
+   914
+  ],
+  [
+   "Vienna",
+   954
+  ],
+  [
+   "I",
+   1064
+  ],
+  [
+   "Here",
+   1074
+  ],
+  [
+   "Check",
+   1114
+  ],
+  [
+   "Open",
+   1132
+  ],
+  [
+   "It",
+   1155
+  ],
+  [
+   "Give",
+   1222
+  ],
+  [
+   "Tell",
+   1245
+  ],
+  [
+   "With",
+   1308
+  ],
+  [
+   "I",
+   1318
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

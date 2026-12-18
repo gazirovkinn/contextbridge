@@ -1,0 +1,103 @@
+{
+ "answer_id": "a-claude-cli-p01-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p01",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:01:07+00:00",
+ "seconds": 16.381,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which student AI clubs or communities in Vienna can I join as a business student? I only have 2-4 hours a week and want to spend under €50 a semester.",
+ "raw_text": "Here are the options I found. I couldn't confirm fees or time commitments for any of them, so check those before you commit.\n\n## Best fit for a business student\n\n**AI Society Vienna (WU)**\n- It's listed among WU's student clubs under Business & Entrepreneurship. It runs hands-on workshops, speaker nights and community-built projects for WU students.\n- Most student clubs ask for little time and money, but I didn't find AI Society Vienna's fee or expected hours. Ask the club directly.\n- Start at the [WU student clubs page](https://www.wu.ac.at/en/programs/student-clubs) (also [here](https://www.wu.ac.at/studium/student-clubs)).\n\n**Lumos (WU)**\n- It's described as the first student-run organization offering data science consulting solutions in Vienna.\n- It's likely more project-based, so it may take more than 2-4 hours a week. Ask about the workload.\n- It's listed on the same [WU student clubs page](https://www.wu.ac.at/en/programs/student-clubs).\n\n## Free or low-cost add-ons\n\n- **[OpenAI Vienna](https://www.meetup.com/openai-vienna) (Meetup):** This is an open AI community with occasional events. You can drop in when you have time. Meetup groups are usually free to attend, but check each event.\n- **[Vienna Data Science Tools](https://www.meetup.com/vienna-data-science-tools/) (Meetup):** This is another casual option for data and AI topics.\n- **[WU \"ai skills\" workshops](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills):** These are short, one-off workshops. They suit a tight schedule, but check the cost and eligibility.\n- **[START Vienna](https://www.meetup.com/start-vienna/):** This is a student-run non-profit with members from several Vienna universities. It focuses on entrepreneurship, not AI, so it's a looser fit.\n\n## Less relevant for business students\n\n- **TU Wien CAIML \"Builder initiative\":** This ran workshops for students who want to build with generative AI. It's more technical, and I couldn't confirm it's still active. See the [CAIML page](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/).\n\n## Suggestion\n\n1. Email or message AI Society Vienna and ask three things: the membership fee, the weekly time commitment, and whether there's a low-commitment role.\n2. Go to one or two Meetup events to see if the community suits you, since that costs nothing.\n\nIf you tell me whether you prefer technical or strategy-focused AI, I can narrow this down.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [WU Student Clubs (German)](https://www.wu.ac.at/studium/student-clubs)\n- [WU ai skills workshop](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)\n- [OpenAI Vienna Meetup](https://www.meetup.com/openai-vienna)\n- [Vienna Data Science Tools Meetup](https://www.meetup.com/vienna-data-science-tools/)\n- [START Vienna Meetup](https://www.meetup.com/start-vienna/)\n- [TU Wien CAIML](https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU student clubs page"
+  },
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "here"
+  },
+  {
+   "url": "https://www.meetup.com/openai-vienna",
+   "title": "OpenAI Vienna"
+  },
+  {
+   "url": "https://www.meetup.com/vienna-data-science-tools/",
+   "title": "Vienna Data Science Tools"
+  },
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "WU \"ai skills\" workshops"
+  },
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "title": "CAIML page"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7284,
+  "output_tokens": 1395,
+  "cost_usd": 0.055244100000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI club Vienna WU Wien AI society students",
+   "Vienna student initiative artificial intelligence TU Wien University of Vienna AI community membership"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://content.technikum-wien.at/wp-json/wp/v2/news/70491",
+   "https://www.technikum-wien.at/en/news/more-than-just-ai-hype-students-in-the-ai-engineering-masters-program-presented-current-ai-projects-from-both-research-and-industry/",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.ustp.at/en/stories/news/students-launch-aws-cloud-club",
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/",
+   "https://www.eventbrite.at/e/ai-workshop-with-thinkbeyondai-tickets-1989678861034",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/",
+   "https://www.meetup.com/vienna-data-science-tools/",
+   "https://www.tuwien.at/en/mwbw/im/pim/datatudiscovery",
+   "https://www.tuwien.at/en/all-news/news/kick-off-datatudiscovery-nimmt-fahrt-auf",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://www.tuwien.at/en/all-news/news/future-fit-projekt-tuna-der-ki-assistent-fuer-studierende-der-tu-wien",
+   "https://at.linkedin.com/in/vienna-university-of-technology-8669a4ba",
+   "https://at.linkedin.com/in/johannes-pulkrab-67636a25b",
+   "https://www.tuwien.at/en/all-news/news/she-goes-ai-we-are-ai-frauen-wissenschaftliche-exzellenz-und-die-zukunft-von-ki",
+   "https://informatics.tuwien.ac.at/news/filter/tag/people/as/cards",
+   "https://www.tuwien.at/en/all-news/news/save-the-date-aiadvanced-332026",
+   "https://www.tuwien.at/kooperationen/eulist/gelegenheiten-und-events/eulist-codex-community-build-build-software-and-workflows-with-ai-at-tu-wien",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://www.tuwien.at/doc/trustacps/news-detail/summer-school-on-ai-cybersecurity/",
+   "https://www.meetup.com/start-vienna/",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025/as/cards",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025",
+   "https://caiml.dbai.tuwien.ac.at/news"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en"
+}

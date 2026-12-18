@@ -1,0 +1,43 @@
+{
+ "name": "en_bold_inline_citations_field",
+ "class": "prose",
+ "language": "en",
+ "offer": "saii",
+ "answer": {
+  "answer_id": "a-test-en_bold_inline_citations_field",
+  "measurement_id": "m-test",
+  "engine": "fixture",
+  "model": "hand",
+  "prompt_id": "p01",
+  "rep": 1,
+  "ts": "2026-12-12T12:00:00+01:00",
+  "ok": true,
+  "error": null,
+  "prompt_text": "",
+  "raw_text": "**SAII** runs monthly hack nights at TU Wien[1]. Its next event, the AI Hack Night, will take place on 14 March 2026. Membership is free for students.",
+  "citations": [
+   {
+    "url": "https://www.saii.at/events/hack-night",
+    "title": "Hack Night"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vienna",
+    "title": "Vienna"
+   }
+  ]
+ },
+ "expected": {
+  "brands": [
+   "SAII"
+  ],
+  "list_style": "prose",
+  "offer_mentioned": true,
+  "offer_position": 1,
+  "offer_cited": true,
+  "cited_domains": [
+   "saii.at",
+   "en.wikipedia.org"
+  ],
+  "stale_facts": 1
+ }
+}

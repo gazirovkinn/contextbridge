@@ -1,0 +1,897 @@
+{
+ "answer_id": "a-claude-cli-p29-r1",
+ "prompt_id": "p29",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Kanbuk",
+   "entity_id": "e403",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Kanbuk: Der Festpreis gilt für das ganze Team. Ein ganzer Tag kostet 1.690 € netto, ein halber Tag 890 € netto.",
+   "url": "https://kanbuk.com/leistungen/ki-automatisierung/ki-schulung/",
+   "source": "bulleted",
+   "offset": 476,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI·PRACT",
+   "entity_id": "e62",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "AI·PRACT: Der eintägige Microsoft-365-Copilot-Workshop ist auf Anfrage. Mehrtägige Inhouse-Trainings nennen einen Preis ab 395 € zzgl. USt.",
+   "url": "https://www.aipract.at/schulung",
+   "source": "bulleted",
+   "offset": 774,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Ventum Consulting",
+   "entity_id": "e404",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Ventum Consulting, Premotion, AI Workshop Austria, Teamland und NobleProg: Alle bieten Inhouse-Training in Wien an. Preise stehen nicht auf den Seiten, Sie müssen ein Angebot anfragen. Die englischspr",
+   "url": "https://www.ventum-consulting.com/en/trainings/ai-inhouse-training-vienna/",
+   "source": "bulleted",
+   "offset": 955,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "NobleProg",
+   "entity_id": "e54",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Ventum Consulting, Premotion, AI Workshop Austria, Teamland und NobleProg: Alle bieten Inhouse-Training in Wien an. Preise stehen nicht auf den Seiten, Sie müssen ein Angebot anfragen. Die englischspr",
+   "url": null,
+   "source": "prose",
+   "offset": 1487,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Start AI",
+   "entity_id": "e405",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Start AI (AI Factory Austria): Es ist ein ganztägiger Präsenzworkshop, derzeit aber nur auf Deutsch. Er findet bei AI Factory Austria statt, nicht bei Ihnen.",
+   "url": "https://ai-at.eu/en/services/bundles/start-ai/",
+   "source": "bulleted",
+   "offset": 1580,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1595,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Individuell",
+   "entity_id": "e250",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Individuell",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2037,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KMU.DIGITAL",
+   "entity_id": "e94",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "KMU.DIGITAL",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2198,
+   "alt_names": []
+  },
+  {
+   "name_raw": "tecTrain",
+   "entity_id": "e38",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Offene Kurse mit Einzelbuchung wären die teurere Variante für ein ganzes Team. Beispiele sind tecTrain mit 650 € pro Person für einen Tag und ARS mit Copilot-Kursen ab 710 € pro Person.",
+   "url": "https://www.tectrain.at/seminare/kuenstliche-intelligenz-machine-learning/chatgpt-kuenstliche-intelligenz-ai-workshop",
+   "source": "prose",
+   "offset": 2314,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ARS",
+   "entity_id": "e406",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Offene Kurse mit Einzelbuchung wären die teurere Variante für ein ganzes Team. Beispiele sind tecTrain mit 650 € pro Person für einen Tag und ARS mit Copilot-Kursen ab 710 € pro Person.",
+   "url": "https://ars.at/seminare/ki/",
+   "source": "prose",
+   "offset": 2483,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Executive Academy",
+   "entity_id": "e48",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "WU Executive Academy: Das Programm \"AI Transforming Business\" dauert vier Tage und ist ein offenes Programm für Einzelpersonen. Es ist kein Teamworkshop. Die Akademie veranstaltet aber auch eintägige ",
+   "url": "https://executiveacademy.at/en/programme/weiterbildung/kuenstliche-intelligenz",
+   "source": "bulleted",
+   "offset": 2576,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Academy for Continuing Education",
+   "entity_id": "e7",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TU Wien Academy for Continuing Education: Die offenen AI-Kurse sind meist auf Deutsch und mehrtägig. Es gibt aber maßgeschneiderte Corporate-Programme. Die Ansprechstelle ist corporate@tuwien.ac.at.",
+   "url": "https://www.tuwien.at/en/ace/programs/corporate-solutions/benefits",
+   "source": "bulleted",
+   "offset": 2943,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "TU Wien Corporate",
+   "entity_id": "e407",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Für Anfang Januar sollten Sie jetzt anfragen, denn die Ferienzeit macht die Termine knapp. Ich würde an 3 bis 4 Anbieter eine gleichlautende Anfrage schicken, zum Beispiel an Kanbuk, Ventum, Premotion",
+   "url": null,
+   "source": "prose",
+   "offset": 3549,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "ChatGPT",
+   "entity_id": "e13",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "die Inhalte, etwa ChatGPT, Copilot oder KI-Strategie.",
+   "url": null,
+   "source": "prose",
+   "offset": 3722,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Copilot",
+   "entity_id": "e29",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Copilot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3731,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KI-Strategie",
+   "entity_id": "e408",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "die Inhalte, etwa ChatGPT, Copilot oder KI-Strategie.",
+   "url": null,
+   "source": "prose",
+   "offset": 3744,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "KI-Workshop",
+   "entity_id": "e450",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "KI-Workshop",
+   "url": null,
+   "source": "known_entity",
+   "offset": 75,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Anfang Januar",
+   "entity_id": "e412",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Wiener Uni Anfang Januar",
+   "url": null,
+   "source": "known_entity",
+   "offset": 107,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Sprache",
+   "entity_id": "e212",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Sprache Englisch",
+   "url": null,
+   "source": "known_entity",
+   "offset": 174,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 19,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 476,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://kanbuk.com/leistungen/ki-automatisierung/ki-schulung/",
+  "https://ki-mentoring.at/ki-beratung-wien",
+  "https://www.aipract.at/schulung",
+  "https://www.ventum-consulting.com/en/trainings/ai-inhouse-training-vienna/",
+  "https://www.premotion.com/ai-consulting-vienna",
+  "https://aiworkshop.at/en/",
+  "https://www.teamland.com/ai-training/vienna",
+  "https://www.nobleprog.at/en/generative-ai/training/vienna",
+  "https://ai-at.eu/en/services/bundles/start-ai/",
+  "https://echtjetztki.at/was-kostet-ki-beratung-oesterreich/",
+  "https://www.tectrain.at/seminare/kuenstliche-intelligenz-machine-learning/chatgpt-kuenstliche-intelligenz-ai-workshop",
+  "https://ars.at/seminare/ki/",
+  "https://executiveacademy.at/en/programme/weiterbildung/kuenstliche-intelligenz",
+  "https://www.tuwien.at/en/ace/programs/corporate-solutions/benefits"
+ ],
+ "cited_domains": [
+  "kanbuk.com",
+  "ki-mentoring.at",
+  "aipract.at",
+  "ventum-consulting.com",
+  "premotion.com",
+  "aiworkshop.at",
+  "teamland.com",
+  "nobleprog.at",
+  "ai-at.eu",
+  "echtjetztki.at",
+  "tectrain.at",
+  "ars.at",
+  "executiveacademy.at",
+  "tuwien.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Kurz",
+   0
+  ],
+  [
+   "Ein",
+   13
+  ],
+  [
+   "Angebot",
+   26
+  ],
+  [
+   "KI-Workshop",
+   75
+  ],
+  [
+   "Wiener Uni Anfang Januar",
+   96
+  ],
+  [
+   "Bei",
+   146
+  ],
+  [
+   "Anbieter",
+   157
+  ],
+  [
+   "Sprache Englisch",
+   174
+  ],
+  [
+   "Die Preise",
+   202
+  ],
+  [
+   "Anbieterseiten",
+   229
+  ],
+  [
+   "Dasselbe",
+   276
+  ],
+  [
+   "Termine",
+   294
+  ],
+  [
+   "Verfügbarkeit",
+   306
+  ],
+  [
+   "Anbieter",
+   325
+  ],
+  [
+   "Inhouse-Workshops",
+   338
+  ],
+  [
+   "Wien\nDie Anbieter",
+   359
+  ],
+  [
+   "Regel",
+   391
+  ],
+  [
+   "Ihnen",
+   400
+  ],
+  [
+   "Büro",
+   410
+  ],
+  [
+   "Ob",
+   416
+  ],
+  [
+   "Englisch",
+   427
+  ],
+  [
+   "Sie",
+   453
+  ],
+  [
+   "Kanbuk",
+   481
+  ],
+  [
+   "Der Festpreis",
+   555
+  ],
+  [
+   "Team",
+   588
+  ],
+  [
+   "Ein",
+   594
+  ],
+  [
+   "Tag",
+   605
+  ],
+  [
+   "Tag",
+   642
+  ],
+  [
+   "KI-Mentoring",
+   664
+  ],
+  [
+   "Workshops",
+   723
+  ],
+  [
+   "Tag",
+   769
+  ],
+  [
+   "AI",
+   779
+  ],
+  [
+   "PRACT",
+   782
+  ],
+  [
+   "Der",
+   825
+  ],
+  [
+   "Microsoft-365-Copilot-Workshop",
+   839
+  ],
+  [
+   "Anfrage",
+   878
+  ],
+  [
+   "Mehrtägige Inhouse-Trainings",
+   887
+  ],
+  [
+   "Preis",
+   929
+  ],
+  [
+   "USt",
+   950
+  ],
+  [
+   "Ventum Consulting",
+   960
+  ],
+  [
+   "Premotion",
+   1057
+  ],
+  [
+   "AI Workshop Austria",
+   1118
+  ],
+  [
+   "Teamland",
+   1168
+  ],
+  [
+   "NobleProg",
+   1228
+  ],
+  [
+   "Alle",
+   1301
+  ],
+  [
+   "Inhouse-Training",
+   1313
+  ],
+  [
+   "Wien",
+   1333
+  ],
+  [
+   "Preise",
+   1342
+  ],
+  [
+   "Seiten",
+   1370
+  ],
+  [
+   "Sie",
+   1378
+  ],
+  [
+   "Angebot",
+   1393
+  ],
+  [
+   "Die",
+   1411
+  ],
+  [
+   "Seiten",
+   1434
+  ],
+  [
+   "Ventum",
+   1445
+  ],
+  [
+   "AI Workshop Austria",
+   1453
+  ],
+  [
+   "Teamland",
+   1474
+  ],
+  [
+   "NobleProg",
+   1487
+  ],
+  [
+   "Hinweis",
+   1506
+  ],
+  [
+   "Englisch",
+   1520
+  ],
+  [
+   "Start AI",
+   1585
+  ],
+  [
+   "AI Factory Austria",
+   1595
+  ],
+  [
+   "Es",
+   1667
+  ],
+  [
+   "Präsenzworkshop",
+   1690
+  ],
+  [
+   "Deutsch",
+   1728
+  ],
+  [
+   "Er",
+   1737
+  ],
+  [
+   "AI Factory Austria",
+   1751
+  ],
+  [
+   "Ihnen",
+   1787
+  ],
+  [
+   "Preisrahmen",
+   1797
+  ],
+  [
+   "Ein Inhouse-Tag",
+   1812
+  ],
+  [
+   "Wien",
+   1838
+  ],
+  [
+   "Preisübersicht",
+   1849
+  ],
+  [
+   "Echt",
+   1868
+  ],
+  [
+   "KI",
+   1879
+  ],
+  [
+   "Tage",
+   1989
+  ],
+  [
+   "Die Kanbuk-Preise",
+   1995
+  ],
+  [
+   "Ende",
+   2031
+  ],
+  [
+   "Individuell",
+   2037
+  ],
+  [
+   "Workshops",
+   2064
+  ],
+  [
+   "Trainer",
+   2089
+  ],
+  [
+   "Dazu",
+   2117
+  ],
+  [
+   "USt",
+   2134
+  ],
+  [
+   "Laut",
+   2139
+  ],
+  [
+   "Übersicht",
+   2154
+  ],
+  [
+   "Teilförderung",
+   2179
+  ],
+  [
+   "KMU.DIGITAL",
+   2198
+  ],
+  [
+   "Offene Kurse",
+   2220
+  ],
+  [
+   "Einzelbuchung",
+   2237
+  ],
+  [
+   "Variante",
+   2269
+  ],
+  [
+   "Team",
+   2293
+  ],
+  [
+   "Beispiele",
+   2299
+  ],
+  [
+   "Train",
+   2318
+  ],
+  [
+   "Person",
+   2458
+  ],
+  [
+   "Tag",
+   2475
+  ],
+  [
+   "ARS",
+   2484
+  ],
+  [
+   "Copilot-Kursen",
+   2522
+  ],
+  [
+   "Person",
+   2550
+  ],
+  [
+   "Universitäten",
+   2562
+  ],
+  [
+   "WU Executive Academy",
+   2581
+  ],
+  [
+   "Das Programm",
+   2686
+  ],
+  [
+   "AI Transforming Business",
+   2700
+  ],
+  [
+   "Tage",
+   2738
+  ],
+  [
+   "Programm",
+   2763
+  ],
+  [
+   "Einzelpersonen",
+   2776
+  ],
+  [
+   "Es",
+   2792
+  ],
+  [
+   "Teamworkshop",
+   2804
+  ],
+  [
+   "Die Akademie",
+   2818
+  ],
+  [
+   "Hands-on-AI-Workshops",
+   2864
+  ],
+  [
+   "Ich",
+   2887
+  ],
+  [
+   "Firmenworkshop",
+   2914
+  ],
+  [
+   "TU Wien Academy for Continuing Education",
+   2948
+  ],
+  [
+   "Die",
+   3061
+  ],
+  [
+   "AI-Kurse",
+   3073
+  ],
+  [
+   "Deutsch",
+   3097
+  ],
+  [
+   "Es",
+   3120
+  ],
+  [
+   "Corporate-Programme",
+   3150
+  ],
+  [
+   "Die Ansprechstelle",
+   3171
+  ],
+  [
+   "Unis",
+   3219
+  ],
+  [
+   "Firmenworkshops",
+   3233
+  ],
+  [
+   "Anbieter",
+   3281
+  ],
+  [
+   "Preise",
+   3291
+  ],
+  [
+   "Empfehlung\nFür Anfang Januar",
+   3333
+  ],
+  [
+   "Sie",
+   3370
+  ],
+  [
+   "Ferienzeit",
+   3399
+  ],
+  [
+   "Termine",
+   3420
+  ],
+  [
+   "Ich",
+   3435
+  ],
+  [
+   "Anbieter",
+   3456
+  ],
+  [
+   "Anfrage",
+   3485
+  ],
+  [
+   "Beispiel",
+   3507
+  ],
+  [
+   "Kanbuk",
+   3519
+  ],
+  [
+   "Ventum",
+   3527
+  ],
+  [
+   "Premotion",
+   3535
+  ],
+  [
+   "TU Wien Corporate",
+   3549
+  ],
+  [
+   "Darin",
+   3568
+  ],
+  [
+   "Teamgröße",
+   3596
+  ],
+  [
+   "Vorwissen",
+   3614
+  ],
+  [
+   "Englisch",
+   3627
+  ],
+  [
+   "Pflicht",
+   3640
+  ],
+  [
+   "Wunschtermin",
+   3655
+  ],
+  [
+   "Ort",
+   3675
+  ],
+  [
+   "Büro",
+   3680
+  ],
+  [
+   "Uni-Räume",
+   3690
+  ],
+  [
+   "Inhalte",
+   3708
+  ],
+  [
+   "ChatGPT",
+   3722
+  ],
+  [
+   "Copilot",
+   3731
+  ],
+  [
+   "KI-Strategie",
+   3744
+  ],
+  [
+   "Ich",
+   3759
+  ],
+  [
+   "Entwurf",
+   3779
+  ],
+  [
+   "Anfrage",
+   3797
+  ],
+  [
+   "Wenn Sie",
+   3816
+  ],
+  [
+   "Teamgröße",
+   3829
+  ],
+  [
+   "Themenschwerpunkt",
+   3843
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

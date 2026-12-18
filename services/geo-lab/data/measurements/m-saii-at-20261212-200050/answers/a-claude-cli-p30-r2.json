@@ -1,0 +1,113 @@
+{
+ "answer_id": "a-claude-cli-p30-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p30",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T23:53:48+00:00",
+ "seconds": 19.594,
+ "ok": true,
+ "error": null,
+ "prompt_text": "We'd like to co-host or sponsor an AI event with students in Vienna to meet possible interns, with a budget under €1,000. Who organises that kind of thing?",
+ "raw_text": "Several groups in Vienna run this kind of event, and sponsorship at your budget is realistic. These are the ones my search turned up, plus a few general suggestions.\n\n## Student-run groups\n- **[START Vienna](https://www.meetup.com/start-vienna/)** is a student non-profit with members from WU, TU Wien and the University of Vienna. It links students with startups and companies and runs START Hack Vienna. It's probably the best first contact.\n- **LUMOS Student Organisation** ran the Zero One Hack, an AI hackathon with industry challenges from companies such as UNIQA, in cooperation with AI Factory Austria. I only saw this in secondary posts, such as [this LinkedIn post](https://at.linkedin.com/in/cristianvortolomei), so check it directly.\n- **[AIM Austria](https://luma.com/geoffreyhinton)** is a student network at the intersection of medicine and technology. It co-presented a Hinton lecture at TU Wien, so it suits you if your work is health-related.\n- **Hack-Nation** has a [Vienna hub](https://luma.com/37954ppi) for its global AI hackathon.\n\n## University and institutional organisers\n- **WU Vienna:** The Innovation Office runs the [AI in Action Hackathon](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026). WU's idea lab also has [hackathon tracks sponsored by companies](https://www.wu.ac.at/gruenden/unser-angebot/ideate/idealab/hackathon-tracks-challenges). Wien Energie sponsored one of the tracks.\n- **FH Technikum Wien:** It ran the [Europe Tech Hackathon 2025](https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/) with AI themes. It was part of the ViennaUP Festival, and the jury included people from ÖBB and the Vienna Business Agency.\n- **TU Wien:** [TU Wien Informatics](https://informatics.tuwien.ac.at/ai/) and the CAIML centre host AI events, such as the AI Festival and a [machine learning hackathon](https://www.tuwien.at/en/all-news/news/maschinelles-lernen-trifft-auf-mikroskopie-nehmen-sie-am-hackathon-der-tu-wien-teil). These are institutional rather than student-run, so I'd approach them about co-hosting.\n\n## Suggestions\n- **Start with the student groups.** A sub-€1,000 sponsorship fits them well. It could cover food, drinks, prizes or venue costs, usually in exchange for a challenge track, a short talk and your logo.\n- **Ask to run a challenge track or a \"pitch your project\" slot.** This puts you in front of students without a big spend.\n- **Look at the student representations (StVs) for AI and informatics** at TU Wien, the University of Vienna and the FHs. They often run smaller meetups and talks and welcome sponsors.\n- **Contact each university's career or industry office.** I didn't verify these, but they often arrange company talks and career events.\n\nI found no sponsorship rates or packages for any of these groups, so you'll need to ask them. I'd email START Vienna and LUMOS first with your budget, the number of interns you want and your preferred format. Do you want a draft outreach email?\n\nSources:\n- [START Vienna (Meetup)](https://www.meetup.com/start-vienna/)\n- [AIM Austria (Luma)](https://luma.com/geoffreyhinton)\n- [Cristian Vortolomei (LinkedIn)](https://at.linkedin.com/in/cristianvortolomei)\n- [Hack-Nation Vienna Hub](https://luma.com/37954ppi)\n- [WU AI in Action Hackathon 2026](https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026)\n- [WU idea lab hackathon tracks](https://www.wu.ac.at/gruenden/unser-angebot/ideate/idealab/hackathon-tracks-challenges)\n- [FH Technikum Wien Europe Tech Hackathon 2025](https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/)\n- [TU Wien Informatics AI](https://informatics.tuwien.ac.at/ai/)\n- [TU Wien ML hackathon](https://www.tuwien.at/en/all-news/news/maschinelles-lernen-trifft-auf-mikroskopie-nehmen-sie-am-hackathon-der-tu-wien-teil)",
+ "citations": [
+  {
+   "url": "https://www.meetup.com/start-vienna/",
+   "title": "START Vienna"
+  },
+  {
+   "url": "https://at.linkedin.com/in/cristianvortolomei",
+   "title": "this LinkedIn post"
+  },
+  {
+   "url": "https://luma.com/geoffreyhinton",
+   "title": "AIM Austria"
+  },
+  {
+   "url": "https://luma.com/37954ppi",
+   "title": "Vienna hub"
+  },
+  {
+   "url": "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "title": "AI in Action Hackathon"
+  },
+  {
+   "url": "https://www.wu.ac.at/gruenden/unser-angebot/ideate/idealab/hackathon-tracks-challenges",
+   "title": "hackathon tracks sponsored by companies"
+  },
+  {
+   "url": "https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/",
+   "title": "Europe Tech Hackathon 2025"
+  },
+  {
+   "url": "https://informatics.tuwien.ac.at/ai/",
+   "title": "TU Wien Informatics"
+  },
+  {
+   "url": "https://www.tuwien.at/en/all-news/news/maschinelles-lernen-trifft-auf-mikroskopie-nehmen-sie-am-hackathon-der-tu-wien-teil",
+   "title": "machine learning hackathon"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7433,
+  "output_tokens": 1920,
+  "cost_usd": 0.0600903
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI organisations Vienna TU Wien University of Vienna AI society events sponsors",
+   "Vienna student hackathon AI sponsor partner companies (TU Wien, WU, BOKU, FH Technikum)"
+  ],
+  "search_result_urls": [
+   "https://informatics.tuwien.ac.at/news/filter/tag/ai/as/cards",
+   "https://informatics.tuwien.ac.at/news/2954",
+   "https://caiml.dbai.tuwien.ac.at/events",
+   "https://informatics.tuwien.ac.at/ai/",
+   "https://informatics.tuwien.ac.at/news/3021",
+   "https://caiml.dbai.tuwien.ac.at/news",
+   "https://csd2015.forsyte.at/sponsorship.php",
+   "https://informatics.tuwien.ac.at/news/3022",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://informatics.tuwien.ac.at/news/filter/year/2025/as/cards",
+   "https://luma.com/geoffreyhinton",
+   "https://at.linkedin.com/in/cristianvortolomei",
+   "https://informatics.tuwien.ac.at/news/filter/year/2026/as/cards",
+   "https://www.meetup.com/start-vienna/",
+   "https://www.tuwien.at/en/dnaustria-rss-englisch/88",
+   "https://informatics.tuwien.ac.at/news/filter/kind/event/year/2026/as/cards",
+   "https://informatics.tuwien.ac.at/news/filter/kind/event/as/cards",
+   "https://at.linkedin.com/in/johannes-pulkrab-67636a25b",
+   "https://www.technikum-wien.at/en/news/europe-tech-hackathon-2025-artificial-intelligence-for-a-sustainable-future/",
+   "https://at.linkedin.com/in/florian-trimmel/en",
+   "https://content.technikum-wien.at/wp-json/wp/v2/news/71817",
+   "https://unido.org/node/9662042",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-2026",
+   "https://at.linkedin.com/in/davidkedra",
+   "https://at.linkedin.com/in/azadkhoo",
+   "https://www.bwl.uni-mannheim.de/en/details/ai-in-action-hackathon-20-35-participants-spent-three-days-experimenting-in-the-explab/",
+   "https://www.tuwien.at/en/all-news/news/maschinelles-lernen-trifft-auf-mikroskopie-nehmen-sie-am-hackathon-der-tu-wien-teil",
+   "https://luma.com/37954ppi",
+   "https://www.wu.ac.at/innovationoffice/innovationsprogramm/ai-in-action-hackathon-20/ai-in-action-2025",
+   "https://www.wu.ac.at/gruenden/unser-angebot/ideate/idealab/hackathon-tracks-challenges",
+   "https://www.bwl.uni-mannheim.de/news/ai-in-action-hackathon-20-35-teilnehmende-experimentierten-drei-tage-im-explab/",
+   "https://at.linkedin.com/in/rneuherz",
+   "https://at.linkedin.com/in/patriziaburgerdiallo",
+   "https://cispa.de/en/cispa-hackathon-championship-vienna",
+   "https://at.linkedin.com/in/manuelzach"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

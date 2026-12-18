@@ -1,0 +1,77 @@
+{
+ "answer_id": "a-claude-cli-p41-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p41",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:18:38+00:00",
+ "seconds": 10.368,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Is there an AI society for business students at WU Vienna?",
+ "raw_text": "Yes, it looks like there is. WU's student clubs page lists two relevant groups:\n\n- **AI Society Vienna** is an interest-based club open to all WU students. It runs hands-on AI workshops, speaker nights and community-built projects. It also connects students with partner companies and with an international partner, AI @ Penn.\n- **Lumos** is a student-led group that works on data and AI projects for business challenges and links students with companies.\n\nI didn't find any other WU-wide AI student association. I also couldn't reach AI Society Vienna's own website, so I can't tell you about membership, fees or upcoming events. Check the club's website or social channels for those, or ask through WU's student clubs page.\n\nWU says a new student club needs at least two WU students to start. So if neither group fits, you could found your own.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [WU Student Clubs (German page)](https://www.wu.ac.at/studium/student-clubs)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "WU Student Clubs"
+  },
+  {
+   "url": "https://www.wu.ac.at/studium/student-clubs",
+   "title": "WU Student Clubs (German page)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5224,
+  "output_tokens": 611,
+  "cost_usd": 0.0273446
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "WU Vienna student association AI artificial intelligence society students"
+  ],
+  "search_result_urls": [
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://blog.wu.ac.at/en/2026/05/ai-controversies-do-we-still-need-education/",
+   "https://blog.wu.ac.at/en/?p=18562",
+   "https://www.wu.ac.at/applied-ai-and-scientific-computing/events/past-events",
+   "https://wu.ac.at/applied-ai-network/events/past-events",
+   "https://www.wu.ac.at/en/applied-ai-and-scientific-computing/events/past-events",
+   "https://www.fh-wien.ac.at/wp-content/uploads/2025/08/Press-Release-–-Use-of-AI-in-Education.pdf",
+   "https://at.linkedin.com/in/karin-dudziak-60414b338",
+   "https://www.wu.ac.at/en/the-university/events-archive/detail/ai-controversies",
+   "https://aic.ai.wu.ac.at/~polleres/presentations/20250625_WU_ISOM.pdf",
+   "https://www.wu.ac.at/en/applied-ai-network/events/past-events",
+   "https://mailman3.wu.ac.at/hyperkitty/list/wu-studierende@wu.ac.at/2024/1/",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://www.wu.ac.at/en/wumatters/terminkalender/detail/ai-controversies",
+   "https://blog.wu.ac.at/en/wp-json/wp/v2/posts/18562",
+   "https://www.fh-wien.ac.at/en/press-releases/artificial-intelligence-in-classrooms-and-lecture-halls-wkw-research-project-shows-intensive-ai-use-in-education/"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 3,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

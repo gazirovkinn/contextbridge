@@ -1,0 +1,97 @@
+{
+ "answer_id": "a-claude-cli-p01-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p01",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T00:04:09+00:00",
+ "seconds": 14.891,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which student AI clubs or communities in Vienna can I join as a business student? I only have 2-4 hours a week and want to spend under €50 a semester.",
+ "raw_text": "Here are the options I found for a business student in Vienna. The search results didn't give fees or time commitments for any of them, so check those before you commit.\n\n**At WU (Vienna University of Economics and Business)**\n- **AI Society Vienna** is the best fit. It's listed as an interest-based club open to all WU students. It runs hands-on workshops from beginner to advanced, with a certificate at each level. It also has speaker nights and community-built projects. Workshops and events should fit 2-4 hours a week, since you can pick what to attend. I didn't find a membership fee or sign-up process.\n- **Lumos** is a student-led organisation for Data and AI. Members build technical solutions for real business challenges with partner companies. It looks more selective and project-based, so it may take more time than you have. It's worth asking about the weekly commitment.\n- WU's [student clubs page](https://www.wu.ac.at/en/programs/student-clubs) lists other clubs, and some may touch on tech or entrepreneurship.\n\n**Open communities (not tied to a university)**\n- The [Global AI Vienna chapter](https://globalai.community/chapters/vienna/) is a group of AI enthusiasts.\n- The [OpenAI Vienna Meetup](https://www.meetup.com/openai-vienna) covers AI, machine learning and deep learning. Meetups are usually free and drop-in, so they're an easy way to stay under €50.\n\nI found no dedicated AI student club at TU Wien or the University of Vienna. That doesn't mean none exists, because my search was limited. Check their student union (ÖH) pages if you want to look further.\n\n**Fitting your limits**\n1. Start with AI Society Vienna, and use the Meetup and Global AI events as extras.\n2. Before joining, ask each group about membership fees, expected hours and any application. Student clubs often charge nothing or only a small fee, but I couldn't confirm that for these.\n3. Attend one event first to see whether it suits you.\n\nSources:\n- [WU Student Clubs](https://www.wu.ac.at/en/programs/student-clubs)\n- [WU Studierenden Clubs (Founding Center)](https://www.wu.ac.at/en/starting-up/network/studierenden-clubs)\n- [Global AI Vienna chapter](https://globalai.community/chapters/vienna/)\n- [OpenAI Vienna Meetup](https://www.meetup.com/openai-vienna)",
+ "citations": [
+  {
+   "url": "https://www.wu.ac.at/en/programs/student-clubs",
+   "title": "student clubs page"
+  },
+  {
+   "url": "https://globalai.community/chapters/vienna/",
+   "title": "Global AI Vienna chapter"
+  },
+  {
+   "url": "https://www.meetup.com/openai-vienna",
+   "title": "OpenAI Vienna Meetup"
+  },
+  {
+   "url": "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "title": "WU Studierenden Clubs (Founding Center)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6601,
+  "output_tokens": 1025,
+  "cost_usd": 0.0487114
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "student AI club Vienna WU Wien TU Wien University of Vienna AI student association",
+   "WU Vienna student initiatives AI data science club membership"
+  ],
+  "search_result_urls": [
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence/team",
+   "https://www.wu.ac.at/en/programs/student-clubs",
+   "https://www.meetup.com/openai-vienna",
+   "https://www.ai-association.uni-bayreuth.de/en/index.html",
+   "https://www.ustp.at/en/stories/news/students-launch-aws-cloud-club",
+   "https://campusgroups.erau.edu/aic/",
+   "https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-affairs/student-clubs",
+   "https://connect.uwstout.edu/AISPARK/",
+   "https://www.qut.edu.au/about/faculty-of-science/insights/club-spotlight-ai-and-ml-society",
+   "https://www.ai-association.uni-bayreuth.de/",
+   "https://www.buffalo.edu/ubnow/stories/2023/11/AI-club.html",
+   "https://ai.ufl.edu/about/the-ai-center/ai-student-club/",
+   "https://oeh.jku.at/en/study/technik-und-naturwissenschaften/artificial-intelligence",
+   "https://ai-association.uni-bayreuth.de/en/Our-meetings/index.html",
+   "https://globalai.community/chapters/vienna/",
+   "https://www.meetup.com/Vienna-School-of-AI/events/254985306",
+   "https://groups.gsb.columbia.edu/AIC/",
+   "https://www.wu.ac.at/studium/student-clubs",
+   "https://www.wu.ac.at/en/starting-up/network/studierenden-clubs",
+   "https://www.wu.ac.at/en/the-university/news-and-events/news/details-news/detail/wu-strengthens-data-literacy-focus-in-teaching-and-research",
+   "https://datascience.univie.ac.at/about-us/membership/",
+   "https://at.linkedin.com/in/karin-dudziak-60414b338",
+   "https://www.wu.ac.at/gruenden/ueber-uns/inspiration/studiclubs",
+   "https://aic.ai.wu.ac.at/~polleres/presentations/20250113DataScience-SBWL-Messe_WU_Wien.pdf",
+   "https://aic.ai.wu.ac.at/~polleres/presentations/20250625_WU_ISOM.pdf",
+   "https://www.modul.ac.at/student-life/life-as-a-modulian/student-clubs",
+   "https://executiveacademy.at/en/landing/data-science",
+   "https://wu.ac.at/star/wu-sdg-hub/student-organizations",
+   "https://at.linkedin.com/in/lixue-h-51bb71350",
+   "https://modul.ac.at/study-at-mu/getting-more-out-of-mu/student-clubs"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

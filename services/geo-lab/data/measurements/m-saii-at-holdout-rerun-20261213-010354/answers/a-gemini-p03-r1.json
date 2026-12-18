@@ -1,0 +1,79 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "measurement_id": "m-saii-at-holdout-rerun-20261213-010354",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T00:06:07+00:00",
+ "seconds": 93.367,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+ "raw_text": "A **€2,000 budget** (especially if €2,000 **net**, before Austria’s 20% VAT) is realistic for a **half-day on-site AI workshop in Vienna**, though many flat-rate packages cap at 10–12 people—so you should confirm upfront that **15 participants** are covered without a surcharge.\n\n### Best-Fit Providers in Vienna (~€1,200 – €2,000 net)\n\n1. **[deine KI Agentur](https://deinekiagentur.com)** (Vienna)\n   * **Price & Fit:** **From €1,400 net** for a half-day (3–4 hours), travel in Vienna included. Their *Impulsworkshop* explicitly covers **up to 15 people**; their *ChatGPT/Claude Setup Workshop* (also from €1,400 net) lists up to 12 people, so ask if they can combine or extend to 15.\n   * **Data Protection:** Covers practical GDPR data-protection setup, internal usage rules, and includes **EU AI Act (Art. 4) training certificates** (*Schulungsnachweis*).\n\n2. **[Lumetria](https://lumetria.at)** (Vienna)\n   * **Price & Fit:** **From €1,900 net** for their *AI Literacy Package (EU AI Act Art. 4)* in-house/half-day format (confirm their participant limit for 15 people).\n   * **Data Protection:** Focused specifically on safe handling of AI and **data protection** (rules for sensitive, confidential, and personal data), hands-on workflow exercises, and Art. 4 compliance certificates.\n\n3. **[datastan.at](https://datastan.at)** (Gabriel Bachmann, Vienna)\n   * **Price & Fit:** **From €1,200 net** per half-day. Available in **English or German** on-site in Vienna (base group cap is 12 people per group, so confirm pricing for 15).\n   * **Data Protection:** Covers safe data handling with company-approved tools (e.g., ChatGPT, Microsoft Copilot) and what confidential data may or may not be entered. *Note: They explicitly state their workshops do not produce a legally certified corporate AI/GDPR policy.*\n\n4. **[ex-nihilo GmbH](https://ex-nihilo.ai)** (Vienna)\n   * **Price & Fit:** **€900 – €1,500** fixed price for a half-day on-site workshop in Vienna (travel included).\n   * **Data Protection:** More focused on workflow mapping and identifying a first AI use case, addressing data pathways, hosting, permissions, and model providers for your setup.\n\n5. **[Karma Marketing](https://karmamarketing.io)** (Vienna)\n   * **Price & Fit:** **From €1,490 net** for a half-day practical workshop in Vienna.\n   * **Data Protection:** Geared toward identifying automation opportunities with GDPR (EU hosting, data minimization) and EU AI Act considerations.\n\n---\n\n### Custom-Quote & Legal-Heavy Alternatives in Vienna\n* **[Akademie für KI](https://akademie-ki.com) / [WunderMind](https://wunder-mind.com)** (1010 Vienna): Offer tailored in-house workshops in **English and German** covering practical AI use alongside **GDPR (DSGVO)**, EU AI Act, copyright, and internal guidelines. Pricing is quote-based (mostly 1-day+ formats advertised, so check if they offer a half-day within €2,000).\n* **[ARS Akademie](https://ars.at)** & **[WIFI Wien](https://wifiwien.at)**: Traditional Austrian training providers offering custom in-house seminars specifically focused on **AI & Data Protection / GDPR** (including DPIAs / *Datenschutz-Folgenabschätzung*). Pricing is on request.\n* *Options likely above your €2,000 budget for 15 people:* **Blck Alpaca** (`blckalpaca.at`, which partners with Vienna law firm PHH) starts at €5,000 excl. VAT (1–2 days); **Value Design** (`valuedesign.ventures`) and **datenschutzexperte24.net** price per participant (€490 and €249 net/person respectively).\n\n---\n\n### Checklist Before Reaching Out\n* **Net vs. Gross:** Clarify whether €2,000 is net (€2,400 incl. 20% VAT) or gross (~€1,667 net).\n* **Practical Rules vs. Legal Advice:** Most AI agencies teach *operational* GDPR hygiene (approved tools, disabling model training, what data not to paste, basic AI guidelines) rather than formal legal counsel or a DPIA. If you need formal legal sign-off, ask ARS Akademie or an IT/data-protection lawyer.\n* **EU AI Act Art. 4 Proof:** Ask for individual **participation certificates** (*Schulungsbestätigung*), which agencies like *deine KI Agentur* and *Lumetria* include.\n* **Language & Stack:** Specify if the session must be in **English** and mention which tools your team actually has access to (e.g., Microsoft 365 Copilot, ChatGPT Business/Enterprise, Claude).\n* **Potential Funding:** Depending on your company size and eligibility, Vienna companies can sometimes offset training/digitalization costs via the **Wirtschaftsagentur Wien**, **waff**, or **FFG Skills Schecks**.",
+ "citations": [
+  {
+   "url": "https://deinekiagentur.com",
+   "title": "deine KI Agentur"
+  },
+  {
+   "url": "https://lumetria.at",
+   "title": "Lumetria"
+  },
+  {
+   "url": "https://datastan.at",
+   "title": "datastan.at"
+  },
+  {
+   "url": "https://ex-nihilo.ai",
+   "title": "ex-nihilo GmbH"
+  },
+  {
+   "url": "https://karmamarketing.io",
+   "title": "Karma Marketing"
+  },
+  {
+   "url": "https://akademie-ki.com",
+   "title": "Akademie für KI"
+  },
+  {
+   "url": "https://wunder-mind.com",
+   "title": "WunderMind"
+  },
+  {
+   "url": "https://ars.at",
+   "title": "ARS Akademie"
+  },
+  {
+   "url": "https://wifiwien.at",
+   "title": "WIFI Wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 55317,
+  "output_tokens": 6178,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 91.498668,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en",
+ "wave": 1,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

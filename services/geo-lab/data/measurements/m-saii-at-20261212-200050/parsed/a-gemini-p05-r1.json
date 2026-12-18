@@ -1,0 +1,1017 @@
+{
+ "answer_id": "a-gemini-p05-r1",
+ "prompt_id": "p05",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Lumos (lumostech.org)",
+   "url": "https://lumostech.org",
+   "source": "bulleted",
+   "offset": 466,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 592,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "TU Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 596,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enterprise",
+   "entity_id": "e483",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Junior Enterprise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 636,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IBM",
+   "entity_id": "e583",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "IBM",
+   "url": null,
+   "source": "known_entity",
+   "offset": 843,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Erste Bank",
+   "entity_id": "e164",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Erste Bank",
+   "url": null,
+   "source": "known_entity",
+   "offset": 848,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Young AI Leaders",
+   "entity_id": "e16",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Young AI Leaders – Vienna Hub (youngaileaders.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1217,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "AI Factory Austria",
+   "entity_id": "e6",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "AI Factory Austria",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1405,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Netzwerk",
+   "entity_id": "e260",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Netzwerk",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1859,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "AI Society Vienna (aisocietyvienna.tech)",
+   "url": "https://aisocietyvienna.tech",
+   "source": "bulleted",
+   "offset": 1868,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Wiener Unis",
+   "entity_id": "e523",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Wiener Unis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2057,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Agents",
+   "entity_id": "e711",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "AI Agents",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2178,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prompting",
+   "entity_id": "e558",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Prompting",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2189,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Orga-Rollen",
+   "entity_id": "e330",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Orga-Rollen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2352,
+   "alt_names": []
+  },
+  {
+   "name_raw": "innovAIte",
+   "entity_id": "e24",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "innovAIte (innovaite.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2500,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Informatik",
+   "entity_id": "e337",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Informatik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2797,
+   "alt_names": []
+  },
+  {
+   "name_raw": "GDG on Campus",
+   "entity_id": "e27",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "GDG on Campus – TU Wien *(ehem. Google Developer Student Club)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2849,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Cloud",
+   "entity_id": "e455",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Cloud",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3018,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TU Wien Robotics Club",
+   "entity_id": "e10",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "TU Wien Robotics Club (tuwrc.at)",
+   "url": "https://tuwrc.at",
+   "source": "bulleted",
+   "offset": 3116,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Young AI Leaders Vienna Hub",
+   "entity_id": "e495",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Melde dich direkt bei der AI Society Vienna an (sofortiger Einstieg in die Community, Workshops und Hackathons) und bewirb dich zum nächsten Semesterstart zusätzlich bei Lumos oder dem Young AI Leader",
+   "url": null,
+   "source": "prose",
+   "offset": 3685,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Technik/Forschung",
+   "entity_id": "e494",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Je nachdem, ob du eher reale Praxisprojekte, Networking/Hackathons oder Technik/Forschung suchst, passen diese Gruppen am besten für Kontakte und den Lebenslauf:",
+   "url": null,
+   "source": "prose",
+   "offset": 304,
+   "alt_names": [],
+   "intro": true,
+   "is_lookalike": false
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 466,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://lumostech.org",
+  "https://aisocietyvienna.tech",
+  "https://tuwrc.at"
+ ],
+ "cited_domains": [
+  "lumostech.org",
+  "aisocietyvienna.tech",
+  "tuwrc.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ja",
+   0
+  ],
+  [
+   "Wien",
+   7
+  ],
+  [
+   "KI-Gruppen",
+   48
+  ],
+  [
+   "Nachricht",
+   74
+  ],
+  [
+   "Alle",
+   94
+  ],
+  [
+   "Optionen",
+   106
+  ],
+  [
+   "Studierende",
+   124
+  ],
+  [
+   "Budget",
+   193
+  ],
+  [
+   "Semester",
+   213
+  ],
+  [
+   "Je",
+   224
+  ],
+  [
+   "Praxisprojekte",
+   255
+  ],
+  [
+   "Networking",
+   275
+  ],
+  [
+   "Hackathons",
+   286
+  ],
+  [
+   "Technik",
+   306
+  ],
+  [
+   "Forschung",
+   314
+  ],
+  [
+   "Gruppen",
+   347
+  ],
+  [
+   "Kontakte",
+   369
+  ],
+  [
+   "Lebenslauf",
+   386
+  ],
+  [
+   "Am",
+   411
+  ],
+  [
+   "Lebenslauf",
+   432
+  ],
+  [
+   "Praxisprojekte",
+   450
+  ],
+  [
+   "Lumos",
+   470
+  ],
+  [
+   "Was",
+   525
+  ],
+  [
+   "Eine",
+   539
+  ],
+  [
+   "Studierendeninitiative",
+   562
+  ],
+  [
+   "WU",
+   592
+  ],
+  [
+   "TU Wien",
+   596
+  ],
+  [
+   "Uni Wien",
+   605
+  ],
+  [
+   "Stil",
+   618
+  ],
+  [
+   "Junior Enterprise",
+   629
+  ],
+  [
+   "Fokus",
+   651
+  ],
+  [
+   "Data Science & KI",
+   663
+  ],
+  [
+   "Was",
+   690
+  ],
+  [
+   "Im",
+   710
+  ],
+  [
+   "Builders Club",
+   714
+  ],
+  [
+   "Teams",
+   764
+  ],
+  [
+   "KI",
+   780
+  ],
+  [
+   "Datenprojekten",
+   788
+  ],
+  [
+   "Unternehmenspartner",
+   807
+  ],
+  [
+   "B",
+   831
+  ],
+  [
+   "Siemens",
+   834
+  ],
+  [
+   "IBM",
+   843
+  ],
+  [
+   "Erste Bank",
+   848
+  ],
+  [
+   "Wiener Stadtwerke",
+   860
+  ],
+  [
+   "Dazu",
+   880
+  ],
+  [
+   "Workshops",
+   893
+  ],
+  [
+   "Academy",
+   905
+  ],
+  [
+   "Hackathons",
+   916
+  ],
+  [
+   "Community-Events",
+   931
+  ],
+  [
+   "Kosten",
+   955
+  ],
+  [
+   "Verein",
+   989
+  ],
+  [
+   "Hinweis",
+   1004
+  ],
+  [
+   "Einstieg",
+   1016
+  ],
+  [
+   "Die Aufnahme",
+   1028
+  ],
+  [
+   "Bewerbungsfenster",
+   1052
+  ],
+  [
+   "Semesterbeginn",
+   1073
+  ],
+  [
+   "Herbst-Fenster",
+   1093
+  ],
+  [
+   "Oktober",
+   1122
+  ],
+  [
+   "Semester",
+   1148
+  ],
+  [
+   "Website",
+   1180
+  ],
+  [
+   "Warteliste",
+   1196
+  ],
+  [
+   "Young AI Leaders",
+   1221
+  ],
+  [
+   "Vienna Hub",
+   1240
+  ],
+  [
+   "Was",
+   1281
+  ],
+  [
+   "Der Wiener Hub",
+   1295
+  ],
+  [
+   "AI for Good",
+   1324
+  ],
+  [
+   "Nachwuchsinitiative",
+   1337
+  ],
+  [
+   "Ökosystem",
+   1382
+  ],
+  [
+   "AI Factory Austria",
+   1405
+  ],
+  [
+   "AI",
+   1425
+  ],
+  [
+   "AT",
+   1428
+  ],
+  [
+   "Was",
+   1440
+  ],
+  [
+   "Du",
+   1460
+  ],
+  [
+   "Verantwortung",
+   1479
+  ],
+  [
+   "Team",
+   1502
+  ],
+  [
+   "Software & Research",
+   1509
+  ],
+  [
+   "Skills & Education",
+   1532
+  ],
+  [
+   "Community & Events",
+   1554
+  ],
+  [
+   "Operations & Growth",
+   1580
+  ],
+  [
+   "Workshops",
+   1624
+  ],
+  [
+   "Projekten",
+   1634
+  ],
+  [
+   "Richtung KI-Branche",
+   1675
+  ],
+  [
+   "Forschung",
+   1696
+  ],
+  [
+   "Governance",
+   1710
+  ],
+  [
+   "Kosten",
+   1728
+  ],
+  [
+   "Bewerbung",
+   1747
+  ],
+  [
+   "Intake-Zyklen",
+   1760
+  ],
+  [
+   "Mitarbeit",
+   1796
+  ],
+  [
+   "Niedrigschwelliger Einstieg",
+   1821
+  ],
+  [
+   "Netzwerk",
+   1859
+  ],
+  [
+   "AI Society Vienna",
+   1872
+  ],
+  [
+   "Was",
+   1953
+  ],
+  [
+   "Ein",
+   1967
+  ],
+  [
+   "WU-Studierenden",
+   1975
+  ],
+  [
+   "KI-Verein",
+   2018
+  ],
+  [
+   "Studierende",
+   2039
+  ],
+  [
+   "Wiener Unis",
+   2057
+  ],
+  [
+   "Fachrichtungen",
+   2073
+  ],
+  [
+   "Coding-Background",
+   2106
+  ],
+  [
+   "Was",
+   2132
+  ],
+  [
+   "Hands-on Workshops",
+   2152
+  ],
+  [
+   "B",
+   2175
+  ],
+  [
+   "AI Agents",
+   2178
+  ],
+  [
+   "Prompting",
+   2189
+  ],
+  [
+   "Speaker Nights",
+   2201
+  ],
+  [
+   "Gründer",
+   2220
+  ],
+  [
+   "Forschenden",
+   2238
+  ],
+  [
+   "Hackathons",
+   2256
+  ],
+  [
+   "Für",
+   2268
+  ],
+  [
+   "Lebenslauf",
+   2276
+  ],
+  [
+   "Hackathons",
+   2309
+  ],
+  [
+   "Projektteams",
+   2339
+  ],
+  [
+   "Orga-Rollen",
+   2352
+  ],
+  [
+   "Kosten",
+   2381
+  ],
+  [
+   "Aufnahme",
+   2400
+  ],
+  [
+   "Formular",
+   2428
+  ],
+  [
+   "Website",
+   2445
+  ],
+  [
+   "WhatsApp-Community",
+   2460
+  ],
+  [
+   "Member-Portal",
+   2483
+  ],
+  [
+   "AIte",
+   2509
+  ],
+  [
+   "Was",
+   2539
+  ],
+  [
+   "Eine",
+   2553
+  ],
+  [
+   "Initiative",
+   2586
+  ],
+  [
+   "Wien",
+   2600
+  ],
+  [
+   "KI",
+   2609
+  ],
+  [
+   "Innovation",
+   2625
+  ],
+  [
+   "Was",
+   2643
+  ],
+  [
+   "Ehrenamtliche Mitarbeit",
+   2663
+  ],
+  [
+   "Events",
+   2690
+  ],
+  [
+   "Projekten",
+   2698
+  ],
+  [
+   "Wissenstransfer",
+   2712
+  ],
+  [
+   "KI",
+   2747
+  ],
+  [
+   "Kosten",
+   2757
+  ],
+  [
+   "Wenn",
+   2789
+  ],
+  [
+   "Informatik",
+   2797
+  ],
+  [
+   "Technik",
+   2810
+  ],
+  [
+   "Coding & Deep Tech",
+   2829
+  ],
+  [
+   "GDG",
+   2853
+  ],
+  [
+   "Campus",
+   2860
+  ],
+  [
+   "TU Wien",
+   2869
+  ],
+  [
+   "Google Developer Student Club",
+   2887
+  ],
+  [
+   "Was",
+   2925
+  ],
+  [
+   "Studentische Entwickler-Community",
+   2939
+  ],
+  [
+   "TU Wien",
+   2980
+  ],
+  [
+   "Software Engineering",
+   2996
+  ],
+  [
+   "Cloud",
+   3018
+  ],
+  [
+   "Machine Learning",
+   3028
+  ],
+  [
+   "AI",
+   3045
+  ],
+  [
+   "Tech-Talks",
+   3065
+  ],
+  [
+   "Workshops",
+   3080
+  ],
+  [
+   "Kosten",
+   3097
+  ],
+  [
+   "TU Wien Robotics Club",
+   3120
+  ],
+  [
+   "Was",
+   3181
+  ],
+  [
+   "Studentischer Deep-Tech-Club",
+   3195
+  ],
+  [
+   "TU Wien",
+   3231
+  ],
+  [
+   "Schnittstelle",
+   3246
+  ],
+  [
+   "Robotik",
+   3264
+  ],
+  [
+   "AI",
+   3276
+  ],
+  [
+   "ML",
+   3279
+  ],
+  [
+   "Lab-Zugang",
+   3289
+  ],
+  [
+   "Budget",
+   3304
+  ],
+  [
+   "Prototypen",
+   3315
+  ],
+  [
+   "Rollen",
+   3332
+  ],
+  [
+   "Events",
+   3343
+  ],
+  [
+   "Partnerships",
+   3350
+  ],
+  [
+   "Tech-Studium",
+   3368
+  ],
+  [
+   "Kosten",
+   3389
+  ],
+  [
+   "Empfehlung",
+   3416
+  ],
+  [
+   "Kombination",
+   3435
+  ],
+  [
+   "Leute",
+   3448
+  ],
+  [
+   "Lebenslauf",
+   3477
+  ],
+  [
+   "Melde",
+   3492
+  ],
+  [
+   "AI Society Vienna",
+   3520
+  ],
+  [
+   "Einstieg",
+   3555
+  ],
+  [
+   "Community",
+   3571
+  ],
+  [
+   "Workshops",
+   3582
+  ],
+  [
+   "Hackathons",
+   3596
+  ],
+  [
+   "Semesterstart",
+   3637
+  ],
+  [
+   "Lumos",
+   3668
+  ],
+  [
+   "Young AI Leaders Vienna Hub",
+   3687
+  ],
+  [
+   "Unternehmens",
+   3740
+  ],
+  [
+   "Teamprojekt",
+   3759
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "* AI Society Vienna (aisocietyvienna.tech)",
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

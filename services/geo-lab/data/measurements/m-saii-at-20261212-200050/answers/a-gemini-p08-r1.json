@@ -1,0 +1,54 @@
+{
+ "answer_id": "a-gemini-p08-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p08",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:09:40+00:00",
+ "seconds": 88.261,
+ "ok": true,
+ "error": null,
+ "prompt_text": "wann ist das nächste KI-Event für Studis in Wien und was kostet der Eintritt?",
+ "raw_text": "Das nächste große, praxisnahe KI-Event in Wien direkt am Uni-Campus, das explizit auch für Studierende offen ist, findet bereits in wenigen Tagen statt:\n\n### 1. Nächstes Campus-Highlight: Cursor Hackathon Vienna\n* **Wann:** **Freitag, 18. Dezember 2026**, 10:00 – 21:30 Uhr\n* **Wo:** WU Wien – Library & Learning Center (LC), Welthandelsplatz 1, 1020 Wien\n* **Eintritt:** **Kostenlos**, allerdings ist eine vorherige Registrierung über [Luma](https://luma.com/spacexaihackathon) sowie eine Bestätigung durch die Organisatoren nötig.\n* **Worum geht’s:** Entwicklung funktionierender KI-Agenten (z. B. für Wirtschaft, Life Sciences, Biologie, Chemie oder Engineering) – allein oder im Team (bis zu 4 Personen), mit Live-Demos statt klassischer Pitch-Decks.\n\n---\n\n### 2. Noch früher (thematisch fokussiert auf Marketing/E-Commerce)\n* **AI Growth Meetup #5**\n  * **Wann:** **Mittwoch, 16. Dezember 2026**, 18:30 – 22:00 Uhr\n  * **Wo:** Café Neunzehn, Döblinger Hauptstraße 23–25, 1190 Wien\n  * **Eintritt:** **Kostenlos** (begrenzte Plätze, Anmeldung über Meetup erforderlich; Speisen & Getränke auf eigene Kosten).\n  * **Fokus:** Praxis-Talk und Austausch zu KI im Online-Marketing, SEO, PPC und E-Commerce.\n\n*(Falls auch Online-Termine infrage kommen: Am **15. Dezember 2026** läuft zudem das virtuelle Meetup „Codeforce Christmas Special“ der AI Austria GenAI Community.)*\n\n---\n\n### 3. Weitere Termine im Jänner & Februar 2027\n* **14. Jänner 2027 (14:00–16:00 Uhr, Microsoft Wien):** *„KI ist da. Und was nun?“* – Praxis-Event zu KI-Anwendungsfällen und Agenten (Business-Format; Anmeldung über den Veranstalter Prodware, in der Regel kostenlos).\n* **19. Jänner 2027 (weXelerate, Wien):** *„Entrepreneurship in Austria in the era of AI“* – **kostenloses** Community-/Startup-Meetup (vorherige Anmeldung nötig).\n* **20. Jänner 2027 (Universität Wien):** Workshops speziell für Studierende rund um die Uni-Plattform **u:ai** (*„Erste Schritte in u:ai“* sowie *„KI im Studienalltag: Datenschutz, Recht & Ethik im Fokus“* / englischsprachiges Pendant). Die Anmeldung läuft intern für Uni-Wien-Angehörige über die Uni-Portale (z. B. *u:rise*).\n* **11. Februar 2027 (17:30–20:00 Uhr, TU Wien):** *AI Circle – „Europa und KI – ein interaktiver Abend“*. Hinweis: Der AI Circle richtet sich primär an ein B2B-Netzwerk (Mitgliedschaft bzw. limitierte Gast-/Partnerkontingente), ggf. vorab direkt wegen Gastplätzen anfragen.\n\n*(Zur Einordnung für größere Konferenzen: Die Fachkonferenz **JETZT Agentic AI** am 26./27. Jänner 2027 in der Labstelle Wien kostet regulär **390 € netto** pro Tag und hat im regulären Ticketshop keine speziellen Studitickets.)*\n\n---\n\n**Tipp für laufende Studi-Termine:** Die studentische Initiative **AI Society Vienna** (WU Wien) hat gerade erst am 11./12. Dezember 2026 einen Hackathon veranstaltet; neue Speaker-Nights und Workshops fürs kommende Semester werden laufend auf [aisocietyvienna.tech](https://aisocietyvienna.tech) bzw. [lu.ma/ai-society-vienna](https://lu.ma/ai-society-vienna) sowie in den Eventkalendern von [AI Austria](https://aiaustria.com) und [AI:AT](https://ai-at.eu) angekündigt.",
+ "citations": [
+  {
+   "url": "https://luma.com/spacexaihackathon",
+   "title": "Luma"
+  },
+  {
+   "url": "https://aisocietyvienna.tech",
+   "title": "aisocietyvienna.tech"
+  },
+  {
+   "url": "https://lu.ma/ai-society-vienna",
+   "title": "lu.ma/ai-society-vienna"
+  },
+  {
+   "url": "https://aiaustria.com",
+   "title": "AI Austria"
+  },
+  {
+   "url": "https://ai-at.eu",
+   "title": "AI:AT"
+  }
+ ],
+ "usage": {
+  "input_tokens": 52428,
+  "output_tokens": 7299,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 85.945466,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de"
+}

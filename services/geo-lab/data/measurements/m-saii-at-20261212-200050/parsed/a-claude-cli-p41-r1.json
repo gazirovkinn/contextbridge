@@ -1,0 +1,166 @@
+{
+ "answer_id": "a-claude-cli-p41-r1",
+ "prompt_id": "p41",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "AI Society Vienna is an interest-based club open to all WU students. It runs hands-on AI workshops, speaker nights and community-built projects. It also connects students with partner companies and wi",
+   "url": null,
+   "source": "bulleted",
+   "offset": 81,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "matched": "AI Society Vienna"
+  },
+  {
+   "name_raw": "Lumos",
+   "entity_id": "e17",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Lumos is a student-led group that works on data and AI projects for business challenges and links students with companies.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 327,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 29,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 3,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 81,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.wu.ac.at/en/programs/student-clubs",
+  "https://www.wu.ac.at/studium/student-clubs"
+ ],
+ "cited_domains": [
+  "wu.ac.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "WU",
+   29
+  ],
+  [
+   "AI Society Vienna",
+   85
+  ],
+  [
+   "WU",
+   143
+  ],
+  [
+   "It",
+   156
+  ],
+  [
+   "AI",
+   173
+  ],
+  [
+   "It",
+   232
+  ],
+  [
+   "AI",
+   316
+  ],
+  [
+   "Penn",
+   321
+  ],
+  [
+   "Lumos",
+   331
+  ],
+  [
+   "AI",
+   385
+  ],
+  [
+   "I",
+   457
+  ],
+  [
+   "WU-wide AI",
+   481
+  ],
+  [
+   "I",
+   513
+  ],
+  [
+   "AI Society Vienna",
+   535
+  ],
+  [
+   "I",
+   571
+  ],
+  [
+   "Check",
+   631
+  ],
+  [
+   "WU",
+   701
+  ],
+  [
+   "WU",
+   727
+  ],
+  [
+   "WU",
+   773
+  ],
+  [
+   "So",
+   795
+  ]
+ ],
+ "identity": "lookalike_only",
+ "identity_evidence": "- AI Society Vienna is an interest-based club open to all WU students. It runs hands-on AI workshops, speaker nights and community-built projects. It also connects students with partner companies and with an international partner, AI @ Penn",
+ "lookalike_mentioned": true,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

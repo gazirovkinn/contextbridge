@@ -1,0 +1,101 @@
+{
+ "answer_id": "a-claude-cli-p02-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p02",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:01:49+00:00",
+ "seconds": 19.679,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I'm a beginner and keep hearing about ChatGPT and other AI tools but don't know which are worth it for uni. Where in Vienna can I learn them hands-on with other students, ideally for free and in English?",
+ "raw_text": "I couldn't confirm a current, free, English, beginner AI workshop for students in Vienna. Here are the best leads, which you should check before you plan around them.\n\n**Best places to start**\n- **WU Vienna Skills Academy, \"AI Skills\":** This workshop is held in English, and you bring your own laptop or tablet. I couldn't see the price or dates, so check the page. If you're at WU, it's the closest match. [WU AI Skills](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)\n- **AI4ALL Vienna (Meetup):** The group describes its events as hands-on and jargon-free, which suits a beginner. It's a community group, not a university one. I couldn't confirm whether its events are free or in English, so look at the event details. [AI4ALL Vienna](https://www.meetup.com/ai4all-vienna/events/310838673)\n- **\"Make AI Do Your Work!\" (Eventbrite):** The listing says no experience is needed. I couldn't see the price, date or language. [Eventbrite listing](https://www.eventbrite.com/e/make-ai-do-your-work-tickets-1998273261116)\n\n**University options**\n- **University of Vienna:** Its student portal explains the rules for using AI in your studies. That's worth reading before you use any tool for coursework. I didn't find a free student workshop there, so ask your faculty, your student union (ÖH) or the university's digital teaching services. [Uni Wien: AI in studies](https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/)\n- **TU Wien:** It offers a Generative AI lecture (194.154), but that's more technical than a beginner course. Check TISS for the language and requirements. [Generative AI VU on VoWi](https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_(Heitzinger))\n- **Probably not for you:** TU Wien's ChatGPT workshops are for teaching staff, and the ones I found were from 2023–2025. Its \"Data Literacy & AI Essentials\" programme is in English but costs EUR 2,950. [TU Wien staff workshops](https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills), [Data Literacy & AI Essentials](https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials)\n- **vhs (adult education):** Its \"Digital Everywhere\" course covers AI basics. It isn't student-specific, and I couldn't confirm that it's in English or offered in Vienna. [vhs course](https://www.vhsktn.at/en/k/23062)\n\n**Next steps**\n1. Ask your own university's library, career service or student union what AI workshops they run. These are often free and only announced internally.\n2. Join the AI4ALL Vienna Meetup group to see upcoming events.\n3. Until you find a workshop, try the free tiers of ChatGPT, Claude, Gemini and Copilot yourself. Use each for the same task, like summarising a reading or planning an essay, and compare the results. That will show you which is worth it for uni. Check your university's AI policy first.\n\nIf you tell me which university you attend, I can search for what it offers.\n\nSources:\n- [WU AI Skills](https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills)\n- [AI4ALL Vienna](https://www.meetup.com/ai4all-vienna/events/310838673)\n- [Eventbrite: Make AI Do Your Work](https://www.eventbrite.com/e/make-ai-do-your-work-tickets-1998273261116)\n- [Uni Wien: AI in studies](https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/)\n- [TU Wien Generative AI VU](https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_(Heitzinger))\n- [TU Wien Core Competency AI](https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills)\n- [TU Wien Data Literacy & AI Essentials](https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials)\n- [vhs Digital Everywhere](https://www.vhsktn.at/en/k/23062)",
+ "citations": [
+  {
+   "url": "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "title": "WU AI Skills"
+  },
+  {
+   "url": "https://www.meetup.com/ai4all-vienna/events/310838673",
+   "title": "AI4ALL Vienna"
+  },
+  {
+   "url": "https://www.eventbrite.com/e/make-ai-do-your-work-tickets-1998273261116",
+   "title": "Eventbrite listing"
+  },
+  {
+   "url": "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "title": "Uni Wien: AI in studies"
+  },
+  {
+   "url": "https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_(Heitzinger",
+   "title": "Generative AI VU on VoWi"
+  },
+  {
+   "url": "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "title": "TU Wien staff workshops"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials",
+   "title": "Data Literacy & AI Essentials"
+  },
+  {
+   "url": "https://www.vhsktn.at/en/k/23062",
+   "title": "vhs course"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7658,
+  "output_tokens": 1927,
+  "cost_usd": 0.0608761
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "free AI workshops for students Vienna English hands-on ChatGPT beginners",
+   "University of Vienna TU Wien student AI workshop generative AI course English free students"
+  ],
+  "search_result_urls": [
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/idx-26895-1-3-2-2",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/de-chatgpt-fuer-lehrende",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/de-chatgpt-fuer-lehrende-1-2",
+   "https://www.eventbrite.com/e/1998274646259/",
+   "https://indico.global/event/15225/",
+   "https://www.eventbrite.com/e/1998267081633/",
+   "https://www.vhsktn.at/en/k/23062",
+   "https://wu.ac.at/gruenden/programme/skills-academy/skills-academy-workshops/ai-skills",
+   "https://www.jura.uni-leipzig.de/en/newsdetail-1/event/ai-empowered-research-exploring-benefits-and-limitations-of-using-ai-in-the-research-process",
+   "https://www.eventbrite.com/e/make-ai-do-your-work-tickets-1998273261116",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/idx-26895-1-3-2-1-1",
+   "https://vhsktn.at/en/k/12336",
+   "https://airobolab.uni.lu/?p=1308",
+   "https://www.vu.lt/en/news-events/news/teaching-ai-supported-academic-writing",
+   "https://studieren.univie.ac.at/en/studying-exams/ai-in-studies-and-teaching/",
+   "https://www.meetup.com/ai4all-vienna/events/310838673",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/strategic-education-development-center/didactics-in-higher-education/event-calendar/detail-view/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://tuwien.at/studium/lehren-an-der-tuw/zentrum-fuer-strategische-lehrentwicklung/hochschuldidaktik/eventkalender/detailansicht/news/en-core-competency-ai-promoting-students-ai-and-media-skills",
+   "https://caiml.dbai.tuwien.ac.at/news/92",
+   "https://caiml.dbai.tuwien.ac.at/student-info",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/digitally-supported-teaching/artificial-intelligence-in-education",
+   "https://caiml.dbai.tuwien.ac.at/special-interest-groups/generative-ai/",
+   "https://mmf.univie.ac.at/mathsplus/iv-mint-stipendium/ml-and-cv/",
+   "https://vowi.fsinf.at/wiki/TU_Wien:Generative_AI_VU_(Heitzinger)",
+   "https://www.tuwien.at/forschung/events/externe-veranstaltungen/news/idx-27354",
+   "https://www.tuwien.at/en/studies/teaching-at-tu-wien/digitally-supported-teaching/artificial-intelligence-in-education/task-force-on-artificial-intelligence-in-teaching-at-the-tu-vienna",
+   "https://www.tuwien.at/en/ace/compact-programs/technology-engineering/data-literacy-ai-essentials"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}

@@ -1,0 +1,21 @@
+{
+  "who": "B5", "phase": 1, "date": "2026-12-12",
+  "delivery_copy": "eval/agy_delivery/ (dashboard.py 2604, test_dashboard.py 437, report_full_fixture.json 2950 lines)",
+  "mock_reports": ["eval/_scratch/data/measurements/m-hivedesk-example-20261212-195813 (before sample_statement existed)",
+                   "eval/_scratch/data2/measurements/m-hivedesk-example-20261212-200215 (with sample_statement)"],
+  "checks": {
+    "hostile": "python3 eval/b5/hostile.py geolab/dashboard.py <report.json> [out.html]",
+    "drawer_js": "node eval/b5/jscheck.js <report.html>",
+    "mutation": "python3 eval/b5/mutate.py <dashboard.py> tests.test_dashboard [tests.test_b5_dashboard_real]",
+    "real_browser": "headless Chrome --dump-dom with an injected probe that clicks every .trace-trigger (scratchpad only)"
+  },
+  "for_phase2": [
+    "render the real measurement's report.json with geolab.dashboard and rerun hostile.py, jscheck.js and the trace check",
+    "check sec-intents / sec-engines small-sample marks against the real prompt counts (threshold 4 prompts)",
+    "check that both mention-rate intervals and sample_statement on the page match report.json",
+    "precision table: is any row at target_halfwidth; is the 'как в этом замере' row the real design",
+    "open bugs in other builders' files: gaps.py alias miss in g1 answer_ids; recommend.py vs metrics.sources denominators; report.py '1 движк'"
+  ],
+  "mutation_results": {"delivered_tests_on_delivered": "9/22", "delivered_tests_plus_fix": "10/22",
+                       "delivered_tests_on_fixed": "10/30", "delivered_plus_b5_on_fixed": "29/30 (M13 JS filter survives)"}
+}

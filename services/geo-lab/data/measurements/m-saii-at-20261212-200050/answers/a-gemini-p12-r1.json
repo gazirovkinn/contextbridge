@@ -1,0 +1,38 @@
+{
+ "answer_id": "a-gemini-p12-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p12",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T19:20:05+00:00",
+ "seconds": 75.238,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was ist SAII (saii.at) in Wien, was bieten die an, was kostet es und wann ist der nächste Termin?",
+ "raw_text": "**SAII** (**Solutions for AI Integration**) ist der studentische KI-Club (*AI Student Club*) an der **Wirtschaftsuniversität Wien (WU Wien)** (Welthandelsplatz 1, 1020 Wien). Ziel des Vereins ist es, Studierende praxisnah im Umgang mit künstlicher Intelligenz auszubilden und sie mit Unternehmen, Gründerinnen/Gründern sowie dem österreichischen KI-Ökosystem zu vernetzen.\n\n---\n\n### Was bietet SAII an?\n\n1. **SAII Learn (Online-Lernplattform auf [saii.at](https://saii.at))**\n   * Interaktive Kurse nach dem Prinzip *„Learn AI by doing“* mit kurzen (~10-minütigen) Lerneinheiten, integriertem Code-Runner bzw. Playground, einem AI-Tutor in jeder Lektion und verifizierbaren Zertifikaten (z. B. für LinkedIn). Ein Einstiegstest ist ohne Anmeldung möglich.\n   * **5 aufbauende Levels:**\n     * *Level 1 (User):* KI-Alltagsroutine und Grundlagen des Promptings (3 Kurse)\n     * *Level 2 (Advanced):* Fortgeschrittene Workflows und Medienerstellung (3 Kurse)\n     * *Level 3 (Developer):* Automatisierungen (z. B. mit n8n), Apps und KI-Agenten\n     * *Level 4 (Applied Integrations):* Fachspezifische Anwendung u. a. für Finance, Marketing, Logistik, Consulting, Entrepreneurship oder HR\n     * *Level 5 (Cutting Edge):* Unternehmenswissen („Company Brains“), Ontologien und komplexe Agenten (2 Kurse)\n\n2. **Hands-on-Workshops am WU-Campus**\n   * Praxisworkshops in verschiedenen Schwierigkeitsstufen (inklusive Testen neuer KI-Tools und Teilnahmezertifikaten).\n\n3. **SAII Talks („AI in Practice“)**\n   * Regelmäßige Speaker- und Networking-Events (z. B. im Festsaal 2 des Library & Learning Center der WU), bei denen Praktiker*innen und Start-ups reale KI-Anwendungsfälle aus Unternehmen vorstellen, inkl. Q&A und Networking.\n\n4. **Vernetzung mit der Wirtschaft**\n   * Gemeinsame Projekte und Events zwischen Unternehmen und Studierenden (u. a. auch im Umfeld der *AI Factory Austria AI:AT*).\n\n---\n\n### Was kostet es?\n\n* **SAII Learn** sowie der Zugang zu den öffentlichen Events (wie den **SAII Talks**) sind **kostenlos**.\n* Da die Plätze bei Vor-Ort-Events oft begrenzt sind, ist für die Teilnahme in der Regel eine vorherige kostenlose Registrierung (meist über **Luma**) nötig. *(Zu möglichen internen Beiträgen bei einer festen Club-Mitgliedschaft finden sich öffentlich keine Preisangaben.)*\n\n---\n\n### Wann ist der nächste Termin?\n\nStand heute (**12. Dezember 2026**) steht noch **kein konkretes nächstes Datum** fest:\n\n* **Gerade erst stattgefunden:** Das letzte *„SAII Talks: AI in Practice“*-Event fand am **3. Dezember 2026** an der WU Wien statt.\n* **Als Nächstes angekündigt:** Laut [saii.at](https://saii.at) ist für **Jänner 2027** ein **90-minütiger Hands-on-Workshop auf dem WU-Campus zum Thema „Jarvis“** geplant (Einrichten eines eigenen, lokal laufenden KI-Assistenten mit Anbindung an Canvas, Kalender und Drive über MCP-Connectoren). Das genaue Datum ist dort derzeit noch mit **„date soon“** vermerkt.\n\nAktuelle Termine und die Anmeldelinks werden direkt auf **[saii.at](https://saii.at)** sowie auf Instagram (**`@saii.wu`**) und LinkedIn (**`SAII WU`**) bekannt gegeben.",
+ "citations": [
+  {
+   "url": "https://saii.at",
+   "title": "saii.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 49692,
+  "output_tokens": 5418,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 72.628743,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "brand_probe",
+ "intent_id": "i4",
+ "language": "de"
+}

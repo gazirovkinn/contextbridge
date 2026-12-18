@@ -1,0 +1,115 @@
+{
+ "answer_id": "a-claude-cli-p03-r2",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p03",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T19:03:00+00:00",
+ "seconds": 20.795,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Who can run a half-day AI workshop for our team of 15 in Vienna? Budget is around €2,000 and we need data protection covered.",
+ "raw_text": "**Short answer:** I didn't find a Vienna provider with a published half-day team workshop that covers data protection and fits €2,000. Most options are full-day, multi-day or open-enrolment courses. You will probably need to request quotes. The details below come from the providers' own pages, and I haven't verified them independently.\n\n**Options**\n\n| Provider | Fit | Caveat |\n|---|---|---|\n| **Blck Alpaca** (Vienna) | On-site, hands-on team workshop for up to 20 people, using your own tools | Listed at **from €5,000 net** for 1–2 days, so well over budget. It is a practical workshop, not a legal compliance course. |\n| **TÜV SÜD Akademie** | \"Datenschutz & EU AI Act\" training, bookable in-house | No half-day format or price listed. |\n| **ÖPWZ** (Vienna) | \"KI kompakt für Anwender:innen\" covers AI Act Article 4, GDPR, copyright and labelling | No duration or price listed. |\n| **SBA Research** (Vienna) | Seminar on AI Act and GDPR, with security expertise | Unclear whether in-house team bookings are available. |\n| **SEQIS** (Vienna) | AI Act training | Full day (9:00–16:30), open enrolment. |\n| **Xebia** | Half-day EU AI Act compliance workshop, with an in-company version | Listed on its Swiss site, so check whether it delivers in Vienna. |\n| **TU Wien Academy** | Offers tailored in-house solutions | Its Certified AI Manager course is a multi-day cohort, which is too much for your needs. |\n\n**What I'd do**\n1. Ask ÖPWZ, TÜV SÜD and SBA Research for an in-house half-day quote for 15 people. Ask them to include GDPR and AI Act Article 4 (AI literacy). Half-day in-house sessions often cost about €1,500–3,000, but that is a general estimate and not from these pages.\n2. Check Blck Alpaca for a shortened format. Their listed price is above your budget.\n3. Ask each provider whether the session counts as an AI-literacy measure under Article 4. This is a legal question, and the sources I found don't settle it.\n4. Ask each provider how they handle data protection during the workshop. For example, ask whether participants will enter real company data into AI tools, and whether they'll use an enterprise tool with a data processing agreement.\n\nI can draft a short German or English inquiry email to send to all of them if you'd like. Tell me your industry and which AI tools your team uses, and I'll tailor it.\n\nSources:\n- [Blck Alpaca – KI-Workshop](https://blckalpaca.at/de/services/ki-workshop)\n- [Blck Alpaca – AI workshop (EN)](https://blckalpaca.at/en/services/ai-workshop.md)\n- [WKO Wien – Künstliche Intelligenz](https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz)\n- [TÜV Akademie – Kompakteinstieg Datenschutz und KI](https://akademie.tuv.com/weiterbildungen/kompakteinstieg-datenschutz-und-ki-42258)\n- [ÖPWZ programme](https://www.opwz.com/programme/AI610435.pdf)\n- [SBA Research – ML security training](https://www.sba-research.org/professional-services/security-training/machine-learning-security/)\n- [SBA Research – event page](https://www.sba-research.org/events/machine-learning-security-privacy-legal-aspects-2/)\n- [SEQIS registration form](https://tally.so/r/Pdp790)\n- [Xebia – EU AI Act Capability Workshop](https://academy.xebia.com/ch/?p=566)\n- [TU Wien – Certified AI Manager](https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager)",
+ "citations": [
+  {
+   "url": "https://blckalpaca.at/de/services/ki-workshop",
+   "title": "Blck Alpaca – KI-Workshop"
+  },
+  {
+   "url": "https://blckalpaca.at/en/services/ai-workshop.md",
+   "title": "Blck Alpaca – AI workshop (EN)"
+  },
+  {
+   "url": "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "title": "WKO Wien – Künstliche Intelligenz"
+  },
+  {
+   "url": "https://akademie.tuv.com/weiterbildungen/kompakteinstieg-datenschutz-und-ki-42258",
+   "title": "TÜV Akademie – Kompakteinstieg Datenschutz und KI"
+  },
+  {
+   "url": "https://www.opwz.com/programme/AI610435.pdf",
+   "title": "ÖPWZ programme"
+  },
+  {
+   "url": "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "title": "SBA Research – ML security training"
+  },
+  {
+   "url": "https://www.sba-research.org/events/machine-learning-security-privacy-legal-aspects-2/",
+   "title": "SBA Research – event page"
+  },
+  {
+   "url": "https://tally.so/r/Pdp790",
+   "title": "SEQIS registration form"
+  },
+  {
+   "url": "https://academy.xebia.com/ch/?p=566",
+   "title": "Xebia – EU AI Act Capability Workshop"
+  },
+  {
+   "url": "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "title": "TU Wien – Certified AI Manager"
+  }
+ ],
+ "usage": {
+  "input_tokens": 8434,
+  "output_tokens": 1756,
+  "cost_usd": 0.0630932
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "KI Workshop Unternehmen Wien Team Halbtag DSGVO EU AI Act Schulung Anbieter",
+   "AI workshop for teams Vienna half-day GDPR AI Act training provider"
+  ],
+  "search_result_urls": [
+   "https://www.ffg.at/sites/default/files/2025-10/V03_Agenda_Workshop%202_AI%20Act%20in%20der%20Angewandten%20Forschung.pdf",
+   "https://www.ffg.at/sites/default/files/2025-10/PPT%20Moderation_Ursula%20Eysin_Workshop-Wettbewerbsvorteil-Regulierung-Der-AI-Act-als-Innovationsmotor_0.pdf",
+   "https://www.tuwien.at/en/all-news/news/certified-ai-manager-first-cohort-recap",
+   "https://academy.xebia.com/ch/?p=566",
+   "https://tally.so/r/Pdp790",
+   "https://www.ffg.at/WorkshopAIAct",
+   "https://www.tuwien.at/en/ace/news/news/certified-ai-manager-first-cohort-recap",
+   "https://www.sba-research.org/professional-services/security-training/machine-learning-security/",
+   "https://www.tuwien.at/en/ace/programs/seminars-conferences/technology-innovation/certified-ai-manager",
+   "https://www.gdd.de/en/workshops-training/training-for-ai-privacy-experts/",
+   "https://tally.so/r/Gx6Zxj",
+   "https://www.sba-research.org/events/machine-learning-security-privacy-legal-aspects-2/",
+   "https://www.appliedai-institute.de/en/workshops-trainings/ai-act-und-dsgvo-im-arbeitsalltag/",
+   "https://blckalpaca.at/en/services/ai-workshop.md",
+   "https://www.igd.fraunhofer.de/en/events/shaping-the-future-with-ai-legally-compliant-ai-applications-and-business-model.html",
+   "https://www.edpb.europa.eu/our-work-tools/our-documents/support-pool-experts-projects/law-compliance-ai-security-data_ga",
+   "https://pretix.eu/ri/ML-Law-2025-03-25",
+   "https://www.wko.at/oe/oesterreich/ki-in-der-praxis",
+   "https://www.wko.at/wien/information-consulting/kuenstliche-intelligenz",
+   "https://www.wko.at/veranstaltungen/4be74d73-9e93-4ea5-ab70-12a0497a5b91",
+   "https://www.wko.at/veranstaltungen/c426cd31-6272-43d3-aa17-8287173388b7",
+   "https://at.linkedin.com/in/gunther-pany",
+   "https://www.wko.at/information-consulting/kuenstliche-intelligenz",
+   "https://blckalpaca.at/de/services/ki-workshop.md",
+   "https://www.wko.at/wien/information-consulting/digitale-arbeitswelten-praesentation-ai-act-thomas-schreiber.pdf",
+   "https://akademie.tuv.com/weiterbildungen/kompakteinstieg-datenschutz-und-ki-42258",
+   "https://blckalpaca.at/de/services/ki-workshop",
+   "https://www.dqsglobal.com/de/wissen/academy/schulung-eu-ai-act",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/datenschutz/prd-1711042",
+   "https://www.tuwien.at/fileadmin/ACE/Images/Faculty/AI_Advanced/AIAdvanced_Agenda.pdf",
+   "https://www.experteach.eu/at/assets/kis/v2.experteach.at/KI-KompetenznachEUA_AIAC.pdf",
+   "https://www.opwz.com/programme/AI610435.pdf",
+   "https://www.tuvsud.com/de-at/store/akademie-at/c/seminare-und-ausbildung/kuenstliche-intelligenz-ki/prd-1716114"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en"
+}

@@ -1,0 +1,368 @@
+{
+ "answer_id": "a-claude-cli-p04-r1",
+ "prompt_id": "p04",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Cursor Hackathon",
+   "entity_id": "e11",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Cursor Hackathon, Vienna, Dec 18: One result gives 10:00 to 21:00. It may be the same event as the one above, but I couldn't verify that.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 701,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Executive Academy AI Boot Camp",
+   "entity_id": "e236",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "The WU Executive Academy AI Boot Camp is a paid workshop for professionals.",
+   "url": "https://executiveacademy.at/en/management-training/ai-boot-camp",
+   "source": "bulleted",
+   "offset": 867,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "WU Executive Academy",
+   "entity_id": "e48",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "WU Executive Academy AI Boot",
+   "url": null,
+   "source": "known_entity",
+   "offset": 868,
+   "alt_names": []
+  },
+  {
+   "name_raw": "SAII Talks",
+   "entity_id": "e1",
+   "position": 4,
+   "is_offer": true,
+   "snippet": "SAII Talks: AI in Practice, the WU student AI club's free event, took place on 3 December.",
+   "url": "https://allai.events/event/saii-talks-ai-in-practice",
+   "source": "bulleted",
+   "offset": 1006,
+   "alt_names": [],
+   "is_lookalike": false
+  },
+  {
+   "name_raw": "Vienna AI",
+   "entity_id": "e5",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Vienna AI",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1373,
+   "alt_names": []
+  },
+  {
+   "name_raw": "AI Society Vienna",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "AI Society Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 91,
+   "alt_names": [],
+   "is_lookalike": true,
+   "fused_with_offer": false,
+   "intro": true
+  },
+  {
+   "name_raw": "WU",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "WU",
+   "url": null,
+   "source": "known_entity",
+   "offset": 136,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Dec",
+   "entity_id": "e104",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Dec",
+   "url": null,
+   "source": "known_entity",
+   "offset": 285,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "WU Library & Learning Center",
+   "entity_id": "e66",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "WU Library & Learning Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 350,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 701,
+ "offer_position": 4,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.hackevents.net/at/for/students",
+  "https://executiveacademy.at/en/management-training/ai-boot-camp",
+  "https://allai.events/event/saii-talks-ai-in-practice",
+  "https://allai.events/events/city/wien",
+  "https://www.hackevents.net/at/cities/vienna/topics/ai-ml",
+  "https://allevents.in/wien/build-the-future-of-learning-ai-society-vienna-x-lovable-hackathon-feat-asg/4700031235835108"
+ ],
+ "cited_domains": [
+  "hackevents.net",
+  "executiveacademy.at",
+  "allai.events",
+  "allevents.in"
+ ],
+ "offer_cited": false,
+ "sentiment": 0.3,
+ "sentiment_label": "positive",
+ "offer_facts": [
+  {
+   "text": "SAII Talks: AI in Practice took place on 3 December",
+   "kind": "event",
+   "status": "matches",
+   "claim_id": "c2",
+   "note": "Date matches; correctly described as already past.",
+   "source": "llm"
+  },
+  {
+   "text": "SAII Talks is a free event",
+   "kind": "price",
+   "status": "matches",
+   "claim_id": "c3",
+   "note": "",
+   "source": "llm"
+  },
+  {
+   "text": "SAII is the WU student AI club",
+   "kind": "other",
+   "status": "matches",
+   "claim_id": "c1",
+   "note": "",
+   "source": "llm"
+  }
+ ],
+ "comparison": null,
+ "judged_by": "llm",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "The",
+   0
+  ],
+  [
+   "The",
+   37
+  ],
+  [
+   "Build the Future of Learning",
+   47
+  ],
+  [
+   "AI",
+   77
+  ],
+  [
+   "AI Society Vienna",
+   91
+  ],
+  [
+   "Lovable",
+   111
+  ],
+  [
+   "WU",
+   136
+  ],
+  [
+   "December",
+   160
+  ],
+  [
+   "The",
+   170
+  ],
+  [
+   "December",
+   227
+  ],
+  [
+   "What",
+   240
+  ],
+  [
+   "Dec",
+   285
+  ],
+  [
+   "WU",
+   304
+  ],
+  [
+   "The",
+   310
+  ],
+  [
+   "WU Library & Learning Center",
+   350
+  ],
+  [
+   "They",
+   414
+  ],
+  [
+   "Cursor",
+   453
+  ],
+  [
+   "Grok Build",
+   479
+  ],
+  [
+   "I",
+   491
+  ],
+  [
+   "The",
+   601
+  ],
+  [
+   "Cursor Hackathon",
+   705
+  ],
+  [
+   "Vienna",
+   723
+  ],
+  [
+   "Dec",
+   731
+  ],
+  [
+   "One",
+   741
+  ],
+  [
+   "It",
+   774
+  ],
+  [
+   "I",
+   821
+  ],
+  [
+   "Not",
+   848
+  ],
+  [
+   "The",
+   863
+  ],
+  [
+   "WU Executive Academy AI Boot",
+   868
+  ],
+  [
+   "Camp",
+   897
+  ],
+  [
+   "SAII Talks",
+   1009
+  ],
+  [
+   "AI",
+   1021
+  ],
+  [
+   "Practice",
+   1027
+  ],
+  [
+   "WU",
+   1096
+  ],
+  [
+   "AI",
+   1107
+  ],
+  [
+   "December",
+   1145
+  ],
+  [
+   "Most",
+   1156
+  ],
+  [
+   "December",
+   1218
+  ],
+  [
+   "For",
+   1265
+  ],
+  [
+   "Vienna",
+   1306
+  ],
+  [
+   "Vienna AI",
+   1373
+  ],
+  [
+   "Following SAII",
+   1448
+  ],
+  [
+   "WU",
+   1468
+  ],
+  [
+   "AI",
+   1479
+  ],
+  [
+   "I",
+   1553
+  ],
+  [
+   "Dec",
+   1573
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": true,
+ "judge_note": "[model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis] [model judgement reused from an earlier analysis]",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

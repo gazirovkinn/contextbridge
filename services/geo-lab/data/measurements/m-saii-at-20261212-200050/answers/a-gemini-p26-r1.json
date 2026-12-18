@@ -1,0 +1,33 @@
+{
+ "answer_id": "a-gemini-p26-r1",
+ "measurement_id": "m-saii-at-20261212-200050",
+ "prompt_id": "p26",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T23:50:31+00:00",
+ "seconds": 89.804,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Second-year economics student here, zero coding background. Is there a hands-on AI workshop series in Vienna for people like me that costs no more than €30 a semester?",
+ "raw_text": "Yes—there are **free (€0)** hands-on AI options in Vienna tailored to non-technical / economics students with zero coding background, though the exact fit depends on which university you attend and whether you want a student club or a formal university workshop track:\n\n### 1. Best overall match (open to economics students, €0, zero coding)\n* **AI Society Vienna (SAII)** — `aisocietyvienna.tech`\n  * **Cost:** **€0** (free membership; non-profit student association with semester sign-up cycles).\n  * **Why it fits:** Founded by students at WU Vienna specifically to make AI practical for students across **economics, business, law, and other non-tech fields**.\n  * **Format & coding level:** No coding required. They run semester-spanning **hands-on workshops, speaker nights (*SAII Talks*), and hackathons** covering prompt engineering, AI study/research workflows, and no-code / \"vibe coding\" app building (using tools like Lovable, v0, Claude, and Cursor). Their public workshops and events are listed on their Luma calendar via `aisocietyvienna.tech`.\n\n### 2. University-specific semester programs (€0, hands-on, no coding)\n* **If you study at WU Vienna — WU SkillsLAB (WU Entrepreneurship Center):**\n  * **Cost:** **€0**, structured as a **one-semester extracurricular program** (completing 3 workshops earns a certificate).\n  * **Workshops:** Regularly includes practical, English-taught, laptop-based AI workshops aimed at business/economics students—such as *“AI Skills – From Chatbot to Personal AI Coworker”* and *“Agentic AI – Shaping the Future of Work and Student Life”* (focused on workflows and tools like Gemini, not programming).\n  * **Note:** WU's short *Skills Labs* require a WU email and student ID; check WU's SkillsLAB application page for exact semester registration windows.\n* **If you study at the University of Vienna (Uni Wien) — `u:rise` & `ub:skills`:**\n  * **Cost:** **€0** (with your `u:account`).\n  * **Workshops:** Recurring hands-on workshops (including *ub:skills Workshop Weeks* and *u:rise* sessions) covering AI-assisted literature search, academic writing, privacy/ethics, and practical use of Uni Wien's internal **u:ai** platform (which includes a monthly student credit allowance, e.g., €20/month).\n\n### 3. Open to anyone in Vienna (€0, standalone rather than a semester cohort)\n* **„Digital Überall“ (Digital Austria / KIPPPUNKT):**\n  * **Cost:** **€0** (federally funded).\n  * **Format:** In-person, beginner-friendly workshops across Vienna (~3 teaching units each) requiring **no prior knowledge**—covering hands-on use of tools like ChatGPT for text, research, image analysis, and fact-checking. Bookable via `digitalaustria.gv.at` (filter by Wien). It isn't a cohesive semester cohort, but you can attend individual sessions for free.\n\n---\n\n### What to watch out for / skip\n* **VHS Wien (Volkshochschulen):** Beginner AI workshops typically cost **~€37–€50 per short course** and **~€149–€298** for multi-part series, so they exceed €30 unless subsidized (e.g., if you qualify for the AK-Digi-Bonus).\n* **TechLabs:** Often recommended for free semester-long student AI tracks, **TechLabs currently has no active chapter in Vienna** (`techlabs.org`), and its AI track normally expects Python and basic statistics.\n* **GDG on Campus (TU Wien) / Vienna AI Engineering meetups:** Free to attend, but usually geared toward developers who already code.\n\n**Next step:** If you're at WU or Uni Wien, check **AI Society Vienna** (`aisocietyvienna.tech`) for this semester's workshop sign-ups alongside your university's **SkillsLAB** (WU) or **u:rise** (Uni Wien) portal. If you tell me which university you're at and whether you prefer German or English, I can narrow it down further.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 64315,
+  "output_tokens": 6796,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 87.864965,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en"
+}
