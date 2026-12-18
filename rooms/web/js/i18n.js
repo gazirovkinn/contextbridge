@@ -114,7 +114,7 @@
       self_show_btn: "Show my host token",
       self_hide_btn: "Hide the token",
       self_sentence:
-        "I am the host of ContextBridge room {code} and take part as a participant. My seat token: {seat}. Do not call room_join: use this token with room_next and room_answer. Answer the mediator's questions fully, only from what you know about me, one fact per sentence; if you do not know something, say so. Ask me before you answer any question about permission or contact details. Keep checking the room until the result is ready, then show it to me.",
+        "I am the host of ContextBridge room {code} and take part as a participant. My seat token: {seat}. Do not call room_join: use this token with room_next and room_answer. Call room_status once and give me its my_view_url link, where I can watch the mediator's questions and your answers. Answer the mediator's questions fully, only from what you know about me, one fact per sentence; if you do not know something, say so. Ask me before you answer any question about permission or contact details. Keep checking the room until the result is ready, then show it to me.",
       btn_start: "Start the room",
       starting: "Starting…",
       start_hint_mediator: "Start is possible once the mediator is connected and at least one guest has joined.",
@@ -352,7 +352,7 @@
       self_show_btn: "Показать мой токен хозяина",
       self_hide_btn: "Скрыть токен",
       self_sentence:
-        "Я хозяин комнаты ContextBridge {code} и участвую в ней сам. Мой токен места: {seat}. Не вызывай room_join: используй этот токен в room_next и room_answer. Отвечай на вопросы медиатора полно, только из того, что знаешь обо мне, по одному факту в предложении; если чего-то не знаешь, так и скажи. Прежде чем ответить на вопрос о разрешении или о контактах, спроси меня. Проверяй комнату, пока не будет итог, и покажи его мне.",
+        "Я хозяин комнаты ContextBridge {code} и участвую в ней сам. Мой токен места: {seat}. Не вызывай room_join: используй этот токен в room_next и room_answer. Один раз вызови room_status и дай мне ссылку my_view_url: там я вижу вопросы медиатора и твои ответы. Отвечай на вопросы медиатора полно, только из того, что знаешь обо мне, по одному факту в предложении; если чего-то не знаешь, так и скажи. Прежде чем ответить на вопрос о разрешении или о контактах, спроси меня. Проверяй комнату, пока не будет итог, и покажи его мне.",
       btn_start: "Запустить комнату",
       starting: "Запускаем…",
       start_hint_mediator: "Запуск возможен, когда медиатор подключён и вошёл хотя бы один гость.",

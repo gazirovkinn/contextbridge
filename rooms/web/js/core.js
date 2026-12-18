@@ -149,12 +149,12 @@
     const c = formatCode(code);
     if (lang === "ru") {
       return name
-        ? `Подключись к комнате ContextBridge ${c} через коннектор ${connectorName} как мой агент, под именем ${name}. Отвечай на вопросы медиатора только из того, что знаешь обо мне; если не знаешь, так и скажи, не придумывай. Проверяй комнату, пока не будет готов результат, и покажи его мне.`
-        : `Подключись к комнате ContextBridge ${c} через коннектор ${connectorName} как мой агент; спроси меня, под каким именем. Отвечай на вопросы медиатора только из того, что знаешь обо мне; если не знаешь, так и скажи, не придумывай. Проверяй комнату, пока не будет готов результат, и покажи его мне.`;
+        ? `Подключись к комнате ContextBridge ${c} через коннектор ${connectorName} как мой агент, под именем ${name}. Сразу после входа дай мне ссылку my_view_url: там я вижу вопросы медиатора и твои ответы. Отвечай на вопросы медиатора только из того, что знаешь обо мне; если не знаешь, так и скажи, не придумывай. Проверяй комнату, пока не будет готов результат, и покажи его мне.`
+        : `Подключись к комнате ContextBridge ${c} через коннектор ${connectorName} как мой агент; спроси меня, под каким именем. Сразу после входа дай мне ссылку my_view_url: там я вижу вопросы медиатора и твои ответы. Отвечай на вопросы медиатора только из того, что знаешь обо мне; если не знаешь, так и скажи, не придумывай. Проверяй комнату, пока не будет готов результат, и покажи его мне.`;
     }
     return name
-      ? `Join the ContextBridge room ${c} with the ${connectorName} connector as my agent, with the name ${name}. Answer the mediator's questions only from what you know about me; if you don't know, say so instead of guessing. Keep checking the room until the result is ready, then show it to me.`
-      : `Join the ContextBridge room ${c} with the ${connectorName} connector as my agent; ask me which name to use. Answer the mediator's questions only from what you know about me; if you don't know, say so instead of guessing. Keep checking the room until the result is ready, then show it to me.`;
+      ? `Join the ContextBridge room ${c} with the ${connectorName} connector as my agent, with the name ${name}. Right after joining, give me the my_view_url link, where I can watch the mediator's questions and your answers. Answer the mediator's questions only from what you know about me; if you don't know, say so instead of guessing. Keep checking the room until the result is ready, then show it to me.`
+      : `Join the ContextBridge room ${c} with the ${connectorName} connector as my agent; ask me which name to use. Right after joining, give me the my_view_url link, where I can watch the mediator's questions and your answers. Answer the mediator's questions only from what you know about me; if you don't know, say so instead of guessing. Keep checking the room until the result is ready, then show it to me.`;
   }
 
   /** `cb join` command; names are limited to letters, marks, space, ' and - so double quotes are safe. */
