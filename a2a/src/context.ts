@@ -1,5 +1,5 @@
-// Pure helpers: read the A2A message, answer room questions only from the context it carried,
-// and turn the result text into next steps. No model call anywhere: matching is by keyword.
+// Pure helpers: read the A2A message and answer room questions only from the context it carried.
+// No model call anywhere: matching is by keyword.
 
 import type { Json } from "./mcp.ts";
 
@@ -13,7 +13,7 @@ export type AnswerItem = {
   contact?: string;
   owner_confirmation?: { source: "owner_message"; words: string };
 };
-export type Part = { text?: unknown; data?: unknown };
+export type Part = { text?: unknown; data?: unknown; mediaType?: string };
 
 export type Instruction =
   | { action: "join"; code: string; displayName: string; facts: string[]; summary: string }
@@ -166,28 +166,4 @@ export function ownerAnswers(questions: Question[], round: number | string, text
     }
   }
   return { ok: true, answers };
-}
-
-/** Lines under a "Your next steps" heading in a result text. Bullets or numbers if there are any, else plain lines up to the first blank line. */
-export function extractNextSteps(text: string): string[] {
-  const lines = text.split(/\r?\n/);
-  const at = lines.findIndex((l) => /^\s*(?:#+\s*)?\**\s*your next steps\b[\s:*]*$/i.test(l));
-  if (at < 0) return [];
-  const steps: string[] = [];
-  let plain = true;
-  for (const line of lines.slice(at + 1)) {
-    const bullet = line.match(/^\s*(?:[-*\u2022]|\d+[.)])\s+(.+)$/);
-    if (bullet) {
-      if (plain && steps.length) steps.length = 0;
-      plain = false;
-      steps.push(bullet[1].trim());
-    } else if (!line.trim()) {
-      if (steps.length) break;
-    } else if (/^\s*#+\s/.test(line) || !plain) {
-      break;
-    } else {
-      steps.push(line.trim());
-    }
-  }
-  return steps.slice(0, 20);
 }

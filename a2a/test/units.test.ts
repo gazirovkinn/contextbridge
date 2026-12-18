@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { answerFromContext, extractNextSteps, needsOwner, ownerAnswers, parseInstruction, splitFacts, validDisplayName } from "../src/context.ts";
+import { answerFromContext, needsOwner, ownerAnswers, parseInstruction, splitFacts, validDisplayName } from "../src/context.ts";
 
 test("parseInstruction: join from text, with and without a hyphen in the code", () => {
   const a = parseInstruction([{ text: "Please join room abcd-efgh as Alex Example; here is what you know about me: I like Rust. I live in Graz." }]);
@@ -68,11 +68,4 @@ test("ownerAnswers: several questions by line order or by id", () => {
   assert.deepEqual(byId, { ok: true, answers: [{ question_id: "q_a", answer: "false" }, { question_id: "q_b", answer: "4" }] });
   assert.equal(ownerAnswers(qs, 2, "yes").ok, false);
   assert.deepEqual(ownerAnswers([{ id: "q_c", text: "C?" }], "consent", "no"), { ok: true, answers: [{ question_id: "q_c", answer: "NO" }] });
-});
-
-test("extractNextSteps: bullets, numbers, markdown heading, plain lines, none", () => {
-  assert.deepEqual(extractNextSteps("Intro\n\nYour next steps:\n- One\n- Two\n\nMore text\n- not a step"), ["One", "Two"]);
-  assert.deepEqual(extractNextSteps("## Your next steps\n1. First\n2) Second\n## Other\n- x"), ["First", "Second"]);
-  assert.deepEqual(extractNextSteps("**Your next steps**\nCall Jonas\nWrite the spec\n\nDone"), ["Call Jonas", "Write the spec"]);
-  assert.deepEqual(extractNextSteps("No such section here.\n- a"), []);
 });

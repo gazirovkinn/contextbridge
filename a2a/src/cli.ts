@@ -1,0 +1,88 @@
+// Command line for the action layer.
+//   node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]
+//   node src/cli.ts demo [--yes]        the full loop against the mock GEO Lab agent
+//   node src/cli.ts geo-agent           runs the mock GEO Lab agent (PORT, default 8791)
+
+import { readFileSync } from "node:fs";
+import type { AddressInfo } from "node:net";
+import { fileURLToPath } from "node:url";
+import { fetchAgentCard, jsonRpcUrl, waitForTask } from "./client.ts";
+import { dispatch, matchSkill } from "./dispatch.ts";
+import { GeoLabMock, geoAgentCard, loadGeoStub } from "./geo_agent.ts";
+import { parseRoomResult, parseRoomResultObject } from "./result.ts";
+import type { RoomConclusions } from "./result.ts";
+import { createA2AServer } from "./server.ts";
+import { cardText, formatCards, toTaskCards } from "./tasks.ts";
+
+const args = process.argv.slice(2);
+const flag = (name: string) => args.includes(name);
+const option = (name: string) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
+
+function readResult(path: string): { conclusions: RoomConclusions; autoAct: boolean } {
+  const raw = readFileSync(path, "utf8");
+  try {
+    const doc = JSON.parse(raw) as { result?: { for_you?: unknown; shared?: unknown }; auto_act?: unknown };
+    if (doc && typeof doc === "object" && doc.result) return { conclusions: parseRoomResultObject(doc.result), autoAct: doc.auto_act === true };
+  } catch {
+    // not JSON: a plain result text
+  }
+  return { conclusions: parseRoomResult(raw), autoAct: false };
+}
+
+async function demo() {
+  const fixture = fileURLToPath(new URL("../fixtures/fictional_geo_room_result.json", import.meta.url));
+  const { conclusions, autoAct } = readResult(fixture);
+  const cards = toTaskCards(conclusions, { roomCode: "DEMO-0001", autoAct });
+  console.log("1. Room result (fictional fixture) -> task cards\n");
+  console.log(formatCards(cards, conclusions.problems));
+
+  const agent = new GeoLabMock(loadGeoStub());
+  // The card needs the port, which is known only after listen(): fill it in then.
+  const served: Record<string, unknown> = {};
+  const server = createA2AServer(agent, served);
+  await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
+  const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+  Object.assign(served, geoAgentCard(base));
+  try {
+    const card = await fetchAgentCard(base);
+    console.log(`\n2. Service agent found: ${card.name}, skills: ${(card.skills as { id: string }[]).map((s) => s.id).join(", ")}`);
+    const hit = cards.map((c) => ({ c, m: matchSkill(c, [card]) })).find((x) => x.m);
+    if (!hit?.m) return console.log("No card matches a skill of this agent.");
+    console.log(`\n3. Card "${cardText(hit.c)}"\n   matches skill ${hit.m.skillId} with input ${JSON.stringify(hit.m.input)}`);
+    if (!flag("--yes")) return console.log("\n4. Waiting for the person's yes. Nothing was sent. Run again with --yes to approve this one task.");
+    console.log("\n4. The person said yes. Sending the task over A2A (SendMessage).");
+    const remote = await dispatch(hit.c, hit.m, { ownerApproved: true });
+    const done = await waitForTask(jsonRpcUrl(card), remote.id, { pollMs: 100, onState: (t) => console.log(`   state: ${t.status.state}`) });
+    console.log("\n5. Artifacts returned:");
+    for (const a of done.artifacts) {
+      const text = a.parts.find((p) => typeof p.text === "string")?.text;
+      console.log(`   - ${a.name}${text ? `: ${text}` : ""}`);
+    }
+    const report = done.artifacts[0]?.parts.find((p) => p.data)?.data as { data_source?: string; caveats?: string[] } | undefined;
+    console.log(`\n   data_source: ${report?.data_source}, caveats: ${(report?.caveats ?? []).join("; ")}`);
+    console.log("\nNext in the pipeline: the artifact goes to a review room. That step is not automated.");
+  } finally {
+    agent.close();
+    server.closeAllConnections();
+    server.close();
+  }
+}
+
+const command = args[0];
+if (command === "cards" && args[1]) {
+  const { conclusions, autoAct } = readResult(args[1]);
+  const cards = toTaskCards(conclusions, { roomCode: option("--room") ?? "UNKNOWN", autoAct });
+  console.log(flag("--json") ? JSON.stringify(cards, null, 2) : formatCards(cards, conclusions.problems));
+} else if (command === "demo") {
+  await demo();
+} else if (command === "geo-agent") {
+  const port = Number(process.env.PORT ?? 8791);
+  const host = process.env.HOST ?? "127.0.0.1";
+  const publicUrl = process.env.PUBLIC_URL ?? `http://${host}:${port}`;
+  createA2AServer(new GeoLabMock(loadGeoStub()), geoAgentCard(publicUrl)).listen(port, host, () => {
+    console.log(`geo-lab mock: ${publicUrl}/.well-known/agent-card.json, JSON-RPC at ${publicUrl}/a2a (send "A2A-Version: 1.0")`);
+  });
+} else {
+  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent");
+  process.exit(2);
+}

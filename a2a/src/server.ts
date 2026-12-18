@@ -1,13 +1,17 @@
-// HTTP front: the Agent Card and the A2A 1.0 JSON-RPC binding (PascalCase methods, SSE for streams).
+// HTTP front for any A2A agent in this folder: the Agent Card and the A2A 1.0 JSON-RPC binding
+// (PascalCase methods, SSE for streams). Method names, error codes and the version rule:
+// https://a2a-protocol.org/latest/specification/ sections 3.6, 5.4 and 9 (read 18.12.2026).
 
 import http from "node:http";
-import { A2AError, Bridge, ERR, isSettled } from "./bridge.ts";
+import { A2A_VERSION, A2AError, ERR, isSettled } from "./a2a.ts";
+import type { A2AAgent } from "./a2a.ts";
+import type { Bridge } from "./bridge.ts";
 import type { Json } from "./mcp.ts";
 
 const MAX_BODY = 256 * 1024;
-const SUPPORTED_VERSIONS = ["1.0"];
+const SUPPORTED_VERSIONS = [A2A_VERSION];
 
-export function agentCard(publicUrl: string): Json {
+export function roomsAgentCard(publicUrl: string): Json {
   return {
     name: "ContextBridge Rooms A2A bridge (prototype)",
     description:
@@ -62,7 +66,10 @@ function readBody(req: http.IncomingMessage): Promise<string> {
   });
 }
 
-export function createBridgeServer(bridge: Bridge, opts: { publicUrl: string }): http.Server {
+export const createBridgeServer = (bridge: Bridge, opts: { publicUrl: string }): http.Server =>
+  createA2AServer(bridge, roomsAgentCard(opts.publicUrl));
+
+export function createA2AServer(bridge: A2AAgent, card: Json): http.Server {
   const json = (res: http.ServerResponse, status: number, body: string) => {
     res.writeHead(status, { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff" });
     res.end(body);
@@ -106,8 +113,9 @@ export function createBridgeServer(bridge: Bridge, opts: { publicUrl: string }):
   };
 
   return http.createServer(async (req, res) => {
-    const path = (req.url ?? "/").split("?")[0];
-    if (req.method === "GET" && path === "/.well-known/agent-card.json") return json(res, 200, JSON.stringify(agentCard(opts.publicUrl)));
+    const url = new URL(req.url ?? "/", "http://local");
+    const path = url.pathname;
+    if (req.method === "GET" && path === "/.well-known/agent-card.json") return json(res, 200, JSON.stringify(card));
     if (path !== "/a2a") return json(res, 404, JSON.stringify({ error: "not_found" }));
     if (req.method !== "POST") {
       res.setHeader("allow", "POST");
@@ -126,9 +134,11 @@ export function createBridgeServer(bridge: Bridge, opts: { publicUrl: string }):
         return json(res, 200, rpcError(null, ERR.INVALID_REQUEST, "Invalid request."));
       }
       id = m.id;
-      const version = req.headers["a2a-version"];
-      if (typeof version === "string" && !SUPPORTED_VERSIONS.includes(version.trim())) {
-        return json(res, 200, rpcError(id, ERR.VERSION_NOT_SUPPORTED, `Version not supported. This agent speaks ${SUPPORTED_VERSIONS.join(", ")}.`));
+      // The spec: clients send A2A-Version as a header or a request parameter, and an empty value means 0.3.
+      const header = req.headers["a2a-version"];
+      const version = (typeof header === "string" && header.trim()) || url.searchParams.get("A2A-Version")?.trim() || "0.3";
+      if (!SUPPORTED_VERSIONS.includes(version)) {
+        return json(res, 200, rpcError(id, ERR.VERSION_NOT_SUPPORTED, `Version ${version.slice(0, 20)} is not supported. Send the header "A2A-Version: ${A2A_VERSION}" (no header means 0.3).`));
       }
       const params = (typeof m.params === "object" && m.params !== null && !Array.isArray(m.params) ? m.params : {}) as Json;
       switch (m.method) {

@@ -9,7 +9,7 @@ A small Node service that makes a room reachable over the A2A protocol. An A2A c
 - **Join flow**: "Join room ABCD-EFGH as Alex Example; here is what you know about me: ..." creates a task, calls `room_join`, then loops `room_next` / `room_answer` until `room_result`.
 - **Answers come only from the message context.** Matching is by keyword, there is no model in the bridge. No matching fact means `unknown: true`, never a guess.
 - **Task states**: working while the room runs, input-required when the mediator asks for a permission, a choice, the final yes or no, or contact consent (the client asks the person and replies on the same task, the person's own words go back as `owner_confirmation`), completed with the sealed result as an artifact, failed or canceled otherwise (cancel also leaves the seat).
-- **Next steps**: a "Your next steps" section in the result becomes one artifact per step, each marked `executed: false`. The bridge executes nothing.
+- **Next steps and build brief**: each bullet under "Your next steps:" becomes one artifact marked `executed: false`, and a `build-brief` block becomes one artifact with the parsed brief as a data part (parser in `src/result.ts`). The bridge executes nothing.
 - **Privacy**: the seat token stays in the bridge's memory. Tests check that neither the token nor the person's context appears in any task, history or stream.
 
 ## What the A2A spec says (version 1.0, read 18 December 2026)
@@ -49,14 +49,13 @@ npm run test:live
 ROOMS_MCP_URL=http://127.0.0.1:8787/mcp node src/main.ts
 ```
 
-Run from `a2a/`. Needs Node 22.18 or newer, because it runs TypeScript directly (tested on Node 24.18 only). No dependencies, no `npm install`. `npm test`: 19 tests against the mock. `npm run test:live`: one test that calls only `contextbridge_help` on the live endpoint, no room is created or joined. `ROOMS_MCP_URL` has no default on purpose. The service listens on 127.0.0.1:8790 (`PORT`, `HOST`, `PUBLIC_URL` change that) and has no authentication, so keep it local.
+Run from `a2a/`. Needs Node 22.18 or newer, because it runs TypeScript directly (tested on Node 24.18 only). No dependencies, no `npm install`. `npm test` covers the bridge together with the rest of the folder. `npm run test:live`: one test that calls only `contextbridge_help` on the live endpoint, no room is created or joined. `ROOMS_MCP_URL` has no default on purpose. The service listens on 127.0.0.1:8790 (`PORT`, `HOST`, `PUBLIC_URL` change that) and has no authentication, so keep it local.
 
 ## Not verified
 
 - **No real room.** The bridge was never run against a live or local rooms server, only against the mock in `test/mock_rooms.ts`, written from `mcp.ts` and `rooms.ts`.
-- **"Your next steps" format.** The parser here was written before the contract in `docs/MEGAPROJECT.md` existed and was tested on made-up result text only. The next pull request replaces it with a parser for the exact contract (bullets plus the `build-brief` block), tested on `demo-kit/artifacts/RESULTS.md`.
 - **No real A2A client.** The card and the JSON-RPC shapes follow the spec text, but no A2A SDK or validator was pointed at the bridge.
-- **Spec details I could not confirm**: the numeric error codes (-32001 to -32009 are used as the spec summary gave them), whether the `A2A-Version` header is mandatory (a wrong version is refused, a missing one is accepted), and the exact wire shape of a data part (`{ "data": {...} }` is assumed).
+- **Spec details.** Field names, task states, method names and the error codes -32001 to -32009 were checked against the spec and the proto on 18.12.2026. No JSON example of a data part was found in the text I read: `{ "data": <any JSON value> }` follows the proto (`google.protobuf.Value data`).
 - **Answer quality.** Keyword matching is a stand-in. A real representative would use the person's own agent to answer.
 - **Create flow** is thinner than join: the host seat is created and `start` works, running a mediator is out of scope.
 - Tasks live in memory and are lost on restart.

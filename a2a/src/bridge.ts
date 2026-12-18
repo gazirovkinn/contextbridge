@@ -2,33 +2,14 @@
 // it never enters a task, an artifact, the history or a log line.
 
 import { randomUUID } from "node:crypto";
+import { A2AError, ERR, isSettled, STATE, TERMINAL } from "./a2a.ts";
 import { McpToolError } from "./mcp.ts";
 import type { Json, McpClient } from "./mcp.ts";
-import { answerFromContext, dataOf, describeQuestion, extractNextSteps, needsOwner, ownerAnswers, parseInstruction, textOf } from "./context.ts";
+import { answerFromContext, dataOf, describeQuestion, needsOwner, ownerAnswers, parseInstruction, textOf } from "./context.ts";
+import { parseRoomResultObject } from "./result.ts";
 import type { AnswerItem, Instruction, Part, Question } from "./context.ts";
 
-export const STATE = {
-  SUBMITTED: "TASK_STATE_SUBMITTED",
-  WORKING: "TASK_STATE_WORKING",
-  COMPLETED: "TASK_STATE_COMPLETED",
-  FAILED: "TASK_STATE_FAILED",
-  CANCELED: "TASK_STATE_CANCELED",
-  INPUT_REQUIRED: "TASK_STATE_INPUT_REQUIRED",
-} as const;
-const TERMINAL: Set<string> = new Set([STATE.COMPLETED, STATE.FAILED, STATE.CANCELED]);
-export const isSettled = (state: string) => TERMINAL.has(state) || state === STATE.INPUT_REQUIRED;
-
-export const ERR = {
-  PARSE: -32700, INVALID_REQUEST: -32600, METHOD_NOT_FOUND: -32601, INVALID_PARAMS: -32602, INTERNAL: -32603,
-  TASK_NOT_FOUND: -32001, TASK_NOT_CANCELABLE: -32002, PUSH_NOT_SUPPORTED: -32003, UNSUPPORTED_OPERATION: -32004, VERSION_NOT_SUPPORTED: -32009,
-} as const;
-export class A2AError extends Error {
-  code: number;
-  constructor(code: number, message: string) {
-    super(message);
-    this.code = code;
-  }
-}
+export { A2AError, ERR, isSettled, STATE } from "./a2a.ts";
 
 export const USAGE =
   'Send "Join room ABCD-EFGH as <display name>; here is what you know about me: <facts>" to join a room for a person, '
@@ -254,12 +235,19 @@ export class Bridge {
     if (typeof result.shared === "string" && result.shared) {
       this.addArtifact(rec, "shared-result", "The shared result of the room.", [{ text: clip(result.shared, 20_000) }]);
     }
-    extractNextSteps(forYou).forEach((step, i) => {
+    const conclusions = parseRoomResultObject(result);
+    conclusions.nextSteps.forEach((step, i) => {
       this.addArtifact(rec, `next-step-${i + 1}`, "A next step for the person. The bridge does not execute it.", [
         { text: step },
         { data: { kind: "next_step", index: i + 1, executed: false } },
       ]);
     });
+    if (conclusions.buildBrief) {
+      this.addArtifact(rec, "build-brief", "The build brief from the room, parsed. Building starts only after the person agrees.", [
+        { text: conclusions.buildBrief.title },
+        { data: conclusions.buildBrief, mediaType: "application/json" },
+      ]);
+    }
   }
 
   private async run(rec: Rec, ins: Exclude<Instruction, { action: "unknown" }>) {

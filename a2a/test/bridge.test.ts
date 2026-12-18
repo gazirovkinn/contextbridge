@@ -38,7 +38,7 @@ async function setup(script: MockScript, blockingWaitMs = 5000) {
   const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
   let n = 0;
   const post = (body: string, headers: Record<string, string> = {}) =>
-    fetch(`${base}/a2a`, { method: "POST", headers: { "content-type": "application/json", ...headers }, body });
+    fetch(`${base}/a2a`, { method: "POST", headers: { "content-type": "application/json", "a2a-version": "1.0", ...headers }, body });
   const rpc = async (method: string, params: Json = {}, headers: Record<string, string> = {}) => {
     const res = await post(JSON.stringify({ jsonrpc: "2.0", id: ++n, method, params }), headers);
     return { raw: await res.clone().text(), body: (await res.json()) as Json };

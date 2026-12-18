@@ -2,12 +2,17 @@
   "name": "contextbridge-a2a",
   "version": "0.1.0",
   "private": true,
-  "description": "Prototype: makes ContextBridge Rooms reachable over the A2A protocol (1.0, JSON-RPC binding).",
+  "description": "ContextBridge action layer: room result to A2A 1.0 task cards, agent cards, a room bridge and a mock GEO Lab service agent.",
   "type": "module",
-  "engines": { "node": ">=22.18" },
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
     "start": "node src/main.ts",
-    "test": "node --test test/units.test.ts test/bridge.test.ts",
+    "cards": "node src/cli.ts cards",
+    "demo": "node src/cli.ts demo",
+    "geo-agent": "node src/cli.ts geo-agent",
+    "test": "node --test test/units.test.ts test/result.test.ts test/tasks.test.ts test/bridge.test.ts test/geo_loop.test.ts",
     "test:live": "A2A_BRIDGE_LIVE=1 node --test test/live_smoke.test.ts"
   }
 }
