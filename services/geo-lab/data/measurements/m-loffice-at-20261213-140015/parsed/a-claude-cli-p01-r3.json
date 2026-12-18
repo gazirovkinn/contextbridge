@@ -1,0 +1,575 @@
+{
+ "answer_id": "a-claude-cli-p01-r3",
+ "prompt_id": "p01",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus Hoher Markt",
+   "entity_id": "e86",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus Hoher Markt (Fleischmarkt 1): Raum für 1–6 Personen, laut Listing etwa 59 € pro Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 244,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus Kohlmarkt 8–10",
+   "entity_id": "e46",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Regus Kohlmarkt 8–10: Raum für 1–6 Personen, ebenfalls etwa 59 € pro Stunde, in sehr prominenter Lage.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 344,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus Kohlmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 348,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Radisson RED Vienna",
+   "entity_id": "e9",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Radisson RED Vienna: Kleiner Meetingraum für bis zu 6 Personen mit Boardroom-Bestuhlung und Whiteboard oder Flipchart. Er liegt nahe der U-Bahn-Station Schottenring.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 453,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "U-Bahn-Station Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 611,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus Mariahilfer Straße 123",
+   "entity_id": "e47",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Regus Mariahilfer Straße 123: 1–6 Personen, laut Listing etwa 39 € pro Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 668,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces Julius-Tandler-Platz 3",
+   "entity_id": "e87",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Spaces Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen. Der Standort liegt beim Franz-Josefs-Bahnhof und ist gut angebunden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 753,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Zoku Vienna: Der Raum hat 17 m² und bietet Platz für 6–8 Personen. Er liegt im Prater-Gebiet und ist weniger zentral.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 992,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Central Station",
+   "entity_id": "e88",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Icon Central Station (über LiquidSpace): Der Raum für 6 Personen liegt beim Hauptbahnhof (1100 Wien), also nicht im Zentrum.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1116,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "LiquidSpace",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1147,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Workin.space",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1287,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zipcube",
+   "entity_id": "e37",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Zipcube",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1301,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventflare",
+   "entity_id": "e26",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Eventflare",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1314,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1573,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 166,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 244,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://workin.space/de/tagungsraum/osterreich/viena",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room"
+ ],
+ "cited_domains": [
+  "workin.space",
+  "spacesworks.com",
+  "regus.com",
+  "headbox.com",
+  "livezoku.com",
+  "liquidspace.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Diese Anbieter",
+   0
+  ],
+  [
+   "Besprechungsräume",
+   35
+  ],
+  [
+   "Personen",
+   64
+  ],
+  [
+   "Wien",
+   76
+  ],
+  [
+   "Die Preise",
+   85
+  ],
+  [
+   "Suchergebnissen",
+   108
+  ],
+  [
+   "Drittlisten",
+   128
+  ],
+  [
+   "Prüfen Sie",
+   166
+  ],
+  [
+   "Buchung",
+   189
+  ],
+  [
+   "Zentral",
+   201
+  ],
+  [
+   "Bezirk",
+   221
+  ],
+  [
+   "Umgebung",
+   232
+  ],
+  [
+   "Regus Hoher Markt",
+   248
+  ],
+  [
+   "Fleischmarkt",
+   267
+  ],
+  [
+   "Raum",
+   286
+  ],
+  [
+   "Personen",
+   299
+  ],
+  [
+   "Listing",
+   314
+  ],
+  [
+   "Stunde",
+   336
+  ],
+  [
+   "Regus Kohlmarkt",
+   348
+  ],
+  [
+   "Raum",
+   372
+  ],
+  [
+   "Personen",
+   385
+  ],
+  [
+   "Stunde",
+   419
+  ],
+  [
+   "Lage",
+   447
+  ],
+  [
+   "Radisson RED Vienna",
+   457
+  ],
+  [
+   "Kleiner Meetingraum",
+   480
+  ],
+  [
+   "Personen",
+   513
+  ],
+  [
+   "Boardroom-Bestuhlung",
+   526
+  ],
+  [
+   "Whiteboard",
+   551
+  ],
+  [
+   "Flipchart",
+   567
+  ],
+  [
+   "Er",
+   578
+  ],
+  [
+   "U-Bahn-Station Schottenring",
+   596
+  ],
+  [
+   "Etwas",
+   628
+  ],
+  [
+   "Regus Mariahilfer Straße",
+   672
+  ],
+  [
+   "Personen",
+   708
+  ],
+  [
+   "Listing",
+   723
+  ],
+  [
+   "Stunde",
+   745
+  ],
+  [
+   "Spaces Julius-Tandler-Platz",
+   757
+  ],
+  [
+   "Stunde",
+   804
+  ],
+  [
+   "Personen",
+   819
+  ],
+  [
+   "Der Standort",
+   829
+  ],
+  [
+   "Franz-Josefs-Bahnhof",
+   853
+  ],
+  [
+   "Spaces",
+   902
+  ],
+  [
+   "Meetingräume",
+   922
+  ],
+  [
+   "Wien",
+   938
+  ],
+  [
+   "Stunde",
+   963
+  ],
+  [
+   "Weniger",
+   974
+  ],
+  [
+   "Zoku Vienna",
+   996
+  ],
+  [
+   "Der Raum",
+   1011
+  ],
+  [
+   "Platz",
+   1041
+  ],
+  [
+   "Personen",
+   1055
+  ],
+  [
+   "Er",
+   1065
+  ],
+  [
+   "Prater-Gebiet",
+   1077
+  ],
+  [
+   "Icon Central Station",
+   1120
+  ],
+  [
+   "LiquidSpace",
+   1147
+  ],
+  [
+   "Der Raum",
+   1163
+  ],
+  [
+   "Personen",
+   1178
+  ],
+  [
+   "Hauptbahnhof",
+   1198
+  ],
+  [
+   "Wien",
+   1217
+  ],
+  [
+   "Zentrum",
+   1238
+  ],
+  [
+   "Tipps",
+   1250
+  ],
+  [
+   "Mit Vergleichsportalen",
+   1260
+  ],
+  [
+   "Workin.space",
+   1287
+  ],
+  [
+   "Zipcube",
+   1301
+  ],
+  [
+   "Eventflare",
+   1314
+  ],
+  [
+   "Sie",
+   1332
+  ],
+  [
+   "Personenzahl",
+   1341
+  ],
+  [
+   "Lage",
+   1358
+  ],
+  [
+   "Räume",
+   1383
+  ],
+  [
+   "Regus",
+   1404
+  ],
+  [
+   "Ganztagsbuchungen",
+   1419
+  ],
+  [
+   "Angabe",
+   1450
+  ],
+  [
+   "Rabatt",
+   1462
+  ],
+  [
+   "Stundenpreis",
+   1477
+  ],
+  [
+   "Das",
+   1491
+  ],
+  [
+   "Sie",
+   1512
+  ],
+  [
+   "Raum",
+   1520
+  ],
+  [
+   "Fragen Sie",
+   1544
+  ],
+  [
+   "Ausstattung",
+   1560
+  ],
+  [
+   "Bildschirm",
+   1573
+  ],
+  [
+   "WLAN",
+   1585
+  ],
+  [
+   "Getränke",
+   1591
+  ],
+  [
+   "Stornobedingungen",
+   1605
+  ],
+  [
+   "Diese Posten",
+   1624
+  ],
+  [
+   "Stundenpreis",
+   1655
+  ],
+  [
+   "Wenn Sie",
+   1680
+  ],
+  [
+   "Datum",
+   1693
+  ],
+  [
+   "Uhrzeit",
+   1700
+  ],
+  [
+   "Ausstattungswünsche",
+   1712
+  ],
+  [
+   "Räumen",
+   1777
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

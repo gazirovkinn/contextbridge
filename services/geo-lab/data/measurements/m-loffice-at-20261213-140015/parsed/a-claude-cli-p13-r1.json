@@ -1,0 +1,353 @@
+{
+ "answer_id": "a-claude-cli-p13-r1",
+ "prompt_id": "p13",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Postservice",
+   "entity_id": "e28",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Postservice, 1st district: Rooms seat 2–6 people and come with Wi-Fi and coffee. It costs about €25 for 1 hour. A half day (4 hours) is €89, so you'd avoid that.",
+   "url": "https://www.postservice.at/en/meeting-rooms",
+   "source": "bulleted",
+   "offset": 320,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus Fleischmarkt",
+   "entity_id": "e54",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Regus Fleischmarkt (via LiquidSpace): A private room for 4 is listed at about €22 per hour. It's central and looks professional.",
+   "url": "https://liquidspace.com/at/vienna/vienna/regus-vienna-fleischmarkt",
+   "source": "bulleted",
+   "offset": 535,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus Vienna and Spaces",
+   "entity_id": "e137",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus Vienna and Spaces: Both start around €29 per hour, with a 1-hour minimum. Regus runs up to about €115 per hour for its premium option.",
+   "url": "https://www.regus.com/de-de/austria/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 740,
+   "alt_names": []
+  },
+  {
+   "name_raw": "COLLECTION",
+   "entity_id": "e138",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "COLLECTION (Goldenes Quartier): This is the most upscale option, from about €59 per hour. It suits you if you want to make a strong impression.",
+   "url": "https://www.ubc-collection.com/en/wien/meetingraum/",
+   "source": "bulleted",
+   "offset": 1005,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Spacebase: It has a large selection, with some rooms from about €11–16 per hour. Some venues charge a minimum booking fee, so read each listing.",
+   "url": "https://www.spacebase.com/en/vienna/",
+   "source": "bulleted",
+   "offset": 1237,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Workin.space: You can filter by hourly rate.",
+   "url": "https://book.workin.space/en/austria/vienna/meeting-room",
+   "source": "bulleted",
+   "offset": 1428,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Meeting Suites (1040) and easyOffice (Opernring): Both offer hourly booking.",
+   "url": "https://www.meeting-suites.com/suites.html",
+   "source": "bulleted",
+   "offset": 1539,
+   "alt_names": []
+  },
+  {
+   "name_raw": "easyOffice",
+   "entity_id": "e140",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Meeting Suites (1040) and easyOffice (Opernring): Both offer hourly booking.",
+   "url": "https://www.easyofficevienna.at/vorteile/konferenzraum",
+   "source": "bulleted",
+   "offset": 1619,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Choose instant-booking platforms like LiquidSpace, Spaces or Regus. Smaller providers may not reply in time.",
+   "url": null,
+   "source": "prose",
+   "offset": 1803,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Choose instant-booking platforms like LiquidSpace, Spaces or Regus. Smaller providers may not reply in time.",
+   "url": null,
+   "source": "prose",
+   "offset": 1816,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 320,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.postservice.at/en/meeting-rooms",
+  "https://liquidspace.com/at/vienna/vienna/regus-vienna-fleischmarkt",
+  "https://www.regus.com/de-de/austria/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/vienna/meeting-rooms",
+  "https://www.ubc-collection.com/en/wien/meetingraum/",
+  "https://www.spacebase.com/en/vienna/",
+  "https://book.workin.space/en/austria/vienna/meeting-room",
+  "https://www.meeting-suites.com/suites.html",
+  "https://www.easyofficevienna.at/vorteile/konferenzraum"
+ ],
+ "cited_domains": [
+  "postservice.at",
+  "liquidspace.com",
+  "regus.com",
+  "spacesworks.com",
+  "ubc-collection.com",
+  "spacebase.com",
+  "book.workin.space",
+  "meeting-suites.com",
+  "easyofficevienna.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "Vienna",
+   5
+  ],
+  [
+   "These",
+   58
+  ],
+  [
+   "I",
+   119
+  ],
+  [
+   "I",
+   181
+  ],
+  [
+   "VAT",
+   262
+  ],
+  [
+   "Best",
+   270
+  ],
+  [
+   "Postservice",
+   325
+  ],
+  [
+   "Rooms",
+   400
+  ],
+  [
+   "Wi-Fi",
+   436
+  ],
+  [
+   "It",
+   454
+  ],
+  [
+   "A",
+   485
+  ],
+  [
+   "Regus Fleischmarkt",
+   540
+  ],
+  [
+   "LiquidSpace",
+   564
+  ],
+  [
+   "A",
+   649
+  ],
+  [
+   "It",
+   703
+  ],
+  [
+   "Regus Vienna",
+   745
+  ],
+  [
+   "Spaces",
+   822
+  ],
+  [
+   "Both",
+   889
+  ],
+  [
+   "Regus",
+   944
+  ],
+  [
+   "COLLECTION",
+   1010
+  ],
+  [
+   "Goldenes Quartier",
+   1022
+  ],
+  [
+   "This",
+   1098
+  ],
+  [
+   "It",
+   1156
+  ],
+  [
+   "Other",
+   1213
+  ],
+  [
+   "Spacebase",
+   1242
+  ],
+  [
+   "It",
+   1294
+  ],
+  [
+   "Some",
+   1364
+  ],
+  [
+   "You",
+   1508
+  ],
+  [
+   "Meeting Suites",
+   1544
+  ],
+  [
+   "Office",
+   1624
+  ],
+  [
+   "Opernring",
+   1632
+  ],
+  [
+   "Both",
+   1703
+  ],
+  [
+   "Tips",
+   1733
+  ],
+  [
+   "Choose",
+   1765
+  ],
+  [
+   "LiquidSpace",
+   1803
+  ],
+  [
+   "Spaces",
+   1816
+  ],
+  [
+   "Regus",
+   1826
+  ],
+  [
+   "Smaller",
+   1833
+  ],
+  [
+   "Book",
+   1876
+  ],
+  [
+   "If",
+   1984
+  ],
+  [
+   "Wi-Fi",
+   2026
+  ],
+  [
+   "Check",
+   2075
+  ],
+  [
+   "VAT",
+   2135
+  ],
+  [
+   "If",
+   2147
+  ],
+  [
+   "I",
+   2225
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

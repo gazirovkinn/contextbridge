@@ -1,0 +1,761 @@
+{
+ "answer_id": "a-gemini-p09-r2",
+ "prompt_id": "p09",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Für 6 Personen sind beide Standorte in Wien sehr gut geeignet, zielen aber auf unterschiedliche Meeting-Typen ab: Meeting Suites by Bene ist in der Regel etwas günstiger, technisch stärker für hybride",
+   "url": null,
+   "source": "prose",
+   "offset": 255,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Adresse & Lage",
+   "entity_id": "e253",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Adresse & Lage | Weyringergasse 30, 1040 Wien (direkt beim Hauptbahnhof, U1, S-/Fernzüge; Parken im Haus) | Schottenfeldgasse 85, 1070 Wien (Neubau; U3 Zieglergasse / U6 Thaliastraße & Burggasse, Bim ",
+   "url": null,
+   "source": "table",
+   "offset": 506,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weyringergasse",
+   "entity_id": "e172",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Weyringergasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 529,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 665,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Passende Räume",
+   "entity_id": "e73",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Passende Räume | Ports Suite (22 m², 4–8 Pers.) oder Studio Suite (25 m², 6–8 Pers.) | Delphi (~20 m², bis 8 Pers.) oder Venus (~22–24 m², bis 10 Pers.)",
+   "url": null,
+   "source": "table",
+   "offset": 735,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ports Suite",
+   "entity_id": "e74",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Passende Räume | Ports Suite (22 m², 4–8 Pers.) oder Studio Suite (25 m², 6–8 Pers.) | Delphi (~20 m², bis 8 Pers.) oder Venus (~22–24 m², bis 10 Pers.)",
+   "url": null,
+   "source": "table",
+   "offset": 736,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio Suite",
+   "entity_id": "e39",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Passende Räume | Ports Suite (22 m², 4–8 Pers.) oder Studio Suite (25 m², 6–8 Pers.) | Delphi (~20 m², bis 8 Pers.) oder Venus (~22–24 m², bis 10 Pers.)",
+   "url": null,
+   "source": "table",
+   "offset": 776,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Delphi",
+   "url": null,
+   "source": "known_entity",
+   "offset": 838,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 876,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik & Fokus",
+   "entity_id": "e254",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Technik & Fokus | 4K-Meetingboard (Plug & Play), Audio-/Videokonferenzsystem (inkl. MS Teams), Klimaanlage, dimmbares Licht, Whiteboard & Flipchart | Beamer/Präsentationstechnik (Venus), Highspeed-WLA",
+   "url": null,
+   "source": "table",
+   "offset": 1169,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Atmosphäre",
+   "entity_id": "e75",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Atmosphäre | Hochwertiges Corporate- & Design-Ambiente (*„Office away from home“*), ruhige Business-Atmosphäre | Kreativer, lockerer Industrial-Loft-Stil (ehem. Schuhfabrik) mit Upcycling-Möbeln & Cow",
+   "url": null,
+   "source": "table",
+   "offset": 1438,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Verpflegung & Extras",
+   "entity_id": "e255",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Verpflegung & Extras | Empfangsservice, Loungebereiche, Teeküchen & Terrasse; Catering buchbar (keine externen Speisen erlaubt) | Persönlicher Support, offene Küche, begrünte Innenhof-Terrasse, hundef",
+   "url": null,
+   "source": "table",
+   "offset": 1658,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 120,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 13,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 506,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://www.meeting-suites.com",
+  "https://www.loffice.at"
+ ],
+ "cited_domains": [
+  "meeting-suites.com",
+  "loffice.at"
+ ],
+ "offer_cited": true,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Personen",
+   8
+  ],
+  [
+   "Standorte",
+   30
+  ],
+  [
+   "Wien",
+   43
+  ],
+  [
+   "Meeting-Typen",
+   100
+  ],
+  [
+   "Meeting Suites",
+   120
+  ],
+  [
+   "Bene",
+   138
+  ],
+  [
+   "Regel",
+   156
+  ],
+  [
+   "Meetings",
+   211
+  ],
+  [
+   "Loffice",
+   257
+  ],
+  [
+   "Loft-Charme",
+   292
+  ],
+  [
+   "Bezirk",
+   310
+  ],
+  [
+   "Workshops",
+   333
+  ],
+  [
+   "Team-Sessions",
+   356
+  ],
+  [
+   "Direktvergleich",
+   389
+  ],
+  [
+   "Personen",
+   411
+  ],
+  [
+   "Kriterium",
+   423
+  ],
+  [
+   "Meeting Suites",
+   437
+  ],
+  [
+   "Bene",
+   455
+  ],
+  [
+   "Loffice Wien",
+   466
+  ],
+  [
+   "Adresse & Lage",
+   510
+  ],
+  [
+   "Weyringergasse",
+   529
+  ],
+  [
+   "Wien",
+   555
+  ],
+  [
+   "Hauptbahnhof",
+   577
+  ],
+  [
+   "U1",
+   593
+  ],
+  [
+   "S",
+   597
+  ],
+  [
+   "Fernzüge",
+   600
+  ],
+  [
+   "Parken",
+   610
+  ],
+  [
+   "Haus",
+   620
+  ],
+  [
+   "Schottenfeldgasse",
+   628
+  ],
+  [
+   "Wien",
+   657
+  ],
+  [
+   "Neubau",
+   665
+  ],
+  [
+   "U3 Zieglergasse",
+   673
+  ],
+  [
+   "U6 Thaliastraße & Burggasse",
+   691
+  ],
+  [
+   "Bim",
+   720
+  ],
+  [
+   "Passende Räume",
+   739
+  ],
+  [
+   "Ports Suite",
+   760
+  ],
+  [
+   "Pers",
+   786
+  ],
+  [
+   "Studio Suite",
+   800
+  ],
+  [
+   "Pers",
+   827
+  ],
+  [
+   "Delphi",
+   838
+  ],
+  [
+   "Pers",
+   862
+  ],
+  [
+   "Venus",
+   876
+  ],
+  [
+   "Pers",
+   903
+  ],
+  [
+   "Preis",
+   916
+  ],
+  [
+   "USt",
+   929
+  ],
+  [
+   "Std",
+   948
+  ],
+  [
+   "Ports",
+   956
+  ],
+  [
+   "Std",
+   977
+  ],
+  [
+   "Studio",
+   985
+  ],
+  [
+   "Prepaid-Credits",
+   999
+  ],
+  [
+   "Std",
+   1042
+  ],
+  [
+   "Delphi",
+   1050
+  ],
+  [
+   "Std",
+   1072
+  ],
+  [
+   "Venus",
+   1080
+  ],
+  [
+   "Mindestbuchung",
+   1093
+  ],
+  [
+   "Stunden",
+   1119
+  ],
+  [
+   "Event-Loft",
+   1145
+  ],
+  [
+   "Std",
+   1161
+  ],
+  [
+   "Technik & Fokus",
+   1173
+  ],
+  [
+   "K-Meetingboard",
+   1194
+  ],
+  [
+   "Plug & Play",
+   1210
+  ],
+  [
+   "Audio",
+   1224
+  ],
+  [
+   "Videokonferenzsystem",
+   1231
+  ],
+  [
+   "MS Teams",
+   1259
+  ],
+  [
+   "Klimaanlage",
+   1270
+  ],
+  [
+   "Licht",
+   1293
+  ],
+  [
+   "Whiteboard & Flipchart",
+   1300
+  ],
+  [
+   "Beamer",
+   1325
+  ],
+  [
+   "Präsentationstechnik",
+   1332
+  ],
+  [
+   "Venus",
+   1354
+  ],
+  [
+   "Highspeed-WLAN",
+   1362
+  ],
+  [
+   "Flipchart",
+   1378
+  ],
+  [
+   "Delphi",
+   1392
+  ],
+  [
+   "Kreidetafel-Tisch",
+   1418
+  ],
+  [
+   "Atmosphäre",
+   1442
+  ],
+  [
+   "Hochwertiges Corporate",
+   1457
+  ],
+  [
+   "Design-Ambiente",
+   1483
+  ],
+  [
+   "Office",
+   1502
+  ],
+  [
+   "Business-Atmosphäre",
+   1535
+  ],
+  [
+   "Kreativer",
+   1557
+  ],
+  [
+   "Industrial-Loft-Stil",
+   1577
+  ],
+  [
+   "Schuhfabrik",
+   1605
+  ],
+  [
+   "Upcycling-Möbeln & Coworking-Vibe",
+   1622
+  ],
+  [
+   "Verpflegung & Extras",
+   1662
+  ],
+  [
+   "Empfangsservice",
+   1687
+  ],
+  [
+   "Loungebereiche",
+   1704
+  ],
+  [
+   "Teeküchen & Terrasse",
+   1720
+  ],
+  [
+   "Catering",
+   1742
+  ],
+  [
+   "Speisen",
+   1777
+  ],
+  [
+   "Persönlicher Support",
+   1798
+  ],
+  [
+   "Küche",
+   1827
+  ],
+  [
+   "Innenhof-Terrasse",
+   1843
+  ],
+  [
+   "Catering",
+   1883
+  ],
+  [
+   "Partner",
+   1907
+  ],
+  [
+   "Welcher",
+   1927
+  ],
+  [
+   "Wähle",
+   1959
+  ],
+  [
+   "Meeting Suites",
+   1966
+  ],
+  [
+   "Bene",
+   1984
+  ],
+  [
+   "Gäste",
+   2015
+  ],
+  [
+   "Zug",
+   2025
+  ],
+  [
+   "Gehminuten",
+   2048
+  ],
+  [
+   "Hauptbahnhof",
+   2063
+  ],
+  [
+   "Parkplätze",
+   2082
+  ],
+  [
+   "Haus",
+   2103
+  ],
+  [
+   "Meetings",
+   2138
+  ],
+  [
+   "Videocalls",
+   2149
+  ],
+  [
+   "K-Meetingboard",
+   2200
+  ],
+  [
+   "Kamera",
+   2220
+  ],
+  [
+   "Audio",
+   2227
+  ],
+  [
+   "Beamer-Lösung",
+   2265
+  ],
+  [
+   "Vorteil",
+   2287
+  ],
+  [
+   "Kunden",
+   2324
+  ],
+  [
+   "Executive-Meeting",
+   2337
+  ],
+  [
+   "Wert",
+   2366
+  ],
+  [
+   "Klimaanlage",
+   2375
+  ],
+  [
+   "Akustik",
+   2388
+  ],
+  [
+   "Designmöbel",
+   2412
+  ],
+  [
+   "Ports Suite",
+   2449
+  ],
+  [
+   "Std",
+   2470
+  ],
+  [
+   "Wähle",
+   2501
+  ],
+  [
+   "Loffice",
+   2508
+  ],
+  [
+   "Team",
+   2533
+  ],
+  [
+   "Wien",
+   2542
+  ],
+  [
+   "Atmosphäre",
+   2576
+  ],
+  [
+   "Bezirk",
+   2593
+  ],
+  [
+   "Neubau",
+   2603
+  ],
+  [
+   "Brainstorming",
+   2632
+  ],
+  [
+   "Strategie-Workshop",
+   2653
+  ],
+  [
+   "Team-Meeting",
+   2690
+  ],
+  [
+   "Business-Umfeld",
+   2733
+  ],
+  [
+   "B",
+   2764
+  ],
+  [
+   "Delphi",
+   2772
+  ],
+  [
+   "Raum",
+   2780
+  ],
+  [
+   "Kreidetisch",
+   2789
+  ],
+  [
+   "Wert",
+   2809
+  ],
+  [
+   "Umgebung",
+   2833
+  ],
+  [
+   "Hund",
+   2869
+  ],
+  [
+   "Hinweis",
+   2898
+  ],
+  [
+   "Preise",
+   2907
+  ],
+  [
+   "USt",
+   2954
+  ],
+  [
+   "Verfügbarkeit",
+   2967
+  ],
+  [
+   "Verpflegungspakete",
+   2996
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,844 @@
+{
+ "answer_id": "a-gemini-p08-r2",
+ "prompt_id": "p08",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Executive Prestige & Luxury Boardrooms",
+   "entity_id": "e236",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. Executive Prestige & Luxury Boardrooms (1st District)",
+   "url": null,
+   "source": "headings",
+   "offset": 169,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 220,
+   "alt_names": []
+  },
+  {
+   "name_raw": "COLLECTION Business Center",
+   "entity_id": "e20",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "COLLECTION Business Center *(Tuchlauben 7a, 1010 — Goldenes Quartier)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 319,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Park Hyatt Vienna",
+   "entity_id": "e72",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Park Hyatt Vienna *(Am Hof 2, 1010)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 674,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Rosewood Vienna",
+   "entity_id": "e237",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Rosewood Vienna *(Petersplatz 7, 1010)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 970,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Sacher Vienna",
+   "entity_id": "e238",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Hotel Sacher Vienna *(Philharmonikerstraße 4, 1010)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1323,
+   "alt_names": []
+  },
+  {
+   "name_raw": "State Opera",
+   "entity_id": "e233",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "State Opera",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1460,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Design-Forward & Creative Workshop Spaces",
+   "entity_id": "e239",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "2. Design-Forward & Creative Workshop Spaces",
+   "url": null,
+   "source": "headings",
+   "offset": 1603,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Paul Workspaces",
+   "entity_id": "e32",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces *(Postgasse 8b, 1010 — Alte Post)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1733,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Postgasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1762,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alte Post",
+   "entity_id": "e197",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Alte Post",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1783,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1974,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Hoxton",
+   "entity_id": "e71",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "The Hoxton, Vienna *(Rudolf-Sallinger-Platz 1, 1030 — Landstraße)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2019,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Landstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2079,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Apartment",
+   "entity_id": "e224",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "The Apartment",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2187,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(Perspektivstraße 6, 1020 — near Messe Wien / Prater)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2353,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Messe Wien",
+   "entity_id": "e174",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Messe Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2405,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2418,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MeetingLofts",
+   "entity_id": "e226",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "MeetingLofts",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2530,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna *(Am Tabor 36, 1020)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2653,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Boutique Hotel MOTTO",
+   "entity_id": "e240",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Boutique Hotel MOTTO *(Mariahilfer Straße 71a, 1060)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2931,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Mariahilfer Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2960,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Reliable Hourly Corporate Centers & Platforms",
+   "entity_id": "e241",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "3. Reliable Hourly Corporate Centers & Platforms",
+   "url": null,
+   "source": "headings",
+   "offset": 3237,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Regus *(Multiple locations, including Icon Tower at Hauptbahnhof, Millennium Tower, and Kärntner Ring)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3363,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Tower",
+   "entity_id": "e41",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Icon Tower",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3407,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Millennium Tower",
+   "entity_id": "e242",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Regus *(Multiple locations, including Icon Tower at Hauptbahnhof, Millennium Tower, and Kärntner Ring)*",
+   "url": null,
+   "source": "prose",
+   "offset": 3435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Regus *(Multiple locations, including Icon Tower at Hauptbahnhof, Millennium Tower, and Kärntner Ring)*",
+   "url": null,
+   "source": "prose",
+   "offset": 3457,
+   "alt_names": []
+  },
+  {
+   "name_raw": "weXelerate",
+   "entity_id": "e68",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "weXelerate *(Praterstraße 1, 1020 — Schwedenplatz)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3751,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3793,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Booking Aggregators",
+   "entity_id": "e244",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Booking Aggregators (Spacebase / OneCoworking): Useful if you want to filter Vienna spaces in real time by exact hourly rate, capacity, or unique setups (lofts, studios, independent hubs).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3969,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3994,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 31,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 169,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "The",
+   0
+  ],
+  [
+   "Vienna",
+   34
+  ],
+  [
+   "Executive Prestige & Luxury Boardrooms",
+   176
+  ],
+  [
+   "District",
+   220
+  ],
+  [
+   "Best for VIP",
+   230
+  ],
+  [
+   "COLLECTION Business Center",
+   323
+  ],
+  [
+   "Tuchlauben",
+   354
+  ],
+  [
+   "Goldenes Quartier",
+   376
+  ],
+  [
+   "Best",
+   402
+  ],
+  [
+   "Discreet",
+   414
+  ],
+  [
+   "Details",
+   467
+  ],
+  [
+   "Designed",
+   478
+  ],
+  [
+   "Eric Kuster",
+   490
+  ],
+  [
+   "Rooms",
+   600
+  ],
+  [
+   "Park Hyatt Vienna",
+   678
+  ],
+  [
+   "Am Hof",
+   700
+  ],
+  [
+   "Best",
+   723
+  ],
+  [
+   "Five-star",
+   735
+  ],
+  [
+   "Details",
+   790
+  ],
+  [
+   "Housed",
+   801
+  ],
+  [
+   "Am Hof",
+   929
+  ],
+  [
+   "Rosewood Vienna",
+   974
+  ],
+  [
+   "Petersplatz",
+   994
+  ],
+  [
+   "Best",
+   1022
+  ],
+  [
+   "Executive",
+   1034
+  ],
+  [
+   "Details",
+   1091
+  ],
+  [
+   "Contemporary",
+   1102
+  ],
+  [
+   "The Pavilion",
+   1172
+  ],
+  [
+   "Garden Room",
+   1234
+  ],
+  [
+   "Hotel Sacher Vienna",
+   1327
+  ],
+  [
+   "Philharmonikerstraße",
+   1351
+  ],
+  [
+   "Best",
+   1388
+  ],
+  [
+   "Classic Viennese",
+   1400
+  ],
+  [
+   "Details",
+   1433
+  ],
+  [
+   "Across",
+   1444
+  ],
+  [
+   "State Opera",
+   1460
+  ],
+  [
+   "Salon Metternich",
+   1506
+  ],
+  [
+   "Design-Forward & Creative Workshop Spaces\nBest",
+   1610
+  ],
+  [
+   "Ruby Paul Workspaces",
+   1737
+  ],
+  [
+   "Postgasse",
+   1762
+  ],
+  [
+   "Alte Post",
+   1783
+  ],
+  [
+   "Best",
+   1801
+  ],
+  [
+   "Stylish",
+   1813
+  ],
+  [
+   "Details",
+   1869
+  ],
+  [
+   "Located",
+   1880
+  ],
+  [
+   "Vienna",
+   1895
+  ],
+  [
+   "TV",
+   1974
+  ],
+  [
+   "The Hoxton",
+   2023
+  ],
+  [
+   "Vienna",
+   2035
+  ],
+  [
+   "Rudolf-Sallinger-Platz",
+   2046
+  ],
+  [
+   "Landstraße",
+   2079
+  ],
+  [
+   "Best",
+   2098
+  ],
+  [
+   "Creative",
+   2110
+  ],
+  [
+   "Details",
+   2165
+  ],
+  [
+   "Features",
+   2176
+  ],
+  [
+   "The Apartment",
+   2187
+  ],
+  [
+   "The Auditorium",
+   2292
+  ],
+  [
+   "Zoku Vienna",
+   2357
+  ],
+  [
+   "Perspektivstraße",
+   2373
+  ],
+  [
+   "Messe Wien",
+   2405
+  ],
+  [
+   "Prater",
+   2418
+  ],
+  [
+   "Best",
+   2433
+  ],
+  [
+   "Small",
+   2445
+  ],
+  [
+   "Details",
+   2499
+  ],
+  [
+   "Residential-style",
+   2510
+  ],
+  [
+   "MeetingLofts",
+   2530
+  ],
+  [
+   "AV",
+   2636
+  ],
+  [
+   "The Social Hub Vienna",
+   2657
+  ],
+  [
+   "Am Tabor",
+   2683
+  ],
+  [
+   "Best",
+   2709
+  ],
+  [
+   "Energetic",
+   2721
+  ],
+  [
+   "Details",
+   2773
+  ],
+  [
+   "Modular",
+   2784
+  ],
+  [
+   "Boutique Hotel MOTTO",
+   2935
+  ],
+  [
+   "Mariahilfer Straße",
+   2960
+  ],
+  [
+   "Best",
+   2997
+  ],
+  [
+   "Boutique",
+   3009
+  ],
+  [
+   "District",
+   3039
+  ],
+  [
+   "Details",
+   3055
+  ],
+  [
+   "The",
+   3066
+  ],
+  [
+   "Bel Étage",
+   3071
+  ],
+  [
+   "Salons",
+   3089
+  ],
+  [
+   "AV",
+   3178
+  ],
+  [
+   "Reliable Hourly Corporate Centers & Platforms",
+   3244
+  ],
+  [
+   "Best",
+   3290
+  ],
+  [
+   "Regus",
+   3367
+  ],
+  [
+   "Multiple",
+   3377
+  ],
+  [
+   "Icon Tower",
+   3407
+  ],
+  [
+   "Hauptbahnhof",
+   3421
+  ],
+  [
+   "Millennium Tower",
+   3435
+  ],
+  [
+   "Kärntner Ring",
+   3457
+  ],
+  [
+   "Best",
+   3479
+  ],
+  [
+   "Standard",
+   3491
+  ],
+  [
+   "Icon Tower",
+   3561
+  ],
+  [
+   "Wien Hbf",
+   3575
+  ],
+  [
+   "Spaces",
+   3590
+  ],
+  [
+   "Mariahilfer Straße & Schwarzenbergplatz",
+   3601
+  ],
+  [
+   "Best",
+   3649
+  ],
+  [
+   "Bright",
+   3661
+  ],
+  [
+   "Xelerate",
+   3757
+  ],
+  [
+   "Praterstraße",
+   3770
+  ],
+  [
+   "Schwedenplatz",
+   3793
+  ],
+  [
+   "Best",
+   3815
+  ],
+  [
+   "Startup",
+   3827
+  ],
+  [
+   "Lounge",
+   3894
+  ],
+  [
+   "Auditorium",
+   3931
+  ],
+  [
+   "Booking Aggregators",
+   3973
+  ],
+  [
+   "Spacebase",
+   3994
+  ],
+  [
+   "OneCoworking",
+   4006
+  ],
+  [
+   "Useful",
+   4023
+  ],
+  [
+   "Vienna",
+   4052
+  ],
+  [
+   "If",
+   4170
+  ],
+  [
+   "District",
+   4237
+  ],
+  [
+   "Hauptbahnhof",
+   4250
+  ],
+  [
+   "AV",
+   4276
+  ],
+  [
+   "I",
+   4310
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

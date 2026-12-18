@@ -1,0 +1,91 @@
+{
+ "answer_id": "a-claude-cli-p19-r2",
+ "attempt_id": "a-claude-cli-p19-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p19",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:13:12+00:00",
+ "seconds": 19.082,
+ "ok": true,
+ "error": null,
+ "prompt_text": "How can I book a meeting room for 6 people in Vienna for a specific date, and how do I get the exact hourly price and an invoice?",
+ "raw_text": "Booking a six-person room in Vienna works the same way at most providers. Hourly prices vary a lot, so you'll usually need a quote for an exact figure.\n\n**How to book**\n1. Pick a provider. Options include serviced-office chains (Regus, Spaces), hotel boardrooms (Schani Hotels) and Zoku Vienna.\n2. On the provider's site, choose Vienna and then the date, start and end time, and capacity (6 or more). Check the room's maximum capacity for your seating style, because a \"6-person\" room can be tight.\n3. Check the extras: screen or projector, catering, and cancellation terms. Extras are often charged separately.\n\n**How to get the exact hourly price**\n- Online booking tools usually show a live price once you enter the date and time. Rates change with the location, the time and the length of the booking.\n- If a site only shows \"from\" prices, send a quote request or email. Ask for the total for 6 people on your date, split into room, extras and VAT (Austrian VAT is typically 20%).\n- Some venues price by the person instead of by the room, so compare the total, not the headline rate.\n\n**How to get an invoice**\n- Enter your company name, address and VAT ID (UID) when you book. Many sites ask for these at checkout.\n- If the site doesn't ask, request a \"Rechnung\" (invoice) by email before or when you book. Some venues only issue invoices on request or case by case.\n- Check the payment terms. Some venues want a deposit or prepayment, and others invoice after the event.\n\n**What I found**\n- **Regus:** about €25–85 per hour depending on the room. Its smaller rooms may not fit six people.\n- **Spaces:** from about €29 per hour, with a 30% discount for full-day bookings.\n- **Zoku Vienna:** its 6–8 person room is priced per person, about €60 each for 4 hours or more. That is roughly €360 for six people. A deposit may be required, and invoicing is case by case.\n- **Schani Hotels:** a boardroom for up to 6 people. I didn't find an hourly rate, so you'd need to ask for a quote.\n\nIf you tell me the date, the budget and the district, I can narrow this down.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Schani Hotels – Boardroom](https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf)\n- [Zoku Vienna – meeting room](https://livezoku.com/vienna/?p=3952)\n- [HubbleHQ – Meeting rooms in Vienna](https://hubblehq.com/en-us/meeting-rooms/vienna)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "title": "Schani Hotels – Boardroom"
+  },
+  {
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "title": "Zoku Vienna – meeting room"
+  },
+  {
+   "url": "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "title": "HubbleHQ – Meeting rooms in Vienna"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5401,
+  "output_tokens": 1244,
+  "cost_usd": 0.0336406
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "book meeting room Vienna 6 people hourly price invoice"
+  ],
+  "search_result_urls": [
+   "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://livezoku.com/vienna/?p=3606",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://livezoku.com/vienna/?p=4159",
+   "https://www.regus.com/en-us/austria/meeting-rooms",
+   "https://old.regus.com/offices/united-states/virginia/vienna/meeting-rooms",
+   "https://www.schanihotels.com/assets/SeminarFolderHotelSchaniWienHauptbahnhof.pdf"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

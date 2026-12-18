@@ -1,0 +1,663 @@
+{
+ "answer_id": "a-gemini-p12-r2",
+ "prompt_id": "p12",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "ACCELERAS Spaces",
+   "entity_id": "e283",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "ACCELERAS Spaces (1. Bezirk): Bietet z. B. die *Lounge Vindobona* für 1-on-1-Gespräche oder ruhiges Arbeiten ab 1 Stunde (ca. 35 € inkl. USt.).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 242,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Postservice.at / KMU Center (1. Bezirk): Zentrale, kleine Besprechungsräume ab 1 Stunde (bei Postservice.at ab ca. 25 €/Std. inkl. WLAN & Kaffee).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 392,
+   "alt_names": [
+    "KMU Center"
+   ]
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus / Spaces (z. B. 1. Bezirk, Hauptbahnhof, Mariahilfer Straße): Schallisolierte Besprechungsräume, die sich per App oder Website stundenweise buchen lassen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 545,
+   "alt_names": [
+    "Spaces"
+   ]
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Mariahilfer Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 596,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Praxis- & Coachingräume",
+   "entity_id": "e284",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Praxis- & Coachingräume (z. B. über *Praxta.at* oder im 6./9. Bezirk): Ruhige Einzelräume für Gespräche/Beratung, oft schon ab ca. 13–15 €/Std.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 712,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sissi Works",
+   "entity_id": "e79",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Sissi Works (1030 Wien): Bietet u. a. *Phone & Meeting Booths* sowie kleinere Räume.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 862,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Phone &",
+   "entity_id": "e300",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Phone & Meeting Booths",
+   "url": null,
+   "source": "known_entity",
+   "offset": 907,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1016,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Consolmo",
+   "entity_id": "e177",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Consolmo",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1031,
+   "alt_names": []
+  },
+  {
+   "name_raw": "One Coworking",
+   "entity_id": "e52",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Sofortsuche nach Bezirk & Uhrzeit: Auf Plattformen wie Spacebase, Consolmo oder One Coworking lässt sich gezielt nach „stundenweise“ filtern. *(Hinweis: Da heute Sonntag ist, bei Business-Centern vora",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1047,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Österreichische Nationalbibliothek",
+   "entity_id": "e78",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Österreichische Nationalbibliothek – Lesesäle (Heldenplatz / Neue Burg, 1. Bezirk): Einer der ruhigsten Orte Wiens und auch sonntags geöffnet (meist 09:00–21:00 Uhr; Benutzerkarte erforderlich).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1329,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub",
+   "entity_id": "e11",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "The Social Hub (Nordbahnstraße 47, 1020) / Zoku Vienna (2. Bezirk): Bieten ruhige Arbeitsbereiche bzw. buchbare Räume, meist auch am Wochenende.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1530,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Zoku Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1577,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Dayuse.com",
+   "entity_id": "e80",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Dayuse.com / ByHours / DayBreakHotels: Hier lassen sich reguläre Wiener Hotels für wenige Stunden (meist ab 3 Stunden) diskret und ohne Übernachtung buchen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1741,
+   "alt_names": [
+    "ByHours",
+    "DayBreakHotels:"
+   ]
+  },
+  {
+   "name_raw": "Hotels",
+   "entity_id": "e186",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Wiener Hotels",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1819,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 242,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Je",
+   0
+  ],
+  [
+   "Sie",
+   18
+  ],
+  [
+   "Raum",
+   26
+  ],
+  [
+   "Call",
+   51
+  ],
+  [
+   "Meeting",
+   56
+  ],
+  [
+   "Arbeiten",
+   73
+  ],
+  [
+   "Lernen",
+   82
+  ],
+  [
+   "Ausruhen",
+   103
+  ],
+  [
+   "Wien",
+   125
+  ],
+  [
+   "Optionen",
+   139
+  ],
+  [
+   "Stunde",
+   158
+  ],
+  [
+   "Für Videocalls",
+   174
+  ],
+  [
+   "Coaching",
+   190
+  ],
+  [
+   "Meetings",
+   211
+  ],
+  [
+   "Stunde",
+   226
+  ],
+  [
+   "ACCELERAS Spaces",
+   246
+  ],
+  [
+   "Bezirk",
+   267
+  ],
+  [
+   "Bietet",
+   278
+  ],
+  [
+   "B",
+   288
+  ],
+  [
+   "Lounge Vindobona",
+   296
+  ],
+  [
+   "Gespräche",
+   325
+  ],
+  [
+   "Arbeiten",
+   348
+  ],
+  [
+   "Stunde",
+   362
+  ],
+  [
+   "USt",
+   385
+  ],
+  [
+   "Postservice.at",
+   396
+  ],
+  [
+   "KMU Center",
+   413
+  ],
+  [
+   "Bezirk",
+   428
+  ],
+  [
+   "Zentrale",
+   439
+  ],
+  [
+   "Besprechungsräume",
+   456
+  ],
+  [
+   "Stunde",
+   479
+  ],
+  [
+   "Postservice.at",
+   491
+  ],
+  [
+   "Std",
+   518
+  ],
+  [
+   "WLAN & Kaffee",
+   529
+  ],
+  [
+   "Regus",
+   549
+  ],
+  [
+   "Spaces",
+   557
+  ],
+  [
+   "B",
+   568
+  ],
+  [
+   "Bezirk",
+   574
+  ],
+  [
+   "Hauptbahnhof",
+   582
+  ],
+  [
+   "Mariahilfer Straße",
+   596
+  ],
+  [
+   "Schallisolierte Besprechungsräume",
+   619
+  ],
+  [
+   "App",
+   667
+  ],
+  [
+   "Website",
+   676
+  ],
+  [
+   "Praxis",
+   716
+  ],
+  [
+   "Coachingräume",
+   726
+  ],
+  [
+   "B",
+   744
+  ],
+  [
+   "Praxta.at",
+   753
+  ],
+  [
+   "Bezirk",
+   778
+  ],
+  [
+   "Ruhige Einzelräume",
+   789
+  ],
+  [
+   "Gespräche",
+   812
+  ],
+  [
+   "Beratung",
+   822
+  ],
+  [
+   "Std",
+   857
+  ],
+  [
+   "Sissi Works",
+   866
+  ],
+  [
+   "Wien",
+   884
+  ],
+  [
+   "Bietet",
+   893
+  ],
+  [
+   "Phone & Meeting Booths",
+   907
+  ],
+  [
+   "Räume",
+   946
+  ],
+  [
+   "Sofortsuche",
+   957
+  ],
+  [
+   "Bezirk & Uhrzeit",
+   974
+  ],
+  [
+   "Auf Plattformen",
+   994
+  ],
+  [
+   "Spacebase",
+   1016
+  ],
+  [
+   "Consolmo",
+   1031
+  ],
+  [
+   "One Coworking",
+   1049
+  ],
+  [
+   "Hinweis",
+   1115
+  ],
+  [
+   "Da",
+   1124
+  ],
+  [
+   "Sonntag",
+   1133
+  ],
+  [
+   "Business-Centern",
+   1150
+  ],
+  [
+   "Zutritt",
+   1189
+  ],
+  [
+   "Buchung",
+   1197
+  ],
+  [
+   "Wochenende",
+   1208
+  ],
+  [
+   "Code",
+   1235
+  ],
+  [
+   "Kostenlos",
+   1263
+  ],
+  [
+   "Lernen",
+   1295
+  ],
+  [
+   "Lesen",
+   1307
+  ],
+  [
+   "Österreichische Nationalbibliothek",
+   1333
+  ],
+  [
+   "Lesesäle",
+   1370
+  ],
+  [
+   "Heldenplatz",
+   1380
+  ],
+  [
+   "Neue Burg",
+   1394
+  ],
+  [
+   "Bezirk",
+   1408
+  ],
+  [
+   "Einer",
+   1419
+  ],
+  [
+   "Orte Wiens",
+   1439
+  ],
+  [
+   "Uhr",
+   1496
+  ],
+  [
+   "Benutzerkarte",
+   1501
+  ],
+  [
+   "The Social Hub",
+   1534
+  ],
+  [
+   "Nordbahnstraße",
+   1550
+  ],
+  [
+   "Zoku Vienna",
+   1577
+  ],
+  [
+   "Bezirk",
+   1593
+  ],
+  [
+   "Bieten",
+   1604
+  ],
+  [
+   "Arbeitsbereiche",
+   1618
+  ],
+  [
+   "Räume",
+   1648
+  ],
+  [
+   "Wochenende",
+   1669
+  ],
+  [
+   "Privates Zimmer",
+   1689
+  ],
+  [
+   "Ausruhen",
+   1709
+  ],
+  [
+   "Stunden",
+   1719
+  ],
+  [
+   "Tageszimmer",
+   1728
+  ],
+  [
+   "Dayuse.com",
+   1745
+  ],
+  [
+   "ByHours",
+   1758
+  ],
+  [
+   "DayBreakHotels",
+   1768
+  ],
+  [
+   "Hier",
+   1786
+  ],
+  [
+   "Wiener Hotels",
+   1812
+  ],
+  [
+   "Stunden",
+   1837
+  ],
+  [
+   "Stunden",
+   1857
+  ],
+  [
+   "Übernachtung",
+   1883
+  ],
+  [
+   "Falls Sie",
+   1909
+  ],
+  [
+   "Sonntagnachmittag",
+   1944
+  ],
+  [
+   "Bezirk",
+   1992
+  ],
+  [
+   "Wofür",
+   2009
+  ],
+  [
+   "Sie",
+   2030
+  ],
+  [
+   "Raum",
+   2038
+  ],
+  [
+   "Call",
+   2044
+  ],
+  [
+   "Arbeiten",
+   2050
+  ],
+  [
+   "Coaching",
+   2060
+  ],
+  [
+   "Ausruhen",
+   2074
+  ],
+  [
+   "Dann",
+   2085
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

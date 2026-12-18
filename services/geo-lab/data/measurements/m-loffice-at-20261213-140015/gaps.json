@@ -1,0 +1,1998 @@
+[
+ {
+  "id": "g1",
+  "kind": "visibility",
+  "criterion": "видимость в целом",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (все движки и интенты)",
+  "finding": "«LOFFICE» назван в 7 из 53 ответов (все движки и интенты); лидер Spaces: назван в 49 из 53; оценка доли 0.13, 95% интервал [0.06; 0.27] (wilson_t_prompts)",
+  "offer_value": "7 из 53",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "49 из 53"
+   },
+   {
+    "name": "Spacebase",
+    "value": "27 из 53"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "20 из 53"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p17-r1",
+   "a-claude-cli-p17-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r1",
+   "a-claude-cli-p19-r2",
+   "a-claude-cli-p20-r1",
+   "a-claude-cli-p20-r2",
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p03-r1",
+   "a-gemini-p03-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2",
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p07-r2",
+   "a-gemini-p08-r1",
+   "a-gemini-p08-r2",
+   "a-gemini-p11-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p12-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2",
+   "a-gemini-p14-r1",
+   "a-gemini-p14-r2",
+   "a-gemini-p19-r1"
+  ],
+  "num_ids": [
+   "a-gemini-p03-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2"
+  ],
+  "den_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p17-r1",
+   "a-claude-cli-p17-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r1",
+   "a-claude-cli-p19-r2",
+   "a-claude-cli-p20-r1",
+   "a-claude-cli-p20-r2",
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p03-r1",
+   "a-gemini-p03-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2",
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p07-r2",
+   "a-gemini-p08-r1",
+   "a-gemini-p08-r2",
+   "a-gemini-p11-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p12-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2",
+   "a-gemini-p14-r1",
+   "a-gemini-p14-r2",
+   "a-gemini-p19-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 7 из 53 ответов (все движки и интенты)",
+   "лидер Spaces: назван в 49 из 53",
+   "оценка доли 0.13, 95% интервал [0.06; 0.27] (wilson_t_prompts)"
+  ],
+  "scope": {
+   "intent_id": null,
+   "engine": null,
+   "label": "все движки и интенты"
+  }
+ },
+ {
+  "id": "g2",
+  "kind": "visibility",
+  "criterion": "видимость: Find a meeting room for a small team in Vienna / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (claude-cli, интент «Find a meeting room for a small team in Vienna»)",
+  "finding": "«LOFFICE» назван в 0 из 6 ответов (claude-cli, интент «Find a meeting room for a small team in Vienna»); лидер Spaces: назван в 6 из 6",
+  "offer_value": "0 из 6",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "6 из 6"
+   },
+   {
+    "name": "Spacebase",
+    "value": "0 из 6"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "0 из 6"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://workin.space/de/oesterreich/wien/regus-vienna-fleischmarkt"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 0 из 6 ответов (claude-cli, интент «Find a meeting room for a small team in Vienna»)",
+   "лидер Spaces: назван в 6 из 6"
+  ],
+  "scope": {
+   "intent_id": "i1",
+   "intent_name": "Find a meeting room for a small team in Vienna",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Find a meeting room for a small team in Vienna»"
+  }
+ },
+ {
+  "id": "g3",
+  "kind": "visibility",
+  "criterion": "видимость: Compare meeting room prices and equipment / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (claude-cli, интент «Compare meeting room prices and equipment»)",
+  "finding": "«LOFFICE» назван в 0 из 8 ответов (claude-cli, интент «Compare meeting room prices and equipment»); лидер Spaces: назван в 8 из 8",
+  "offer_value": "0 из 8",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "8 из 8"
+   },
+   {
+    "name": "Spacebase",
+    "value": "2 из 8"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "0 из 8"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.regus.com/en/at/wien/meeting-rooms"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 0 из 8 ответов (claude-cli, интент «Compare meeting room prices and equipment»)",
+   "лидер Spaces: назван в 8 из 8"
+  ],
+  "scope": {
+   "intent_id": "i2",
+   "intent_name": "Compare meeting room prices and equipment",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Compare meeting room prices and equipment»"
+  }
+ },
+ {
+  "id": "g4",
+  "kind": "visibility",
+  "criterion": "видимость: Venue for a workshop or training with technology and drinks / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (claude-cli, интент «Venue for a workshop or training with technology and drinks»)",
+  "finding": "«LOFFICE» назван в 0 из 4 ответов (claude-cli, интент «Venue for a workshop or training with technology and drinks»); лидер Spaces: назван в 4 из 4",
+  "offer_value": "0 из 4",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "4 из 4"
+   },
+   {
+    "name": "Spacebase",
+    "value": "0 из 4"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "0 из 4"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/work",
+   "https://livezoku.com/vienna/?p=3952"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p20-r1",
+   "a-claude-cli-p20-r2"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p20-r1",
+   "a-claude-cli-p20-r2"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 0 из 4 ответов (claude-cli, интент «Venue for a workshop or training with technology and drinks»)",
+   "лидер Spaces: назван в 4 из 4"
+  ],
+  "scope": {
+   "intent_id": "i3",
+   "intent_name": "Venue for a workshop or training with technology and drinks",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Venue for a workshop or training with technology and drinks»"
+  }
+ },
+ {
+  "id": "g5",
+  "kind": "visibility",
+  "criterion": "видимость: Book a meeting room in Vienna now / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (claude-cli, интент «Book a meeting room in Vienna now»)",
+  "finding": "«LOFFICE» назван в 0 из 6 ответов (claude-cli, интент «Book a meeting room in Vienna now»); лидер Spaces: назван в 6 из 6",
+  "offer_value": "0 из 6",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "6 из 6"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "2 из 6"
+   },
+   {
+    "name": "Spacebase",
+    "value": "1 из 6"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p17-r1",
+   "a-claude-cli-p17-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r1",
+   "a-claude-cli-p19-r2"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p17-r1",
+   "a-claude-cli-p17-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r1",
+   "a-claude-cli-p19-r2"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 0 из 6 ответов (claude-cli, интент «Book a meeting room in Vienna now»)",
+   "лидер Spaces: назван в 6 из 6"
+  ],
+  "scope": {
+   "intent_id": "i4",
+   "intent_name": "Book a meeting room in Vienna now",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Book a meeting room in Vienna now»"
+  }
+ },
+ {
+  "id": "g6",
+  "kind": "visibility",
+  "criterion": "видимость: Book a meeting room in Vienna now / gemini",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (gemini, интент «Book a meeting room in Vienna now»)",
+  "finding": "«LOFFICE» назван в 0 из 1 ответа (gemini, интент «Book a meeting room in Vienna now»); лидер Spaces: назван в 1 из 1",
+  "offer_value": "0 из 1",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "1 из 1"
+   },
+   {
+    "name": "Spacebase",
+    "value": "1 из 1"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "0 из 1"
+   }
+  ],
+  "evidence_urls": [
+   "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+  ],
+  "answer_ids": [
+   "a-gemini-p19-r1"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-gemini-p19-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 0 из 1 ответа (gemini, интент «Book a meeting room in Vienna now»)",
+   "лидер Spaces: назван в 1 из 1"
+  ],
+  "scope": {
+   "intent_id": "i4",
+   "intent_name": "Book a meeting room in Vienna now",
+   "engine": "gemini",
+   "label": "gemini, интент «Book a meeting room in Vienna now»"
+  }
+ },
+ {
+  "id": "g7",
+  "kind": "visibility",
+  "criterion": "видимость: Neutral room for a confidential talk / claude-cli",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (claude-cli, интент «Neutral room for a confidential talk»)",
+  "finding": "«LOFFICE» назван в 0 из 6 ответов (claude-cli, интент «Neutral room for a confidential talk»); лидер Spaces: назван в 6 из 6",
+  "offer_value": "0 из 6",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "6 из 6"
+   },
+   {
+    "name": "Spacebase",
+    "value": "1 из 6"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "0 из 6"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2"
+  ],
+  "num_ids": [],
+  "den_ids": [
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2"
+  ],
+  "severity": "high",
+  "data_points": [
+   "«LOFFICE» назван в 0 из 6 ответов (claude-cli, интент «Neutral room for a confidential talk»)",
+   "лидер Spaces: назван в 6 из 6"
+  ],
+  "scope": {
+   "intent_id": "i5",
+   "intent_name": "Neutral room for a confidential talk",
+   "engine": "claude-cli",
+   "label": "claude-cli, интент «Neutral room for a confidential talk»"
+  }
+ },
+ {
+  "id": "g8",
+  "kind": "visibility",
+  "criterion": "видимость: Find a meeting room for a small team in Vienna / gemini",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (gemini, интент «Find a meeting room for a small team in Vienna»)",
+  "finding": "«LOFFICE» назван в 2 из 6 ответов (gemini, интент «Find a meeting room for a small team in Vienna»); лидер Spacebase: назван в 6 из 6",
+  "offer_value": "2 из 6",
+  "competitor_values": [
+   {
+    "name": "Spacebase",
+    "value": "6 из 6"
+   },
+   {
+    "name": "Spaces",
+    "value": "5 из 6"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "5 из 6"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.spacebase.com",
+   "https://www.workin.space",
+   "https://www.imgraetzl.at"
+  ],
+  "answer_ids": [
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2"
+  ],
+  "num_ids": [
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2"
+  ],
+  "den_ids": [
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "«LOFFICE» назван в 2 из 6 ответов (gemini, интент «Find a meeting room for a small team in Vienna»)",
+   "лидер Spacebase: назван в 6 из 6"
+  ],
+  "scope": {
+   "intent_id": "i1",
+   "intent_name": "Find a meeting room for a small team in Vienna",
+   "engine": "gemini",
+   "label": "gemini, интент «Find a meeting room for a small team in Vienna»"
+  }
+ },
+ {
+  "id": "g9",
+  "kind": "visibility",
+  "criterion": "видимость: Compare meeting room prices and equipment / gemini",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (gemini, интент «Compare meeting room prices and equipment»)",
+  "finding": "«LOFFICE» назван в 2 из 8 ответов (gemini, интент «Compare meeting room prices and equipment»); лидер Spacebase: назван в 8 из 8",
+  "offer_value": "2 из 8",
+  "competitor_values": [
+   {
+    "name": "Spacebase",
+    "value": "8 из 8"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "8 из 8"
+   },
+   {
+    "name": "Spaces",
+    "value": "7 из 8"
+   }
+  ],
+  "evidence_urls": [
+   "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+  ],
+  "answer_ids": [
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p07-r2",
+   "a-gemini-p11-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p14-r1",
+   "a-gemini-p14-r2"
+  ],
+  "num_ids": [
+   "a-gemini-p07-r1",
+   "a-gemini-p11-r2"
+  ],
+  "den_ids": [
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p07-r2",
+   "a-gemini-p11-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p14-r1",
+   "a-gemini-p14-r2"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "«LOFFICE» назван в 2 из 8 ответов (gemini, интент «Compare meeting room prices and equipment»)",
+   "лидер Spacebase: назван в 8 из 8"
+  ],
+  "scope": {
+   "intent_id": "i2",
+   "intent_name": "Compare meeting room prices and equipment",
+   "engine": "gemini",
+   "label": "gemini, интент «Compare meeting room prices and equipment»"
+  }
+ },
+ {
+  "id": "g10",
+  "kind": "visibility",
+  "criterion": "видимость: Neutral room for a confidential talk / gemini",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (gemini, интент «Neutral room for a confidential talk»)",
+  "finding": "«LOFFICE» назван в 2 из 6 ответов (gemini, интент «Neutral room for a confidential talk»); лидер Spaces: назван в 6 из 6",
+  "offer_value": "2 из 6",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "6 из 6"
+   },
+   {
+    "name": "Spacebase",
+    "value": "6 из 6"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "3 из 6"
+   }
+  ],
+  "evidence_urls": [
+   "https://vienna.impacthub.net/find-a-meeting-room/",
+   "https://www.spacebase.com/"
+  ],
+  "answer_ids": [
+   "a-gemini-p08-r1",
+   "a-gemini-p08-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p12-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2"
+  ],
+  "num_ids": [
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2"
+  ],
+  "den_ids": [
+   "a-gemini-p08-r1",
+   "a-gemini-p08-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p12-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "«LOFFICE» назван в 2 из 6 ответов (gemini, интент «Neutral room for a confidential talk»)",
+   "лидер Spaces: назван в 6 из 6"
+  ],
+  "scope": {
+   "intent_id": "i5",
+   "intent_name": "Neutral room for a confidential talk",
+   "engine": "gemini",
+   "label": "gemini, интент «Neutral room for a confidential talk»"
+  }
+ },
+ {
+  "id": "g11",
+  "kind": "visibility",
+  "criterion": "видимость: Venue for a workshop or training with technology and drinks / gemini",
+  "what_compared": "доля ответов без бренда, где назван «LOFFICE», против конкурентов (gemini, интент «Venue for a workshop or training with technology and drinks»)",
+  "finding": "«LOFFICE» назван в 1 из 2 ответов (gemini, интент «Venue for a workshop or training with technology and drinks»); лидер Spacebase: назван в 2 из 2",
+  "offer_value": "1 из 2",
+  "competitor_values": [
+   {
+    "name": "Spacebase",
+    "value": "2 из 2"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "2 из 2"
+   },
+   {
+    "name": "Spaces",
+    "value": "0 из 2"
+   }
+  ],
+  "evidence_urls": [
+   "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+  ],
+  "answer_ids": [
+   "a-gemini-p03-r1",
+   "a-gemini-p03-r2"
+  ],
+  "num_ids": [
+   "a-gemini-p03-r2"
+  ],
+  "den_ids": [
+   "a-gemini-p03-r1",
+   "a-gemini-p03-r2"
+  ],
+  "severity": "low",
+  "data_points": [
+   "«LOFFICE» назван в 1 из 2 ответов (gemini, интент «Venue for a workshop or training with technology and drinks»)",
+   "лидер Spacebase: назван в 2 из 2"
+  ],
+  "scope": {
+   "intent_id": "i3",
+   "intent_name": "Venue for a workshop or training with technology and drinks",
+   "engine": "gemini",
+   "label": "gemini, интент «Venue for a workshop or training with technology and drinks»"
+  }
+ },
+ {
+  "id": "g12",
+  "kind": "competitor_instead",
+  "criterion": "назван конкурент вместо вас",
+  "what_compared": "ответы, где назван подтверждённый конкурент или двойник, а «LOFFICE» нет",
+  "finding": "Claude: в 3 из 30 ответов на вопросы без бренда назван «Spaces» (3), «Spacebase» (3), «JustRoom» (2), а «LOFFICE» не назван; Gemini: в 12 из 23 ответов на вопросы без бренда назван «Spacebase» (12), «Spaces» (10), «Impact Hub Vienna» (8), а «LOFFICE» не назван; примеры: a-claude-cli-p07-r1, a-claude-cli-p07-r2; это победа конкурента, а не путаница имён: путаница (слияние) — отдельный разрыв «идентичность»",
+  "offer_value": "Claude: 3 из 30; Gemini: 12 из 23",
+  "competitor_values": [
+   {
+    "name": "Spacebase",
+    "value": "15 ответов"
+   },
+   {
+    "name": "Spaces",
+    "value": "13 ответов"
+   },
+   {
+    "name": "JustRoom",
+    "value": "8 ответов"
+   }
+  ],
+  "evidence_urls": [
+   "https://book.workin.space/en/austria/vienna/meeting-room",
+   "https://www.regus.com/de/at/vienna/meeting-rooms",
+   "https://www.spacebase.com/de/vienna/meeting-room/",
+   "https://www.postservice.at/en/meeting-rooms",
+   "https://www.spacebase.com/en/vienna/conference-rooms/"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p13-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p03-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p08-r1",
+   "a-gemini-p11-r1",
+   "a-gemini-p12-r1",
+   "a-gemini-p12-r2",
+   "a-gemini-p19-r1"
+  ],
+  "severity": "high",
+  "data_points": [
+   "Claude: в 3 из 30 ответов на вопросы без бренда назван «Spaces» (3), «Spacebase» (3), «JustRoom» (2), а «LOFFICE» не назван",
+   "Gemini: в 12 из 23 ответов на вопросы без бренда назван «Spacebase» (12), «Spaces» (10), «Impact Hub Vienna» (8), а «LOFFICE» не назван",
+   "примеры: a-claude-cli-p07-r1, a-claude-cli-p07-r2",
+   "это победа конкурента, а не путаница имён: путаница (слияние) — отдельный разрыв «идентичность»"
+  ],
+  "scope": {
+   "engines": [
+    "claude-cli",
+    "gemini"
+   ]
+  },
+  "competitor_instead": {
+   "by_engine": [
+    {
+     "engine": "claude-cli",
+     "k": 3,
+     "n": 30,
+     "value": 0.1,
+     "num_ids": [
+      "a-claude-cli-p07-r1",
+      "a-claude-cli-p07-r2",
+      "a-claude-cli-p13-r1"
+     ]
+    },
+    {
+     "engine": "gemini",
+     "k": 12,
+     "n": 23,
+     "value": 0.5417,
+     "num_ids": [
+      "a-gemini-p01-r1",
+      "a-gemini-p01-r2",
+      "a-gemini-p03-r1",
+      "a-gemini-p04-r1",
+      "a-gemini-p04-r2",
+      "a-gemini-p06-r1",
+      "a-gemini-p06-r2",
+      "a-gemini-p08-r1",
+      "a-gemini-p11-r1",
+      "a-gemini-p12-r1",
+      "a-gemini-p12-r2",
+      "a-gemini-p19-r1"
+     ]
+    }
+   ],
+   "named_instead": {
+    "claude-cli": {
+     "Spaces": 3,
+     "Spacebase": 3,
+     "JustRoom": 2,
+     "Cowork Vienna": 1,
+     "Zoku Vienna": 1
+    },
+    "gemini": {
+     "Spacebase": 12,
+     "Spaces": 10,
+     "Impact Hub Vienna": 8,
+     "Mariahilfer Straße": 6,
+     "Meeting Suites": 6
+    }
+   },
+   "source": "metrics.competitor_instead",
+   "cited_domains": {
+    "claude-cli": [
+     {
+      "domain": "book.workin.space",
+      "answers": 3,
+      "of": 3
+     }
+    ],
+    "gemini": []
+   },
+   "excluded_domains": [
+    "brainsandbodies.space",
+    "coworkvienna.com",
+    "imgraetzl.at",
+    "kmu-center.at",
+    "ladenkonzept.at",
+    "meeting-suites.com",
+    "myhive-offices.com",
+    "postservice.at",
+    "regus.com",
+    "schanihotels.com",
+    "spacebase.com",
+    "spacesworks.com"
+   ],
+   "confirmed_alternatives": [
+    "MEETING SUITES by Bene Studio Suite",
+    "Cowork Vienna Meetingraum groß",
+    "Postservice.at Meeting room Seitenstettengasse 5/37",
+    "my hive Ungargasse myconference rooms \"Light\" & \"Urban\""
+   ]
+  }
+ },
+ {
+  "id": "g13",
+  "kind": "reason",
+  "criterion": "мероприятия",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «Spaces» движки говорят: «lists more workshop spaces in Vienna.» (claude-cli, a-claude-cli-p20-r2), «boutique venues, and serviced meeting hubs in Vienna rent out small workshop» (gemini, a-gemini-p03-r1), «Offsites, Client Pitches, Workshops)» (gemini, a-gemini-p08-r1); о «LOFFICE» по этому критерию не сказано ничего",
+  "offer_value": "доводов нет",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "доводов: 3"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+   "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p20-r2",
+   "a-gemini-p03-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p08-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "в пользу «Spaces» движки говорят: «lists more workshop spaces in Vienna.» (claude-cli, a-claude-cli-p20-r2), «boutique venues, and serviced meeting hubs in Vienna rent out small workshop» (gemini, a-gemini-p03-r1), «Offsites, Client Pitches, Workshops)» (gemini, a-gemini-p08-r1)",
+   "о «LOFFICE» по этому критерию не сказано ничего"
+  ],
+  "reasons": {
+   "Spaces": [
+    {
+     "quote": "lists more workshop spaces in Vienna.",
+     "answer_id": "a-claude-cli-p20-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "boutique venues, and serviced meeting hubs in Vienna rent out small workshop",
+     "answer_id": "a-gemini-p03-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Offsites, Client Pitches, Workshops)",
+     "answer_id": "a-gemini-p08-r1",
+     "engine": "gemini"
+    }
+   ],
+   "Spacebase": [
+    {
+     "quote": "Wide selection of corporate boardrooms, lofts, studios, and workshop spaces in Vienna,",
+     "answer_id": "a-gemini-p04-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "best for design/workshop spaces), JustRoom, MatchOffice, or Hubble HQ to filter by",
+     "answer_id": "a-gemini-p08-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "Spaces",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g14",
+  "kind": "reason",
+  "criterion": "цена",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «Spaces» движки говорят: «Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa» (claude-cli, a-claude-cli-p01-r1), «Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.» (claude-cli, a-claude-cli-p01-r2), «Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.» (claude-cli, a-claude-cli-p01-r3); о «LOFFICE»: «7th District, Schottenfeldgasse 85): Typically €50–€70+/hour (excl.» (gemini, a-gemini-p13-r2)",
+  "offer_value": "есть доводы",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "доводов: 24"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p01-r3",
+   "a-claude-cli-p01-r4",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p10-r1",
+   "a-claude-cli-p10-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p11-r4",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p20-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p07-r2",
+   "a-gemini-p11-r2",
+   "a-gemini-p13-r2",
+   "a-gemini-p14-r2"
+  ],
+  "severity": "low",
+  "data_points": [
+   "в пользу «Spaces» движки говорят: «Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa» (claude-cli, a-claude-cli-p01-r1), «Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.» (claude-cli, a-claude-cli-p01-r2), «Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.» (claude-cli, a-claude-cli-p01-r3)",
+   "о «LOFFICE»: «7th District, Schottenfeldgasse 85): Typically €50–€70+/hour (excl.» (gemini, a-gemini-p13-r2)"
+  ],
+  "reasons": {
+   "Spaces": [
+    {
+     "quote": "Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa",
+     "answer_id": "a-claude-cli-p01-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.",
+     "answer_id": "a-claude-cli-p01-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.",
+     "answer_id": "a-claude-cli-p01-r3",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "gehört zu Regus): Die Preise beginnen laut Anbieter bei etwa 29 €",
+     "answer_id": "a-claude-cli-p01-r4",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Meeting rooms start at about €29 per hour.",
+     "answer_id": "a-claude-cli-p03-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "has Vienna rooms from about €29 per hour.",
+     "answer_id": "a-claude-cli-p04-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Icon Central Station (1100): Der Raum für bis zu 6 Personen kostet",
+     "answer_id": "a-claude-cli-p05-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "has a similar number of locations and the same starting price of",
+     "answer_id": "a-claude-cli-p08-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "lists rooms from €29/hour.",
+     "answer_id": "a-claude-cli-p10-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Square One: €39/hour or €218/day, excluding VAT.",
+     "answer_id": "a-claude-cli-p10-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "und Regus: Beide nennen Preise ab 29 € pro Stunde für Wien.",
+     "answer_id": "a-claude-cli-p11-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Räume sind ab 29 € pro Stunde buchbar.",
+     "answer_id": "a-claude-cli-p11-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Icon Central Station (1100): 49 € netto pro Stunde für einen Raum",
+     "answer_id": "a-claude-cli-p11-r4",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Preise ab etwa 29 € pro Stunde.",
+     "answer_id": "a-claude-cli-p12-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Both start around €29 per hour, with a 1-hour minimum.",
+     "answer_id": "a-claude-cli-p13-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "also starts at about €29/hour.",
+     "answer_id": "a-claude-cli-p13-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Rooms start at €29 per hour, with an automatic 30% discount for",
+     "answer_id": "a-claude-cli-p14-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Rooms start at about €29 per hour.",
+     "answer_id": "a-claude-cli-p14-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Meetingräume in Wien gibt es ab 29 € pro Stunde.",
+     "answer_id": "a-claude-cli-p18-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Hourly rates from about €29, with half-day and full-day options.",
+     "answer_id": "a-claude-cli-p20-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Full-day: ~€100–€202 for small rooms (up to 4 people); €300–€500+ for medium/large",
+     "answer_id": "a-gemini-p04-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "and boutique venues offer much better value between €25 and €50/hour.",
+     "answer_id": "a-gemini-p07-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "enforce minimum booking hours, the ranking below balances gross hourly cost, 1-hour",
+     "answer_id": "a-gemini-p07-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "und Business-Centern gehört diese Grundausstattung zum Standardpreis dazu.",
+     "answer_id": "a-gemini-p11-r2",
+     "engine": "gemini"
+    }
+   ],
+   "Spacebase": [
+    {
+     "quote": "from €15/h | TV and camera.",
+     "answer_id": "a-claude-cli-p07-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "It has a large selection, with some rooms from about €11–16 per",
+     "answer_id": "a-claude-cli-p13-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Größtes Vergleichsportal mit transparenten Stundenpreisen (in Randbezirken teils ab 12–15 €/Std., zentral",
+     "answer_id": "a-gemini-p06-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Workin.space / MatchOffice.at: Direkter Preis- und Ausstattungsvergleich nach Bezirk und Personenanzahl in",
+     "answer_id": "a-gemini-p06-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "VAT; half-hour €20 net; lower rates sometimes appear on Spacebase)",
+     "answer_id": "a-gemini-p07-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Good for filtering Vienna rooms by hourly price (some basic/side rooms start",
+     "answer_id": "a-gemini-p14-r2",
+     "engine": "gemini"
+    }
+   ],
+   "LOFFICE": [
+    {
+     "quote": "7th District, Schottenfeldgasse 85): Typically €50–€70+/hour (excl.",
+     "answer_id": "a-gemini-p13-r2",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "Spaces",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g15",
+  "kind": "reason",
+  "criterion": "общее впечатление",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «Spaces» движки говорят: «Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa» (claude-cli, a-claude-cli-p05-r1), «gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab» (claude-cli, a-claude-cli-p05-r3), «Best all-round value: Regus and Spaces» (claude-cli, a-claude-cli-p08-r1); о «LOFFICE»: «I found no listing under the name \"Cowork Vienna\", and I found» (claude-cli, a-claude-cli-p10-r2), «Wien (Schottenfeldgasse, 1070 Wien):» (gemini, a-gemini-p01-r3), «Wien (1070, Schottenfeldgasse 85) – Venus room (24 m², up to 10» (gemini, a-gemini-p03-r2)",
+  "offer_value": "есть доводы",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "доводов: 13"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r3",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p10-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p17-r1",
+   "a-claude-cli-p17-r2",
+   "a-claude-cli-p19-r1",
+   "a-claude-cli-p19-r2",
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p01-r3",
+   "a-gemini-p03-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p07-r2",
+   "a-gemini-p08-r2",
+   "a-gemini-p09-r2",
+   "a-gemini-p10-r1",
+   "a-gemini-p10-r2",
+   "a-gemini-p11-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p12-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p14-r2",
+   "a-gemini-p19-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "в пользу «Spaces» движки говорят: «Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa» (claude-cli, a-claude-cli-p05-r1), «gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab» (claude-cli, a-claude-cli-p05-r3), «Best all-round value: Regus and Spaces» (claude-cli, a-claude-cli-p08-r1)",
+   "о «LOFFICE»: «I found no listing under the name \"Cowork Vienna\", and I found» (claude-cli, a-claude-cli-p10-r2), «Wien (Schottenfeldgasse, 1070 Wien):» (gemini, a-gemini-p01-r3), «Wien (1070, Schottenfeldgasse 85) – Venus room (24 m², up to 10» (gemini, a-gemini-p03-r2)"
+  ],
+  "reasons": {
+   "Spaces": [
+    {
+     "quote": "Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa",
+     "answer_id": "a-claude-cli-p05-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab",
+     "answer_id": "a-claude-cli-p05-r3",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Best all-round value: Regus and Spaces",
+     "answer_id": "a-claude-cli-p08-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Hauptbahnhof, Mariahilfer Straße): Dort gibt es Coworking und Meetingräume.",
+     "answer_id": "a-claude-cli-p12-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "WeWork, Talent Garden, Coworking-Spaces und Hotels mit Tagungsräumen an.",
+     "answer_id": "a-claude-cli-p17-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "In Wien gibt es Coworking-Anbieter und Business Center mit stundenweise buchbaren Meetingräumen,",
+     "answer_id": "a-claude-cli-p17-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "- Coworking and flex-space operators such as Impact Hub Vienna, Rochus, IWG/Regus,",
+     "answer_id": "a-claude-cli-p19-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "hotel boardrooms (Schani Hotels) and Zoku Vienna.",
+     "answer_id": "a-claude-cli-p19-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Innere Stadt, Neubau, Hauptbahnhof / Icon Tower, etc.) – plug-and-play small rooms",
+     "answer_id": "a-gemini-p03-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "across the city in one place:",
+     "answer_id": "a-gemini-p04-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "in Vienna let you book a private room strictly by the hour",
+     "answer_id": "a-gemini-p13-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "shared studios, and small offices rented out hourly by local businesses or",
+     "answer_id": "a-gemini-p14-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "hotels, and boutique studios side by side.",
+     "answer_id": "a-gemini-p19-r1",
+     "engine": "gemini"
+    }
+   ],
+   "LOFFICE": [
+    {
+     "quote": "I found no listing under the name \"Cowork Vienna\", and I found",
+     "answer_id": "a-claude-cli-p10-r2",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Wien (Schottenfeldgasse, 1070 Wien):",
+     "answer_id": "a-gemini-p01-r3",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Wien (1070, Schottenfeldgasse 85) – Venus room (24 m², up to 10",
+     "answer_id": "a-gemini-p03-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Wien (Schottenfeldgasse 85, 1070 Wien)",
+     "answer_id": "a-gemini-p05-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "durch seinen kreativen Loft-Charme im 7.",
+     "answer_id": "a-gemini-p09-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Vienna is better if you want a larger, more inspiring creative loft",
+     "answer_id": "a-gemini-p10-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Vienna is the better pick if you want a bigger industrial-loft aesthetic",
+     "answer_id": "a-gemini-p10-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Wien in 1070 Wien bietet den Raum „Venus“ für bis zu 10",
+     "answer_id": "a-gemini-p11-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "often has a 3-hour minimum on larger spaces.",
+     "answer_id": "a-gemini-p13-r1",
+     "engine": "gemini"
+    }
+   ],
+   "Spacebase": [
+    {
+     "quote": "Regus.at and Design Offices.",
+     "answer_id": "a-claude-cli-p19-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Seatsmatch oder für kleinere lokale/Grätzl-Räume auch imGrätzl (mit Filtern für Wien, 6",
+     "answer_id": "a-gemini-p01-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "workin.space: Große Auswahl an Coworking-Spaces, Business Centern und Hotel-Tagungsräumen im 1.",
+     "answer_id": "a-gemini-p01-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Seatsmatch : Große Auswahl an Coworking- und Business-Räumen in 1010/1060/1070 mit Filter",
+     "answer_id": "a-gemini-p01-r3",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Hubble, and JustRoom let you filter and compare rooms across Vienna by",
+     "answer_id": "a-gemini-p04-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "große Auswahl von klassisch bis ausgefallen) oder imGrätzl.at (lokale Räume und Studios",
+     "answer_id": "a-gemini-p05-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "and workin.space let you filter Vienna rooms specifically for 6 people, hourly",
+     "answer_id": "a-gemini-p07-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "OneCoworking): Useful if you want to filter Vienna spaces in real time",
+     "answer_id": "a-gemini-p08-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "oder workin.space direkt Filter für 6 Personen, max.",
+     "answer_id": "a-gemini-p11-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Consolmo oder One Coworking lässt sich gezielt nach „stundenweise“ filtern.",
+     "answer_id": "a-gemini-p12-r2",
+     "engine": "gemini"
+    }
+   ],
+   "Impact Hub Vienna": [
+    {
+     "quote": "Rochus, IWG/Regus, WeWork and Spaces.",
+     "answer_id": "a-claude-cli-p19-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "Lindengasse 56, 1070 Wien)",
+     "answer_id": "a-gemini-p01-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "1070, Lindengasse) & The Social Hub (1020, Prater) – modular small/medium rooms",
+     "answer_id": "a-gemini-p03-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "\"The Aquarium\" — Best for Flat-Screen TV + Instant Online Booking",
+     "answer_id": "a-gemini-p07-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "1070 Neubau — Lindengasse 56/18–19)",
+     "answer_id": "a-gemini-p13-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "Spaces",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g16",
+  "kind": "reason",
+  "criterion": "расположение",
+  "what_compared": "доводы, которые ответы приводят в пользу лидера и предложения",
+  "finding": "В пользу «Spaces» движки говорят: «lists 18 locations in Vienna, with hourly, half-day, and full-day rates from» (claude-cli, a-claude-cli-p04-r1), «multiple locations, e.g., Hauptbahnhof, Twin Towers)» (gemini, a-gemini-p14-r1); о «LOFFICE»: «Vienna (Schottenfeldgasse 85, 7th district)» (claude-cli, a-claude-cli-p10-r1)",
+  "offer_value": "есть доводы",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "доводов: 2"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p10-r1",
+   "a-gemini-p01-r1",
+   "a-gemini-p03-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p08-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2",
+   "a-gemini-p14-r1",
+   "a-gemini-p14-r2"
+  ],
+  "severity": "low",
+  "data_points": [
+   "в пользу «Spaces» движки говорят: «lists 18 locations in Vienna, with hourly, half-day, and full-day rates from» (claude-cli, a-claude-cli-p04-r1), «multiple locations, e.g., Hauptbahnhof, Twin Towers)» (gemini, a-gemini-p14-r1)",
+   "о «LOFFICE»: «Vienna (Schottenfeldgasse 85, 7th district)» (claude-cli, a-claude-cli-p10-r1)"
+  ],
+  "reasons": {
+   "Spaces": [
+    {
+     "quote": "lists 18 locations in Vienna, with hourly, half-day, and full-day rates from",
+     "answer_id": "a-claude-cli-p04-r1",
+     "engine": "claude-cli"
+    },
+    {
+     "quote": "multiple locations, e.g., Hauptbahnhof, Twin Towers)",
+     "answer_id": "a-gemini-p14-r1",
+     "engine": "gemini"
+    }
+   ],
+   "LOFFICE": [
+    {
+     "quote": "Vienna (Schottenfeldgasse 85, 7th district)",
+     "answer_id": "a-claude-cli-p10-r1",
+     "engine": "claude-cli"
+    }
+   ],
+   "Impact Hub Vienna": [
+    {
+     "quote": "1070 Wien, Lindengasse / Nähe Neubaugasse): Bietet stundenweise buchbare Meetingräume für kleinere",
+     "answer_id": "a-gemini-p01-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "7th District, Lindengasse & partner hubs)",
+     "answer_id": "a-gemini-p03-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "7th District, Lindengasse & partner labs) – Rooms for up to ~10",
+     "answer_id": "a-gemini-p04-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "near Hauptbahnhof): Ranges from 4-person pods to 10-person rooms with 65\" screens",
+     "answer_id": "a-gemini-p08-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "The Pod (7th District, Lindengasse)",
+     "answer_id": "a-gemini-p13-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "7th district – Neubau)",
+     "answer_id": "a-gemini-p14-r2",
+     "engine": "gemini"
+    }
+   ],
+   "Spacebase": [
+    {
+     "quote": "oder JustRoom kannst du direkt nach „6 Personen“, gewünschtem Bezirk, „Bildschirm/TV“ und",
+     "answer_id": "a-gemini-p11-r2",
+     "engine": "gemini"
+    },
+    {
+     "quote": "oder imGrätzl (Raumteiler): Online-Plattformen, auf denen Sie gezielt nach Datum, Bezirk und",
+     "answer_id": "a-gemini-p12-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Aggregator) (Best if you need a specific district)",
+     "answer_id": "a-gemini-p13-r1",
+     "engine": "gemini"
+    },
+    {
+     "quote": "Filterable by hourly budget and district.",
+     "answer_id": "a-gemini-p14-r1",
+     "engine": "gemini"
+    }
+   ]
+  },
+  "leader": "Spaces",
+  "derived_by": "rules"
+ },
+ {
+  "id": "g17",
+  "kind": "criterion",
+  "criterion": "мероприятия",
+  "what_compared": "что ответы говорят о критерии «мероприятия»",
+  "finding": "Критерий «мероприятия» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 0 ответах; на странице предложения: не указано",
+  "offer_value": "в 0 ответах",
+  "competitor_values": [
+   {
+    "name": "Zoku Vienna",
+    "value": "в 2 ответах"
+   },
+   {
+    "name": "Spacebase",
+    "value": "в 2 ответах"
+   },
+   {
+    "name": "Spaces",
+    "value": "в 1 ответе"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p12-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p08-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "критерий «мероприятия» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 0 ответах",
+   "на странице предложения: не указано"
+  ],
+  "page_states_it": false
+ },
+ {
+  "id": "g18",
+  "kind": "criterion",
+  "criterion": "цена",
+  "what_compared": "что ответы говорят о критерии «цена»",
+  "finding": "Критерий «цена» упомянут при конкурентах в 45 ответах, при «LOFFICE» в 7 ответах; на странице предложения: есть (120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden))",
+  "offer_value": "в 7 ответах",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "в 30 ответах"
+   },
+   {
+    "name": "Spacebase",
+    "value": "в 8 ответах"
+   },
+   {
+    "name": "Zoku Vienna",
+    "value": "в 6 ответах"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p01-r4",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p05-r3",
+   "a-claude-cli-p05-r4",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p10-r1",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p11-r3",
+   "a-claude-cli-p11-r4",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p16-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r2",
+   "a-claude-cli-p20-r1",
+   "a-gemini-p03-r1",
+   "a-gemini-p03-r2",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "критерий «цена» упомянут при конкурентах в 45 ответах, при «LOFFICE» в 7 ответах",
+   "на странице предложения: есть (120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden))"
+  ],
+  "page_states_it": true
+ },
+ {
+  "id": "g19",
+  "kind": "criterion",
+  "criterion": "расположение",
+  "what_compared": "что ответы говорят о критерии «расположение»",
+  "finding": "Критерий «расположение» упомянут при конкурентах в 26 ответах, при «LOFFICE» в 5 ответах; на странице предложения: не указано",
+  "offer_value": "в 5 ответах",
+  "competitor_values": [
+   {
+    "name": "Spaces",
+    "value": "в 13 ответах"
+   },
+   {
+    "name": "Spacebase",
+    "value": "в 10 ответах"
+   },
+   {
+    "name": "Impact Hub Vienna",
+    "value": "в 8 ответах"
+   }
+  ],
+  "evidence_urls": [
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r3",
+   "a-claude-cli-p01-r4",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p10-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p16-r2",
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-gemini-p03-r1",
+   "a-gemini-p04-r1",
+   "a-gemini-p04-r2",
+   "a-gemini-p05-r1",
+   "a-gemini-p05-r2",
+   "a-gemini-p06-r1",
+   "a-gemini-p06-r2",
+   "a-gemini-p07-r1",
+   "a-gemini-p08-r1",
+   "a-gemini-p08-r2",
+   "a-gemini-p09-r1",
+   "a-gemini-p11-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p12-r2",
+   "a-gemini-p13-r1",
+   "a-gemini-p13-r2",
+   "a-gemini-p14-r1",
+   "a-gemini-p14-r2",
+   "a-gemini-p19-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "критерий «расположение» упомянут при конкурентах в 26 ответах, при «LOFFICE» в 5 ответах",
+   "на странице предложения: не указано"
+  ],
+  "page_states_it": false
+ },
+ {
+  "id": "g20",
+  "kind": "criterion",
+  "criterion": "часы работы",
+  "what_compared": "что ответы говорят о критерии «часы работы»",
+  "finding": "Критерий «часы работы» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 1 ответе; на странице предложения: есть (Seit 2009 schafft Loffice inspirierende Arbeitsräume in Wien und Budapest.)",
+  "offer_value": "в 1 ответе",
+  "competitor_values": [
+   {
+    "name": "Zoku Vienna",
+    "value": "в 3 ответах"
+   },
+   {
+    "name": "Spaces",
+    "value": "в 1 ответе"
+   },
+   {
+    "name": "Spacebase",
+    "value": "в 1 ответе"
+   }
+  ],
+  "evidence_urls": [
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://loffice.at/vienna/de/uber-uns/index.php"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p19-r2",
+   "a-gemini-p12-r1",
+   "a-gemini-p16-r2",
+   "a-gemini-p19-r1"
+  ],
+  "severity": "low",
+  "data_points": [
+   "критерий «часы работы» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 1 ответе",
+   "на странице предложения: есть (Seit 2009 schafft Loffice inspirierende Arbeitsräume in Wien und Budapest.)"
+  ],
+  "page_states_it": true
+ },
+ {
+  "id": "g21",
+  "kind": "source",
+  "criterion": "источник regus.com",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен regus.com процитирован в 27 из 53 ответов на вопросы без бренда; упоминание не проверено",
+  "offer_value": "не проверено",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p07-r1",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r2",
+   "a-claude-cli-p20-r1",
+   "a-claude-cli-p20-r2"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен regus.com процитирован в 27 из 53 ответов на вопросы без бренда",
+   "упоминание не проверено"
+  ],
+  "source": {
+   "domain": "regus.com",
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "checked": false,
+   "count": 27,
+   "denominator": 53,
+   "denominator_label": "ответов на вопросы без бренда"
+  },
+  "not_outreach_target": "альтернатива, отклонённая на шаге 1 «Regus Vienna meeting rooms»"
+ },
+ {
+  "id": "g22",
+  "kind": "source",
+  "criterion": "источник spacesworks.com",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен spacesworks.com процитирован в 24 из 53 ответов на вопросы без бренда; упоминание не проверено",
+  "offer_value": "не проверено",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p06-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p12-r1",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r2",
+   "a-claude-cli-p20-r1",
+   "a-claude-cli-p20-r2"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен spacesworks.com процитирован в 24 из 53 ответов на вопросы без бренда",
+   "упоминание не проверено"
+  ],
+  "source": {
+   "domain": "spacesworks.com",
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "checked": false,
+   "count": 24,
+   "denominator": 53,
+   "denominator_label": "ответов на вопросы без бренда"
+  },
+  "not_outreach_target": "альтернатива, отклонённая на шаге 1 «Spaces Vienna meeting rooms»"
+ },
+ {
+  "id": "g23",
+  "kind": "source",
+  "criterion": "источник hubblehq.com",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен hubblehq.com процитирован в 15 из 53 ответов на вопросы без бренда; упоминание не проверено",
+  "offer_value": "не проверено",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://hubblehq.com/meeting-rooms/vienna"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p06-r1",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p12-r2",
+   "a-claude-cli-p14-r1",
+   "a-claude-cli-p14-r2",
+   "a-claude-cli-p18-r1",
+   "a-claude-cli-p18-r2",
+   "a-claude-cli-p19-r2",
+   "a-claude-cli-p20-r1"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен hubblehq.com процитирован в 15 из 53 ответов на вопросы без бренда",
+   "упоминание не проверено"
+  ],
+  "source": {
+   "domain": "hubblehq.com",
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "checked": false,
+   "count": 15,
+   "denominator": 53,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g24",
+  "kind": "source",
+  "criterion": "источник livezoku.com",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен livezoku.com процитирован в 10 из 53 ответов на вопросы без бренда; упоминание не проверено",
+  "offer_value": "не проверено",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://livezoku.com/vienna/?p=3952"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p07-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p11-r1",
+   "a-claude-cli-p11-r2",
+   "a-claude-cli-p19-r2"
+  ],
+  "severity": "medium",
+  "data_points": [
+   "домен livezoku.com процитирован в 10 из 53 ответов на вопросы без бренда",
+   "упоминание не проверено"
+  ],
+  "source": {
+   "domain": "livezoku.com",
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "checked": false,
+   "count": 10,
+   "denominator": 53,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g25",
+  "kind": "source",
+  "criterion": "источник liquidspace.com",
+  "what_compared": "упоминается ли предложение на страницах, которые движки цитируют чаще всего",
+  "finding": "Домен liquidspace.com процитирован в 9 из 53 ответов на вопросы без бренда; упоминание не проверено",
+  "offer_value": "не проверено",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room"
+  ],
+  "answer_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-claude-cli-p05-r1",
+   "a-claude-cli-p05-r2",
+   "a-claude-cli-p08-r1",
+   "a-claude-cli-p08-r2",
+   "a-claude-cli-p13-r1",
+   "a-claude-cli-p13-r2",
+   "a-claude-cli-p20-r2"
+  ],
+  "severity": "low",
+  "data_points": [
+   "домен liquidspace.com процитирован в 9 из 53 ответов на вопросы без бренда",
+   "упоминание не проверено"
+  ],
+  "source": {
+   "domain": "liquidspace.com",
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "checked": false,
+   "count": 9,
+   "denominator": 53,
+   "denominator_label": "ответов на вопросы без бренда"
+  }
+ },
+ {
+  "id": "g26",
+  "kind": "technical",
+  "criterion": "sitemap",
+  "what_compared": "карта сайта",
+  "finding": "Карта сайта (sitemap.xml) не найдена",
+  "offer_value": "warn",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://loffice.at/sitemap-index.xml"
+  ],
+  "answer_ids": [],
+  "severity": "low",
+  "data_points": [
+   "проверка «карта сайта» есть замечания — карта сайта (sitemap.xml) не найдена"
+  ],
+  "check_id": "sitemap"
+ },
+ {
+  "id": "g27",
+  "kind": "technical",
+  "criterion": "structured_data",
+  "what_compared": "структурированные данные",
+  "finding": "На странице нет структурированных данных (JSON-LD): полезны Organization, Offer, PostalAddress, FAQPage",
+  "offer_value": "warn",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+  ],
+  "answer_ids": [],
+  "severity": "low",
+  "data_points": [
+   "проверка «структурированные данные» есть замечания — на странице нет структурированных данных (JSON-LD): полезны Organization, Offer, PostalAddress, FAQPage"
+  ],
+  "check_id": "structured_data"
+ },
+ {
+  "id": "g28",
+  "kind": "technical",
+  "criterion": "meta_basics",
+  "what_compared": "title, description, язык",
+  "finding": "Не хватает: canonical",
+  "offer_value": "warn",
+  "competitor_values": [],
+  "evidence_urls": [
+   "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+  ],
+  "answer_ids": [],
+  "severity": "low",
+  "data_points": [
+   "проверка «title, description, язык» есть замечания — не хватает: canonical"
+  ],
+  "check_id": "meta_basics"
+ }
+]

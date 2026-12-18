@@ -1,0 +1,269 @@
+{
+ "answer_id": "a-claude-cli-p04-r1",
+ "prompt_id": "p04",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus has rooms in central districts such as Innere Stadt and Landstraße. You can book from one hour up to a week. Full-day bookings are said to be about 30% cheaper than hourly rates. See Regus Vienn",
+   "url": null,
+   "source": "bulleted",
+   "offset": 210,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Regus has rooms in central districts such as Innere Stadt and Landstraße. You can book from one hour up to a week. Full-day bookings are said to be about 30% cheaper than hourly rates. See Regus Vienn",
+   "url": null,
+   "source": "prose",
+   "offset": 261,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus has rooms in central districts such as Innere Stadt and Landstraße. You can book from one hour up to a week. Full-day bookings are said to be about 30% cheaper than hourly rates. See Regus Vienn",
+   "url": null,
+   "source": "prose",
+   "offset": 278,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IntercityHotel Wien",
+   "entity_id": "e49",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "IntercityHotel Wien suits larger or more formal meetings. Its \"Green Meeting\" package includes room rental, technical equipment, and service staff. See IntercityHotel Wien.",
+   "url": "https://hrewards.com/en/intercityhotel-wien/meeting-event",
+   "source": "bulleted",
+   "offset": 668,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HubbleHQ",
+   "entity_id": "e25",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "HubbleHQ lists Vienna rooms at about $30–80 per hour. Its prices are in US dollars, so they may not match local rates. See HubbleHQ.",
+   "url": "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "source": "bulleted",
+   "offset": 908,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alliance Virtual Offices",
+   "entity_id": "e34",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Alliance Virtual Offices has several Vienna locations, but most list \"call for pricing\". See Alliance Virtual Offices.",
+   "url": "https://www.alliancevirtualoffices.com/at/vienna-meeting-room",
+   "source": "bulleted",
+   "offset": 1098,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Virginia",
+   "entity_id": "e35",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Vienna, Austria has plenty of meeting room options. Prices run from about €25 to €85 per hour, depending on the provider and room. Some results are for Vienna, Virginia, so check the location before y",
+   "url": null,
+   "source": "prose",
+   "offset": 160,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 210,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://hrewards.com/en/intercityhotel-wien/meeting-event",
+  "https://hubblehq.com/en-us/meeting-rooms/vienna",
+  "https://www.alliancevirtualoffices.com/at/vienna-meeting-room"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "hrewards.com",
+  "hubblehq.com",
+  "alliancevirtualoffices.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Vienna",
+   0
+  ],
+  [
+   "Austria",
+   8
+  ],
+  [
+   "Prices",
+   52
+  ],
+  [
+   "Some",
+   131
+  ],
+  [
+   "Vienna",
+   152
+  ],
+  [
+   "Virginia",
+   160
+  ],
+  [
+   "Regus",
+   214
+  ],
+  [
+   "Innere Stadt",
+   261
+  ],
+  [
+   "Landstraße",
+   278
+  ],
+  [
+   "You",
+   290
+  ],
+  [
+   "Full-day",
+   331
+  ],
+  [
+   "See",
+   401
+  ],
+  [
+   "Regus Vienna",
+   406
+  ],
+  [
+   "Spaces",
+   480
+  ],
+  [
+   "Vienna",
+   511
+  ],
+  [
+   "See",
+   586
+  ],
+  [
+   "Spaces Vienna",
+   591
+  ],
+  [
+   "IntercityHotel Wien",
+   672
+  ],
+  [
+   "Its",
+   732
+  ],
+  [
+   "Green Meeting",
+   737
+  ],
+  [
+   "See",
+   822
+  ],
+  [
+   "IntercityHotel Wien",
+   827
+  ],
+  [
+   "HubbleHQ",
+   912
+  ],
+  [
+   "Vienna",
+   929
+  ],
+  [
+   "Its",
+   968
+  ],
+  [
+   "US",
+   986
+  ],
+  [
+   "See",
+   1033
+  ],
+  [
+   "HubbleHQ",
+   1038
+  ],
+  [
+   "Alliance Virtual Offices",
+   1102
+  ],
+  [
+   "Vienna",
+   1141
+  ],
+  [
+   "See",
+   1193
+  ],
+  [
+   "Alliance Virtual Offices",
+   1198
+  ],
+  [
+   "Prices",
+   1289
+  ],
+  [
+   "I",
+   1367
+  ],
+  [
+   "AV",
+   1484
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

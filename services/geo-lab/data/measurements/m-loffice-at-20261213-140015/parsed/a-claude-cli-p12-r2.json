@@ -1,0 +1,308 @@
+{
+ "answer_id": "a-claude-cli-p12-r2",
+ "prompt_id": "p12",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spaces: Preise ab etwa 29 € pro Stunde. Gedacht für Meetings, Workshops und Schulungen. Spaces Wien",
+   "url": null,
+   "source": "bulleted",
+   "offset": 156,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Hubble: Vergleichsportal mit Besprechungsräumen an 3 Standorten in Wien. Hubble",
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "source": "bulleted",
+   "offset": 520,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IHRwork.space Hietzing",
+   "entity_id": "e27",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "IHRwork.space Hietzing (13. Bezirk): Coworking-Space mit einer Telefonbox für ungestörte Calls. Der Meetingraum für 4 Personen ist stundenweise buchbar. IHRwork.space",
+   "url": null,
+   "source": "bulleted",
+   "offset": 689,
+   "alt_names": [
+    "13. Bezirk"
+   ]
+  }
+ ],
+ "n_brands": 3,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 156,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://hubblehq.com/meeting-rooms/vienna",
+  "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing"
+ ],
+ "cited_domains": [
+  "spacesworks.com",
+  "regus.com",
+  "hubblehq.com",
+  "workin.space"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Hier",
+   45
+  ],
+  [
+   "Raum",
+   81
+  ],
+  [
+   "Wien",
+   89
+  ],
+  [
+   "Stunde",
+   100
+  ],
+  [
+   "Besprechungsräume",
+   125
+  ],
+  [
+   "Stunde",
+   147
+  ],
+  [
+   "Spaces",
+   160
+  ],
+  [
+   "Preise",
+   170
+  ],
+  [
+   "Stunde",
+   194
+  ],
+  [
+   "Gedacht",
+   202
+  ],
+  [
+   "Meetings",
+   214
+  ],
+  [
+   "Workshops",
+   224
+  ],
+  [
+   "Schulungen",
+   238
+  ],
+  [
+   "Spaces Wien",
+   251
+  ],
+  [
+   "Regus",
+   329
+  ],
+  [
+   "Räume",
+   338
+  ],
+  [
+   "Ganztägige Buchungen",
+   377
+  ],
+  [
+   "Stundenpreis",
+   438
+  ],
+  [
+   "Regus Wien",
+   453
+  ],
+  [
+   "Hubble",
+   524
+  ],
+  [
+   "Vergleichsportal",
+   534
+  ],
+  [
+   "Besprechungsräumen",
+   555
+  ],
+  [
+   "Standorten",
+   579
+  ],
+  [
+   "Wien",
+   593
+  ],
+  [
+   "Hubble",
+   600
+  ],
+  [
+   "Ruhig",
+   654
+  ],
+  [
+   "IHRwork.space Hietzing",
+   693
+  ],
+  [
+   "Bezirk",
+   721
+  ],
+  [
+   "Coworking-Space",
+   732
+  ],
+  [
+   "Telefonbox",
+   758
+  ],
+  [
+   "Calls",
+   784
+  ],
+  [
+   "Der Meetingraum",
+   791
+  ],
+  [
+   "Personen",
+   813
+  ],
+  [
+   "Die Suche",
+   930
+  ],
+  [
+   "Räume",
+   989
+  ],
+  [
+   "Preise",
+   1013
+  ],
+  [
+   "Verfügbarkeit",
+   1024
+  ],
+  [
+   "Anbieter",
+   1062
+  ],
+  [
+   "Damit",
+   1080
+  ],
+  [
+   "Folgendes",
+   1123
+  ],
+  [
+   "Wofür",
+   1137
+  ],
+  [
+   "Raum",
+   1151
+  ],
+  [
+   "Lernen",
+   1157
+  ],
+  [
+   "Call",
+   1165
+  ],
+  [
+   "Meeting",
+   1171
+  ],
+  [
+   "Meditation",
+   1180
+  ],
+  [
+   "Musik",
+   1196
+  ],
+  [
+   "Für",
+   1206
+  ],
+  [
+   "Personen",
+   1220
+  ],
+  [
+   "In",
+   1233
+  ],
+  [
+   "Bezirk",
+   1244
+  ],
+  [
+   "Wie",
+   1268
+  ],
+  [
+   "Budget",
+   1286
+  ],
+  [
+   "Falls",
+   1294
+  ],
+  [
+   "Beispiel Bibliotheken",
+   1335
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

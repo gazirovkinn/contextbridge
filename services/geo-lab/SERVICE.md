@@ -40,13 +40,19 @@ Contract v1.1 adds:
 
 GEO Lab also adds `headline_v2`, with numbers per engine (named, recommended, first place, each with k, n and its interval) and an engine-by-intent table.
 
-## The measured case (numbers as stated in `README.md`, section "Два измеренных случая")
+## The two measured cases (numbers as stated in `README.md`, section "Два измеренных случая")
 
 **SAII, the student AI club at WU Vienna** (`m-saii-at-20261212-200050`). 32 non-branded questions in German and English, two engines through their CLIs with web search:
 - Claude names SAII in 13 of 65 answers (95% interval 8–41%) and recommends it in none (0 of 65).
 - Gemini names it in 14 of 71 (9–37%) and recommends it in 8 of 67 (4–30%).
 - In 11 of the 14 answers where Gemini names SAII (37–92%), it mixes SAII up with another club, AI Society Vienna.
 - 7 facts are waiting for a person's decision.
+
+**Delphi meeting room at Loffice Wien** (`m-loffice-at-20261213-140015`), a worked example of a verifiable measurement. The confirmation and plan approval were recorded in demo mode (`lead-demo`). No person has confirmed them yet.
+- Funnel: 92 planned = 88 received + 4 lost in a crash. The 88 received = 76 with an answer + 7 collection errors + 5 unfinished.
+- 42 answers name the offer or a confirmed alternative, and all 42 are labelled. 24 disputed facts are waiting for a person.
+- Claude names the offer in 0 of 30 non-branded answers. Gemini names it in 7 of 23 and never recommends it (0 of 23).
+- Verdict: "not enough data". The intervals are wider than the threshold, and the page shows how many questions a usable interval needs.
 
 ## Place in the megaproject (stages 3 and 4)
 
@@ -69,11 +75,12 @@ The card describes the interface that is really served: MCP over stdio. It does 
 
 ## What is not in this public copy
 
-- Saved texts of third-party web pages: the drafts of a second case and the alternatives' pages.
+- Saved texts of third-party web pages: the Loffice and Rochuspark drafts and the alternatives' pages.
 - The model-call log `runs.jsonl`.
 - The operator-only `operator_log.jsonl` files.
 - Internal status notes.
 - Operator details in the saved answers: local paths, the plugin list and command lines.
+- A mobile number quoted in the Loffice answers, masked as `+43 699 XXXXXXXX`.
 
 Because `runs.jsonl` is missing, `demo` falls back to the cost recorded in the answers (SAII: claude-cli about $5.5, as the README states).
 

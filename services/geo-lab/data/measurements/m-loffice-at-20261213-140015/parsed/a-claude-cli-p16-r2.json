@@ -1,0 +1,176 @@
+{
+ "answer_id": "a-claude-cli-p16-r2",
+ "prompt_id": "p16",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "I couldn't confirm any of this for Loffice",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "I couldn't confirm any of this for Loffice. I found no room sizes or prices, only that meeting rooms can be booked by the hour at its Schottenfeldgasse 85 location.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 390,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "If price matters most, Regus and Spaces list Vienna meeting rooms from about €29 per hour. Neither is one of your two options, and I haven't checked their 6-person rates.",
+   "url": null,
+   "source": "prose",
+   "offset": 864,
+   "alt_names": []
+  },
+  {
+   "name_raw": "I'd",
+   "entity_id": "e153",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "I'd",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 3,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 33,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://myhive-offices.com/en/locations/ungargasse/myconference",
+  "https://www.coworkingcafe.com/coworking-property/at/wien/wien/ungargasse-37",
+  "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms"
+ ],
+ "cited_domains": [
+  "myhive-offices.com",
+  "coworkingcafe.com",
+  "regus.com",
+  "spacesworks.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I'd",
+   2
+  ],
+  [
+   "Ungargasse",
+   18
+  ],
+  [
+   "It",
+   37
+  ],
+  [
+   "It",
+   137
+  ],
+  [
+   "That",
+   211
+  ],
+  [
+   "It",
+   286
+  ],
+  [
+   "The",
+   308
+  ],
+  [
+   "Vienna",
+   341
+  ],
+  [
+   "I",
+   394
+  ],
+  [
+   "Loffice",
+   429
+  ],
+  [
+   "I",
+   440
+  ],
+  [
+   "Schottenfeldgasse",
+   530
+  ],
+  [
+   "The",
+   562
+  ],
+  [
+   "I",
+   595
+  ],
+  [
+   "For",
+   662
+  ],
+  [
+   "Ask",
+   739
+  ],
+  [
+   "Austrian VAT",
+   803
+  ],
+  [
+   "If",
+   841
+  ],
+  [
+   "Regus",
+   864
+  ],
+  [
+   "Spaces",
+   874
+  ],
+  [
+   "Vienna",
+   886
+  ],
+  [
+   "Neither",
+   932
+  ],
+  [
+   "I",
+   972
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

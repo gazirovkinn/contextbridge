@@ -1,0 +1,49 @@
+{
+ "answer_id": "a-claude-cli-p19-r1",
+ "attempt_id": "a-claude-cli-p19-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p19",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:13:02+00:00",
+ "seconds": 10.457,
+ "ok": true,
+ "error": null,
+ "prompt_text": "How can I book a meeting room for 6 people in Vienna for a specific date, and how do I get the exact hourly price and an invoice?",
+ "raw_text": "There's no single booking system for this, so the steps below are the general process. Prices and invoicing terms vary by provider.\n\n**1. Pick a provider**\n- **Coworking and flex-space operators** such as Impact Hub Vienna, Rochus, IWG/Regus, WeWork and Spaces. They list rooms online with capacity filters.\n- **Meeting-room marketplaces** such as Spacebase, Regus.at and Design Offices. You can filter by city, date and capacity.\n- **Hotels and conference venues.** They usually quote on request.\n\n**2. Book for a specific date**\n1. Enter *Vienna*, the date, the start and end times, and **6 people**.\n2. Filter for rooms with capacity of 6–8. A room that fits exactly 6 is often cramped, so a slightly larger one is more comfortable.\n3. Check what's included (screen, whiteboard, Wi-Fi, catering) and the cancellation terms.\n4. Book instantly if the platform allows it. Otherwise send a booking request.\n\n**3. Get the exact hourly price**\n- Listed prices are often shown **net** (excluding 20% Austrian VAT) or as a half-day or day rate. Check which one it is.\n- At checkout, look at the **total** for your exact time slot. Divide it by the hours to get the true hourly rate.\n- Look for extra fees: a minimum booking duration, cleaning fees, catering minimums, equipment fees and a platform service fee.\n- If there's no instant price, email or call and ask for a written quote. Include the date, times, headcount, setup and any extras.\n\n**4. Get an invoice**\n- Enter your **company name, address and UID (VAT ID)** at checkout or in your booking request. It can't easily be added afterward.\n- Most platforms email an invoice automatically after booking or after the event. You can also find it in your account under \"Bookings\" or \"Invoices\".\n- If you need an invoice before paying, ask for a **proforma invoice** or a **quote (Angebot)**.\n- For a reverse-charge invoice (EU businesses outside Austria), you generally need a valid VAT ID. Confirm with the provider how they handle this.\n\n**Tip:** When you email a venue, you can use something like this:\n> \"Hello, I'd like to book a meeting room for 6 people in Vienna on [date], from [start] to [end]. Could you please confirm availability, the all-inclusive hourly rate (net and gross), any additional fees, and whether you can issue an invoice to [company name, address, VAT ID]? Thank you.\"\n\nIf you tell me the date, the district you prefer, your budget and any equipment you need, I can search for specific rooms and current prices in Vienna.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 1920,
+  "output_tokens": 967,
+  "cost_usd": 0.0134499
+ },
+ "engine_meta": {
+  "web_search": false,
+  "web_search_available": true,
+  "search_queries": [],
+  "search_result_urls": [],
+  "tool_uses": [],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 1,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": false,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

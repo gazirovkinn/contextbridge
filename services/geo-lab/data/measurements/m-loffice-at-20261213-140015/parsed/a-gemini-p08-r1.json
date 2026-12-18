@@ -1,0 +1,829 @@
+{
+ "answer_id": "a-gemini-p08-r1",
+ "prompt_id": "p08",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Ruby Paul Workspaces & Hotel",
+   "entity_id": "e222",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces & Hotel *(1st District, Innere Stadt)*: Located in the historic \"Alte Post\" building between Schwedenplatz and Stephansplatz. Offers soundproofed, retro-chic meeting rooms for 6–2",
+   "url": null,
+   "source": "bulleted",
+   "offset": 218,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces & Hotel *(1st District, Innere Stadt)*: Located in the historic \"Alte Post\" building between Schwedenplatz and Stephansplatz. Offers soundproofed, retro-chic meeting rooms for 6–2",
+   "url": null,
+   "source": "prose",
+   "offset": 259,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces & Hotel *(1st District, Innere Stadt)*: Located in the historic \"Alte Post\" building between Schwedenplatz and Stephansplatz. Offers soundproofed, retro-chic meeting rooms for 6–2",
+   "url": null,
+   "source": "prose",
+   "offset": 269,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alte Post",
+   "entity_id": "e197",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Alte Post",
+   "url": null,
+   "source": "known_entity",
+   "offset": 310,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces & Hotel *(1st District, Innere Stadt)*: Located in the historic \"Alte Post\" building between Schwedenplatz and Stephansplatz. Offers soundproofed, retro-chic meeting rooms for 6–2",
+   "url": null,
+   "source": "prose",
+   "offset": 338,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Hoxton",
+   "entity_id": "e71",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "The Hoxton, Vienna *(3rd District, Landstraße)*: Features \"The Apartment,\" a collection of bright, mid-century styled private meeting rooms arranged around an open pantry kitchen. Great for creative o",
+   "url": null,
+   "source": "bulleted",
+   "offset": 532,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "The Hoxton, Vienna *(3rd District, Landstraße)*: Features \"The Apartment,\" a collection of bright, mid-century styled private meeting rooms arranged around an open pantry kitchen. Great for creative o",
+   "url": null,
+   "source": "prose",
+   "offset": 573,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Apartment",
+   "entity_id": "e224",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "The Hoxton, Vienna *(3rd District, Landstraße)*: Features \"The Apartment,\" a collection of bright, mid-century styled private meeting rooms arranged around an open pantry kitchen. Great for creative o",
+   "url": null,
+   "source": "bulleted",
+   "offset": 596,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(2nd District, Prater)*: Offers MeetingLofts—private, apartment-style rooms with smart whiteboards and full AV, plus access to a rooftop terrace for breaks or informal networking.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 774,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(2nd District, Prater)*: Offers MeetingLofts—private, apartment-style rooms with smart whiteboards and full AV, plus access to a rooftop terrace for breaks or informal networking.",
+   "url": null,
+   "source": "prose",
+   "offset": 808,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MeetingLofts",
+   "entity_id": "e226",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(2nd District, Prater)*: Offers MeetingLofts—private, apartment-style rooms with smart whiteboards and full AV, plus access to a rooftop terrace for breaks or informal networking.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 825,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna *(2nd District, Prater Park)*: Flexible, colorful rooms for 2–45 people (plus an auditorium) stocked with LED screens, brainstorm kits, and modular furniture.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 977,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater Park",
+   "entity_id": "e227",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna *(2nd District, Prater Park)*: Flexible, colorful rooms for 2–45 people (plus an auditorium) stocked with LED screens, brainstorm kits, and modular furniture.",
+   "url": null,
+   "source": "prose",
+   "offset": 1021,
+   "alt_names": []
+  },
+  {
+   "name_raw": "& Hourly",
+   "entity_id": "e182",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Best Flexible & Hourly Bookings",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1190,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(near Hauptbahnhof)*: Ranges from 4-person pods to 10-person rooms with 65\" screens and hybrid conferencing (OWL systems). Rates typically run ~€17–€42 net/hour (with member/NGO dis",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1246,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Euro Plaza",
+   "entity_id": "e63",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Euro Plaza",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1509,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES by Bene",
+   "entity_id": "e22",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "MEETING SUITES by Bene: High-end, ergonomically designed meeting and seminar rooms available hourly or daily with optional catering.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1715,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES",
+   "entity_id": "e139",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "MEETING SUITES",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1719,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna *(near Naschmarkt)*: Quiet, centrally located private rooms averaging ~€28 net/hour, with half-day and full-day options.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1854,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1882,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Schani Wien",
+   "entity_id": "e23",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Hotel Schani Wien *(10th District, Hauptbahnhof)*: Convenient coworking hotel right next to Vienna Central Station if attendees are arriving by train or airport rail.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2000,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Regus / Spaces *(multiple central districts)*: Standard corporate boardrooms and interview rooms by the hour with on-site reception support.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2173,
+   "alt_names": [
+    "Spaces"
+   ]
+  },
+  {
+   "name_raw": "1st District",
+   "entity_id": "e228",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "All located in the 1st District (Innere Stadt):",
+   "url": null,
+   "source": "prose",
+   "offset": 2417,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Park Hyatt Vienna",
+   "entity_id": "e72",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Park Hyatt Vienna *(Am Hof)*: Housed in a restored former bank headquarters; standout choice for executive privacy, discreet foyers, modern boardrooms, and private dining via *The Bank Brasserie & Bar",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2450,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Ritz-Carlton",
+   "entity_id": "e229",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "The Ritz-Carlton, Vienna *(Schubertring)*: Natural-daylight boardrooms across four 19th-century Ringstraße palaces with dedicated event planners.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2659,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Anantara Palais Hansen Vienna",
+   "entity_id": "e230",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Anantara Palais Hansen Vienna *(Schottenring)*: Soundproofed, configurable executive rooms with integrated AV.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2811,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2849,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Grand Hotel Wien",
+   "entity_id": "e231",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Grand Hotel Wien *(Kärntner Ring)* & Steigenberger Hotel Herrenhof *(Herrengasse)*: Classic Viennese salons and dedicated conference floors near the State Opera and Hofburg.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2928,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Kärntner Ring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2953,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Steigenberger Hotel Herrenhof",
+   "entity_id": "e232",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Grand Hotel Wien *(Kärntner Ring)* & Steigenberger Hotel Herrenhof *(Herrengasse)*: Classic Viennese salons and dedicated conference floors near the State Opera and Hofburg.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2971,
+   "alt_names": []
+  },
+  {
+   "name_raw": "State Opera",
+   "entity_id": "e233",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Grand Hotel Wien *(Kärntner Ring)* & Steigenberger Hotel Herrenhof *(Herrengasse)*: Classic Viennese salons and dedicated conference floors near the State Opera and Hofburg.",
+   "url": null,
+   "source": "prose",
+   "offset": 3087,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hofburg",
+   "entity_id": "e234",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Grand Hotel Wien *(Kärntner Ring)* & Steigenberger Hotel Herrenhof *(Herrengasse)*: Classic Viennese salons and dedicated conference floors near the State Opera and Hofburg.",
+   "url": null,
+   "source": "prose",
+   "offset": 3103,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Quick Benchmarks & Aggregators",
+   "entity_id": "e235",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Quick Benchmarks & Aggregators",
+   "url": null,
+   "source": "headings",
+   "offset": 3118,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Comparison platforms: Check Spacebase (best for design/workshop spaces), JustRoom, MatchOffice, or Hubble HQ to filter by district (*Bezirk*), seating layout, and instant hourly pricing.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3408,
+   "alt_names": []
+  },
+  {
+   "name_raw": "JustRoom",
+   "entity_id": "e10",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "Comparison platforms: Check Spacebase (best for design/workshop spaces), JustRoom, MatchOffice, or Hubble HQ to filter by district (*Bezirk*), seating layout, and instant hourly pricing.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3457,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble HQ",
+   "entity_id": "e25",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "Comparison platforms: Check Spacebase (best for design/workshop spaces), JustRoom, MatchOffice, or Hubble HQ to filter by district (*Bezirk*), seating layout, and instant hourly pricing.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3491,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 36,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 218,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "The",
+   0
+  ],
+  [
+   "Vienna",
+   34
+  ],
+  [
+   "Here",
+   96
+  ],
+  [
+   "Best Boutique & Design-Forward Spaces",
+   142
+  ],
+  [
+   "Offsites",
+   181
+  ],
+  [
+   "Client Pitches",
+   191
+  ],
+  [
+   "Workshops",
+   207
+  ],
+  [
+   "Ruby Paul Workspaces & Hotel",
+   222
+  ],
+  [
+   "District",
+   259
+  ],
+  [
+   "Innere Stadt",
+   269
+  ],
+  [
+   "Located",
+   285
+  ],
+  [
+   "Alte Post",
+   310
+  ],
+  [
+   "Schwedenplatz",
+   338
+  ],
+  [
+   "Stephansplatz",
+   356
+  ],
+  [
+   "Offers",
+   371
+  ],
+  [
+   "AV",
+   453
+  ],
+  [
+   "The Hoxton",
+   536
+  ],
+  [
+   "Vienna",
+   548
+  ],
+  [
+   "District",
+   563
+  ],
+  [
+   "Landstraße",
+   573
+  ],
+  [
+   "Features",
+   587
+  ],
+  [
+   "The Apartment",
+   599
+  ],
+  [
+   "Great",
+   722
+  ],
+  [
+   "Zoku Vienna",
+   778
+  ],
+  [
+   "District",
+   798
+  ],
+  [
+   "Prater",
+   808
+  ],
+  [
+   "Offers",
+   818
+  ],
+  [
+   "MeetingLofts",
+   827
+  ],
+  [
+   "AV",
+   905
+  ],
+  [
+   "The Social Hub Vienna",
+   981
+  ],
+  [
+   "District",
+   1011
+  ],
+  [
+   "Prater Park",
+   1021
+  ],
+  [
+   "Flexible",
+   1036
+  ],
+  [
+   "LED",
+   1115
+  ],
+  [
+   "Best Flexible & Hourly Bookings",
+   1176
+  ],
+  [
+   "Practical",
+   1209
+  ],
+  [
+   "Easy Online Reservations",
+   1220
+  ],
+  [
+   "Impact Hub Vienna",
+   1250
+  ],
+  [
+   "Hauptbahnhof",
+   1277
+  ],
+  [
+   "Ranges",
+   1293
+  ],
+  [
+   "OWL",
+   1380
+  ],
+  [
+   "Rates",
+   1394
+  ],
+  [
+   "NGO",
+   1449
+  ],
+  [
+   "Euro Plaza",
+   1509
+  ],
+  [
+   "District",
+   1527
+  ],
+  [
+   "App",
+   1539
+  ],
+  [
+   "Web-conference",
+   1636
+  ],
+  [
+   "MEETING SUITES",
+   1719
+  ],
+  [
+   "Bene",
+   1737
+  ],
+  [
+   "High-end",
+   1745
+  ],
+  [
+   "Co-Work Vienna",
+   1858
+  ],
+  [
+   "Naschmarkt",
+   1882
+  ],
+  [
+   "Quiet",
+   1896
+  ],
+  [
+   "Hotel Schani Wien",
+   2004
+  ],
+  [
+   "District",
+   2031
+  ],
+  [
+   "Hauptbahnhof",
+   2041
+  ],
+  [
+   "Convenient",
+   2057
+  ],
+  [
+   "Vienna Central Station",
+   2098
+  ],
+  [
+   "Regus",
+   2177
+  ],
+  [
+   "Spaces",
+   2185
+  ],
+  [
+   "Standard",
+   2226
+  ],
+  [
+   "Best Executive Boardrooms",
+   2328
+  ],
+  [
+   "High-Stakes Meetings & Maximum Discretion",
+   2355
+  ],
+  [
+   "All",
+   2398
+  ],
+  [
+   "District",
+   2423
+  ],
+  [
+   "Innere Stadt",
+   2433
+  ],
+  [
+   "Park Hyatt Vienna",
+   2454
+  ],
+  [
+   "Am Hof",
+   2476
+  ],
+  [
+   "Housed",
+   2486
+  ],
+  [
+   "The Bank Brasserie & Bar",
+   2632
+  ],
+  [
+   "The Ritz-Carlton",
+   2663
+  ],
+  [
+   "Vienna",
+   2681
+  ],
+  [
+   "Schubertring",
+   2692
+  ],
+  [
+   "Natural-daylight",
+   2708
+  ],
+  [
+   "Ringstraße",
+   2761
+  ],
+  [
+   "Anantara Palais Hansen Vienna",
+   2815
+  ],
+  [
+   "Schottenring",
+   2849
+  ],
+  [
+   "Soundproofed",
+   2865
+  ],
+  [
+   "AV",
+   2924
+  ],
+  [
+   "Grand Hotel Wien",
+   2932
+  ],
+  [
+   "Kärntner Ring",
+   2953
+  ],
+  [
+   "Steigenberger Hotel Herrenhof",
+   2973
+  ],
+  [
+   "Herrengasse",
+   3007
+  ],
+  [
+   "Classic Viennese",
+   3022
+  ],
+  [
+   "State Opera",
+   3087
+  ],
+  [
+   "Hofburg",
+   3103
+  ],
+  [
+   "Quick Benchmarks & Aggregators",
+   3122
+  ],
+  [
+   "Typical",
+   3157
+  ],
+  [
+   "Comparison",
+   3378
+  ],
+  [
+   "Check",
+   3402
+  ],
+  [
+   "Spacebase",
+   3410
+  ],
+  [
+   "JustRoom",
+   3459
+  ],
+  [
+   "MatchOffice",
+   3473
+  ],
+  [
+   "Hubble HQ",
+   3493
+  ],
+  [
+   "Bezirk",
+   3529
+  ],
+  [
+   "If",
+   3584
+  ],
+  [
+   "AV",
+   3663
+  ],
+  [
+   "I",
+   3681
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

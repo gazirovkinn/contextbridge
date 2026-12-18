@@ -2086,6 +2086,893 @@
    },
    "separable": true,
    "separability_note": "повтор без изменений: ничего не меняет, с другими не смешивается"
+  },
+  {
+   "id": "exp-loffice-01",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Внести «LOFFICE» в профильные и городские каталоги (категория: event venue and meeting roo",
+   "hypothesis": "Если внести «LOFFICE» в профильные и городские каталоги (категория: event venue and meeting rooms, город: Vienna) с одинаковыми фактами: название, адрес, цена, ссылка, то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 28 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Внести «LOFFICE» в профильные и городские каталоги (категория: event venue and meeting rooms, город: Vienna) с одинаковыми фактами: название, адрес, цена, ссылка",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [
+     "i1",
+     "i2",
+     "i3",
+     "i4",
+     "i5"
+    ],
+    "engines": [
+     "claude-cli",
+     "gemini"
+    ]
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-006",
+    "paper-chen2025_dominate"
+   ],
+   "gap_ids": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7",
+    "g8",
+    "g9",
+    "g10",
+    "g11",
+    "g19",
+    "g23",
+    "g24",
+    "g25"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 28,
+   "notes": "из рекомендации rec-1 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2027-01-11",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 11.01.2027. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-02",
+    "exp-loffice-03",
+    "exp-loffice-04",
+    "exp-loffice-05",
+    "exp-loffice-06",
+    "exp-loffice-07"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-02, exp-loffice-03, exp-loffice-04, exp-loffice-05, exp-loffice-06, exp-loffice-07: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-02",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Добиться упоминания «LOFFICE» в 2–3 подборках-рейтингах своей категории (категория: event ",
+   "hypothesis": "Если добиться упоминания «LOFFICE» в 2–3 подборках-рейтингах своей категории (категория: event venue and meeting rooms, город: Vienna): написать авторам и дать им факты (что это, для кого, цена, адрес). Начать с источников, которые движки цитируют чаще всего: hubblehq.com, liquidspace.com, то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 28 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Добиться упоминания «LOFFICE» в 2–3 подборках-рейтингах своей категории (категория: event venue and meeting rooms, город: Vienna): написать авторам и дать им факты (что это, для кого, цена, адрес). Начать с источников, которые движки цитируют чаще всего: hubblehq.com, liquidspace.com",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [
+     "i1",
+     "i2",
+     "i3",
+     "i4",
+     "i5"
+    ],
+    "engines": [
+     "claude-cli",
+     "gemini"
+    ]
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-007",
+    "paper-chen2025_dominate",
+    "otterly-exp-038"
+   ],
+   "gap_ids": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7",
+    "g8",
+    "g9",
+    "g10",
+    "g11",
+    "g23",
+    "g24",
+    "g25"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 28,
+   "notes": "из рекомендации rec-2 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2027-01-11",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 11.01.2027. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-01",
+    "exp-loffice-03",
+    "exp-loffice-04",
+    "exp-loffice-05",
+    "exp-loffice-06",
+    "exp-loffice-07"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-01, exp-loffice-03, exp-loffice-04, exp-loffice-05, exp-loffice-06, exp-loffice-07: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-03",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Добавить в футер всех страниц одну-две фактические фразы: что такое «LOFFICE», для кого, г",
+   "hypothesis": "Если добавить в футер всех страниц одну-две фактические фразы: что такое «LOFFICE», для кого, где это находится (город: Vienna), сколько стоит или как присоединиться, то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 14 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Добавить в футер всех страниц одну-две фактические фразы: что такое «LOFFICE», для кого, где это находится (город: Vienna), сколько стоит или как присоединиться",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [
+     "i1",
+     "i2",
+     "i3",
+     "i4",
+     "i5"
+    ],
+    "engines": [
+     "claude-cli",
+     "gemini"
+    ]
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-003",
+    "paper-chu_hou2026_incumbent"
+   ],
+   "gap_ids": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7",
+    "g8",
+    "g9",
+    "g10",
+    "g11",
+    "g13",
+    "g14",
+    "g15",
+    "g16",
+    "g18",
+    "g19",
+    "g20"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 14,
+   "notes": "из рекомендации rec-3 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2026-12-28",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 28.12.2026. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-01",
+    "exp-loffice-02",
+    "exp-loffice-04",
+    "exp-loffice-05",
+    "exp-loffice-06",
+    "exp-loffice-07"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-01, exp-loffice-02, exp-loffice-04, exp-loffice-05, exp-loffice-06, exp-loffice-07: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-04",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Сделать отдельную страницу под каждый сценарий спроса: «Find a meeting room for a small te",
+   "hypothesis": "Если сделать отдельную страницу под каждый сценарий спроса: «Find a meeting room for a small team in Vienna»; «Compare meeting room prices and equipment»; «Venue for a workshop or training with technology and drinks»; «Book a meeting room in Vienna now»; «Neutral room for a confidential talk», то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 28 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Сделать отдельную страницу под каждый сценарий спроса: «Find a meeting room for a small team in Vienna»; «Compare meeting room prices and equipment»; «Venue for a workshop or training with technology and drinks»; «Book a meeting room in Vienna now»; «Neutral room for a confidential talk»",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [],
+    "engines": []
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-041",
+    "paper-zhang2026_absorption"
+   ],
+   "gap_ids": [
+    "g13",
+    "g14",
+    "g15",
+    "g16",
+    "g17",
+    "g20"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 28,
+   "notes": "из рекомендации rec-4 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2027-01-11",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 11.01.2027. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-01",
+    "exp-loffice-02",
+    "exp-loffice-03",
+    "exp-loffice-05",
+    "exp-loffice-06",
+    "exp-loffice-07"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-01, exp-loffice-02, exp-loffice-03, exp-loffice-05, exp-loffice-06, exp-loffice-07: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-05",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Сделать постоянную страницу «Мероприятия» с датами, местом и ценой каждого события в HTML",
+   "hypothesis": "Если сделать постоянную страницу «Мероприятия» с датами, местом и ценой каждого события в HTML, то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 14 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Сделать постоянную страницу «Мероприятия» с датами, местом и ценой каждого события в HTML",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [],
+    "engines": []
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-041"
+   ],
+   "gap_ids": [
+    "g17"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 14,
+   "notes": "из рекомендации rec-5 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2026-12-28",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 28.12.2026. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-01",
+    "exp-loffice-02",
+    "exp-loffice-03",
+    "exp-loffice-04",
+    "exp-loffice-06",
+    "exp-loffice-07"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-01, exp-loffice-02, exp-loffice-03, exp-loffice-04, exp-loffice-06, exp-loffice-07: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-06",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Написать цену и условия (на странице: «120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mi",
+   "hypothesis": "Если написать цену и условия (на странице: «120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden)») прямо в тексте главной страницы и в футере, а не только на отдельной странице, то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 14 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Написать цену и условия (на странице: «120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden)») прямо в тексте главной страницы и в футере, а не только на отдельной странице",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [],
+    "engines": []
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-003",
+    "otterly-exp-014",
+    "paper-chu_hou2026_incumbent"
+   ],
+   "gap_ids": [
+    "g18"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 14,
+   "notes": "из рекомендации rec-6 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2026-12-28",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 28.12.2026. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-01",
+    "exp-loffice-02",
+    "exp-loffice-03",
+    "exp-loffice-04",
+    "exp-loffice-05",
+    "exp-loffice-07"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-01, exp-loffice-02, exp-loffice-03, exp-loffice-04, exp-loffice-05, exp-loffice-07: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-07",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Добавить разметку JSON-LD: Organization, Offer, PostalAddress, FAQPage",
+   "hypothesis": "Если добавить разметку JSON-LD: Organization, Offer, PostalAddress, FAQPage, то mention_rate (non_branded) для «LOFFICE» вырастет не меньше чем на MDE за 14 дней, а средняя доля упоминаний конкурентов (контроль) не сдвинется так же",
+   "change": "Добавить разметку JSON-LD: Organization, Offer, PostalAddress, FAQPage",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [],
+    "engines": []
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [
+    "otterly-exp-008"
+   ],
+   "gap_ids": [
+    "g27"
+   ],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 14,
+   "notes": "из рекомендации rec-7 (test)",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": false,
+    "earliest_readout": "2026-12-28",
+    "sentence": "До 18.12 не выполнимо: эффект изменений сайта ожидается через 14–28 дней; если изменение выйдет 14.12, повторный замер не раньше 28.12.2026. До хакатона реально только повтор A/A и снятие базы"
+   },
+   "separable": false,
+   "confounded_with": [
+    "exp-loffice-01",
+    "exp-loffice-02",
+    "exp-loffice-03",
+    "exp-loffice-04",
+    "exp-loffice-05",
+    "exp-loffice-06"
+   ],
+   "separability_note": "не отделимо, если внедрять одновременно с exp-loffice-01, exp-loffice-02, exp-loffice-03, exp-loffice-04, exp-loffice-05, exp-loffice-06: изменения задевают те же промпты, эффект одного не отличить от другого; внедрять по очереди или считать общий эффект пакета"
+  },
+  {
+   "id": "exp-loffice-08",
+   "offer_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "title": "Повтор без изменений (A/A, дрейф движков)",
+   "hypothesis": "Без изменений на сайте «LOFFICE» доля упоминаний не сдвинется сильнее, чем позволяет MDE; если сдвинется, это дрейф движков, и выводы других экспериментов надо делать с поправкой",
+   "change": "ничего не менять; повторить тот же замер (те же промпты, движки, число повторов)",
+   "metric": "mention_rate",
+   "scope": {
+    "family": "non_branded",
+    "intent_ids": [],
+    "engines": []
+   },
+   "baseline_measurement_id": "m-loffice-at-20261213-140015",
+   "baseline": {
+    "value": 0.1296,
+    "ci95": [
+     0.0559,
+     0.2724
+    ],
+    "n": 53
+   },
+   "mde": 0.2299,
+   "mde_note": "geolab.stats.mde on the baseline cells",
+   "followup_measurement_id": null,
+   "followup": null,
+   "control": {
+    "metric": "competitors_mean_mention_rate",
+    "baseline": 0.4815,
+    "followup": null
+   },
+   "status": "planned",
+   "verdict": null,
+   "evidence_ids": [],
+   "gap_ids": [],
+   "created_at": "2026-12-14T13:04:17+00:00",
+   "remeasure_after_days": 14,
+   "notes": "контроль качества метода: OtterlyAI №26 показал рост нетронутой страницы на 60% за две недели",
+   "treated_prompt_ids": [
+    "p01",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p17",
+    "p18",
+    "p19",
+    "p20"
+   ],
+   "control_prompt_ids": [],
+   "control_note": "контрольных промптов нет: изменение касается сайта целиком. Вместо контроля — средняя доля упоминаний конкурентов (сейчас 0.48) и повтор A/A без изменений; это слабее настоящего контроля",
+   "has_control_prompts": false,
+   "power": {
+    "runs_needed_per_side": 374,
+    "runs_available": 53,
+    "mde": 0.2298954259596853,
+    "effect": 0.1,
+    "baseline": 0.12962962962962962,
+    "icc": 0.594,
+    "reps": 2,
+    "verdict": "underpowered",
+    "note": "runs needed from the two-proportion formula with design effect 1+(m-1)*ICC (R4 tables 4-5); mde from the paired same-prompt analysis",
+    "text": "underpowered: needs 374 runs per side, has 53; effect planned +0.10, MDE 0.230; prompts: needs 182 per side, has 15",
+    "computed": "on the baseline mention cells of the treated prompts",
+    "prompts_needed_per_side": 182,
+    "answers_needed_per_side": 363,
+    "prompts_available": 15,
+    "p0": 0.1296,
+    "p1": 0.2296,
+    "direction": "increase",
+    "prompts_text": "нужно 182 промптов на сторону (363 ответов при 2 повторах; ICC 0.59, 0.13 → 0.23); есть 15 промптов. Повторы почти не помогают при высоком ICC: нужны новые промпты"
+   },
+   "before": {
+    "measurement_id": "m-loffice-at-20261213-140015",
+    "note": "«до» — замер, из которого предложен реестр; эффекты требуют дней, хакатон 18.12"
+   },
+   "feasible_before": {
+    "deadline": "2026-12-18",
+    "feasible": true,
+    "earliest_readout": "2026-12-14",
+    "sentence": "До 18.12 выполнимо: повтор без изменений можно снять в любой день, ответ — в тот же день (вместе со снятием базы это единственное, что реально до хакатона)"
+   },
+   "separable": true,
+   "separability_note": "повтор без изменений: ничего не меняет, с другими не смешивается"
   }
  ]
 }

@@ -1,0 +1,406 @@
+{
+ "answer_id": "a-claude-cli-p06-r1",
+ "prompt_id": "p06",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spaces | ab ca. 29 €/Std. | Mehrere Standorte in Wien",
+   "url": null,
+   "source": "table",
+   "offset": 121,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vienna Airport Conference Center",
+   "entity_id": "e105",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Vienna Airport Conference Center | kleine Räume ab 27 €/Std. oder 130 €/Tag | Der größere Raum „Heuriger“ (32 m²) kostet 70 €/Std. oder 440 €/Tag. Die Lage am Flughafen ist nur für manche Treffen prak",
+   "url": null,
+   "source": "table",
+   "offset": 303,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Flughafen",
+   "entity_id": "e282",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Flughafen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 468,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weekend.at",
+   "entity_id": "e53",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Weekend.at",
+   "url": null,
+   "source": "known_entity",
+   "offset": 522,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 903,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 928,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Prüfen Sie, ob die Preise netto oder brutto (mit 20 % USt.) angegeben sind.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1094,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 121,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/meeting-rooms",
+  "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+  "https://www.onecoworking.com/de/venues/coworkingloft-seminarloft-hauptbahnhof",
+  "https://hubblehq.com/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "spacesworks.com",
+  "regus.com",
+  "viennaairport.com",
+  "weekend.at",
+  "onecoworking.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Günstige Meetingräume",
+   2
+  ],
+  [
+   "Wien\n\nDie Suchergebnisse",
+   27
+  ],
+  [
+   "Anbieter",
+   65
+  ],
+  [
+   "Anbieter",
+   78
+  ],
+  [
+   "Preis",
+   89
+  ],
+  [
+   "Hinweis",
+   97
+  ],
+  [
+   "Spaces",
+   125
+  ],
+  [
+   "Std",
+   148
+  ],
+  [
+   "Mehrere Standorte",
+   155
+  ],
+  [
+   "Wien",
+   176
+  ],
+  [
+   "Regus",
+   187
+  ],
+  [
+   "Std",
+   209
+  ],
+  [
+   "Ganztagesbuchungen",
+   216
+  ],
+  [
+   "Anbieter",
+   240
+  ],
+  [
+   "Summe der Stundenpreise",
+   277
+  ],
+  [
+   "Vienna Airport Conference Center",
+   307
+  ],
+  [
+   "Räume",
+   351
+  ],
+  [
+   "Std",
+   365
+  ],
+  [
+   "Tag",
+   381
+  ],
+  [
+   "Der",
+   387
+  ],
+  [
+   "Raum",
+   399
+  ],
+  [
+   "Heuriger",
+   405
+  ],
+  [
+   "Std",
+   435
+  ],
+  [
+   "Tag",
+   451
+  ],
+  [
+   "Die Lage",
+   456
+  ],
+  [
+   "Flughafen",
+   468
+  ],
+  [
+   "Treffen",
+   497
+  ],
+  [
+   "Weekend.at",
+   522
+  ],
+  [
+   "Raum",
+   536
+  ],
+  [
+   "Bezirk",
+   548
+  ],
+  [
+   "Die Abrechnungseinheit",
+   582
+  ],
+  [
+   "Stunde",
+   606
+  ],
+  [
+   "Tag",
+   618
+  ],
+  [
+   "Die Seite",
+   656
+  ],
+  [
+   "Coworkingloft Hauptbahnhof",
+   670
+  ],
+  [
+   "Std",
+   713
+  ],
+  [
+   "Das",
+   720
+  ],
+  [
+   "Anzeigefehler",
+   743
+  ],
+  [
+   "Ich",
+   758
+  ],
+  [
+   "Tipps",
+   795
+  ],
+  [
+   "Sparen",
+   805
+  ],
+  [
+   "Ein",
+   816
+  ],
+  [
+   "Tag",
+   827
+  ],
+  [
+   "Stunden",
+   870
+  ],
+  [
+   "Die Preise",
+   881
+  ],
+  [
+   "Raumgröße",
+   903
+  ],
+  [
+   "Personenzahl",
+   914
+  ],
+  [
+   "Technik",
+   928
+  ],
+  [
+   "Catering",
+   940
+  ],
+  [
+   "Vergleichen Sie",
+   953
+  ],
+  [
+   "Gesamtangebot",
+   987
+  ],
+  [
+   "Fragen Sie",
+   1004
+  ],
+  [
+   "Coworking-Spaces",
+   1019
+  ],
+  [
+   "Rabatten",
+   1041
+  ],
+  [
+   "Mitglieder",
+   1054
+  ],
+  [
+   "Wiederholungsbuchungen",
+   1070
+  ],
+  [
+   "Prüfen Sie",
+   1096
+  ],
+  [
+   "Preise",
+   1115
+  ],
+  [
+   "USt",
+   1150
+  ],
+  [
+   "Die Preise",
+   1173
+  ],
+  [
+   "Suchergebnissen",
+   1196
+  ],
+  [
+   "Prüfen Sie",
+   1236
+  ],
+  [
+   "Buchung",
+   1259
+  ],
+  [
+   "Anbieterseite",
+   1275
+  ],
+  [
+   "Wenn Sie",
+   1291
+  ],
+  [
+   "Personenzahl",
+   1304
+  ],
+  [
+   "Bezirk",
+   1318
+  ],
+  [
+   "Datum",
+   1326
+  ],
+  [
+   "Budget",
+   1336
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

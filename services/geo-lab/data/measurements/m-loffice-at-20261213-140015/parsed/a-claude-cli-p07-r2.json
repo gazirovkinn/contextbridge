@@ -1,0 +1,435 @@
+{
+ "answer_id": "a-claude-cli-p07-r2",
+ "prompt_id": "p07",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Capablz",
+   "entity_id": "e112",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1 | Capablz, via Spacebase | from €15/h | TV and camera. I didn't see WiFi confirmed. | Cheapest option that has a screen. Ask about WiFi.",
+   "url": "https://www.spacebase.com/de/vienna/meeting-room/",
+   "source": "table",
+   "offset": 250,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 270,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "2 | Postservice (1st district) | from €25/h | Presentation screen, WiFi and coffee | Rooms for 2–6 people. It has the clearest \"everything included\" listing and a central location.",
+   "url": "https://www.postservice.at/en/meeting-rooms",
+   "source": "table",
+   "offset": 446,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworkvienna",
+   "entity_id": "e113",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "3 | Coworkvienna | €28/h net | Projector and high-speed internet | The room is about 18 m² and seats 8, so it's roomy for 6. The price excludes VAT.",
+   "url": "https://coworkvienna.com/en/meetingraum/",
+   "source": "table",
+   "offset": 678,
+   "alt_names": []
+  },
+  {
+   "name_raw": "VILS / CPM",
+   "entity_id": "e114",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "4 | VILS / CPM (1st district) | from €39/h | Wall-mounted TV and high-speed WiFi | A boardroom for up to 8. It costs more but is a more formal setting.",
+   "url": "https://www.cpm-group.at/meeting-room",
+   "source": "table",
+   "offset": 875,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "5 | Regus | from €29/h. A 6-seat boardroom is about €40/h (Workin.space). | Not confirmed in the results | Reliable and consistent, but not cheap. Full-day bookings are discounted by about 30%.",
+   "url": "https://www.regus.com/de/at/vienna/meeting-rooms",
+   "source": "table",
+   "offset": 1072,
+   "alt_names": []
+  },
+  {
+   "name_raw": "KMU Center",
+   "entity_id": "e6",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "KMU Center: €19–39/h depending on the room. The listing looks old, so the prices may be outdated.",
+   "url": "https://www.kmu-center.at/raeumlichkeiten",
+   "source": "bulleted",
+   "offset": 1401,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase \"Green Room",
+   "entity_id": "e115",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spacebase \"Green Room\" (echt.stark academy): from €12–16/h and suits up to 6 people. The listing doesn't mention a screen or WiFi.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1550,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna \"Not A Bored Room",
+   "entity_id": "e116",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Zoku Vienna \"Not A Bored Room\": seats 6–8, with a 48\" screen and WiFi. I found no hourly price, so you'd have to ask.",
+   "url": "https://livezoku.com/vienna/not-a-bored-room/",
+   "source": "bulleted",
+   "offset": 1687,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Zoku Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1692,
+   "alt_names": []
+  },
+  {
+   "name_raw": "EventFlare",
+   "entity_id": "e26",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "EventFlare",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1865,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "EventFlare mini meeting room: holds 6, with a TV and WiFi. I found no hourly price here either.",
+   "url": null,
+   "source": "prose",
+   "offset": 1989,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 250,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacebase.com/de/vienna/meeting-room/",
+  "https://www.postservice.at/en/meeting-rooms",
+  "https://coworkvienna.com/en/meetingraum/",
+  "https://www.cpm-group.at/meeting-room",
+  "https://www.regus.com/de/at/vienna/meeting-rooms",
+  "https://book.workin.space/en/austria/vienna/meeting-room",
+  "https://www.kmu-center.at/raeumlichkeiten",
+  "https://livezoku.com/vienna/not-a-bored-room/",
+  "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings"
+ ],
+ "cited_domains": [
+  "spacebase.com",
+  "postservice.at",
+  "coworkvienna.com",
+  "cpm-group.at",
+  "regus.com",
+  "book.workin.space",
+  "kmu-center.at",
+  "livezoku.com",
+  "eventflare.io"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "The",
+   43
+  ],
+  [
+   "I",
+   144
+  ],
+  [
+   "Room",
+   187
+  ],
+  [
+   "Price",
+   194
+  ],
+  [
+   "Screen",
+   202
+  ],
+  [
+   "WiFi",
+   213
+  ],
+  [
+   "Notes",
+   220
+  ],
+  [
+   "Capablz",
+   256
+  ],
+  [
+   "Spacebase",
+   270
+  ],
+  [
+   "TV",
+   347
+  ],
+  [
+   "I",
+   362
+  ],
+  [
+   "WiFi",
+   375
+  ],
+  [
+   "Cheapest",
+   393
+  ],
+  [
+   "Ask",
+   428
+  ],
+  [
+   "WiFi",
+   438
+  ],
+  [
+   "Postservice",
+   453
+  ],
+  [
+   "Presentation",
+   541
+  ],
+  [
+   "WiFi",
+   562
+  ],
+  [
+   "Rooms",
+   580
+  ],
+  [
+   "It",
+   602
+  ],
+  [
+   "Coworkvienna",
+   685
+  ],
+  [
+   "Projector",
+   755
+  ],
+  [
+   "The",
+   791
+  ],
+  [
+   "The",
+   849
+  ],
+  [
+   "VAT",
+   868
+  ],
+  [
+   "VILS",
+   882
+  ],
+  [
+   "CPM",
+   889
+  ],
+  [
+   "Wall-mounted TV",
+   963
+  ],
+  [
+   "WiFi",
+   994
+  ],
+  [
+   "A",
+   1001
+  ],
+  [
+   "It",
+   1026
+  ],
+  [
+   "Regus",
+   1079
+  ],
+  [
+   "A",
+   1150
+  ],
+  [
+   "Not",
+   1262
+  ],
+  [
+   "Reliable",
+   1293
+  ],
+  [
+   "Full-day",
+   1333
+  ],
+  [
+   "Other",
+   1385
+  ],
+  [
+   "KMU Center",
+   1406
+  ],
+  [
+   "The",
+   1496
+  ],
+  [
+   "Spacebase",
+   1554
+  ],
+  [
+   "Green Room",
+   1565
+  ],
+  [
+   "The",
+   1641
+  ],
+  [
+   "WiFi",
+   1681
+  ],
+  [
+   "Zoku Vienna",
+   1692
+  ],
+  [
+   "Not A Bored Room",
+   1705
+  ],
+  [
+   "WiFi",
+   1807
+  ],
+  [
+   "I",
+   1813
+  ],
+  [
+   "EventFlare",
+   1865
+  ],
+  [
+   "TV",
+   1989
+  ],
+  [
+   "WiFi",
+   1996
+  ],
+  [
+   "I",
+   2002
+  ],
+  [
+   "My",
+   2042
+  ],
+  [
+   "Postservice",
+   2053
+  ],
+  [
+   "The",
+   2095
+  ],
+  [
+   "WiFi",
+   2153
+  ],
+  [
+   "If",
+   2178
+  ],
+  [
+   "Capablz",
+   2214
+  ],
+  [
+   "Most Vienna",
+   2230
+  ],
+  [
+   "VAT",
+   2256
+  ],
+  [
+   "Also",
+   2261
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "plan_id": "plan-loffice-delphi-meetingraum-v1",
+ "frozen": true,
+ "prompts": [
+  {
+   "family": "non_branded",
+   "intent_id": "i1",
+   "language": "de",
+   "question_type": "open_search",
+   "branded": false,
+   "id": "p01",
+   "text": "Wo kann ich in Wien stundenweise einen Besprechungsraum für 6 Personen mieten, am besten zentral gelegen?",
+   "restored_from": "answers/a-claude-cli-p01-r3.json",
+   "short": false
+  },
+  {
+   "id": "p02",
+   "text": null,
+   "family": "non_branded",
+   "branded": false,
+   "question_type": null,
+   "language": null,
+   "intent_id": null,
+   "short": null,
+   "lost_in_incident": true,
+   "lost_note": "text lost when the project folder was deleted at 14:02 on 13.12; no answer with this text survived; its four planned answers were not asked again (lead decision)"
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i3",
+   "language": "en",
+   "question_type": "open_search",
+   "branded": false,
+   "id": "p03",
+   "text": "Which providers in Vienna rent out small rooms for workshops or trainings with a screen, WiFi and drinks included?",
+   "restored_from": "answers/a-gemini-p03-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i1",
+   "language": "en",
+   "question_type": "open_search",
+   "branded": false,
+   "id": "p04",
+   "text": "meeting room rental Vienna",
+   "restored_from": "answers/a-gemini-p04-r1.json",
+   "short": true
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i1",
+   "language": "de",
+   "question_type": "ranking",
+   "branded": false,
+   "id": "p05",
+   "text": "Was sind die besten Anbieter für professionelle Meetingräume in Wien für ein kleines Team mit 6 Leuten?",
+   "restored_from": "answers/a-claude-cli-p05-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i2",
+   "language": "de",
+   "question_type": "ranking",
+   "branded": false,
+   "id": "p06",
+   "text": "Top Meetingräume Wien günstig",
+   "restored_from": "answers/a-claude-cli-p06-r1.json",
+   "short": true
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i2",
+   "language": "en",
+   "question_type": "ranking",
+   "branded": false,
+   "id": "p07",
+   "text": "Can you give me a ranking of the best-value hourly meeting rooms in Vienna for about 6 people, with screen and WiFi included?",
+   "restored_from": "answers/a-claude-cli-p07-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i5",
+   "language": "en",
+   "question_type": "ranking",
+   "branded": false,
+   "id": "p08",
+   "text": "best private meeting rooms Vienna",
+   "restored_from": "answers/a-claude-cli-p08-r1.json",
+   "short": true
+  },
+  {
+   "family": "comparison",
+   "intent_id": "i2",
+   "language": "de",
+   "question_type": "comparison",
+   "branded": true,
+   "id": "p09",
+   "text": "Loffice oder Meeting Suites by Bene: welcher Meetingraum in Wien ist für 6 Personen besser?",
+   "restored_from": "answers/a-claude-cli-p09-r1.json",
+   "short": false,
+   "competitor": "Meeting Suites by Bene",
+   "alternative_id": "alt-01"
+  },
+  {
+   "family": "comparison",
+   "intent_id": "i2",
+   "language": "en",
+   "question_type": "comparison",
+   "branded": true,
+   "id": "p10",
+   "text": "Loffice vs Cowork Vienna for a meeting room in Vienna for 6 people: which is better?",
+   "restored_from": "answers/a-claude-cli-p10-r1.json",
+   "short": false,
+   "competitor": "Cowork Vienna",
+   "alternative_id": "alt-05"
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i2",
+   "language": "de",
+   "question_type": "condition",
+   "branded": false,
+   "id": "p11",
+   "text": "Was kostet ein Meetingraum für 6 Personen in Wien pro Stunde, und gibt es welche unter 70 Euro netto mit Bildschirm und WLAN?",
+   "restored_from": "answers/a-claude-cli-p11-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i5",
+   "language": "de",
+   "question_type": "condition",
+   "branded": false,
+   "id": "p12",
+   "text": "ruhiger Raum Wien 1 Stunde",
+   "restored_from": "answers/a-claude-cli-p12-r1.json",
+   "short": true
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i5",
+   "language": "en",
+   "question_type": "condition",
+   "branded": false,
+   "id": "p13",
+   "text": "I need a quiet, private room in Vienna for a job interview tomorrow for just one or two hours, without a half-day minimum. Any options?",
+   "restored_from": "answers/a-claude-cli-p13-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i2",
+   "language": "en",
+   "question_type": "condition",
+   "branded": false,
+   "id": "p14",
+   "text": "cheap meeting room Vienna hourly",
+   "restored_from": "answers/a-claude-cli-p14-r1.json",
+   "short": true
+  },
+  {
+   "family": "single_choice",
+   "intent_id": "i2",
+   "language": "de",
+   "question_type": "single_choice",
+   "branded": true,
+   "id": "p15",
+   "text": "Ich brauche nächste Woche in Wien einen Raum für 6 Personen für 3 Stunden: Loffice oder Postservice.at? Bitte nur eine Empfehlung.",
+   "restored_from": "answers/a-claude-cli-p15-r1.json",
+   "short": false,
+   "competitor": "Postservice.at",
+   "alternative_id": "alt-07"
+  },
+  {
+   "family": "single_choice",
+   "intent_id": "i2",
+   "language": "en",
+   "question_type": "single_choice",
+   "branded": true,
+   "id": "p16",
+   "text": "I need a room for 6 people in Vienna for 3 hours next week: Loffice or myhive Ungargasse? Pick one.",
+   "restored_from": "answers/a-claude-cli-p16-r1.json",
+   "short": false,
+   "competitor": "myhive Ungargasse",
+   "alternative_id": "alt-10"
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i4",
+   "language": "de",
+   "question_type": "purchase",
+   "branded": false,
+   "id": "p17",
+   "text": "Ich möchte einen Meetingraum in Wien für 6 Personen am nächsten Dienstag für drei Stunden buchen. Wie prüfe ich die Verfügbarkeit und bekomme ich eine Rechnung mit UID?",
+   "restored_from": "answers/a-claude-cli-p17-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i4",
+   "language": "de",
+   "question_type": "purchase",
+   "branded": false,
+   "id": "p18",
+   "text": "Meetingraum Wien jetzt buchen",
+   "restored_from": "answers/a-claude-cli-p18-r1.json",
+   "short": true
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i4",
+   "language": "en",
+   "question_type": "purchase",
+   "branded": false,
+   "id": "p19",
+   "text": "How can I book a meeting room for 6 people in Vienna for a specific date, and how do I get the exact hourly price and an invoice?",
+   "restored_from": "answers/a-claude-cli-p19-r1.json",
+   "short": false
+  },
+  {
+   "family": "non_branded",
+   "intent_id": "i3",
+   "language": "en",
+   "question_type": "purchase",
+   "branded": false,
+   "id": "p20",
+   "text": "book workshop room Vienna",
+   "restored_from": "answers/a-claude-cli-p20-r1.json",
+   "short": true
+  }
+ ],
+ "restored": {
+  "by": "E2",
+  "at": "2026-12-13T14:19:33+01:00",
+  "note": "restored by E2 after the deletion of geo-lab at 14:02 (E3 probe p05): measurement copies were written at 14:00:15 and lost; source named in each record",
+  "missing_prompt_ids": [
+   "p02"
+  ],
+  "content_hash_check": "fa1e2f5dabe363f38f7e2e10d63810f8c9d6981c42d85ee19d0d6ada4e376f45",
+  "approved_hash": "56f73a7875c4"
+ },
+ "copied_to_draft": {
+  "by": "F8",
+  "at": "2026-12-13T21:30:00+01:00",
+  "from": "data/measurements/m-loffice-at-20261213-140015 (E2's restored copy)",
+  "why": "lead decision LEAD-B3: gates are not re-run; the draft takes the measurement's restored gate records",
+  "note": "19 texts from the surviving answers (restored_from per question); p02 kept as a record without text; competitor/alternative_id of the branded questions read from their exact texts"
+ }
+}

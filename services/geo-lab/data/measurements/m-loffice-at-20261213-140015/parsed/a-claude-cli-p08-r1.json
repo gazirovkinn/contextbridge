@@ -1,0 +1,333 @@
+{
+ "answer_id": "a-claude-cli-p08-r1",
+ "prompt_id": "p08",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Hubble: Lists 5 rooms across 3 Vienna locations, at roughly $30–80 per hour.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 777,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alliance Virtual Offices",
+   "entity_id": "e34",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Alliance Virtual Offices: Has rooms at Wien Mitte Business Center and on Gertrude-Fröhlich-Sandner-Straße. Pricing is by inquiry only.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 860,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business Center",
+   "entity_id": "e269",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Wien Mitte Business Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 916,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "LiquidSpace: A marketplace for booking rooms. The results didn't show prices.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1001,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IntercityHotel Wien",
+   "entity_id": "e49",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "IntercityHotel Wien: Hotel meeting and event rooms, which suit larger or more formal gatherings.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1085,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "For a cheap, simple booking, use Regus or Spaces.",
+   "url": null,
+   "source": "prose",
+   "offset": 1242,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Both list about 18 locations in Vienna, including Neubau and Favoriten, with rooms from about €29 per hour.",
+   "url": null,
+   "source": "prose",
+   "offset": 242,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Favoriten",
+   "entity_id": "e38",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Both list about 18 locations in Vienna, including Neubau and Favoriten, with rooms from about €29 per hour.",
+   "url": null,
+   "source": "prose",
+   "offset": 253,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Zoku Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 547,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 777,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://hubblehq.com/en-us/meeting-rooms/vienna",
+  "https://www.alliancevirtualoffices.com/at/vienna-meeting-room",
+  "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+  "https://hrewards.com/en/intercityhotel-wien/meeting-event"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "livezoku.com",
+  "hubblehq.com",
+  "alliancevirtualoffices.com",
+  "liquidspace.com",
+  "hrewards.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "Vienna",
+   55
+  ],
+  [
+   "I",
+   63
+  ],
+  [
+   "Best",
+   149
+  ],
+  [
+   "Regus",
+   171
+  ],
+  [
+   "Spaces",
+   181
+  ],
+  [
+   "Both",
+   192
+  ],
+  [
+   "Vienna",
+   224
+  ],
+  [
+   "Neubau",
+   242
+  ],
+  [
+   "Favoriten",
+   253
+  ],
+  [
+   "You",
+   302
+  ],
+  [
+   "Regus",
+   350
+  ],
+  [
+   "The",
+   443
+  ],
+  [
+   "Most",
+   529
+  ],
+  [
+   "Zoku Vienna",
+   547
+  ],
+  [
+   "Not",
+   561
+  ],
+  [
+   "Bored Room",
+   567
+  ],
+  [
+   "It",
+   584
+  ],
+  [
+   "A",
+   677
+  ],
+  [
+   "Other",
+   761
+  ],
+  [
+   "Hubble",
+   781
+  ],
+  [
+   "Lists",
+   791
+  ],
+  [
+   "Vienna",
+   814
+  ],
+  [
+   "Alliance Virtual Offices",
+   864
+  ],
+  [
+   "Has",
+   892
+  ],
+  [
+   "Wien Mitte Business Center",
+   905
+  ],
+  [
+   "Gertrude-Fröhlich-Sandner-Straße",
+   939
+  ],
+  [
+   "Pricing",
+   973
+  ],
+  [
+   "LiquidSpace",
+   1005
+  ],
+  [
+   "A",
+   1020
+  ],
+  [
+   "The",
+   1053
+  ],
+  [
+   "IntercityHotel Wien",
+   1089
+  ],
+  [
+   "Hotel",
+   1112
+  ],
+  [
+   "Which",
+   1191
+  ],
+  [
+   "For",
+   1209
+  ],
+  [
+   "Regus",
+   1242
+  ],
+  [
+   "Spaces",
+   1251
+  ],
+  [
+   "For",
+   1261
+  ],
+  [
+   "Zoku",
+   1317
+  ],
+  [
+   "For",
+   1325
+  ],
+  [
+   "Alliance",
+   1361
+  ],
+  [
+   "Wien Mitte",
+   1373
+  ],
+  [
+   "If",
+   1386
+  ],
+  [
+   "I",
+   1454
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

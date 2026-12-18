@@ -1,0 +1,49 @@
+{
+ "answer_id": "a-claude-cli-p17-r1",
+ "attempt_id": "a-claude-cli-p17-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p17",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:12:06+00:00",
+ "seconds": 13.95,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich möchte einen Meetingraum in Wien für 6 Personen am nächsten Dienstag für drei Stunden buchen. Wie prüfe ich die Verfügbarkeit und bekomme ich eine Rechnung mit UID?",
+ "raw_text": "**Datum:** Heute ist Sonntag, der 13.12.2026. „Nächster Dienstag“ ist also der **15.12.2026**. Ich habe nicht live gesucht, daher ist das hier der allgemeine Ablauf und keine Prüfung eines bestimmten Anbieters.\n\n## Verfügbarkeit prüfen\n1. **Anbieter wählen.** In Wien bieten das z. B. Regus, Spaces, WeWork, Talent Garden, Coworking-Spaces und Hotels mit Tagungsräumen an. Bei Google Maps oder auf den Anbieterseiten findest du sie mit „Meetingraum Wien 6 Personen“.\n2. **Online-Buchungstool nutzen.** Gib Datum (15.12.), Zeit (z. B. 10:00–13:00), Personenzahl (6) und Bezirk ein. Die meisten Anbieter zeigen Echtzeit-Verfügbarkeit und Preis sofort an.\n3. **Bei kleinen Anbietern anrufen oder mailen.** Schreib kurz: „Raum für 6 Personen, Di 15.12., 3 Stunden, Beamer/Whiteboard nötig?“ Frag auch nach Mindestbuchungsdauer, Stornofristen und Extras wie Catering.\n4. **Kurzfristig buchen.** Bei einem Termin in 2 Tagen lohnt es sich, bei 2–3 Anbietern parallel anzufragen. Vorweihnachtliche Dienstage sind oft gut ausgelastet.\n\n## Rechnung mit UID\nJa, das ist in Österreich üblich, aber du solltest es **vor der Buchung** angeben:\n- **Deine UID angeben.** Trag sie bei der Buchung im Firmenfeld ein oder schreib sie in die Anfrage, z. B. ATU12345678. Nachträglich ändern geht oft nicht.\n- **Firmenname und Adresse** müssen genau mit deinem Unternehmen übereinstimmen.\n- **Rechtliche Mindestangaben (§ 11 UStG):**\n  - Bis 400 € brutto reicht eine Kleinbetragsrechnung ohne UID.\n  - Über 400 € muss die **UID des Anbieters** auf der Rechnung stehen, damit du die Vorsteuer abziehen kannst.\n  - Über 10.000 € muss auch **deine UID** darauf stehen.\n- **Preis prüfen.** Bei B2B-Buchungen werden oft Nettopreise angezeigt. In Österreich kommen 20 % USt. dazu.\n- **Rechnung anfordern.** Frag, ob du sie per E-Mail als PDF bekommst und ob bei Online-Zahlung automatisch eine Rechnung erstellt wird.\n\nSoll ich konkrete Anbieter und Preise für einen bestimmten Wiener Bezirk heraussuchen? Dann bräuchte ich noch die gewünschte Uhrzeit und deinen Bezirk.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 1961,
+  "output_tokens": 1558,
+  "cost_usd": 0.0195239
+ },
+ "engine_meta": {
+  "web_search": false,
+  "web_search_available": true,
+  "search_queries": [],
+  "search_result_urls": [],
+  "tool_uses": [],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 1,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": false,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

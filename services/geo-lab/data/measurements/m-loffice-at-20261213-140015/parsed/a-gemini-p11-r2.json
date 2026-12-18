@@ -1,0 +1,874 @@
+{
+ "answer_id": "a-gemini-p11-r2",
+ "prompt_id": "p11",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Widelake Bakery Coworking",
+   "entity_id": "e274",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Widelake Bakery Coworking (1140 Wien, Breitenseer Straße)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 646,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna (1070 Wien, Lindengasse)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 885,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 919,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 973,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Owl",
+   "entity_id": "e217",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Meeting Owl",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1233,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Climate Lab",
+   "entity_id": "e275",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Climate Lab (1090 Wien, Spittelauer Lände)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1308,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus & Spaces",
+   "entity_id": "e16",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Regus & Spaces (diverse Standorte in Wien, z. B. Innenstadt, Hauptbahnhof, Randbezirke)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1603,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1733,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice Wien",
+   "entity_id": "e1",
+   "position": 9,
+   "is_offer": true,
+   "snippet": "*(Grenzfall genau auf dem Budget: Loffice Wien in 1070 Wien bietet den Raum „Venus“ für bis zu 10 Personen inkl. Beamer/Screen und Highspeed-WLAN für 70 € netto / Std. an.)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2164,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2211,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Postservice.at",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2329,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vergleichsplattformen",
+   "entity_id": "e276",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Vergleichsplattformen: Über Seatsmatch.at, Workin.space, Spacebase oder JustRoom kannst du direkt nach „6 Personen“, gewünschtem Bezirk, „Bildschirm/TV“ und Stundenpreis filtern.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2648,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2721,
+   "alt_names": []
+  },
+  {
+   "name_raw": "JustRoom",
+   "entity_id": "e10",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Vergleichsplattformen: Über Seatsmatch.at, Workin.space, Spacebase oder JustRoom kannst du direkt nach „6 Personen“, gewünschtem Bezirk, „Bildschirm/TV“ und Stundenpreis filtern.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2738,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2819,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mindestbuchung & Pauschalen",
+   "entity_id": "e277",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Mindestbuchung & Pauschalen: Viele Anbieter verlangen eine Mindestdauer (oft 1–3 Stunden). Ab 3–4 Stunden lohnt sich meist der Blick auf Halbtagespauschalen, da diese heruntergerechnet oft günstiger s",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2849,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mindestdauer",
+   "entity_id": "e167",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Mindestdauer",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2914,
+   "alt_names": []
+  },
+  {
+   "name_raw": "6 Personen in Wien",
+   "entity_id": "e278",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Ein Meetingraum für 6 Personen in Wien kostet stundenweise im Durchschnitt meist zwischen 25 € und 57 € netto pro Stunde (zzgl. 20 % USt.). Je nach Bezirk und Standard reicht die Spanne von ca. 25 € n",
+   "url": null,
+   "source": "prose",
+   "offset": 20,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 229,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 437,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 646,
+ "offer_position": 9,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ein Meetingraum",
+   0
+  ],
+  [
+   "Personen",
+   24
+  ],
+  [
+   "Wien",
+   36
+  ],
+  [
+   "Durchschnitt",
+   66
+  ],
+  [
+   "Stunde",
+   120
+  ],
+  [
+   "USt",
+   141
+  ],
+  [
+   "Je",
+   148
+  ],
+  [
+   "Bezirk",
+   156
+  ],
+  [
+   "Standard",
+   167
+  ],
+  [
+   "Spanne",
+   187
+  ],
+  [
+   "Coworking",
+   229
+  ],
+  [
+   "Business-Räume",
+   245
+  ],
+  [
+   "Ausstattung",
+   303
+  ],
+  [
+   "Innenstadt-Toplagen",
+   329
+  ],
+  [
+   "Graben",
+   363
+  ],
+  [
+   "Ja",
+   375
+  ],
+  [
+   "Optionen",
+   398
+  ],
+  [
+   "Bildschirm",
+   437
+  ],
+  [
+   "WLAN",
+   452
+  ],
+  [
+   "Bei",
+   460
+  ],
+  [
+   "Coworking-Spaces",
+   476
+  ],
+  [
+   "Business-Centern",
+   497
+  ],
+  [
+   "Grundausstattung",
+   527
+  ],
+  [
+   "Standardpreis",
+   548
+  ],
+  [
+   "Konkrete Beispiele",
+   578
+  ],
+  [
+   "Std",
+   614
+  ],
+  [
+   "Bildschirm & WLAN",
+   626
+  ],
+  [
+   "Widelake Bakery Coworking",
+   650
+  ],
+  [
+   "Wien",
+   682
+  ],
+  [
+   "Breitenseer Straße",
+   688
+  ],
+  [
+   "Preis",
+   716
+  ],
+  [
+   "Std",
+   744
+  ],
+  [
+   "Kapazität",
+   757
+  ],
+  [
+   "Personen",
+   779
+  ],
+  [
+   "Ausstattung",
+   794
+  ],
+  [
+   "Präsentationsbildschirm",
+   809
+  ],
+  [
+   "WLAN",
+   834
+  ],
+  [
+   "Whiteboard",
+   840
+  ],
+  [
+   "Flipchart",
+   852
+  ],
+  [
+   "Kaffee & Tee",
+   869
+  ],
+  [
+   "Impact Hub Vienna",
+   889
+  ],
+  [
+   "Wien",
+   913
+  ],
+  [
+   "Lindengasse",
+   919
+  ],
+  [
+   "Preis",
+   940
+  ],
+  [
+   "Std",
+   964
+  ],
+  [
+   "The Aquarium",
+   973
+  ],
+  [
+   "Personen",
+   995
+  ],
+  [
+   "Std",
+   1025
+  ],
+  [
+   "The Lounge",
+   1034
+  ],
+  [
+   "Personen",
+   1054
+  ],
+  [
+   "Ausstattung",
+   1070
+  ],
+  [
+   "Großbildschirm",
+   1085
+  ],
+  [
+   "Glasfaser-WLAN",
+   1117
+  ],
+  [
+   "Whiteboard",
+   1133
+  ],
+  [
+   "Flipchart",
+   1145
+  ],
+  [
+   "Moderationsmaterial",
+   1156
+  ],
+  [
+   "Wasser",
+   1180
+  ],
+  [
+   "Konferenzkamera-System",
+   1210
+  ],
+  [
+   "Meeting Owl",
+   1233
+  ],
+  [
+   "Std",
+   1258
+  ],
+  [
+   "Für Mitglieder",
+   1266
+  ],
+  [
+   "NGOs",
+   1285
+  ],
+  [
+   "Rabatte",
+   1298
+  ],
+  [
+   "Climate Lab",
+   1312
+  ],
+  [
+   "Wien",
+   1330
+  ],
+  [
+   "Spittelauer Lände",
+   1336
+  ],
+  [
+   "Preis",
+   1363
+  ],
+  [
+   "Std",
+   1391
+  ],
+  [
+   "B",
+   1402
+  ],
+  [
+   "Räume",
+   1405
+  ],
+  [
+   "Leuven",
+   1412
+  ],
+  [
+   "Sonderborg",
+   1426
+  ],
+  [
+   "Personen",
+   1452
+  ],
+  [
+   "Ausstattung",
+   1468
+  ],
+  [
+   "Großbildschirm",
+   1483
+  ],
+  [
+   "Media-Wall",
+   1499
+  ],
+  [
+   "Glasfaser-WLAN",
+   1512
+  ],
+  [
+   "Wasser",
+   1531
+  ],
+  [
+   "Konferenzkamera-System",
+   1561
+  ],
+  [
+   "Std",
+   1594
+  ],
+  [
+   "Regus & Spaces",
+   1607
+  ],
+  [
+   "Standorte",
+   1631
+  ],
+  [
+   "Wien",
+   1644
+  ],
+  [
+   "B",
+   1653
+  ],
+  [
+   "Innenstadt",
+   1656
+  ],
+  [
+   "Hauptbahnhof",
+   1668
+  ],
+  [
+   "Randbezirke",
+   1682
+  ],
+  [
+   "Preis",
+   1703
+  ],
+  [
+   "Je",
+   1712
+  ],
+  [
+   "Standort",
+   1720
+  ],
+  [
+   "Raumgröße",
+   1733
+  ],
+  [
+   "Std",
+   1772
+  ],
+  [
+   "Randlagen",
+   1780
+  ],
+  [
+   "Center",
+   1804
+  ],
+  [
+   "Std",
+   1839
+  ],
+  [
+   "Lagen",
+   1861
+  ],
+  [
+   "Einstiegspreise",
+   1868
+  ],
+  [
+   "Std",
+   1910
+  ],
+  [
+   "Ausstattung",
+   1923
+  ],
+  [
+   "Business-WLAN",
+   1938
+  ],
+  [
+   "Präsentationsbildschirm",
+   1977
+  ],
+  [
+   "Beamer",
+   2006
+  ],
+  [
+   "Räumen",
+   2036
+  ],
+  [
+   "Standardausstattung",
+   2047
+  ],
+  [
+   "Raumprofil",
+   2084
+  ],
+  [
+   "Buchung",
+   2099
+  ],
+  [
+   "Grenzfall",
+   2132
+  ],
+  [
+   "Budget",
+   2156
+  ],
+  [
+   "Loffice Wien",
+   2166
+  ],
+  [
+   "Wien",
+   2189
+  ],
+  [
+   "Raum",
+   2205
+  ],
+  [
+   "Venus",
+   2211
+  ],
+  [
+   "Personen",
+   2232
+  ],
+  [
+   "Beamer",
+   2247
+  ],
+  [
+   "Screen",
+   2254
+  ],
+  [
+   "Highspeed-WLAN",
+   2265
+  ],
+  [
+   "Std",
+   2299
+  ],
+  [
+   "Hinweis",
+   2316
+  ],
+  [
+   "Postservice.at",
+   2329
+  ],
+  [
+   "Wien",
+   2354
+  ],
+  [
+   "Mit",
+   2360
+  ],
+  [
+   "Std",
+   2382
+  ],
+  [
+   "Personen",
+   2397
+  ],
+  [
+   "WLAN",
+   2412
+  ],
+  [
+   "Kaffee",
+   2421
+  ],
+  [
+   "Website",
+   2483
+  ],
+  [
+   "Whiteboard",
+   2499
+  ],
+  [
+   "Standard",
+   2523
+  ],
+  [
+   "Meetingraum",
+   2535
+  ],
+  [
+   "Bildschirm",
+   2561
+  ],
+  [
+   "Tipps",
+   2620
+  ],
+  [
+   "Suche",
+   2630
+  ],
+  [
+   "Buchung",
+   2640
+  ],
+  [
+   "Vergleichsplattformen",
+   2652
+  ],
+  [
+   "Über",
+   2677
+  ],
+  [
+   "Seatsmatch.at",
+   2684
+  ],
+  [
+   "Workin.space",
+   2703
+  ],
+  [
+   "Spacebase",
+   2721
+  ],
+  [
+   "JustRoom",
+   2740
+  ],
+  [
+   "Personen",
+   2776
+  ],
+  [
+   "Bezirk",
+   2799
+  ],
+  [
+   "Bildschirm",
+   2808
+  ],
+  [
+   "TV",
+   2819
+  ],
+  [
+   "Stundenpreis",
+   2827
+  ],
+  [
+   "Mindestbuchung & Pauschalen",
+   2853
+  ],
+  [
+   "Viele Anbieter",
+   2884
+  ],
+  [
+   "Mindestdauer",
+   2914
+  ],
+  [
+   "Stunden",
+   2936
+  ],
+  [
+   "Ab",
+   2946
+  ],
+  [
+   "Stunden",
+   2953
+  ],
+  [
+   "Blick",
+   2982
+  ],
+  [
+   "Halbtagespauschalen",
+   2994
+  ],
+  [
+   "Stundentarif",
+   3071
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

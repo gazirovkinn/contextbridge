@@ -1,0 +1,137 @@
+{
+ "prompts": [
+  {
+   "id": "p01",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Wo kann ich in Wien tageweise einen Schreibtisch in einem Coworking Space mieten? Bin Freelancerin und will nur an 2-3 Tagen pro Woche raus aus dem Home Office, möglichst nahe an einer U-Bahn.",
+   "constraints": [
+    "place: Wien, nahe U-Bahn",
+    "time: 2-3 Tage pro Woche, ohne Monatsvertrag"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p02",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Was kostet ein Hot Desk pro Tag in Wien und was ist da meistens dabei? Mein Budget wären so 15 bis 30 Euro.",
+   "constraints": [
+    "budget: EUR 15 bis 30 pro Tag",
+    "features: Wi-Fi, Kaffee inklusive"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p03",
+   "intent_id": "i2",
+   "family": "non_branded",
+   "language": "de",
+   "text": "Ich arbeite ca. 6 Tage im Monat außerhalb von zuhause. Zahlt sich da ein 10er-Block im Coworking in Wien aus oder ist ein fixer Schreibtisch im Monat besser? Mehr als 300 Euro im Monat will ich nicht ausgeben.",
+   "constraints": [
+    "budget: unter EUR 300 pro Monat",
+    "time: ca. 6 Tage pro Monat, kein langer Vertrag"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p04",
+   "intent_id": "i4",
+   "family": "non_branded",
+   "language": "en",
+   "text": "I'm visiting Vienna with a colleague for 3 days. Looking for a coworking space with day desks and a meeting room for 3 people that we can book by the hour, ideally near the main station. Need an invoice with VAT.",
+   "constraints": [
+    "features: meeting room for 3 people, invoice with VAT",
+    "place: Vienna, near main station",
+    "time: 3 consecutive days"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p05",
+   "intent_id": "i3",
+   "family": "non_branded",
+   "language": "en",
+   "text": "how do I book a day pass at a coworking space in Vienna for next Tuesday, under 30 euros",
+   "constraints": [
+    "budget: under EUR 30 per day",
+    "time: booking for next working day"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p06",
+   "intent_id": "i1",
+   "family": "non_branded",
+   "language": "en",
+   "text": "I'm a freelancer in Vienna and working from home is getting lonely. Which coworking spaces let me pay only for the days I actually come, with no long-term contract? I'd like fast Wi-Fi and a quiet atmosphere.",
+   "constraints": [
+    "time: no long-term contract, pay per day used",
+    "features: fast Wi-Fi, quiet atmosphere"
+   ],
+   "competitor": null,
+   "source": "llm"
+  },
+  {
+   "id": "p07",
+   "intent_id": "i3",
+   "family": "comparison",
+   "language": "de",
+   "text": "Rochuspark oder Impact Hub Vienna: wo ist ein Tagesarbeitsplatz in Wien günstiger und flexibler zu buchen?",
+   "constraints": [
+    "budget: ca. EUR 15 bis 30 pro Tag",
+    "features: flexible Buchung"
+   ],
+   "competitor": "Impact Hub Vienna",
+   "source": "llm"
+  },
+  {
+   "id": "p08",
+   "intent_id": "i3",
+   "family": "brand_probe",
+   "language": "de",
+   "text": "Was ist Rochuspark (rochuspark.at) in Wien, was kostet dort ein Tagesarbeitsplatz und wie sind die Öffnungszeiten?",
+   "constraints": [
+    "budget: Tagespreis",
+    "time: Öffnungszeiten"
+   ],
+   "competitor": null,
+   "source": "llm"
+  }
+ ],
+ "generated_by": "llm",
+ "frozen": true,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "counts": {
+  "non_branded": {
+   "de": 3,
+   "en": 3
+  },
+  "comparison": {
+   "de": 1,
+   "en": 0
+  },
+  "brand_probe": {
+   "de": 1,
+   "en": 0
+  }
+ },
+ "competitors_used": [
+  "Impact Hub Vienna",
+  "Sektor5",
+  "Coworking Wien"
+ ],
+ "competitors_note": "model-proposed, not verified",
+ "rejected": [],
+ "problems": {}
+}

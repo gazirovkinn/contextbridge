@@ -1,0 +1,547 @@
+{
+ "answer_id": "a-gemini-p19-r1",
+ "prompt_id": "p19",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Marketplace Aggregators",
+   "entity_id": "e301",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Marketplace Aggregators (compare multiple venues & styles):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 363,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Spacebase (spacebase.com) – Filter by Vienna, 6+ people, and your exact date/hours to compare coworking spaces, hotels, and boutique studios side by side.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 431,
+   "alt_names": []
+  },
+  {
+   "name_raw": "JustRoom",
+   "entity_id": "e10",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "JustRoom (justroom.at) – Austrian-focused directory for comparing meeting rooms across Vienna districts.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 608,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Major Flexible Workspace Chains",
+   "entity_id": "e302",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Major Flexible Workspace Chains (instant online booking):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 721,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Regus / Spaces (regus.com, spacesworks.com) – Multiple central Vienna locations (e.g., Innere Stadt, Schottenring, Mariahilfer Straße, Hauptbahnhof/Icon). You select the date, time window, and 6-perso",
+   "url": null,
+   "source": "bulleted",
+   "offset": 787,
+   "alt_names": [
+    "Spaces",
+    "Spaces:"
+   ]
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Innere Stadt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 884,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 898,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Mariahilfer Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 912,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Local Vienna Coworking & Business Centers",
+   "entity_id": "e303",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Local Vienna Coworking & Business Centers:",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1041,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1125,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Get the Exact Hourly Price for Your",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1455,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enter",
+   "entity_id": "e151",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Enter",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1635,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Download the Invoice",
+   "entity_id": "e304",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Download the Invoice:",
+   "url": null,
+   "source": "numbered",
+   "offset": 2912,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3511,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilf",
+   "entity_id": "e305",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "If you share your target date, start/end time, preferred Vienna district (e.g., 1st District, near Hauptbahnhof, Mariahilf), and whether you need video-conferencing or catering, I can help narrow down",
+   "url": null,
+   "source": "prose",
+   "offset": 3540,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 363,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "To",
+   0
+  ],
+  [
+   "Vienna",
+   41
+  ],
+  [
+   "Choose Where",
+   176
+  ],
+  [
+   "Book",
+   192
+  ],
+  [
+   "Online Portals",
+   198
+  ],
+  [
+   "Live Pricing",
+   218
+  ],
+  [
+   "Using",
+   232
+  ],
+  [
+   "Marketplace Aggregators",
+   367
+  ],
+  [
+   "Spacebase",
+   435
+  ],
+  [
+   "Filter",
+   467
+  ],
+  [
+   "Vienna",
+   479
+  ],
+  [
+   "JustRoom",
+   612
+  ],
+  [
+   "Austrian-focused",
+   641
+  ],
+  [
+   "Vienna",
+   703
+  ],
+  [
+   "Major Flexible Workspace Chains",
+   725
+  ],
+  [
+   "Regus",
+   791
+  ],
+  [
+   "Spaces",
+   799
+  ],
+  [
+   "Multiple",
+   843
+  ],
+  [
+   "Vienna",
+   860
+  ],
+  [
+   "Innere Stadt",
+   884
+  ],
+  [
+   "Schottenring",
+   898
+  ],
+  [
+   "Mariahilfer Straße",
+   912
+  ],
+  [
+   "Hauptbahnhof",
+   932
+  ],
+  [
+   "Icon",
+   945
+  ],
+  [
+   "You",
+   952
+  ],
+  [
+   "Local Vienna Coworking & Business Centers",
+   1045
+  ],
+  [
+   "Co-Work Vienna",
+   1125
+  ],
+  [
+   "Often",
+   1165
+  ],
+  [
+   "For",
+   1268
+  ],
+  [
+   "Vienna",
+   1303
+  ],
+  [
+   "Austrian VAT",
+   1361
+  ],
+  [
+   "How",
+   1434
+  ],
+  [
+   "Get the Exact Hourly Price for Your",
+   1441
+  ],
+  [
+   "Date\nHourly",
+   1477
+  ],
+  [
+   "VAT",
+   1565
+  ],
+  [
+   "To",
+   1578
+  ],
+  [
+   "Enter",
+   1635
+  ],
+  [
+   "Verify Net",
+   1779
+  ],
+  [
+   "Gross",
+   1794
+  ],
+  [
+   "VAT",
+   1801
+  ],
+  [
+   "Business",
+   1809
+  ],
+  [
+   "Austrian VAT",
+   1861
+  ],
+  [
+   "Check",
+   1910
+  ],
+  [
+   "Confirm",
+   1948
+  ],
+  [
+   "HDMI",
+   2006
+  ],
+  [
+   "Watch",
+   2122
+  ],
+  [
+   "Instant Book",
+   2133
+  ],
+  [
+   "Request",
+   2152
+  ],
+  [
+   "Instant-book",
+   2164
+  ],
+  [
+   "How",
+   2324
+  ],
+  [
+   "Get",
+   2331
+  ],
+  [
+   "Proper Business Invoice\nMost",
+   2337
+  ],
+  [
+   "Vienna",
+   2395
+  ],
+  [
+   "PDF",
+   2430
+  ],
+  [
+   "Add Company & Tax Info Before",
+   2530
+  ],
+  [
+   "Checkout",
+   2560
+  ],
+  [
+   "In",
+   2572
+  ],
+  [
+   "Legal",
+   2633
+  ],
+  [
+   "Your",
+   2677
+  ],
+  [
+   "UID",
+   2684
+  ],
+  [
+   "EU VAT",
+   2690
+  ],
+  [
+   "VAT-registered",
+   2736
+  ],
+  [
+   "EU",
+   2758
+  ],
+  [
+   "Austria",
+   2769
+  ],
+  [
+   "Austria for VAT",
+   2813
+  ],
+  [
+   "Any",
+   2845
+  ],
+  [
+   "PO",
+   2858
+  ],
+  [
+   "Download the Invoice",
+   2917
+  ],
+  [
+   "Spacebase",
+   2948
+  ],
+  [
+   "Automatically",
+   2961
+  ],
+  [
+   "PDF",
+   2984
+  ],
+  [
+   "Bookings",
+   3061
+  ],
+  [
+   "Requests",
+   3072
+  ],
+  [
+   "Regus",
+   3109
+  ],
+  [
+   "Spaces",
+   3117
+  ],
+  [
+   "Available",
+   3127
+  ],
+  [
+   "Direct",
+   3210
+  ],
+  [
+   "Send",
+   3233
+  ],
+  [
+   "Austrian-compliant B2B",
+   3241
+  ],
+  [
+   "Next Step\nIf",
+   3405
+  ],
+  [
+   "Vienna",
+   3482
+  ],
+  [
+   "District",
+   3511
+  ],
+  [
+   "Hauptbahnhof",
+   3526
+  ],
+  [
+   "Mariahilf",
+   3540
+  ],
+  [
+   "I",
+   3609
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

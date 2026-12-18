@@ -1,0 +1,1062 @@
+{
+ "answer_id": "a-gemini-p06-r2",
+ "prompt_id": "p06",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(1070 Wien, Lindengasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 270,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 307,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Pod",
+   "entity_id": "e82",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "The Pod",
+   "url": null,
+   "source": "known_entity",
+   "offset": 337,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 405,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Postservice.at *(1010 Wien, Seitenstettengasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 645,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Cowork Vienna *(Nähe Naschmarkt)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 904,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Nähe Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 931,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spaces *(mehrere Standorte, z. B. Innere Stadt, Landstraße)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1225,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Innere Stadt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1265,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Landstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1279,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Codos Office",
+   "entity_id": "e205",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Codos Office *(1010 Wien, Annagasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1416,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Das Packhaus *(1030 Wien, Marxergasse / Seidlgasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1603,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Praxiskreis",
+   "entity_id": "e206",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Praxiskreis *(1060 & 1090 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1912,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wiener Hilfswerk",
+   "entity_id": "e207",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Wiener Hilfswerk *(verschiedene Standorte)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2171,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kolping Wien Zentral",
+   "entity_id": "e208",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Kolping Wien Zentral *(1060 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2447,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zentrale Lage",
+   "entity_id": "e96",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Zentrale Lage",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2608,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Spacebase & Workin.space / MatchOffice.at: Direkter Preis- und Ausstattungsvergleich nach Bezirk und Personenanzahl in Wien.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2717,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Workin.space",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2737,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Shareonimo.at",
+   "entity_id": "e13",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Shareonimo.at / imGrätzl.at: Private und Vereinsräume (oft in Außenbezirken wie 1220 Wien) lassen sich hier teilweise schon ab ca. 100 €/Tag finden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2852,
+   "alt_names": [
+    "imGrätzl.at:"
+   ]
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3084,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik & Kaffee",
+   "entity_id": "e209",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Technik & Kaffee: Klären Sie vorab, ob Beamer/Screen, Flipchart, Kaffee/Wasser und Endreinigung inkludiert sind oder extra verrechnet werden.",
+   "url": null,
+   "source": "numbered",
+   "offset": 3127,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Randzeiten",
+   "entity_id": "e210",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Randzeiten: Buchungen am Abend (nach 18:00 Uhr) oder am Wochenende haben bei manchen Anbietern kleine Zuschläge.",
+   "url": null,
+   "source": "numbered",
+   "offset": 3276,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3459,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 270,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Hier",
+   0
+  ],
+  [
+   "Übersicht",
+   14
+  ],
+  [
+   "Meeting",
+   50
+  ],
+  [
+   "Seminarräume",
+   63
+  ],
+  [
+   "Wien",
+   79
+  ],
+  [
+   "Stand",
+   85
+  ],
+  [
+   "Online-Angaben der Anbieter",
+   96
+  ],
+  [
+   "Tarife",
+   137
+  ],
+  [
+   "Österreich",
+   152
+  ],
+  [
+   "USt",
+   188
+  ],
+  [
+   "Top-Anbieter",
+   220
+  ],
+  [
+   "Meetings",
+   244
+  ],
+  [
+   "Personen",
+   259
+  ],
+  [
+   "Impact Hub Vienna",
+   274
+  ],
+  [
+   "Wien",
+   301
+  ],
+  [
+   "Lindengasse",
+   307
+  ],
+  [
+   "Preis",
+   327
+  ],
+  [
+   "The Pod",
+   337
+  ],
+  [
+   "Personen",
+   353
+  ],
+  [
+   "Std",
+   377
+  ],
+  [
+   "Tag",
+   397
+  ],
+  [
+   "The Aquarium",
+   405
+  ],
+  [
+   "The Lounge",
+   420
+  ],
+  [
+   "Personen",
+   440
+  ],
+  [
+   "Std",
+   464
+  ],
+  [
+   "Tag",
+   488
+  ],
+  [
+   "Besonderheit",
+   501
+  ],
+  [
+   "Sehr",
+   517
+  ],
+  [
+   "Bezirk",
+   536
+  ],
+  [
+   "Rabatt",
+   554
+  ],
+  [
+   "Mitglieder",
+   565
+  ],
+  [
+   "NGOs",
+   580
+  ],
+  [
+   "Hybrid-Video-Kits",
+   586
+  ],
+  [
+   "Aufpreis",
+   616
+  ],
+  [
+   "Std",
+   637
+  ],
+  [
+   "Postservice.at",
+   649
+  ],
+  [
+   "Wien",
+   673
+  ],
+  [
+   "Seitenstettengasse",
+   679
+  ],
+  [
+   "Preis",
+   706
+  ],
+  [
+   "Std",
+   722
+  ],
+  [
+   "Halbtag",
+   737
+  ],
+  [
+   "Std",
+   748
+  ],
+  [
+   "Ganztag",
+   765
+  ],
+  [
+   "Std",
+   776
+  ],
+  [
+   "Besonderheit",
+   797
+  ],
+  [
+   "Extrem",
+   813
+  ],
+  [
+   "Bezirk",
+   834
+  ],
+  [
+   "Personen",
+   849
+  ],
+  [
+   "WLAN",
+   859
+  ],
+  [
+   "Kaffee",
+   868
+  ],
+  [
+   "Preis",
+   886
+  ],
+  [
+   "Cowork Vienna",
+   908
+  ],
+  [
+   "Nähe Naschmarkt",
+   926
+  ],
+  [
+   "Preis",
+   950
+  ],
+  [
+   "Std",
+   966
+  ],
+  [
+   "Std",
+   984
+  ],
+  [
+   "Ganztag",
+   1000
+  ],
+  [
+   "Uhr",
+   1014
+  ],
+  [
+   "Besonderheit",
+   1034
+  ],
+  [
+   "Heller Raum",
+   1050
+  ],
+  [
+   "Personen",
+   1078
+  ],
+  [
+   "Beamer",
+   1093
+  ],
+  [
+   "Flipchart",
+   1101
+  ],
+  [
+   "Highspeed-WLAN",
+   1112
+  ],
+  [
+   "Kaffee",
+   1128
+  ],
+  [
+   "Tee",
+   1135
+  ],
+  [
+   "Wasser",
+   1139
+  ],
+  [
+   "Nutzung",
+   1152
+  ],
+  [
+   "Teeküche",
+   1164
+  ],
+  [
+   "Dachterrasse",
+   1177
+  ],
+  [
+   "Wochenenden",
+   1191
+  ],
+  [
+   "Aufpreis",
+   1213
+  ],
+  [
+   "Spaces",
+   1229
+  ],
+  [
+   "Standorte",
+   1248
+  ],
+  [
+   "B",
+   1262
+  ],
+  [
+   "Innere Stadt",
+   1265
+  ],
+  [
+   "Landstraße",
+   1279
+  ],
+  [
+   "Preis",
+   1298
+  ],
+  [
+   "Ab",
+   1307
+  ],
+  [
+   "Std",
+   1321
+  ],
+  [
+   "Besonderheit",
+   1334
+  ],
+  [
+   "Klassische Business-Center-Atmosphäre",
+   1350
+  ],
+  [
+   "Buchung",
+   1406
+  ],
+  [
+   "Codos Office",
+   1420
+  ],
+  [
+   "Wien",
+   1442
+  ],
+  [
+   "Annagasse",
+   1448
+  ],
+  [
+   "Preis",
+   1466
+  ],
+  [
+   "Ab",
+   1475
+  ],
+  [
+   "Std",
+   1492
+  ],
+  [
+   "Besonderheit",
+   1512
+  ],
+  [
+   "Direkt",
+   1528
+  ],
+  [
+   "Bezirk",
+   1541
+  ],
+  [
+   "Präsentationstechnik",
+   1563
+  ],
+  [
+   "Monitor",
+   1585
+  ],
+  [
+   "Beamer",
+   1593
+  ],
+  [
+   "Das Packhaus",
+   1607
+  ],
+  [
+   "Wien",
+   1629
+  ],
+  [
+   "Marxergasse",
+   1635
+  ],
+  [
+   "Seidlgasse",
+   1649
+  ],
+  [
+   "Spartipp",
+   1668
+  ],
+  [
+   "Ein Coworking-Tagespass",
+   1680
+  ],
+  [
+   "Stunde Meetingraum",
+   1739
+  ],
+  [
+   "Telefonkabine",
+   1763
+  ],
+  [
+   "Ideal",
+   1780
+  ],
+  [
+   "Gespräche",
+   1800
+  ],
+  [
+   "Calls",
+   1815
+  ],
+  [
+   "Günstige Seminarräume",
+   1835
+  ],
+  [
+   "Gruppen",
+   1867
+  ],
+  [
+   "Personen",
+   1884
+  ],
+  [
+   "Tag",
+   1906
+  ],
+  [
+   "Praxiskreis",
+   1916
+  ],
+  [
+   "Wien",
+   1944
+  ],
+  [
+   "Preis",
+   1957
+  ],
+  [
+   "Ganztag",
+   1974
+  ],
+  [
+   "Wochenende",
+   1998
+  ],
+  [
+   "Besonderheit",
+   2025
+  ],
+  [
+   "Ideal",
+   2041
+  ],
+  [
+   "Workshops",
+   2051
+  ],
+  [
+   "Gruppen",
+   2061
+  ],
+  [
+   "Personen",
+   2080
+  ],
+  [
+   "WLAN",
+   2096
+  ],
+  [
+   "Flipchart",
+   2102
+  ],
+  [
+   "Stühlen",
+   2113
+  ],
+  [
+   "Matten",
+   2121
+  ],
+  [
+   "Wochenenden",
+   2143
+  ],
+  [
+   "Wiener Hilfswerk",
+   2175
+  ],
+  [
+   "Standorte",
+   2209
+  ],
+  [
+   "Preis",
+   2227
+  ],
+  [
+   "Kleinere Räume",
+   2236
+  ],
+  [
+   "B",
+   2255
+  ],
+  [
+   "Raum Gloriette",
+   2259
+  ],
+  [
+   "Personen",
+   2294
+  ],
+  [
+   "Ganztag",
+   2319
+  ],
+  [
+   "Halbtag",
+   2348
+  ],
+  [
+   "Besonderheit",
+   2365
+  ],
+  [
+   "Solide Ausstattung",
+   2381
+  ],
+  [
+   "Screen",
+   2404
+  ],
+  [
+   "Beamer",
+   2411
+  ],
+  [
+   "Tarifen",
+   2437
+  ],
+  [
+   "Kolping Wien Zentral",
+   2451
+  ],
+  [
+   "Wien",
+   2481
+  ],
+  [
+   "Preis",
+   2494
+  ],
+  [
+   "Kleinere Seminarräume",
+   2503
+  ],
+  [
+   "Halbtag",
+   2549
+  ],
+  [
+   "Ganztag",
+   2575
+  ],
+  [
+   "Besonderheit",
+   2592
+  ],
+  [
+   "Zentrale Lage",
+   2608
+  ],
+  [
+   "Beamer & WLAN",
+   2626
+  ],
+  [
+   "Verpflegung",
+   2641
+  ],
+  [
+   "Plattformen",
+   2677
+  ],
+  [
+   "Schnäppchen & Vergleich",
+   2693
+  ],
+  [
+   "Spacebase",
+   2721
+  ],
+  [
+   "Workin.space",
+   2737
+  ],
+  [
+   "MatchOffice.at",
+   2752
+  ],
+  [
+   "Direkter Preis",
+   2770
+  ],
+  [
+   "Ausstattungsvergleich",
+   2790
+  ],
+  [
+   "Bezirk",
+   2817
+  ],
+  [
+   "Personenanzahl",
+   2828
+  ],
+  [
+   "Wien",
+   2846
+  ],
+  [
+   "Shareonimo.at",
+   2856
+  ],
+  [
+   "Grätzl.at",
+   2874
+  ],
+  [
+   "Private",
+   2887
+  ],
+  [
+   "Vereinsräume",
+   2899
+  ],
+  [
+   "Außenbezirken",
+   2920
+  ],
+  [
+   "Wien",
+   2943
+  ],
+  [
+   "Tag",
+   2997
+  ],
+  [
+   "Worauf Sie",
+   3021
+  ],
+  [
+   "Buchen",
+   3037
+  ],
+  [
+   "Netto",
+   3064
+  ],
+  [
+   "Brutto",
+   3074
+  ],
+  [
+   "Prüfen Sie",
+   3084
+  ],
+  [
+   "USt",
+   3109
+  ],
+  [
+   "Technik & Kaffee",
+   3132
+  ],
+  [
+   "Klären Sie",
+   3152
+  ],
+  [
+   "Beamer",
+   3173
+  ],
+  [
+   "Screen",
+   3180
+  ],
+  [
+   "Flipchart",
+   3188
+  ],
+  [
+   "Kaffee",
+   3199
+  ],
+  [
+   "Wasser",
+   3206
+  ],
+  [
+   "Endreinigung",
+   3217
+  ],
+  [
+   "Randzeiten",
+   3281
+  ],
+  [
+   "Buchungen",
+   3295
+  ],
+  [
+   "Abend",
+   3308
+  ],
+  [
+   "Uhr",
+   3326
+  ],
+  [
+   "Wochenende",
+   3339
+  ],
+  [
+   "Anbietern",
+   3368
+  ],
+  [
+   "Zuschläge",
+   3385
+  ],
+  [
+   "Wenn Sie",
+   3397
+  ],
+  [
+   "Personenzahl",
+   3412
+  ],
+  [
+   "Bezirk",
+   3438
+  ],
+  [
+   "Technik",
+   3459
+  ],
+  [
+   "Optionen",
+   3502
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

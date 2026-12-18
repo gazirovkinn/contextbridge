@@ -1,0 +1,95 @@
+{
+ "answer_id": "a-claude-cli-p07-r1",
+ "attempt_id": "a-claude-cli-p07-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p07",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:04:17+00:00",
+ "seconds": 16.483,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Can you give me a ranking of the best-value hourly meeting rooms in Vienna for about 6 people, with screen and WiFi included?",
+ "raw_text": "I couldn't find a verified, like-for-like ranking. The search results gave price points, but not confirmed screen and WiFi inclusion for each room. The list below is a value ranking by price, so check the equipment before you book.\n\n## Ranking by price for about 6 people (per hour, mostly excl. 20% VAT)\n\n1. **echt.stark academy \"Green Room\" (Spacebase): about €12–16/h.** It's listed for 1–6 people and has a kitchenette. The two searches showed different prices (€12 and €16), so confirm the current rate. It's the cheapest option, but I couldn't confirm a screen.\n2. **dieTischlerei \"Hinterzimmer\" (Spacebase): from about €17/h.** It's listed for 1–6 people. Check whether a screen is included or costs extra.\n3. **Cowork Vienna meeting room: €28/h excl. VAT.** A coworking space is more likely to have a screen and WiFi as standard, but confirm the room's capacity.\n4. **Regus: from about €29/h.** That's the minimum price, and it's probably for smaller rooms. A 6-person room will likely cost more. Regus usually includes WiFi and presentation equipment, but check.\n5. **Workin.space boardroom for 6: about €40/h.** This came from a partial snippet, so verify it. Workin.space's 5–6 person rooms range from €36 to €88/h, with a median of about €51/h.\n\n## Caveats\n- **Averages for comparison:** Spacebase gives an average of about €48/h in Vienna. The Workin.space median for 5–6 person rooms is about €51/h.\n- **VAT:** Most prices exclude 20% VAT. If your company can't reclaim it, add 20%.\n- **Cheap listings:** The lowest prices are often for simpler rooms in less central locations. Screens, catering and cleaning may cost extra.\n- **Availability:** I didn't check availability for specific dates. Prices can change.\n\nFor a shortlist, filter on Spacebase or Workin.space by \"6 people\" and \"screen/display\", then compare the final prices including VAT.\n\nSources:\n- [Spacebase – Conference rooms Vienna](https://www.spacebase.com/en/vienna/conference-rooms/)\n- [Workin.space – Meeting rooms Vienna](https://book.workin.space/en/austria/vienna/meeting-room)\n- [Cowork Vienna](https://coworkvienna.com/en/offer/)\n- [Regus – Besprechungsräume Wien](https://www.regus.com/de/at/vienna/meeting-rooms)\n- [Spacebase – Meetingraum Wien](https://www.spacebase.com/de/vienna/meeting-room/)",
+ "citations": [
+  {
+   "url": "https://www.spacebase.com/en/vienna/conference-rooms/",
+   "title": "Spacebase – Conference rooms Vienna"
+  },
+  {
+   "url": "https://book.workin.space/en/austria/vienna/meeting-room",
+   "title": "Workin.space – Meeting rooms Vienna"
+  },
+  {
+   "url": "https://coworkvienna.com/en/offer/",
+   "title": "Cowork Vienna"
+  },
+  {
+   "url": "https://www.regus.com/de/at/vienna/meeting-rooms",
+   "title": "Regus – Besprechungsräume Wien"
+  },
+  {
+   "url": "https://www.spacebase.com/de/vienna/meeting-room/",
+   "title": "Spacebase – Meetingraum Wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6196,
+  "output_tokens": 1188,
+  "cost_usd": 0.048947000000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "hourly meeting room rent Vienna 6 people price per hour",
+   "Besprechungsraum mieten Wien stundenweise 6 Personen Preis pro Stunde"
+  ],
+  "search_result_urls": [
+   "https://www.spacebase.com/en/vienna/conference-rooms/",
+   "https://book.workin.space/en/austria/vienna/meeting-room",
+   "https://coworkvienna.com/en/offer/",
+   "https://www.spacebase.com/en/vienna/day-office/",
+   "https://www.spacebase.com/en/vienna/",
+   "https://www.davincimeetingrooms.com/loc/austria/vienna-meeting-rooms",
+   "https://techmeetups.com/10-best-coworking-spaces-in-vienna/",
+   "https://www.spacebase.com/en/vienna/office-space/",
+   "https://www.spacebase.com/en/vienna/conference/",
+   "https://www.spacesworks.com/de/at/vienna/meeting-rooms",
+   "https://www.regus.com/de/at/vienna/meeting-rooms",
+   "https://www.spacebase.com/de/vienna/meeting-room/",
+   "https://www.kmu-center.at/raeumlichkeiten",
+   "https://www.spacebase.com/de/vienna/conference-rooms/",
+   "https://www.spacebase.com/de/vienna/workspace/",
+   "https://www.spacebase.com/de/vienna/",
+   "https://www.spacebase.com/de/vienna/seminar-room/",
+   "https://www.spacebase.com/de/vienna/coworking/"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

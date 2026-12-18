@@ -1,0 +1,50 @@
+{
+ "answer_id": "a-gemini-p18-r2",
+ "attempt_id": "a-gemini-p18-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p18",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:21:20+00:00",
+ "seconds": 6.227,
+ "ok": false,
+ "error": "tool_refused: движок отказал в инструменте (permission denied)",
+ "prompt_text": "Meetingraum Wien jetzt buchen",
+ "raw_text": "",
+ "citations": [],
+ "usage": {
+  "input_tokens": 2051,
+  "output_tokens": 361,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 3.767189,
+  "isolated": "partial",
+  "attempts": 1,
+  "no_retry": "tool refused (PERMISSION_DENIED)"
+ },
+ "status": "collection_error",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ },
+ "error_kind": "tool_refused"
+}

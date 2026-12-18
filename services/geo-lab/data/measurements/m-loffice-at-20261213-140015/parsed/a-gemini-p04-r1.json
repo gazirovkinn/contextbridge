@@ -1,0 +1,627 @@
+{
+ "answer_id": "a-gemini-p04-r1",
+ "prompt_id": "p04",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Hourly: ~€25–€60/hr for small/medium rooms (2–8 people); ~€60–€120+/hr for larger seminar/conference rooms (10+ people)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 174,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Extras: Wi-Fi, screens/projectors, flipcharts, and reception are typically included. Coffee/tea flat rates or catering are usually add-ons (~€10–€25 per person).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 537,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking &",
+   "entity_id": "e77",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Plug-and-Play Coworking & Business Centers",
+   "url": null,
+   "source": "known_entity",
+   "offset": 763,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spaces / Regus (IWG): Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site suppor",
+   "url": null,
+   "source": "bulleted",
+   "offset": 853,
+   "alt_names": [
+    "Regus",
+    "IWG"
+   ]
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Spaces / Regus (IWG): Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site suppor",
+   "url": null,
+   "source": "prose",
+   "offset": 910,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Spaces / Regus (IWG): Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site suppor",
+   "url": null,
+   "source": "prose",
+   "offset": 924,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Spaces / Regus (IWG): Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site suppor",
+   "url": null,
+   "source": "prose",
+   "offset": 938,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spaces / Regus (IWG): Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site suppor",
+   "url": null,
+   "source": "prose",
+   "offset": 958,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Westbahnhof",
+   "entity_id": "e40",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Spaces / Regus (IWG): Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site suppor",
+   "url": null,
+   "source": "prose",
+   "offset": 984,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES by Bene",
+   "entity_id": "e22",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "MEETING SUITES by Bene: Design-focused, ergonomic rooms with strong acoustics and media tech for 2–50 people.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1097,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES",
+   "entity_id": "e139",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "MEETING SUITES",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1101,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna *(6th District / Stiegengasse near Naschmarkt)*: Boutique space in a Biedermeier building, rooms up to 8 people with projectors and rooftop terrace access.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1213,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1240,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1269,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Creative & Workshop Hubs",
+   "entity_id": "e184",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "2. Creative & Workshop Hubs *(best for offsites, workshops, team days)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1580,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna *(near Prater / Hauptbahnhof areas)*: Tech-enabled rooms for 2–45 people plus larger event/theater spaces, brainstorm kits, and on-site food/lodging.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1656,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1691,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(2nd District / Leopoldstadt)*: Flexible residential-style \"MeetingLofts\" tailored for offsites and workshops with integrated catering.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1834,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MeetingLofts",
+   "entity_id": "e226",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "MeetingLofts",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1913,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lumia",
+   "entity_id": "e185",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Lumia / Startup hubs: Geared toward interactive workshops and startup offsites.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1989,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotels",
+   "entity_id": "e186",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "3. Hotels *(best for VIP clients, all-day seminars, full-service catering)*",
+   "url": null,
+   "source": "prose",
+   "offset": 2076,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Creative/Boutique",
+   "entity_id": "e187",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Creative/Boutique: *The Hoxton Vienna*, *25hours Hotel MuseumsQuartier* (e.g., Small Dachboden)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2156,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Hoxton Vienna",
+   "entity_id": "e71",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "The Hoxton Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2182,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Upscale Corporate",
+   "entity_id": "e188",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Upscale Corporate: *SO/ Vienna*, *Le Méridien*, *Hotel Kaiserhof Wien*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2258,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Spacebase, Hubble, and JustRoom let you filter and compare rooms across Vienna by district, capacity, layout, and hourly/daily price.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2374,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Spacebase, Hubble, and JustRoom let you filter and compare rooms across Vienna by district, capacity, layout, and hourly/daily price.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2391,
+   "alt_names": []
+  },
+  {
+   "name_raw": "JustRoom",
+   "entity_id": "e10",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Spacebase, Hubble, and JustRoom let you filter and compare rooms across Vienna by district, capacity, layout, and hourly/daily price.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2407,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 174,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "Vienna",
+   54
+  ],
+  [
+   "Typical Pricing",
+   125
+  ],
+  [
+   "Austrian VAT",
+   160
+  ],
+  [
+   "Hourly",
+   178
+  ],
+  [
+   "Half-day",
+   304
+  ],
+  [
+   "Full-day",
+   376
+  ],
+  [
+   "Extras",
+   541
+  ],
+  [
+   "Wi-Fi",
+   551
+  ],
+  [
+   "Coffee",
+   628
+  ],
+  [
+   "Popular Options",
+   715
+  ],
+  [
+   "Use Case",
+   734
+  ],
+  [
+   "Plug-and-Play Coworking & Business Centers",
+   749
+  ],
+  [
+   "AV",
+   848
+  ],
+  [
+   "Spaces",
+   857
+  ],
+  [
+   "Regus",
+   866
+  ],
+  [
+   "IWG",
+   873
+  ],
+  [
+   "Multiple",
+   881
+  ],
+  [
+   "Innere Stadt",
+   910
+  ],
+  [
+   "Schottenring",
+   924
+  ],
+  [
+   "Mariahilfer Straße",
+   938
+  ],
+  [
+   "Landstraße",
+   958
+  ],
+  [
+   "Hauptbahnhof",
+   970
+  ],
+  [
+   "Westbahnhof",
+   984
+  ],
+  [
+   "Instant",
+   999
+  ],
+  [
+   "MEETING SUITES",
+   1101
+  ],
+  [
+   "Bene",
+   1119
+  ],
+  [
+   "Design-focused",
+   1127
+  ],
+  [
+   "Co-Work Vienna",
+   1217
+  ],
+  [
+   "District",
+   1240
+  ],
+  [
+   "Stiegengasse",
+   1251
+  ],
+  [
+   "Naschmarkt",
+   1269
+  ],
+  [
+   "Boutique",
+   1283
+  ],
+  [
+   "Biedermeier",
+   1303
+  ],
+  [
+   "Locations",
+   1406
+  ],
+  [
+   "Schönbrunner Straße",
+   1425
+  ],
+  [
+   "Siemensstraße",
+   1456
+  ],
+  [
+   "Creative & Workshop Hubs",
+   1585
+  ],
+  [
+   "The Social Hub Vienna",
+   1660
+  ],
+  [
+   "Prater",
+   1691
+  ],
+  [
+   "Hauptbahnhof",
+   1700
+  ],
+  [
+   "Tech-enabled",
+   1722
+  ],
+  [
+   "Zoku Vienna",
+   1838
+  ],
+  [
+   "District",
+   1858
+  ],
+  [
+   "Leopoldstadt",
+   1869
+  ],
+  [
+   "Flexible",
+   1885
+  ],
+  [
+   "MeetingLofts",
+   1913
+  ],
+  [
+   "Lumia",
+   1993
+  ],
+  [
+   "Startup",
+   2001
+  ],
+  [
+   "Geared",
+   2017
+  ],
+  [
+   "Hotels",
+   2081
+  ],
+  [
+   "VIP",
+   2101
+  ],
+  [
+   "Creative",
+   2160
+  ],
+  [
+   "Boutique",
+   2169
+  ],
+  [
+   "The Hoxton Vienna",
+   2182
+  ],
+  [
+   "Hotel MuseumsQuartier",
+   2211
+  ],
+  [
+   "Small Dachboden",
+   2241
+  ],
+  [
+   "Upscale Corporate",
+   2262
+  ],
+  [
+   "SO",
+   2284
+  ],
+  [
+   "Vienna",
+   2288
+  ],
+  [
+   "Le Méridien",
+   2298
+  ],
+  [
+   "Hotel Kaiserhof Wien",
+   2313
+  ],
+  [
+   "Comparison & Booking Platforms",
+   2341
+  ],
+  [
+   "Spacebase",
+   2378
+  ],
+  [
+   "Hubble",
+   2393
+  ],
+  [
+   "JustRoom",
+   2409
+  ],
+  [
+   "Vienna",
+   2460
+  ],
+  [
+   "If",
+   2528
+  ],
+  [
+   "District",
+   2596
+  ],
+  [
+   "Hauptbahnhof",
+   2611
+  ],
+  [
+   "Westbahnhof",
+   2625
+  ],
+  [
+   "I",
+   2674
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

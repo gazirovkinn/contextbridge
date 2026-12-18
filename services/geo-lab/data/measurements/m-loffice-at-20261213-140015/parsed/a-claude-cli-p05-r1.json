@@ -1,0 +1,821 @@
+{
+ "answer_id": "a-claude-cli-p05-r1",
+ "prompt_id": "p05",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus: Regus nennt in Wien 18 Standorte und Preise ab etwa 29 € pro Stunde. Sie können ab 1 Stunde und bis zu einer Woche buchen. Ganztagesbuchungen sind rund 30 % günstiger als der Stundenpreis. Die ",
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 269,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Favoriten",
+   "entity_id": "e38",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Favoriten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 629,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IWG-Gruppe",
+   "entity_id": "e192",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "IWG-Gruppe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 745,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "LiquidSpace – Icon Central Station: Ein privater Meetingraum für 6 Personen am Hauptbahnhof. Das ist praktisch, wenn Teilnehmende mit dem Zug anreisen.",
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "source": "bulleted",
+   "offset": 947,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Central Station",
+   "entity_id": "e88",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Icon Central Station",
+   "url": null,
+   "source": "known_entity",
+   "offset": 966,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Talent Garden Wien",
+   "entity_id": "e15",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Talent Garden Wien",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1214,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hubble: Hubble listet 5 Räume an 3 Standorten. Das Angebot ist kleiner, aber der Vergleich geht schnell.",
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "source": "bulleted",
+   "offset": 1401,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventflare",
+   "entity_id": "e26",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Eventflare: Hier gibt es mehrere kleine Räume für etwa 6 Gäste. Die Plattform eignet sich, wenn Sie etwas Individuelleres als eine Kette suchen.",
+   "url": "https://eventflare.io/spaces/vienna/charming-meeting-room-for-formal-encounters",
+   "source": "bulleted",
+   "offset": 1557,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotels",
+   "entity_id": "e186",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Hotels",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Radisson RED Vienna",
+   "entity_id": "e9",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Radisson RED Vienna: Ein Raum für bis zu 6 Personen, nahe der U-Bahn-Station Schottenring.",
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "source": "bulleted",
+   "offset": 1823,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "U-Bahn-Station Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2006,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Zoku Vienna: Ein privater Besprechungsraum für 6 bis 8 Personen. Das Haus ist stilvoll und eher entspannt, zum Beispiel für Workshops.",
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "source": "bulleted",
+   "offset": 2020,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2091,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Einmalige",
+   "entity_id": "e95",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Einmalige oder seltene Meetings: Regus oder Spaces. Sie sind einfach zu buchen, haben gute Technik und viele Standorte.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2566,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2663,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zentrale Lage",
+   "entity_id": "e96",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Zentrale Lage oder Bahnanreise: LiquidSpace am Hauptbahnhof.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2692,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bahnanreise",
+   "entity_id": "e97",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Zentrale Lage oder Bahnanreise: LiquidSpace am Hauptbahnhof.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2693,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Atmosphäre",
+   "entity_id": "e75",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Atmosphäre",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2786,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regelmäßige Treffen",
+   "entity_id": "e98",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Regelmäßige Treffen: Vergleichen Sie bei Regus oder Spaces ein Paket oder eine Mitgliedschaft mit dem Stundenpreis. Fragen Sie auch bei Coworking-Anbietern nach Flatrates.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2840,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3019,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3050,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 21,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 269,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+  "https://liquidspace.com/at/wien/wien/talent-garden-vienna/meeting-room-from-10-to-23-sqm",
+  "https://hubblehq.com/meeting-rooms/vienna",
+  "https://eventflare.io/spaces/vienna/charming-meeting-room-for-formal-encounters",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "liquidspace.com",
+  "hubblehq.com",
+  "eventflare.io",
+  "headbox.com",
+  "livezoku.com",
+  "weekend.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Hier",
+   0
+  ],
+  [
+   "Anbieter",
+   14
+  ],
+  [
+   "Team",
+   36
+  ],
+  [
+   "Personen",
+   47
+  ],
+  [
+   "Wien",
+   59
+  ],
+  [
+   "Die Angaben",
+   80
+  ],
+  [
+   "Anbieterseiten",
+   108
+  ],
+  [
+   "Preise",
+   124
+  ],
+  [
+   "Verfügbarkeit",
+   135
+  ],
+  [
+   "Sie",
+   195
+  ],
+  [
+   "Buchung",
+   207
+  ],
+  [
+   "Große Ketten",
+   225
+  ],
+  [
+   "Standorte",
+   258
+  ],
+  [
+   "Regus",
+   274
+  ],
+  [
+   "Regus",
+   339
+  ],
+  [
+   "Wien",
+   354
+  ],
+  [
+   "Standorte",
+   362
+  ],
+  [
+   "Preise",
+   376
+  ],
+  [
+   "Stunde",
+   400
+  ],
+  [
+   "Sie",
+   408
+  ],
+  [
+   "Stunde",
+   424
+  ],
+  [
+   "Woche",
+   448
+  ],
+  [
+   "Ganztagesbuchungen",
+   462
+  ],
+  [
+   "Stundenpreis",
+   514
+  ],
+  [
+   "Die Buchung",
+   528
+  ],
+  [
+   "App",
+   551
+  ],
+  [
+   "Website",
+   560
+  ],
+  [
+   "Die Standorte",
+   569
+  ],
+  [
+   "Innenstadt",
+   611
+  ],
+  [
+   "Favoriten",
+   629
+  ],
+  [
+   "Spaces",
+   645
+  ],
+  [
+   "Spaces",
+   717
+  ],
+  [
+   "IWG-Gruppe",
+   745
+  ],
+  [
+   "Besprechungsräume",
+   767
+  ],
+  [
+   "Boardrooms",
+   789
+  ],
+  [
+   "Stunde",
+   817
+  ],
+  [
+   "Die Räume",
+   825
+  ],
+  [
+   "Regus",
+   887
+  ],
+  [
+   "Buchungsplattformen",
+   898
+  ],
+  [
+   "Räume",
+   919
+  ],
+  [
+   "Personen",
+   937
+  ],
+  [
+   "LiquidSpace",
+   952
+  ],
+  [
+   "Icon Central Station",
+   966
+  ],
+  [
+   "Ein",
+   1079
+  ],
+  [
+   "Meetingraum",
+   1092
+  ],
+  [
+   "Personen",
+   1110
+  ],
+  [
+   "Hauptbahnhof",
+   1122
+  ],
+  [
+   "Das",
+   1136
+  ],
+  [
+   "Teilnehmende",
+   1160
+  ],
+  [
+   "Zug",
+   1181
+  ],
+  [
+   "LiquidSpace",
+   1200
+  ],
+  [
+   "Talent Garden Wien",
+   1214
+  ],
+  [
+   "Räume",
+   1327
+  ],
+  [
+   "Coworking-Umfeld",
+   1359
+  ],
+  [
+   "Start-up-Atmosphäre",
+   1380
+  ],
+  [
+   "Hubble",
+   1406
+  ],
+  [
+   "Hubble",
+   1460
+  ],
+  [
+   "Räume",
+   1476
+  ],
+  [
+   "Standorten",
+   1487
+  ],
+  [
+   "Das Angebot",
+   1499
+  ],
+  [
+   "Vergleich",
+   1533
+  ],
+  [
+   "Eventflare",
+   1562
+  ],
+  [
+   "Hier",
+   1658
+  ],
+  [
+   "Räume",
+   1686
+  ],
+  [
+   "Gäste",
+   1703
+  ],
+  [
+   "Die Plattform",
+   1710
+  ],
+  [
+   "Sie",
+   1742
+  ],
+  [
+   "Individuelleres",
+   1752
+  ],
+  [
+   "Kette",
+   1777
+  ],
+  [
+   "Hotels",
+   1795
+  ],
+  [
+   "Lifestyle-Häuser",
+   1806
+  ],
+  [
+   "Radisson RED Vienna",
+   1828
+  ],
+  [
+   "Ein Raum",
+   1950
+  ],
+  [
+   "Personen",
+   1972
+  ],
+  [
+   "U-Bahn-Station Schottenring",
+   1991
+  ],
+  [
+   "Zoku Vienna",
+   2025
+  ],
+  [
+   "Ein",
+   2078
+  ],
+  [
+   "Besprechungsraum",
+   2091
+  ],
+  [
+   "Personen",
+   2120
+  ],
+  [
+   "Das Haus",
+   2130
+  ],
+  [
+   "Beispiel",
+   2176
+  ],
+  [
+   "Workshops",
+   2189
+  ],
+  [
+   "Mieten",
+   2204
+  ],
+  [
+   "Termine",
+   2227
+  ],
+  [
+   "Auf",
+   2237
+  ],
+  [
+   "Meetingraum",
+   2370
+  ],
+  [
+   "Bezirk",
+   2389
+  ],
+  [
+   "Die Anzeige",
+   2427
+  ],
+  [
+   "Ob der Preis",
+   2473
+  ],
+  [
+   "Stunde",
+   2490
+  ],
+  [
+   "Tag",
+   2502
+  ],
+  [
+   "Monat",
+   2515
+  ],
+  [
+   "Empfehlung",
+   2555
+  ],
+  [
+   "Einmalige",
+   2570
+  ],
+  [
+   "Meetings",
+   2593
+  ],
+  [
+   "Regus",
+   2605
+  ],
+  [
+   "Spaces",
+   2616
+  ],
+  [
+   "Sie",
+   2624
+  ],
+  [
+   "Technik",
+   2663
+  ],
+  [
+   "Standorte",
+   2681
+  ],
+  [
+   "Zentrale Lage",
+   2696
+  ],
+  [
+   "Bahnanreise",
+   2715
+  ],
+  [
+   "LiquidSpace",
+   2730
+  ],
+  [
+   "Hauptbahnhof",
+   2745
+  ],
+  [
+   "Workshops",
+   2763
+  ],
+  [
+   "Atmosphäre",
+   2786
+  ],
+  [
+   "Zoku",
+   2800
+  ],
+  [
+   "Talent Garden",
+   2806
+  ],
+  [
+   "Hotelraum",
+   2829
+  ],
+  [
+   "Regelmäßige Treffen",
+   2844
+  ],
+  [
+   "Vergleichen Sie",
+   2867
+  ],
+  [
+   "Regus",
+   2887
+  ],
+  [
+   "Spaces",
+   2898
+  ],
+  [
+   "Paket",
+   2909
+  ],
+  [
+   "Mitgliedschaft",
+   2925
+  ],
+  [
+   "Stundenpreis",
+   2948
+  ],
+  [
+   "Fragen Sie",
+   2962
+  ],
+  [
+   "Coworking-Anbietern",
+   2982
+  ],
+  [
+   "Flatrates",
+   3007
+  ],
+  [
+   "Prüfen Sie",
+   3019
+  ],
+  [
+   "Buchung",
+   3038
+  ],
+  [
+   "Bildschirm",
+   3050
+  ],
+  [
+   "Beamer",
+   3066
+  ],
+  [
+   "Videokonferenztechnik",
+   3074
+  ],
+  [
+   "Verpflegung",
+   3097
+  ],
+  [
+   "Stornobedingungen",
+   3113
+  ],
+  [
+   "Preis",
+   3134
+  ],
+  [
+   "Sagen Sie",
+   3156
+  ],
+  [
+   "Bezirk",
+   3175
+  ],
+  [
+   "Budget",
+   3183
+  ],
+  [
+   "Häufigkeit",
+   3194
+  ],
+  [
+   "Dann",
+   3206
+  ],
+  [
+   "Auswahl",
+   3224
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

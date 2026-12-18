@@ -1,0 +1,409 @@
+{
+ "answer_id": "a-claude-cli-p01-r1",
+ "prompt_id": "p01",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus am Fleischmarkt 1",
+   "entity_id": "e45",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus am Fleischmarkt 1 (1010 Wien): Der Boardroom „Hoher Markt“ bietet Platz für 6 Personen. Laut Listing kostet er etwa 59 € pro Stunde oder 330 € pro Tag, jeweils zuzüglich USt. Die Lage ist sehr z",
+   "url": null,
+   "source": "bulleted",
+   "offset": 139,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Radisson RED Vienna",
+   "entity_id": "e9",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Radisson RED Vienna (nahe U-Bahn Schottenring): Der Raum „RED Small“ ist für bis zu 6 Personen gelistet. Einen Stundenpreis habe ich nicht gefunden, ihn gibt es nur auf Anfrage oder über die Buchungsp",
+   "url": null,
+   "source": "bulleted",
+   "offset": 413,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "U-Bahn Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 450,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spaces (Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa 29 € pro Stunde. Ob ein Raum für 6 Personen dazugehört, hängt vom Standort ab, das müsstest du auf der Seite filtern.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 629,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Liquidspace",
+   "entity_id": "e8",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Liquidspace",
+   "url": null,
+   "source": "known_entity",
+   "offset": 850,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1206,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 6,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 139,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://workin.space/de/oesterreich/wien/regus-vienna-fleischmarkt",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room"
+ ],
+ "cited_domains": [
+  "workin.space",
+  "regus.com",
+  "spacesworks.com",
+  "headbox.com",
+  "liquidspace.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In Wien",
+   0
+  ],
+  [
+   "Anbieter",
+   24
+  ],
+  [
+   "Besprechungsräume",
+   38
+  ],
+  [
+   "Personen",
+   62
+  ],
+  [
+   "Zentral",
+   95
+  ],
+  [
+   "Inneren Stadt",
+   110
+  ],
+  [
+   "Regus",
+   143
+  ],
+  [
+   "Fleischmarkt",
+   152
+  ],
+  [
+   "Wien",
+   173
+  ],
+  [
+   "Der Boardroom",
+   182
+  ],
+  [
+   "Hoher Markt",
+   197
+  ],
+  [
+   "Platz",
+   217
+  ],
+  [
+   "Personen",
+   229
+  ],
+  [
+   "Laut Listing",
+   239
+  ],
+  [
+   "Stunde",
+   276
+  ],
+  [
+   "Tag",
+   298
+  ],
+  [
+   "USt",
+   321
+  ],
+  [
+   "Die Lage",
+   326
+  ],
+  [
+   "Die Preise",
+   353
+  ],
+  [
+   "Aktion",
+   379
+  ],
+  [
+   "Vertragsart",
+   390
+  ],
+  [
+   "Radisson RED Vienna",
+   417
+  ],
+  [
+   "U-Bahn Schottenring",
+   443
+  ],
+  [
+   "Der Raum",
+   467
+  ],
+  [
+   "RED Small",
+   477
+  ],
+  [
+   "Personen",
+   505
+  ],
+  [
+   "Einen Stundenpreis",
+   524
+  ],
+  [
+   "Anfrage",
+   588
+  ],
+  [
+   "Buchungsplattform",
+   610
+  ],
+  [
+   "Spaces",
+   633
+  ],
+  [
+   "Regus-Gruppe",
+   641
+  ],
+  [
+   "In Wien",
+   658
+  ],
+  [
+   "Standorte",
+   677
+  ],
+  [
+   "Preise",
+   692
+  ],
+  [
+   "Stunde",
+   726
+  ],
+  [
+   "Ob",
+   734
+  ],
+  [
+   "Raum",
+   741
+  ],
+  [
+   "Personen",
+   752
+  ],
+  [
+   "Standort",
+   783
+  ],
+  [
+   "Seite",
+   820
+  ],
+  [
+   "Die Räume",
+   836
+  ],
+  [
+   "Liquidspace",
+   850
+  ],
+  [
+   "Spaces Icon",
+   863
+  ],
+  [
+   "Hauptbahnhof",
+   876
+  ],
+  [
+   "Bezirk",
+   904
+  ],
+  [
+   "Inneren Stadt",
+   925
+  ],
+  [
+   "Die Eventflare-Angebote",
+   940
+  ],
+  [
+   "Bezirk",
+   990
+  ],
+  [
+   "Ich",
+   999
+  ],
+  [
+   "Anbieter",
+   1012
+  ],
+  [
+   "Vergleichsseiten",
+   1026
+  ],
+  [
+   "Preise",
+   1067
+  ],
+  [
+   "Verfügbarkeit",
+   1078
+  ],
+  [
+   "Prüfe",
+   1107
+  ],
+  [
+   "Buchung",
+   1125
+  ],
+  [
+   "Anbieter",
+   1145
+  ],
+  [
+   "Wenn",
+   1155
+  ],
+  [
+   "Datum",
+   1167
+  ],
+  [
+   "Uhrzeit",
+   1174
+  ],
+  [
+   "Ausstattung",
+   1186
+  ],
+  [
+   "Bildschirm",
+   1206
+  ],
+  [
+   "Videokonferenz",
+   1218
+  ],
+  [
+   "Catering",
+   1234
+  ],
+  [
+   "In",
+   1273
+  ],
+  [
+   "Suchergebnissen",
+   1280
+  ],
+  [
+   "Ende",
+   1305
+  ],
+  [
+   "Aufforderung",
+   1320
+  ],
+  [
+   "Quellen",
+   1334
+  ],
+  [
+   "Sie",
+   1353
+  ],
+  [
+   "Tool-Ergebnis",
+   1369
+  ],
+  [
+   "Ich",
+   1402
+  ],
+  [
+   "Anweisung",
+   1425
+  ],
+  [
+   "Die Quellen",
+   1446
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

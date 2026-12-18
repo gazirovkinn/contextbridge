@@ -1,0 +1,559 @@
+{
+ "answer_id": "a-gemini-p10-r1",
+ "prompt_id": "p10",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Loffice Vienna",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "For a 6-person meeting, Co-Work Vienna is generally the better choice for value, full/half-day meetings, and a quiet, focused setting, while Loffice Vienna is better if you want a larger, more inspiri",
+   "url": null,
+   "source": "prose",
+   "offset": 153,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Address & Transit",
+   "entity_id": "e256",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Address & Transit | Schottenfeldgasse 85, 1070 (Neubau)<br>U3 Zieglergasse, U6 Thaliastraße, Trams 5/46 | Stiegengasse 11, 1060 (by Naschmarkt)<br>U4 Kettenbrückengasse, U3 Neubaugasse, Bus 57A",
+   "url": null,
+   "source": "table",
+   "offset": 607,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 661,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Best Room for 6",
+   "entity_id": "e257",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Best Room for 6 | Delphi (up to 8 ppl) or Venus (up to 10 ppl) | Large Meeting / Seminar Room (up to 8 ppl at table / 10 cinema)",
+   "url": null,
+   "source": "table",
+   "offset": 809,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Best Room for 6 | Delphi (up to 8 ppl) or Venus (up to 10 ppl) | Large Meeting / Seminar Room (up to 8 ppl at table / 10 cinema)",
+   "url": null,
+   "source": "table",
+   "offset": 810,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Best Room for 6 | Delphi (up to 8 ppl) or Venus (up to 10 ppl) | Large Meeting / Seminar Room (up to 8 ppl at table / 10 cinema)",
+   "url": null,
+   "source": "table",
+   "offset": 838,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Large Meeting / Seminar Room",
+   "entity_id": "e258",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Best Room for 6 | Delphi (up to 8 ppl) or Venus (up to 10 ppl) | Large Meeting / Seminar Room (up to 8 ppl at table / 10 cinema)",
+   "url": null,
+   "source": "table",
+   "offset": 865,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Room Size",
+   "entity_id": "e259",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Room Size | Venus: 24 m² (Delphi sized for up to 8) | ~18–20 m²",
+   "url": null,
+   "source": "table",
+   "offset": 958,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Included Extras",
+   "entity_id": "e260",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Included Extras | Shared open kitchen & terrace; coffee & tea | Coffee, tea, water, fruit basket, final cleaning, direct access to 50+ m² rooftop terrace",
+   "url": null,
+   "source": "table",
+   "offset": 1478,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Which Should You Pick",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1815,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2987,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3183,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "For a 6-person meeting, Co-Work Vienna is generally the better choice for value, full/half-day meetings, and a quiet, focused setting, while Loffice Vienna is better if you want a larger, more inspiri",
+   "url": null,
+   "source": "prose",
+   "offset": 28,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Cowork Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 298,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 355,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Coworking Wien",
+   "entity_id": "e77",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "*(Note: \"Cowork Vienna\" usually refers to Co-Work Vienna near Naschmarkt in the 6th district. If you meant Coworking Wien at Karajangasse 7 in the 20th district, see the quick note at the bottom.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 400,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 607,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "Co-Work Vienna",
+   30
+  ],
+  [
+   "Loffice Vienna",
+   155
+  ],
+  [
+   "Note",
+   291
+  ],
+  [
+   "Cowork Vienna",
+   298
+  ],
+  [
+   "Co-Work Vienna",
+   333
+  ],
+  [
+   "Naschmarkt",
+   355
+  ],
+  [
+   "If",
+   387
+  ],
+  [
+   "Coworking Wien",
+   402
+  ],
+  [
+   "Karajangasse",
+   422
+  ],
+  [
+   "Side-by-Side Comparison",
+   505
+  ],
+  [
+   "Feature",
+   532
+  ],
+  [
+   "Loffice Vienna",
+   544
+  ],
+  [
+   "Co-Work Vienna",
+   565
+  ],
+  [
+   "Address & Transit",
+   611
+  ],
+  [
+   "Schottenfeldgasse",
+   633
+  ],
+  [
+   "Neubau",
+   661
+  ],
+  [
+   "U3 Zieglergasse",
+   672
+  ],
+  [
+   "U6 Thaliastraße",
+   689
+  ],
+  [
+   "Trams",
+   706
+  ],
+  [
+   "Stiegengasse",
+   719
+  ],
+  [
+   "Naschmarkt",
+   745
+  ],
+  [
+   "U4 Kettenbrückengasse",
+   760
+  ],
+  [
+   "U3 Neubaugasse",
+   783
+  ],
+  [
+   "Bus",
+   799
+  ],
+  [
+   "A",
+   805
+  ],
+  [
+   "Best Room",
+   813
+  ],
+  [
+   "Delphi",
+   835
+  ],
+  [
+   "Venus",
+   863
+  ],
+  [
+   "Large Meeting",
+   890
+  ],
+  [
+   "Seminar Room",
+   906
+  ],
+  [
+   "Room Size",
+   962
+  ],
+  [
+   "Venus",
+   978
+  ],
+  [
+   "Delphi",
+   994
+  ],
+  [
+   "Pricing",
+   1038
+  ],
+  [
+   "VAT",
+   1053
+  ],
+  [
+   "Delphi",
+   1064
+  ],
+  [
+   "Venus",
+   1086
+  ],
+  [
+   "Half",
+   1107
+  ],
+  [
+   "Equipment",
+   1296
+  ],
+  [
+   "Venus",
+   1312
+  ],
+  [
+   "Projector",
+   1321
+  ],
+  [
+   "Wi-Fi",
+   1332
+  ],
+  [
+   "Delphi",
+   1354
+  ],
+  [
+   "Chalkboard",
+   1364
+  ],
+  [
+   "Full HD",
+   1405
+  ],
+  [
+   "Wi-Fi",
+   1459
+  ],
+  [
+   "AC",
+   1473
+  ],
+  [
+   "Included Extras",
+   1482
+  ],
+  [
+   "Shared",
+   1502
+  ],
+  [
+   "Coffee",
+   1548
+  ],
+  [
+   "Atmosphere",
+   1644
+  ],
+  [
+   "Converted",
+   1659
+  ],
+  [
+   "Revitalized Biedermeier",
+   1725
+  ],
+  [
+   "Which Should You Pick",
+   1798
+  ],
+  [
+   "Choose Co-Work Vienna",
+   1826
+  ],
+  [
+   "You're",
+   1860
+  ],
+  [
+   "Loffice",
+   2010
+  ],
+  [
+   "You",
+   2044
+  ],
+  [
+   "It",
+   2098
+  ],
+  [
+   "Naschmarkt",
+   2148
+  ],
+  [
+   "You",
+   2245
+  ],
+  [
+   "Their",
+   2273
+  ],
+  [
+   "AC",
+   2313
+  ],
+  [
+   "Choose Loffice Vienna",
+   2327
+  ],
+  [
+   "You",
+   2361
+  ],
+  [
+   "Venus",
+   2422
+  ],
+  [
+   "Delphi",
+   2509
+  ],
+  [
+   "Aesthetic",
+   2589
+  ],
+  [
+   "High",
+   2626
+  ],
+  [
+   "You",
+   2852
+  ],
+  [
+   "Neubau",
+   2912
+  ],
+  [
+   "Quick Note",
+   2950
+  ],
+  [
+   "Coworking Wien",
+   2965
+  ],
+  [
+   "District",
+   2987
+  ],
+  [
+   "If",
+   2997
+  ],
+  [
+   "Coworking Wien",
+   3031
+  ],
+  [
+   "Karajangasse",
+   3050
+  ],
+  [
+   "Vienna",
+   3071
+  ],
+  [
+   "VAT",
+   3164
+  ],
+  [
+   "TV",
+   3183
+  ],
+  [
+   "Mbit Wi-Fi",
+   3214
+  ],
+  [
+   "It",
+   3263
+  ],
+  [
+   "Loffice",
+   3330
+  ],
+  [
+   "Co-Work Vienna",
+   3348
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

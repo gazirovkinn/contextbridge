@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p13-r2",
+ "attempt_id": "a-gemini-p13-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p13",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:10:32+00:00",
+ "seconds": 80.148,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a quiet, private room in Vienna for a job interview tomorrow for just one or two hours, without a half-day minimum. Any options?",
+ "raw_text": "Since tomorrow is Monday and you are booking on a Sunday, your safest options are places with **instant online booking** and a strict **1-hour minimum** (rather than venues that need manual staff approval).\n\n### Best Instant-Book Options (1–2 Hours)\n\n* **Impact Hub Vienna — *The Pod* (7th District, Lindengasse)**\n  * **Why it fits:** A small, quiet 8 m² room with acoustic panels, a screen, and high-speed Wi-Fi—ideal for a solo video interview.\n  * **Price & Minimum:** **€17/hour** (+ 20% VAT), **1-hour minimum**, instant online booking via their website.\n  * **Caveat:** Standard booking hours are **09:00–18:00** (Monday–Friday), so check another option if your interview is earlier than 09:00.\n\n* **Regus & Spaces (Multiple Central Locations)**\n  * **Locations:** Graben, Kärntner Ring, Westbahnhof, Hauptbahnhof (Spaces Icon Central Station), Mariahilfer Straße, Schottenring, etc.\n  * **Why it fits:** Reliable, soundproof private rooms with reception/Wi-Fi.\n  * **Price & Minimum:** **1-hour minimum** with **instant online confirmation** via the Regus or Spaces websites/apps. Rates start around **€26–€29/hour** (+ VAT) at standard hubs and **€45+/hour** at premium addresses (e.g., Kärntner Ring, DC Tower).\n\n* **Spacebase (Aggregator)**\n  * **Why it fits:** Good backup to compare multiple districts at once. Turn on the **\"Instantly bookable spaces\"** filter so you don't get stuck waiting for host approval overnight. (Note: Some individual hosts on Spacebase set a 2-hour minimum, which still works if you need 2 hours.)\n\n---\n\n### Other Hourly Rooms Worth Checking\n\n* **Ruby Paul Workspaces (1st District, Postgasse 8b):** Bookable online via their portal (Nexudus); private meeting rooms start at **€80/hour** (includes barista coffee/tea and a screen).\n* **Postservice.at (1st District, Seitenstettengasse 5/37):** Small meeting room (2–6 people) starting around **€25/hour** (excl. VAT) from 1 hour—just double-check if instant confirmation works on a Sunday.\n* **The Social Hub Vienna (2nd District, Am Tabor 36):** Offers hourly meeting rooms (starting from 2-person rooms) for external guests, bookable online.\n* **Loffice (7th District, Schottenfeldgasse 85):** Typically **€50–€70+/hour** (excl. VAT), bookable via their site or Spacebase.\n\n*(Avoid **Das Packhaus** for this—non-members generally face a 4-hour minimum—and **Coworking Wildgarten**, which is cheap at €12/hour but has no automated online checkout for last-minute Sunday bookings.)*\n\n---\n\n### Backup Option: Micro-Stay Hotel Room\n* **BYHOURS:** If coworking rooms are booked up or your interview is early/late outside office hours, BYHOURS lets you book a private hotel room in Vienna in a **3-hour block** with a custom check-in time—no half-day/overnight rate required, and guaranteed quiet.\n\n### Quick Tips Before You Book\n* **Skip \"Day Pass + Phone Booth\" if timing is strict:** Coworking day passes (e.g., The Social Hub ~€19, Ruby Paul ~€33) give access to acoustic phone booths, but they are first-come, first-served and might be occupied right when your call starts.\n* **Watch for VAT:** Business-center hourly rates in Vienna are usually quoted **netto** (+ 20% VAT).\n* **Don't pay for extra AV gear:** For a 1-on-1 video call on your laptop, you don't need conference room camera add-ons (which some places, like Impact Hub, charge extra for).",
+ "citations": [],
+ "usage": {
+  "input_tokens": 29768,
+  "output_tokens": 5294,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 77.938096,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

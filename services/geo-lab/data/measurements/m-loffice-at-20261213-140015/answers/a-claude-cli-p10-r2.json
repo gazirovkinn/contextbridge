@@ -1,0 +1,108 @@
+{
+ "answer_id": "a-claude-cli-p10-r2",
+ "attempt_id": "a-claude-cli-p10-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p10",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:06:48+00:00",
+ "seconds": 14.614,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Loffice vs Cowork Vienna for a meeting room in Vienna for 6 people: which is better?",
+ "raw_text": "I couldn't find enough to say one is better. I found no listing under the name \"Cowork Vienna\", and I found no confirmed price for a 6-person room at Loffice.\n\n**Loffice Vienna**\n- It's at Schottenfeldgasse 85, in the 7th district. [OneCoworking lists](https://www.onecoworking.com/de/venues/loffice-wien) meeting rooms from about €60/hour.\n- [Coworking Cafe](https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna) says rooms can be booked by the hour.\n- I couldn't confirm a room that seats 6 in Vienna. A Loffice booking page showed 6-seat rooms, but I couldn't tell whether that was the Vienna site. You can check [Loffice's booking calendar](https://loffice.spaces.nexudus.com/en/bookings/search).\n\n**\"Cowork Vienna\"**\n- The nearest match I found was ONE Coworking's CO20 space at Karajangasse 7. Its [meeting rooms for 1–6 people start at €150/hour](https://www.onecoworking.com/venues/co20-coworking-space-wien).\n- If you meant a different operator, tell me the address or a link and I'll compare it properly.\n\n**Other 6-person options**\n- [Spaces Square One](https://workin.space/en/austria/vienna/spaces-vienna-spaces-square-one): €39/hour or €218/day, excluding VAT.\n- [Spaces Icon Central Station](https://workin.space/en/austria/vienna/spaces-vienna-spaces-icon-central-station): €49/hour or €274/day, excluding VAT.\n\n**Which to pick**\n- If Loffice confirms a 6-seat room at around €60/hour, it would be much cheaper than the €150/hour CO20 rate.\n- The Spaces locations may be cheaper still, and Icon Central Station is next to the main train station.\n- Before you book, check the price including VAT, the room's real capacity (6 can be tight), screen or video equipment, and catering.\n\nPrices change with promotions, so confirm them with each venue. What's your date, duration and preferred district? I can narrow this down.\n\nSources:\n- [OneCoworking – Loffice Wien](https://www.onecoworking.com/de/venues/loffice-wien)\n- [Coworking Cafe – Loffice Vienna](https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna)\n- [Loffice booking search](https://loffice.spaces.nexudus.com/en/bookings/search)\n- [OneCoworking – CO20](https://www.onecoworking.com/venues/co20-coworking-space-wien)\n- [Workin.space – Spaces Square One](https://workin.space/en/austria/vienna/spaces-vienna-spaces-square-one)\n- [Workin.space – Spaces Icon Central Station](https://workin.space/en/austria/vienna/spaces-vienna-spaces-icon-central-station)",
+ "citations": [
+  {
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "title": "OneCoworking lists"
+  },
+  {
+   "url": "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "title": "Coworking Cafe"
+  },
+  {
+   "url": "https://loffice.spaces.nexudus.com/en/bookings/search",
+   "title": "Loffice's booking calendar"
+  },
+  {
+   "url": "https://www.onecoworking.com/venues/co20-coworking-space-wien",
+   "title": "meeting rooms for 1–6 people start at €150/hour"
+  },
+  {
+   "url": "https://workin.space/en/austria/vienna/spaces-vienna-spaces-square-one",
+   "title": "Spaces Square One"
+  },
+  {
+   "url": "https://workin.space/en/austria/vienna/spaces-vienna-spaces-icon-central-station",
+   "title": "Spaces Icon Central Station"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6681,
+  "output_tokens": 1247,
+  "cost_usd": 0.0502798
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Loffice Vienna meeting room 6 people price",
+   "Cowork Vienna meeting room rental 6 people price"
+  ],
+  "search_result_urls": [
+   "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "https://livezoku.com/vienna/?p=3606",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://www.office-hub.com/at/listings/6-person-private-office-7b-lassallestrasse-wien-1020-a0t3m00000WKOgFAAX",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://livezoku.com/vienna/meetingloft/",
+   "https://livezoku.com/vienna/?p=4159",
+   "https://loffice.spaces.nexudus.com/en/bookings/search",
+   "https://hubblehq.com/en-us/pass/office-space/10818/brains-and-bodies",
+   "https://www.alliancevirtualoffices.com/at/vienna-meeting-room",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.onecoworking.com/de/venues/loffice-wien",
+   "https://www.onecoworking.com/venues/co20-coworking-space-wien",
+   "https://workin.space/en/austria/vienna/spaces-vienna-spaces-square-one",
+   "https://www.regus.com/en/at/wien/coworking",
+   "https://www.viennaairport.com/en/coworking/packages",
+   "https://www.regus.com/offices/austria/vienna/coworking-space",
+   "https://www.regus.com/en/at/wien/vienna/coworking",
+   "https://workin.space/en/austria/vienna/spaces-vienna-spaces-icon-central-station",
+   "https://regus.com/en-gb/austria/vienna/coworking",
+   "https://hubblehq.com/en-us/pass/office-space/11019/zi8-coworking-and-event-space",
+   "https://workin.space/en/austria/vienna?d=month&t=coworking"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "comparison",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "comparison",
+ "branded": true,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

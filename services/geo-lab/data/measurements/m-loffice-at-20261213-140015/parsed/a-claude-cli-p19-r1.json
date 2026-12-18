@@ -1,0 +1,423 @@
+{
+ "answer_id": "a-claude-cli-p19-r1",
+ "prompt_id": "p19",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Pick",
+   "url": null,
+   "source": "known_entity",
+   "offset": 138,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 160,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Coworking and flex-space operators such as Impact Hub Vienna, Rochus, IWG/Regus, WeWork and Spaces. They list rooms online with capacity filters.",
+   "url": null,
+   "source": "prose",
+   "offset": 205,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Rochus",
+   "entity_id": "e149",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Coworking and flex-space operators such as Impact Hub Vienna, Rochus, IWG/Regus, WeWork and Spaces. They list rooms online with capacity filters.",
+   "url": null,
+   "source": "prose",
+   "offset": 224,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IWG",
+   "entity_id": "e2",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Coworking and flex-space operators such as Impact Hub Vienna, Rochus, IWG/Regus, WeWork and Spaces. They list rooms online with capacity filters.",
+   "url": null,
+   "source": "prose",
+   "offset": 232,
+   "alt_names": []
+  },
+  {
+   "name_raw": "WeWork",
+   "entity_id": "e56",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Coworking and flex-space operators such as Impact Hub Vienna, Rochus, IWG/Regus, WeWork and Spaces. They list rooms online with capacity filters.",
+   "url": null,
+   "source": "prose",
+   "offset": 243,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Meeting-room marketplaces such as Spacebase, Regus.at and Design Offices. You can filter by city, date and capacity.",
+   "url": null,
+   "source": "prose",
+   "offset": 348,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Design Offices",
+   "entity_id": "e150",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Meeting-room marketplaces such as Spacebase, Regus.at and Design Offices. You can filter by city, date and capacity.",
+   "url": null,
+   "source": "prose",
+   "offset": 372,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotels",
+   "entity_id": "e186",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Hotels",
+   "url": null,
+   "source": "known_entity",
+   "offset": 435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Enter *Vienna",
+   "entity_id": "e151",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Enter *Vienna*, the date, the start and end times, and 6 people.",
+   "url": null,
+   "source": "numbered",
+   "offset": 531,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hello",
+   "entity_id": "e152",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "> \"Hello, I'd like to book a meeting room for 6 people in Vienna on [date], from [start] to [end]. Could you please confirm availability, the all-inclusive hourly rate (net and gross), any additional ",
+   "url": null,
+   "source": "prose",
+   "offset": 2058,
+   "alt_names": []
+  },
+  {
+   "name_raw": "I'd",
+   "entity_id": "e153",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "> \"Hello, I'd like to book a meeting room for 6 people in Vienna on [date], from [start] to [end]. Could you please confirm availability, the all-inclusive hourly rate (net and gross), any additional ",
+   "url": null,
+   "source": "prose",
+   "offset": 2065,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 12,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": null,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "There",
+   0
+  ],
+  [
+   "Prices",
+   87
+  ],
+  [
+   "Pick",
+   138
+  ],
+  [
+   "Coworking",
+   160
+  ],
+  [
+   "Impact Hub Vienna",
+   205
+  ],
+  [
+   "Rochus",
+   224
+  ],
+  [
+   "IWG",
+   232
+  ],
+  [
+   "Regus",
+   236
+  ],
+  [
+   "WeWork",
+   243
+  ],
+  [
+   "Spaces",
+   254
+  ],
+  [
+   "They",
+   262
+  ],
+  [
+   "Meeting-room",
+   312
+  ],
+  [
+   "Spacebase",
+   348
+  ],
+  [
+   "Regus.at",
+   359
+  ],
+  [
+   "Design Offices",
+   372
+  ],
+  [
+   "You",
+   388
+  ],
+  [
+   "Hotels",
+   435
+  ],
+  [
+   "They",
+   467
+  ],
+  [
+   "Book",
+   504
+  ],
+  [
+   "Enter",
+   534
+  ],
+  [
+   "Vienna",
+   541
+  ],
+  [
+   "Filter",
+   606
+  ],
+  [
+   "A",
+   645
+  ],
+  [
+   "Check",
+   739
+  ],
+  [
+   "Wi-Fi",
+   782
+  ],
+  [
+   "Book",
+   830
+  ],
+  [
+   "Otherwise",
+   872
+  ],
+  [
+   "Get",
+   912
+  ],
+  [
+   "Listed",
+   943
+  ],
+  [
+   "Austrian VAT",
+   996
+  ],
+  [
+   "Check",
+   1040
+  ],
+  [
+   "At",
+   1065
+  ],
+  [
+   "Divide",
+   1126
+  ],
+  [
+   "Look",
+   1180
+  ],
+  [
+   "If",
+   1308
+  ],
+  [
+   "Include",
+   1380
+  ],
+  [
+   "Get",
+   1444
+  ],
+  [
+   "Enter",
+   1463
+  ],
+  [
+   "UID",
+   1502
+  ],
+  [
+   "VAT ID",
+   1507
+  ],
+  [
+   "It",
+   1557
+  ],
+  [
+   "Most",
+   1595
+  ],
+  [
+   "You",
+   1675
+  ],
+  [
+   "Bookings",
+   1719
+  ],
+  [
+   "Invoices",
+   1733
+  ],
+  [
+   "If",
+   1746
+  ],
+  [
+   "Angebot",
+   1829
+  ],
+  [
+   "For",
+   1843
+  ],
+  [
+   "EU",
+   1873
+  ],
+  [
+   "Austria",
+   1895
+  ],
+  [
+   "VAT ID",
+   1932
+  ],
+  [
+   "Confirm",
+   1940
+  ],
+  [
+   "Tip",
+   1991
+  ],
+  [
+   "When",
+   1998
+  ],
+  [
+   "Hello",
+   2058
+  ],
+  [
+   "I'd",
+   2065
+  ],
+  [
+   "Vienna",
+   2113
+  ],
+  [
+   "Could",
+   2154
+  ],
+  [
+   "VAT ID",
+   2325
+  ],
+  [
+   "Thank",
+   2334
+  ],
+  [
+   "If",
+   2347
+  ],
+  [
+   "I",
+   2437
+  ],
+  [
+   "Vienna",
+   2491
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": false,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

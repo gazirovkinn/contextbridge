@@ -1,0 +1,458 @@
+{
+ "answer_id": "a-claude-cli-p18-r1",
+ "prompt_id": "p18",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spaces: Meetingräume in Wien gibt es ab 29 € pro Stunde. Der Preis hängt von Standort, Raumgröße, Teilnehmerzahl und Extras wie Catering oder Hybrid-Technik ab.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 187,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 280,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 310,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Kärntner Ring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 440,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworkingcafe",
+   "entity_id": "e30",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Coworkingcafe: Einige Räume kosten ab 20 bis 30 € pro Stunde oder 280 € pro Tag. Bei anderen gibt es einen Fixpreis auf Anfrage.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 535,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Hubble: Es gibt 5 Meetingräume an 3 Standorten in Wien.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 670,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weekend.at",
+   "entity_id": "e53",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Weekend.at: Ein privates Inserat im 18. Bezirk hat 31 m² und kostet 80 € netto. Laut Titel ist der Raum auch am Wochenende nutzbar. Ob er stundenweise buchbar ist, weiß ich nicht.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 732,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1058,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datum und Uhrzeit",
+   "entity_id": "e57",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Datum und Uhrzeit",
+   "url": null,
+   "source": "numbered",
+   "offset": 1166,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Anzahl der Personen",
+   "entity_id": "e58",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Anzahl der Personen",
+   "url": null,
+   "source": "numbered",
+   "offset": 1187,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 187,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+  "https://hubblehq.com/meeting-rooms/vienna",
+  "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "hubblehq.com",
+  "coworkingcafe.com",
+  "weekend.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Buchung",
+   22
+  ],
+  [
+   "Ich",
+   43
+  ],
+  [
+   "Anbieter",
+   57
+  ],
+  [
+   "Meetingräume",
+   83
+  ],
+  [
+   "Wien",
+   99
+  ],
+  [
+   "Die Buchung",
+   114
+  ],
+  [
+   "Sie",
+   133
+  ],
+  [
+   "Seiten",
+   154
+  ],
+  [
+   "Anbieter",
+   165
+  ],
+  [
+   "Preise",
+   178
+  ],
+  [
+   "Spaces",
+   191
+  ],
+  [
+   "Meetingräume",
+   201
+  ],
+  [
+   "Wien",
+   217
+  ],
+  [
+   "Stunde",
+   242
+  ],
+  [
+   "Der Preis",
+   250
+  ],
+  [
+   "Standort",
+   270
+  ],
+  [
+   "Raumgröße",
+   280
+  ],
+  [
+   "Teilnehmerzahl",
+   291
+  ],
+  [
+   "Extras",
+   310
+  ],
+  [
+   "Catering",
+   321
+  ],
+  [
+   "Hybrid-Technik",
+   335
+  ],
+  [
+   "Regus",
+   358
+  ],
+  [
+   "Die Seite",
+   367
+  ],
+  [
+   "Konferenzräume",
+   383
+  ],
+  [
+   "Stunde",
+   415
+  ],
+  [
+   "Kärntner Ring",
+   440
+  ],
+  [
+   "Ganztagsbuchungen",
+   455
+  ],
+  [
+   "Regus",
+   483
+  ],
+  [
+   "Buchungen",
+   524
+  ],
+  [
+   "Coworkingcafe",
+   539
+  ],
+  [
+   "Einige Räume",
+   556
+  ],
+  [
+   "Stunde",
+   595
+  ],
+  [
+   "Tag",
+   617
+  ],
+  [
+   "Bei",
+   622
+  ],
+  [
+   "Fixpreis",
+   648
+  ],
+  [
+   "Anfrage",
+   661
+  ],
+  [
+   "Hubble",
+   674
+  ],
+  [
+   "Es",
+   684
+  ],
+  [
+   "Meetingräume",
+   694
+  ],
+  [
+   "Standorten",
+   712
+  ],
+  [
+   "Wien",
+   726
+  ],
+  [
+   "Weekend.at",
+   736
+  ],
+  [
+   "Ein",
+   750
+  ],
+  [
+   "Inserat",
+   763
+  ],
+  [
+   "Bezirk",
+   778
+  ],
+  [
+   "Laut Titel",
+   818
+  ],
+  [
+   "Raum",
+   837
+  ],
+  [
+   "Wochenende",
+   850
+  ],
+  [
+   "Ob",
+   870
+  ],
+  [
+   "Die Preise",
+   919
+  ],
+  [
+   "Seiten",
+   956
+  ],
+  [
+   "Zeitpunkten",
+   967
+  ],
+  [
+   "Zu Verfügbarkeit",
+   980
+  ],
+  [
+   "Echtzeit",
+   1000
+  ],
+  [
+   "Buchungsfristen",
+   1016
+  ],
+  [
+   "Prüfen Sie",
+   1058
+  ],
+  [
+   "Buchung",
+   1092
+  ],
+  [
+   "Anbieter",
+   1105
+  ],
+  [
+   "Damit",
+   1118
+  ],
+  [
+   "Datum",
+   1169
+  ],
+  [
+   "Uhrzeit",
+   1179
+  ],
+  [
+   "Anzahl der Personen",
+   1190
+  ],
+  [
+   "Bezirk",
+   1213
+  ],
+  [
+   "Lage",
+   1225
+  ],
+  [
+   "Beispiel",
+   1235
+  ],
+  [
+   "Hauptbahnhof",
+   1249
+  ],
+  [
+   "Innenstadt",
+   1267
+  ],
+  [
+   "Ausstattung",
+   1281
+  ],
+  [
+   "Beispiel Beamer",
+   1298
+  ],
+  [
+   "Videokonferenz",
+   1315
+  ],
+  [
+   "Catering\n\nMit",
+   1335
+  ],
+  [
+   "Angaben",
+   1356
+  ],
+  [
+   "Räume",
+   1383
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

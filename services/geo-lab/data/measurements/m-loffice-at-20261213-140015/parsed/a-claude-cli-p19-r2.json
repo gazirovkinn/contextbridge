@@ -1,0 +1,309 @@
+{
+ "answer_id": "a-claude-cli-p19-r2",
+ "prompt_id": "p19",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Zoku Vienna: its 6–8 person room is priced per person, about €60 each for 4 hours or more. That is roughly €360 for six people. A deposit may be required, and invoicing is case by case.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1677,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schani Hotels",
+   "entity_id": "e154",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Schani Hotels: a boardroom for up to 6 people. I didn't find an hourly rate, so you'd need to ask for a quote.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1869,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Hourly",
+   "url": null,
+   "source": "known_entity",
+   "offset": 74,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Pick",
+   "url": null,
+   "source": "known_entity",
+   "offset": 172,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Pick a provider. Options include serviced-office chains (Regus, Spaces), hotel boardrooms (Schani Hotels) and Zoku Vienna.",
+   "url": null,
+   "source": "prose",
+   "offset": 229,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 575,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Enter",
+   "entity_id": "e151",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Enter",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1117,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1677,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://hubblehq.com/en-us/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "schanihotels.com",
+  "livezoku.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Booking",
+   0
+  ],
+  [
+   "Vienna",
+   29
+  ],
+  [
+   "Hourly",
+   74
+  ],
+  [
+   "How",
+   155
+  ],
+  [
+   "Pick",
+   172
+  ],
+  [
+   "Options",
+   189
+  ],
+  [
+   "Regus",
+   229
+  ],
+  [
+   "Spaces",
+   236
+  ],
+  [
+   "Schani Hotels",
+   263
+  ],
+  [
+   "Zoku Vienna",
+   282
+  ],
+  [
+   "On",
+   298
+  ],
+  [
+   "Vienna",
+   329
+  ],
+  [
+   "Check",
+   401
+  ],
+  [
+   "Check",
+   502
+  ],
+  [
+   "Extras",
+   575
+  ],
+  [
+   "How",
+   615
+  ],
+  [
+   "Online",
+   653
+  ],
+  [
+   "Rates",
+   734
+  ],
+  [
+   "If",
+   808
+  ],
+  [
+   "Ask",
+   875
+  ],
+  [
+   "VAT",
+   948
+  ],
+  [
+   "Austrian VAT",
+   953
+  ],
+  [
+   "Some",
+   987
+  ],
+  [
+   "How",
+   1091
+  ],
+  [
+   "Enter",
+   1117
+  ],
+  [
+   "VAT ID",
+   1154
+  ],
+  [
+   "UID",
+   1162
+  ],
+  [
+   "Many",
+   1182
+  ],
+  [
+   "If",
+   1222
+  ],
+  [
+   "Rechnung",
+   1258
+  ],
+  [
+   "Some",
+   1312
+  ],
+  [
+   "Check",
+   1374
+  ],
+  [
+   "Some",
+   1399
+  ],
+  [
+   "What I",
+   1480
+  ],
+  [
+   "Regus",
+   1499
+  ],
+  [
+   "Its",
+   1553
+  ],
+  [
+   "Spaces",
+   1599
+  ],
+  [
+   "Zoku Vienna",
+   1681
+  ],
+  [
+   "That",
+   1774
+  ],
+  [
+   "A",
+   1811
+  ],
+  [
+   "Schani Hotels",
+   1873
+  ],
+  [
+   "I",
+   1922
+  ],
+  [
+   "If",
+   1987
+  ],
+  [
+   "I",
+   2041
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

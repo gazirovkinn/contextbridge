@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p10-r1",
+ "attempt_id": "a-gemini-p10-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p10",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:07:33+00:00",
+ "seconds": 45.708,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Loffice vs Cowork Vienna for a meeting room in Vienna for 6 people: which is better?",
+ "raw_text": "For a **6-person meeting**, **Co-Work Vienna** is generally the better choice for **value, full/half-day meetings, and a quiet, focused setting**, while **Loffice Vienna** is better if you want **a larger, more inspiring creative loft space** and are fine paying roughly double per hour.\n\n*(Note: \"Cowork Vienna\" usually refers to **Co-Work Vienna** near Naschmarkt in the 6th district. If you meant **Coworking Wien** at Karajangasse 7 in the 20th district, see the quick note at the bottom.)*\n\n---\n\n### Side-by-Side Comparison\n\n| Feature | **Loffice Vienna** | **Co-Work Vienna** |\n| :--- | :--- | :--- |\n| **Address & Transit** | Schottenfeldgasse 85, 1070 (Neubau)<br>U3 Zieglergasse, U6 Thaliastraße, Trams 5/46 | Stiegengasse 11, 1060 (by Naschmarkt)<br>U4 Kettenbrückengasse, U3 Neubaugasse, Bus 57A |\n| **Best Room for 6** | **Delphi** (up to 8 ppl) or **Venus** (up to 10 ppl) | **Large Meeting / Seminar Room** (up to 8 ppl at table / 10 cinema) |\n| **Room Size** | **Venus:** 24 m² (Delphi sized for up to 8) | ~18–20 m² |\n| **Pricing (excl. VAT)** | **Delphi:** €60/hr<br>**Venus:** €70/hr<br>*(Half/full-day rates via custom quote; ~30 min prep buffer typically included)* | **€28/hr**<br>**€100** half-day (4 hrs)<br>**€180** full day (9:00–18:00)<br>*(+€50/day weekend fee)* |\n| **Equipment** | **Venus:** Projector, Wi-Fi, flipchart<br>**Delphi:** Chalkboard table (brainstorming setup) | Full HD projector, 1–2 flipcharts, mobile whiteboard, Wi-Fi, silent AC |\n| **Included Extras** | Shared open kitchen & terrace; coffee & tea | Coffee, tea, water, fruit basket, final cleaning, direct access to 50+ m² rooftop terrace |\n| **Atmosphere** | Converted shoe factory; airy, artistic, energetic coworking hub | Revitalized Biedermeier house; boutique, intimate, and quiet |\n\n---\n\n### Which Should You Pick?\n\n* **Choose Co-Work Vienna if:**\n  * **You're booking for half a day or a full day:** €100 (4h) or €180 (full day) including drinks, fruit, and terrace access is significantly cheaper than Loffice's €60–€70/hr rates.\n  * **You want a calm, private feel or great food nearby:** It's a smaller, quieter space right next to the **Naschmarkt** (ideal for lunch breaks) and has a 50+ m² rooftop terrace for warmer weather.\n  * **You need climate control:** Their room explicitly includes a silent AC unit.\n\n* **Choose Loffice Vienna if:**\n  * **You want space to spread out or run a creative workshop:** **Venus** (24 m²) gives 6 people noticeably more elbow room than an 18–20 m² room, and **Delphi**'s chalkboard table is great for strategy/brainstorming sessions.\n  * **Aesthetic and \"wow factor\" matter:** High loft ceilings, floor-to-ceiling windows, upcycled furniture, and rotating art exhibits make it feel much less conventional than a standard meeting room—especially good for client workshops or design/creative teams.\n  * **You only need 1–2 hours** in the 7th district and value the Neubau location over price.\n\n---\n\n### Quick Note on \"Coworking Wien\" (20th District)\nIf you were actually looking at **Coworking Wien** (`Karajangasse 7, 1200 Vienna`), they offer a dedicated meeting package for **up to 6 people** at **€150/day (excl. VAT)** including a TV, whiteboard, flipchart, 150 Mbit Wi-Fi, and flatrate coffee/tea/water/juice. It's a solid budget full-day option, though less central than both Loffice (7th) and Co-Work Vienna (6th).",
+ "citations": [],
+ "usage": {
+  "input_tokens": 14888,
+  "output_tokens": 3954,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 43.265749,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "comparison",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "comparison",
+ "branded": true,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

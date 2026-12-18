@@ -1,0 +1,1126 @@
+{
+ "answer_id": "a-gemini-p07-r2",
+ "prompt_id": "p07",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Mergus",
+   "entity_id": "e6",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "2 | Mergus (1010, Am Gestade) | from €25 / hr | from €30 / hr | 1 hr | up to 8 | Projector & screen",
+   "url": null,
+   "source": "table",
+   "offset": 829,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "3 | Co-Work Vienna (1060, Naschmarkt) | €28 / hr | €33.60 / hr | Hourly | up to 8 | Full-HD daylight projector",
+   "url": null,
+   "source": "table",
+   "offset": 949,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 985,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Hourly",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1032,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "4 | Impact Hub – The Aquarium (1070, Neubau) | €32 / hr | €38.40 / hr | 1 hr | up to 10 | Large flat-screen display",
+   "url": null,
+   "source": "table",
+   "offset": 1080,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1105,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1127,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "5 | Das Packhaus – Streetview (1030, Wien Mitte) | €30 / hr *(exempt)* | €30 / hr | 4 hrs (€120) | up to 10 | Projector",
+   "url": null,
+   "source": "table",
+   "offset": 1216,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Am Burggarten Workspace",
+   "entity_id": "e61",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "6 | Am Burggarten Workspace (1010, Opera) | from €33 / hr | ~€39.60 / hr* | 3 hrs (~€99) | up to 6 | 4K projector + VC system",
+   "url": null,
+   "source": "table",
+   "offset": 1360,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus / Spaces",
+   "entity_id": "e16",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "7 | Regus / Spaces (Multiple districts) | €36–€60+ / hr | €43.20–€72+ / hr | 1 hr | 6+ | Flat-screen display",
+   "url": null,
+   "source": "table",
+   "offset": 1510,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Am Burggarten",
+   "entity_id": "e164",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Am Burggarten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1690,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Detailed Ranking",
+   "entity_id": "e216",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Detailed Ranking",
+   "url": null,
+   "source": "headings",
+   "offset": 1748,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Included",
+   "entity_id": "e69",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Included: Presentation screen/monitor, WiFi, coffee (whiteboard available; confirm for 1-hour slots)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1983,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2800,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Large Meeting Room",
+   "entity_id": "e261",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Large Meeting Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2830,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Best All-Inclusive Coworking Vibe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2872,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3557,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting OWL",
+   "entity_id": "e217",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Included: Large presentation display screen (TV/monitor rather than a projector), fast WiFi, whiteboard, flipchart, stationery, and fresh water. Hybrid Meeting OWL camera/mic can be added from €10/hr.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3867,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Streetview Room",
+   "entity_id": "e289",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Streetview Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4119,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kohlmarkt",
+   "entity_id": "e218",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Locations: Multiple across Vienna (e.g., Kohlmarkt, Twin Towers, Messecarree, Icon Tower near Hauptbahnhof)",
+   "url": null,
+   "source": "prose",
+   "offset": 5191,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Twin Towers",
+   "entity_id": "e70",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Locations: Multiple across Vienna (e.g., Kohlmarkt, Twin Towers, Messecarree, Icon Tower near Hauptbahnhof)",
+   "url": null,
+   "source": "prose",
+   "offset": 5202,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Messecarree",
+   "entity_id": "e219",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Locations: Multiple across Vienna (e.g., Kohlmarkt, Twin Towers, Messecarree, Icon Tower near Hauptbahnhof)",
+   "url": null,
+   "source": "prose",
+   "offset": 5215,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Tower",
+   "entity_id": "e41",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Locations: Multiple across Vienna (e.g., Kohlmarkt, Twin Towers, Messecarree, Icon Tower near Hauptbahnhof)",
+   "url": null,
+   "source": "prose",
+   "offset": 5228,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice",
+   "entity_id": "e28",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Screen vs. Projector & Adapters: Spaces like Postservice, Impact Hub, and Regus/Spaces include a flat-screen display; Mergus, Co-Work Vienna, and Das Packhaus use projectors (*Beamer*). Always confirm",
+   "url": null,
+   "source": "prose",
+   "offset": 5740,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Screen vs. Projector & Adapters: Spaces like Postservice, Impact Hub, and Regus/Spaces include a flat-screen display; Mergus, Co-Work Vienna, and Das Packhaus use projectors (*Beamer*). Always confirm",
+   "url": null,
+   "source": "prose",
+   "offset": 5769,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HDMI / USB-C adapters",
+   "entity_id": "e220",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Screen vs. Projector & Adapters: Spaces like Postservice, Impact Hub, and Regus/Spaces include a flat-screen display; Mergus, Co-Work Vienna, and Das Packhaus use projectors (*Beamer*). Always confirm",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5904,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Check Booking Platforms",
+   "entity_id": "e221",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Check Booking Platforms: If your preferred date is full, Spacebase and workin.space let you filter Vienna rooms specifically for 6 people, hourly pricing, WiFi, and screens with live availability. *(N",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5974,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Check Booking Platforms: If your preferred date is full, Spacebase and workin.space let you filter Vienna rooms specifically for 6 people, hourly pricing, WiFi, and screens with live availability. *(N",
+   "url": null,
+   "source": "bulleted",
+   "offset": 6037,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 6193,
+   "alt_names": []
+  },
+  {
+   "name_raw": "& District",
+   "entity_id": "e42",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Venue & District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 550,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 739,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 31,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 829,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "Vienna",
+   19
+  ],
+  [
+   "WiFi",
+   63
+  ],
+  [
+   "Vienna",
+   201
+  ],
+  [
+   "Because Austrian",
+   252
+  ],
+  [
+   "VAT",
+   317
+  ],
+  [
+   "Quick Comparison",
+   517
+  ],
+  [
+   "Rank",
+   537
+  ],
+  [
+   "Venue & District",
+   544
+  ],
+  [
+   "Rate",
+   563
+  ],
+  [
+   "VAT",
+   575
+  ],
+  [
+   "Gross Rate",
+   582
+  ],
+  [
+   "VAT",
+   604
+  ],
+  [
+   "Min",
+   611
+  ],
+  [
+   "Booking",
+   616
+  ],
+  [
+   "Capacity",
+   626
+  ],
+  [
+   "Display Type",
+   637
+  ],
+  [
+   "Postservice.at",
+   715
+  ],
+  [
+   "Schwedenplatz",
+   739
+  ],
+  [
+   "Presentation",
+   799
+  ],
+  [
+   "Mergus",
+   841
+  ],
+  [
+   "Am Gestade",
+   857
+  ],
+  [
+   "Projector",
+   928
+  ],
+  [
+   "Co-Work Vienna",
+   961
+  ],
+  [
+   "Naschmarkt",
+   985
+  ],
+  [
+   "Hourly",
+   1032
+  ],
+  [
+   "Full-HD",
+   1051
+  ],
+  [
+   "Impact Hub",
+   1092
+  ],
+  [
+   "The Aquarium",
+   1105
+  ],
+  [
+   "Neubau",
+   1127
+  ],
+  [
+   "Large",
+   1188
+  ],
+  [
+   "Das Packhaus",
+   1228
+  ],
+  [
+   "Streetview",
+   1243
+  ],
+  [
+   "Wien Mitte",
+   1263
+  ],
+  [
+   "Projector",
+   1348
+  ],
+  [
+   "Am Burggarten Workspace",
+   1372
+  ],
+  [
+   "Opera",
+   1405
+  ],
+  [
+   "K",
+   1484
+  ],
+  [
+   "VC",
+   1498
+  ],
+  [
+   "Regus",
+   1522
+  ],
+  [
+   "Spaces",
+   1530
+  ],
+  [
+   "Multiple",
+   1540
+  ],
+  [
+   "Flat-screen",
+   1617
+  ],
+  [
+   "Verify",
+   1643
+  ],
+  [
+   "Am Burggarten",
+   1690
+  ],
+  [
+   "Detailed Ranking",
+   1752
+  ],
+  [
+   "Postservice.at",
+   1778
+  ],
+  [
+   "Best Overall Budget",
+   1796
+  ],
+  [
+   "District Value",
+   1822
+  ],
+  [
+   "Location",
+   1842
+  ],
+  [
+   "Seitenstettengasse",
+   1854
+  ],
+  [
+   "Wien",
+   1884
+  ],
+  [
+   "Schwedenplatz U1",
+   1899
+  ],
+  [
+   "U4",
+   1916
+  ],
+  [
+   "Price",
+   1924
+  ],
+  [
+   "Included",
+   1987
+  ],
+  [
+   "Presentation",
+   1999
+  ],
+  [
+   "WiFi",
+   2028
+  ],
+  [
+   "Booking",
+   2094
+  ],
+  [
+   "Capacity",
+   2202
+  ],
+  [
+   "Mergus",
+   2298
+  ],
+  [
+   "Virtual Office Vienna",
+   2306
+  ],
+  [
+   "Best Central Space",
+   2332
+  ],
+  [
+   "Full Refreshments",
+   2356
+  ],
+  [
+   "Location",
+   2379
+  ],
+  [
+   "Am Gestade",
+   2391
+  ],
+  [
+   "Wien",
+   2410
+  ],
+  [
+   "Schwedenplatz & Hoher Markt",
+   2424
+  ],
+  [
+   "Price",
+   2457
+  ],
+  [
+   "From",
+   2468
+  ],
+  [
+   "Included",
+   2490
+  ],
+  [
+   "Projector",
+   2502
+  ],
+  [
+   "WiFi",
+   2569
+  ],
+  [
+   "Booking",
+   2660
+  ],
+  [
+   "Uses",
+   2751
+  ],
+  [
+   "TV",
+   2800
+  ],
+  [
+   "Co-Work Vienna",
+   2814
+  ],
+  [
+   "Large Meeting Room",
+   2830
+  ],
+  [
+   "Best All-Inclusive Coworking Vibe",
+   2853
+  ],
+  [
+   "Location",
+   2892
+  ],
+  [
+   "Stiegengasse",
+   2904
+  ],
+  [
+   "Wien",
+   2926
+  ],
+  [
+   "Naschmarkt",
+   2937
+  ],
+  [
+   "U4 Kettenbrückengasse",
+   2950
+  ],
+  [
+   "Price",
+   2977
+  ],
+  [
+   "Watch",
+   3045
+  ],
+  [
+   "PM",
+   3074
+  ],
+  [
+   "Included",
+   3133
+  ],
+  [
+   "Full-HD",
+   3145
+  ],
+  [
+   "WiFi",
+   3194
+  ],
+  [
+   "Why",
+   3333
+  ],
+  [
+   "Very",
+   3354
+  ],
+  [
+   "Impact Hub Vienna",
+   3453
+  ],
+  [
+   "The Aquarium",
+   3474
+  ],
+  [
+   "Best for Flat-Screen TV",
+   3491
+  ],
+  [
+   "Instant Online Booking",
+   3517
+  ],
+  [
+   "Location",
+   3545
+  ],
+  [
+   "Lindengasse",
+   3557
+  ],
+  [
+   "Wien",
+   3578
+  ],
+  [
+   "Neubau",
+   3584
+  ],
+  [
+   "Price",
+   3596
+  ],
+  [
+   "NGOs",
+   3664
+  ],
+  [
+   "Included",
+   3713
+  ],
+  [
+   "Large",
+   3725
+  ],
+  [
+   "TV",
+   3760
+  ],
+  [
+   "WiFi",
+   3802
+  ],
+  [
+   "Hybrid",
+   3860
+  ],
+  [
+   "Meeting OWL",
+   3869
+  ],
+  [
+   "Why",
+   3924
+  ],
+  [
+   "If",
+   3945
+  ],
+  [
+   "Das Packhaus",
+   4103
+  ],
+  [
+   "Streetview Room",
+   4119
+  ],
+  [
+   "Best Value",
+   4139
+  ],
+  [
+   "Hour Sessions",
+   4157
+  ],
+  [
+   "Location",
+   4176
+  ],
+  [
+   "Marxergasse",
+   4188
+  ],
+  [
+   "Wien",
+   4209
+  ],
+  [
+   "Wien Mitte",
+   4220
+  ],
+  [
+   "Price",
+   4236
+  ],
+  [
+   "VAT-exempt",
+   4254
+  ],
+  [
+   "VAT",
+   4318
+  ],
+  [
+   "Postservice",
+   4366
+  ],
+  [
+   "Mergus",
+   4378
+  ],
+  [
+   "Included",
+   4397
+  ],
+  [
+   "Projector",
+   4409
+  ],
+  [
+   "WiFi",
+   4431
+  ],
+  [
+   "The",
+   4533
+  ],
+  [
+   "Skip",
+   4589
+  ],
+  [
+   "Am Burggarten Workspace",
+   4691
+  ],
+  [
+   "Best for Video Conferencing",
+   4718
+  ],
+  [
+   "Opera",
+   4755
+  ],
+  [
+   "Location",
+   4766
+  ],
+  [
+   "Goethegasse",
+   4778
+  ],
+  [
+   "Wien",
+   4798
+  ],
+  [
+   "Price",
+   4807
+  ],
+  [
+   "From",
+   4818
+  ],
+  [
+   "Included",
+   4853
+  ],
+  [
+   "K",
+   4866
+  ],
+  [
+   "WiFi",
+   4921
+  ],
+  [
+   "The",
+   4972
+  ],
+  [
+   "Regus",
+   5076
+  ],
+  [
+   "Spaces",
+   5084
+  ],
+  [
+   "IWG",
+   5092
+  ],
+  [
+   "Best Last-Minute",
+   5100
+  ],
+  [
+   "Outer-District Fallback",
+   5119
+  ],
+  [
+   "Locations",
+   5148
+  ],
+  [
+   "Multiple",
+   5161
+  ],
+  [
+   "Vienna",
+   5177
+  ],
+  [
+   "Kohlmarkt",
+   5191
+  ],
+  [
+   "Twin Towers",
+   5202
+  ],
+  [
+   "Messecarree",
+   5215
+  ],
+  [
+   "Icon Tower",
+   5228
+  ],
+  [
+   "Hauptbahnhof",
+   5244
+  ],
+  [
+   "Price",
+   5262
+  ],
+  [
+   "Typically",
+   5271
+  ],
+  [
+   "Spaces",
+   5321
+  ],
+  [
+   "Included",
+   5388
+  ],
+  [
+   "Presentation",
+   5400
+  ],
+  [
+   "WiFi",
+   5430
+  ],
+  [
+   "Why",
+   5484
+  ],
+  [
+   "Pricier",
+   5508
+  ],
+  [
+   "Hauptbahnhof",
+   5595
+  ],
+  [
+   "Practical Tips Before You Book",
+   5658
+  ],
+  [
+   "Screen",
+   5693
+  ],
+  [
+   "Projector & Adapters",
+   5704
+  ],
+  [
+   "Spaces",
+   5728
+  ],
+  [
+   "Postservice",
+   5740
+  ],
+  [
+   "Impact Hub",
+   5753
+  ],
+  [
+   "Regus",
+   5769
+  ],
+  [
+   "Spaces",
+   5775
+  ],
+  [
+   "Mergus",
+   5813
+  ],
+  [
+   "Co-Work Vienna",
+   5821
+  ],
+  [
+   "Das Packhaus",
+   5841
+  ],
+  [
+   "Beamer",
+   5871
+  ],
+  [
+   "Always",
+   5881
+  ],
+  [
+   "HDMI",
+   5906
+  ],
+  [
+   "USB-C",
+   5913
+  ],
+  [
+   "MacBooks",
+   5964
+  ],
+  [
+   "Check Booking Platforms",
+   5978
+  ],
+  [
+   "If",
+   6005
+  ],
+  [
+   "Spacebase",
+   6039
+  ],
+  [
+   "Vienna",
+   6087
+  ],
+  [
+   "WiFi",
+   6143
+  ],
+  [
+   "Note",
+   6187
+  ],
+  [
+   "The Social Hub Vienna",
+   6193
+  ],
+  [
+   "Am Tabor",
+   6218
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

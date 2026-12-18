@@ -1,0 +1,467 @@
+{
+ "answer_id": "a-claude-cli-p06-r2",
+ "prompt_id": "p06",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Vienna Airport Conference & Innovation Center",
+   "entity_id": "e107",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Vienna Airport Conference & Innovation Center | ca. 27 €/Std. oder 130 €/Tag | Kleine Räume (9–11 m²). Der Standort ist am Flughafen, nicht in der Innenstadt.",
+   "url": null,
+   "source": "table",
+   "offset": 168,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Flughafen",
+   "entity_id": "e282",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Flughafen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 297,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Spaces | ab 29 €/Std. | Der Preis hängt von Standort, Raumgröße, Personenzahl und Extras wie Catering oder Hybrid-Technik ab.",
+   "url": null,
+   "source": "table",
+   "offset": 335,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 395,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 423,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Stephansdom Rooms",
+   "entity_id": "e108",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Stephansdom Rooms | Preis nicht angegeben | Altbau-Seminarräume mit 12–51 m², Flipchart, TV-Screen und WLAN. Sie liegen zentral.",
+   "url": null,
+   "source": "table",
+   "offset": 594,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zipcube",
+   "entity_id": "e37",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Zipcube | ab 336 €/Std. | Für bis zu 100 Personen. Das ist ein Großraum und nicht günstig.",
+   "url": null,
+   "source": "table",
+   "offset": 731,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weekend.at",
+   "entity_id": "e53",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Weekend.at",
+   "url": null,
+   "source": "known_entity",
+   "offset": 847,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vergleiche die Gesamtkosten",
+   "entity_id": "e109",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Vergleiche die Gesamtkosten. Technik, Catering und Reinigung kosten oft extra.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1097,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1128,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 168,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/meeting-rooms",
+  "https://www.eventlocations.com/de/venues/stephandsdom-rooms-vienna",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+  "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls"
+ ],
+ "cited_domains": [
+  "viennaairport.com",
+  "spacesworks.com",
+  "regus.com",
+  "eventlocations.com",
+  "weekend.at",
+  "zipcube.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Günstige Meetingräume",
+   2
+  ],
+  [
+   "Wien\n\nDie",
+   27
+  ],
+  [
+   "Angebote",
+   49
+  ],
+  [
+   "Stunde",
+   114
+  ],
+  [
+   "Anbieter",
+   125
+  ],
+  [
+   "Preis",
+   136
+  ],
+  [
+   "Hinweis",
+   144
+  ],
+  [
+   "Vienna Airport Conference & Innovation Center",
+   172
+  ],
+  [
+   "Std",
+   231
+  ],
+  [
+   "Tag",
+   247
+  ],
+  [
+   "Kleine Räume",
+   253
+  ],
+  [
+   "Der Standort",
+   277
+  ],
+  [
+   "Flughafen",
+   297
+  ],
+  [
+   "Innenstadt",
+   321
+  ],
+  [
+   "Spaces",
+   339
+  ],
+  [
+   "Std",
+   358
+  ],
+  [
+   "Der Preis",
+   365
+  ],
+  [
+   "Standort",
+   385
+  ],
+  [
+   "Raumgröße",
+   395
+  ],
+  [
+   "Personenzahl",
+   406
+  ],
+  [
+   "Extras",
+   423
+  ],
+  [
+   "Catering",
+   434
+  ],
+  [
+   "Hybrid-Technik",
+   448
+  ],
+  [
+   "Regus",
+   473
+  ],
+  [
+   "Std",
+   491
+  ],
+  [
+   "Bei",
+   498
+  ],
+  [
+   "Buchung",
+   514
+  ],
+  [
+   "Anbieter",
+   531
+  ],
+  [
+   "Rabatt",
+   546
+  ],
+  [
+   "Stundenpreis",
+   575
+  ],
+  [
+   "Stephansdom Rooms",
+   598
+  ],
+  [
+   "Preis",
+   620
+  ],
+  [
+   "Altbau-Seminarräume",
+   644
+  ],
+  [
+   "Flipchart",
+   678
+  ],
+  [
+   "TV-Screen",
+   689
+  ],
+  [
+   "WLAN",
+   703
+  ],
+  [
+   "Sie",
+   709
+  ],
+  [
+   "Zipcube",
+   735
+  ],
+  [
+   "Std",
+   756
+  ],
+  [
+   "Für",
+   763
+  ],
+  [
+   "Personen",
+   778
+  ],
+  [
+   "Das",
+   788
+  ],
+  [
+   "Großraum",
+   800
+  ],
+  [
+   "Das Inserat",
+   831
+  ],
+  [
+   "Weekend.at",
+   847
+  ],
+  [
+   "Bezirk",
+   872
+  ],
+  [
+   "Arbeitstag",
+   922
+  ],
+  [
+   "Woche",
+   937
+  ],
+  [
+   "Monat",
+   959
+  ],
+  [
+   "Für",
+   966
+  ],
+  [
+   "Termine",
+   979
+  ],
+  [
+   "Tipps",
+   1011
+  ],
+  [
+   "Sparen",
+   1021
+  ],
+  [
+   "Bei",
+   1032
+  ],
+  [
+   "Stunden",
+   1052
+  ],
+  [
+   "Tagespauschale",
+   1081
+  ],
+  [
+   "Vergleiche",
+   1099
+  ],
+  [
+   "Gesamtkosten",
+   1114
+  ],
+  [
+   "Technik",
+   1128
+  ],
+  [
+   "Catering",
+   1137
+  ],
+  [
+   "Reinigung",
+   1150
+  ],
+  [
+   "Frag",
+   1180
+  ],
+  [
+   "Anbietern",
+   1198
+  ],
+  [
+   "Die Preise",
+   1219
+  ],
+  [
+   "Standort",
+   1241
+  ],
+  [
+   "Wochentag",
+   1258
+  ],
+  [
+   "Aktionen",
+   1297
+  ],
+  [
+   "Die Listenpreise",
+   1309
+  ],
+  [
+   "Prüfe",
+   1354
+  ],
+  [
+   "Buchung",
+   1372
+  ],
+  [
+   "Seite",
+   1399
+  ],
+  [
+   "Wenn",
+   1407
+  ],
+  [
+   "Personenzahl",
+   1419
+  ],
+  [
+   "Datum",
+   1433
+  ],
+  [
+   "Dauer",
+   1440
+  ],
+  [
+   "Bezirk",
+   1450
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

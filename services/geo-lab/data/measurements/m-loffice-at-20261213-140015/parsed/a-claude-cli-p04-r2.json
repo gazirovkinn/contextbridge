@@ -1,0 +1,202 @@
+{
+ "answer_id": "a-claude-cli-p04-r2",
+ "prompt_id": "p04",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus charges from about €25 to €85 per hour. You can book from one hour up to a full week. Full-day bookings get about 30% off.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 142,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Hubble is a marketplace with several Vienna rooms. Its page gives $30–80 per hour, averaging about $60. It doesn't say which Vienna that covers, so treat those figures with caution.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 436,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Virginia",
+   "entity_id": "e35",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "The search also returned pages for Vienna, Virginia (USA). Check that you're on the Austria page.",
+   "url": null,
+   "source": "prose",
+   "offset": 679,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 3,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 142,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+  "https://hubblehq.com/en-us/meeting-rooms/vienna",
+  "https://regus.com/en-us/austria/vienna/meeting-rooms"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Meeting",
+   0
+  ],
+  [
+   "Vienna",
+   17
+  ],
+  [
+   "Austria",
+   25
+  ],
+  [
+   "Premium",
+   84
+  ],
+  [
+   "Providers",
+   130
+  ],
+  [
+   "Regus",
+   146
+  ],
+  [
+   "You",
+   194
+  ],
+  [
+   "Full-day",
+   240
+  ],
+  [
+   "Spaces",
+   281
+  ],
+  [
+   "Vienna",
+   294
+  ],
+  [
+   "One Kaisermühlen",
+   332
+  ],
+  [
+   "A",
+   374
+  ],
+  [
+   "Hubble",
+   440
+  ],
+  [
+   "Vienna",
+   479
+  ],
+  [
+   "Its",
+   493
+  ],
+  [
+   "It",
+   546
+  ],
+  [
+   "Vienna",
+   567
+  ],
+  [
+   "Tips",
+   627
+  ],
+  [
+   "The",
+   636
+  ],
+  [
+   "Vienna",
+   671
+  ],
+  [
+   "Virginia",
+   679
+  ],
+  [
+   "USA",
+   689
+  ],
+  [
+   "Check",
+   695
+  ],
+  [
+   "Austria",
+   720
+  ],
+  [
+   "Prices",
+   736
+  ],
+  [
+   "Check",
+   797
+  ],
+  [
+   "Book",
+   850
+  ],
+  [
+   "The",
+   916
+  ],
+  [
+   "If",
+   956
+  ],
+  [
+   "I",
+   1014
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

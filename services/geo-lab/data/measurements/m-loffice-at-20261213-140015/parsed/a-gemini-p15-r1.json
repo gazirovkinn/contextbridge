@@ -1,0 +1,287 @@
+{
+ "answer_id": "a-gemini-p15-r1",
+ "prompt_id": "p15",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Meine Empfehlung",
+   "entity_id": "e55",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Meine Empfehlung: Loffice Wien (Schottenfeldgasse 85, 1070 Wien).",
+   "url": null,
+   "source": "prose",
+   "offset": 0,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Warum Loffice die bessere Wahl ist",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "Warum Loffice die bessere Wahl ist:",
+   "url": null,
+   "source": "headings",
+   "offset": 20,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Passende Raumgröße",
+   "entity_id": "e142",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Passende Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 115,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi Meeting Room",
+   "entity_id": "e294",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Passende Raumgröße für 6 Personen: Im Loffice sitzt ihr mit 6 Personen bequem und habt Reserven – etwa im Delphi Meeting Room (bis 8 Personen, ab ca. 60 €/Std. netto) oder im Venus Meeting Room (bis 1",
+   "url": null,
+   "source": "bulleted",
+   "offset": 223,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus Meeting Room",
+   "entity_id": "e295",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Passende Raumgröße für 6 Personen: Im Loffice sitzt ihr mit 6 Personen bequem und habt Reserven – etwa im Delphi Meeting Room (bis 8 Personen, ab ca. 60 €/Std. netto) oder im Venus Meeting Room (bis 1",
+   "url": null,
+   "source": "bulleted",
+   "offset": 296,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Postservice.at",
+   "url": null,
+   "source": "known_entity",
+   "offset": 456,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 563,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 739,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": null,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Meine Empfehlung",
+   2
+  ],
+  [
+   "Loffice Wien",
+   20
+  ],
+  [
+   "Schottenfeldgasse",
+   36
+  ],
+  [
+   "Wien",
+   63
+  ],
+  [
+   "Warum Loffice",
+   73
+  ],
+  [
+   "Wahl",
+   99
+  ],
+  [
+   "Passende Raumgröße",
+   115
+  ],
+  [
+   "Personen",
+   140
+  ],
+  [
+   "Im Loffice",
+   152
+  ],
+  [
+   "Personen",
+   179
+  ],
+  [
+   "Reserven",
+   204
+  ],
+  [
+   "Delphi Meeting Room",
+   225
+  ],
+  [
+   "Personen",
+   254
+  ],
+  [
+   "Std",
+   276
+  ],
+  [
+   "Venus Meeting Room",
+   298
+  ],
+  [
+   "Personen",
+   327
+  ],
+  [
+   "Std",
+   349
+  ],
+  [
+   "Beamer",
+   367
+  ],
+  [
+   "Flipchart",
+   375
+  ],
+  [
+   "Highspeed-WLAN",
+   389
+  ],
+  [
+   "Auf",
+   410
+  ],
+  [
+   "Buchungen",
+   422
+  ],
+  [
+   "Anders",
+   445
+  ],
+  [
+   "Postservice.at",
+   456
+  ],
+  [
+   "Virtual-Office",
+   483
+  ],
+  [
+   "Geschäftsadressen-Anbieter",
+   499
+  ],
+  [
+   "Bezirk",
+   532
+  ],
+  [
+   "Besprechungsraum",
+   563
+  ],
+  [
+   "Personen",
+   594
+  ],
+  [
+   "Bestandskunden",
+   622
+  ],
+  [
+   "Anfrage",
+   680
+  ],
+  [
+   "Loffice",
+   711
+  ],
+  [
+   "Coworking",
+   739
+  ],
+  [
+   "Meeting-Space",
+   754
+  ],
+  [
+   "Buchungen",
+   785
+  ],
+  [
+   "Minuten Vor",
+   811
+  ],
+  [
+   "Nachbereitungszeit",
+   828
+  ],
+  [
+   "Anfragen",
+   849
+  ],
+  [
+   "Buchen",
+   858
+  ],
+  [
+   "Woche",
+   887
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

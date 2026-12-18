@@ -1,0 +1,701 @@
+{
+ "answer_id": "a-gemini-p03-r2",
+ "prompt_id": "p03",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Consolmo",
+   "entity_id": "e177",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Consolmo *(multiple central locations: Stephansplatz, Modenapark, Skodagasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 363,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Modenapark",
+   "entity_id": "e178",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Consolmo *(multiple central locations: Stephansplatz, Modenapark, Skodagasse)*",
+   "url": null,
+   "source": "prose",
+   "offset": 423,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Skodagasse",
+   "entity_id": "e179",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Consolmo *(multiple central locations: Stephansplatz, Modenapark, Skodagasse)*",
+   "url": null,
+   "source": "prose",
+   "offset": 435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Workspaces",
+   "entity_id": "e21",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Ruby Workspaces – Ruby Paul *(1010, Postgasse 8b)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 729,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Postgasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 771,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna *(1060, Stiegengasse 11, near Naschmarkt)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 985,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1036,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Design Thinking Space Vienna",
+   "entity_id": "e180",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Design Thinking Space Vienna *(1100, Absberggasse 27 / Ankerbrotfabrik)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1304,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2245,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Rondo Suite",
+   "entity_id": "e118",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Rondo Suite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2302,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Das Packhaus *(1030 Vienna)* – *Streetview Room* (30 m², up to 10 people) includes projector and WiFi; coffee/tea/drink packages are optional add-ons.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2421,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Streetview Room",
+   "entity_id": "e289",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Streetview Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2459,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice Wien",
+   "entity_id": "e1",
+   "position": 13,
+   "is_offer": true,
+   "snippet": "Loffice Wien *(1070, Schottenfeldgasse 85)* – *Venus* room (24 m², up to 10 people) includes projector/screen and WiFi, with kitchen/coffee & tea options.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2582,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2635,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus & Spaces",
+   "entity_id": "e16",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Regus & Spaces *(Innere Stadt, Neubau, Hauptbahnhof / Icon Tower, etc.)* – plug-and-play small rooms (4–12 people) with WiFi and TV/projector; coffee/tea service or catering can be bundled.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2747,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Regus & Spaces *(Innere Stadt, Neubau, Hauptbahnhof / Icon Tower, etc.)* – plug-and-play small rooms (4–12 people) with WiFi and TV/projector; coffee/tea service or catering can be bundled.",
+   "url": null,
+   "source": "prose",
+   "offset": 2770,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Regus & Spaces *(Innere Stadt, Neubau, Hauptbahnhof / Icon Tower, etc.)* – plug-and-play small rooms (4–12 people) with WiFi and TV/projector; coffee/tea service or catering can be bundled.",
+   "url": null,
+   "source": "prose",
+   "offset": 2784,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Tower",
+   "entity_id": "e41",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Icon Tower",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2807,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Regus & Spaces *(Innere Stadt, Neubau, Hauptbahnhof / Icon Tower, etc.)* – plug-and-play small rooms (4–12 people) with WiFi and TV/projector; coffee/tea service or catering can be bundled.",
+   "url": null,
+   "source": "prose",
+   "offset": 2882,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(1070, Lindengasse)* & The Social Hub *(1020, Prater)* – modular small/medium rooms with AV screens and WiFi, plus bookable coffee and drink packages.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2943,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2975,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub",
+   "entity_id": "e11",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(1070, Lindengasse)* & The Social Hub *(1020, Prater)* – modular small/medium rooms with AV screens and WiFi, plus bookable coffee and drink packages.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2991,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3018,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Tip for Comparing & Booking",
+   "entity_id": "e181",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Tip for Comparing & Booking",
+   "url": null,
+   "source": "headings",
+   "offset": 3129,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "You can also browse and filter smaller neighborhood rooms across Vienna on Spacebase or imGrätzl using filters for capacity, screen/projector, WiFi, and included beverages—just confirm whether *Geträn",
+   "url": null,
+   "source": "prose",
+   "offset": 3236,
+   "alt_names": []
+  },
+  {
+   "name_raw": "imGrätzl",
+   "entity_id": "e13",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "You can also browse and filter smaller neighborhood rooms across Vienna on Spacebase or imGrätzl using filters for capacity, screen/projector, WiFi, and included beverages—just confirm whether *Geträn",
+   "url": null,
+   "source": "prose",
+   "offset": 3253,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Included",
+   "entity_id": "e69",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "WiFi & Drinks Included",
+   "url": null,
+   "source": "known_entity",
+   "offset": 342,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 363,
+ "offer_position": 13,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "In Vienna",
+   0
+  ],
+  [
+   "WiFi",
+   146
+  ],
+  [
+   "Some",
+   175
+  ],
+  [
+   "WiFi",
+   262
+  ],
+  [
+   "Screen",
+   320
+  ],
+  [
+   "WiFi & Drinks Included",
+   328
+  ],
+  [
+   "Default",
+   354
+  ],
+  [
+   "Consolmo",
+   367
+  ],
+  [
+   "Stephansplatz",
+   408
+  ],
+  [
+   "Modenapark",
+   423
+  ],
+  [
+   "Skodagasse",
+   435
+  ],
+  [
+   "Room",
+   454
+  ],
+  [
+   "Small",
+   467
+  ],
+  [
+   "Included",
+   523
+  ],
+  [
+   "Presentation",
+   535
+  ],
+  [
+   "TV",
+   555
+  ],
+  [
+   "ClickShare",
+   569
+  ],
+  [
+   "WiFi",
+   620
+  ],
+  [
+   "Self-service",
+   691
+  ],
+  [
+   "Ruby Workspaces",
+   733
+  ],
+  [
+   "Ruby Paul",
+   751
+  ],
+  [
+   "Postgasse",
+   771
+  ],
+  [
+   "Room",
+   792
+  ],
+  [
+   "Small",
+   805
+  ],
+  [
+   "Included",
+   853
+  ],
+  [
+   "Large TV",
+   865
+  ],
+  [
+   "WiFi",
+   918
+  ],
+  [
+   "Co-Work Vienna",
+   989
+  ],
+  [
+   "Stiegengasse",
+   1014
+  ],
+  [
+   "Naschmarkt",
+   1036
+  ],
+  [
+   "Room",
+   1055
+  ],
+  [
+   "Bright",
+   1068
+  ],
+  [
+   "Included",
+   1172
+  ],
+  [
+   "Projector",
+   1184
+  ],
+  [
+   "WiFi",
+   1225
+  ],
+  [
+   "Design Thinking Space Vienna",
+   1308
+  ],
+  [
+   "Absberggasse",
+   1347
+  ],
+  [
+   "Ankerbrotfabrik",
+   1365
+  ],
+  [
+   "Room",
+   1389
+  ],
+  [
+   "Workshop-focused",
+   1402
+  ],
+  [
+   "Penthouse",
+   1434
+  ],
+  [
+   "Included",
+   1477
+  ],
+  [
+   "HD",
+   1508
+  ],
+  [
+   "WiFi",
+   1545
+  ],
+  [
+   "Raum",
+   1661
+  ],
+  [
+   "Interaktion",
+   1670
+  ],
+  [
+   "Obere Donaustraße",
+   1693
+  ],
+  [
+   "Room",
+   1722
+  ],
+  [
+   "Better",
+   1735
+  ],
+  [
+   "Included",
+   1822
+  ],
+  [
+   "TV",
+   1839
+  ],
+  [
+   "WiFi",
+   1864
+  ],
+  [
+   "Screen & WiFi Included",
+   1979
+  ],
+  [
+   "Drinks",
+   2003
+  ],
+  [
+   "Flat-Rate",
+   2014
+  ],
+  [
+   "Add-On Package\n\nIf",
+   2026
+  ],
+  [
+   "WiFi",
+   2166
+  ],
+  [
+   "Getränkepauschale",
+   2219
+  ],
+  [
+   "Meeting Suites",
+   2245
+  ],
+  [
+   "Bene",
+   2263
+  ],
+  [
+   "Vienna",
+   2280
+  ],
+  [
+   "Rondo Suite",
+   2302
+  ],
+  [
+   "K",
+   2341
+  ],
+  [
+   "WiFi",
+   2351
+  ],
+  [
+   "Das Packhaus",
+   2425
+  ],
+  [
+   "Vienna",
+   2447
+  ],
+  [
+   "Streetview Room",
+   2459
+  ],
+  [
+   "WiFi",
+   2528
+  ],
+  [
+   "Loffice Wien",
+   2586
+  ],
+  [
+   "Schottenfeldgasse",
+   2609
+  ],
+  [
+   "Venus",
+   2635
+  ],
+  [
+   "WiFi",
+   2706
+  ],
+  [
+   "Regus & Spaces",
+   2751
+  ],
+  [
+   "Innere Stadt",
+   2770
+  ],
+  [
+   "Neubau",
+   2784
+  ],
+  [
+   "Hauptbahnhof",
+   2792
+  ],
+  [
+   "Icon Tower",
+   2807
+  ],
+  [
+   "WiFi",
+   2873
+  ],
+  [
+   "TV",
+   2882
+  ],
+  [
+   "Impact Hub Vienna",
+   2947
+  ],
+  [
+   "Lindengasse",
+   2975
+  ],
+  [
+   "The Social Hub",
+   2993
+  ],
+  [
+   "Prater",
+   3018
+  ],
+  [
+   "AV",
+   3061
+  ],
+  [
+   "WiFi",
+   3076
+  ],
+  [
+   "Tip for Comparing & Booking\nYou",
+   3133
+  ],
+  [
+   "Vienna",
+   3226
+  ],
+  [
+   "Spacebase",
+   3238
+  ],
+  [
+   "Grätzl",
+   3257
+  ],
+  [
+   "WiFi",
+   3312
+  ],
+  [
+   "Getränke",
+   3363
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -837,7 +837,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("demo", help="rebuild report and dashboard from the saved SAII measurement (mock fallback)")
     p.add_argument("--budget", type=int, default=60)
     p.add_argument("--measurement", default=None,
-                   help="measurement id to show instead of the SAII one (a folder name under data/measurements)")
+                   help="measurement id to show instead of the SAII one (e.g. m-loffice-at-20261213-140015)")
     p.set_defaults(fn=cmd_demo)
 
     p = sub.add_parser("audit", help="full measurement of a URL")

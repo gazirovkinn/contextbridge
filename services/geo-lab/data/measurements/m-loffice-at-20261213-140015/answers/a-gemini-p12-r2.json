@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p12-r2",
+ "attempt_id": "a-gemini-p12-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p12",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:09:12+00:00",
+ "seconds": 33.106,
+ "ok": true,
+ "error": null,
+ "prompt_text": "ruhiger Raum Wien 1 Stunde",
+ "raw_text": "Je nachdem, wofür Sie den Raum suchen (ungestörter Call/Meeting, stilles Arbeiten/Lernen oder privates Ausruhen), gibt es in Wien folgende Optionen für ca. 1 Stunde:\n\n### 1. Für Videocalls, Coaching oder ruhige Meetings (ab 1 Stunde buchbar)\n* **ACCELERAS Spaces (1. Bezirk):** Bietet z. B. die *Lounge Vindobona* für 1-on-1-Gespräche oder ruhiges Arbeiten ab 1 Stunde (ca. 35 € inkl. USt.).\n* **Postservice.at / KMU Center (1. Bezirk):** Zentrale, kleine Besprechungsräume ab 1 Stunde (bei Postservice.at ab ca. 25 €/Std. inkl. WLAN & Kaffee).\n* **Regus / Spaces (z. B. 1. Bezirk, Hauptbahnhof, Mariahilfer Straße):** Schallisolierte Besprechungsräume, die sich per App oder Website stundenweise buchen lassen.\n* **Praxis- & Coachingräume (z. B. über *Praxta.at* oder im 6./9. Bezirk):** Ruhige Einzelräume für Gespräche/Beratung, oft schon ab ca. 13–15 €/Std.\n* **Sissi Works (1030 Wien):** Bietet u. a. *Phone & Meeting Booths* sowie kleinere Räume.\n* **Sofortsuche nach Bezirk & Uhrzeit:** Auf Plattformen wie **Spacebase**, **Consolmo** oder **One Coworking** lässt sich gezielt nach „stundenweise“ filtern. *(Hinweis: Da heute Sonntag ist, bei Business-Centern vorab kurz prüfen, ob Zutritt/Buchung am Wochenende automatisch per Code möglich ist.)*\n\n### 2. Kostenlos / günstig zum ruhigen Lernen oder Lesen (auch sonntags)\n* **Österreichische Nationalbibliothek – Lesesäle (Heldenplatz / Neue Burg, 1. Bezirk):** Einer der ruhigsten Orte Wiens und auch sonntags geöffnet (meist 09:00–21:00 Uhr; Benutzerkarte erforderlich).\n* **The Social Hub (Nordbahnstraße 47, 1020) / Zoku Vienna (2. Bezirk):** Bieten ruhige Arbeitsbereiche bzw. buchbare Räume, meist auch am Wochenende.\n\n### 3. Privates Zimmer zum Ausruhen (Stunden-/Tageszimmer)\n* **Dayuse.com / ByHours / DayBreakHotels:** Hier lassen sich reguläre Wiener Hotels für wenige Stunden (meist ab 3 Stunden) diskret und ohne Übernachtung buchen.\n\n---\nFalls Sie etwas für **genau jetzt (Sonntagnachmittag)** oder in einem **bestimmten Bezirk** suchen: Wofür genau brauchen Sie den Raum (Call, Arbeiten, Coaching oder Ausruhen)? Dann kann ich gezielter filtern.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 12785,
+  "output_tokens": 2903,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 30.886627,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "de",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p01-r1",
+ "attempt_id": "a-gemini-p01-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p01",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:20:35+00:00",
+ "seconds": 26.327,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wo kann ich in Wien stundenweise einen Besprechungsraum für 6 Personen mieten, am besten zentral gelegen?",
+ "raw_text": "In zentraler Wiener Lage gibt es mehrere Anbieter, bei denen Sie Meetingräume für 6 Personen unkompliziert stundenweise mieten können. Je nach Budget und gewünschter Atmosphäre bieten sich folgende Optionen an:\n\n### 1. Preiswert & unkompliziert (ab ca. 25 € netto / Std.)\n* **Postservice / 1010.works (1010 Wien, Seitenstettengasse / Nähe Schwedenplatz):** Ruhiger Meetingraum speziell für 2–6 Personen (ab ca. **25 €/Std.** netto, Halbtag 89 €, Ganztag 149 €) inklusive WLAN, Kaffee und Whiteboard.\n* **andys.cc (1060 Wien, Naschmarkt):** Coworking- und Office-Anbieter mit expliziten Meetingräumen für 6 Personen (inkl. Videokonferenz-Ausstattung), stundenweise buchbar.\n* **Impact Hub Vienna (1070 Wien, Lindengasse / Nähe Neubaugasse):** Bietet stundenweise buchbare Meetingräume für kleinere Gruppen direkt neben der Mariahilfer Straße.\n\n### 2. Business Center & Coworking-Ketten (zentral & kurzfristig online buchbar)\n* **Regus & Spaces (mehrere Standorte, u. a. Graben, Schottenring, Opernring, Karlsplatz, Mariahilfer Straße, Hauptbahnhof):** Standardisierte, professionelle Besprechungsräume für 6 Personen, direkt über Website/App stundenweise buchbar (Preise starten je nach Standort meist ab ca. **29 €/Std.**).\n* **Am Burggarten Workspace (1010 Wien, Nähe Burggarten):** Moderner Besprechungsraum für bis zu 6–8 Personen mit 4K-Beamer, Videokonferenzsystem und Klimaanlage (oft Mindestbuchung von 3 Stunden).\n\n### 3. Repräsentativ / Design & Hotels (für Kundentermine)\n* **COLLECTION Business Center (1010 Wien, Tuchlauben 7a / Goldenes Quartier):** Exklusive Besprechungsräume für bis zu 6 Personen mit Empfangsservice, Flatscreen und optionalem Catering.\n* **Office Center Graben (1010 Wien, Graben 12):** Repräsentativer Raum mit Blick auf Graben/Stephansplatz inkl. 4K-Display und Empfang (ca. **80 €/Std.** netto).\n* **Meeting Suites by Bene (1010 Wien):** Hochwertig eingerichtete Design-Räume (z. B. *Studio Suite* oder *Ports Suite* für ca. 4–8 Personen) mit moderner Medientechnik.\n* **Direkt am Hauptbahnhof (falls Gäste per Zug anreisen):** *Schani’s Boardroom* im **Hotel Schani** (schallisoliert, bis 6 Personen, 75-Zoll-Touch-Display & Konferenzkamera) oder die *Meeting Suites* im **Novotel Wien Hauptbahnhof** (bis 6 Personen).\n\n### 4. Vergleichsplattformen für freie Termine\nWenn Sie für ein konkretes Datum und eine bestimmte Uhrzeit direkt verfügbare Räume und Preise vergleichen möchten, lohnen sich:\n* **Spacebase**, **Seatsmatch** oder für kleinere lokale/Grätzl-Räume auch **imGrätzl** (mit Filtern für *Wien*, *6 Personen* und *stundenweise*).\n\n### Kurzer Tipp vor der Buchung\nAchten Sie auf eine eventuelle **Mindestbuchungsdauer** (bei manchen Anbietern 2–3 Stunden) und prüfen Sie, ob **Kaffee/Wasser, Beamer/Screen und MwSt.** (Angebote für Firmen sind meist netto angegeben) bereits im Stundenpreis enthalten sind.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 8709,
+  "output_tokens": 1621,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 23.742439,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

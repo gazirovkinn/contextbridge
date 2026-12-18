@@ -1,0 +1,712 @@
+{
+ "answer_id": "a-gemini-p13-r2",
+ "prompt_id": "p13",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna — *The Pod* (7th District, Lindengasse)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 251,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Pod",
+   "entity_id": "e82",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "The Pod",
+   "url": null,
+   "source": "known_entity",
+   "offset": 276,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 290,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 300,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus & Spaces",
+   "entity_id": "e16",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Regus & Spaces (Multiple Central Locations)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 703,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Kärntner Ring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 780,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Westbahnhof",
+   "entity_id": "e40",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Westbahnhof",
+   "url": null,
+   "source": "known_entity",
+   "offset": 795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces Icon Central Station",
+   "entity_id": "e36",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spaces Icon Central Station",
+   "url": null,
+   "source": "known_entity",
+   "offset": 822,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Mariahilfer Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 852,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 872,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Regus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1058,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DC Tower",
+   "entity_id": "e65",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "DC Tower",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1211,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Spacebase (Aggregator)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1223,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Other Hourly Rooms Worth Checking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1555,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Paul Workspaces",
+   "entity_id": "e32",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces (1st District, Postgasse 8b): Bookable online via their portal (Nexudus); private meeting rooms start at €80/hour (includes barista coffee/tea and a screen).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1584,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Postgasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1624,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Postservice.at (1st District, Seitenstettengasse 5/37): Small meeting room (2–6 people) starting around €25/hour (excl. VAT) from 1 hour—just double-check if instant confirmation works on a Sunday.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1773,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna (2nd District, Am Tabor 36): Offers hourly meeting rooms (starting from 2-person rooms) for external guests, bookable online.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1981,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 19,
+   "is_offer": true,
+   "snippet": "Loffice (7th District, Schottenfeldgasse 85): Typically €50–€70+/hour (excl. VAT), bookable via their site or Spacebase.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2135,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "*(Avoid Das Packhaus for this—non-members generally face a 4-hour minimum—and Coworking Wildgarten, which is cheap at €12/hour but has no automated online checkout for last-minute Sunday bookings.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 2275,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking Wildgarten",
+   "entity_id": "e287",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "*(Avoid Das Packhaus for this—non-members generally face a 4-hour minimum—and Coworking Wildgarten, which is cheap at €12/hour but has no automated online checkout for last-minute Sunday bookings.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 2349,
+   "alt_names": []
+  },
+  {
+   "name_raw": "BYHOURS",
+   "entity_id": "e80",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "BYHOURS: If coworking rooms are booked up or your interview is early/late outside office hours, BYHOURS lets you book a private hotel room in Vienna in a 3-hour block with a custom check-in time—no ha",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2521,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Phone",
+   "entity_id": "e300",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Phone Booth",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2838,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2874,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Paul",
+   "entity_id": "e21",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Ruby Paul",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2923,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Watch for VAT",
+   "entity_id": "e288",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Watch for VAT: Business-center hourly rates in Vienna are usually quoted netto (+ 20% VAT).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3066,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business-center",
+   "entity_id": "e269",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Business-center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3087,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 27,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 251,
+ "offer_position": 19,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Since",
+   0
+  ],
+  [
+   "Monday",
+   18
+  ],
+  [
+   "Sunday",
+   50
+  ],
+  [
+   "Best Instant-Book Options",
+   212
+  ],
+  [
+   "Hours",
+   243
+  ],
+  [
+   "Impact Hub Vienna",
+   255
+  ],
+  [
+   "The Pod",
+   276
+  ],
+  [
+   "District",
+   290
+  ],
+  [
+   "Lindengasse",
+   300
+  ],
+  [
+   "Why",
+   321
+  ],
+  [
+   "A",
+   336
+  ],
+  [
+   "Wi-Fi",
+   408
+  ],
+  [
+   "Price & Minimum",
+   454
+  ],
+  [
+   "VAT",
+   493
+  ],
+  [
+   "Caveat",
+   567
+  ],
+  [
+   "Standard",
+   577
+  ],
+  [
+   "Monday",
+   621
+  ],
+  [
+   "Friday",
+   628
+  ],
+  [
+   "Regus & Spaces",
+   707
+  ],
+  [
+   "Multiple Central Locations",
+   723
+  ],
+  [
+   "Locations",
+   759
+  ],
+  [
+   "Graben",
+   772
+  ],
+  [
+   "Kärntner Ring",
+   780
+  ],
+  [
+   "Westbahnhof",
+   795
+  ],
+  [
+   "Hauptbahnhof",
+   808
+  ],
+  [
+   "Spaces Icon Central Station",
+   822
+  ],
+  [
+   "Mariahilfer Straße",
+   852
+  ],
+  [
+   "Schottenring",
+   872
+  ],
+  [
+   "Why",
+   897
+  ],
+  [
+   "Reliable",
+   912
+  ],
+  [
+   "Wi-Fi",
+   962
+  ],
+  [
+   "Price & Minimum",
+   975
+  ],
+  [
+   "Regus",
+   1058
+  ],
+  [
+   "Spaces",
+   1067
+  ],
+  [
+   "Rates",
+   1089
+  ],
+  [
+   "VAT",
+   1128
+  ],
+  [
+   "Kärntner Ring",
+   1196
+  ],
+  [
+   "DC Tower",
+   1211
+  ],
+  [
+   "Spacebase",
+   1227
+  ],
+  [
+   "Aggregator",
+   1238
+  ],
+  [
+   "Why",
+   1258
+  ],
+  [
+   "Good",
+   1273
+  ],
+  [
+   "Turn",
+   1324
+  ],
+  [
+   "Instantly",
+   1339
+  ],
+  [
+   "Note",
+   1436
+  ],
+  [
+   "Some",
+   1442
+  ],
+  [
+   "Spacebase",
+   1467
+  ],
+  [
+   "Other Hourly Rooms Worth Checking",
+   1549
+  ],
+  [
+   "Ruby Paul Workspaces",
+   1588
+  ],
+  [
+   "District",
+   1614
+  ],
+  [
+   "Postgasse",
+   1624
+  ],
+  [
+   "Bookable",
+   1641
+  ],
+  [
+   "Nexudus",
+   1675
+  ],
+  [
+   "Postservice.at",
+   1777
+  ],
+  [
+   "District",
+   1797
+  ],
+  [
+   "Seitenstettengasse",
+   1807
+  ],
+  [
+   "Small",
+   1835
+  ],
+  [
+   "VAT",
+   1903
+  ],
+  [
+   "Sunday",
+   1973
+  ],
+  [
+   "The Social Hub Vienna",
+   1985
+  ],
+  [
+   "District",
+   2012
+  ],
+  [
+   "Am Tabor",
+   2022
+  ],
+  [
+   "Offers",
+   2038
+  ],
+  [
+   "Loffice",
+   2139
+  ],
+  [
+   "District",
+   2152
+  ],
+  [
+   "Schottenfeldgasse",
+   2162
+  ],
+  [
+   "Typically",
+   2187
+  ],
+  [
+   "VAT",
+   2222
+  ],
+  [
+   "Spacebase",
+   2255
+  ],
+  [
+   "Avoid",
+   2269
+  ],
+  [
+   "Das Packhaus",
+   2277
+  ],
+  [
+   "Coworking Wildgarten",
+   2351
+  ],
+  [
+   "Sunday",
+   2455
+  ],
+  [
+   "Backup Option",
+   2484
+  ],
+  [
+   "Micro-Stay Hotel Room",
+   2499
+  ],
+  [
+   "BYHOURS",
+   2525
+  ],
+  [
+   "If",
+   2536
+  ],
+  [
+   "BYHOURS",
+   2623
+  ],
+  [
+   "Vienna",
+   2669
+  ],
+  [
+   "Quick Tips Before You Book",
+   2790
+  ],
+  [
+   "Skip",
+   2821
+  ],
+  [
+   "Day Pass",
+   2827
+  ],
+  [
+   "Phone Booth",
+   2838
+  ],
+  [
+   "Coworking",
+   2874
+  ],
+  [
+   "The Social Hub",
+   2902
+  ],
+  [
+   "Ruby Paul",
+   2923
+  ],
+  [
+   "Watch for VAT",
+   3070
+  ],
+  [
+   "Business-center",
+   3087
+  ],
+  [
+   "Vienna",
+   3119
+  ],
+  [
+   "VAT",
+   3162
+  ],
+  [
+   "Don't",
+   3172
+  ],
+  [
+   "AV",
+   3192
+  ],
+  [
+   "For",
+   3203
+  ],
+  [
+   "Impact Hub",
+   3314
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

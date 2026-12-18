@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p14-r2",
+ "attempt_id": "a-gemini-p14-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p14",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:10:53+00:00",
+ "seconds": 33.396,
+ "ok": true,
+ "error": null,
+ "prompt_text": "cheap meeting room Vienna hourly",
+ "raw_text": "Affordable hourly meeting rooms in Vienna generally start around **€15–€30/hour (net)** for small rooms (2–6 people), depending on the district and amenities.\n\n---\n\n### 1. Cheapest Direct Venues (Hourly Rates)\n* **Impact Hub Vienna** *(7th district – Neubau)*\n  * **Lviv** (standing room, up to 4 people): **€15/hr** net (€105/day)\n  * **The Pod** (up to 4 people): **€17/hr** net (€110/day)\n  * **The Aquarium** (up to 10 people): **€32/hr** net (€220/day)\n  * *Notes:* NGOs/non-profits get a 20% discount; hybrid video-conferencing add-on starts at €10/hr.\n* **Postservice.at** *(1st district – near Schwedenplatz)*\n  * Small meeting rooms (2–6 people): from **€25/hr** net (€89 half-day / €149 full-day). Usually includes Wi-Fi and coffee.\n* **Cowork Vienna** *(near Naschmarkt – 4th/5th district)*\n  * Bright meeting room (up to ~8–10 people): around **€28/hr** net (€100 for 4 hours / €180 full-day), typically including Wi-Fi, projector, coffee, and tea.\n* **Regus / IWG** *(multiple locations across Vienna, including outskirts/Twin Towers & Hauptbahnhof)*\n  * Entry-level rooms at outer locations can start around **€19–€29/hr**, with discounts for longer bookings.\n\n---\n\n### 2. Ultra-Budget & Community Options (€0–€15/hr)\n* **imGrätzl.at (\"Raumteiler\"):** Neighborhood spaces, shared studios, and small offices rented out hourly by local businesses or creatives, often starting around **€10–€15/hr**.\n* **wienXtra (Jugendinfo)** & **Gebietsbetreuung Stadterneuerung (GB\\*):** Free meeting spaces available on weekdays/by arrangement for youth groups, non-profits, or open neighborhood/community initiatives (not for commercial meetings).\n\n---\n\n### 3. Best Aggregators to Compare & Book Live\nIf you want to filter by exact date, capacity, and district:\n* **Spacebase** – Good for filtering Vienna rooms by hourly price (some basic/side rooms start around €12–€15/hr) and district.\n* **workin.space** & **MatchOffice** – Useful for comparing business centers and coworking rooms.\n\n---\n\n### Quick Booking Tips\n* **Check Net vs. Gross:** Austrian commercial prices are usually listed *netto*—expect **+20% VAT (USt)** on top unless stated otherwise.\n* **Half-day cutoff:** Once you book 3.5–4+ hours, half-day packages (~€80–€120 net) are often cheaper than paying per hour.\n* **District trade-off:** Rooms outside the 1st district (e.g., 2nd, 4th/5th, 7th, 10th, 15th/16th) are noticeably cheaper while still well connected by U-Bahn.\n\nIf you let me know your **group size**, **preferred district(s)**, or **equipment needs** (e.g., monitor/projector, video call setup), I can help narrow this down further.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 11165,
+  "output_tokens": 1394,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 31.091091,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

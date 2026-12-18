@@ -1,0 +1,305 @@
+{
+ "answer_id": "a-claude-cli-p08-r2",
+ "prompt_id": "p08",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus lists rooms in about 18 Vienna locations, including Neubau and Favoriten. Prices start around €25–29 per hour. That's a good default for a conventional, professional boardroom.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 177,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Regus lists rooms in about 18 Vienna locations, including Neubau and Favoriten. Prices start around €25–29 per hour. That's a good default for a conventional, professional boardroom.",
+   "url": null,
+   "source": "prose",
+   "offset": 241,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Favoriten",
+   "entity_id": "e38",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus lists rooms in about 18 Vienna locations, including Neubau and Favoriten. Prices start around €25–29 per hour. That's a good default for a conventional, professional boardroom.",
+   "url": null,
+   "source": "prose",
+   "offset": 252,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Zoku Vienna (\"Not a Bored Room\") is a fully private room for about 6–8 people. It has a rooftop terrace, a projector and a kitchenette. It's priced at about €64 per person for four hours. It suits wor",
+   "url": null,
+   "source": "bulleted",
+   "offset": 575,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Hubble is a booking platform with 5 rooms across 3 Vienna locations. Its FAQ gives roughly $30–80 per hour.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 815,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "LiquidSpace and Alliance Virtual Offices are aggregators. Alliance doesn't publish prices. LiquidSpace also has listings for Vienna, Virginia, so check that you're looking at Vienna, Austria.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 929,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alliance Virtual Offices",
+   "entity_id": "e34",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "LiquidSpace and Alliance Virtual Offices are aggregators. Alliance doesn't publish prices. LiquidSpace also has listings for Vienna, Virginia, so check that you're looking at Vienna, Austria.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 951,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Virginia",
+   "entity_id": "e35",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "LiquidSpace and Alliance Virtual Offices are aggregators. Alliance doesn't publish prices. LiquidSpace also has listings for Vienna, Virginia, so check that you're looking at Vienna, Austria.",
+   "url": null,
+   "source": "prose",
+   "offset": 1072,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 177,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://hubblehq.com/en-us/meeting-rooms/vienna",
+  "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+  "https://www.alliancevirtualoffices.com/at/vienna-meeting-room"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "livezoku.com",
+  "hubblehq.com",
+  "liquidspace.com",
+  "alliancevirtualoffices.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "Vienna",
+   55
+  ],
+  [
+   "Austria",
+   63
+  ],
+  [
+   "None",
+   72
+  ],
+  [
+   "Main",
+   162
+  ],
+  [
+   "Regus",
+   181
+  ],
+  [
+   "Vienna",
+   213
+  ],
+  [
+   "Neubau",
+   241
+  ],
+  [
+   "Favoriten",
+   252
+  ],
+  [
+   "Prices",
+   263
+  ],
+  [
+   "That",
+   300
+  ],
+  [
+   "Spaces",
+   370
+  ],
+  [
+   "It",
+   464
+  ],
+  [
+   "Its",
+   513
+  ],
+  [
+   "Zoku Vienna",
+   579
+  ],
+  [
+   "Not",
+   593
+  ],
+  [
+   "Bored Room",
+   599
+  ],
+  [
+   "It",
+   660
+  ],
+  [
+   "It",
+   717
+  ],
+  [
+   "It",
+   769
+  ],
+  [
+   "Hubble",
+   819
+  ],
+  [
+   "Vienna",
+   872
+  ],
+  [
+   "Its FAQ",
+   890
+  ],
+  [
+   "LiquidSpace",
+   933
+  ],
+  [
+   "Alliance Virtual Offices",
+   953
+  ],
+  [
+   "Alliance",
+   997
+  ],
+  [
+   "LiquidSpace",
+   1030
+  ],
+  [
+   "Vienna",
+   1064
+  ],
+  [
+   "Virginia",
+   1072
+  ],
+  [
+   "Vienna",
+   1114
+  ],
+  [
+   "Austria",
+   1122
+  ],
+  [
+   "How",
+   1134
+  ],
+  [
+   "For",
+   1152
+  ],
+  [
+   "Regus",
+   1193
+  ],
+  [
+   "Spaces",
+   1203
+  ],
+  [
+   "For",
+   1253
+  ],
+  [
+   "Zoku",
+   1308
+  ],
+  [
+   "Prices",
+   1316
+  ],
+  [
+   "Confirm",
+   1375
+  ],
+  [
+   "I",
+   1417
+  ],
+  [
+   "I",
+   1498
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

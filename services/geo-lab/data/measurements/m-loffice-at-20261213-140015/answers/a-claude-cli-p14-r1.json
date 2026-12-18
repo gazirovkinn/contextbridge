@@ -1,0 +1,101 @@
+{
+ "answer_id": "a-claude-cli-p14-r1",
+ "attempt_id": "a-claude-cli-p14-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p14",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:09:36+00:00",
+ "seconds": 13.948,
+ "ok": true,
+ "error": null,
+ "prompt_text": "cheap meeting room Vienna hourly",
+ "raw_text": "Vienna's cheapest hourly meeting rooms start at about €25–29 per hour.\n\n- **Regus:** One Vienna page says rooms cost €25–85 per hour, and another says from €29. Half-day bookings get 20% off and full days get 30% off.\n- **Spaces:** Rooms start at €29 per hour, with an automatic 30% discount for a full day. The Kaisermühlen district location starts at €35 per hour.\n- **HubbleHQ:** This aggregator lists Vienna at about $30–80 per hour. It gives an average of about $60, and the price depends on group size.\n- **Austria-wide:** Regus and Spaces both list rooms from €19 per hour. That figure isn't specific to Vienna, so a Vienna room may not be that cheap.\n\nSome pages carry a Black Friday banner and the Regus figures conflict, so these prices may be out of date. Check the booking page for the current rate and for extra fees such as VAT.\n\nTo keep the cost down, book only the hours you need, choose a smaller room, and book outside the central districts. If you tell me your group size, date and district, I can narrow this down.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Regus – Vienna (promo page)](https://regus.com/en-us/austria/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Kaisermühlen](https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms)\n- [Regus – Meeting rooms in Austria](https://www.regus.com/en/at/meeting-rooms)\n- [Spaces – Austria](https://spacesworks.com/en/at/meeting-rooms)\n- [HubbleHQ – Meeting Rooms in Vienna](https://hubblehq.com/meeting-rooms/vienna)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "title": "Regus – Vienna (promo page)"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+   "title": "Spaces – Kaisermühlen"
+  },
+  {
+   "url": "https://www.regus.com/en/at/meeting-rooms",
+   "title": "Regus – Meeting rooms in Austria"
+  },
+  {
+   "url": "https://spacesworks.com/en/at/meeting-rooms",
+   "title": "Spaces – Austria"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "HubbleHQ – Meeting Rooms in Vienna"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5416,
+  "output_tokens": 788,
+  "cost_usd": 0.030284500000000002
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "cheap meeting room rent hourly Vienna price per hour"
+  ],
+  "search_result_urls": [
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://www.regus.com/en-us/austria/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.regus.com/en-gb/austria/meeting-rooms",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://spacesworks.com/en/at/meeting-rooms",
+   "https://www.regus.com/id-id/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://old.regus.com/offices/united-states/virginia/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

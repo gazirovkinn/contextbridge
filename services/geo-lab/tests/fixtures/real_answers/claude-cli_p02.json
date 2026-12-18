@@ -1,0 +1,143 @@
+{
+ "answer_id": "a-claude-cli-p02-r1",
+ "measurement_id": "fixture-real-20261212",
+ "prompt_id": "p02",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-12T18:32:09+00:00",
+ "seconds": 17.678,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Welche Coworking-Spaces in Wien eignen sich für einen einzelnen Arbeitstag?",
+ "raw_text": "Für einen einzelnen Arbeitstag gibt es in Wien mehrere Coworking-Spaces mit Tagespass. Die Preise liegen laut meiner Recherche meist bei etwa 18 bis 45 € pro Tag. Ein Tag im Außenbezirk ist günstiger, ein Premium-Anbieter in der Inneren Stadt teurer.\n\n**Konkrete Optionen**\n- **Loffice Wien (Schottenfeldgasse, 7. Bezirk):** Tagespässe ab etwa 24 €. Eine andere Seite desselben Vermittlers nennt ab 69 € pro Tag, vermutlich für einen anderen Standort oder ein anderes Angebot. Prüfe den Preis deshalb vor der Buchung.\n- **Coworking Rochuspark (3. Bezirk):** Tagesticket etwa 25 €.\n- **meins01 coworking spaces:** Auch dort kannst du über die Plattform buchen. Den Preis habe ich nicht geprüft.\n- **Spaces (Standort Central Station / ICON):** Eine Kette mit mehreren Standorten in Wien, praktisch bei Anreise mit der Bahn.\n- **Regus:** Viele Standorte in Wien, aber teurer. Ein Tagesbüro kostet dort laut einer Seite ab etwa 179 € pro Person. Das ist eher etwas für Meetings oder Tage, an denen du ein privates Büro brauchst.\n\n**Tipps**\n- Plattformen wie One Coworking und workin.space vergleichen Tagespässe und lassen dich direkt buchen.\n- Prüfe, ob der Preis netto oder brutto ist. workin.space nennt zum Beispiel 25 € ohne MwSt. für einen Platz im Großraumbüro.\n- Die Preise auf One Coworking wurden laut Seite zuletzt am 25. September 2026 geprüft. Schau deshalb vor der Buchung auf die Website des Anbieters.\n- Achte auf Lage, WLAN, Meetingräume und Öffnungszeiten, je nachdem, was du für den Tag brauchst.\n\nWenn du mir Bezirk, Budget und Ausstattungswünsche nennst, kann ich die Auswahl eingrenzen.\n\nSources:\n- [One Coworking – Wien](https://www.onecoworking.com/de/cities/vienna?page=2)\n- [Loffice Wien (One Coworking)](https://www.onecoworking.com/de/venues/loffice-wien)\n- [Coworking Rochuspark (One Coworking)](https://www.onecoworking.com/de/venues/coworking-rochuspark)\n- [meins01 coworking spaces (One Coworking)](https://www.onecoworking.com/de/venues/meins01-coworking-spaces)\n- [workin.space – Coworking Spaces in Wien](https://workin.space/de/coworking/osterreich/viena/wien)\n- [Spaces – Wien Central Station](https://www.spacesworks.com/de/wien/icon)\n- [Regus – Coworking in Wien](https://www.regus.com/en/at/wien/coworking)\n- [Spotahome – Preisvergleich Coworking Wien](https://www.spotahome.com/de/blog/coworking-spaces-in-wien-ein-preisvergleich/)",
+ "citations": [
+  {
+   "url": "https://www.onecoworking.com/de/cities/vienna?page=2",
+   "title": "One Coworking – Wien"
+  },
+  {
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "title": "Loffice Wien (One Coworking)"
+  },
+  {
+   "url": "https://www.onecoworking.com/de/venues/coworking-rochuspark",
+   "title": "Coworking Rochuspark (One Coworking)"
+  },
+  {
+   "url": "https://www.onecoworking.com/de/venues/meins01-coworking-spaces",
+   "title": "meins01 coworking spaces (One Coworking)"
+  },
+  {
+   "url": "https://workin.space/de/coworking/osterreich/viena/wien",
+   "title": "workin.space – Coworking Spaces in Wien"
+  },
+  {
+   "url": "https://www.spacesworks.com/de/wien/icon",
+   "title": "Spaces – Wien Central Station"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/coworking",
+   "title": "Regus – Coworking in Wien"
+  },
+  {
+   "url": "https://www.spotahome.com/de/blog/coworking-spaces-in-wien-ein-preisvergleich/",
+   "title": "Spotahome – Preisvergleich Coworking Wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5338,
+  "output_tokens": 1432,
+  "cost_usd": 0.0363588
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Coworking Wien Tagespass Day Pass Preis"
+  ],
+  "search_result_urls": [
+   "https://www.onecoworking.com/de/cities/vienna?page=2",
+   "https://www.onecoworking.com/de/venues/loffice-wien",
+   "https://www.spotahome.com/de/blog/coworking-spaces-in-wien-ein-preisvergleich/",
+   "https://www.onecoworking.com/venues/loffice-wien",
+   "https://workin.space/de/coworking/osterreich/viena/wien",
+   "https://www.onecoworking.com/de/venues/coworking-rochuspark",
+   "https://www.ganz-wien.at/wirtschaft/coworking-spaces.html",
+   "https://www.regus.com/en-gb/austria/vienna/coworking",
+   "https://www.regus.com/en/at/wien/coworking",
+   "https://www.regus.com/en/at/wien/vienna/coworking",
+   "https://www.regus.com/sv-se/austria/vienna/coworking",
+   "https://www.spacesworks.com/de/at/coworking",
+   "https://www.spacesworks.com/de/wien/icon",
+   "https://www.onecoworking.com/de/venues/meins01-coworking-spaces"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "isolation": {
+   "tools": [
+    "WebSearch"
+   ],
+   "mcp_servers": [],
+   "slash_commands": [],
+   "skills": [],
+   "plugins": [
+    {
+     "name": "claude-video-editor",
+     "path": "~/Developer/claude-video-editor",
+     "source": "claude-video-editor@claude-video-editor",
+     "version": "0.2.0"
+    },
+    {
+     "name": "unslop",
+     "path": "~/.claude/plugins/cache/heydamir/unslop/620163eedb35",
+     "source": "unslop@heydamir"
+    },
+    {
+     "name": "antigravity",
+     "path": "~/.claude/plugins/cache/antigravity-for-claude-code/antigravity/0.32.3",
+     "source": "antigravity@antigravity-for-claude-code",
+     "version": "0.32.3"
+    },
+    {
+     "name": "cc-plugin-agents-md",
+     "path": "builtin",
+     "source": "cc-plugin-agents-md@builtin"
+    },
+    {
+     "name": "cc-plugin-telemetry",
+     "path": "builtin",
+     "source": "cc-plugin-telemetry@builtin"
+    },
+    {
+     "name": "cc-plugin-privacy",
+     "path": "builtin",
+     "source": "cc-plugin-privacy@builtin"
+    },
+    {
+     "name": "cc-plugin-plugin-authoring",
+     "path": "builtin",
+     "source": "cc-plugin-plugin-authoring@builtin"
+    },
+    {
+     "name": "cc-plugin-verbs",
+     "path": "builtin",
+     "source": "cc-plugin-verbs@builtin"
+    },
+    {
+     "name": "cc-plugin-easel",
+     "path": "builtin",
+     "source": "cc-plugin-easel@builtin"
+    }
+   ]
+  },
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1,
+  "cmd": "claude -p --model sonnet --output-format stream-json --safe-mode --strict-mcp-config --disable-slash-commands --no-session-persistence --system-prompt \"<neutral system prompt>\" --tools WebSearch --permission-mode dontAsk --permission-prompts none --allowedTools WebSearch --verbose  < prompt on stdin"
+ },
+ "family": "non_branded",
+ "language": "de"
+}

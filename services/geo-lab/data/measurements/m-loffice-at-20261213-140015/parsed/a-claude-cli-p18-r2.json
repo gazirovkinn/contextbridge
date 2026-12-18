@@ -1,0 +1,394 @@
+{
+ "answer_id": "a-claude-cli-p18-r2",
+ "prompt_id": "p18",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus: Stundenweise, halbtags oder ganztags buchbar, ab ca. 29 €/Stunde. Laut Anbieter gibt es 18 Standorte in Wien, etwa nahe Hauptbahnhof und Flughafen. Ganztags-Buchungen sind laut Anbieter automat",
+   "url": null,
+   "source": "bulleted",
+   "offset": 112,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Stundenweise",
+   "entity_id": "e199",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Stundenweise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 125,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Flughafen",
+   "entity_id": "e282",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Flughafen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 262,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 406,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 434,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworkingcafe",
+   "entity_id": "e30",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Coworkingcafe: Räume ab ca. 20 €/Stunde. Ein Raum im 1030 Wien kostet ab etwa 30 €/Stunde bzw. 280 €/Tag.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 478,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubblehq",
+   "entity_id": "e25",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hubblehq: Plattform mit wenigen Räumen. Die Preise liegen bei etwa 30–80 $/Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 590,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Datum und Uhrzeit",
+   "entity_id": "e57",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Datum und Uhrzeit",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1045,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Anzahl der Personen",
+   "entity_id": "e58",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Anzahl der Personen",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1065,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 112,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+  "https://hubblehq.com/meeting-rooms/vienna",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "coworkingcafe.com",
+  "hubblehq.com",
+  "weekend.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Anbieter",
+   46
+  ],
+  [
+   "Wien",
+   58
+  ],
+  [
+   "Regus",
+   116
+  ],
+  [
+   "Stundenweise",
+   125
+  ],
+  [
+   "Stunde",
+   183
+  ],
+  [
+   "Laut Anbieter",
+   191
+  ],
+  [
+   "Standorte",
+   216
+  ],
+  [
+   "Wien",
+   229
+  ],
+  [
+   "Hauptbahnhof",
+   245
+  ],
+  [
+   "Flughafen",
+   262
+  ],
+  [
+   "Ganztags-Buchungen",
+   273
+  ],
+  [
+   "Anbieter",
+   302
+  ],
+  [
+   "Spaces",
+   346
+  ],
+  [
+   "Ab",
+   356
+  ],
+  [
+   "Stunde",
+   368
+  ],
+  [
+   "Der Preis",
+   376
+  ],
+  [
+   "Standort",
+   396
+  ],
+  [
+   "Raumgröße",
+   406
+  ],
+  [
+   "Personenzahl",
+   417
+  ],
+  [
+   "Extras",
+   434
+  ],
+  [
+   "Catering",
+   445
+  ],
+  [
+   "Hybrid-Technik",
+   459
+  ],
+  [
+   "Coworkingcafe",
+   482
+  ],
+  [
+   "Räume",
+   499
+  ],
+  [
+   "Stunde",
+   517
+  ],
+  [
+   "Ein Raum",
+   525
+  ],
+  [
+   "Wien",
+   542
+  ],
+  [
+   "Stunde",
+   567
+  ],
+  [
+   "Tag",
+   585
+  ],
+  [
+   "Hubblehq",
+   594
+  ],
+  [
+   "Plattform",
+   606
+  ],
+  [
+   "Räumen",
+   628
+  ],
+  [
+   "Die Preise",
+   636
+  ],
+  [
+   "Stunde",
+   671
+  ],
+  [
+   "Einzelinserat",
+   683
+  ],
+  [
+   "Wien",
+   729
+  ],
+  [
+   "Wochenende",
+   758
+  ],
+  [
+   "Das",
+   770
+  ],
+  [
+   "Mietangebot",
+   782
+  ],
+  [
+   "Inserat",
+   798
+  ],
+  [
+   "Die Preise",
+   844
+  ],
+  [
+   "Suchergebnissen",
+   867
+  ],
+  [
+   "Verfügbarkeit",
+   909
+  ],
+  [
+   "Preise",
+   936
+  ],
+  [
+   "Anbieter",
+   967
+  ],
+  [
+   "Wenn",
+   985
+  ],
+  [
+   "Angaben",
+   1003
+  ],
+  [
+   "Datum",
+   1047
+  ],
+  [
+   "Uhrzeit",
+   1057
+  ],
+  [
+   "Anzahl der Personen",
+   1067
+  ],
+  [
+   "Bezirk",
+   1089
+  ],
+  [
+   "Lage",
+   1101
+  ],
+  [
+   "B",
+   1110
+  ],
+  [
+   "Innenstadt",
+   1113
+  ],
+  [
+   "Nähe Hauptbahnhof",
+   1125
+  ],
+  [
+   "Ausstattung",
+   1146
+  ],
+  [
+   "Beamer",
+   1159
+  ],
+  [
+   "Videokonferenz",
+   1167
+  ],
+  [
+   "Catering",
+   1183
+  ],
+  [
+   "Budget\n\nSources",
+   1195
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "answer_id": "a-claude-cli-p13-r1",
+ "attempt_id": "a-claude-cli-p13-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p13",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:09:12+00:00",
+ "seconds": 18.608,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a quiet, private room in Vienna for a job interview tomorrow for just one or two hours, without a half-day minimum. Any options?",
+ "raw_text": "Yes, Vienna has plenty of rooms you can book by the hour. These are the ones that look best for an interview tomorrow. I took the prices and minimums from the providers' own pages. I haven't checked availability for tomorrow, and prices are often listed without VAT.\n\n**Best fits (1-hour minimum, small private rooms)**\n- **[Postservice, 1st district](https://www.postservice.at/en/meeting-rooms):** Rooms seat 2–6 people and come with Wi-Fi and coffee. It costs about €25 for 1 hour. A half day (4 hours) is €89, so you'd avoid that.\n- **[Regus Fleischmarkt (via LiquidSpace)](https://liquidspace.com/at/vienna/vienna/regus-vienna-fleischmarkt):** A private room for 4 is listed at about €22 per hour. It's central and looks professional.\n- **[Regus Vienna](https://www.regus.com/de-de/austria/vienna/meeting-rooms) and [Spaces](https://www.spacesworks.com/en/at/vienna/meeting-rooms):** Both start around €29 per hour, with a 1-hour minimum. Regus runs up to about €115 per hour for its premium option.\n- **[COLLECTION (Goldenes Quartier)](https://www.ubc-collection.com/en/wien/meetingraum/):** This is the most upscale option, from about €59 per hour. It suits you if you want to make a strong impression.\n\n**Other places to check**\n- **[Spacebase](https://www.spacebase.com/en/vienna/):** It has a large selection, with some rooms from about €11–16 per hour. Some venues charge a minimum booking fee, so read each listing.\n- **[Workin.space](https://book.workin.space/en/austria/vienna/meeting-room):** You can filter by hourly rate.\n- **[Meeting Suites (1040)](https://www.meeting-suites.com/suites.html)** and **[easyOffice (Opernring)](https://www.easyofficevienna.at/vorteile/konferenzraum):** Both offer hourly booking.\n\n**Tips for a booking tomorrow**\n- Choose instant-booking platforms like LiquidSpace, Spaces or Regus. Smaller providers may not reply in time.\n- Book 15–30 minutes extra on each side, so you can settle in and aren't rushed if the interview runs over.\n- If the interview is on video, confirm the Wi-Fi quality and that the room is soundproof.\n- Check the cancellation terms and whether the price includes VAT (20%).\n\nIf you tell me the district, the time and whether it's in person or on video, I can narrow this down.\n\nSources:\n- [Postservice meeting rooms](https://www.postservice.at/en/meeting-rooms)\n- [Regus Fleischmarkt on LiquidSpace](https://liquidspace.com/at/vienna/vienna/regus-vienna-fleischmarkt)\n- [Regus Vienna](https://www.regus.com/de-de/austria/vienna/meeting-rooms)\n- [Spaces Vienna](https://www.spacesworks.com/en/at/vienna/meeting-rooms)\n- [COLLECTION](https://www.ubc-collection.com/en/wien/meetingraum/)\n- [Spacebase](https://www.spacebase.com/en/vienna/)\n- [Workin.space](https://book.workin.space/en/austria/vienna/meeting-room)\n- [Meeting Suites](https://www.meeting-suites.com/suites.html)\n- [easyOffice Vienna](https://www.easyofficevienna.at/vorteile/konferenzraum)",
+ "citations": [
+  {
+   "url": "https://www.postservice.at/en/meeting-rooms",
+   "title": "Postservice, 1st district"
+  },
+  {
+   "url": "https://liquidspace.com/at/vienna/vienna/regus-vienna-fleischmarkt",
+   "title": "Regus Fleischmarkt (via LiquidSpace)"
+  },
+  {
+   "url": "https://www.regus.com/de-de/austria/vienna/meeting-rooms",
+   "title": "Regus Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/vienna/meeting-rooms",
+   "title": "Spaces"
+  },
+  {
+   "url": "https://www.ubc-collection.com/en/wien/meetingraum/",
+   "title": "COLLECTION (Goldenes Quartier)"
+  },
+  {
+   "url": "https://www.spacebase.com/en/vienna/",
+   "title": "Spacebase"
+  },
+  {
+   "url": "https://book.workin.space/en/austria/vienna/meeting-room",
+   "title": "Workin.space"
+  },
+  {
+   "url": "https://www.meeting-suites.com/suites.html",
+   "title": "Meeting Suites (1040)"
+  },
+  {
+   "url": "https://www.easyofficevienna.at/vorteile/konferenzraum",
+   "title": "easyOffice (Opernring)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6736,
+  "output_tokens": 1414,
+  "cost_usd": 0.054156499999999996
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "hourly meeting room rent Vienna private room by the hour",
+   "Besprechungsraum stundenweise mieten Wien"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/de-de/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/de/at/vienna/meeting-rooms",
+   "https://www.regus.com/de-ch/austria/vienna/meeting-rooms",
+   "https://www.matchoffice.at/mieten/besprechungsraum/wien-city",
+   "https://www.spacebase.com/de/vienna/",
+   "https://www.meeting-suites.com/suites.html",
+   "https://www.easyofficevienna.at/vorteile/konferenzraum",
+   "https://www.kmu-center.at/raeumlichkeiten",
+   "https://www.ubc-collection.com/wien/meetingraum/",
+   "https://www.imgraetzl.at/region/raumteiler/category/seminarraum-meetingraum",
+   "https://liquidspace.com/us/va/vienna/conference-rooms",
+   "https://liquidspace.com/us/va/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/vienna/meeting-rooms",
+   "https://liquidspace.com/at/vienna/vienna/regus-vienna-fleischmarkt",
+   "https://www.spacebase.com/en/vienna/conference-rooms/",
+   "https://www.spacebase.com/en/vienna/",
+   "https://www.ubc-collection.com/en/wien/meetingraum/",
+   "https://www.postservice.at/en/meeting-rooms",
+   "https://www.ubc-collection.com/en/vienna/meeting-rooms/",
+   "https://book.workin.space/en/austria/vienna/meeting-room"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

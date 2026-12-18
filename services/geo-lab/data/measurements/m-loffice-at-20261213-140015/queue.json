@@ -1,0 +1,829 @@
+{
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "plan_id": "plan-loffice-delphi-meetingraum-v1",
+ "content_hash": "56f73a7875c4bd89dc9b44f72ed175eadc1c20812dfa4aa0e76475eb3721f19a",
+ "lost_in_incident": {
+  "attempt_ids": [
+   "a-claude-cli-p01-r1",
+   "a-claude-cli-p01-r2",
+   "a-gemini-p01-r1",
+   "a-gemini-p01-r2",
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p02-r2",
+   "a-gemini-p02-r1",
+   "a-gemini-p02-r2",
+   "a-claude-cli-p03-r1",
+   "a-claude-cli-p03-r2",
+   "a-claude-cli-p04-r1",
+   "a-claude-cli-p04-r2"
+  ],
+  "note": "geo-lab deleted at 14:02 by E3's probe p05; restored at 14:05"
+ },
+ "resumed": {
+  "by": "E2",
+  "why": "approved plan v1 resumed after the 14:02 deletion; items without a surviving prompt text held back",
+  "held_back": [
+   "a-claude-cli-p02-r1",
+   "a-claude-cli-p02-r2",
+   "a-gemini-p02-r1",
+   "a-gemini-p02-r2"
+  ]
+ },
+ "items": [
+  {
+   "attempt_id": "a-claude-cli-p01-r1",
+   "prompt_id": "p01",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-claude-cli-p01-r2",
+   "prompt_id": "p01",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-gemini-p01-r1",
+   "prompt_id": "p01",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-gemini-p01-r2",
+   "prompt_id": "p01",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-claude-cli-p02-r1",
+   "prompt_id": "p02",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "not_finished",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-claude-cli-p02-r2",
+   "prompt_id": "p02",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "not_finished",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-gemini-p02-r1",
+   "prompt_id": "p02",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "not_finished",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-gemini-p02-r2",
+   "prompt_id": "p02",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "not_finished",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-claude-cli-p03-r1",
+   "prompt_id": "p03",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-claude-cli-p03-r2",
+   "prompt_id": "p03",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-gemini-p03-r1",
+   "prompt_id": "p03",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p03-r2",
+   "prompt_id": "p03",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p04-r1",
+   "prompt_id": "p04",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-claude-cli-p04-r2",
+   "prompt_id": "p04",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered",
+   "status_before_loss": "answered",
+   "note": "answer file lost in the 14:02 deletion of geo-lab; a resume asks it again"
+  },
+  {
+   "attempt_id": "a-gemini-p04-r1",
+   "prompt_id": "p04",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p04-r2",
+   "prompt_id": "p04",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p05-r1",
+   "prompt_id": "p05",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p05-r2",
+   "prompt_id": "p05",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p05-r1",
+   "prompt_id": "p05",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p05-r2",
+   "prompt_id": "p05",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p06-r1",
+   "prompt_id": "p06",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p06-r2",
+   "prompt_id": "p06",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p06-r1",
+   "prompt_id": "p06",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p06-r2",
+   "prompt_id": "p06",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p07-r1",
+   "prompt_id": "p07",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p07-r2",
+   "prompt_id": "p07",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p07-r1",
+   "prompt_id": "p07",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p07-r2",
+   "prompt_id": "p07",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p08-r1",
+   "prompt_id": "p08",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p08-r2",
+   "prompt_id": "p08",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p08-r1",
+   "prompt_id": "p08",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p08-r2",
+   "prompt_id": "p08",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p09-r1",
+   "prompt_id": "p09",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p09-r2",
+   "prompt_id": "p09",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p09-r1",
+   "prompt_id": "p09",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p09-r2",
+   "prompt_id": "p09",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p10-r1",
+   "prompt_id": "p10",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p10-r2",
+   "prompt_id": "p10",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p10-r1",
+   "prompt_id": "p10",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p10-r2",
+   "prompt_id": "p10",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p11-r1",
+   "prompt_id": "p11",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p11-r2",
+   "prompt_id": "p11",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p11-r1",
+   "prompt_id": "p11",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p11-r2",
+   "prompt_id": "p11",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p12-r1",
+   "prompt_id": "p12",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p12-r2",
+   "prompt_id": "p12",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p12-r1",
+   "prompt_id": "p12",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p12-r2",
+   "prompt_id": "p12",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p13-r1",
+   "prompt_id": "p13",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p13-r2",
+   "prompt_id": "p13",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p13-r1",
+   "prompt_id": "p13",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p13-r2",
+   "prompt_id": "p13",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p14-r1",
+   "prompt_id": "p14",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p14-r2",
+   "prompt_id": "p14",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p14-r1",
+   "prompt_id": "p14",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p14-r2",
+   "prompt_id": "p14",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p15-r1",
+   "prompt_id": "p15",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p15-r2",
+   "prompt_id": "p15",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p15-r1",
+   "prompt_id": "p15",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p15-r2",
+   "prompt_id": "p15",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p16-r1",
+   "prompt_id": "p16",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p16-r2",
+   "prompt_id": "p16",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p16-r1",
+   "prompt_id": "p16",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p16-r2",
+   "prompt_id": "p16",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p17-r1",
+   "prompt_id": "p17",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p17-r2",
+   "prompt_id": "p17",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p17-r1",
+   "prompt_id": "p17",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-gemini-p17-r2",
+   "prompt_id": "p17",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-claude-cli-p18-r1",
+   "prompt_id": "p18",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p18-r2",
+   "prompt_id": "p18",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p18-r1",
+   "prompt_id": "p18",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-gemini-p18-r2",
+   "prompt_id": "p18",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-claude-cli-p19-r1",
+   "prompt_id": "p19",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p19-r2",
+   "prompt_id": "p19",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p19-r1",
+   "prompt_id": "p19",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p19-r2",
+   "prompt_id": "p19",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-claude-cli-p20-r1",
+   "prompt_id": "p20",
+   "engine": "claude-cli",
+   "rep": 1,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p20-r2",
+   "prompt_id": "p20",
+   "engine": "claude-cli",
+   "rep": 2,
+   "set": "base",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p20-r1",
+   "prompt_id": "p20",
+   "engine": "gemini",
+   "rep": 1,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-gemini-p20-r2",
+   "prompt_id": "p20",
+   "engine": "gemini",
+   "rep": 2,
+   "set": "base",
+   "status": "collection_error"
+  },
+  {
+   "attempt_id": "a-claude-cli-p01-r3",
+   "prompt_id": "p01",
+   "engine": "claude-cli",
+   "rep": 3,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p01-r4",
+   "prompt_id": "p01",
+   "engine": "claude-cli",
+   "rep": 4,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p01-r3",
+   "prompt_id": "p01",
+   "engine": "gemini",
+   "rep": 3,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p01-r4",
+   "prompt_id": "p01",
+   "engine": "gemini",
+   "rep": 4,
+   "set": "stability",
+   "status": "not_finished"
+  },
+  {
+   "attempt_id": "a-claude-cli-p05-r3",
+   "prompt_id": "p05",
+   "engine": "claude-cli",
+   "rep": 3,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p05-r4",
+   "prompt_id": "p05",
+   "engine": "claude-cli",
+   "rep": 4,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p05-r3",
+   "prompt_id": "p05",
+   "engine": "gemini",
+   "rep": 3,
+   "set": "stability",
+   "status": "not_finished"
+  },
+  {
+   "attempt_id": "a-gemini-p05-r4",
+   "prompt_id": "p05",
+   "engine": "gemini",
+   "rep": 4,
+   "set": "stability",
+   "status": "not_finished"
+  },
+  {
+   "attempt_id": "a-claude-cli-p11-r3",
+   "prompt_id": "p11",
+   "engine": "claude-cli",
+   "rep": 3,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-claude-cli-p11-r4",
+   "prompt_id": "p11",
+   "engine": "claude-cli",
+   "rep": 4,
+   "set": "stability",
+   "status": "answered"
+  },
+  {
+   "attempt_id": "a-gemini-p11-r3",
+   "prompt_id": "p11",
+   "engine": "gemini",
+   "rep": 3,
+   "set": "stability",
+   "status": "not_finished"
+  },
+  {
+   "attempt_id": "a-gemini-p11-r4",
+   "prompt_id": "p11",
+   "engine": "gemini",
+   "rep": 4,
+   "set": "stability",
+   "status": "not_finished"
+  }
+ ],
+ "counts": {
+  "planned": 92,
+  "answered": 76,
+  "no_ai_block": 0,
+  "collection_error": 7,
+  "links_not_extracted": 0,
+  "not_finished": 9,
+  "by_engine": {
+   "claude-cli": {
+    "planned": 46,
+    "answered": 44,
+    "not_finished": 2
+   },
+   "gemini": {
+    "planned": 46,
+    "answered": 32,
+    "not_finished": 7,
+    "collection_error": 7
+   }
+  },
+  "by_set": {
+   "base": 80,
+   "stability": 12
+  }
+ },
+ "started_at": "2026-12-13T14:20:09+01:00",
+ "finished_at": "2026-12-13T14:22:11+01:00",
+ "engines_stopped": {
+  "gemini": "после 7 неудачных ответов (движок отказал в инструменте (команда запрещена в режиме без интерфейса))"
+ },
+ "failures": {
+  "gemini": 7
+ },
+ "stop_reason": "queue_incomplete",
+ "stop_reason_text": "очередь выполнена не полностью: незавершённые позиции подберёт следующий geolab run"
+}

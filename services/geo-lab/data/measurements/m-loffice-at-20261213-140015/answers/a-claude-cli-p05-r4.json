@@ -1,0 +1,115 @@
+{
+ "answer_id": "a-claude-cli-p05-r4",
+ "attempt_id": "a-claude-cli-p05-r4",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p05",
+ "rep": 4,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:13:59+00:00",
+ "seconds": 20.757,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was sind die besten Anbieter für professionelle Meetingräume in Wien für ein kleines Team mit 6 Leuten?",
+ "raw_text": "# Meetingräume in Wien für 6 Personen\n\nDiese Anbieter kommen für ein Team mit 6 Leuten infrage:\n\n| Anbieter | Eignung | Preis (laut Anbieter-/Listing-Seiten) |\n|---|---|---|\n| **Regus** | Viele Standorte in Wien, Stunden-, Halbtages- und Tagesbuchung | ab ca. 29 €/Std. Ganztags automatisch 30 % günstiger als Stundenpreis. |\n| **Spaces** (z. B. Vienna ICON Central Station, 1100) | Räume für ca. 6 Personen, Catering und Präsentationstechnik möglich, kostenlose Besichtigung | ab 29 €/Std., 18 Standorte in Wien |\n| **Talent Garden Vienna** (1090) | Moderner Coworking-Campus, Meetingräume von 10 bis 23 m² | Preis über Liquidspace abfragen |\n| **IHRwork.space** (Hietzing, 1130) | Kleiner, günstiger Anbieter | 15 €/Std. oder 120 €/Tag, zzgl. USt. |\n| **Radisson RED Vienna** | Raum „RED Small“ für bis zu 6 Personen (Boardroom), nahe U-Bahn Schottenring | auf Anfrage |\n| **Zoku Vienna** | Raum „Not A Bored Room“ für 6 bis 8 Personen mit Tageslicht, Blick Richtung Prater | auf Anfrage |\n| **Privatvermietung** (18. Bezirk) | 31 m² Meetingraum, auch am Wochenende | 80 € netto |\n\n## Empfehlung\n- **Preis-Leistung für gelegentliche Meetings:** IHRwork.space, wenn Hietzing für Sie gut erreichbar ist.\n- **Professioneller Auftritt und flexible Standorte:** Regus oder Spaces. Dort gibt es einheitliche Ausstattung und Support, und Sie können den Standort nach Lage wählen.\n- **Besondere Atmosphäre (Workshops, Teamtage):** Zoku, Talent Garden oder das Radisson RED.\n\n## Worauf Sie achten sollten\n- **Raumgröße:** Manche Räume sind als „1–4 Personen“ ausgewiesen. Für 6 Personen sollten Sie die Kapazität ausdrücklich prüfen.\n- **Nettopreise:** Viele Preise gelten zzgl. USt.\n- **Aktualität:** Einige Preise stammen aus Aggregator-Listings und können veraltet sein. Bestätigen Sie sie vor der Buchung.\n- **Technik und Catering:** Prüfen Sie Bildschirm, Videokonferenz, WLAN und Verpflegung.\n- **Lage:** Eine Lage nahe einer U-Bahn-Station ist für Gäste praktisch.\n\nWenn Sie mir Bezirk, Budget und Häufigkeit nennen, grenze ich die Auswahl gern weiter ein.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Liquidspace – Spaces Vienna ICON Central Station](https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room)\n- [Liquidspace – Talent Garden Vienna](https://liquidspace.com/at/wien/wien/talent-garden-vienna/meeting-room-from-10-to-23-sqm)\n- [IHRwork.space Hietzing](https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing)\n- [Radisson RED Vienna (Headbox)](https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063)\n- [Zoku Vienna – Not a Bored Room](https://livezoku.com/vienna/?p=3952)\n- [weekend.at – Meetingraum 18. Bezirk](https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "title": "Liquidspace – Spaces Vienna ICON Central Station"
+  },
+  {
+   "url": "https://liquidspace.com/at/wien/wien/talent-garden-vienna/meeting-room-from-10-to-23-sqm",
+   "title": "Liquidspace – Talent Garden Vienna"
+  },
+  {
+   "url": "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "title": "IHRwork.space Hietzing"
+  },
+  {
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "title": "Radisson RED Vienna (Headbox)"
+  },
+  {
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "title": "Zoku Vienna – Not a Bored Room"
+  },
+  {
+   "url": "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "title": "weekend.at – Meetingraum 18. Bezirk"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6977,
+  "output_tokens": 1997,
+  "cost_usd": 0.059341
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Meetingraum mieten Wien 6 Personen Anbieter",
+   "Besprechungsraum stundenweise mieten Wien Regus Spaces WeWork Impact Hub"
+  ],
+  "search_result_urls": [
+   "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://workin.space/de/tagungsraum/osterreich/viena",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.spacesworks.com/de/meeting-rooms",
+   "https://www.regus.com/cs/at/wien/heiligenstadt/meeting-rooms",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://eventflare.io/spaces/vienna/charming-meeting-room-for-formal-encounters",
+   "https://eventflare.io/spaces/charming-meeting-room-for-formal-encounters",
+   "https://eventflare.io/spaces/vienna/meeting-space-for-small-scale-gatherings",
+   "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "https://eventflare.io/spaces/vienna/quintessential-space-with-a-minimalistic-approach",
+   "https://eventflare.io/spaces/quintessential-space-with-a-minimalistic-approach",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://liquidspace.com/at/wien/wien/talent-garden-vienna/meeting-room-from-10-to-23-sqm",
+   "https://eventflare.io/spaces/vienna/cosy-mini-room-with-elegant-minimalism-for-intimate-collaborations",
+   "https://livezoku.com/vienna/?p=3606"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "stability",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

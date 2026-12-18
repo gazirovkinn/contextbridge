@@ -1,0 +1,904 @@
+{
+ "answer_id": "a-gemini-p11-r1",
+ "prompt_id": "p11",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Günstige Coworking-Spaces & Büro-Services",
+   "entity_id": "e268",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Günstige Coworking-Spaces & Büro-Services: ca. 25 € – 40 € netto/Stunde",
+   "url": null,
+   "source": "bulleted",
+   "offset": 292,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mittleres Segment",
+   "entity_id": "e269",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Mittleres Segment / Business-Center: ca. 40 € – 65 € netto/Stunde",
+   "url": null,
+   "source": "bulleted",
+   "offset": 374,
+   "alt_names": [
+    "Business-Center:"
+   ]
+  },
+  {
+   "name_raw": "Premium-Workspaces & Boutique-Hotels",
+   "entity_id": "e270",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Premium-Workspaces & Boutique-Hotels: ab ca. 70 € – 80 €+ netto/Stunde (z. B. starten Räume bei *Ruby Workspaces* ab rund 80 €/Stunde)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 450,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Workspaces",
+   "entity_id": "e21",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Ruby Workspaces",
+   "url": null,
+   "source": "known_entity",
+   "offset": 557,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Halbtags",
+   "entity_id": "e200",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Halbtags",
+   "url": null,
+   "source": "known_entity",
+   "offset": 751,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 841,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Postservice.at *(1010 Wien, Seitenstettengasse 5/37 – Nähe Schwedenplatz)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1067,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nähe Schwedenplatz",
+   "entity_id": "e198",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Nähe Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1127,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1302,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1376,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Owl",
+   "entity_id": "e217",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Meeting Owl",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1745,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Spaces *(mehrere Standorte in Wien, z. B. Julius-Tandler-Platz 3, 1090 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1791,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cremewerk",
+   "entity_id": "e271",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Cremewerk *(1200 Wien, Dresdner Straße 80)*: Ab 100 € netto für mindestens 2 Stunden (rechnerisch 50 € netto / Stunde), Platz für bis zu 12 Personen, inkl. interaktivem 86\"-Touch-Bildschirm, Kamera, W",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2178,
+   "alt_names": []
+  },
+  {
+   "name_raw": "86\"-Touch-Bildschirm",
+   "entity_id": "e272",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Cremewerk *(1200 Wien, Dresdner Straße 80)*: Ab 100 € netto für mindestens 2 Stunden (rechnerisch 50 € netto / Stunde), Platz für bis zu 12 Personen, inkl. interaktivem 86\"-Touch-Bildschirm, Kamera, W",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2361,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Kommod",
+   "entity_id": "e67",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Das Kommod *(1060 Wien)*: 25 € netto / Stunde (Mindestdauer 3 Stunden) für bis zu 6 Personen – inkl. High-Speed-WLAN, Whiteboard/Flipchart, Kaffee/Tee, allerdings mit Full-HD-Beamer statt TV-Bildschir",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2425,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mindestdauer",
+   "entity_id": "e167",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Mindestdauer",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2482,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Full-HD-Beamer",
+   "entity_id": "e273",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Das Kommod *(1060 Wien)*: 25 € netto / Stunde (Mindestdauer 3 Stunden) für bis zu 6 Personen – inkl. High-Speed-WLAN, Whiteboard/Flipchart, Kaffee/Tee, allerdings mit Full-HD-Beamer statt TV-Bildschir",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2602,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV-Bildschirm",
+   "entity_id": "e133",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "TV-Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2627,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna *(1060 Wien, Stiegengasse 11)*: 28 € netto / Stunde (großer Raum für 6–10 Personen) inkl. High-Speed-WLAN, Kaffee/Tee und Beamer statt Bildschirm.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2642,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2921,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3025,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 80,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 292,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Was",
+   7
+  ],
+  [
+   "Meetingraum",
+   22
+  ],
+  [
+   "Personen",
+   40
+  ],
+  [
+   "Wien",
+   52
+  ],
+  [
+   "Stunde",
+   61
+  ],
+  [
+   "Für",
+   70
+  ],
+  [
+   "Besprechungsraum",
+   80
+  ],
+  [
+   "Personen",
+   107
+  ],
+  [
+   "Preise",
+   127
+  ],
+  [
+   "Wien",
+   137
+  ],
+  [
+   "Stunde",
+   183
+  ],
+  [
+   "USt",
+   204
+  ],
+  [
+   "Laut Marktübersichten",
+   211
+  ],
+  [
+   "Median",
+   245
+  ],
+  [
+   "Stunde",
+   281
+  ],
+  [
+   "Günstige Coworking-Spaces & Büro-Services",
+   296
+  ],
+  [
+   "Stunde",
+   365
+  ],
+  [
+   "Mittleres Segment",
+   378
+  ],
+  [
+   "Business-Center",
+   398
+  ],
+  [
+   "Stunde",
+   441
+  ],
+  [
+   "Premium-Workspaces & Boutique-Hotels",
+   454
+  ],
+  [
+   "Stunde",
+   522
+  ],
+  [
+   "B",
+   535
+  ],
+  [
+   "Räume",
+   546
+  ],
+  [
+   "Ruby Workspaces",
+   557
+  ],
+  [
+   "Stunde",
+   587
+  ],
+  [
+   "Wichtig",
+   598
+  ],
+  [
+   "Kalkulation",
+   614
+  ],
+  [
+   "Viele Anbieter",
+   629
+  ],
+  [
+   "Mindestbuchungsdauer",
+   661
+  ],
+  [
+   "Stunden",
+   698
+  ],
+  [
+   "Nutzung",
+   732
+  ],
+  [
+   "Halbtags",
+   751
+  ],
+  [
+   "Tagespauschalen",
+   766
+  ],
+  [
+   "Gibt",
+   799
+  ],
+  [
+   "Räume",
+   807
+  ],
+  [
+   "Stunde",
+   830
+  ],
+  [
+   "Bildschirm",
+   841
+  ],
+  [
+   "WLAN",
+   856
+  ],
+  [
+   "Ja",
+   865
+  ],
+  [
+   "Optionen",
+   902
+  ],
+  [
+   "Stunde",
+   937
+  ],
+  [
+   "Bildschirm",
+   969
+  ],
+  [
+   "WLAN",
+   994
+  ],
+  [
+   "Direkt",
+   1015
+  ],
+  [
+   "Bildschirm & WLAN",
+   1048
+  ],
+  [
+   "Postservice.at",
+   1071
+  ],
+  [
+   "Wien",
+   1095
+  ],
+  [
+   "Seitenstettengasse",
+   1101
+  ],
+  [
+   "Nähe Schwedenplatz",
+   1127
+  ],
+  [
+   "Preis",
+   1154
+  ],
+  [
+   "Stunde",
+   1181
+  ],
+  [
+   "Kapazität",
+   1196
+  ],
+  [
+   "Personen",
+   1213
+  ],
+  [
+   "Ausstattung",
+   1228
+  ],
+  [
+   "Bildschirm",
+   1243
+  ],
+  [
+   "High-Speed-WLAN",
+   1255
+  ],
+  [
+   "Whiteboard",
+   1272
+  ],
+  [
+   "Kaffee",
+   1284
+  ],
+  [
+   "Impact Hub Vienna",
+   1306
+  ],
+  [
+   "Wien",
+   1328
+  ],
+  [
+   "Preis",
+   1341
+  ],
+  [
+   "Stunde",
+   1365
+  ],
+  [
+   "The Aquarium",
+   1376
+  ],
+  [
+   "Personen",
+   1405
+  ],
+  [
+   "Stunde",
+   1435
+  ],
+  [
+   "The Lounge",
+   1446
+  ],
+  [
+   "Personen",
+   1473
+  ],
+  [
+   "Räume",
+   1492
+  ],
+  [
+   "Leuven",
+   1503
+  ],
+  [
+   "Sonderborg",
+   1510
+  ],
+  [
+   "Personen",
+   1530
+  ],
+  [
+   "Stunde",
+   1562
+  ],
+  [
+   "Ausstattung",
+   1578
+  ],
+  [
+   "Großer Bildschirm",
+   1593
+  ],
+  [
+   "B",
+   1615
+  ],
+  [
+   "Screen",
+   1622
+  ],
+  [
+   "Aquarium",
+   1633
+  ],
+  [
+   "Screen",
+   1648
+  ],
+  [
+   "Leuven",
+   1659
+  ],
+  [
+   "Sonderborg",
+   1666
+  ],
+  [
+   "WLAN",
+   1690
+  ],
+  [
+   "Whiteboard",
+   1696
+  ],
+  [
+   "Flipchart",
+   1708
+  ],
+  [
+   "Video-Konferenzsystem",
+   1719
+  ],
+  [
+   "Meeting Owl",
+   1745
+  ],
+  [
+   "Std",
+   1774
+  ],
+  [
+   "Spaces",
+   1795
+  ],
+  [
+   "Standorte",
+   1814
+  ],
+  [
+   "Wien",
+   1827
+  ],
+  [
+   "B",
+   1836
+  ],
+  [
+   "Julius-Tandler-Platz",
+   1839
+  ],
+  [
+   "Wien",
+   1868
+  ],
+  [
+   "Preis",
+   1881
+  ],
+  [
+   "Meetingräume",
+   1890
+  ],
+  [
+   "Wien",
+   1914
+  ],
+  [
+   "Standort",
+   1927
+  ],
+  [
+   "Stunde",
+   1963
+  ],
+  [
+   "Personen-Räume",
+   1985
+  ],
+  [
+   "Ausstattung",
+   2018
+  ],
+  [
+   "Business-WLAN",
+   2033
+  ],
+  [
+   "Präsentationsbildschirm",
+   2051
+  ],
+  [
+   "Konferenztechnik",
+   2080
+  ],
+  [
+   "Weitere Optionen",
+   2104
+  ],
+  [
+   "Stunde",
+   2138
+  ],
+  [
+   "Mindestbuchung",
+   2150
+  ],
+  [
+   "Beamer",
+   2170
+  ],
+  [
+   "Cremewerk",
+   2182
+  ],
+  [
+   "Wien",
+   2201
+  ],
+  [
+   "Dresdner Straße",
+   2207
+  ],
+  [
+   "Ab",
+   2229
+  ],
+  [
+   "Stunden",
+   2263
+  ],
+  [
+   "Stunde",
+   2301
+  ],
+  [
+   "Platz",
+   2312
+  ],
+  [
+   "Personen",
+   2332
+  ],
+  [
+   "Touch-Bildschirm",
+   2367
+  ],
+  [
+   "Kamera",
+   2387
+  ],
+  [
+   "Whiteboard-Funktion",
+   2395
+  ],
+  [
+   "WLAN",
+   2419
+  ],
+  [
+   "Das Kommod",
+   2429
+  ],
+  [
+   "Wien",
+   2449
+  ],
+  [
+   "Stunde",
+   2472
+  ],
+  [
+   "Mindestdauer",
+   2482
+  ],
+  [
+   "Stunden",
+   2497
+  ],
+  [
+   "Personen",
+   2519
+  ],
+  [
+   "High-Speed-WLAN",
+   2536
+  ],
+  [
+   "Whiteboard",
+   2553
+  ],
+  [
+   "Flipchart",
+   2564
+  ],
+  [
+   "Kaffee",
+   2575
+  ],
+  [
+   "Tee",
+   2582
+  ],
+  [
+   "Full-HD-Beamer",
+   2604
+  ],
+  [
+   "TV-Bildschirm",
+   2627
+  ],
+  [
+   "Co-Work Vienna",
+   2646
+  ],
+  [
+   "Wien",
+   2670
+  ],
+  [
+   "Stiegengasse",
+   2676
+  ],
+  [
+   "Stunde",
+   2710
+  ],
+  [
+   "Raum",
+   2727
+  ],
+  [
+   "Personen",
+   2741
+  ],
+  [
+   "High-Speed-WLAN",
+   2757
+  ],
+  [
+   "Kaffee",
+   2774
+  ],
+  [
+   "Tee",
+   2781
+  ],
+  [
+   "Beamer",
+   2791
+  ],
+  [
+   "Bildschirm",
+   2806
+  ],
+  [
+   "Tipp",
+   2821
+  ],
+  [
+   "Für",
+   2829
+  ],
+  [
+   "Verfügbarkeits",
+   2854
+  ],
+  [
+   "Bezirkscheck",
+   2874
+  ],
+  [
+   "Plattformen",
+   2903
+  ],
+  [
+   "Spacebase",
+   2921
+  ],
+  [
+   "Filter",
+   2962
+  ],
+  [
+   "Personen",
+   2976
+  ],
+  [
+   "Stundenpreis",
+   2993
+  ],
+  [
+   "Bildschirm",
+   3014
+  ],
+  [
+   "TV",
+   3025
+  ],
+  [
+   "WLAN",
+   3034
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,715 @@
+{
+ "answer_id": "a-claude-cli-p05-r3",
+ "prompt_id": "p05",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus: Es gibt laut Regus 18 Standorte in Wien, und die Preise beginnen bei etwa 29 € pro Stunde. Ganztagsbuchungen sind automatisch rund 30 % günstiger als der Stundentarif. Eine andere Regus-Seite n",
+   "url": "https://www.regus.com/en/at/wien/meeting-rooms",
+   "source": "bulleted",
+   "offset": 225,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 793,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 807,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces Icon Central Station",
+   "entity_id": "e36",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spaces Icon Central Station (1100 Wien): Dort gibt es einen privaten Raum für 6 Personen, auf Wunsch mit Catering und Projektionstechnik.",
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "source": "bulleted",
+   "offset": 850,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1088,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IHRwork.space Hietzing",
+   "entity_id": "e27",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "IHRwork.space Hietzing (1130): Die drei Besprechungsräume fassen 6 bis 15 Personen. Sie kosten 15 € pro Stunde, 60 € für einen halben Tag und 120 € für einen ganzen Tag, jeweils netto. Die Rezeption i",
+   "url": "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "source": "bulleted",
+   "offset": 1114,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Talent Garden Wien",
+   "entity_id": "e15",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Talent Garden Wien (1090): Die Meetingräume haben 10 bis 23 m² und passen eher zu einem Tech- oder Startup-Umfeld.",
+   "url": "https://liquidspace.com/at/wien/wien/talent-garden-vienna/meeting-room-from-10-to-23-sqm",
+   "source": "bulleted",
+   "offset": 1470,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Radisson RED Vienna",
+   "entity_id": "e9",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Radisson RED Vienna (Schottenring): Der Raum hat Boardroom-Bestuhlung für bis zu 6 Personen und passt für Führungsrunden oder Interviews.",
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "source": "bulleted",
+   "offset": 1683,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1810,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Zoku Vienna (Prater): Der Raum „Not a Bored Room“ ist für 6 bis 8 Personen gedacht und hat ein stilvolleres, weniger klassisches Büroambiente.",
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "source": "bulleted",
+   "offset": 1927,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1985,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventflare",
+   "entity_id": "e26",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Eventflare listet mehrere kleine Räume bis 6 Gäste, meist mit WLAN, Whiteboard und Flipchart.",
+   "url": "https://eventflare.io/spaces/vienna/meeting-space-for-small-scale-gatherings",
+   "source": "bulleted",
+   "offset": 2143,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Hubble hat nur wenige Räume in Wien (5 an 3 Standorten).",
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "source": "bulleted",
+   "offset": 2319,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Für Kundentermine",
+   "entity_id": "e252",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Für Kundentermine",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2442,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2542,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 15,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 225,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+  "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+  "https://liquidspace.com/at/wien/wien/talent-garden-vienna/meeting-room-from-10-to-23-sqm",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://eventflare.io/spaces/vienna/meeting-space-for-small-scale-gatherings",
+  "https://hubblehq.com/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "liquidspace.com",
+  "workin.space",
+  "headbox.com",
+  "livezoku.com",
+  "eventflare.io",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Meetingräume",
+   2
+  ],
+  [
+   "Wien",
+   18
+  ],
+  [
+   "Personen\n\nDie Recherche",
+   29
+  ],
+  [
+   "Anbieter",
+   65
+  ],
+  [
+   "Die Preise",
+   75
+  ],
+  [
+   "Teil",
+   98
+  ],
+  [
+   "Drittseiten",
+   107
+  ],
+  [
+   "Bitte",
+   145
+  ],
+  [
+   "Buchung",
+   169
+  ],
+  [
+   "Anbieter",
+   182
+  ],
+  [
+   "Große Business-Center-Ketten",
+   196
+  ],
+  [
+   "Regus",
+   229
+  ],
+  [
+   "Es",
+   238
+  ],
+  [
+   "Regus",
+   252
+  ],
+  [
+   "Standorte",
+   310
+  ],
+  [
+   "Wien",
+   323
+  ],
+  [
+   "Preise",
+   337
+  ],
+  [
+   "Stunde",
+   371
+  ],
+  [
+   "Ganztagsbuchungen",
+   379
+  ],
+  [
+   "Stundentarif",
+   442
+  ],
+  [
+   "Eine",
+   456
+  ],
+  [
+   "Regus-Seite",
+   468
+  ],
+  [
+   "Konferenzräume",
+   486
+  ],
+  [
+   "Stunde",
+   513
+  ],
+  [
+   "Preis",
+   542
+  ],
+  [
+   "Standort",
+   561
+  ],
+  [
+   "Raum",
+   574
+  ],
+  [
+   "Spaces",
+   584
+  ],
+  [
+   "Regus",
+   604
+  ],
+  [
+   "IWG",
+   610
+  ],
+  [
+   "Hier",
+   616
+  ],
+  [
+   "Stunde",
+   753
+  ],
+  [
+   "Die Preise",
+   761
+  ],
+  [
+   "Standort",
+   783
+  ],
+  [
+   "Raumgröße",
+   793
+  ],
+  [
+   "Extras",
+   807
+  ],
+  [
+   "Catering",
+   818
+  ],
+  [
+   "Hybridtechnik",
+   832
+  ],
+  [
+   "Spaces Icon Central Station",
+   855
+  ],
+  [
+   "Wien",
+   980
+  ],
+  [
+   "Dort",
+   987
+  ],
+  [
+   "Raum",
+   1015
+  ],
+  [
+   "Personen",
+   1026
+  ],
+  [
+   "Wunsch",
+   1040
+  ],
+  [
+   "Catering",
+   1051
+  ],
+  [
+   "Projektionstechnik",
+   1064
+  ],
+  [
+   "Coworking",
+   1088
+  ],
+  [
+   "Hotelräume",
+   1103
+  ],
+  [
+   "IHRwork.space Hietzing",
+   1119
+  ],
+  [
+   "Die",
+   1218
+  ],
+  [
+   "Besprechungsräume",
+   1227
+  ],
+  [
+   "Personen",
+   1261
+  ],
+  [
+   "Sie",
+   1271
+  ],
+  [
+   "Stunde",
+   1291
+  ],
+  [
+   "Tag",
+   1321
+  ],
+  [
+   "Tag",
+   1352
+  ],
+  [
+   "Die Rezeption",
+   1372
+  ],
+  [
+   "Mo",
+   1390
+  ],
+  [
+   "Fr",
+   1393
+  ],
+  [
+   "Uhr",
+   1409
+  ],
+  [
+   "Das",
+   1422
+  ],
+  [
+   "Option",
+   1445
+  ],
+  [
+   "Recherche",
+   1459
+  ],
+  [
+   "Talent Garden Wien",
+   1475
+  ],
+  [
+   "Die Meetingräume",
+   1595
+  ],
+  [
+   "Tech",
+   1656
+  ],
+  [
+   "Startup-Umfeld",
+   1667
+  ],
+  [
+   "Radisson RED Vienna",
+   1688
+  ],
+  [
+   "Schottenring",
+   1810
+  ],
+  [
+   "Der Raum",
+   1825
+  ],
+  [
+   "Boardroom-Bestuhlung",
+   1838
+  ],
+  [
+   "Personen",
+   1872
+  ],
+  [
+   "Führungsrunden",
+   1895
+  ],
+  [
+   "Interviews",
+   1915
+  ],
+  [
+   "Zoku Vienna",
+   1932
+  ],
+  [
+   "Prater",
+   1985
+  ],
+  [
+   "Der Raum",
+   1994
+  ],
+  [
+   "Not",
+   2004
+  ],
+  [
+   "Bored Room",
+   2010
+  ],
+  [
+   "Personen",
+   2038
+  ],
+  [
+   "Büroambiente",
+   2101
+  ],
+  [
+   "Vermittlungsplattformen",
+   2119
+  ],
+  [
+   "Eventflare",
+   2146
+  ],
+  [
+   "Räume",
+   2258
+  ],
+  [
+   "Gäste",
+   2270
+  ],
+  [
+   "WLAN",
+   2287
+  ],
+  [
+   "Whiteboard",
+   2293
+  ],
+  [
+   "Flipchart",
+   2308
+  ],
+  [
+   "Hubble",
+   2322
+  ],
+  [
+   "Räume",
+   2388
+  ],
+  [
+   "Wien",
+   2397
+  ],
+  [
+   "Standorten",
+   2410
+  ],
+  [
+   "Empfehlung",
+   2427
+  ],
+  [
+   "Für Kundentermine",
+   2442
+  ],
+  [
+   "Rahmen",
+   2480
+  ],
+  [
+   "Regus",
+   2490
+  ],
+  [
+   "Spaces",
+   2501
+  ],
+  [
+   "Dort",
+   2509
+  ],
+  [
+   "Standorte",
+   2519
+  ],
+  [
+   "Empfang",
+   2530
+  ],
+  [
+   "Technik",
+   2542
+  ],
+  [
+   "Standorte",
+   2584
+  ],
+  [
+   "Auswahl",
+   2598
+  ],
+  [
+   "Für",
+   2611
+  ],
+  [
+   "Budget",
+   2627
+  ],
+  [
+   "IHRwork.space Hietzing",
+   2637
+  ],
+  [
+   "Für",
+   2665
+  ],
+  [
+   "Setting",
+   2697
+  ],
+  [
+   "Talent Garden",
+   2708
+  ],
+  [
+   "Zoku",
+   2727
+  ],
+  [
+   "Für",
+   2734
+  ],
+  [
+   "Empfehlung",
+   2752
+  ],
+  [
+   "Bezirk",
+   2776
+  ],
+  [
+   "Lage",
+   2788
+  ],
+  [
+   "Häufigkeit",
+   2794
+  ],
+  [
+   "Budget",
+   2833
+  ],
+  [
+   "Ausstattungswünsche",
+   2844
+  ],
+  [
+   "Videokonferenz",
+   2868
+  ],
+  [
+   "Catering",
+   2888
+  ],
+  [
+   "Bei",
+   2898
+  ],
+  [
+   "Nutzung",
+   2915
+  ],
+  [
+   "Mitgliedschaften",
+   2939
+  ],
+  [
+   "Stundenpakete",
+   2961
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

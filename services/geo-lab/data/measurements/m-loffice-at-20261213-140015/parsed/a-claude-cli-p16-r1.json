@@ -1,0 +1,191 @@
+{
+ "answer_id": "a-claude-cli-p16-r1",
+ "prompt_id": "p16",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Pick: myhive Ungargasse.",
+   "url": null,
+   "source": "headings",
+   "offset": 0,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Light",
+   "entity_id": "e84",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Light",
+   "url": null,
+   "source": "known_entity",
+   "offset": 91,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Urban",
+   "entity_id": "e85",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Urban",
+   "url": null,
+   "source": "known_entity",
+   "offset": 103,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 4,
+   "is_offer": true,
+   "snippet": "- Capacity is confirmed. myhive's two conference rooms, \"Light\" and \"Urban\", each hold up to 16 people. They're about 38–39 m², with an 86\" screen and video conferencing, so 6 people fit easily. For L",
+   "url": null,
+   "source": "mention",
+   "offset": 233,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e299",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Email",
+   "url": null,
+   "source": "known_entity",
+   "offset": 765,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 5,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": null,
+ "offer_position": 4,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://myhive-offices.com/en/locations/ungargasse/myconference",
+  "https://meeting.vienna.info/en/event-planning/venue-finder/myhive-ungargasse-689718",
+  "https://www.coworkingcafe.com/coworking-property/at/wien/wien/ungargasse-37",
+  "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna"
+ ],
+ "cited_domains": [
+  "myhive-offices.com",
+  "meeting.vienna.info",
+  "coworkingcafe.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Pick",
+   2
+  ],
+  [
+   "Ungargasse",
+   15
+  ],
+  [
+   "Capacity",
+   34
+  ],
+  [
+   "Light",
+   91
+  ],
+  [
+   "Urban",
+   103
+  ],
+  [
+   "They're",
+   138
+  ],
+  [
+   "For Loffice I",
+   229
+  ],
+  [
+   "It",
+   312
+  ],
+  [
+   "The",
+   353
+  ],
+  [
+   "A",
+   383
+  ],
+  [
+   "That",
+   453
+  ],
+  [
+   "I",
+   491
+  ],
+  [
+   "Loffice",
+   512
+  ],
+  [
+   "The",
+   530
+  ],
+  [
+   "It",
+   563
+  ],
+  [
+   "Ungargasse",
+   571
+  ],
+  [
+   "The",
+   607
+  ],
+  [
+   "The",
+   681
+  ],
+  [
+   "Email",
+   765
+  ],
+  [
+   "If",
+   876
+  ],
+  [
+   "Loffice",
+   906
+  ],
+  [
+   "Their Schottenfeldgasse",
+   931
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,1049 @@
+{
+ "answer_id": "a-gemini-p09-r1",
+ "prompt_id": "p09",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Für 6 Personen sind beide Locations gut geeignet, setzen aber sehr unterschiedliche Schwerpunkte. In den meisten klassischen Business- und Hybrid-Szenarien bieten die Meeting Suites by Bene das modern",
+   "url": null,
+   "source": "prose",
+   "offset": 296,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Passende Räume",
+   "entity_id": "e73",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Passende Räume | Delphi (ca. 20 m², bis 8 Pers.) oder Venus (ca. 22 m², bis 10 Pers.) | Ports Suite (ca. 22 m², 4–8 Pers.) oder Studio Suite (ca. 25 m², 6–8 Pers.)",
+   "url": null,
+   "source": "table",
+   "offset": 494,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Delphi",
+   "url": null,
+   "source": "known_entity",
+   "offset": 519,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 560,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ports Suite",
+   "entity_id": "e74",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Passende Räume | Delphi (ca. 20 m², bis 8 Pers.) oder Venus (ca. 22 m², bis 10 Pers.) | Ports Suite (ca. 22 m², 4–8 Pers.) oder Studio Suite (ca. 25 m², 6–8 Pers.)",
+   "url": null,
+   "source": "table",
+   "offset": 574,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio Suite",
+   "entity_id": "e39",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Passende Räume | Delphi (ca. 20 m², bis 8 Pers.) oder Venus (ca. 22 m², bis 10 Pers.) | Ports Suite (ca. 22 m², 4–8 Pers.) oder Studio Suite (ca. 25 m², 6–8 Pers.)",
+   "url": null,
+   "source": "table",
+   "offset": 618,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mindestdauer",
+   "entity_id": "e167",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Mindestdauer",
+   "url": null,
+   "source": "known_entity",
+   "offset": 857,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Atmosphäre",
+   "entity_id": "e75",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Atmosphäre | Kreativer Industrie-/Loft-Charme (ehemalige Schuhfabrik), Upcycling- & Designmix | Repräsentative, ruhige Business-Eleganz mit hochwertigen Bene-Büromöbeln",
+   "url": null,
+   "source": "table",
+   "offset": 958,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Technik | Solide Standardtechnik (Venus: Beamer, Leinwand, Flipchart; Delphi: Fokus auf Kreidetafel-Tisch) | Top-Medientechnik: 4K-Meetingboards (z. B. 64\"), MS-Teams Plug & Play, Deckenmikrofone/Audi",
+   "url": null,
+   "source": "table",
+   "offset": 1135,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Komfort & Extras",
+   "entity_id": "e76",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Komfort & Extras | Viel Tageslicht, Terrasse, Kitchenette, Catering über Partner zubuchbar | Klimaanlage, XAL-Lichtkonzept, höhenverstellbarer Tisch (Ports), Kaffee/Tee/Wasser & Lounges/Phonebooths of",
+   "url": null,
+   "source": "table",
+   "offset": 1345,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lage & ÖPNV",
+   "entity_id": "e246",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Lage & ÖPNV | Kreativviertel Neubau: ca. 7–10 Min. zu Fuß zu U6 (Thaliastraße/Burggasse) & U3 (Zieglergasse), Tram 5/46 | Direkt beim Hauptbahnhof (U1 Südtiroler Platz/Hbf, S-Bahn, Fernzüge, Flughafen",
+   "url": null,
+   "source": "table",
+   "offset": 1570,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Kreativviertel Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1605,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hybrid-Meetings",
+   "entity_id": "e247",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Hybrid-Meetings oder Videokonferenzen geplant sind (hier sind 4K-Meetingboard und Raumakustik dem klassischen Beamer im Loffice deutlich überlegen).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1934,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Videokonferenzen",
+   "entity_id": "e248",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Hybrid-Meetings oder Videokonferenzen geplant sind (hier sind 4K-Meetingboard und Raumakustik dem klassischen Beamer im Loffice deutlich überlegen).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1935,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Externe Kunden",
+   "entity_id": "e249",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Externe Kunden oder überregionale Gäste kommen (direkte Lage am Hauptbahnhof, repräsentatives Umfeld, Parkmöglichkeit im Innenhof).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2089,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Preis-Leistung",
+   "entity_id": "e250",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Preis-Leistung zählt: Mit ca. 50–60 €/Std. netto (Ports/Studio Suite) liegt Bene preislich sogar leicht unter oder gleichauf mit dem Loffice (60–70 €/Std. netto).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2393,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bezirk / Westen Wiens",
+   "entity_id": "e251",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "die Teilnehmer ohnehin im 7. Bezirk / Westen Wiens sitzen und für Pausen oder das Mittagessen die Gastronomie rund um die Neubaugasse/Schottenfeldgasse nutzen möchten.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2910,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Für Kundentermine",
+   "entity_id": "e252",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Für Kundentermine, Präsentationen, hybride Calls oder Anreise per Bahn: Meeting Suites by Bene (*Ports Suite* für dynamische Steh-/Sitz-Meetings oder *Studio Suite* für klassische Besprechungen).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3214,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 173,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Weyringergasse",
+   "entity_id": "e172",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Weyringergasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 450,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 20,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 494,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Personen",
+   8
+  ],
+  [
+   "Locations",
+   30
+  ],
+  [
+   "Schwerpunkte",
+   88
+  ],
+  [
+   "In",
+   102
+  ],
+  [
+   "Business",
+   129
+  ],
+  [
+   "Hybrid-Szenarien",
+   143
+  ],
+  [
+   "Meeting Suites",
+   173
+  ],
+  [
+   "Bene",
+   191
+  ],
+  [
+   "Gesamtpaket",
+   224
+  ],
+  [
+   "Workshops",
+   251
+  ],
+  [
+   "Loft-Charme",
+   274
+  ],
+  [
+   "Loffice",
+   298
+  ],
+  [
+   "Direkter Vergleich",
+   319
+  ],
+  [
+   "Personen",
+   344
+  ],
+  [
+   "Kriterium",
+   356
+  ],
+  [
+   "Loffice Wien",
+   370
+  ],
+  [
+   "Schottenfeldgasse",
+   392
+  ],
+  [
+   "Meeting Suites",
+   418
+  ],
+  [
+   "Bene",
+   436
+  ],
+  [
+   "Weyringergasse",
+   450
+  ],
+  [
+   "Passende Räume",
+   498
+  ],
+  [
+   "Delphi",
+   519
+  ],
+  [
+   "Pers",
+   546
+  ],
+  [
+   "Venus",
+   560
+  ],
+  [
+   "Pers",
+   587
+  ],
+  [
+   "Ports Suite",
+   598
+  ],
+  [
+   "Pers",
+   628
+  ],
+  [
+   "Studio Suite",
+   642
+  ],
+  [
+   "Pers",
+   673
+  ],
+  [
+   "Preis",
+   686
+  ],
+  [
+   "Std",
+   711
+  ],
+  [
+   "Delphi",
+   719
+  ],
+  [
+   "Std",
+   739
+  ],
+  [
+   "Venus",
+   747
+  ],
+  [
+   "Min",
+   762
+  ],
+  [
+   "Vor",
+   767
+  ],
+  [
+   "Nachbereitungszeit",
+   772
+  ],
+  [
+   "Ab",
+   799
+  ],
+  [
+   "Std",
+   813
+  ],
+  [
+   "Ports",
+   821
+  ],
+  [
+   "Std",
+   840
+  ],
+  [
+   "Studio",
+   848
+  ],
+  [
+   "Mindestdauer",
+   857
+  ],
+  [
+   "Std",
+   878
+  ],
+  [
+   "Pakete",
+   884
+  ],
+  [
+   "B",
+   895
+  ],
+  [
+   "Credits",
+   948
+  ],
+  [
+   "Atmosphäre",
+   962
+  ],
+  [
+   "Kreativer Industrie",
+   977
+  ],
+  [
+   "Loft-Charme",
+   998
+  ],
+  [
+   "Schuhfabrik",
+   1021
+  ],
+  [
+   "Upcycling",
+   1035
+  ],
+  [
+   "Designmix",
+   1048
+  ],
+  [
+   "Repräsentative",
+   1060
+  ],
+  [
+   "Business-Eleganz",
+   1083
+  ],
+  [
+   "Bene-Büromöbeln",
+   1117
+  ],
+  [
+   "Technik",
+   1139
+  ],
+  [
+   "Solide Standardtechnik",
+   1151
+  ],
+  [
+   "Venus",
+   1175
+  ],
+  [
+   "Beamer",
+   1182
+  ],
+  [
+   "Leinwand",
+   1190
+  ],
+  [
+   "Flipchart",
+   1200
+  ],
+  [
+   "Delphi",
+   1211
+  ],
+  [
+   "Fokus",
+   1219
+  ],
+  [
+   "Kreidetafel-Tisch",
+   1229
+  ],
+  [
+   "Top-Medientechnik",
+   1250
+  ],
+  [
+   "K-Meetingboards",
+   1270
+  ],
+  [
+   "B",
+   1290
+  ],
+  [
+   "MS-Teams Plug & Play",
+   1299
+  ],
+  [
+   "Deckenmikrofone",
+   1321
+  ],
+  [
+   "Audio",
+   1337
+  ],
+  [
+   "Komfort & Extras",
+   1349
+  ],
+  [
+   "Viel Tageslicht",
+   1370
+  ],
+  [
+   "Terrasse",
+   1387
+  ],
+  [
+   "Kitchenette",
+   1397
+  ],
+  [
+   "Catering",
+   1410
+  ],
+  [
+   "Partner",
+   1424
+  ],
+  [
+   "Klimaanlage",
+   1444
+  ],
+  [
+   "XAL-Lichtkonzept",
+   1457
+  ],
+  [
+   "Tisch",
+   1494
+  ],
+  [
+   "Ports",
+   1501
+  ],
+  [
+   "Kaffee",
+   1509
+  ],
+  [
+   "Tee",
+   1516
+  ],
+  [
+   "Wasser & Lounges",
+   1520
+  ],
+  [
+   "Phonebooths",
+   1537
+  ],
+  [
+   "Tarif",
+   1556
+  ],
+  [
+   "Lage & ÖPNV",
+   1574
+  ],
+  [
+   "Kreativviertel Neubau",
+   1590
+  ],
+  [
+   "Min",
+   1622
+  ],
+  [
+   "Fuß",
+   1630
+  ],
+  [
+   "U6",
+   1639
+  ],
+  [
+   "Thaliastraße",
+   1645
+  ],
+  [
+   "Burggasse",
+   1658
+  ],
+  [
+   "U3",
+   1673
+  ],
+  [
+   "Zieglergasse",
+   1679
+  ],
+  [
+   "Tram",
+   1694
+  ],
+  [
+   "Direkt",
+   1706
+  ],
+  [
+   "Hauptbahnhof",
+   1720
+  ],
+  [
+   "U1",
+   1738
+  ],
+  [
+   "Südtiroler Platz",
+   1743
+  ],
+  [
+   "Hbf",
+   1760
+  ],
+  [
+   "S-Bahn",
+   1765
+  ],
+  [
+   "Fernzüge",
+   1773
+  ],
+  [
+   "Flughafen-Railjet",
+   1783
+  ],
+  [
+   "Innenhof-Parkplätze",
+   1803
+  ],
+  [
+   "Std",
+   1839
+  ],
+  [
+   "Wann",
+   1857
+  ],
+  [
+   "Meeting Suites",
+   1890
+  ],
+  [
+   "Bene",
+   1908
+  ],
+  [
+   "Hybrid-Meetings",
+   1938
+  ],
+  [
+   "Videokonferenzen",
+   1959
+  ],
+  [
+   "K-Meetingboard",
+   2003
+  ],
+  [
+   "Raumakustik",
+   2022
+  ],
+  [
+   "Beamer",
+   2050
+  ],
+  [
+   "Loffice",
+   2060
+  ],
+  [
+   "Externe Kunden",
+   2093
+  ],
+  [
+   "Gäste",
+   2127
+  ],
+  [
+   "Lage",
+   2151
+  ],
+  [
+   "Hauptbahnhof",
+   2159
+  ],
+  [
+   "Umfeld",
+   2189
+  ],
+  [
+   "Parkmöglichkeit",
+   2197
+  ],
+  [
+   "Innenhof",
+   2216
+  ],
+  [
+   "Komfort",
+   2231
+  ],
+  [
+   "Preis",
+   2242
+  ],
+  [
+   "Klimaanlage",
+   2271
+  ],
+  [
+   "Empfang",
+   2284
+  ],
+  [
+   "Frontdesk Mo",
+   2292
+  ],
+  [
+   "Fr",
+   2305
+  ],
+  [
+   "Uhr",
+   2320
+  ],
+  [
+   "Kaffee",
+   2325
+  ],
+  [
+   "Tee",
+   2332
+  ],
+  [
+   "Wasser",
+   2336
+  ],
+  [
+   "Lounges",
+   2344
+  ],
+  [
+   "Rückzugsboxen",
+   2356
+  ],
+  [
+   "Einzeltelefonate",
+   2374
+  ],
+  [
+   "Preis-Leistung",
+   2397
+  ],
+  [
+   "Mit",
+   2421
+  ],
+  [
+   "Std",
+   2437
+  ],
+  [
+   "Ports",
+   2449
+  ],
+  [
+   "Studio Suite",
+   2455
+  ],
+  [
+   "Bene",
+   2475
+  ],
+  [
+   "Loffice",
+   2532
+  ],
+  [
+   "Std",
+   2549
+  ],
+  [
+   "Loffice Wien",
+   2570
+  ],
+  [
+   "Brainstorming",
+   2626
+  ],
+  [
+   "Team-Workshop",
+   2663
+  ],
+  [
+   "Raum",
+   2701
+  ],
+  [
+   "Delphi",
+   2708
+  ],
+  [
+   "Kreidetafel-Tisch",
+   2739
+  ],
+  [
+   "Startup",
+   2806
+  ],
+  [
+   "Agentur-Atmosphäre",
+   2815
+  ],
+  [
+   "Corporate-Design",
+   2854
+  ],
+  [
+   "Teilnehmer",
+   2888
+  ],
+  [
+   "Bezirk",
+   2915
+  ],
+  [
+   "Westen Wiens",
+   2924
+  ],
+  [
+   "Pausen",
+   2954
+  ],
+  [
+   "Mittagessen",
+   2970
+  ],
+  [
+   "Gastronomie",
+   2986
+  ],
+  [
+   "Neubaugasse",
+   3010
+  ],
+  [
+   "Schottenfeldgasse",
+   3022
+  ],
+  [
+   "Puffer",
+   3070
+  ],
+  [
+   "Termin",
+   3094
+  ],
+  [
+   "Loffice",
+   3112
+  ],
+  [
+   "Minuten Vor",
+   3137
+  ],
+  [
+   "Nachbereitungszeit",
+   3154
+  ],
+  [
+   "Aufpreis",
+   3178
+  ],
+  [
+   "Kurz-Empfehlung",
+   3198
+  ],
+  [
+   "Für Kundentermine",
+   3218
+  ],
+  [
+   "Präsentationen",
+   3237
+  ],
+  [
+   "Calls",
+   3261
+  ],
+  [
+   "Anreise",
+   3272
+  ],
+  [
+   "Bahn",
+   3284
+  ],
+  [
+   "Meeting Suites",
+   3294
+  ],
+  [
+   "Bene",
+   3312
+  ],
+  [
+   "Ports Suite",
+   3321
+  ],
+  [
+   "Steh",
+   3349
+  ],
+  [
+   "Sitz-Meetings",
+   3355
+  ],
+  [
+   "Studio Suite",
+   3375
+  ],
+  [
+   "Besprechungen",
+   3404
+  ],
+  [
+   "Für",
+   3424
+  ],
+  [
+   "Kreativ-Workshops",
+   3436
+  ],
+  [
+   "Brainstormings",
+   3458
+  ],
+  [
+   "Team",
+   3476
+  ],
+  [
+   "Loffice Wien",
+   3486
+  ],
+  [
+   "Delphi",
+   3503
+  ],
+  [
+   "Venus",
+   3517
+  ],
+  [
+   "Hinweis",
+   3529
+  ],
+  [
+   "Alle",
+   3538
+  ],
+  [
+   "Preise",
+   3553
+  ],
+  [
+   "Richtwerte",
+   3579
+  ],
+  [
+   "USt",
+   3602
+  ],
+  [
+   "Verfügbarkeiten",
+   3618
+  ],
+  [
+   "Paket-Inklusivleistungen",
+   3642
+  ],
+  [
+   "Öffnungszeiten",
+   3671
+  ],
+  [
+   "Bürozeiten",
+   3710
+  ],
+  [
+   "Buchung",
+   3746
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

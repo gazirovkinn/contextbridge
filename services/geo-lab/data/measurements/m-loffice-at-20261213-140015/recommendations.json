@@ -1,0 +1,596 @@
+[
+ {
+  "id": "rec-1",
+  "action": "Внести «LOFFICE» в профильные и городские каталоги (категория: event venue and meeting rooms, город: Vienna) с одинаковыми фактами: название, адрес, цена, ссылка",
+  "why": "Данные замера: «LOFFICE» назван в 7 из 53 ответов (все движки и интенты); домен hubblehq.com процитирован в 15 из 53 ответов на вопросы без бренда; домен livezoku.com процитирован в 10 из 53 ответов на вопросы без бренда; критерий «расположение» упомянут при конкурентах в 26 ответах, при «LOFFICE» в 5 ответах. Основание: OtterlyAI №6 «List your brand on directory websites» — в условиях источника наблюдался рост: Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; R4: Chen 2025: Generative Engine Optimization: How to Dominate AI Search «Presence in third-party earned media for unbranded 'best X' queries» — в условиях источника наблюдался рост: US automotive: AI 81.9% earned / 18.1% brand / 0% social vs Google 45.1% / 39.5% / 15.4%; AI-Google domain overlap often below 33% at top-5, 0.1-20.6% for local services; GPT cross [уровень доказательности: средний; условия: Production engines (ChatGPT gpt-4o-search, Perplexity sonar-pro, Gemini 2.5 flash grounded, Claude) vs Google top-10, 1,000 ranking prompts (10 categories x 100, US and Canada), 100 base queries x 6 languages, 7 paraphrase styles, sources…]. Адресаты взяты из ответов; сайты конкурентов и двойника не адресаты: brainsandbodies.space, coworkvienna.com, imgraetzl.at, kmu-center.at, ladenkonzept.at, meeting-suites.com, myhive-offices.com, postservice.at, regus.com, schanihotels.com, spacebase.com, spacesworks.com.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #6: List your brand on directory websites",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Moderate impact observed. Certain niche directories influenced AI citations more.",
+    "evidence_id": "otterly-exp-006",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "R4 paper: Chen 2025: Generative Engine Optimization: How to Dominate AI Search",
+    "url": "https://arxiv.org/abs/2509.08919",
+    "result": "US automotive: AI 81.9% earned / 18.1% brand / 0% social vs Google 45.1% / 39.5% / 15.4%; AI-Google domain overlap often below 33% at top-5, 0.1-20.6% for local services; GPT cross-language domain overlap near zero; paraphrases move results less than language; cola test: major brands 56-68% of mentions, niche 6-12%; Claude-cited pages median age 62 days (electronics).",
+    "evidence_id": "paper-chen2025_dominate",
+    "evidence_level": "medium",
+    "evidence_setting": "Production engines (ChatGPT gpt-4o-search, Perplexity sonar-pro, Gemini 2.5 flash grounded, Claude) vs Google top-10, 1,000 ranking prompts (10 categories x 100, US and Canada), 100 base queries x 6 languages, 7 paraphrase styles, sources…",
+    "source_type": "preprint"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №6 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 28 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 28,
+  "evidence_ids": [
+   "otterly-exp-006",
+   "paper-chen2025_dominate"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8",
+   "g9",
+   "g10",
+   "g11",
+   "g19",
+   "g23",
+   "g24",
+   "g25"
+  ],
+  "data_points": [
+   "«LOFFICE» назван в 7 из 53 ответов (все движки и интенты)",
+   "домен hubblehq.com процитирован в 15 из 53 ответов на вопросы без бренда",
+   "домен livezoku.com процитирован в 10 из 53 ответов на вопросы без бренда",
+   "критерий «расположение» упомянут при конкурентах в 26 ответах, при «LOFFICE» в 5 ответах"
+  ],
+  "priority": 1,
+  "kind": "test",
+  "kind_reason": "",
+  "tactic_key": "directories",
+  "group": "third_party",
+  "tier": 1.5,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #104 (planned)"
+  ]
+ },
+ {
+  "id": "rec-2",
+  "action": "Добиться упоминания «LOFFICE» в 2–3 подборках-рейтингах своей категории (категория: event venue and meeting rooms, город: Vienna): написать авторам и дать им факты (что это, для кого, цена, адрес). Начать с источников, которые движки цитируют чаще всего: hubblehq.com, liquidspace.com",
+  "why": "Данные замера: «LOFFICE» назван в 7 из 53 ответов (все движки и интенты); домен hubblehq.com процитирован в 15 из 53 ответов на вопросы без бренда; домен livezoku.com процитирован в 10 из 53 ответов на вопросы без бренда; домен liquidspace.com процитирован в 9 из 53 ответов на вопросы без бренда. Основание: OtterlyAI №7 «Get your brand into Top 10 listicles blogs» — в условиях источника наблюдался рост: Confirmed. Highly effective. Listicle mentions strongly correlate with AI-generated answer visibility. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; R4: Chen 2025: Generative Engine Optimization: How to Dominate AI Search «Presence in third-party earned media for unbranded 'best X' queries» — в условиях источника наблюдался рост: US automotive: AI 81.9% earned / 18.1% brand / 0% social vs Google 45.1% / 39.5% / 15.4%; AI-Google domain overlap often below 33% at top-5, 0.1-20.6% for local services; GPT cross [уровень доказательности: средний; условия: Production engines (ChatGPT gpt-4o-search, Perplexity sonar-pro, Gemini 2.5 flash grounded, Claude) vs Google top-10, 1,000 ranking prompts (10 categories x 100, US and Canada), 100 base queries x 6 languages, 7 paraphrase styles, sources…]; OtterlyAI №38 «page type: Which type of content gets the most citations?» — исследование: Study findings:  Listicles are still the preferred format with different distribution across engines. [уровень доказательности: средний; условия: 617,985 citations / 85,330 URLs from 5 US brand reports (100 prompts each, daily, 7 engines), Sep 2026.]. Адресаты взяты из ответов; сайты конкурентов и двойника не адресаты: brainsandbodies.space, coworkvienna.com, imgraetzl.at, kmu-center.at, ladenkonzept.at, meeting-suites.com, myhive-offices.com, postservice.at, regus.com, schanihotels.com, spacebase.com, spacesworks.com.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #7: Get your brand into Top 10 listicles blogs",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Highly effective. Listicle mentions strongly correlate with AI-generated answer visibility.",
+    "evidence_id": "otterly-exp-007",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "R4 paper: Chen 2025: Generative Engine Optimization: How to Dominate AI Search",
+    "url": "https://arxiv.org/abs/2509.08919",
+    "result": "US automotive: AI 81.9% earned / 18.1% brand / 0% social vs Google 45.1% / 39.5% / 15.4%; AI-Google domain overlap often below 33% at top-5, 0.1-20.6% for local services; GPT cross-language domain overlap near zero; paraphrases move results less than language; cola test: major brands 56-68% of mentions, niche 6-12%; Claude-cited pages median age 62 days (electronics).",
+    "evidence_id": "paper-chen2025_dominate",
+    "evidence_level": "medium",
+    "evidence_setting": "Production engines (ChatGPT gpt-4o-search, Perplexity sonar-pro, Gemini 2.5 flash grounded, Claude) vs Google top-10, 1,000 ranking prompts (10 categories x 100, US and Canada), 100 base queries x 6 languages, 7 paraphrase styles, sources…",
+    "source_type": "preprint"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #38: page type: Which type of content gets the most citations?",
+    "url": "https://otterly.ai/blog/content-types-cited-by-ai-study/",
+    "result": "Study findings:  Listicles are still the preferred format with different distribution across engines.",
+    "evidence_id": "otterly-exp-038",
+    "evidence_level": "medium",
+    "evidence_setting": "617,985 citations / 85,330 URLs from 5 US brand reports (100 prompts each, daily, 7 engines), Sep 2026.",
+    "source_type": "descriptive_study"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Направление для проверки: OtterlyAI №7 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 28 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 28,
+  "evidence_ids": [
+   "otterly-exp-007",
+   "paper-chen2025_dominate",
+   "otterly-exp-038"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8",
+   "g9",
+   "g10",
+   "g11",
+   "g23",
+   "g24",
+   "g25"
+  ],
+  "data_points": [
+   "«LOFFICE» назван в 7 из 53 ответов (все движки и интенты)",
+   "домен hubblehq.com процитирован в 15 из 53 ответов на вопросы без бренда",
+   "домен livezoku.com процитирован в 10 из 53 ответов на вопросы без бренда",
+   "домен liquidspace.com процитирован в 9 из 53 ответов на вопросы без бренда"
+  ],
+  "priority": 2,
+  "kind": "test",
+  "kind_reason": "",
+  "tactic_key": "listicles",
+  "group": "third_party",
+  "tier": 1.5,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #108 (planned)"
+  ]
+ },
+ {
+  "id": "rec-3",
+  "action": "Добавить в футер всех страниц одну-две фактические фразы: что такое «LOFFICE», для кого, где это находится (город: Vienna), сколько стоит или как присоединиться",
+  "why": "Данные замера: «LOFFICE» назван в 7 из 53 ответов (все движки и интенты); в пользу «Spaces» движки говорят: «lists more workshop spaces in Vienna.» (claude-cli, a-claude-cli-p20-r2), «boutique venues, and serviced meeting hubs in Vienna rent out small workshop» (gemini, a-gemini-p03-r1), «Offsites, Client Pitches, Workshops)» (gemini, a-gemini-p08-r1); в пользу «Spaces» движки говорят: «Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa» (claude-cli, a-claude-cli-p01-r1), «Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.» (claude-cli, a-claude-cli-p01-r2), «Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.» (claude-cli, a-claude-cli-p01-r3); в пользу «Spaces» движки говорят: «Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa» (claude-cli, a-claude-cli-p05-r1), «gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab» (claude-cli, a-claude-cli-p05-r3), «Best all-round value: Regus and Spaces» (claude-cli, a-claude-cli-p08-r1). Основание: OtterlyAI №3 «Placing key facts in your website's footer» — в условиях источника наблюдался рост: Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; R4: Chu 2026: Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems «Concrete verifiable advantages (ratings, specs) override brand bias» — в условиях источника наблюдался рост: Identical specs: known brand recommended 100% of the time; dominance vanishes with a competitor rating advantage under +0.1 stars; authority claims (incl. fabricated clinical claim [уровень доказательности: средний; условия: Skincare products, GPT-4o-mini, Claude Sonnet, Gemini 3 Flash, three experiments, 14,395 trials (per search snippet).].",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #3: Placing key facts in your website's footer",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity.",
+    "evidence_id": "otterly-exp-003",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "R4 paper: Chu 2026: Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems",
+    "url": "https://arxiv.org/abs/2606.17443",
+    "result": "Identical specs: known brand recommended 100% of the time; dominance vanishes with a competitor rating advantage under +0.1 stars; authority claims (incl. fabricated clinical claims) break it at +0.17 rating-equivalent; when all adopt, payoff +0.802 -> +0.007; list position explains 6.5% of variance (snippet).",
+    "evidence_id": "paper-chu_hou2026_incumbent",
+    "evidence_level": "medium",
+    "evidence_setting": "Skincare products, GPT-4o-mini, Claude Sonnet, Gemini 3 Flash, three experiments, 14,395 trials (per search snippet).",
+    "source_type": "preprint"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №3 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 14 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 14,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "paper-chu_hou2026_incumbent"
+  ],
+  "gap_ids": [
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "g7",
+   "g8",
+   "g9",
+   "g10",
+   "g11",
+   "g13",
+   "g14",
+   "g15",
+   "g16",
+   "g18",
+   "g19",
+   "g20"
+  ],
+  "data_points": [
+   "«LOFFICE» назван в 7 из 53 ответов (все движки и интенты)",
+   "в пользу «Spaces» движки говорят: «lists more workshop spaces in Vienna.» (claude-cli, a-claude-cli-p20-r2), «boutique venues, and serviced meeting hubs in Vienna rent out small workshop» (gemini, a-gemini-p03-r1), «Offsites, Client Pitches, Workshops)» (gemini, a-gemini-p08-r1)",
+   "в пользу «Spaces» движки говорят: «Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa» (claude-cli, a-claude-cli-p01-r1), «Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.» (claude-cli, a-claude-cli-p01-r2), «Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.» (claude-cli, a-claude-cli-p01-r3)",
+   "в пользу «Spaces» движки говорят: «Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa» (claude-cli, a-claude-cli-p05-r1), «gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab» (claude-cli, a-claude-cli-p05-r3), «Best all-round value: Regus and Spaces» (claude-cli, a-claude-cli-p08-r1)"
+  ],
+  "priority": 3,
+  "kind": "test",
+  "kind_reason": "",
+  "tactic_key": "footer_facts",
+  "group": "on_page",
+  "tier": 2,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #73 (planned)"
+  ]
+ },
+ {
+  "id": "rec-4",
+  "action": "Сделать отдельную страницу под каждый сценарий спроса: «Find a meeting room for a small team in Vienna»; «Compare meeting room prices and equipment»; «Venue for a workshop or training with technology and drinks»; «Book a meeting room in Vienna now»; «Neutral room for a confidential talk»",
+  "why": "Данные замера: в пользу «Spaces» движки говорят: «lists more workshop spaces in Vienna.» (claude-cli, a-claude-cli-p20-r2), «boutique venues, and serviced meeting hubs in Vienna rent out small workshop» (gemini, a-gemini-p03-r1), «Offsites, Client Pitches, Workshops)» (gemini, a-gemini-p08-r1); критерий «мероприятия» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 0 ответах; в пользу «Spaces» движки говорят: «Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa» (claude-cli, a-claude-cli-p01-r1), «Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.» (claude-cli, a-claude-cli-p01-r2), «Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.» (claude-cli, a-claude-cli-p01-r3); в пользу «Spaces» движки говорят: «Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa» (claude-cli, a-claude-cli-p05-r1), «gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab» (claude-cli, a-claude-cli-p05-r3), «Best all-round value: Regus and Spaces» (claude-cli, a-claude-cli-p08-r1). Основание: OtterlyAI №41 «Publishing Unique Feature Pages» — в условиях источника наблюдался рост: Confirmed. Creating separate feature pages is an effective way of AI Search Optimization [уровень доказательности: низкий; условия: 22 feature pages vs 13 other page types (1,331 pages) on otterly.ai, 60 days, mainly AI agent visits, no control, correlational.]; R4: Zhang 2026: From Citation Selection to Citation Absorption: A Measurement Framework for GEO Across AI Search Platforms «Structured, query-aligned pages with numbers and comparisons shape answers more» — в условиях источника наблюдался рост: Citation breadth and depth diverge; ChatGPT cites fewer pages but with higher influence; high-influence pages longer, structured, query-aligned, rich in definitions, numbers, compa [уровень доказательности: средний; условия: 602 controlled prompts on ChatGPT, Google AI Overview/Gemini, Perplexity, 21,143 citations, 18,151 fetched pages, 72 page features, absorption = cited page contributes text/evidence to the answer.].",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #41: Publishing Unique Feature Pages",
+    "url": "https://otterly.ai/blog/geo-experiment-feature-pages/",
+    "result": "Confirmed. Creating separate feature pages is an effective way of AI Search Optimization",
+    "evidence_id": "otterly-exp-041",
+    "evidence_level": "low",
+    "evidence_setting": "22 feature pages vs 13 other page types (1,331 pages) on otterly.ai, 60 days, mainly AI agent visits, no control, correlational.",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "R4 paper: Zhang 2026: From Citation Selection to Citation Absorption: A Measurement Framework for GEO Across AI Search Platforms",
+    "url": "https://arxiv.org/abs/2604.25707",
+    "result": "Citation breadth and depth diverge; ChatGPT cites fewer pages but with higher influence; high-influence pages longer, structured, query-aligned, rich in definitions, numbers, comparisons, steps.",
+    "evidence_id": "paper-zhang2026_absorption",
+    "evidence_level": "medium",
+    "evidence_setting": "602 controlled prompts on ChatGPT, Google AI Overview/Gemini, Perplexity, 21,143 citations, 18,151 fetched pages, 72 page features, absorption = cited page contributes text/evidence to the answer.",
+    "source_type": "preprint"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Направление для проверки: OtterlyAI №41 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 28 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 28,
+  "evidence_ids": [
+   "otterly-exp-041",
+   "paper-zhang2026_absorption"
+  ],
+  "gap_ids": [
+   "g13",
+   "g14",
+   "g15",
+   "g16",
+   "g17",
+   "g20"
+  ],
+  "data_points": [
+   "в пользу «Spaces» движки говорят: «lists more workshop spaces in Vienna.» (claude-cli, a-claude-cli-p20-r2), «boutique venues, and serviced meeting hubs in Vienna rent out small workshop» (gemini, a-gemini-p03-r1), «Offsites, Client Pitches, Workshops)» (gemini, a-gemini-p08-r1)",
+   "критерий «мероприятия» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 0 ответах",
+   "в пользу «Spaces» движки говорят: «Regus-Gruppe): In Wien gibt es 18 Standorte, die Preise beginnen bei etwa» (claude-cli, a-claude-cli-p01-r1), «Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde.» (claude-cli, a-claude-cli-p01-r2), «Julius-Tandler-Platz 3: etwa 45 € pro Stunde für 1–6 Personen.» (claude-cli, a-claude-cli-p01-r3)",
+   "в пользу «Spaces» движки говорят: «Spaces gehört ebenfalls zur IWG-Gruppe und bietet Besprechungsräume und Boardrooms ab etwa» (claude-cli, a-claude-cli-p05-r1), «gehört zu Regus/IWG): Hier kannst du stunden-, halbtags- oder ganztags buchen, ab» (claude-cli, a-claude-cli-p05-r3), «Best all-round value: Regus and Spaces» (claude-cli, a-claude-cli-p08-r1)"
+  ],
+  "priority": 4,
+  "kind": "test",
+  "kind_reason": "",
+  "tactic_key": "feature_pages",
+  "group": "on_page",
+  "tier": 2,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "22 feature pages vs 13 other page types (1,331 pages) on otterly.ai, 60 days, mainly AI agent visits, no control, correlational.",
+  "planned_refs": []
+ },
+ {
+  "id": "rec-5",
+  "action": "Сделать постоянную страницу «Мероприятия» с датами, местом и ценой каждого события в HTML",
+  "why": "Данные замера: критерий «мероприятия» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 0 ответах; на странице предложения: не указано. Основание: OtterlyAI №41 «Publishing Unique Feature Pages» — в условиях источника наблюдался рост: Confirmed. Creating separate feature pages is an effective way of AI Search Optimization [уровень доказательности: низкий; условия: 22 feature pages vs 13 other page types (1,331 pages) on otterly.ai, 60 days, mainly AI agent visits, no control, correlational.]. Почему «test»: для страниц мероприятий своего опыта у OtterlyAI нет (№103 в плане).",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #41: Publishing Unique Feature Pages",
+    "url": "https://otterly.ai/blog/geo-experiment-feature-pages/",
+    "result": "Confirmed. Creating separate feature pages is an effective way of AI Search Optimization",
+    "evidence_id": "otterly-exp-041",
+    "evidence_level": "low",
+    "evidence_setting": "22 feature pages vs 13 other page types (1,331 pages) on otterly.ai, 60 days, mainly AI agent visits, no control, correlational.",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Направление для проверки: OtterlyAI №41 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 14 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 14,
+  "evidence_ids": [
+   "otterly-exp-041"
+  ],
+  "gap_ids": [
+   "g17"
+  ],
+  "data_points": [
+   "критерий «мероприятия» упомянут при конкурентах в 5 ответах, при «LOFFICE» в 0 ответах",
+   "на странице предложения: не указано"
+  ],
+  "priority": 5,
+  "kind": "test",
+  "kind_reason": "для страниц мероприятий своего опыта у OtterlyAI нет (№103 в плане)",
+  "tactic_key": "event_pages",
+  "group": "on_page",
+  "tier": 2,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "22 feature pages vs 13 other page types (1,331 pages) on otterly.ai, 60 days, mainly AI agent visits, no control, correlational.",
+  "planned_refs": [
+   "OtterlyAI #103 (planned)"
+  ]
+ },
+ {
+  "id": "rec-6",
+  "action": "Написать цену и условия (на странице: «120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden)») прямо в тексте главной страницы и в футере, а не только на отдельной странице",
+  "why": "Данные замера: критерий «цена» упомянут при конкурентах в 45 ответах, при «LOFFICE» в 7 ответах; на странице предложения: есть (120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden)). Основание: OtterlyAI №3 «Placing key facts in your website's footer» — в условиях источника наблюдался рост: Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity. [уровень доказательности: низкий; условия: fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…]; OtterlyAI №14 «Clean URL structure (URL Citation Study)» — исследование: Confirmed. Moderate impact from Clean URLs earn 24% more citations than URLs with query strings. No measurable impact from URL length, depth, or slug format. Page type matters: Gui [уровень доказательности: средний; условия: observational, 1,028,959 URLs / 1,932,200 citations, 6 engines, 24-hour window, Pearson r and group means.]; R4: Chu 2026: Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems «Concrete verifiable advantages (ratings, specs) override brand bias» — в условиях источника наблюдался рост: Identical specs: known brand recommended 100% of the time; dominance vanishes with a competitor rating advantage under +0.1 stars; authority claims (incl. fabricated clinical claim [уровень доказательности: средний; условия: Skincare products, GPT-4o-mini, Claude Sonnet, Gemini 3 Flash, three experiments, 14,395 trials (per search snippet).]. Почему «test»: OtterlyAI ещё не проверял публикацию цен (№84 в плане); №14 показывает, что страницы цен цитируются реже, поэтому цену ставим в общий текст и футер.",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #3: Placing key facts in your website's footer",
+    "url": "https://otterly.ai/blog/from-zero-to-rank7-ai-search-in-14days/",
+    "result": "Confirmed. Clear product/service statements in the footer are the fastest way for AI to understand your brand. Avoid ambiguity.",
+    "evidence_id": "otterly-exp-003",
+    "evidence_level": "low",
+    "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+    "source_type": "vendor_experiment"
+   },
+   {
+    "source": "OtterlyAI GEO experiment #14: Clean URL structure (URL Citation Study)",
+    "url": "https://otterly.ai/blog/url-ai-citations-study/",
+    "result": "Confirmed. Moderate impact from Clean URLs earn 24% more citations than URLs with query strings. No measurable impact from URL length, depth, or slug format. Page type matters: Guides +42%, Pricing -21%.",
+    "evidence_id": "otterly-exp-014",
+    "evidence_level": "medium",
+    "evidence_setting": "observational, 1,028,959 URLs / 1,932,200 citations, 6 engines, 24-hour window, Pearson r and group means.",
+    "source_type": "descriptive_study"
+   },
+   {
+    "source": "R4 paper: Chu 2026: Incumbent Advantage: Brand Bias and Cognitive Manipulation Dynamics in LLM Recommendation Systems",
+    "url": "https://arxiv.org/abs/2606.17443",
+    "result": "Identical specs: known brand recommended 100% of the time; dominance vanishes with a competitor rating advantage under +0.1 stars; authority claims (incl. fabricated clinical claims) break it at +0.17 rating-equivalent; when all adopt, payoff +0.802 -> +0.007; list position explains 6.5% of variance (snippet).",
+    "evidence_id": "paper-chu_hou2026_incumbent",
+    "evidence_level": "medium",
+    "evidence_setting": "Skincare products, GPT-4o-mini, Claude Sonnet, Gemini 3 Flash, three experiments, 14,395 trials (per search snippet).",
+    "source_type": "preprint"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №3 — в условиях источника наблюдался рост (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 14 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 14,
+  "evidence_ids": [
+   "otterly-exp-003",
+   "otterly-exp-014",
+   "paper-chu_hou2026_incumbent"
+  ],
+  "gap_ids": [
+   "g18"
+  ],
+  "data_points": [
+   "критерий «цена» упомянут при конкурентах в 45 ответах, при «LOFFICE» в 7 ответах",
+   "на странице предложения: есть (120 € pro Stunde oder 950 € pro Tag (zzgl. USt., Mindestbuchung: 3 Stunden))"
+  ],
+  "priority": 6,
+  "kind": "test",
+  "kind_reason": "OtterlyAI ещё не проверял публикацию цен (№84 в плане); №14 показывает, что страницы цен цитируются реже, поэтому цену ставим в общий текст и футер",
+  "tactic_key": "pricing_on_page",
+  "group": "on_page",
+  "tier": 2,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "разрыв наблюдался в этом замере на: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "fictional \"Agency X\" (domain authority 0, 7 pages, no blog), 9 tracked prompts, 6 engines, 14 days daily tracking, directories, listicle placement trades, Reddit replies, LinkedIn Pulse and footer statement all applied within the same…",
+  "planned_refs": [
+   "OtterlyAI #84 (planned)"
+  ]
+ },
+ {
+  "id": "rec-7",
+  "action": "Добавить разметку JSON-LD: Organization, Offer, PostalAddress, FAQPage",
+  "why": "Данные замера: проверка «структурированные данные» есть замечания — на странице нет структурированных данных (JSON-LD): полезны Organization, Offer, PostalAddress, FAQPage. Основание: OtterlyAI №8 «Add schema markup to your website» — результат смешанный: Confirmed. Effective only for Google AI Mode & AI Overviews. Little to no impact seen on the other AI Search platforms [уровень доказательности: низкий; условия: otterly.ai only, 5 schema types site-wide, 319 US prompts, 7 engines, 7 Dec 2025 - 7 Mar 2026, competitors as reference, no untreated control site, plus schema-fetch and unique-FAQ-fact tests.]. Не для: claude-cli (в источнике эффект наблюдался только у google-ai-overviews, google-ai-mode); gemini (№8: после разметки цитаты в Gemini упали на 35%); chatgpt (№8: после разметки цитаты в ChatGPT упали на 71%); copilot (№8: после разметки цитаты в Copilot упали на 64%); perplexity (№8: в Perplexity изменений не было).",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #8: Add schema markup to your website",
+    "url": "https://otterly.ai/blog/schema-markup-real-impact-ai-search/",
+    "result": "Confirmed. Effective only for Google AI Mode & AI Overviews. Little to no impact seen on the other AI Search platforms",
+    "evidence_id": "otterly-exp-008",
+    "evidence_level": "low",
+    "evidence_setting": "otterly.ai only, 5 schema types site-wide, 319 US prompts, 7 engines, 7 Dec 2025 - 7 Mar 2026, competitors as reference, no untreated control site, plus schema-fetch and unique-FAQ-fact tests.",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Направление для проверки: OtterlyAI №8 — результат смешанный (уровень доказательности низкий; условия источника не совпадают с вашими). Размер эффекта для «LOFFICE» неизвестен до повторного замера через 14 дней с контрольными промптами и контролем по конкурентам.",
+  "remeasure_after_days": 14,
+  "evidence_ids": [
+   "otterly-exp-008"
+  ],
+  "gap_ids": [
+   "g27"
+  ],
+  "data_points": [
+   "проверка «структурированные данные» есть замечания — на странице нет структурированных данных (JSON-LD): полезны Organization, Offer, PostalAddress, FAQPage"
+  ],
+  "priority": 7,
+  "kind": "test",
+  "kind_reason": "",
+  "tactic_key": "schema",
+  "group": "on_page",
+  "tier": 2,
+  "applies_to_engines": [
+   "google-ai-overviews",
+   "google-ai-mode"
+  ],
+  "engines": [
+   "google-ai-overviews",
+   "google-ai-mode"
+  ],
+  "not_for_engines": [
+   {
+    "engine": "claude-cli",
+    "reason": "в источнике эффект наблюдался только у google-ai-overviews, google-ai-mode"
+   },
+   {
+    "engine": "gemini",
+    "reason": "№8: после разметки цитаты в Gemini упали на 35%"
+   },
+   {
+    "engine": "chatgpt",
+    "reason": "№8: после разметки цитаты в ChatGPT упали на 71%"
+   },
+   {
+    "engine": "copilot",
+    "reason": "№8: после разметки цитаты в Copilot упали на 64%"
+   },
+   {
+    "engine": "perplexity",
+    "reason": "№8: в Perplexity изменений не было"
+   }
+  ],
+  "engine_scope_note": "относится к сайту целиком; в замере были движки: claude-cli, gemini; по источнику эффект ожидается на google-ai-overviews, google-ai-mode (в этом замере не измерялись)",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "otterly.ai only, 5 schema types site-wide, 319 US prompts, 7 engines, 7 Dec 2025 - 7 Mar 2026, competitors as reference, no untreated control site, plus schema-fetch and unique-FAQ-fact tests.",
+  "planned_refs": [
+   "OtterlyAI #66 (planned)"
+  ]
+ },
+ {
+  "id": "rec-8",
+  "action": "Не тратить время на llms.txt",
+  "why": "Данные замера: файл llms.txt на сайте отсутствует. Основание: OtterlyAI №1 «Adding llms.txt to your website» — не сработало: Doesn't work. No measurable impact on AI traffic or citations. [уровень доказательности: низкий; условия: 1 site, server logs over 90 days, /llms.txt vs average content page, AI bots identified by user agent/IP, no control site, no citation measurement.].",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #1: Adding llms.txt to your website",
+    "url": "https://otterly.ai/blog/the-llms-txt-experiment/",
+    "result": "Doesn't work. No measurable impact on AI traffic or citations.",
+    "evidence_id": "otterly-exp-001",
+    "evidence_level": "low",
+    "evidence_setting": "1 site, server logs over 90 days, /llms.txt vs average content page, AI bots identified by user agent/IP, no control site, no citation measurement.",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "low",
+  "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №1 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+  "remeasure_after_days": 0,
+  "evidence_ids": [
+   "otterly-exp-001"
+  ],
+  "gap_ids": [],
+  "data_points": [
+   "файл llms.txt на сайте отсутствует"
+  ],
+  "priority": 8,
+  "kind": "dont",
+  "kind_reason": "",
+  "tactic_key": "llms_dont",
+  "group": "dont",
+  "tier": 3,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "относится к сайту целиком; в замере были движки: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "low",
+  "evidence_setting": "1 site, server logs over 90 days, /llms.txt vs average content page, AI bots identified by user agent/IP, no control site, no citation measurement.",
+  "planned_refs": [],
+  "dont_rank": 1
+ },
+ {
+  "id": "rec-9",
+  "action": "Не делать отдельные .md-копии страниц для ИИ",
+  "why": "Основание: OtterlyAI №9 «Use Markdown (.md) pages instead of HTML» — не сработало: Doesn't work. No measurable impact on AI traffic or citations. The Markdown (.md) pages were not visited by AI crawler bots al all [уровень доказательности: средний; условия: 2 page pairs (HTML + identical .md) on otterly.ai, footer-linked, Mar 2026 test plus Sep-Nov 2026 follow-up, Agent Analytics + citation tracking, 7 engines.].",
+  "evidence": [
+   {
+    "source": "OtterlyAI GEO experiment #9: Use Markdown (.md) pages instead of HTML",
+    "url": "https://otterly.ai/blog/geo-experiment-html-vs-markdown/",
+    "result": "Doesn't work. No measurable impact on AI traffic or citations. The Markdown (.md) pages were not visited by AI crawler bots al all",
+    "evidence_id": "otterly-exp-009",
+    "evidence_level": "medium",
+    "evidence_setting": "2 page pairs (HTML + identical .md) on otterly.ai, footer-linked, Mar 2026 test plus Sep-Nov 2026 follow-up, Agent Analytics + citation tracking, 7 engines.",
+    "source_type": "vendor_experiment"
+   }
+  ],
+  "effort": "medium",
+  "expected_effect": "Измеримого эффекта не ждём: OtterlyAI №9 не нашёл эффекта в своих условиях; время лучше потратить на пункты выше.",
+  "remeasure_after_days": 0,
+  "evidence_ids": [
+   "otterly-exp-009"
+  ],
+  "gap_ids": [],
+  "data_points": [],
+  "priority": 9,
+  "kind": "dont",
+  "kind_reason": "",
+  "tactic_key": "markdown_dont",
+  "group": "dont",
+  "tier": 3,
+  "applies_to_engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "engines": [
+   "claude-cli",
+   "gemini"
+  ],
+  "not_for_engines": [],
+  "engine_scope_note": "относится к сайту целиком; в замере были движки: claude-cli, gemini",
+  "data_source": "rule_over_gaps",
+  "evidence_level": "medium",
+  "evidence_setting": "2 page pairs (HTML + identical .md) on otterly.ai, footer-linked, Mar 2026 test plus Sep-Nov 2026 follow-up, Agent Analytics + citation tracking, 7 engines.",
+  "planned_refs": [],
+  "dont_rank": 2
+ }
+]

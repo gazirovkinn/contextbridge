@@ -1,0 +1,87 @@
+{
+ "answer_id": "a-claude-cli-p12-r1",
+ "attempt_id": "a-claude-cli-p12-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p12",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:08:05+00:00",
+ "seconds": 16.775,
+ "ok": true,
+ "error": null,
+ "prompt_text": "ruhiger Raum Wien 1 Stunde",
+ "raw_text": "Ich habe nicht genau verstanden, was du suchst. Wenn du für eine Stunde einen ruhigen Raum in Wien zum Arbeiten, Telefonieren oder Lernen brauchst, gibt es diese Möglichkeiten:\n\n- **Coworking-Arbeitsplatz:** Bei Regus in der Mariahilfer Straße wird ein Arbeitsplatz mit etwa 9 € pro Stunde genannt (Tagespreis etwa 69 €).\n- **Besprechungsraum:** Er ist am ruhigsten und kostet bei Regus etwa 49 € pro Stunde. Regus hat mehrere Standorte in Wien.\n- **Hotelzimmer als Homeoffice:** Manche Hotels vermieten Zimmer tagsüber. Das ist meist teurer als ein Coworking-Platz, aber sehr ungestört. Genannt wird zum Beispiel ein \"MeetingLoft\" für rund 50 € pro Tag.\n- **Spaces (Hauptbahnhof, Mariahilfer Straße):** Dort gibt es Coworking und Meetingräume. Die Preise stehen auf der Anbieterseite.\n\nDie Preise stammen aus unterschiedlich aktuellen Quellen. Prüfe sie vor der Buchung direkt beim Anbieter.\n\nWenn du einen anderen Raum meinst, schreib mir kurz, was du brauchst. Das kann ein Raum zum Lernen, für ein Online-Meeting, zum Ausruhen oder zum Musizieren sein. Dazu helfen mir der Bezirk, das Budget und die Personenzahl.\n\nSources:\n- [Regus Meetingräume Wien](https://www.regus.com/en/at/wien/meeting-rooms)\n- [Regus Mariahilfer Straße (workin.space)](https://workin.space/de/oesterreich/wien/regus-vienna-mariahilfer-strasse)\n- [Spaces Wien Hauptbahnhof](https://www.spacesworks.com/de/wien/icon)\n- [Hotels als Homeoffice (1000things)](https://www.1000thingsmagazine.com/de/a/61320/diese-hotels-vermieten-ihre-zimmer-als-homeoffice/)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/meeting-rooms",
+   "title": "Regus Meetingräume Wien"
+  },
+  {
+   "url": "https://workin.space/de/oesterreich/wien/regus-vienna-mariahilfer-strasse",
+   "title": "Regus Mariahilfer Straße (workin.space)"
+  },
+  {
+   "url": "https://www.spacesworks.com/de/wien/icon",
+   "title": "Spaces Wien Hauptbahnhof"
+  },
+  {
+   "url": "https://www.1000thingsmagazine.com/de/a/61320/diese-hotels-vermieten-ihre-zimmer-als-homeoffice/",
+   "title": "Hotels als Homeoffice (1000things)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5696,
+  "output_tokens": 1279,
+  "cost_usd": 0.0362956
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "ruhiger Raum mieten Wien stundenweise Ruheraum Arbeitsraum"
+  ],
+  "search_result_urls": [
+   "https://www.immobilienscout24.at/expose/6b164c3643d7e5bc1a6e3c3b",
+   "https://www.spacesworks.com/de/at/coworking",
+   "https://www.spacesworks.com/de/wien/icon",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.airbnb.de/rooms/1447621",
+   "https://www.weekend.at/de/immobilie/hochwertige-raum-bueroeinheit-mit-kueche-und-wc-ab-1-tag-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://workin.space/de/oesterreich/wien/regus-vienna-mariahilfer-strasse",
+   "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "https://workin.space/de/oesterreich/wien/spaces-vienna-spaces-icon-central-station",
+   "https://www.1000thingsmagazine.com/de/a/481162/co-working-spaces-in-wien/",
+   "https://www.spacesworks.com/de/vienna-de/julius-tandler-platz-3/",
+   "https://www.spacesworks.com/de/at",
+   "https://www.spacesworks.com/de/at/22",
+   "https://www.1000thingsmagazine.com/de/a/61320/diese-hotels-vermieten-ihre-zimmer-als-homeoffice/"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "de",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p16-r1",
+ "attempt_id": "a-gemini-p16-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p16",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:12:26+00:00",
+ "seconds": 67.167,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a room for 6 people in Vienna for 3 hours next week: Loffice or myhive Ungargasse? Pick one.",
+ "raw_text": "Pick **LOFFICE Wien** (Schottenfeldgasse 85, 1070).\n\n### Why LOFFICE wins for 6 people / 3 hours next week\n* **Right-sized rooms & lower cost:** Instead of sitting in a room built for 16, you get a space sized for your group:\n  * **Delphi** (up to 8 people, chalkboard table for brainstorming): **€60/hr net** (€180 excl. VAT for 3 hours).\n  * **Venus** (up to 10 people, projector, Wi-Fi, flipchart): **€70/hr net** (€210 excl. VAT for 3 hours).\n* **Built-in buffer:** LOFFICE bookings typically include a **30-minute setup/teardown buffer** before and after your slot at no extra charge.\n* **Easier short-notice booking:** For a 3-hour slot next week, you can book directly via `loffice.at` or instantly/online through third-party platforms like Spacebase, whereas myhive's *myconference* bookings typically go through an inquiry/offer with their management team.\n\n### Two things to double-check before booking LOFFICE\n1. **Access hours:** Reception is only staffed **Mon–Fri, 9:00–13:00**. If your 3-hour session runs in the afternoon, confirm door/key access when you book.\n2. **Cancellation:** Cancellations within 7 days incur **100% of the rental fee**, which applies since you're booking for next week.\n\n*(The only reason to switch to **myhive Ungargasse**—rooms **Light** or **Urban**, up to 16 people, from **€70/hr net**—is if you specifically need built-in video conferencing on an 86\" screen, a staffed Welcome Desk to greet external guests, or direct transit to **Wien Mitte / Landstraße** and the airport CAT.)*",
+ "citations": [],
+ "usage": {
+  "input_tokens": 20340,
+  "output_tokens": 6275,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 64.868705,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "single_choice",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "single_choice",
+ "branded": true,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

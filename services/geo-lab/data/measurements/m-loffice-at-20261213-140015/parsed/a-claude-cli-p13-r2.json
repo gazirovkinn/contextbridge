@@ -1,0 +1,274 @@
+{
+ "answer_id": "a-claude-cli-p13-r2",
+ "prompt_id": "p13",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus lists Vienna meeting rooms from about €29/hour. Bookings start at one hour, and you can book online or in their app. Premium rooms cost more, up to roughly €85/hour. Locations include Westbahnho",
+   "url": null,
+   "source": "bulleted",
+   "offset": 193,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Westbahnhof",
+   "entity_id": "e40",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Westbahnhof",
+   "url": null,
+   "source": "known_entity",
+   "offset": 389,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ring",
+   "entity_id": "e141",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus lists Vienna meeting rooms from about €29/hour. Bookings start at one hour, and you can book online or in their app. Premium rooms cost more, up to roughly €85/hour. Locations include Westbahnho",
+   "url": null,
+   "source": "prose",
+   "offset": 406,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Tower",
+   "entity_id": "e41",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Regus lists Vienna meeting rooms from about €29/hour. Bookings start at one hour, and you can book online or in their app. Premium rooms cost more, up to roughly €85/hour. Locations include Westbahnho",
+   "url": null,
+   "source": "prose",
+   "offset": 415,
+   "alt_names": []
+  },
+  {
+   "name_raw": "IHRwork.space Hietzing",
+   "entity_id": "e27",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "IHRwork.space Hietzing (13th district) has three meeting rooms listed at about €15/hour, which is the cheapest I found. See IHRwork.space Hietzing.",
+   "url": "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "source": "bulleted",
+   "offset": 628,
+   "alt_names": [
+    "13th district"
+   ]
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "LiquidSpace books rooms by the hour with no long-term commitment. See LiquidSpace Vienna.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 849,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 6,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 193,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+  "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+  "https://workin.space/de/tagungsraum/osterreich/viena"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "workin.space",
+  "liquidspace.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Yes",
+   0
+  ],
+  [
+   "Several Vienna",
+   5
+  ],
+  [
+   "Prices",
+   62
+  ],
+  [
+   "Options",
+   163
+  ],
+  [
+   "Regus",
+   197
+  ],
+  [
+   "Vienna",
+   211
+  ],
+  [
+   "Bookings",
+   253
+  ],
+  [
+   "Premium",
+   322
+  ],
+  [
+   "Locations",
+   371
+  ],
+  [
+   "Westbahnhof",
+   389
+  ],
+  [
+   "Ring",
+   406
+  ],
+  [
+   "Icon Tower",
+   415
+  ],
+  [
+   "See",
+   427
+  ],
+  [
+   "Regus Vienna",
+   432
+  ],
+  [
+   "Spaces",
+   506
+  ],
+  [
+   "See",
+   546
+  ],
+  [
+   "Spaces Vienna",
+   551
+  ],
+  [
+   "IHRwork.space Hietzing",
+   632
+  ],
+  [
+   "I",
+   745
+  ],
+  [
+   "See",
+   754
+  ],
+  [
+   "IHRwork.space Hietzing",
+   759
+  ],
+  [
+   "LiquidSpace",
+   853
+  ],
+  [
+   "See",
+   921
+  ],
+  [
+   "LiquidSpace Vienna",
+   926
+  ],
+  [
+   "Vienna",
+   1061
+  ],
+  [
+   "See",
+   1103
+  ],
+  [
+   "Tagungsräume",
+   1121
+  ],
+  [
+   "Tips",
+   1193
+  ],
+  [
+   "Book",
+   1215
+  ],
+  [
+   "Regus",
+   1227
+  ],
+  [
+   "Choose",
+   1305
+  ],
+  [
+   "Ask",
+   1395
+  ],
+  [
+   "A",
+   1428
+  ],
+  [
+   "Add",
+   1507
+  ],
+  [
+   "Check",
+   1607
+  ],
+  [
+   "Wi-Fi",
+   1638
+  ],
+  [
+   "Some",
+   1691
+  ],
+  [
+   "If",
+   1731
+  ],
+  [
+   "I",
+   1838
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

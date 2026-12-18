@@ -1,0 +1,335 @@
+{
+ "answer_id": "a-gemini-p15-r2",
+ "prompt_id": "p15",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "prose",
+ "brands": [
+  {
+   "name_raw": "Meine Empfehlung",
+   "entity_id": "e55",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Meine Empfehlung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 0,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice Wien",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "Meine Empfehlung ist das Loffice Wien (Schottenfeldgasse 85, 1070 Wien).",
+   "url": null,
+   "source": "prose",
+   "offset": 25,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Angenehme Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 161,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Postservice.at",
+   "url": null,
+   "source": "known_entity",
+   "offset": 192,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 217,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Delphi",
+   "url": null,
+   "source": "known_entity",
+   "offset": 368,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 427,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 678,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": null,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Meine Empfehlung",
+   0
+  ],
+  [
+   "Loffice Wien",
+   27
+  ],
+  [
+   "Schottenfeldgasse",
+   43
+  ],
+  [
+   "Wien",
+   70
+  ],
+  [
+   "Warum Loffice",
+   80
+  ],
+  [
+   "Wahl",
+   106
+  ],
+  [
+   "Personen",
+   117
+  ],
+  [
+   "Stunden",
+   132
+  ],
+  [
+   "Angenehme Raumgröße",
+   151
+  ],
+  [
+   "Limit",
+   177
+  ],
+  [
+   "Bei",
+   186
+  ],
+  [
+   "Postservice.at",
+   192
+  ],
+  [
+   "Besprechungsraum",
+   217
+  ],
+  [
+   "Personen",
+   248
+  ],
+  [
+   "Leuten",
+   277
+  ],
+  [
+   "Stunden",
+   306
+  ],
+  [
+   "Maximum",
+   324
+  ],
+  [
+   "Im Loffice",
+   333
+  ],
+  [
+   "Raum",
+   361
+  ],
+  [
+   "Delphi",
+   368
+  ],
+  [
+   "Personen",
+   384
+  ],
+  [
+   "Std",
+   403
+  ],
+  [
+   "USt",
+   414
+  ],
+  [
+   "Venus",
+   427
+  ],
+  [
+   "Personen",
+   443
+  ],
+  [
+   "Std",
+   462
+  ],
+  [
+   "USt",
+   473
+  ],
+  [
+   "Platz",
+   492
+  ],
+  [
+   "Bessere Verfügbarkeit",
+   503
+  ],
+  [
+   "Woche",
+   537
+  ],
+  [
+   "Postservice.at",
+   546
+  ],
+  [
+   "Virtual-Office-Anbieter",
+   576
+  ],
+  [
+   "Meetingraum",
+   614
+  ],
+  [
+   "Anfrage",
+   635
+  ],
+  [
+   "Das Loffice",
+   658
+  ],
+  [
+   "Coworking",
+   678
+  ],
+  [
+   "Meetings",
+   692
+  ],
+  [
+   "Räume",
+   743
+  ],
+  [
+   "Chancen",
+   758
+  ],
+  [
+   "Buchung",
+   788
+  ],
+  [
+   "Woche",
+   804
+  ],
+  [
+   "Ausstattung",
+   831
+  ],
+  [
+   "Sessions",
+   855
+  ],
+  [
+   "Highspeed-WLAN",
+   867
+  ],
+  [
+   "Beamer",
+   883
+  ],
+  [
+   "Präsentationstechnik",
+   890
+  ],
+  [
+   "Flipchart",
+   912
+  ],
+  [
+   "Kreidetisch",
+   928
+  ],
+  [
+   "Delphi",
+   943
+  ],
+  [
+   "Catering",
+   966
+  ],
+  [
+   "Team-Meetings",
+   1004
+  ],
+  [
+   "Workshops",
+   1023
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

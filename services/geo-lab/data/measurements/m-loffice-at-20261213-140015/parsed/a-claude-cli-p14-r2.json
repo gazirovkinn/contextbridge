@@ -1,0 +1,211 @@
+{
+ "answer_id": "a-claude-cli-p14-r2",
+ "prompt_id": "p14",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus: Listings start at about €29 per hour. Another page gives a range of €25 to €85 per hour for premium rooms. Full-day bookings are discounted by about 30% compared with the hourly rate.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 119,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Hubble (aggregator): Reports $30–80 per hour, averaging about $60. It's in USD and may be out of date.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 639,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 2,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 119,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+  "https://hubblehq.com/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Meeting",
+   0
+  ],
+  [
+   "Vienna",
+   17
+  ],
+  [
+   "The",
+   79
+  ],
+  [
+   "Regus",
+   123
+  ],
+  [
+   "Listings",
+   132
+  ],
+  [
+   "Another",
+   170
+  ],
+  [
+   "Full-day",
+   239
+  ],
+  [
+   "Spaces",
+   320
+  ],
+  [
+   "Rooms",
+   330
+  ],
+  [
+   "The Kaisermühlen",
+   365
+  ],
+  [
+   "Prices",
+   411
+  ],
+  [
+   "Regus",
+   493
+  ],
+  [
+   "Austria-wide",
+   500
+  ],
+  [
+   "Some",
+   516
+  ],
+  [
+   "That",
+   558
+  ],
+  [
+   "Vienna",
+   592
+  ],
+  [
+   "I",
+   603
+  ],
+  [
+   "Hubble",
+   643
+  ],
+  [
+   "Reports",
+   666
+  ],
+  [
+   "It",
+   712
+  ],
+  [
+   "USD",
+   720
+  ],
+  [
+   "Tips",
+   751
+  ],
+  [
+   "Book",
+   786
+  ],
+  [
+   "Price",
+   807
+  ],
+  [
+   "Book",
+   844
+  ],
+  [
+   "Full-day",
+   865
+  ],
+  [
+   "Check",
+   898
+  ],
+  [
+   "Kaisermühlen",
+   929
+  ],
+  [
+   "They",
+   943
+  ],
+  [
+   "Compare",
+   987
+  ],
+  [
+   "VAT",
+   1021
+  ],
+  [
+   "If",
+   1078
+  ],
+  [
+   "AV",
+   1145
+  ],
+  [
+   "I",
+   1159
+  ],
+  [
+   "The",
+   1183
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

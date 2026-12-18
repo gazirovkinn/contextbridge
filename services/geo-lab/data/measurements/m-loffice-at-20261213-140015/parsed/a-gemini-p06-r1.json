@@ -1,0 +1,937 @@
+{
+ "answer_id": "a-gemini-p06-r1",
+ "prompt_id": "p06",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Postservice.at *(1010 Wien, Seitenstettengasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 239,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 457,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Cowork Vienna *(1050 Wien, Nähe Naschmarkt)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 472,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Nähe Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 510,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Das Packhaus *(1030 Wien, Marxergasse / Wien Mitte)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 687,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Streetview Room",
+   "entity_id": "e289",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Streetview Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 774,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gardenview Room",
+   "entity_id": "e290",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Gardenview Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 842,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(1070 Wien, Lindengasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1029,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1066,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Spaces *(mehrere Standorte, u. a. 1010 & 1030 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1223,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Möwe Akademie",
+   "entity_id": "e202",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Die Möwe Akademie *(1010 Wien, Gonzagagasse / Börsegasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1437,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kolpinghaus Wien-Zentral",
+   "entity_id": "e203",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Kolpinghaus Wien-Zentral *(1060 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1610,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wiener Volkshochschulen",
+   "entity_id": "e204",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Wiener Volkshochschulen (VHS) *(div. Bezirke)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1921,
+   "alt_names": [
+    "VHS"
+   ]
+  },
+  {
+   "name_raw": "imGrätzl.at",
+   "entity_id": "e13",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "imGrätzl.at: Ideal, wenn es kein klassisches Business-Center sein muss – lokale Studios, Praxisräume und Kleinbüros außerhalb des 1. Bezirks starten oft schon bei 10–20 €/Std.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2295,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business-Center",
+   "entity_id": "e269",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Business-Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2346,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Spacebase: Größtes Vergleichsportal mit transparenten Stundenpreisen (in Randbezirken teils ab 12–15 €/Std., zentral meist 30–50 €/Std.).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2481,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MatchOffice",
+   "entity_id": "e10",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "MatchOffice / JustRoom / Workin.space: Gute Portale für den schnellen Vergleich von Tages- und Stundenpauschalen gewerblicher Anbieter.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2629,
+   "alt_names": [
+    "JustRoom",
+    "Workin.space:"
+   ]
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3101,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3129,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 19,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 239,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Hier",
+   0
+  ],
+  [
+   "Übersicht",
+   14
+  ],
+  [
+   "Meeting",
+   47
+  ],
+  [
+   "Seminarräume",
+   60
+  ],
+  [
+   "Wien",
+   76
+  ],
+  [
+   "Stand",
+   84
+  ],
+  [
+   "Anbieterangaben",
+   109
+  ],
+  [
+   "Gruppengröße",
+   143
+  ],
+  [
+   "Budget",
+   160
+  ],
+  [
+   "Top-Tipps",
+   181
+  ],
+  [
+   "Meetings & Workshops",
+   202
+  ],
+  [
+   "Personen",
+   229
+  ],
+  [
+   "Postservice.at",
+   243
+  ],
+  [
+   "Wien",
+   267
+  ],
+  [
+   "Seitenstettengasse",
+   273
+  ],
+  [
+   "Kapazität",
+   300
+  ],
+  [
+   "Personen",
+   317
+  ],
+  [
+   "Preis",
+   332
+  ],
+  [
+   "Std",
+   355
+  ],
+  [
+   "Halbtag",
+   363
+  ],
+  [
+   "Ganztag",
+   381
+  ],
+  [
+   "Inklusive",
+   412
+  ],
+  [
+   "WLAN & Kaffee",
+   425
+  ],
+  [
+   "Schwedenplatz",
+   457
+  ],
+  [
+   "Cowork Vienna",
+   476
+  ],
+  [
+   "Wien",
+   499
+  ],
+  [
+   "Nähe Naschmarkt",
+   505
+  ],
+  [
+   "Kapazität",
+   529
+  ],
+  [
+   "Personen",
+   548
+  ],
+  [
+   "Preis",
+   563
+  ],
+  [
+   "Std",
+   585
+  ],
+  [
+   "Inklusive",
+   598
+  ],
+  [
+   "Beamer",
+   611
+  ],
+  [
+   "Teeküche",
+   619
+  ],
+  [
+   "Kaffee",
+   629
+  ],
+  [
+   "Tee",
+   636
+  ],
+  [
+   "Wasser",
+   641
+  ],
+  [
+   "Obstkorb",
+   649
+  ],
+  [
+   "Zugang",
+   662
+  ],
+  [
+   "Dachterrasse",
+   673
+  ],
+  [
+   "Das Packhaus",
+   691
+  ],
+  [
+   "Wien",
+   713
+  ],
+  [
+   "Marxergasse",
+   719
+  ],
+  [
+   "Wien Mitte",
+   733
+  ],
+  [
+   "Kapazität & Preis",
+   752
+  ],
+  [
+   "Streetview Room",
+   774
+  ],
+  [
+   "Pers",
+   807
+  ],
+  [
+   "Std",
+   821
+  ],
+  [
+   "Tag",
+   835
+  ],
+  [
+   "Gardenview Room",
+   842
+  ],
+  [
+   "Pers",
+   875
+  ],
+  [
+   "Std",
+   889
+  ],
+  [
+   "Tag",
+   903
+  ],
+  [
+   "Besonderheit",
+   915
+  ],
+  [
+   "Preise",
+   931
+  ],
+  [
+   "USt-befreit",
+   959
+  ],
+  [
+   "WLAN",
+   974
+  ],
+  [
+   "Beamer",
+   980
+  ],
+  [
+   "Whiteboard",
+   988
+  ],
+  [
+   "Flipchart",
+   1003
+  ],
+  [
+   "Impact Hub Vienna",
+   1033
+  ],
+  [
+   "Wien",
+   1060
+  ],
+  [
+   "Lindengasse",
+   1066
+  ],
+  [
+   "Kapazität & Preis",
+   1086
+  ],
+  [
+   "Kleinere Boardrooms",
+   1107
+  ],
+  [
+   "Std",
+   1141
+  ],
+  [
+   "MwSt",
+   1155
+  ],
+  [
+   "Räume",
+   1171
+  ],
+  [
+   "Std",
+   1188
+  ],
+  [
+   "Mitglieder",
+   1200
+  ],
+  [
+   "Spaces",
+   1227
+  ],
+  [
+   "Standorte",
+   1246
+  ],
+  [
+   "Wien",
+   1275
+  ],
+  [
+   "Preis",
+   1288
+  ],
+  [
+   "Professionelle Business-Meetingräume",
+   1297
+  ],
+  [
+   "Std",
+   1348
+  ],
+  [
+   "Günstige Seminarräume",
+   1377
+  ],
+  [
+   "Gruppen",
+   1411
+  ],
+  [
+   "Personen",
+   1427
+  ],
+  [
+   "Die Möwe Akademie",
+   1441
+  ],
+  [
+   "Wien",
+   1468
+  ],
+  [
+   "Gonzagagasse",
+   1474
+  ],
+  [
+   "Börsegasse",
+   1489
+  ],
+  [
+   "Preis",
+   1508
+  ],
+  [
+   "Std",
+   1531
+  ],
+  [
+   "Inklusive",
+   1544
+  ],
+  [
+   "Helle Seminarräume",
+   1557
+  ],
+  [
+   "Beamer",
+   1582
+  ],
+  [
+   "Flipchart",
+   1590
+  ],
+  [
+   "WLAN",
+   1604
+  ],
+  [
+   "Kolpinghaus Wien-Zentral",
+   1614
+  ],
+  [
+   "Wien",
+   1648
+  ],
+  [
+   "Preis",
+   1661
+  ],
+  [
+   "Halbtag",
+   1670
+  ],
+  [
+   "Std",
+   1685
+  ],
+  [
+   "Ganztag",
+   1709
+  ],
+  [
+   "Std",
+   1724
+  ],
+  [
+   "Seminarräume",
+   1767
+  ],
+  [
+   "Säle",
+   1789
+  ],
+  [
+   "Hinweis",
+   1821
+  ],
+  [
+   "WLAN",
+   1832
+  ],
+  [
+   "Flipchart",
+   1838
+  ],
+  [
+   "Pinnwand",
+   1852
+  ],
+  [
+   "Beamer",
+   1879
+  ],
+  [
+   "Tag",
+   1915
+  ],
+  [
+   "Wiener Volkshochschulen",
+   1925
+  ],
+  [
+   "VHS",
+   1950
+  ],
+  [
+   "Bezirke",
+   1964
+  ],
+  [
+   "Preis",
+   1980
+  ],
+  [
+   "Bodenständige",
+   1989
+  ],
+  [
+   "Tarife",
+   2026
+  ],
+  [
+   "Anfrage",
+   2037
+  ],
+  [
+   "Standort",
+   2061
+  ],
+  [
+   "Geheimtipp",
+   2077
+  ],
+  [
+   "Für",
+   2091
+  ],
+  [
+   "Lern",
+   2123
+  ],
+  [
+   "Übungstreffen",
+   2134
+  ],
+  [
+   "Personen",
+   2153
+  ],
+  [
+   "Rahmen",
+   2174
+  ],
+  [
+   "VHS Lerncafé",
+   2186
+  ],
+  [
+   "Raumkontingente",
+   2221
+  ],
+  [
+   "Plattformen",
+   2251
+  ],
+  [
+   "Schnäppchen & Bezirks-Suche",
+   2267
+  ],
+  [
+   "Grätzl.at",
+   2301
+  ],
+  [
+   "Ideal",
+   2314
+  ],
+  [
+   "Business-Center",
+   2346
+  ],
+  [
+   "Studios",
+   2381
+  ],
+  [
+   "Praxisräume",
+   2390
+  ],
+  [
+   "Kleinbüros",
+   2406
+  ],
+  [
+   "Bezirks",
+   2434
+  ],
+  [
+   "Std",
+   2474
+  ],
+  [
+   "Spacebase",
+   2485
+  ],
+  [
+   "Größtes Vergleichsportal",
+   2498
+  ],
+  [
+   "Stundenpreisen",
+   2541
+  ],
+  [
+   "Randbezirken",
+   2560
+  ],
+  [
+   "Std",
+   2592
+  ],
+  [
+   "Std",
+   2622
+  ],
+  [
+   "MatchOffice",
+   2633
+  ],
+  [
+   "JustRoom",
+   2647
+  ],
+  [
+   "Workin.space",
+   2658
+  ],
+  [
+   "Gute Portale",
+   2674
+  ],
+  [
+   "Vergleich",
+   2705
+  ],
+  [
+   "Tages",
+   2719
+  ],
+  [
+   "Stundenpauschalen",
+   2730
+  ],
+  [
+   "Anbieter",
+   2761
+  ],
+  [
+   "Kurze Spartipps",
+   2781
+  ],
+  [
+   "Buchung",
+   2805
+  ],
+  [
+   "Netto",
+   2818
+  ],
+  [
+   "Brutto",
+   2828
+  ],
+  [
+   "Im B2B-Bereich",
+   2838
+  ],
+  [
+   "Preise",
+   2860
+  ],
+  [
+   "USt",
+   2884
+  ],
+  [
+   "Ausnahme",
+   2900
+  ],
+  [
+   "B",
+   2912
+  ],
+  [
+   "Das Packhaus",
+   2916
+  ],
+  [
+   "Ab",
+   2937
+  ],
+  [
+   "Stunden Pauschale",
+   2944
+  ],
+  [
+   "Halbtages",
+   2972
+  ],
+  [
+   "Ganztagespakete",
+   2988
+  ],
+  [
+   "Einzelstunden-Abrechnung",
+   3047
+  ],
+  [
+   "Nebenkosten",
+   3078
+  ],
+  [
+   "Prüfen Sie",
+   3101
+  ],
+  [
+   "Beamer",
+   3122
+  ],
+  [
+   "Bildschirm",
+   3129
+  ],
+  [
+   "Getränke",
+   3141
+  ],
+  [
+   "Endreinigung",
+   3154
+  ],
+  [
+   "Wenn Sie",
+   3214
+  ],
+  [
+   "Personenzahl",
+   3229
+  ],
+  [
+   "Bezirk",
+   3255
+  ],
+  [
+   "Dauer",
+   3276
+  ],
+  [
+   "Suche",
+   3305
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

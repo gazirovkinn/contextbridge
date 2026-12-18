@@ -1,0 +1,560 @@
+{
+ "version": 1,
+ "offer_id": "offer",
+ "offer": {
+  "name": "LOFFICE",
+  "focus": "Delphi Meetingraum (bis zu 8 Personen, EUR 60 / Std.)",
+  "url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+ },
+ "search": {
+  "adapter": "claude-cli-websearch",
+  "queries": [
+   "Meetingraum mieten Wien stundenweise 8 Personen",
+   "meeting room hourly Vienna 8 people",
+   "Besprechungsraum Wien pro Stunde",
+   "small meeting room rent Vienna per hour",
+   "Seminarraum Wien stundenweise mieten kleine Gruppe",
+   "Coworking Wien Meetingraum Preis pro Stunde",
+   "Besprechungsraum mieten Wien 8 Personen Stundenpreis",
+   "meeting room rental Vienna coworking price per hour",
+   "Besprechungsraum stundenweise mieten Wien Coworking",
+   "Meetingraum Wien 6 Personen Stunde netto",
+   "kleiner Konferenzraum Wien Stundenmiete",
+   "small workshop room Vienna hourly rate"
+  ],
+  "ts": "2026-12-13T04:43:02+00:00",
+  "results_returned": 18,
+  "notes": [],
+  "candidates_kept": 15,
+  "candidates_dropped": [
+   {
+    "url": "https://www.meeting-suites.com/suites/ports-suite.html?lang=en",
+    "reason": "second page of the same provider"
+   },
+   {
+    "url": "https://livezoku.com/vienna/meetingloft/",
+    "reason": "second page of the same provider"
+   },
+   {
+    "url": "https://livezoku.com/vienna/?p=3952",
+    "reason": "not a substitute: Priced per person in 4- or 8-hour blocks, not per hour per room, so the booking unit and cost structure differ."
+   },
+   {
+    "url": "https://workin.space/en/austria/vienna/ihrwork-space-hietzing",
+    "reason": "marketplace or directory, not the provider's own offer page (refilter)"
+   },
+   {
+    "url": "https://workin.space/en/austria/vienna/ihrwork-space-hietzing",
+    "reason": "marketplace or directory, not the provider's own offer page (refilter)"
+   },
+   {
+    "url": "https://www.matchoffice.at/mieten/besprechungsraum/wien-city/neubaugasse-192209",
+    "reason": "not a substitute: Page text contains only site navigation and a browser notice; no meeting room, price or capacity is stated."
+   },
+   {
+    "url": "https://www.eventinc.at/eventlocation/wien/the-collaboratory",
+    "reason": "not a substitute: The page states no price or booking unit, and says 'Dieser Anbieter kann nicht für Events angefragt werden.', so it cannot be booked as a substitute."
+   },
+   {
+    "url": "https://livezoku.com/vienna/?p=3606",
+    "reason": "second page of the same provider"
+   },
+   {
+    "url": "https://livezoku.com/vienna/?p=3952",
+    "reason": "not a substitute: Same size and city, but priced per person in 4h/8h blocks rather than per hour for the whole room."
+   }
+  ]
+ },
+ "search_rounds": [
+  {
+   "adapter": "claude-cli-websearch",
+   "queries": [
+    "Meetingraum mieten Wien stundenweise 8 Personen",
+    "meeting room hourly Vienna 8 people",
+    "Besprechungsraum Wien pro Stunde",
+    "small meeting room rent Vienna per hour"
+   ],
+   "ts": "2026-12-13T04:39:59+00:00",
+   "results_returned": 8,
+   "notes": [],
+   "candidates_kept": 6,
+   "candidates_dropped": [
+    {
+     "url": "https://www.meeting-suites.com/suites/ports-suite.html?lang=en",
+     "reason": "second page of the same provider"
+    },
+    {
+     "url": "https://livezoku.com/vienna/meetingloft/",
+     "reason": "second page of the same provider"
+    },
+    {
+     "url": "https://livezoku.com/vienna/?p=3952",
+     "reason": "not a substitute: Priced per person in 4- or 8-hour blocks, not per hour per room, so the booking unit and cost structure differ."
+    },
+    {
+     "url": "https://workin.space/en/austria/vienna/ihrwork-space-hietzing",
+     "reason": "marketplace or directory, not the provider's own offer page (refilter)"
+    },
+    {
+     "url": "https://workin.space/en/austria/vienna/ihrwork-space-hietzing",
+     "reason": "marketplace or directory, not the provider's own offer page (refilter)"
+    }
+   ]
+  },
+  {
+   "adapter": "claude-cli-websearch",
+   "queries": [
+    "Seminarraum Wien stundenweise mieten kleine Gruppe",
+    "Coworking Wien Meetingraum Preis pro Stunde",
+    "Besprechungsraum mieten Wien 8 Personen Stundenpreis",
+    "meeting room rental Vienna coworking price per hour"
+   ],
+   "ts": "2026-12-13T04:41:49+00:00",
+   "results_returned": 7,
+   "notes": [],
+   "candidates_kept": 7,
+   "candidates_dropped": [
+    {
+     "url": "https://www.matchoffice.at/mieten/besprechungsraum/wien-city/neubaugasse-192209",
+     "reason": "not a substitute: Page text contains only site navigation and a browser notice; no meeting room, price or capacity is stated."
+    },
+    {
+     "url": "https://www.eventinc.at/eventlocation/wien/the-collaboratory",
+     "reason": "not a substitute: The page states no price or booking unit, and says 'Dieser Anbieter kann nicht für Events angefragt werden.', so it cannot be booked as a substitute."
+    }
+   ]
+  },
+  {
+   "adapter": "claude-cli-websearch",
+   "queries": [
+    "Besprechungsraum stundenweise mieten Wien Coworking",
+    "Meetingraum Wien 6 Personen Stunde netto",
+    "kleiner Konferenzraum Wien Stundenmiete",
+    "small workshop room Vienna hourly rate"
+   ],
+   "ts": "2026-12-13T04:43:02+00:00",
+   "results_returned": 3,
+   "notes": [],
+   "candidates_kept": 2,
+   "candidates_dropped": [
+    {
+     "url": "https://livezoku.com/vienna/?p=3606",
+     "reason": "second page of the same provider"
+    },
+    {
+     "url": "https://livezoku.com/vienna/?p=3952",
+     "reason": "not a substitute: Same size and city, but priced per person in 4h/8h blocks rather than per hour for the whole room."
+    }
+   ]
+  }
+ ],
+ "verify": {
+  "by": "model",
+  "error": null,
+  "pages_fetched": 2,
+  "pages_ok": 2
+ },
+ "model_calls": 6,
+ "lookalikes": [],
+ "alternatives": [
+  {
+   "offer_id": "alt-01",
+   "name": "MEETING SUITES by Bene Studio Suite",
+   "aliases": [
+    "Meeting Suites by Bene"
+   ],
+   "url": "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+   "requested_url": "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+   "final_url": "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+   "domain": "meeting-suites.com",
+   "facts": {
+    "capacity": "up to 8 people",
+    "location": "Weyringergasse 30, 1040 Wien"
+   },
+   "page_phrases": [
+    {
+     "text": "The room comfortably accommodates up to 8 people",
+     "url": "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+     "fact": "capacity"
+    },
+    {
+     "text": "1040 Wien",
+     "url": "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+     "fact": "location"
+    }
+   ],
+   "basis": "A meeting room for 6 to 8 people, offering a perfect blend of understated elegance and thoughtful functionality",
+   "basis_url": "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+   "basis_not_verified": false,
+   "verified": true,
+   "verified_by": "model",
+   "fetch_status": 200,
+   "status": "confirmed",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "",
+   "search_reason": "Separate meeting room for up to 8 people at about EUR 73.48 per hour excl. VAT, with drinks included.",
+   "short_name": "Meeting Suites by Bene",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-02",
+   "name": "Regus Vienna meeting rooms",
+   "aliases": [
+    "Regus"
+   ],
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "requested_url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "final_url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "domain": "regus.com",
+   "facts": {},
+   "page_phrases": [],
+   "basis": "",
+   "basis_url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "basis_not_verified": false,
+   "verified": false,
+   "verified_by": null,
+   "fetch_status": 200,
+   "status": "rejected",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "page fetched (200) but its HTML carries no text (rendered by JavaScript); not verified",
+   "search_reason": "Large chain with meeting rooms bookable by the hour from EUR 29, including rooms for around 8 people. This is a price list for several rooms, not one room.",
+   "short_name": "Regus",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-03",
+   "name": "Spaces Vienna meeting rooms",
+   "aliases": [
+    "Spaces"
+   ],
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "requested_url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "final_url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "domain": "spacesworks.com",
+   "facts": {},
+   "page_phrases": [],
+   "basis": "",
+   "basis_url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "basis_not_verified": false,
+   "verified": false,
+   "verified_by": null,
+   "fetch_status": 200,
+   "status": "rejected",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "page fetched (200) but its HTML carries no text (rendered by JavaScript); not verified",
+   "search_reason": "Hourly meeting rooms in Vienna from EUR 29 per hour, with prices depending on room size. This is a price list for several rooms, not one room.",
+   "short_name": "Spaces",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-04",
+   "name": "Hotel Schani Wien – Boardroom",
+   "aliases": [
+    "Hotel Schani Wien"
+   ],
+   "url": "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "requested_url": "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "final_url": "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "domain": "schanihotels.com",
+   "facts": {},
+   "page_phrases": [],
+   "basis": "",
+   "basis_url": "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "basis_not_verified": false,
+   "verified": false,
+   "verified_by": null,
+   "fetch_status": 404,
+   "status": "rejected",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "page not fetched (404: empty); not verified",
+   "search_reason": "Hotel boardroom at EUR 50 per hour. The provider's own price sheet is a PDF.",
+   "short_name": "Hotel Schani Wien",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-05",
+   "name": "Cowork Vienna Meetingraum groß",
+   "aliases": [
+    "Cowork Vienna"
+   ],
+   "url": "https://coworkvienna.com/meetingraum/",
+   "requested_url": "https://coworkvienna.com/meetingraum/",
+   "final_url": "https://coworkvienna.com/meetingraum/",
+   "domain": "coworkvienna.com",
+   "facts": {
+    "price": "28 EUR net per hour",
+    "capacity": "8 persons (max. 10 in cinema seating)",
+    "booking_unit": "per hour",
+    "location": "Stiegengasse 11, Vienna"
+   },
+   "page_phrases": [
+    {
+     "text": "28 € netto pro Stunde",
+     "url": "https://coworkvienna.com/meetingraum/",
+     "fact": "price"
+    },
+    {
+     "text": "bietet Platz für 8 Personen",
+     "url": "https://coworkvienna.com/meetingraum/",
+     "fact": "capacity"
+    },
+    {
+     "text": "28 € netto pro Stunde",
+     "url": "https://coworkvienna.com/meetingraum/",
+     "fact": "booking_unit"
+    },
+    {
+     "text": "in der Stiegengasse 11",
+     "url": "https://coworkvienna.com/meetingraum/",
+     "fact": "location"
+    }
+   ],
+   "basis": "Denn unsere beiden Besprechungsräume im Herzen von Wien können nach Verfügbarkeit auch extern angemietet werden.",
+   "basis_url": "https://coworkvienna.com/meetingraum/",
+   "basis_not_verified": false,
+   "verified": true,
+   "verified_by": "model",
+   "fetch_status": 200,
+   "status": "confirmed",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "",
+   "search_reason": "Local coworking provider with hourly net prices (22–28 EUR) for a meeting room and a small coaching room, in Vienna.",
+   "short_name": "Cowork Vienna",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-06",
+   "name": "Brains and Bodies Coworking – Boardroom",
+   "aliases": [
+    "Brains and Bodies"
+   ],
+   "url": "https://www.brainsandbodies.space/besprechungsraum-mieten/",
+   "requested_url": "https://www.brainsandbodies.space/besprechungsraum-mieten/",
+   "final_url": "https://www.brainsandbodies.space/besprechungsraum-mieten/",
+   "domain": "brainsandbodies.space",
+   "facts": {},
+   "page_phrases": [],
+   "basis": "",
+   "basis_url": "https://www.brainsandbodies.space/besprechungsraum-mieten/",
+   "basis_not_verified": false,
+   "verified": false,
+   "verified_by": null,
+   "fetch_status": 403,
+   "status": "rejected",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "page not fetched (403: empty); not verified",
+   "search_reason": "Boardroom of 15 m² for up to 8 people, from 37 EUR net per hour, rentable hourly.",
+   "short_name": "Brains and Bodies",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-07",
+   "name": "Postservice.at Meeting room Seitenstettengasse 5/37",
+   "aliases": [
+    "Postservice.at"
+   ],
+   "url": "https://www.postservice.at/en/meeting-rooms",
+   "requested_url": "https://www.postservice.at/en/meeting-rooms",
+   "final_url": "https://www.postservice.at/en/meeting-rooms",
+   "domain": "postservice.at",
+   "facts": {
+    "price": "from 25 EUR per hour, net plus 20% VAT",
+    "capacity": "2 to 6 people",
+    "booking_unit": "per hour",
+    "location": "Seitenstettengasse 5/37, 1010 Vienna"
+   },
+   "page_phrases": [
+    {
+     "text": "from 25 euros per hour",
+     "url": "https://www.postservice.at/en/meeting-rooms",
+     "fact": "price"
+    },
+    {
+     "text": "a meeting room for 2 to 6 people",
+     "url": "https://www.postservice.at/en/meeting-rooms",
+     "fact": "capacity"
+    },
+    {
+     "text": "Bookable by the hour or for the full day.",
+     "url": "https://www.postservice.at/en/meeting-rooms",
+     "fact": "booking_unit"
+    },
+    {
+     "text": "Seitenstettengasse 5/37, 1010 Vienna",
+     "url": "https://www.postservice.at/en/meeting-rooms",
+     "fact": "location"
+    }
+   ],
+   "basis": "Postservice.at rents out a meeting room for 2 to 6 people at Seitenstettengasse 5/37, 1010 Vienna, from 25 euros per hour.",
+   "basis_url": "https://www.postservice.at/en/meeting-rooms",
+   "basis_not_verified": false,
+   "verified": true,
+   "verified_by": "model",
+   "fetch_status": 200,
+   "status": "confirmed",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "",
+   "search_reason": "Hourly meeting rooms in Vienna at 25 EUR net per hour, with half-day and day rates.",
+   "short_name": "Postservice.at",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-08",
+   "name": "KMU Center Stüberl",
+   "aliases": [
+    "KMU Center"
+   ],
+   "url": "https://www.kmu-center.at/raeumlichkeiten",
+   "requested_url": "https://www.kmu-center.at/raeumlichkeiten",
+   "final_url": "https://www.kmu-center.at/raeumlichkeiten",
+   "domain": "kmu-center.at",
+   "facts": {
+    "price": "19 EUR per hour",
+    "booking_unit": "per hour",
+    "location": "Vienna 1010 (city centre)"
+   },
+   "page_phrases": [
+    {
+     "text": "€ 19 / Stunde",
+     "url": "https://www.kmu-center.at/raeumlichkeiten",
+     "fact": "price"
+    },
+    {
+     "text": "stundenweise buchbar",
+     "url": "https://www.kmu-center.at/raeumlichkeiten",
+     "fact": "booking_unit"
+    },
+    {
+     "text": "Zentrale Lage in 1010 Wien",
+     "url": "https://www.kmu-center.at/raeumlichkeiten",
+     "fact": "location"
+    }
+   ],
+   "basis": "In unserem Besprechungsraum im einzigartigen Wiener-Stüberl-Stil können Sie Ihre Gäste nach Vereinbarung mit Getränken versorgen.",
+   "basis_url": "https://www.kmu-center.at/raeumlichkeiten",
+   "basis_not_verified": false,
+   "verified": true,
+   "verified_by": "model",
+   "fetch_status": 200,
+   "status": "rejected",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "",
+   "search_reason": "Hourly room rental in Vienna (about 19–39 EUR per hour) for small groups.",
+   "short_name": "KMU Center",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-09",
+   "name": "LadenKonzept – Raumvermietung",
+   "aliases": [
+    "LadenKonzept"
+   ],
+   "url": "https://www.ladenkonzept.at/raumvermietung",
+   "requested_url": "https://www.ladenkonzept.at/raumvermietung",
+   "final_url": "https://www.ladenkonzept.at/raumvermietung",
+   "domain": "ladenkonzept.at",
+   "facts": {},
+   "page_phrases": [],
+   "basis": "",
+   "basis_url": "https://www.ladenkonzept.at/raumvermietung",
+   "basis_not_verified": false,
+   "verified": false,
+   "verified_by": null,
+   "fetch_status": 404,
+   "status": "rejected",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "page not fetched (404: empty); not verified",
+   "search_reason": "Small creative rooms in Vienna for workshops, rented by the hour. Prices are gross (11.90–16.90 EUR incl. VAT).",
+   "short_name": "LadenKonzept",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  },
+  {
+   "offer_id": "alt-10",
+   "name": "my hive Ungargasse myconference rooms \"Light\" & \"Urban\"",
+   "aliases": [
+    "myhive Ungargasse"
+   ],
+   "url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+   "requested_url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+   "final_url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+   "domain": "myhive-offices.com",
+   "facts": {
+    "price": "from 70€ net (bookable by hour)",
+    "capacity": "up to 16 people",
+    "booking_unit": "per hour",
+    "location": "Ungargasse"
+   },
+   "page_phrases": [
+    {
+     "text": "from 70€ net (bookable by hour)",
+     "url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+     "fact": "price"
+    },
+    {
+     "text": "Meeting room for up to 16 people",
+     "url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+     "fact": "capacity"
+    },
+    {
+     "text": "bookable by hour",
+     "url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+     "fact": "booking_unit"
+    },
+    {
+     "text": "my conference at my hive Ungargasse",
+     "url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+     "fact": "location"
+    }
+   ],
+   "basis": "Meeting room for up to 16 people",
+   "basis_url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+   "basis_not_verified": false,
+   "verified": true,
+   "verified_by": "model",
+   "fetch_status": 200,
+   "status": "confirmed",
+   "decided_by": "LEAD-B2",
+   "decided_at": "2026-12-13T13:57:56+01:00",
+   "decision_note": "approved by the lead for the demo run; rejected: pages not readable (02,03,04,06,09), capacity not stated (08); the offer seats up to 8, the questions ask for 6",
+   "note": "",
+   "search_reason": "The provider's own page for small meeting rooms. The list price is about EUR 70 per hour excl. VAT, near the EUR 60 target. The rooms seat up to 16, which is more than the 8 needed.",
+   "short_name": "myhive Ungargasse",
+   "short_name_by": "builder D3a (display name used in the branded questions)",
+   "aliases_added_by": "E2: D3a's short name, so answers that use it are matched"
+  }
+ ],
+ "created_at": "2026-12-13T04:43:13+00:00",
+ "restored": {
+  "by": "E2",
+  "at": "2026-12-13T14:19:33+01:00",
+  "note": "restored by E2 after the deletion of geo-lab at 14:02 (E3 probe p05): measurement copies were written at 14:00:15 and lost; source named in each record",
+  "decision_source": "_status/recovery/ade196a111d02315d.jsonl 12:57:56Z (geolab confirm ... --accept alt-01,alt-05,alt-07,alt-10 --reject alt-02,alt-03,alt-04,alt-06,alt-08,alt-09)"
+ }
+}

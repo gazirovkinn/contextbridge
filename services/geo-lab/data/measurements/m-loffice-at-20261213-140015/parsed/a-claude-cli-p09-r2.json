@@ -1,0 +1,509 @@
+{
+ "answer_id": "a-claude-cli-p09-r2",
+ "prompt_id": "p09",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Loffice (Schottenfeldgasse, 1070)",
+   "url": null,
+   "source": "headings",
+   "offset": 138,
+   "alt_names": []
+  },
+  {
+   "name_raw": "One Coworking",
+   "entity_id": "e52",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Einen Preis für diesen Raum habe ich nicht gefunden. One Coworking nennt für Meetingräume bei Loffice allgemein „ab €60/Std.“. Der Stand ist laut Seite vom 25.9.2026.",
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "source": "bulleted",
+   "offset": 439,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 611,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weyringergasse",
+   "entity_id": "e172",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Weyringergasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 635,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LEADERSNET",
+   "entity_id": "e117",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Es gibt zehn Suites, die als flexible Meeting- und Workshopräume mit moderner Konferenztechnik beschrieben werden (Anbieter, Bene-Projektbericht). Eröffnet wurde das Haus im Oktober 2024 (LEADERSNET).",
+   "url": "https://www.leadersnet.at/news/94308,meeting-suites-by-bene-zieht-positive-bilanz-nach-einem-jahr.html",
+   "source": "bulleted",
+   "offset": 992,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Rondo Suite",
+   "entity_id": "e118",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Die Rondo Suite ist laut einem Bericht für bis zu 10 Personen ausgelegt. Kapazitäten und Preise der anderen Suites habe ich nicht gefunden. Auf der FAQ-Seite wird nur auf eine Preisseite verwiesen.",
+   "url": "https://meeting-suites.com/faq.html?lang=en",
+   "source": "bulleted",
+   "offset": 1111,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1501,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2021,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2030,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 138,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://loffice.spaces.nexudus.com/en/bookings/search",
+  "https://www.onecoworking.com/de/venues/loffice-wien",
+  "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+  "https://bene.com/en/referenzen/projektberichte/meeting-suites-by-bene",
+  "https://www.leadersnet.at/news/94308,meeting-suites-by-bene-zieht-positive-bilanz-nach-einem-jahr.html",
+  "https://meeting-suites.com/faq.html?lang=en",
+  "https://www.meeting-suites.com",
+  "https://www.leadersnet.at/news/94308"
+ ],
+ "cited_domains": [
+  "loffice.spaces.nexudus.com",
+  "onecoworking.com",
+  "meeting-suites.com",
+  "bene.com",
+  "leadersnet.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Raum",
+   30
+  ],
+  [
+   "Für",
+   47
+  ],
+  [
+   "Preisvergleich",
+   64
+  ],
+  [
+   "Zahlen",
+   94
+  ],
+  [
+   "Suchergebnisse",
+   110
+  ],
+  [
+   "Loffice",
+   140
+  ],
+  [
+   "Schottenfeldgasse",
+   149
+  ],
+  [
+   "Auf",
+   178
+  ],
+  [
+   "Buchungsseite",
+   187
+  ],
+  [
+   "Mini Meeting Room",
+   268
+  ],
+  [
+   "Stock",
+   294
+  ],
+  [
+   "Sitzplätzen",
+   306
+  ],
+  [
+   "Er",
+   319
+  ],
+  [
+   "Gruppengröße",
+   343
+  ],
+  [
+   "Platz",
+   377
+  ],
+  [
+   "Einen Preis",
+   386
+  ],
+  [
+   "Raum",
+   409
+  ],
+  [
+   "One Coworking",
+   440
+  ],
+  [
+   "Meetingräume",
+   518
+  ],
+  [
+   "Loffice",
+   535
+  ],
+  [
+   "Std",
+   561
+  ],
+  [
+   "Der Stand",
+   568
+  ],
+  [
+   "Seite",
+   587
+  ],
+  [
+   "Meeting Suites",
+   611
+  ],
+  [
+   "Bene",
+   629
+  ],
+  [
+   "Weyringergasse",
+   635
+  ],
+  [
+   "Es",
+   664
+  ],
+  [
+   "Suites",
+   677
+  ],
+  [
+   "Meeting",
+   702
+  ],
+  [
+   "Workshopräume",
+   715
+  ],
+  [
+   "Konferenztechnik",
+   742
+  ],
+  [
+   "Anbieter",
+   780
+  ],
+  [
+   "Bene-Projektbericht",
+   857
+  ],
+  [
+   "Eröffnet",
+   951
+  ],
+  [
+   "Haus",
+   970
+  ],
+  [
+   "Oktober",
+   978
+  ],
+  [
+   "LEADERSNET",
+   993
+  ],
+  [
+   "Die Rondo Suite",
+   1113
+  ],
+  [
+   "Bericht",
+   1144
+  ],
+  [
+   "Personen",
+   1166
+  ],
+  [
+   "Kapazitäten",
+   1186
+  ],
+  [
+   "Preise",
+   1202
+  ],
+  [
+   "Suites",
+   1221
+  ],
+  [
+   "Auf",
+   1253
+  ],
+  [
+   "FAQ-Seite",
+   1262
+  ],
+  [
+   "Preisseite",
+   1336
+  ],
+  [
+   "Meine",
+   1361
+  ],
+  [
+   "Einschätzung",
+   1378
+  ],
+  [
+   "Loffice",
+   1413
+  ],
+  [
+   "Meeting",
+   1466
+  ],
+  [
+   "Personen",
+   1486
+  ],
+  [
+   "Prüfen Sie",
+   1501
+  ],
+  [
+   "Raum",
+   1527
+  ],
+  [
+   "Untergeschoss",
+   1535
+  ],
+  [
+   "Sie",
+   1553
+  ],
+  [
+   "Meeting Suites",
+   1575
+  ],
+  [
+   "Bene",
+   1593
+  ],
+  [
+   "Workshops",
+   1615
+  ],
+  [
+   "Kundenterminen",
+   1626
+  ],
+  [
+   "Ihnen Ausstattung",
+   1651
+  ],
+  [
+   "Ambiente",
+   1673
+  ],
+  [
+   "Bei",
+   1696
+  ],
+  [
+   "Suites",
+   1704
+  ],
+  [
+   "Personen",
+   1717
+  ],
+  [
+   "Ausstattung",
+   1737
+  ],
+  [
+   "Preis",
+   1771
+  ],
+  [
+   "Als Nächstes",
+   1796
+  ],
+  [
+   "Sie",
+   1817
+  ],
+  [
+   "Preise",
+   1885
+  ],
+  [
+   "Suite",
+   1897
+  ],
+  [
+   "Personen",
+   1909
+  ],
+  [
+   "Fragen Sie",
+   1926
+  ],
+  [
+   "Loffice",
+   1941
+  ],
+  [
+   "Preis",
+   1953
+  ],
+  [
+   "Mini Meeting Rooms",
+   1963
+  ],
+  [
+   "Vergleichen Sie",
+   1986
+  ],
+  [
+   "Stundenpreis",
+   2007
+  ],
+  [
+   "Technik",
+   2021
+  ],
+  [
+   "Bildschirm",
+   2030
+  ],
+  [
+   "Videokonferenz",
+   2042
+  ],
+  [
+   "Catering",
+   2062
+  ],
+  [
+   "Soll",
+   2073
+  ],
+  [
+   "Preisen",
+   2097
+  ],
+  [
+   "Raumfotos",
+   2109
+  ],
+  [
+   "Sagen Sie",
+   2127
+  ],
+  [
+   "Workshop",
+   2163
+  ],
+  [
+   "Kundentermin",
+   2177
+  ],
+  [
+   "Meeting",
+   2208
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

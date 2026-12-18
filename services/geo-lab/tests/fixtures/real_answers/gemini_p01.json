@@ -1,0 +1,34 @@
+{
+ "answer_id": "a-gemini-p01-r1",
+ "measurement_id": "fixture-real-20261212",
+ "prompt_id": "p01",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T18:32:33+00:00",
+ "seconds": 41.237,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which coworking spaces in Vienna are good for a single day of work?",
+ "raw_text": "Vienna has several solid coworking spaces that offer single-day passes (typically €15–€40/day). The best choice depends on the neighborhood and setup you want:\n\n### Best Overall & Community-Focused\n* **Impact Hub Vienna** *(Lindengasse 56, 1070 — Neubau)*\n  * **Price:** ~€20/day (incl. VAT)\n  * **Best for:** Easy booking, lively community, and freelancers/consultants.\n  * **Details:** Offers weekday hot-desk access (roughly 9:00 AM–6:00 PM), fast fiber Wi-Fi, and phone booths for calls (sign-up on-site).\n* **Das Packhaus** *(Marxergasse 24, 1030 — Landstraße / near Wien Mitte)*\n  * **Price:** €20/day (VAT exempt)\n  * **Best for:** Value and taking calls/meetings.\n  * **Details:** Easy online booking for a bright open workspace with fast Wi-Fi, unlimited coffee/tea, garden/terrace access, and **1 free hour in a meeting room or phone booth** included.\n\n### Best Atmosphere & Rooftop/Design Vibes\n* **Zoku Vienna (WorkZoku)** *(Perspektivstraße 6, 1020 — Leopoldstadt / Messe-Prater U2)*\n  * **Price:** ~€24/day (or ~€38/day bundled with their weekday lunch buffet)\n  * **Best for:** A bright, social hotel-rooftop setting with good coffee and views.\n  * **Details:** Located on the 7th floor; includes Wi-Fi, office supplies, and unlimited coffee/tea. Day passes are first-come, first-served (best to confirm on weekends, as day-pass staffing and the lunch bundle are primarily structured around Mon–Fri).\n* **Ruby Paul Workspaces** *(Postgasse 8b, 1010 — Innere Stadt)*\n  * **Price:** ~€33/day\n  * **Best for:** Central 1st-district location with a polished, boutique design.\n  * **Details:** Located in the historic Alte Post building near Schwedenplatz/Stephansplatz; includes access to flexible lounge/work areas, ergonomic seating, Wi-Fi, and complimentary coffee, tea, and fruit.\n* **Loffice Wien** *(Schottenfeldgasse 85, 1070 — Neubau)*\n  * **Price:** ~€24 excl. VAT (~€28.80 incl. VAT)\n  * **Best for:** Spacious, creative loft vibe with terrace access.\n  * **Details:** Set in a former shoe factory with lockers and good coffee; advance registration is recommended for drop-ins.\n\n### Budget & Transit-Friendly Options\n* **HOIV Coworking** *(Arsenalstraße 11, 1030)* — ~€15/day, one of the lowest drop-in rates in the city.\n* **Spaces (Vienna Main Station / Hauptbahnhof)** *(and other Vienna locations)* — ~€25/day; ideal if you are arriving by train and want a reliable corporate business-lounge setup.\n* **Climate Lab** *(Spittelauer Lände 45, 1090 — Spittelau)* — ~€20/day, focused on sustainability/climate work.\n\n---\n\n### Quick Practical Tips\n* **Book or email ahead:** Most traditional coworking spaces only staff front desks for day passes **Monday–Friday (~9:00 AM–6:00 PM)**, so check availability online or email a day ahead.\n* **Spaces to skip for casual day passes:** **Talent Garden Vienna** is permanently closed, and **Sektor5** / **Stockwerk** focus primarily on fixed team offices or events rather than instant drop-in day passes.\n* **Free backup:** If you just need a quiet desk and Wi-Fi without calls or coworking perks, the **Hauptbücherei Wien** *(Urban-Loritz-Platz 2, 1070)* offers free public workspaces.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 42441,
+  "output_tokens": 2211,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 37.909074,
+  "isolated": "partial",
+  "isolation_note": "empty cwd, read-only, URL reads allowed; agy's own agent prompt and account rules cannot be replaced",
+  "attempts": 1,
+  "cmd": "agy-delegate --tier flash --read-only --allow-url --timeout 5m -  < prompt on stdin"
+ },
+ "family": "non_branded",
+ "language": "en"
+}

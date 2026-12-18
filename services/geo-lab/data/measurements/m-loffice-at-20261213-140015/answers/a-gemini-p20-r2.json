@@ -1,0 +1,50 @@
+{
+ "answer_id": "a-gemini-p20-r2",
+ "attempt_id": "a-gemini-p20-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p20",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:21:35+00:00",
+ "seconds": 6.688,
+ "ok": false,
+ "error": "tool_refused: движок отказал в инструменте (permission denied)",
+ "prompt_text": "book workshop room Vienna",
+ "raw_text": "",
+ "citations": [],
+ "usage": {
+  "input_tokens": 2049,
+  "output_tokens": 315,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 3.9148810000000003,
+  "isolated": "partial",
+  "attempts": 1,
+  "no_retry": "tool refused (PERMISSION_DENIED)"
+ },
+ "status": "collection_error",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ },
+ "error_kind": "tool_refused"
+}

@@ -1,0 +1,34 @@
+{
+ "answer_id": "a-gemini-p02-r1",
+ "measurement_id": "fixture-real-20261212",
+ "prompt_id": "p02",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T18:36:11+00:00",
+ "seconds": 46.617,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Welche Coworking-Spaces in Wien eignen sich für einen einzelnen Arbeitstag?",
+ "raw_text": "In Wien bieten viele Coworking-Spaces unkomplizierte **Tagespässe (Day Passes)** für einen einzelnen Arbeitstag an – meist zwischen **19 € und 38 €** pro Tag. Je nach Lage, Budget und Arbeitsstil eignen sich besonders folgende Optionen:\n\n### 1. Preis-Leistungs-Tipp & auch am Wochenende nutzbar\n* **Das Packhaus** *(1030, Marxergasse 24 – nahe Wien Mitte)*\n  * **Preis:** 20 € / Tag (USt.-befreit)\n  * **Zeiten:** Mo–So, 08:00–23:00 Uhr\n  * **Besonderheiten:** Flexibler Arbeitsplatz im hellen Open Space, **1 Stunde Meetingraum** inklusive, Telefonkabinen, unlimitiert Kaffee & Tee, Garten/Terrasse, hundefreundlich.\n\n### 2. Community- & Startup-Atmosphäre\n* **Impact Hub Vienna** *(1070, Lindengasse 56/18–19)*\n  * **Preis:** ca. 20 € / Tag (inkl. USt.)\n  * **Zeiten:** Mo–Fr, 09:00–18:00 Uhr *(am Wochenende geschlossen)*\n  * **Besonderheiten:** Sehr aktive Community (Startups, Freelancer, Social Impact), schnelles WLAN und Telefonkabinen (First-come, first-served).\n* **The Social Hub Vienna** *(1020, Am Tabor 36)*\n  * **Preis:** ab ca. 19–21 € / Tag *(je nach Buchungsplattform teils zzgl. USt.)*\n  * **Zeiten:** Mo–Fr, 08:30–18:30 Uhr (Zugang für Day-Pass-Gäste)\n  * **Besonderheiten:** Lebendiges Hybrid-Konzept aus Hotel und Coworking mit internationalem Publikum, gratis Kaffee/Tee und Community-Bereichen.\n\n### 3. Mit Aussicht & Verpflegung (Rooftop)\n* **WorkZoku / Zoku Vienna** *(1020, nahe Praterstern)*\n  * **Preis:** 24 € (8 Stunden inkl. Kaffee/Tee) oder 38 € (inkl. gesundem Mittagsbuffet)\n  * **Besonderheiten:** Arbeitsbereich im 7. Stock mit Rooftop-Flair und schnellem WLAN. Die Bezahlung erfolgt in der Regel direkt vor Ort (*first-come, first-served*).\n\n### 4. Zentral, designorientiert & ruhig\n* **Ruby Paul Workspaces** *(1010, Postgasse 8b – Alte Post)*\n  * **Preis:** ca. 33 € / Tag\n  * **Besonderheiten:** Sehr zentrale Lage im 1. Bezirk, hochwertiges Design, Barista-Kaffee/Tee, Obst und gemeinschaftliche Lounge-Bereiche.\n* **Brains and Bodies** *(1060, Webgasse)*\n  * **Preis:** ca. 32 € / Tag\n  * **Besonderheiten:** Boutique-Space mit Fokus auf angenehmes Arbeitsklima, 1-Gbit-Internet, Barista-Kaffee und Druckmöglichkeit.\n\n### Praktische Tipps für einen einzelnen Tag\n* **Wochenende beachten:** Klassische Coworking-Spaces wie das *Impact Hub* haben am Wochenende geschlossen; für Samstag oder Sonntag bietet sich z. B. *Das Packhaus* an.\n* **Vergleichen & spontan buchen:** Über Aggregatoren wie **OneCoworking** lassen sich tagesaktuelle Verfügbarkeiten und weitere Spaces (z. B. *Loffice* im 7. Bezirk oder Spaces im 1. Bezirk) direkt vergleichen und buchen.\n* **Brutto vs. Netto & Zeiten:** Prüfe vor der Buchung kurz, ob der Preis inkl. 20 % USt. angegeben ist und zu welchen Uhrzeiten der Empfang für Day-Pass-Gäste besetzt ist.\n\nWenn du verrätst, **welcher Bezirk**, **welcher Wochentag** oder ob du z. B. **viele Video-Calls / einen ruhigen Raum** brauchst, kann ich die Auswahl noch gezielter eingrenzen.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 39307,
+  "output_tokens": 2983,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 43.75189,
+  "isolated": "partial",
+  "isolation_note": "empty cwd, read-only, URL reads allowed; agy's own agent prompt and account rules cannot be replaced",
+  "attempts": 1,
+  "cmd": "agy-delegate --tier flash --read-only --allow-url --timeout 5m -  < prompt on stdin"
+ },
+ "family": "non_branded",
+ "language": "de"
+}

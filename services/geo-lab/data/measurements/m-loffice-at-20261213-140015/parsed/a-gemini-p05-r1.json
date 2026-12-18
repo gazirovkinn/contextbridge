@@ -1,0 +1,1525 @@
+{
+ "answer_id": "a-gemini-p05-r1",
+ "prompt_id": "p05",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Spaces & Regus",
+   "entity_id": "e192",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spaces & Regus (IWG-Gruppe) *(z. B. Hauptbahnhof/Icon Tower, Schottenring, Mariahilfer Straße, Innere Stadt, DC Tower)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1019,
+   "alt_names": [
+    "IWG-Gruppe"
+   ]
+  },
+  {
+   "name_raw": "Icon Tower",
+   "entity_id": "e41",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Spaces & Regus (IWG-Gruppe) *(z. B. Hauptbahnhof/Icon Tower, Schottenring, Mariahilfer Straße, Innere Stadt, DC Tower)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1074,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1086,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spaces & Regus (IWG-Gruppe) *(z. B. Hauptbahnhof/Icon Tower, Schottenring, Mariahilfer Straße, Innere Stadt, DC Tower)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1100,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Spaces & Regus (IWG-Gruppe) *(z. B. Hauptbahnhof/Icon Tower, Schottenring, Mariahilfer Straße, Innere Stadt, DC Tower)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1120,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DC Tower",
+   "entity_id": "e65",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Spaces & Regus (IWG-Gruppe) *(z. B. Hauptbahnhof/Icon Tower, Schottenring, Mariahilfer Straße, Innere Stadt, DC Tower)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1134,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1258,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1303,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Twin Towers",
+   "entity_id": "e70",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Twin Towers",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1402,
+   "alt_names": []
+  },
+  {
+   "name_raw": "COLLECTION Business Center",
+   "entity_id": "e20",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "COLLECTION Business Center *(Tuchlauben 7a, 1010 Wien – Goldenes Quartier)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1729,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Satellite Office",
+   "entity_id": "e66",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Satellite Office *(Innere Stadt, 1010 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1958,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Paul",
+   "entity_id": "e21",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Ruby Paul (Ruby Workspaces) *(Postgasse 8b, 1010 Wien – Alte Post)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2364,
+   "alt_names": [
+    "Ruby Workspaces"
+   ]
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Postgasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2400,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alte Post",
+   "entity_id": "e197",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Alte Post",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2426,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(Perspektivstraße 6, 1020 Wien – Nähe Messe-Prater)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2575,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MeetingLofts",
+   "entity_id": "e226",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "MeetingLofts",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2682,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna *(Nordbahnstraße 47, 1020 Wien – Nähe Prater)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2844,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Nähe Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2910,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice Wien",
+   "entity_id": "e1",
+   "position": 19,
+   "is_offer": true,
+   "snippet": "Loffice Wien *(Schottenfeldgasse 85, 1070 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3065,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Delphi",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3249,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3322,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(7. Bezirk / Lindengasse & Partner-Hubs)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3369,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse &",
+   "entity_id": "e62",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Lindengasse & Partner-Hubs",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3407,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Kommod",
+   "entity_id": "e67",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Das Kommod *(Esterházygasse 11a, 1060 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3867,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Full-HD-Beamer",
+   "entity_id": "e273",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Full-HD-Beamer",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4045,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Postservice.at *(Seitenstettengasse, 1010 Wien)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4179,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4338,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4572,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hybride Teilnahme",
+   "entity_id": "e193",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Hybride Teilnahme: Ein normaler TV/Beamer reicht oft nicht für Video-Calls zu sechst – fragen Sie gezielt nach einer Weitwinkel-Konferenzkamera und einem Tischmikrofon (bei *andys.cc*, *Spaces* oder *",
+   "url": null,
+   "source": "numbered",
+   "offset": 4801,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4840,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Spaces",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4998,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business-Center",
+   "entity_id": "e269",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Business-Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5083,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Verpflegung & Pausen",
+   "entity_id": "e194",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Verpflegung & Pausen: Prüfen Sie, ob Kaffee/Tee/Wasser im Stundenpreis enthalten sind oder als Pauschale pro Person abgerechnet werden.",
+   "url": null,
+   "source": "numbered",
+   "offset": 5173,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 5202,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Urania",
+   "entity_id": "e173",
+   "position": 35,
+   "is_offer": false,
+   "snippet": "Urania",
+   "url": null,
+   "source": "known_entity",
+   "offset": 679,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Messe",
+   "entity_id": "e174",
+   "position": 36,
+   "is_offer": false,
+   "snippet": "Messe",
+   "url": null,
+   "source": "known_entity",
+   "offset": 687,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 37,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 694,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Belvedere",
+   "entity_id": "e175",
+   "position": 38,
+   "is_offer": false,
+   "snippet": "Belvedere",
+   "url": null,
+   "source": "known_entity",
+   "offset": 706,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Euro Plaza",
+   "entity_id": "e63",
+   "position": 39,
+   "is_offer": false,
+   "snippet": "Euro Plaza",
+   "url": null,
+   "source": "known_entity",
+   "offset": 717,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 39,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 1019,
+ "offer_position": 19,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Team",
+   16
+  ],
+  [
+   "Personen",
+   29
+  ],
+  [
+   "Wien",
+   51
+  ],
+  [
+   "Auswahl",
+   71
+  ],
+  [
+   "Sie",
+   96
+  ],
+  [
+   "Business-Umfeld",
+   125
+  ],
+  [
+   "Kundentermine",
+   145
+  ],
+  [
+   "Workshop-Raum",
+   176
+  ],
+  [
+   "Lösung",
+   225
+  ],
+  [
+   "Richtwert",
+   241
+  ],
+  [
+   "Kosten",
+   259
+  ],
+  [
+   "Für",
+   267
+  ],
+  [
+   "Personen-Raum",
+   295
+  ],
+  [
+   "Sie",
+   317
+  ],
+  [
+   "Wien",
+   324
+  ],
+  [
+   "Stunde",
+   369
+  ],
+  [
+   "Tag",
+   407
+  ],
+  [
+   "Nischenanbieter",
+   432
+  ],
+  [
+   "Std",
+   477
+  ],
+  [
+   "Flexibel",
+   495
+  ],
+  [
+   "Allrounder",
+   530
+  ],
+  [
+   "Ideal",
+   542
+  ],
+  [
+   "Team-Meetings",
+   564
+  ],
+  [
+   "Calls",
+   587
+  ],
+  [
+   "Online-Buchungen",
+   607
+  ],
+  [
+   "B",
+   646
+  ],
+  [
+   "Stephansplatz",
+   649
+  ],
+  [
+   "Getreidemarkt",
+   664
+  ],
+  [
+   "Urania",
+   679
+  ],
+  [
+   "Messe",
+   687
+  ],
+  [
+   "Naschmarkt",
+   694
+  ],
+  [
+   "Belvedere",
+   706
+  ],
+  [
+   "Euro Plaza",
+   717
+  ],
+  [
+   "Stärken",
+   736
+  ],
+  [
+   "Sehr",
+   747
+  ],
+  [
+   "Standortnetz",
+   760
+  ],
+  [
+   "Wien",
+   781
+  ],
+  [
+   "U",
+   803
+  ],
+  [
+   "S-Bahn",
+   806
+  ],
+  [
+   "Meeting",
+   826
+  ],
+  [
+   "Web-Conference-Räume",
+   839
+  ],
+  [
+   "Bildschirmtechnik",
+   864
+  ],
+  [
+   "Highspeed-WLAN",
+   883
+  ],
+  [
+   "Kaffee",
+   902
+  ],
+  [
+   "Tee",
+   909
+  ],
+  [
+   "Preis",
+   920
+  ],
+  [
+   "Ab",
+   929
+  ],
+  [
+   "Std",
+   947
+  ],
+  [
+   "Minuten-Schritten",
+   965
+  ],
+  [
+   "Mitglieder",
+   1006
+  ],
+  [
+   "Spaces & Regus",
+   1023
+  ],
+  [
+   "IWG-Gruppe",
+   1039
+  ],
+  [
+   "B",
+   1058
+  ],
+  [
+   "Hauptbahnhof",
+   1061
+  ],
+  [
+   "Icon Tower",
+   1074
+  ],
+  [
+   "Schottenring",
+   1086
+  ],
+  [
+   "Mariahilfer Straße",
+   1100
+  ],
+  [
+   "Innere Stadt",
+   1120
+  ],
+  [
+   "DC Tower",
+   1134
+  ],
+  [
+   "Stärken",
+   1151
+  ],
+  [
+   "Klassisch-professionelle Business-Infrastruktur",
+   1162
+  ],
+  [
+   "Vor-Ort-Empfang",
+   1214
+  ],
+  [
+   "Gäste",
+   1234
+  ],
+  [
+   "Technik",
+   1258
+  ],
+  [
+   "Preis",
+   1273
+  ],
+  [
+   "Je",
+   1282
+  ],
+  [
+   "Standort",
+   1290
+  ],
+  [
+   "Raumgröße",
+   1303
+  ],
+  [
+   "Std",
+   1344
+  ],
+  [
+   "B",
+   1367
+  ],
+  [
+   "Ungargasse",
+   1370
+  ],
+  [
+   "Wienerberg",
+   1389
+  ],
+  [
+   "Twin Towers",
+   1402
+  ],
+  [
+   "Stärken",
+   1429
+  ],
+  [
+   "Moderne",
+   1440
+  ],
+  [
+   "Konferenzbereiche",
+   1466
+  ],
+  [
+   "Videokonferenz-Ausstattung",
+   1505
+  ],
+  [
+   "Klimaanlage",
+   1533
+  ],
+  [
+   "Kaffeeservice",
+   1546
+  ],
+  [
+   "Lounges",
+   1575
+  ],
+  [
+   "Repräsentativ",
+   1597
+  ],
+  [
+   "Kundentermine",
+   1620
+  ],
+  [
+   "Investoren",
+   1635
+  ],
+  [
+   "Vorstand",
+   1647
+  ],
+  [
+   "Wenn Eindruck",
+   1657
+  ],
+  [
+   "Diskretion",
+   1672
+  ],
+  [
+   "Service",
+   1697
+  ],
+  [
+   "Vordergrund",
+   1708
+  ],
+  [
+   "COLLECTION Business Center",
+   1733
+  ],
+  [
+   "Tuchlauben",
+   1764
+  ],
+  [
+   "Wien",
+   1784
+  ],
+  [
+   "Goldenes Quartier",
+   1791
+  ],
+  [
+   "Stärken",
+   1817
+  ],
+  [
+   "Sehr",
+   1828
+  ],
+  [
+   "Lage",
+   1843
+  ],
+  [
+   "Bezirk",
+   1854
+  ],
+  [
+   "Design",
+   1875
+  ],
+  [
+   "Eric Kuster",
+   1887
+  ],
+  [
+   "Empfangsservice",
+   1917
+  ],
+  [
+   "Catering",
+   1948
+  ],
+  [
+   "Satellite Office",
+   1962
+  ],
+  [
+   "Innere Stadt",
+   1983
+  ],
+  [
+   "Wien",
+   2002
+  ],
+  [
+   "Stärken",
+   2015
+  ],
+  [
+   "Fokus",
+   2026
+  ],
+  [
+   "Ruhe",
+   2047
+  ],
+  [
+   "Silent",
+   2058
+  ],
+  [
+   "Konzept",
+   2066
+  ],
+  [
+   "Diskretion",
+   2081
+  ],
+  [
+   "K-Videokonferenztechnik",
+   2105
+  ],
+  [
+   "Preis",
+   2136
+  ],
+  [
+   "Hochwertige Besprechungsräume",
+   2145
+  ],
+  [
+   "Std",
+   2201
+  ],
+  [
+   "Kreativ",
+   2219
+  ],
+  [
+   "Offsites & Brainstorming",
+   2256
+  ],
+  [
+   "Wenn der Raum",
+   2282
+  ],
+  [
+   "Büro",
+   2343
+  ],
+  [
+   "Ruby Paul",
+   2368
+  ],
+  [
+   "Ruby Workspaces",
+   2379
+  ],
+  [
+   "Postgasse",
+   2400
+  ],
+  [
+   "Wien",
+   2419
+  ],
+  [
+   "Alte Post",
+   2426
+  ],
+  [
+   "Stärken",
+   2444
+  ],
+  [
+   "Sehr",
+   2455
+  ],
+  [
+   "Lean Luxury",
+   2472
+  ],
+  [
+   "Interieur",
+   2485
+  ],
+  [
+   "Bezirk",
+   2508
+  ],
+  [
+   "Meetingräume",
+   2532
+  ],
+  [
+   "Getränke",
+   2546
+  ],
+  [
+   "WLAN",
+   2559
+  ],
+  [
+   "Zoku Vienna",
+   2579
+  ],
+  [
+   "Perspektivstraße",
+   2595
+  ],
+  [
+   "Wien",
+   2620
+  ],
+  [
+   "Nähe Messe-Prater",
+   2627
+  ],
+  [
+   "Stärken",
+   2653
+  ],
+  [
+   "Helle",
+   2664
+  ],
+  [
+   "MeetingLofts",
+   2682
+  ],
+  [
+   "Personen",
+   2714
+  ],
+  [
+   "Whiteboards",
+   2728
+  ],
+  [
+   "Smart-Screens",
+   2744
+  ],
+  [
+   "Verpflegung",
+   2792
+  ],
+  [
+   "Küche",
+   2824
+  ],
+  [
+   "Dachterrasse",
+   2830
+  ],
+  [
+   "The Social Hub Vienna",
+   2848
+  ],
+  [
+   "Nordbahnstraße",
+   2874
+  ],
+  [
+   "Wien",
+   2898
+  ],
+  [
+   "Nähe Prater",
+   2905
+  ],
+  [
+   "Stärken",
+   2925
+  ],
+  [
+   "Lebendiges Hotel",
+   2936
+  ],
+  [
+   "Coworking-Konzept",
+   2956
+  ],
+  [
+   "Themenräumen",
+   3000
+  ],
+  [
+   "Brainstorming-Kits",
+   3014
+  ],
+  [
+   "Catering-Paketen",
+   3047
+  ],
+  [
+   "Loffice Wien",
+   3069
+  ],
+  [
+   "Schottenfeldgasse",
+   3086
+  ],
+  [
+   "Wien",
+   3113
+  ],
+  [
+   "Stärken",
+   3126
+  ],
+  [
+   "Kreatives Loft",
+   3137
+  ],
+  [
+   "Schuhfabrik",
+   3172
+  ],
+  [
+   "Bezirk",
+   3197
+  ],
+  [
+   "Passend",
+   3205
+  ],
+  [
+   "Personen",
+   3219
+  ],
+  [
+   "Raum",
+   3243
+  ],
+  [
+   "Delphi",
+   3249
+  ],
+  [
+   "Personen",
+   3262
+  ],
+  [
+   "Std",
+   3287
+  ],
+  [
+   "Kreidetafel-Tisch",
+   3297
+  ],
+  [
+   "Venus",
+   3322
+  ],
+  [
+   "Personen",
+   3337
+  ],
+  [
+   "Std",
+   3362
+  ],
+  [
+   "Impact Hub Vienna",
+   3373
+  ],
+  [
+   "Bezirk",
+   3398
+  ],
+  [
+   "Lindengasse & Partner-Hubs",
+   3407
+  ],
+  [
+   "Stärken",
+   3442
+  ],
+  [
+   "Sehr",
+   3453
+  ],
+  [
+   "Online-Preise",
+   3471
+  ],
+  [
+   "Workshops",
+   3496
+  ],
+  [
+   "Teams",
+   3543
+  ],
+  [
+   "Präsentationstechnik",
+   3550
+  ],
+  [
+   "Moderationsmaterial",
+   3575
+  ],
+  [
+   "Preis",
+   3618
+  ],
+  [
+   "Kleinere",
+   3627
+  ],
+  [
+   "Räume",
+   3648
+  ],
+  [
+   "Personen",
+   3666
+  ],
+  [
+   "Std",
+   3711
+  ],
+  [
+   "Tag",
+   3747
+  ],
+  [
+   "Preis-Leistungs-Tipps",
+   3765
+  ],
+  [
+   "Personen\nWenn",
+   3799
+  ],
+  [
+   "Das Kommod",
+   3871
+  ],
+  [
+   "Esterházygasse",
+   3886
+  ],
+  [
+   "Wien",
+   3911
+  ],
+  [
+   "Stärken",
+   3924
+  ],
+  [
+   "Persönlicher",
+   3935
+  ],
+  [
+   "Coworking-Space",
+   3957
+  ],
+  [
+   "Personen",
+   3996
+  ],
+  [
+   "Meetingraum",
+   4021
+  ],
+  [
+   "Full-HD-Beamer",
+   4045
+  ],
+  [
+   "Whiteboard",
+   4061
+  ],
+  [
+   "Flipchart",
+   4073
+  ],
+  [
+   "Zugang",
+   4084
+  ],
+  [
+   "Innenhof",
+   4105
+  ],
+  [
+   "Preis",
+   4122
+  ],
+  [
+   "Ab",
+   4131
+  ],
+  [
+   "Std",
+   4149
+  ],
+  [
+   "Tag",
+   4174
+  ],
+  [
+   "Postservice.at",
+   4183
+  ],
+  [
+   "Seitenstettengasse",
+   4202
+  ],
+  [
+   "Wien",
+   4227
+  ],
+  [
+   "Stärken",
+   4240
+  ],
+  [
+   "Schlichte",
+   4251
+  ],
+  [
+   "Besprechungsräume",
+   4274
+  ],
+  [
+   "Personen",
+   4305
+  ],
+  [
+   "Lage",
+   4327
+  ],
+  [
+   "Schwedenplatz",
+   4338
+  ],
+  [
+   "WLAN",
+   4364
+  ],
+  [
+   "Kaffee",
+   4373
+  ],
+  [
+   "Std",
+   4398
+  ],
+  [
+   "Suchplattformen",
+   4416
+  ],
+  [
+   "Vergleich\nFalls Sie",
+   4445
+  ],
+  [
+   "Grätzel",
+   4485
+  ],
+  [
+   "B",
+   4497
+  ],
+  [
+   "Bahnhof",
+   4525
+  ],
+  [
+   "Bezirk",
+   4538
+  ],
+  [
+   "Sie",
+   4561
+  ],
+  [
+   "Spacebase",
+   4572
+  ],
+  [
+   "Auswahl",
+   4591
+  ],
+  [
+   "Grätzl.at",
+   4639
+  ],
+  [
+   "Räume",
+   4659
+  ],
+  [
+   "Studios",
+   4669
+  ],
+  [
+   "Außenbezirken",
+   4684
+  ],
+  [
+   "Personen",
+   4714
+  ],
+  [
+   "Wunschdatum",
+   4728
+  ],
+  [
+   "Worauf Sie",
+   4759
+  ],
+  [
+   "Buchung",
+   4778
+  ],
+  [
+   "Hybride Teilnahme",
+   4806
+  ],
+  [
+   "Ein",
+   4827
+  ],
+  [
+   "TV",
+   4840
+  ],
+  [
+   "Beamer",
+   4843
+  ],
+  [
+   "Video-Calls",
+   4871
+  ],
+  [
+   "Sie",
+   4902
+  ],
+  [
+   "Weitwinkel-Konferenzkamera",
+   4927
+  ],
+  [
+   "Tischmikrofon",
+   4964
+  ],
+  [
+   "Spaces",
+   4998
+  ],
+  [
+   "Satellite Office",
+   5012
+  ],
+  [
+   "Standard",
+   5037
+  ],
+  [
+   "Netto",
+   5053
+  ],
+  [
+   "Brutto",
+   5063
+  ],
+  [
+   "Fast",
+   5073
+  ],
+  [
+   "Business-Center",
+   5083
+  ],
+  [
+   "Coworking-Spaces",
+   5103
+  ],
+  [
+   "Österreich",
+   5123
+  ],
+  [
+   "Preise",
+   5141
+  ],
+  [
+   "USt",
+   5161
+  ],
+  [
+   "Verpflegung & Pausen",
+   5178
+  ],
+  [
+   "Prüfen Sie",
+   5202
+  ],
+  [
+   "Kaffee",
+   5217
+  ],
+  [
+   "Tee",
+   5224
+  ],
+  [
+   "Wasser",
+   5228
+  ],
+  [
+   "Stundenpreis",
+   5238
+  ],
+  [
+   "Pauschale",
+   5275
+  ],
+  [
+   "Person",
+   5289
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

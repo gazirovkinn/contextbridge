@@ -1,0 +1,389 @@
+{
+ "answer_id": "a-claude-cli-p03-r1",
+ "prompt_id": "p03",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Zoku Vienna: The \"Not A Bored Room\" seats 6 to 8 people. It has fast WiFi, a screen for presenting and basic office tools. Coffee, tea and water are included in the meeting packages, and you can book ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 202,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio 1200",
+   "entity_id": "e33",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Studio 1200: It has a projector with screen, WiFi, and a coffee machine and tea kitchen you can use. I found no price and no mention of drinks being included. Source: Studio 1200",
+   "url": "https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "source": "bulleted",
+   "offset": 1348,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus Vienna",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus Vienna: Rooms start at €29 per hour, and training rooms have screens and whiteboards. The results don't say whether drinks are included. Source: Regus Vienna",
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 1631,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Schani",
+   "entity_id": "e23",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Hotel Schani: The boardroom has 500 Mbit/s WiFi and a wireless presentation tool. Drinks are charged per person, for example a half-day drinks package at €11.90 per person. Sources: Boardroom folder, ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1858,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Seminarraum Berg7",
+   "entity_id": "e48",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Seminarraum Berg7: It's a 61 m² room for 1 to 30 people with a projector, screen, flipchart and kitchen. The listing shows a price from $69.55 per hour, which is odd for Vienna, so check the currency.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2224,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Berg7",
+   "entity_id": "e91",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Seminarraum Berg7: It's a 61 m² room for 1 to 30 people with a projector, screen, flipchart and kitchen. The listing shows a price from $69.55 per hour, which is odd for Vienna, so check the currency.",
+   "url": "https://www.eventlocations.com/de/venues/seminarraum-berg7-wien",
+   "source": "bulleted",
+   "offset": 2439,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sargfabrik",
+   "entity_id": "e92",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Sargfabrik: It's a 104 m² room for up to 60 people, so it's bigger than \"small\". It costs €375 per day or €270 per half day. Break catering with coffee, tea and juices is booked separately. Source: Sa",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2512,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 202,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://livezoku.com/vienna/work",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+  "https://www.eventlocations.com/de/venues/workshop-space-vienna-vienna",
+  "https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+  "https://www.schanihotels.com/assets/SeminarmappeHotelSchaniWien.pdf",
+  "https://www.eventlocations.com/de/venues/seminarraum-berg7-wien",
+  "https://sargfabrik.at/assets/factsheet-seminarraum_ab_202601.pdf"
+ ],
+ "cited_domains": [
+  "livezoku.com",
+  "eventlocations.com",
+  "regus.com",
+  "schanihotels.com",
+  "sargfabrik.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Zoku Vienna",
+   0
+  ],
+  [
+   "It",
+   35
+  ],
+  [
+   "I",
+   58
+  ],
+  [
+   "WiFi",
+   103
+  ],
+  [
+   "Details",
+   120
+  ],
+  [
+   "Best",
+   189
+  ],
+  [
+   "Zoku Vienna",
+   206
+  ],
+  [
+   "The",
+   221
+  ],
+  [
+   "Not A Bored Room",
+   226
+  ],
+  [
+   "It",
+   265
+  ],
+  [
+   "WiFi",
+   277
+  ],
+  [
+   "Coffee",
+   331
+  ],
+  [
+   "Snacks",
+   432
+  ],
+  [
+   "The",
+   461
+  ],
+  [
+   "LED",
+   496
+  ],
+  [
+   "The",
+   578
+  ],
+  [
+   "Sources",
+   686
+  ],
+  [
+   "Zoku",
+   696
+  ],
+  [
+   "Not",
+   752
+  ],
+  [
+   "Bored Room",
+   758
+  ],
+  [
+   "Other",
+   810
+  ],
+  [
+   "Workshop Space Vienna",
+   846
+  ],
+  [
+   "It",
+   878
+  ],
+  [
+   "WiFi",
+   923
+  ],
+  [
+   "Mbit",
+   938
+  ],
+  [
+   "My",
+   959
+  ],
+  [
+   "One",
+   996
+  ],
+  [
+   "Ask",
+   1104
+  ],
+  [
+   "Sources",
+   1155
+  ],
+  [
+   "Workshop Space Vienna",
+   1165
+  ],
+  [
+   "German",
+   1261
+  ],
+  [
+   "Studio",
+   1352
+  ],
+  [
+   "It",
+   1367
+  ],
+  [
+   "WiFi",
+   1399
+  ],
+  [
+   "I",
+   1455
+  ],
+  [
+   "Source",
+   1513
+  ],
+  [
+   "Studio",
+   1522
+  ],
+  [
+   "Regus Vienna",
+   1635
+  ],
+  [
+   "Rooms",
+   1651
+  ],
+  [
+   "The",
+   1729
+  ],
+  [
+   "Source",
+   1780
+  ],
+  [
+   "Regus Vienna",
+   1789
+  ],
+  [
+   "Hotel Schani",
+   1862
+  ],
+  [
+   "The",
+   1878
+  ],
+  [
+   "Mbit",
+   1900
+  ],
+  [
+   "WiFi",
+   1907
+  ],
+  [
+   "Drinks",
+   1946
+  ],
+  [
+   "Sources",
+   2037
+  ],
+  [
+   "Boardroom",
+   2047
+  ],
+  [
+   "Seminar",
+   2139
+  ],
+  [
+   "Seminarraum Berg7",
+   2228
+  ],
+  [
+   "It",
+   2249
+  ],
+  [
+   "The",
+   2335
+  ],
+  [
+   "Vienna",
+   2400
+  ],
+  [
+   "Source",
+   2431
+  ],
+  [
+   "Berg7",
+   2440
+  ],
+  [
+   "Sargfabrik",
+   2516
+  ],
+  [
+   "It",
+   2530
+  ],
+  [
+   "It",
+   2599
+  ],
+  [
+   "Break",
+   2643
+  ],
+  [
+   "Source",
+   2708
+  ],
+  [
+   "Sargfabrik",
+   2717
+  ],
+  [
+   "If",
+   2806
+  ],
+  [
+   "I",
+   2855
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

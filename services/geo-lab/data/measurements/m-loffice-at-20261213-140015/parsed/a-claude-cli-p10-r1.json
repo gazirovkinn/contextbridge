@@ -1,0 +1,330 @@
+{
+ "answer_id": "a-claude-cli-p10-r1",
+ "prompt_id": "p10",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Loffice Vienna",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Loffice Vienna (Schottenfeldgasse 85, 7th district)",
+   "url": null,
+   "source": "prose",
+   "offset": 149,
+   "alt_names": []
+  },
+  {
+   "name_raw": "OneCoworking listing",
+   "entity_id": "e119",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "A OneCoworking listing shows meeting rooms from €60/hour. It doesn't say how many people that rate covers, so check that a room fits 6.",
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "source": "bulleted",
+   "offset": 209,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "\"Cowork Vienna\"",
+   "url": "https://www.onecoworking.com/venues/co-work-vienna",
+   "source": "headings",
+   "offset": 608,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 727,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 928,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Hubble lists small rooms for 1–7 people at about $47/hour.",
+   "url": "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "source": "bulleted",
+   "offset": 1069,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowoly",
+   "entity_id": "e120",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Cowoly lists rooms for 1–8 people from €40/hour.",
+   "url": "https://www.onecoworking.com/venues/cowoly-coworking",
+   "source": "bulleted",
+   "offset": 1181,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spaces lists rooms from €29/hour.",
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 1288,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Pick",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1710,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Westbahnhof",
+   "entity_id": "e40",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Pick the one that's closer to where your attendees are. Loffice is in the 7th district, near the Westbahnhof and Neubau.",
+   "url": null,
+   "source": "prose",
+   "offset": 1807,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Pick the one that's closer to where your attendees are. Loffice is in the 7th district, near the Westbahnhof and Neubau.",
+   "url": null,
+   "source": "prose",
+   "offset": 1823,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 209,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://www.onecoworking.com/de/venues/loffice-wien",
+  "https://www.onecoworking.com/venues/co-work-vienna",
+  "https://hubblehq.com/en-us/meeting-rooms/vienna",
+  "https://www.onecoworking.com/venues/cowoly-coworking",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms"
+ ],
+ "cited_domains": [
+  "onecoworking.com",
+  "hubblehq.com",
+  "spacesworks.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "I",
+   95
+  ],
+  [
+   "Cowork Vienna",
+   123
+  ],
+  [
+   "Loffice Vienna",
+   151
+  ],
+  [
+   "Schottenfeldgasse",
+   169
+  ],
+  [
+   "A",
+   207
+  ],
+  [
+   "OneCoworking",
+   210
+  ],
+  [
+   "It",
+   324
+  ],
+  [
+   "Loffice",
+   404
+  ],
+  [
+   "Vienna",
+   418
+  ],
+  [
+   "One Loffice",
+   493
+  ],
+  [
+   "Budapest",
+   561
+  ],
+  [
+   "I",
+   584
+  ],
+  [
+   "Cowork Vienna",
+   611
+  ],
+  [
+   "I",
+   630
+  ],
+  [
+   "The",
+   705
+  ],
+  [
+   "Co-Work Vienna",
+   727
+  ],
+  [
+   "Stiegengasse",
+   743
+  ],
+  [
+   "It",
+   814
+  ],
+  [
+   "A",
+   869
+  ],
+  [
+   "Lindengasse",
+   928
+  ],
+  [
+   "If",
+   965
+  ],
+  [
+   "I'll",
+   1008
+  ],
+  [
+   "Other",
+   1028
+  ],
+  [
+   "Vienna",
+   1044
+  ],
+  [
+   "Hubble",
+   1072
+  ],
+  [
+   "Cowoly",
+   1184
+  ],
+  [
+   "Spaces",
+   1291
+  ],
+  [
+   "Loffice",
+   1388
+  ],
+  [
+   "Price",
+   1472
+  ],
+  [
+   "How",
+   1517
+  ],
+  [
+   "Ask",
+   1536
+  ],
+  [
+   "Ask",
+   1613
+  ],
+  [
+   "Pick",
+   1710
+  ],
+  [
+   "Loffice",
+   1766
+  ],
+  [
+   "Westbahnhof",
+   1807
+  ],
+  [
+   "Neubau",
+   1823
+  ],
+  [
+   "Listing",
+   1832
+  ],
+  [
+   "If",
+   1910
+  ],
+  [
+   "I",
+   1961
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "answer_id": "a-claude-cli-p03-r1",
+ "attempt_id": "a-claude-cli-p03-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:20:47+00:00",
+ "seconds": 19.431,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which providers in Vienna rent out small rooms for workshops or trainings with a screen, WiFi and drinks included?",
+ "raw_text": "Zoku Vienna is the clearest match. It's the only provider I found that bundles a small room, a screen, WiFi and drinks. Details vary by provider, so confirm each package before booking.\n\n**Best match**\n- **Zoku Vienna:** The \"Not A Bored Room\" seats 6 to 8 people. It has fast WiFi, a screen for presenting and basic office tools. Coffee, tea and water are included in the meeting packages, and you can book 4-hour or 8-hour slots. Snacks and lunch cost extra. The half-day package also lists an LED screen or projector, a whiteboard or flipchart, and unlimited coffee and tea. The drinks packages are priced per person, for example €36 per person for 4 hours of the essential package. Sources: [Zoku meeting rooms](https://livezoku.com/vienna/work), [Not a Bored Room](https://livezoku.com/vienna/?p=3952)\n\n**Other options (partial match)**\n- **Workshop Space Vienna (1180):** It seats up to 14 or holds 30 standing, with WiFi up to 150 Mbit/s and a screen. My two searches disagreed on drinks. One said coffee, tea and drinks are part of the catering, and the other said catering is freely selectable. Ask them whether drinks are included in the price. Sources: [Workshop Space Vienna](https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna), [German listing](https://www.eventlocations.com/de/venues/workshop-space-vienna-vienna)\n- **Studio 1200:** It has a projector with screen, WiFi, and a coffee machine and tea kitchen you can use. I found no price and no mention of drinks being included. Source: [Studio 1200](https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna)\n- **Regus Vienna:** Rooms start at €29 per hour, and training rooms have screens and whiteboards. The results don't say whether drinks are included. Source: [Regus Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- **Hotel Schani:** The boardroom has 500 Mbit/s WiFi and a wireless presentation tool. Drinks are charged per person, for example a half-day drinks package at €11.90 per person. Sources: [Boardroom folder](https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf), [Seminar folder](https://www.schanihotels.com/assets/SeminarmappeHotelSchaniWien.pdf)\n- **Seminarraum Berg7:** It's a 61 m² room for 1 to 30 people with a projector, screen, flipchart and kitchen. The listing shows a price from $69.55 per hour, which is odd for Vienna, so check the currency. Source: [Berg7](https://www.eventlocations.com/de/venues/seminarraum-berg7-wien)\n- **Sargfabrik:** It's a 104 m² room for up to 60 people, so it's bigger than \"small\". It costs €375 per day or €270 per half day. Break catering with coffee, tea and juices is booked separately. Source: [Sargfabrik factsheet](https://sargfabrik.at/assets/factsheet-seminarraum_ab_202601.pdf)\n\nIf you tell me your group size, date and budget, I can narrow this down.",
+ "citations": [
+  {
+   "url": "https://livezoku.com/vienna/work",
+   "title": "Zoku meeting rooms"
+  },
+  {
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "title": "Not a Bored Room"
+  },
+  {
+   "url": "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+   "title": "Workshop Space Vienna"
+  },
+  {
+   "url": "https://www.eventlocations.com/de/venues/workshop-space-vienna-vienna",
+   "title": "German listing"
+  },
+  {
+   "url": "https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "title": "Studio 1200"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus Vienna"
+  },
+  {
+   "url": "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "title": "Boardroom folder"
+  },
+  {
+   "url": "https://www.schanihotels.com/assets/SeminarmappeHotelSchaniWien.pdf",
+   "title": "Seminar folder"
+  },
+  {
+   "url": "https://www.eventlocations.com/de/venues/seminarraum-berg7-wien",
+   "title": "Berg7"
+  },
+  {
+   "url": "https://sargfabrik.at/assets/factsheet-seminarraum_ab_202601.pdf",
+   "title": "Sargfabrik factsheet"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7650,
+  "output_tokens": 1410,
+  "cost_usd": 0.056935400000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Seminarraum mieten Wien klein Workshop Training Beamer WLAN Getränke inklusive",
+   "small meeting room rent Vienna workshop training screen WiFi drinks included"
+  ],
+  "search_result_urls": [
+   "https://livezoku.com/vienna/meet-celebrate/",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://livezoku.com/vienna/meet",
+   "https://livezoku.com/vienna/?p=3211",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://livezoku.com/vienna/work",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://liquidspace.com/US/va/vienna/presentation-room-rentals",
+   "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://liquidspace.com/AT/Vienna/vienna/training-room-rental",
+   "https://www.spacesworks.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://sargfabrik.at/assets/factsheet-seminarraum_ab_202601.pdf",
+   "https://www.eventlocations.com/de/venues/sinnvollfuehren-wien",
+   "https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "https://www.eventlocations.com/de/venues/seminarzentrum-zeitraum-wien",
+   "https://www.eventlocations.com/de/venues/zeitraum-vienna",
+   "https://www.schanihotels.com/assets/SeminarmappeHotelSchaniWien.pdf",
+   "https://www.wienmuseum.at/renting_wien_museum_kleiner_saal",
+   "https://www.schanihotels.com/assets/SeminarmappeHotelSchaniUNOCity.pdf",
+   "https://www.eventlocations.com/de/venues/workshop-space-vienna-vienna",
+   "https://www.eventlocations.com/de/venues/seminarraum-berg7-wien",
+   "https://www.eventlocations.com/de/venues/deutschakademie-wien-innere-stadt",
+   "https://www.eventlocations.com/de/venues/stephandsdom-rooms-vienna",
+   "https://www.eventlocations.com/de/venues/soularyroom-wien",
+   "https://www.eventlocations.com/de/venues/3w-handelsgesellschaft-mbh-vorchdorf",
+   "https://www.eventlocations.com/nl/venues/sinnvollfuehren-wien",
+   "https://www.eventlocations.com/de/venues/be-your-muse-yoga-studio-wien",
+   "https://www.eventlocations.com/de/venues/workshop-loft-am-westbahnhof-vienna",
+   "https://www.eventlocations.com/de/venues/weltwien-vienna",
+   "https://www.eventlocations.com/de/venues/raum-fur-interaktion-vienna",
+   "https://www.eventlocations.com/de/venues/zimmer-wien"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

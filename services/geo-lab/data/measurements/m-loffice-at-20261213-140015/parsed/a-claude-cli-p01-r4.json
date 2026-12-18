@@ -1,0 +1,592 @@
+{
+ "answer_id": "a-claude-cli-p01-r4",
+ "prompt_id": "p01",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus am Kohlmarkt 8-10",
+   "entity_id": "e46",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus am Kohlmarkt 8-10: Raum für 1 bis 6 Personen, laut Übersicht von workin.space etwa 59 € pro Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 116,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kohlmarkt",
+   "entity_id": "e218",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Kohlmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 129,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus am Fleischmarkt 1",
+   "entity_id": "e45",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus am Fleischmarkt 1: laut derselben Liste ebenfalls etwa 59 € pro Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 228,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus am Kärntner Ring 5-7",
+   "entity_id": "e89",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Regus am Kärntner Ring 5-7: Konferenzräume gibt es stunden- oder tageweise. Die Preise liegen laut Regus je nach Ausstattung zwischen 25 und 85 € pro Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 312,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Kärntner Ring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 325,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Radisson RED Vienna",
+   "entity_id": "e9",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Radisson RED Vienna (Nähe U-Bahn Schottenring): Der Raum „RED Small“ fasst bis zu 6 Personen. Er hat Tageslicht, TV/Beamer und Flipchart und ist über Headbox buchbar.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 476,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Nähe U-Bahn Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 513,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 595,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Spaces (gehört zu Regus): Die Preise beginnen laut Anbieter bei etwa 29 € pro Stunde.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 676,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "LiquidSpace: Es gibt einen privaten Raum für 6 Personen bei Spaces Vienna Icon, nahe dem Hauptbahnhof.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 768,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zipcube und Eventflare",
+   "entity_id": "e90",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Zipcube und Eventflare: Beide Plattformen vermitteln kleine Meetingräume. Auf Eventflare sind manche Räume eher für ganze Tage oder Mieten ausgelegt als für einzelne Stunden.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 877,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zipcube",
+   "entity_id": "e37",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Zipcube",
+   "url": null,
+   "source": "known_entity",
+   "offset": 881,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventflare",
+   "entity_id": "e26",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Eventflare",
+   "url": null,
+   "source": "known_entity",
+   "offset": 893,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Zoku Vienna: Der Raum „Not A Bored Room“ ist für 6 bis 8 Personen gedacht. Er liegt im Prater (2. Bezirk) und damit nicht direkt im Zentrum.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1058,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1151,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Prüfen Sie Preis",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1299,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1417,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 116,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://workin.space/de/tagungsraum/osterreich/viena",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+  "https://www.zipcube.com/de/ap/meeting/m9sdryof9cak"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "workin.space",
+  "headbox.com",
+  "spacesworks.com",
+  "liquidspace.com",
+  "livezoku.com",
+  "eventflare.io",
+  "zipcube.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Diese Optionen",
+   0
+  ],
+  [
+   "Wien",
+   18
+  ],
+  [
+   "Personen",
+   36
+  ],
+  [
+   "Zentral",
+   81
+  ],
+  [
+   "Bezirk",
+   93
+  ],
+  [
+   "Umgebung",
+   104
+  ],
+  [
+   "Regus",
+   120
+  ],
+  [
+   "Kohlmarkt",
+   129
+  ],
+  [
+   "Raum",
+   147
+  ],
+  [
+   "Personen",
+   164
+  ],
+  [
+   "Übersicht",
+   179
+  ],
+  [
+   "Stunde",
+   220
+  ],
+  [
+   "Regus",
+   232
+  ],
+  [
+   "Fleischmarkt",
+   241
+  ],
+  [
+   "Liste",
+   274
+  ],
+  [
+   "Stunde",
+   304
+  ],
+  [
+   "Regus",
+   316
+  ],
+  [
+   "Kärntner Ring",
+   325
+  ],
+  [
+   "Konferenzräume",
+   346
+  ],
+  [
+   "Die Preise",
+   394
+  ],
+  [
+   "Regus",
+   417
+  ],
+  [
+   "Ausstattung",
+   431
+  ],
+  [
+   "Stunde",
+   468
+  ],
+  [
+   "Radisson RED Vienna",
+   480
+  ],
+  [
+   "Nähe U-Bahn Schottenring",
+   501
+  ],
+  [
+   "Der Raum",
+   530
+  ],
+  [
+   "RED Small",
+   540
+  ],
+  [
+   "Personen",
+   566
+  ],
+  [
+   "Er",
+   576
+  ],
+  [
+   "Tageslicht",
+   583
+  ],
+  [
+   "TV",
+   595
+  ],
+  [
+   "Beamer",
+   598
+  ],
+  [
+   "Flipchart",
+   609
+  ],
+  [
+   "Headbox",
+   632
+  ],
+  [
+   "Weitere Möglichkeiten",
+   652
+  ],
+  [
+   "Spaces",
+   680
+  ],
+  [
+   "Regus",
+   698
+  ],
+  [
+   "Die Preise",
+   708
+  ],
+  [
+   "Anbieter",
+   733
+  ],
+  [
+   "Stunde",
+   760
+  ],
+  [
+   "LiquidSpace",
+   772
+  ],
+  [
+   "Es",
+   787
+  ],
+  [
+   "Raum",
+   810
+  ],
+  [
+   "Personen",
+   821
+  ],
+  [
+   "Spaces Vienna Icon",
+   834
+  ],
+  [
+   "Hauptbahnhof",
+   863
+  ],
+  [
+   "Zipcube",
+   881
+  ],
+  [
+   "Eventflare",
+   893
+  ],
+  [
+   "Beide Plattformen",
+   907
+  ],
+  [
+   "Meetingräume",
+   943
+  ],
+  [
+   "Auf Eventflare",
+   957
+  ],
+  [
+   "Räume",
+   984
+  ],
+  [
+   "Tage",
+   1005
+  ],
+  [
+   "Mieten",
+   1015
+  ],
+  [
+   "Stunden",
+   1049
+  ],
+  [
+   "Zoku Vienna",
+   1062
+  ],
+  [
+   "Der Raum",
+   1077
+  ],
+  [
+   "Not A Bored Room",
+   1087
+  ],
+  [
+   "Personen",
+   1121
+  ],
+  [
+   "Er",
+   1139
+  ],
+  [
+   "Prater",
+   1151
+  ],
+  [
+   "Bezirk",
+   1162
+  ],
+  [
+   "Zentrum",
+   1196
+  ],
+  [
+   "Tipps",
+   1208
+  ],
+  [
+   "Die Preise",
+   1218
+  ],
+  [
+   "Drittübersichten",
+   1247
+  ],
+  [
+   "Prüfen Sie Preis",
+   1299
+  ],
+  [
+   "Verfügbarkeit",
+   1320
+  ],
+  [
+   "Anbieter",
+   1354
+  ],
+  [
+   "Klären Sie",
+   1366
+  ],
+  [
+   "Preise",
+   1392
+  ],
+  [
+   "Technik",
+   1417
+  ],
+  [
+   "Getränke",
+   1429
+  ],
+  [
+   "Für",
+   1452
+  ],
+  [
+   "Lage",
+   1465
+  ],
+  [
+   "Stundenbuchung",
+   1489
+  ],
+  [
+   "Regus",
+   1508
+  ],
+  [
+   "Kohlmarkt",
+   1517
+  ],
+  [
+   "Kärntner Ring",
+   1532
+  ],
+  [
+   "Wahl",
+   1567
+  ],
+  [
+   "Spaces",
+   1573
+  ],
+  [
+   "Wenn Sie",
+   1600
+  ],
+  [
+   "Datum",
+   1613
+  ],
+  [
+   "Uhrzeit",
+   1620
+  ],
+  [
+   "Budget",
+   1629
+  ],
+  [
+   "Ausstattungswünsche",
+   1640
+  ],
+  [
+   "Auswahl",
+   1683
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

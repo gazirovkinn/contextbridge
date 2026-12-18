@@ -1,0 +1,866 @@
+{
+ "answer_id": "a-gemini-p01-r1",
+ "prompt_id": "p01",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Postservice",
+   "entity_id": "e28",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Postservice / 1010.works (1010 Wien, Seitenstettengasse / Nähe Schwedenplatz): Ruhiger Meetingraum speziell für 2–6 Personen (ab ca. 25 €/Std. netto, Halbtag 89 €, Ganztag 149 €) inklusive WLAN, Kaffe",
+   "url": null,
+   "source": "bulleted",
+   "offset": 272,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nähe Schwedenplatz",
+   "entity_id": "e198",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Nähe Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 334,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 525,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 540,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna (1070 Wien, Lindengasse / Nähe Neubaugasse): Bietet stundenweise buchbare Meetingräume für kleinere Gruppen direkt neben der Mariahilfer Straße.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 673,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 707,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Mariahilfer Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 822,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business Center &",
+   "entity_id": "e269",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Business Center & Coworking-Ketten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 850,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus & Spaces",
+   "entity_id": "e16",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Regus & Spaces (mehrere Standorte, u. a. Graben, Schottenring, Opernring, Karlsplatz, Mariahilfer Straße, Hauptbahnhof): Standardisierte, professionelle Besprechungsräume für 6 Personen, direkt über W",
+   "url": null,
+   "source": "bulleted",
+   "offset": 924,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Schottenring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 977,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Am Burggarten Workspace",
+   "entity_id": "e61",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Am Burggarten Workspace (1010 Wien, Nähe Burggarten): Moderner Besprechungsraum für bis zu 6–8 Personen mit 4K-Beamer, Videokonferenzsystem und Klimaanlage (oft Mindestbuchung von 3 Stunden).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1224,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Moderner Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1293,
+   "alt_names": []
+  },
+  {
+   "name_raw": "& Hotels",
+   "entity_id": "e186",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Design & Hotels",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1453,
+   "alt_names": []
+  },
+  {
+   "name_raw": "COLLECTION Business Center",
+   "entity_id": "e20",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "COLLECTION Business Center (1010 Wien, Tuchlauben 7a / Goldenes Quartier): Exklusive Besprechungsräume für bis zu 6 Personen mit Empfangsservice, Flatscreen und optionalem Catering.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1482,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Office Center Graben",
+   "entity_id": "e158",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Office Center Graben (1010 Wien, Graben 12): Repräsentativer Raum mit Blick auf Graben/Stephansplatz inkl. 4K-Display und Empfang (ca. 80 €/Std. netto).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1670,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1837,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio Suite",
+   "entity_id": "e39",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Studio Suite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1921,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ports Suite",
+   "entity_id": "e74",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Ports Suite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1941,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Direkt am Hauptbahnhof",
+   "entity_id": "e159",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Direkt am Hauptbahnhof (falls Gäste per Zug anreisen): *Schani’s Boardroom* im Hotel Schani (schallisoliert, bis 6 Personen, 75-Zoll-Touch-Display & Konferenzkamera) oder die *Meeting Suites* im Novot",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2004,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Schani",
+   "entity_id": "e23",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Direkt am Hauptbahnhof (falls Gäste per Zug anreisen): *Schani’s Boardroom* im Hotel Schani (schallisoliert, bis 6 Personen, 75-Zoll-Touch-Display & Konferenzkamera) oder die *Meeting Suites* im Novot",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2089,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Novotel Wien Hauptbahnhof",
+   "entity_id": "e160",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Direkt am Hauptbahnhof (falls Gäste per Zug anreisen): *Schani’s Boardroom* im Hotel Schani (schallisoliert, bis 6 Personen, 75-Zoll-Touch-Display & Konferenzkamera) oder die *Meeting Suites* im Novot",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2209,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vergleichsplattformen",
+   "entity_id": "e276",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Vergleichsplattformen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2265,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Spacebase, Seatsmatch oder für kleinere lokale/Grätzl-Räume auch imGrätzl (mit Filtern für *Wien*, *6 Personen* und *stundenweise*).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2434,
+   "alt_names": []
+  },
+  {
+   "name_raw": "imGrätzl",
+   "entity_id": "e13",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Spacebase, Seatsmatch oder für kleinere lokale/Grätzl-Räume auch imGrätzl (mit Filtern für *Wien*, *6 Personen* und *stundenweise*).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2509,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kaffee/Wasser",
+   "entity_id": "e161",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Achten Sie auf eine eventuelle Mindestbuchungsdauer (bei manchen Anbietern 2–3 Stunden) und prüfen Sie, ob Kaffee/Wasser, Beamer/Screen und MwSt. (Angebote für Firmen sind meist netto angegeben) berei",
+   "url": null,
+   "source": "prose",
+   "offset": 2725,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Atmosphäre",
+   "entity_id": "e75",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Atmosphäre",
+   "url": null,
+   "source": "known_entity",
+   "offset": 166,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 272,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In",
+   0
+  ],
+  [
+   "Wiener Lage",
+   13
+  ],
+  [
+   "Anbieter",
+   41
+  ],
+  [
+   "Sie Meetingräume",
+   61
+  ],
+  [
+   "Personen",
+   84
+  ],
+  [
+   "Je",
+   135
+  ],
+  [
+   "Budget",
+   143
+  ],
+  [
+   "Atmosphäre",
+   166
+  ],
+  [
+   "Optionen",
+   198
+  ],
+  [
+   "Preiswert",
+   219
+  ],
+  [
+   "Std",
+   266
+  ],
+  [
+   "Postservice",
+   276
+  ],
+  [
+   "Wien",
+   307
+  ],
+  [
+   "Seitenstettengasse",
+   313
+  ],
+  [
+   "Nähe Schwedenplatz",
+   334
+  ],
+  [
+   "Ruhiger Meetingraum",
+   357
+  ],
+  [
+   "Personen",
+   394
+  ],
+  [
+   "Std",
+   418
+  ],
+  [
+   "Halbtag",
+   432
+  ],
+  [
+   "Ganztag",
+   446
+  ],
+  [
+   "WLAN",
+   471
+  ],
+  [
+   "Kaffee",
+   477
+  ],
+  [
+   "Whiteboard",
+   488
+  ],
+  [
+   "Wien",
+   519
+  ],
+  [
+   "Naschmarkt",
+   525
+  ],
+  [
+   "Coworking",
+   540
+  ],
+  [
+   "Office-Anbieter",
+   555
+  ],
+  [
+   "Meetingräumen",
+   586
+  ],
+  [
+   "Personen",
+   606
+  ],
+  [
+   "Videokonferenz-Ausstattung",
+   622
+  ],
+  [
+   "Impact Hub Vienna",
+   677
+  ],
+  [
+   "Wien",
+   701
+  ],
+  [
+   "Lindengasse",
+   707
+  ],
+  [
+   "Nähe Neubaugasse",
+   721
+  ],
+  [
+   "Bietet",
+   742
+  ],
+  [
+   "Meetingräume",
+   771
+  ],
+  [
+   "Gruppen",
+   797
+  ],
+  [
+   "Mariahilfer Straße",
+   822
+  ],
+  [
+   "Business Center & Coworking-Ketten",
+   850
+  ],
+  [
+   "Regus & Spaces",
+   928
+  ],
+  [
+   "Standorte",
+   952
+  ],
+  [
+   "Graben",
+   969
+  ],
+  [
+   "Schottenring",
+   977
+  ],
+  [
+   "Opernring",
+   991
+  ],
+  [
+   "Karlsplatz",
+   1002
+  ],
+  [
+   "Mariahilfer Straße",
+   1014
+  ],
+  [
+   "Hauptbahnhof",
+   1034
+  ],
+  [
+   "Standardisierte",
+   1051
+  ],
+  [
+   "Besprechungsräume",
+   1083
+  ],
+  [
+   "Personen",
+   1107
+  ],
+  [
+   "Website",
+   1129
+  ],
+  [
+   "App",
+   1137
+  ],
+  [
+   "Preise",
+   1163
+  ],
+  [
+   "Standort",
+   1186
+  ],
+  [
+   "Std",
+   1215
+  ],
+  [
+   "Am Burggarten Workspace",
+   1228
+  ],
+  [
+   "Wien",
+   1258
+  ],
+  [
+   "Nähe Burggarten",
+   1264
+  ],
+  [
+   "Moderner Besprechungsraum",
+   1284
+  ],
+  [
+   "Personen",
+   1325
+  ],
+  [
+   "K-Beamer",
+   1339
+  ],
+  [
+   "Videokonferenzsystem",
+   1349
+  ],
+  [
+   "Klimaanlage",
+   1374
+  ],
+  [
+   "Mindestbuchung",
+   1391
+  ],
+  [
+   "Stunden",
+   1412
+  ],
+  [
+   "Repräsentativ",
+   1430
+  ],
+  [
+   "Design & Hotels",
+   1446
+  ],
+  [
+   "Kundentermine",
+   1467
+  ],
+  [
+   "COLLECTION Business Center",
+   1486
+  ],
+  [
+   "Wien",
+   1519
+  ],
+  [
+   "Tuchlauben",
+   1525
+  ],
+  [
+   "Goldenes Quartier",
+   1541
+  ],
+  [
+   "Exklusive Besprechungsräume",
+   1563
+  ],
+  [
+   "Personen",
+   1604
+  ],
+  [
+   "Empfangsservice",
+   1617
+  ],
+  [
+   "Flatscreen",
+   1634
+  ],
+  [
+   "Catering",
+   1660
+  ],
+  [
+   "Office Center Graben",
+   1674
+  ],
+  [
+   "Wien",
+   1701
+  ],
+  [
+   "Graben",
+   1707
+  ],
+  [
+   "Repräsentativer Raum",
+   1721
+  ],
+  [
+   "Blick",
+   1746
+  ],
+  [
+   "Graben",
+   1756
+  ],
+  [
+   "Stephansplatz",
+   1763
+  ],
+  [
+   "K-Display",
+   1784
+  ],
+  [
+   "Empfang",
+   1798
+  ],
+  [
+   "Std",
+   1818
+  ],
+  [
+   "Meeting Suites",
+   1837
+  ],
+  [
+   "Bene",
+   1855
+  ],
+  [
+   "Wien",
+   1866
+  ],
+  [
+   "Hochwertig",
+   1875
+  ],
+  [
+   "Design-Räume",
+   1900
+  ],
+  [
+   "B",
+   1917
+  ],
+  [
+   "Studio Suite",
+   1921
+  ],
+  [
+   "Ports Suite",
+   1941
+  ],
+  [
+   "Personen",
+   1966
+  ],
+  [
+   "Medientechnik",
+   1989
+  ],
+  [
+   "Direkt",
+   2008
+  ],
+  [
+   "Hauptbahnhof",
+   2018
+  ],
+  [
+   "Gäste",
+   2038
+  ],
+  [
+   "Zug",
+   2048
+  ],
+  [
+   "Schani’s Boardroom",
+   2066
+  ],
+  [
+   "Hotel Schani",
+   2091
+  ],
+  [
+   "Personen",
+   2129
+  ],
+  [
+   "Zoll-Touch-Display & Konferenzkamera",
+   2142
+  ],
+  [
+   "Meeting Suites",
+   2190
+  ],
+  [
+   "Novotel Wien Hauptbahnhof",
+   2211
+  ],
+  [
+   "Personen",
+   2246
+  ],
+  [
+   "Vergleichsplattformen",
+   2265
+  ],
+  [
+   "Termine\nWenn Sie",
+   2297
+  ],
+  [
+   "Datum",
+   2332
+  ],
+  [
+   "Uhrzeit",
+   2357
+  ],
+  [
+   "Räume",
+   2383
+  ],
+  [
+   "Preise",
+   2393
+  ],
+  [
+   "Spacebase",
+   2438
+  ],
+  [
+   "Seatsmatch",
+   2453
+  ],
+  [
+   "Grätzl-Räume",
+   2491
+  ],
+  [
+   "Grätzl",
+   2513
+  ],
+  [
+   "Filtern",
+   2527
+  ],
+  [
+   "Wien",
+   2540
+  ],
+  [
+   "Personen",
+   2550
+  ],
+  [
+   "Kurzer Tipp",
+   2586
+  ],
+  [
+   "Buchung\nAchten Sie",
+   2606
+  ],
+  [
+   "Mindestbuchungsdauer",
+   2647
+  ],
+  [
+   "Anbietern",
+   2683
+  ],
+  [
+   "Stunden",
+   2697
+  ],
+  [
+   "Sie",
+   2717
+  ],
+  [
+   "Kaffee",
+   2727
+  ],
+  [
+   "Wasser",
+   2734
+  ],
+  [
+   "Beamer",
+   2742
+  ],
+  [
+   "Screen",
+   2749
+  ],
+  [
+   "MwSt",
+   2760
+  ],
+  [
+   "Angebote",
+   2769
+  ],
+  [
+   "Firmen",
+   2782
+  ],
+  [
+   "Stundenpreis",
+   2828
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

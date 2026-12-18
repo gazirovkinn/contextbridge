@@ -49,7 +49,7 @@
 | Было | Чем закрыто |
 |---|---|
 | `entities.canon()` срезал слова города | раунд D, тест `TestEntityKeysAndKinds` |
-| Второй случай (Rochuspark) | убран из публичной копии |
+| Второй случай (Rochuspark) | заменён переговорной Loffice по схеме Фёдора (F8) |
 | Сырые ошибки движков и пути оператора в отчёте | S-B2: `tests/test_s_b2_report.py`, `tests/test_e4_public_page.py`; мой счёт по четырём файлам: 0 |
 | SSRF в загрузчике и в MCP | S-B1: `tests/test_e1_net.py`, `tests/test_s_b1_mcp.py`, `tests/test_s_b1_fetch_paths.py` |
 | Страница оффера как недоверенный ввод | S-B3: `tests/test_s_b3_untrusted.py`, `tests/test_p2_wrapping.py` (все построители промптов) |

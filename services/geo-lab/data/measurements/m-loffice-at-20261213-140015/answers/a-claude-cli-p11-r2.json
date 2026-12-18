@@ -1,0 +1,106 @@
+{
+ "answer_id": "a-claude-cli-p11-r2",
+ "attempt_id": "a-claude-cli-p11-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p11",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:07:48+00:00",
+ "seconds": 23.271,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was kostet ein Meetingraum für 6 Personen in Wien pro Stunde, und gibt es welche unter 70 Euro netto mit Bildschirm und WLAN?",
+ "raw_text": "**Kurz gesagt:** Ja, für 6 Personen gibt es in Wien sehr wahrscheinlich Räume unter 70 € netto pro Stunde. Ich habe aber keinen Raum gefunden, bei dem Preis, Netto-Angabe, 6 Plätze, Bildschirm und WLAN zusammen bestätigt sind. Die Preise sind meist „ab\"-Preise.\n\n**Typische Preise in Wien (laut Anbieterseiten)**\n- **Spaces:** Räume sind ab 29 € pro Stunde buchbar. Der Preis hängt von Standort, Raumgröße, Teilnehmerzahl und Extras wie Hybridtechnik ab ([Spaces Wien](https://www.spacesworks.com/en/at/wien/meeting-rooms)).\n- **Regus:** Am Kärntner Ring 5–7 starten Konferenzräume ab 45 € pro Stunde. Ganztagsbuchungen sind laut Regus um 30 % rabattiert ([Regus Wien](https://www.regus.com/en/at/wien/vienna/meeting-rooms)).\n- **Coworkingcafe, Marxergasse (1030):** Die Angebote liegen bei etwa 20 bis 35 € pro Stunde. Ein größerer Raum für 10 bis 20 Personen kostet ab 30 € pro Stunde ([Coworkingcafe](https://www.coworkingcafe.com/meeting-rooms/at/?Page=2)).\n- **myhive am Wienerberg:** Ein Meetingraum kostet 70 € pro Stunde, also genau an Ihrer Grenze. Die Räume haben Bildschirme mit WLAN, aber ich habe keine Netto-Angabe gefunden. Die Broschüre ist vermutlich älter ([Broschüre](https://cdn.cpi-europe.com/uploads/production/5ce265bcd4a196176e2acbe9/fd945fd457126f6d9736d9dd9e57fbcb.pdf)).\n- **Zoku Wien:** Ein Raum für 6 bis 10 Personen kostet ab 64 € pro Person für 4 Stunden. Für 6 Personen wären das rund 384 €, deutlich mehr als bei den anderen Anbietern ([Zoku](https://livezoku.com/vienna/?p=3952)).\n- **Vergleichsportal Hubble:** Der Durchschnitt liegt bei etwa 60 $ pro Stunde, ohne Netto-Bezug und ohne Ausstattungsdetails ([Hubble](https://hubblehq.com/meeting-rooms/vienna)).\n\n**Was Sie beachten sollten**\n- Bei Business-Anbietern wie Regus und Spaces sind Preise oft netto, also zuzüglich 20 % USt. Bei den Seiten, die ich gesehen habe, war das nicht eindeutig angegeben. Bitte prüfen Sie es beim Buchen.\n- Bildschirm oder Hybridtechnik und teils auch Getränke sind manchmal Aufpreis-Extras.\n- Die Preise hängen von Lage und Tageszeit ab. Zentrale Standorte sind teurer.\n\n**Empfehlung:** Filtern Sie bei Spaces und Regus nach 6 Personen, Datum und Uhrzeit. Dort sehen Sie Ausstattung und Netto-/Brutto-Preis direkt. Ein Raum für 6 Personen mit Bildschirm und WLAN sollte in Wien meist im Bereich von etwa 30 bis 60 € netto pro Stunde liegen. Das ist meine Einschätzung aus den Ab-Preisen und keine bestätigte Angabe.\n\nWenn Sie mir Bezirk, Datum und Uhrzeit nennen, suche ich gezielter nach konkreten Räumen.\n\nSources:\n- [Spaces Wien](https://www.spacesworks.com/en/at/wien/meeting-rooms)\n- [Regus Wien](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Coworkingcafe](https://www.coworkingcafe.com/meeting-rooms/at/?Page=2)\n- [myhive-Broschüre](https://cdn.cpi-europe.com/uploads/production/5ce265bcd4a196176e2acbe9/fd945fd457126f6d9736d9dd9e57fbcb.pdf)\n- [Zoku Wien](https://livezoku.com/vienna/?p=3952)\n- [Hubble](https://hubblehq.com/meeting-rooms/vienna)",
+ "citations": [
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "title": "Spaces Wien"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus Wien"
+  },
+  {
+   "url": "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "title": "Coworkingcafe"
+  },
+  {
+   "url": "https://cdn.cpi-europe.com/uploads/production/5ce265bcd4a196176e2acbe9/fd945fd457126f6d9736d9dd9e57fbcb.pdf",
+   "title": "Broschüre"
+  },
+  {
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "title": "Zoku"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "Hubble"
+  }
+ ],
+ "usage": {
+  "input_tokens": 7983,
+  "output_tokens": 1866,
+  "cost_usd": 0.062152200000000005
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Meetingraum Wien 6 Personen pro Stunde Preis netto Bildschirm WLAN",
+   "Meetingraum mieten Wien stundenweise Preise Besprechungsraum"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://www.regus.com/cs/at/wien/heiligenstadt/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+   "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://cdn.cpi-europe.com/uploads/production/5ce265bcd4a196176e2acbe9/fd945fd457126f6d9736d9dd9e57fbcb.pdf",
+   "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+   "https://eventflare.io/spaces/vienna/charming-meeting-room-for-formal-encounters",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://eventflare.io/spaces/quintessential-space-with-a-minimalistic-approach",
+   "https://livezoku.com/vienna/?p=3606"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

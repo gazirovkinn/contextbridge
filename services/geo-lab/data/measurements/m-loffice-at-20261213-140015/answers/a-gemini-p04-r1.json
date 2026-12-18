@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p04-r1",
+ "attempt_id": "a-gemini-p04-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p04",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:02:27+00:00",
+ "seconds": 21.685,
+ "ok": true,
+ "error": null,
+ "prompt_text": "meeting room rental Vienna",
+ "raw_text": "Here is an overview of meeting room rental options in Vienna, typical rates, and where to book depending on your needs.\n\n### Typical Pricing (usually excl. 20% Austrian VAT)\n* **Hourly:** ~€25–€60/hr for small/medium rooms (2–8 people); ~€60–€120+/hr for larger seminar/conference rooms (10+ people)\n* **Half-day (~4 hrs):** ~€110–€180 (up to €300+ for larger boardrooms)\n* **Full-day:** ~€100–€202 for small rooms (up to 4 people); €300–€500+ for medium/large rooms (8–15 people); €600–€1,200+ for larger corporate event/seminar spaces\n* **Extras:** Wi-Fi, screens/projectors, flipcharts, and reception are typically included. Coffee/tea flat rates or catering are usually add-ons (~€10–€25 per person).\n\n---\n\n### Popular Options by Use Case\n\n**1. Plug-and-Play Coworking & Business Centers** *(best for hourly bookings, client meetings, reliable AV)*\n* **Spaces / Regus (IWG):** Multiple central locations (*Innere Stadt, Schottenring, Mariahilfer Straße, Landstraße, Hauptbahnhof, Westbahnhof*). Instant online booking, corporate boardrooms, on-site support; rates starting around €29–€55+/hr.\n* **MEETING SUITES by Bene:** Design-focused, ergonomic rooms with strong acoustics and media tech for 2–50 people.\n* **Co-Work Vienna** *(6th District / Stiegengasse near Naschmarkt)*: Boutique space in a Biedermeier building, rooms up to 8 people with projectors and rooftop terrace access.\n* **andys.cc:** Locations in 1120 (Schönbrunner Straße) and 1210 (Siemensstraße), offering both tech-equipped boardrooms and screen-free brainstorming rooms; hourly, half-day, or full-day.\n\n**2. Creative & Workshop Hubs** *(best for offsites, workshops, team days)*\n* **The Social Hub Vienna** *(near Prater / Hauptbahnhof areas)*: Tech-enabled rooms for 2–45 people plus larger event/theater spaces, brainstorm kits, and on-site food/lodging.\n* **Zoku Vienna** *(2nd District / Leopoldstadt)*: Flexible residential-style \"MeetingLofts\" tailored for offsites and workshops with integrated catering.\n* **Lumia / Startup hubs:** Geared toward interactive workshops and startup offsites.\n\n**3. Hotels** *(best for VIP clients, all-day seminars, full-service catering)*\n* **Creative/Boutique:** *The Hoxton Vienna*, *25hours Hotel MuseumsQuartier* (e.g., Small Dachboden)\n* **Upscale Corporate:** *SO/ Vienna*, *Le Méridien*, *Hotel Kaiserhof Wien*\n\n**4. Comparison & Booking Platforms**\n* **Spacebase**, **Hubble**, and **JustRoom** let you filter and compare rooms across Vienna by district, capacity, layout, and hourly/daily price.\n\n---\n\nIf you share your **group size**, **preferred district** (e.g., 1st District, near Hauptbahnhof, Westbahnhof), **duration**, and **vibe/budget**, I can narrow this down to specific venues for you.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 31021,
+  "output_tokens": 1279,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 18.939329999999998,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

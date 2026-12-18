@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p06-r1",
+ "attempt_id": "a-gemini-p06-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p06",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:04:00+00:00",
+ "seconds": 37.29,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Top Meetingräume Wien günstig",
+ "raw_text": "Hier ist eine Übersicht der besten **günstigen Meeting- und Seminarräume in Wien** (Stand der recherchierten Anbieterangaben), aufgeteilt nach Gruppengröße und Budget:\n\n---\n\n### 1. Top-Tipps für kleine Meetings & Workshops (2–10 Personen)\n* **Postservice.at** *(1010 Wien, Seitenstettengasse)*\n  * **Kapazität:** 2–6 Personen\n  * **Preis:** ab ca. **25 €/Std.** (Halbtag ca. 89 €, Ganztag ca. 149 € netto)\n  * **Inklusive:** WLAN & Kaffee – sehr zentral am Schwedenplatz.\n* **Cowork Vienna** *(1050 Wien, Nähe Naschmarkt)*\n  * **Kapazität:** bis 8 Personen\n  * **Preis:** **28 € netto/Std.**\n  * **Inklusive:** Beamer, Teeküche, Kaffee/Tee, Wasser, Obstkorb und Zugang zur Dachterrasse.\n* **Das Packhaus** *(1030 Wien, Marxergasse / Wien Mitte)*\n  * **Kapazität & Preis:** *Streetview Room* (~30 m², bis 10 Pers.) **30 €/Std.** (280 €/Tag); *Gardenview Room* (~60 m², bis 20 Pers.) **40 €/Std.** (350 €/Tag).\n  * **Besonderheit:** Preise sind grundsätzlich **USt-befreit**; WLAN, Beamer, Whiteboard und Flipchart sind inklusive.\n* **Impact Hub Vienna** *(1070 Wien, Lindengasse)*\n  * **Kapazität & Preis:** Kleinere Boardrooms ab ca. **32 €/Std.** (exkl. MwSt.), größere Räume ca. **42 €/Std.** (für Mitglieder günstiger).\n* **Spaces** *(mehrere Standorte, u. a. 1010 & 1030 Wien)*\n  * **Preis:** Professionelle Business-Meetingräume ab ca. **29 €/Std.** buchbar.\n\n---\n\n### 2. Günstige Seminarräume für größere Gruppen (15–40+ Personen)\n* **Die Möwe Akademie** *(1010 Wien, Gonzagagasse / Börsegasse)*\n  * **Preis:** ca. **42–48 €/Std.**\n  * **Inklusive:** Helle Seminarräume inkl. Beamer, Flipchart und WLAN.\n* **Kolpinghaus Wien-Zentral** *(1060 Wien)*\n  * **Preis:** Halbtag (bis 4 Std.) ab ca. **120 €**, Ganztag (bis 9 Std.) ab ca. **180–269 €** für mittelgroße Seminarräume (größere Säle entsprechend höher).\n  * **Hinweis:** WLAN, Flipchart und Pinnwand sind meist dabei; Beamer kosten teils extra (ca. 30 €/Tag).\n* **Wiener Volkshochschulen (VHS)** *(div. Bezirke)*\n  * **Preis:** Bodenständige, öffentlich geförderte Tarife auf Anfrage beim jeweiligen Standort.\n  * **Geheimtipp:** Für private, nicht-kommerzielle Lern- oder Übungstreffen (1–2 Personen) gibt es im Rahmen des „VHS Lerncafé“ sogar **kostenlose** Raumkontingente.\n\n---\n\n### 3. Plattformen für Schnäppchen & Bezirks-Suche\n* **imGrätzl.at:** Ideal, wenn es kein klassisches Business-Center sein muss – lokale Studios, Praxisräume und Kleinbüros außerhalb des 1. Bezirks starten oft schon bei **10–20 €/Std.**\n* **Spacebase:** Größtes Vergleichsportal mit transparenten Stundenpreisen (in Randbezirken teils ab **12–15 €/Std.**, zentral meist 30–50 €/Std.).\n* **MatchOffice / JustRoom / Workin.space:** Gute Portale für den schnellen Vergleich von Tages- und Stundenpauschalen gewerblicher Anbieter.\n\n---\n\n### Kurze Spartipps vor der Buchung\n1. **Netto vs. Brutto:** Im B2B-Bereich werden Preise meist exkl. 20 % USt. angegeben (Ausnahme z. B. *Das Packhaus*).\n2. **Ab 3–4 Stunden Pauschale wählen:** Halbtages- oder Ganztagespakete sind fast immer deutlich günstiger als die Einzelstunden-Abrechnung.\n3. **Nebenkosten checken:** Prüfen Sie vorab, ob Beamer/Bildschirm, Getränke und Endreinigung inkludiert sind oder extra verrechnet werden.\n\nWenn Sie mir **Personenzahl, gewünschten Bezirk und ungefähre Dauer** nennen, kann ich die Suche gezielt eingrenzen.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 36308,
+  "output_tokens": 3816,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 34.608784,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

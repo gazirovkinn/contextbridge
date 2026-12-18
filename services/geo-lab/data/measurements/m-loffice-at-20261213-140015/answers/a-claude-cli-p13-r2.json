@@ -1,0 +1,102 @@
+{
+ "answer_id": "a-claude-cli-p13-r2",
+ "attempt_id": "a-claude-cli-p13-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p13",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:09:22+00:00",
+ "seconds": 15.652,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a quiet, private room in Vienna for a job interview tomorrow for just one or two hours, without a half-day minimum. Any options?",
+ "raw_text": "Yes. Several Vienna operators rent meeting rooms by the hour. Prices below come from search snippets, so check the live rates and availability before you book.\n\n**Options with hourly booking**\n- **Regus** lists Vienna meeting rooms from about €29/hour. Bookings start at one hour, and you can book online or in their app. Premium rooms cost more, up to roughly €85/hour. Locations include Westbahnhof, the Ring and Icon Tower. See [Regus Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms).\n- **Spaces** also starts at about €29/hour. See [Spaces Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms).\n- **IHRwork.space Hietzing (13th district)** has three meeting rooms listed at about €15/hour, which is the cheapest I found. See [IHRwork.space Hietzing](https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing).\n- **LiquidSpace** books rooms by the hour with no long-term commitment. See [LiquidSpace Vienna](https://liquidspace.com/AT/Vienna/vienna/conference-rooms).\n- **workin.space** is a comparison site that lists 80+ Vienna meeting rooms with online booking. See [workin.space Tagungsräume](https://workin.space/de/tagungsraum/osterreich/viena).\n\n**Tips for tomorrow**\n- Book today. Regus warns that rooms can be in high demand depending on the time and day.\n- Choose a small room, since a 1–4 person room is enough for an interview and costs less.\n- Ask about reception or check-in. A staffed front desk looks more professional for a candidate or interviewer.\n- Add 15–30 minutes before and after the interview if you can, so you can set up and aren't rushed.\n- Check what's included, such as Wi-Fi, a screen for video calls and water or coffee. Some operators charge extra for these.\n\nIf you tell me which district you'd like, whether the interview is in person or on video, and your budget, I can narrow this down.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [IHRwork.space Hietzing](https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing)\n- [LiquidSpace – Vienna conference rooms](https://liquidspace.com/AT/Vienna/vienna/conference-rooms)\n- [workin.space – Tagungsräume Wien](https://workin.space/de/tagungsraum/osterreich/viena)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces Vienna"
+  },
+  {
+   "url": "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "title": "IHRwork.space Hietzing"
+  },
+  {
+   "url": "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+   "title": "LiquidSpace Vienna"
+  },
+  {
+   "url": "https://workin.space/de/tagungsraum/osterreich/viena",
+   "title": "workin.space Tagungsräume"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6865,
+  "output_tokens": 1177,
+  "cost_usd": 0.0506571
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "hourly private meeting room rent Vienna book by the hour",
+   "Besprechungsraum stundenweise mieten Wien privat"
+  ],
+  "search_result_urls": [
+   "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/sv/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://giggster.com/de/book/private-meeting",
+   "https://workin.space/de/oesterreich/wien?d=month&t=coworking",
+   "https://workin.space/de/tagungsraum/osterreich/viena",
+   "https://www.wework.com/de-DE/l/meeting-rooms/bahnhofsviertel--frankfurt",
+   "https://www.spacesworks.com/sv/at/wien/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.regus.com/en-us/austria/meeting-rooms",
+   "https://www.regus.com/en-gb/austria/meeting-rooms",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://liquidspace.com/US/VA/vienna/meeting-rooms",
+   "https://spacesworks.com/en/at/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://liquidspace.com/AT/Vienna/vienna/conference-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

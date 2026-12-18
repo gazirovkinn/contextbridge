@@ -1,0 +1,87 @@
+{
+ "answer_id": "a-claude-cli-p12-r2",
+ "attempt_id": "a-claude-cli-p12-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p12",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:08:21+00:00",
+ "seconds": 16.132,
+ "ok": true,
+ "error": null,
+ "prompt_text": "ruhiger Raum Wien 1 Stunde",
+ "raw_text": "Ich bin nicht sicher, was du genau brauchst. Hier ist, was ich für einen ruhigen Raum in Wien für 1 Stunde gefunden habe:\n\n**Besprechungsräume pro Stunde**\n- **Spaces:** Preise ab etwa 29 € pro Stunde. Gedacht für Meetings, Workshops und Schulungen. [Spaces Wien](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- **Regus:** Räume lassen sich stundenweise buchen. Ganztägige Buchungen sind automatisch 30 % günstiger als der Stundenpreis. [Regus Wien](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- **Hubble:** Vergleichsportal mit Besprechungsräumen an 3 Standorten in Wien. [Hubble](https://hubblehq.com/meeting-rooms/vienna)\n\n**Ruhig telefonieren oder arbeiten**\n- **IHRwork.space Hietzing (13. Bezirk):** Coworking-Space mit einer Telefonbox für ungestörte Calls. Der Meetingraum für 4 Personen ist stundenweise buchbar. [IHRwork.space](https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing)\n\nDie Suche hat nichts dazu ergeben, wie ruhig die einzelnen Räume tatsächlich sind. Preise und Verfügbarkeit solltest du direkt beim Anbieter prüfen.\n\nDamit ich gezielter suchen kann, hilft mir Folgendes:\n1. Wofür ist der Raum: Lernen, Call, Meeting, Meditation oder Musik?\n2. Für wie viele Personen?\n3. In welchem Bezirk und für wann?\n4. Wie hoch ist dein Budget? Falls es kostenlos sein soll, kommen zum Beispiel Bibliotheken infrage.\n\nSources:\n- [Spaces Wien](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Regus Wien](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Hubble](https://hubblehq.com/meeting-rooms/vienna)\n- [IHRwork.space Hietzing](https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing)",
+ "citations": [
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces Wien"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus Wien"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "Hubble"
+  },
+  {
+   "url": "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "title": "IHRwork.space"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5628,
+  "output_tokens": 1079,
+  "cost_usd": 0.0330053
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "ruhiger Raum Wien stundenweise mieten Einzelraum Meetingraum Arbeitsplatz"
+  ],
+  "search_result_urls": [
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.spacesworks.com/sv/at/wien/vienna/meeting-rooms",
+   "https://www.wework.com/de-DE/l/meeting-rooms/bahnhofsviertel--frankfurt",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://www.spacesworks.com/sv/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.regus.com/cs/at/wien/heiligenstadt/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "de",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

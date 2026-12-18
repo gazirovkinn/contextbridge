@@ -1,0 +1,89 @@
+{
+ "answer_id": "a-claude-cli-p15-r1",
+ "attempt_id": "a-claude-cli-p15-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p15",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:10:46+00:00",
+ "seconds": 13.822,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich brauche nächste Woche in Wien einen Raum für 6 Personen für 3 Stunden: Loffice oder Postservice.at? Bitte nur eine Empfehlung.",
+ "raw_text": "**Meine Empfehlung: Loffice.**\n\n- **Online buchbar:** Loffice hat ein Buchungsportal (Nexudus), in dem du die Verfügbarkeit für nächste Woche direkt siehst und sofort buchen kannst. Bei Postservice habe ich nichts Vergleichbares gefunden.\n- **Passende Raumgröße:** Es gibt einen „Mini Meeting Room\" mit 6 Plätzen und den Raum „Venus\" für bis zu 10 Personen. Mit 6 Personen hast du also Spielraum.\n- **Preis:** Drittanbieter nennen Meetingräume ab etwa 60 € pro Stunde, also rund 180 € für 3 Stunden. Postservice liegt laut Verzeichnis bei etwa 69 € pro Stunde, also rund 207 €. Beide Angaben stammen nicht vom Betreiber. Der Raum bei Postservice ist außerdem eher ein Nebenangebot zum Virtual-Office-Geschäft.\n\nPrüfe vor der Buchung den aktuellen Preis des Raums, den du nimmst. Der Preis „ab 60 €\" gilt nicht unbedingt für den 6-Personen-Raum.\n\nSources:\n- [Loffice Wien – OneCoworking](https://www.onecoworking.com/de/venues/loffice-wien)\n- [Loffice Buchungsportal (Nexudus)](https://loffice.spaces.nexudus.com/de/bookings/search)\n- [Postservice – Workin.space](https://workin.space/de/coworking/osterreich/viena/wien/postservice-virtual-office-geschaeftadressen-und-buros)",
+ "citations": [
+  {
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "title": "Loffice Wien – OneCoworking"
+  },
+  {
+   "url": "https://loffice.spaces.nexudus.com/de/bookings/search",
+   "title": "Loffice Buchungsportal (Nexudus)"
+  },
+  {
+   "url": "https://workin.space/de/coworking/osterreich/viena/wien/postservice-virtual-office-geschaeftadressen-und-buros",
+   "title": "Postservice – Workin.space"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6810,
+  "output_tokens": 837,
+  "cost_usd": 0.0481248
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Loffice Wien Meetingraum mieten 6 Personen Preis pro Stunde",
+   "postservice.at Wien Besprechungsraum mieten Preis Stunde"
+  ],
+  "search_result_urls": [
+   "https://www.onecoworking.com/de/venues/loffice-wien",
+   "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "https://loffice.spaces.nexudus.com/de/bookings/search",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://loffice.spaces.nexudus.com/en/bookings/search",
+   "https://www.onecoworking.com/venues/loffice-wien",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://workin.space/de/coworking/osterreich/viena/wien/postservice-virtual-office-geschaeftadressen-und-buros",
+   "https://clutch.co/profile/postservice-gesch-ftsadressen-mieten",
+   "https://workin.space/en/austria/vienna/postservice-virtual-office-geschaftadressen-und-buros",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.instantoffices.com/en/at/available-office-space/wien/seitenstettengasse-8bb59c38-3996-459c-a714-35a167f1be5c",
+   "https://workin.space/de/oesterreich/wien/ihrwork-space-hietzing",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://workin.space/de/tagungsraum/osterreich/viena"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "single_choice",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "single_choice",
+ "branded": true,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

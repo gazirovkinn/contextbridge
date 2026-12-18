@@ -1,0 +1,1273 @@
+{
+ "answer_id": "a-gemini-p05-r2",
+ "prompt_id": "p05",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Repräsentative Business Center",
+   "entity_id": "e195",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "1. Repräsentative Business Center (Klassisch & Formell)",
+   "url": null,
+   "source": "headings",
+   "offset": 268,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Regus *(mehrere Standorte, z. B. Innere Stadt, Hauptbahnhof, DC Tower, Mariahilfer Straße)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 446,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Innere Stadt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 485,
+   "alt_names": []
+  },
+  {
+   "name_raw": "DC Tower",
+   "entity_id": "e65",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Regus *(mehrere Standorte, z. B. Innere Stadt, Hauptbahnhof, DC Tower, Mariahilfer Straße)*",
+   "url": null,
+   "source": "prose",
+   "offset": 513,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Regus *(mehrere Standorte, z. B. Innere Stadt, Hauptbahnhof, DC Tower, Mariahilfer Straße)*",
+   "url": null,
+   "source": "prose",
+   "offset": 523,
+   "alt_names": []
+  },
+  {
+   "name_raw": "COLLECTION Business Center",
+   "entity_id": "e20",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "COLLECTION Business Center *(1. Bezirk, Goldenes Quartier)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 796,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Satellite Office",
+   "entity_id": "e66",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Satellite Office *(1. Bezirk)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1000,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Moderne Coworking- & Design-Hubs",
+   "entity_id": "e196",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "2. Moderne Coworking- & Design-Hubs (Kreativ & Dynamisch)",
+   "url": null,
+   "source": "headings",
+   "offset": 1249,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Moderne Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1264,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Paul Workspaces",
+   "entity_id": "e32",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces *(1. Bezirk, Postgasse / Alte Post, Nähe Schwedenplatz)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1411,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Postgasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1451,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alte Post",
+   "entity_id": "e197",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces *(1. Bezirk, Postgasse / Alte Post, Nähe Schwedenplatz)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1463,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nähe Schwedenplatz",
+   "entity_id": "e198",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Ruby Paul Workspaces *(1. Bezirk, Postgasse / Alte Post, Nähe Schwedenplatz)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1474,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(7. Bezirk, Lindengasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1958,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1995,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Atmosphäre",
+   "entity_id": "e75",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Atmosphäre",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2069,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2093,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2216,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Owl",
+   "entity_id": "e217",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Meeting Owl",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2292,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 20,
+   "is_offer": true,
+   "snippet": "Loffice *(7. Bezirk, Schottenfeldgasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2307,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2440,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Delphi Meetingraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2453,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Talent Garden",
+   "entity_id": "e15",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Talent Garden *(9. Bezirk, Liechtensteinstraße)* & weXelerate *(2. Bezirk, Praterstraße)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2587,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Liechtensteinstraße",
+   "entity_id": "e190",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "Liechtensteinstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2620,
+   "alt_names": []
+  },
+  {
+   "name_raw": "weXelerate",
+   "entity_id": "e68",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Talent Garden *(9. Bezirk, Liechtensteinstraße)* & weXelerate *(2. Bezirk, Praterstraße)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2644,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES by Bene",
+   "entity_id": "e22",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "MEETING SUITES by Bene *(1. Bezirk)*: Ausgestattet vom österreichischen Büromöbelhersteller Bene – Fokus auf Ergonomie, guter Akustik und hochwertiger Konferenztechnik.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3096,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES",
+   "entity_id": "e139",
+   "position": 27,
+   "is_offer": false,
+   "snippet": "MEETING SUITES",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3100,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Social Hub Vienna",
+   "entity_id": "e11",
+   "position": 28,
+   "is_offer": false,
+   "snippet": "The Social Hub Vienna *(2. Bezirk, Nähe Praterstern)*: Kombination aus Hotel, Coworking und modernen Meetingräumen – besonders praktisch, falls Teammitglieder von außerhalb anreisen und vor Ort überna",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3271,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Stundenweise",
+   "entity_id": "e199",
+   "position": 29,
+   "is_offer": false,
+   "snippet": "Stundenweise: ca. 26 € – 55 € / Stunde (im Median rund 50 €; exklusive Business Center auch darüber)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3644,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business Center",
+   "entity_id": "e269",
+   "position": 30,
+   "is_offer": false,
+   "snippet": "Business Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3725,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Halbtags",
+   "entity_id": "e200",
+   "position": 31,
+   "is_offer": false,
+   "snippet": "Halbtags: ca. 160 € – 180 €",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3755,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ganztags",
+   "entity_id": "e201",
+   "position": 32,
+   "is_offer": false,
+   "snippet": "Ganztags: ca. 200 € – 300 €+",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3793,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 33,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3869,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 34,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 4168,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 34,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 268,
+ "offer_position": 20,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Für",
+   0
+  ],
+  [
+   "Team",
+   8
+  ],
+  [
+   "Personen",
+   21
+  ],
+  [
+   "Wien",
+   39
+  ],
+  [
+   "Auswahl",
+   59
+  ],
+  [
+   "Meetingräumen",
+   86
+  ],
+  [
+   "Welcher Anbieter",
+   101
+  ],
+  [
+   "Kundenmeeting",
+   184
+  ],
+  [
+   "Workshop",
+   215
+  ],
+  [
+   "Team-Meeting",
+   242
+  ],
+  [
+   "Repräsentative Business Center",
+   275
+  ],
+  [
+   "Klassisch & Formell",
+   307
+  ],
+  [
+   "Ideal",
+   328
+  ],
+  [
+   "Kundentermine",
+   347
+  ],
+  [
+   "Investorengespräche",
+   362
+  ],
+  [
+   "Top-Adresse",
+   397
+  ],
+  [
+   "Empfangsservice",
+   413
+  ],
+  [
+   "Regus",
+   450
+  ],
+  [
+   "Standorte",
+   468
+  ],
+  [
+   "B",
+   482
+  ],
+  [
+   "Innere Stadt",
+   485
+  ],
+  [
+   "Hauptbahnhof",
+   499
+  ],
+  [
+   "DC Tower",
+   513
+  ],
+  [
+   "Mariahilfer Straße",
+   523
+  ],
+  [
+   "Stärken",
+   550
+  ],
+  [
+   "Einheitlicher",
+   561
+  ],
+  [
+   "Business-Standard",
+   595
+  ],
+  [
+   "Empfangspersonal",
+   614
+  ],
+  [
+   "Ort",
+   635
+  ],
+  [
+   "Buchung",
+   652
+  ],
+  [
+   "App",
+   664
+  ],
+  [
+   "Website",
+   668
+  ],
+  [
+   "Für",
+   683
+  ],
+  [
+   "Personen",
+   689
+  ],
+  [
+   "Standardisierte Konferenzräume",
+   701
+  ],
+  [
+   "Day Offices",
+   736
+  ],
+  [
+   "Screen",
+   752
+  ],
+  [
+   "Präsentationstechnik",
+   759
+  ],
+  [
+   "Whiteboard",
+   784
+  ],
+  [
+   "COLLECTION Business Center",
+   800
+  ],
+  [
+   "Bezirk",
+   834
+  ],
+  [
+   "Goldenes Quartier",
+   842
+  ],
+  [
+   "Stärken",
+   868
+  ],
+  [
+   "Hochwertiges",
+   879
+  ],
+  [
+   "Corporate-Ambiente",
+   901
+  ],
+  [
+   "Innenstadt",
+   934
+  ],
+  [
+   "Premium-Mobiliar",
+   949
+  ],
+  [
+   "Business-Catering",
+   981
+  ],
+  [
+   "Satellite Office",
+   1004
+  ],
+  [
+   "Bezirk",
+   1028
+  ],
+  [
+   "Stärken",
+   1043
+  ],
+  [
+   "Fokus",
+   1054
+  ],
+  [
+   "Besprechungssuiten",
+   1111
+  ],
+  [
+   "Silent",
+   1136
+  ],
+  [
+   "Konzept",
+   1145
+  ],
+  [
+   "Gespräche",
+   1179
+  ],
+  [
+   "Kreis",
+   1200
+  ],
+  [
+   "Preissegment",
+   1229
+  ],
+  [
+   "Moderne Coworking",
+   1256
+  ],
+  [
+   "Design-Hubs",
+   1277
+  ],
+  [
+   "Kreativ & Dynamisch",
+   1290
+  ],
+  [
+   "Perfekt",
+   1311
+  ],
+  [
+   "Team-Tage",
+   1331
+  ],
+  [
+   "Brainstormings",
+   1342
+  ],
+  [
+   "Workshops",
+   1358
+  ],
+  [
+   "Meetings",
+   1373
+  ],
+  [
+   "Startup",
+   1386
+  ],
+  [
+   "Agentur-Flair",
+   1395
+  ],
+  [
+   "Ruby Paul Workspaces",
+   1415
+  ],
+  [
+   "Bezirk",
+   1443
+  ],
+  [
+   "Postgasse",
+   1451
+  ],
+  [
+   "Alte Post",
+   1463
+  ],
+  [
+   "Nähe Schwedenplatz",
+   1474
+  ],
+  [
+   "Stärken",
+   1501
+  ],
+  [
+   "Sehr",
+   1512
+  ],
+  [
+   "Design",
+   1528
+  ],
+  [
+   "Lean Luxury",
+   1539
+  ],
+  [
+   "Stil",
+   1552
+  ],
+  [
+   "Meetingräume",
+   1571
+  ],
+  [
+   "Gruppen",
+   1595
+  ],
+  [
+   "Präsentationstechnik",
+   1612
+  ],
+  [
+   "Altstadtlage",
+   1646
+  ],
+  [
+   "Spaces",
+   1664
+  ],
+  [
+   "Standorte",
+   1683
+  ],
+  [
+   "Innenstadt",
+   1700
+  ],
+  [
+   "Mariahilfer Straße",
+   1712
+  ],
+  [
+   "Hauptbahnhof",
+   1732
+  ],
+  [
+   "Stärken",
+   1753
+  ],
+  [
+   "Gehört",
+   1764
+  ],
+  [
+   "Gruppe",
+   1784
+  ],
+  [
+   "Regus",
+   1795
+  ],
+  [
+   "Mischung",
+   1871
+  ],
+  [
+   "Professionalität",
+   1884
+  ],
+  [
+   "Lounge-Atmosphäre",
+   1914
+  ],
+  [
+   "Barista-Kaffee",
+   1942
+  ],
+  [
+   "Impact Hub Vienna",
+   1962
+  ],
+  [
+   "Bezirk",
+   1987
+  ],
+  [
+   "Lindengasse",
+   1995
+  ],
+  [
+   "Stärken",
+   2015
+  ],
+  [
+   "Unkomplizierte",
+   2026
+  ],
+  [
+   "Atmosphäre",
+   2069
+  ],
+  [
+   "Räume",
+   2081
+  ],
+  [
+   "The Aquarium",
+   2093
+  ],
+  [
+   "The Lounge",
+   2115
+  ],
+  [
+   "Personen",
+   2150
+  ],
+  [
+   "Platz",
+   2191
+  ],
+  [
+   "Pluspunkt",
+   2198
+  ],
+  [
+   "Technik",
+   2216
+  ],
+  [
+   "Meetings",
+   2236
+  ],
+  [
+   "B",
+   2249
+  ],
+  [
+   "Screen",
+   2259
+  ],
+  [
+   "Konferenzkamera",
+   2275
+  ],
+  [
+   "Meeting Owl",
+   2292
+  ],
+  [
+   "Loffice",
+   2311
+  ],
+  [
+   "Bezirk",
+   2326
+  ],
+  [
+   "Schottenfeldgasse",
+   2334
+  ],
+  [
+   "Stärken",
+   2360
+  ],
+  [
+   "Kreativer Loft-Charakter",
+   2371
+  ],
+  [
+   "Neubau-Viertel",
+   2409
+  ],
+  [
+   "Räume",
+   2425
+  ],
+  [
+   "Venus",
+   2440
+  ],
+  [
+   "Delphi Meetingraum",
+   2453
+  ],
+  [
+   "Gruppen",
+   2502
+  ],
+  [
+   "Beamer",
+   2546
+  ],
+  [
+   "WLAN",
+   2554
+  ],
+  [
+   "Flipchart",
+   2563
+  ],
+  [
+   "Talent Garden",
+   2591
+  ],
+  [
+   "Bezirk",
+   2612
+  ],
+  [
+   "Liechtensteinstraße",
+   2620
+  ],
+  [
+   "Xelerate",
+   2648
+  ],
+  [
+   "Bezirk",
+   2664
+  ],
+  [
+   "Praterstraße",
+   2672
+  ],
+  [
+   "Stärken",
+   2693
+  ],
+  [
+   "Große Innovations",
+   2704
+  ],
+  [
+   "Tech-Hubs",
+   2727
+  ],
+  [
+   "Infrastruktur",
+   2750
+  ],
+  [
+   "Während",
+   2765
+  ],
+  [
+   "Talent Garden",
+   2775
+  ],
+  [
+   "Meetingräume",
+   2811
+  ],
+  [
+   "Personen",
+   2829
+  ],
+  [
+   "Xelerate",
+   2877
+  ],
+  [
+   "Tech",
+   2926
+  ],
+  [
+   "Corporate-Ambiente",
+   2932
+  ],
+  [
+   "Räume",
+   2964
+  ],
+  [
+   "Gruppen",
+   3003
+  ],
+  [
+   "Personen",
+   3021
+  ],
+  [
+   "Spezialisierte & Hotel-nahe Alternativen",
+   3055
+  ],
+  [
+   "MEETING SUITES",
+   3100
+  ],
+  [
+   "Bene",
+   3118
+  ],
+  [
+   "Bezirk",
+   3130
+  ],
+  [
+   "Ausgestattet",
+   3140
+  ],
+  [
+   "Büromöbelhersteller Bene",
+   3174
+  ],
+  [
+   "Fokus",
+   3201
+  ],
+  [
+   "Ergonomie",
+   3211
+  ],
+  [
+   "Akustik",
+   3228
+  ],
+  [
+   "Konferenztechnik",
+   3253
+  ],
+  [
+   "The Social Hub Vienna",
+   3275
+  ],
+  [
+   "Bezirk",
+   3304
+  ],
+  [
+   "Nähe Praterstern",
+   3312
+  ],
+  [
+   "Kombination",
+   3332
+  ],
+  [
+   "Hotel",
+   3348
+  ],
+  [
+   "Coworking",
+   3355
+  ],
+  [
+   "Meetingräumen",
+   3378
+  ],
+  [
+   "Teammitglieder",
+   3421
+  ],
+  [
+   "Ort",
+   3467
+  ],
+  [
+   "Preisorientierung",
+   3494
+  ],
+  [
+   "Wien",
+   3516
+  ],
+  [
+   "Personen",
+   3524
+  ],
+  [
+   "Je",
+   3541
+  ],
+  [
+   "Lage",
+   3549
+  ],
+  [
+   "Bezirk",
+   3558
+  ],
+  [
+   "Bezirke",
+   3576
+  ],
+  [
+   "Ausstattung",
+   3589
+  ],
+  [
+   "Marktpreise",
+   3612
+  ],
+  [
+   "Stundenweise",
+   3648
+  ],
+  [
+   "Stunde",
+   3684
+  ],
+  [
+   "Median",
+   3697
+  ],
+  [
+   "Business Center",
+   3725
+  ],
+  [
+   "Halbtags",
+   3759
+  ],
+  [
+   "Ganztags",
+   3797
+  ],
+  [
+   "Meist",
+   3834
+  ],
+  [
+   "High-Speed-WLAN",
+   3852
+  ],
+  [
+   "Bildschirm",
+   3869
+  ],
+  [
+   "Beamer",
+   3880
+  ],
+  [
+   "Flipchart",
+   3891
+  ],
+  [
+   "Whiteboard",
+   3906
+  ],
+  [
+   "Kaffee",
+   3918
+  ],
+  [
+   "Snacks",
+   3926
+  ],
+  [
+   "Lunch",
+   3937
+  ],
+  [
+   "Pauschalen",
+   3959
+  ],
+  [
+   "Tipp",
+   3993
+  ],
+  [
+   "Vergleichen & Buchen\nWenn",
+   4012
+  ],
+  [
+   "Verfügbarkeiten",
+   4054
+  ],
+  [
+   "Preise",
+   4074
+  ],
+  [
+   "Blick",
+   4136
+  ],
+  [
+   "Buchungsportale",
+   4146
+  ],
+  [
+   "Spacebase",
+   4168
+  ],
+  [
+   "Seatsmatch",
+   4183
+  ],
+  [
+   "Dort",
+   4219
+  ],
+  [
+   "Wien",
+   4249
+  ],
+  [
+   "Personen",
+   4263
+  ],
+  [
+   "Bezirk",
+   4288
+  ],
+  [
+   "B",
+   4299
+  ],
+  [
+   "Nähe Hauptbahnhof",
+   4302
+  ],
+  [
+   "Innere Stadt",
+   4325
+  ],
+  [
+   "Buchung",
+   4368
+  ],
+  [
+   "Wenn",
+   4387
+  ],
+  [
+   "Fokus",
+   4413
+  ],
+  [
+   "Kundentermin",
+   4442
+  ],
+  [
+   "Workshop",
+   4475
+  ],
+  [
+   "Erreichbarkeit",
+   4495
+  ],
+  [
+   "B",
+   4514
+  ],
+  [
+   "Nähe Hauptbahnhof",
+   4517
+  ],
+  [
+   "U-Bahn",
+   4535
+  ],
+  [
+   "Auswahl",
+   4563
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

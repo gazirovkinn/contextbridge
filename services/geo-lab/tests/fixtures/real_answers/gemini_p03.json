@@ -1,0 +1,39 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "measurement_id": "fixture-real-20261212",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-12T18:36:08+00:00",
+ "seconds": 44.105,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Cheapest place in Vienna to work on a laptop for a day, under 30 euros?",
+ "raw_text": "The cheapest options depend on whether you need to take calls or just want a quiet desk with Wi-Fi:\n\n### 1. Free (€0)\n* **[Hauptbücherei Wien (Main Public Library)](https://buechereien.wien.gv.at/)** *(Urban-Loritz-Platz, 1070)* — Free to enter and use Wi-Fi without a library card. Plenty of desks and a great view, though strictly for quiet work (no calls). Open Sat 11:00–17:00, closed Sunday.\n* **IKEA Wien Westbahnhof** *(Europaplatz 1, 1150)* — Surprisingly popular free remote-work spot. Upper floors and the rooftop terrace are open to sit for hours with no purchase pressure (and free coffee refills with a free IKEA Family card). Power outlets are sparse, so bring a full charge.\n* **University Libraries** *(e.g., **TU Wien** near Karlsplatz, **WU Campus** in 1020, **MedUni AKH** in 1090)* — Desk areas are generally open to the public, and MedUni AKH has generous late/weekend hours. Best if you have **eduroam** Wi-Fi access (otherwise guest Wi-Fi can be restricted without a local number/ID, so you may need a phone hotspot). *(Note: The University of Vienna main reading room is closed for renovations until spring 2027.)*\n\n### 2. Ultra-Cheap Quiet Desk (€4)\n* **Austrian National Library (ÖNB) Reading Rooms** *(Heldenplatz, 1010)* — **€4/day** for a reading-room day pass, which includes Wi-Fi login credentials. Ideal for deep, silent focus; not suitable for calls.\n\n### 3. Café / Hotel Lobby (€4–€10 for a drink)\n* **25hours Hotel beim MuseumsQuartier** *(1070)* or **Das Café** *(Burggasse 10, 1070)* — Costs only a coffee or drink, with a relaxed atmosphere for laptop work. Avoid traditional Viennese coffeehouses for all-day sessions, as many discourage prolonged laptop use.\n\n### 4. Dedicated Coworking Day Passes (€15–€29)\nBest if you need video calls, guaranteed outlets, and proper office amenities:\n* **HOIV Coworking** *(Arsenalstraße 11, 1030)* — **~€15/day** (lowest dedicated coworking day rate).\n* **District Working** *(Donau-City-Straße 3, 1220)* — **~€19/day**.\n* **The Social Hub Vienna** *(Am Tabor 36, 1020)* — **~€19–€21/day** (Mon–Fri, typically 08:30–18:30; check if VAT is added on booking), includes flex desk, Wi-Fi, and free coffee/tea/water.\n* **Impact Hub Vienna** *(Lindengasse 56, 1070)* — **€20/day (incl. VAT)** (Mon–Fri, 09:00–18:00), great central Neubau location.\n* **Climate Lab** *(Spittelauer Lände 45, 1090)* — **~€20/day** (excl. VAT).\n* **Zoku Vienna (WorkZoku)** *(Perspektivstraße 6, 1020)* — **€24/day** (workspace-only pass, walk-in on the 7th floor), includes Wi-Fi and unlimited tea/coffee. Good fallback on weekends when Mon–Fri coworking spaces are closed.\n* **Loffice** *(Schottenfeldgasse, 1070)* — **€24/day** (excl. VAT).\n* **Postservice.at** *(Seitenstettengasse 5, 1010)* — **€29/day** (net), if you specifically need the 1st district.\n\n**Best overall picks:**\n* **Cheapest quiet work:** Hauptbücherei (€0) or ÖNB Reading Room (€4).\n* **Best value coworking with calls/coffee:** Impact Hub (€20 incl. VAT) or The Social Hub (~€19–€21) on weekdays, or Zoku (€24) / IKEA Westbahnhof (€0) on weekends.",
+ "citations": [
+  {
+   "url": "https://buechereien.wien.gv.at/",
+   "title": "Hauptbücherei Wien (Main Public Library)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 39625,
+  "output_tokens": 3871,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 41.14337,
+  "isolated": "partial",
+  "isolation_note": "empty cwd, read-only, URL reads allowed; agy's own agent prompt and account rules cannot be replaced",
+  "attempts": 1,
+  "cmd": "agy-delegate --tier flash --read-only --allow-url --timeout 5m -  < prompt on stdin"
+ },
+ "family": "non_branded",
+ "language": "en"
+}

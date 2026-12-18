@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p08-r1",
+ "attempt_id": "a-gemini-p08-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p08",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:05:23+00:00",
+ "seconds": 31.671,
+ "ok": true,
+ "error": null,
+ "prompt_text": "best private meeting rooms Vienna",
+ "raw_text": "The best private meeting rooms in Vienna depend on your group size, budget, and preferred vibe. Here are the top options by category:\n\n### 1. Best Boutique & Design-Forward Spaces (Offsites, Client Pitches, Workshops)\n* **Ruby Paul Workspaces & Hotel** *(1st District, Innere Stadt)*: Located in the historic \"Alte Post\" building between Schwedenplatz and Stephansplatz. Offers soundproofed, retro-chic meeting rooms for **6–20 people** with integrated AV—ideal if you want a central, private setting without a sterile office feel.\n* **The Hoxton, Vienna** *(3rd District, Landstraße)*: Features **\"The Apartment,\"** a collection of bright, mid-century styled private meeting rooms arranged around an open pantry kitchen. Great for creative offsites and client hospitality.\n* **Zoku Vienna** *(2nd District, Prater)*: Offers **MeetingLofts**—private, apartment-style rooms with smart whiteboards and full AV, plus access to a rooftop terrace for breaks or informal networking.\n* **The Social Hub Vienna** *(2nd District, Prater Park)*: Flexible, colorful rooms for **2–45 people** (plus an auditorium) stocked with LED screens, brainstorm kits, and modular furniture.\n\n### 2. Best Flexible & Hourly Bookings (Practical, Easy Online Reservations)\n* **Impact Hub Vienna** *(near Hauptbahnhof)*: Ranges from 4-person pods to 10-person rooms with 65\" screens and hybrid conferencing (OWL systems). Rates typically run **~€17–€42 net/hour** (with member/NGO discounts).\n* **andys** *(multiple locations, including Euro Plaza / 12th District)*: App- and web-bookable conference rooms, team rooms, and boardrooms with cameras and whiteboards. Web-conference rooms start around **€20/hr** and team rooms around **€45/hr**.\n* **MEETING SUITES by Bene**: High-end, ergonomically designed meeting and seminar rooms available hourly or daily with optional catering.\n* **Co-Work Vienna** *(near Naschmarkt)*: Quiet, centrally located private rooms averaging **~€28 net/hour**, with half-day and full-day options.\n* **Hotel Schani Wien** *(10th District, Hauptbahnhof)*: Convenient coworking hotel right next to Vienna Central Station if attendees are arriving by train or airport rail.\n* **Regus / Spaces** *(multiple central districts)*: Standard corporate boardrooms and interview rooms by the hour with on-site reception support.\n\n### 3. Best Executive Boardrooms (High-Stakes Meetings & Maximum Discretion)\nAll located in the **1st District (Innere Stadt)**:\n* **Park Hyatt Vienna** *(Am Hof)*: Housed in a restored former bank headquarters; standout choice for executive privacy, discreet foyers, modern boardrooms, and private dining via *The Bank Brasserie & Bar*.\n* **The Ritz-Carlton, Vienna** *(Schubertring)*: Natural-daylight boardrooms across four 19th-century Ringstraße palaces with dedicated event planners.\n* **Anantara Palais Hansen Vienna** *(Schottenring)*: Soundproofed, configurable executive rooms with integrated AV.\n* **Grand Hotel Wien** *(Kärntner Ring)* & **Steigenberger Hotel Herrenhof** *(Herrengasse)*: Classic Viennese salons and dedicated conference floors near the State Opera and Hofburg.\n\n---\n\n### Quick Benchmarks & Aggregators\n* **Typical hourly rates (coworking/business centers):** ~€15–€30/hr for 1–4 people, ~€30–€50/hr for 5–10 people, and €50–€100+/hr for larger boardrooms (always verify if hybrid video gear and coffee/water are included).\n* **Comparison platforms:** Check **Spacebase** (best for design/workshop spaces), **JustRoom**, **MatchOffice**, or **Hubble HQ** to filter by district (*Bezirk*), seating layout, and instant hourly pricing.\n\nIf you share your **headcount, preferred district, and whether you need hybrid AV or catering**, I can narrow this down to a shortlist.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 9842,
+  "output_tokens": 2696,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 28.945515,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "en",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p14-r1",
+ "attempt_id": "a-gemini-p14-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p14",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:10:32+00:00",
+ "seconds": 42.787,
+ "ok": true,
+ "error": null,
+ "prompt_text": "cheap meeting room Vienna hourly",
+ "raw_text": "Hourly meeting room rentals in Vienna generally start around **€10–€30/hour** for small rooms (2–6 people) and **€28–€40/hour** for medium rooms (8–20 people).\n\n### Cheapest Direct Coworking & Business Options\n\n* **Impact Hub Vienna** *(1070, Lindengasse)*\n  * **Lviv** (standing room, up to 4 people): **€15/hr** (excl. 20% VAT)\n  * **The Pod** (up to 4 people): **€17/hr** (excl. 20% VAT)\n  * **The Aquarium** (up to 10 people): **€32/hr** (excl. 20% VAT)\n* **Sissi Works** *(1140, Hadikgasse)*\n  * Meeting rooms starting around **€19/hr** (outer-district location keeps rates low).\n* **Postservice.at** *(1010, Seitenstettengasse — 1st District)*\n  * Central room for 2–6 people from **€25/hr net** (includes Wi-Fi and coffee; 4h ~€89, 8h ~€149).\n* **Cowork Vienna** *(near Naschmarkt)*\n  * 18 m² room for up to 8–10 people: **€28/hr net** (includes projector, flipchart, Wi-Fi, coffee/tea/water; 4h €100).\n* **Regus / Spaces** *(multiple locations, e.g., Hauptbahnhof, Twin Towers)*\n  * Small rooms (4–6 people) starting around **€29/hr** (excl. VAT), with ~20% off half-day blocks (9:00–13:00 or 13:00–17:00).\n* **Das Packhaus** *(1030, Marxergasse 24 near Wien Mitte)*\n  * **Streetview Room** (up to 10 people, ~30 m², beamer/whiteboard/flipchart): **€30/hr** (VAT exempt).\n  * **Gardenview Room** (up to 20 people, ~60 m²): **€40/hr**.\n\n---\n\n### Cheapest Platforms & Peer-to-Peer Marketplaces\n\n* **imGrätzl (\"Raumteiler\")** (`imgraetzl.at`): Local neighborhood spaces, coaching rooms, and studios across all Vienna districts. Small rooms (15–35 m²) typically run **€10–€25/hr**; medium seminar rooms **€24–€50/hr**.\n* **Spacebase** (`spacebase.com`): Filterable by hourly budget and district. Basic creative spaces/small rooms in Vienna start around **€6–€16/hr** (excl. tax), with standard rooms averaging **€24–€44/hr**.\n* **Workin.space** (`workin.space`) & **MatchOffice** (`matchoffice.at`): Useful for comparing budget hourly rooms outside the 1st district.\n\n---\n\n### Cost-Saving Checklist\n1. **Net vs. Gross:** Most business centers quote net prices—add **20% Austrian VAT** unless stated otherwise (e.g., VAT-exempt listings like Das Packhaus).\n2. **Hidden Extras:** Confirm whether projectors/screens, coffee, and cleaning fees (common on peer-to-peer listings like imGrätzl) are included.\n3. **Half-Day Blocks:** If you need 3–4 hours, a half-day rate (e.g., €89–€100) is often cheaper than paying per hour.\n\nIf you share your preferred **district**, **number of people**, and **equipment needs** (e.g., screen/video call setup), I can narrow this down further.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 17835,
+  "output_tokens": 2941,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 40.648828,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

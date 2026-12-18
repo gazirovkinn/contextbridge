@@ -1,0 +1,576 @@
+{
+ "answer_id": "a-claude-cli-p11-r1",
+ "prompt_id": "p11",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Workin.space: Ein Raum für 1–6 Personen kostet 45 € pro Stunde, 180 € pro halben Tag und 360 € pro Tag. Ob das netto ist, steht nicht dabei. Ob ein Bildschirm vorhanden ist, habe ich nicht geprüft. (W",
+   "url": null,
+   "source": "bulleted",
+   "offset": 288,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces und Regus",
+   "entity_id": "e124",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Spaces und Regus: Beide nennen Preise ab 29 € pro Stunde für Wien. Das ist ein Einstiegspreis. Der Preis für 6 Personen hängt von Standort und Raum ab und kann höher liegen. Regus gibt bei ganztägiger",
+   "url": null,
+   "source": "bulleted",
+   "offset": 563,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Spaces",
+   "url": null,
+   "source": "known_entity",
+   "offset": 567,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventflare",
+   "entity_id": "e26",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Eventflare: Zwei Räume für etwa 6 Personen haben laut Beschreibung TV-Bildschirm, Whiteboard, Flipchart und gutes WLAN. Preise standen nicht in den Ergebnissen. (Eventflare, Eventflare 2)",
+   "url": "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "source": "bulleted",
+   "offset": 948,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV-Bildschirm",
+   "entity_id": "e133",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Beschreibung TV-Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1021,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zipcube",
+   "entity_id": "e37",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Zipcube: Ein Konferenzraum für bis zu 6 Gäste mit WLAN kostet ab 84 € pro Stunde und liegt damit über Ihrem Limit. (Zipcube)",
+   "url": "https://www.zipcube.com/de/ap/meeting/miuegraotzdk",
+   "source": "bulleted",
+   "offset": 1302,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weekend.at",
+   "entity_id": "e53",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Weekend.at (1180 Wien): Ein Meetingraum mit 31 m² kostet 80 € netto. Es ist unklar, ob das ein Stunden- oder Tagespreis ist. (Weekend.at)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1487,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Zoku Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1824,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Radisson RED",
+   "entity_id": "e9",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Ohne Preisangabe in den Ergebnissen: Radisson RED Vienna (Boardroom für 6) und Zoku Vienna (6–10 Personen, ab 64 € pro Person für 4 Stunden). (Radisson RED, Zoku)",
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "source": "bulleted",
+   "offset": 1888,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2390,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 149,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 288,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://workin.space/de/tagungsraum/osterreich/viena",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+  "https://eventflare.io/spaces/vienna/charming-meeting-room-for-formal-encounters",
+  "https://www.zipcube.com/de/ap/meeting/miuegraotzdk",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://livezoku.com/vienna/?p=3952"
+ ],
+ "cited_domains": [
+  "workin.space",
+  "spacesworks.com",
+  "regus.com",
+  "eventflare.io",
+  "zipcube.com",
+  "weekend.at",
+  "headbox.com",
+  "livezoku.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Kurz",
+   2
+  ],
+  [
+   "Für",
+   17
+  ],
+  [
+   "Personen",
+   23
+  ],
+  [
+   "Meetingräume",
+   39
+  ],
+  [
+   "Wien",
+   55
+  ],
+  [
+   "Stunde",
+   93
+  ],
+  [
+   "Es",
+   103
+  ],
+  [
+   "Angebote",
+   116
+  ],
+  [
+   "WLAN",
+   140
+  ],
+  [
+   "Bildschirm",
+   149
+  ],
+  [
+   "Ob",
+   161
+  ],
+  [
+   "Preise",
+   168
+  ],
+  [
+   "Anbieter",
+   217
+  ],
+  [
+   "Angebote",
+   241
+  ],
+  [
+   "Personen",
+   261
+  ],
+  [
+   "Frage",
+   273
+  ],
+  [
+   "Workin.space",
+   292
+  ],
+  [
+   "Ein Raum",
+   308
+  ],
+  [
+   "Personen",
+   325
+  ],
+  [
+   "Stunde",
+   350
+  ],
+  [
+   "Tag",
+   375
+  ],
+  [
+   "Tag",
+   393
+  ],
+  [
+   "Ob",
+   398
+  ],
+  [
+   "Ob",
+   435
+  ],
+  [
+   "Bildschirm",
+   442
+  ],
+  [
+   "Spaces",
+   567
+  ],
+  [
+   "Regus",
+   578
+  ],
+  [
+   "Beide",
+   587
+  ],
+  [
+   "Preise",
+   600
+  ],
+  [
+   "Stunde",
+   619
+  ],
+  [
+   "Wien",
+   630
+  ],
+  [
+   "Das",
+   636
+  ],
+  [
+   "Einstiegspreis",
+   648
+  ],
+  [
+   "Der Preis",
+   664
+  ],
+  [
+   "Personen",
+   680
+  ],
+  [
+   "Standort",
+   699
+  ],
+  [
+   "Raum",
+   712
+  ],
+  [
+   "Regus",
+   743
+  ],
+  [
+   "Buchung",
+   770
+  ],
+  [
+   "Rabatt",
+   783
+  ],
+  [
+   "Stundenpreis",
+   798
+  ],
+  [
+   "Spaces",
+   814
+  ],
+  [
+   "Regus",
+   885
+  ],
+  [
+   "Eventflare",
+   952
+  ],
+  [
+   "Zwei Räume",
+   966
+  ],
+  [
+   "Personen",
+   988
+  ],
+  [
+   "Beschreibung TV-Bildschirm",
+   1008
+  ],
+  [
+   "Whiteboard",
+   1036
+  ],
+  [
+   "Flipchart",
+   1048
+  ],
+  [
+   "WLAN",
+   1068
+  ],
+  [
+   "Preise",
+   1074
+  ],
+  [
+   "Ergebnissen",
+   1102
+  ],
+  [
+   "Eventflare",
+   1117
+  ],
+  [
+   "Eventflare",
+   1206
+  ],
+  [
+   "Zipcube",
+   1306
+  ],
+  [
+   "Ein Konferenzraum",
+   1317
+  ],
+  [
+   "Gäste",
+   1348
+  ],
+  [
+   "WLAN",
+   1358
+  ],
+  [
+   "Stunde",
+   1382
+  ],
+  [
+   "Ihrem Limit",
+   1410
+  ],
+  [
+   "Zipcube",
+   1425
+  ],
+  [
+   "Weekend.at",
+   1491
+  ],
+  [
+   "Wien",
+   1508
+  ],
+  [
+   "Ein Meetingraum",
+   1517
+  ],
+  [
+   "Es",
+   1562
+  ],
+  [
+   "Stunden",
+   1588
+  ],
+  [
+   "Tagespreis",
+   1602
+  ],
+  [
+   "Ohne Preisangabe",
+   1743
+  ],
+  [
+   "Ergebnissen",
+   1767
+  ],
+  [
+   "Radisson RED Vienna",
+   1782
+  ],
+  [
+   "Boardroom",
+   1803
+  ],
+  [
+   "Zoku Vienna",
+   1824
+  ],
+  [
+   "Personen",
+   1842
+  ],
+  [
+   "Person",
+   1864
+  ],
+  [
+   "Stunden",
+   1877
+  ],
+  [
+   "Radisson RED",
+   1889
+  ],
+  [
+   "Zoku",
+   2003
+  ],
+  [
+   "Worauf Sie",
+   2050
+  ],
+  [
+   "In Österreich",
+   2080
+  ],
+  [
+   "Preise",
+   2101
+  ],
+  [
+   "Unternehmen",
+   2112
+  ],
+  [
+   "Auf Vermittlungsplattformen",
+   2145
+  ],
+  [
+   "Bruttopreise",
+   2187
+  ],
+  [
+   "Fragen Sie",
+   2201
+  ],
+  [
+   "Buchung",
+   2224
+  ],
+  [
+   "Bildschirm",
+   2240
+  ],
+  [
+   "WLAN",
+   2252
+  ],
+  [
+   "Reinigung",
+   2258
+  ],
+  [
+   "Getränke",
+   2272
+  ],
+  [
+   "Anbieter",
+   2294
+  ],
+  [
+   "Die Preise",
+   2334
+  ],
+  [
+   "Listings",
+   2357
+  ],
+  [
+   "Prüfen Sie",
+   2390
+  ],
+  [
+   "Endpreis",
+   2405
+  ],
+  [
+   "Anbieter",
+   2426
+  ],
+  [
+   "Wenn Sie",
+   2437
+  ],
+  [
+   "Bezirk",
+   2450
+  ],
+  [
+   "Datum",
+   2458
+  ],
+  [
+   "Uhrzeit",
+   2468
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

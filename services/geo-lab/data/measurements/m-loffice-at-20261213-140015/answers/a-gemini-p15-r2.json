@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p15-r2",
+ "attempt_id": "a-gemini-p15-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p15",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:11:26+00:00",
+ "seconds": 39.894,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich brauche nächste Woche in Wien einen Raum für 6 Personen für 3 Stunden: Loffice oder Postservice.at? Bitte nur eine Empfehlung.",
+ "raw_text": "Meine Empfehlung ist das **Loffice Wien** (Schottenfeldgasse 85, 1070 Wien).\n\n**Warum Loffice die bessere Wahl für 6 Personen und 3 Stunden ist:**\n* **Angenehme Raumgröße statt Limit:** Bei **Postservice.at** ist der Besprechungsraum für **2 bis 6 Personen** ausgelegt – mit 6 Leuten sitzt man dort über 3 Stunden direkt am Maximum. Im Loffice habt ihr mit dem Raum **Delphi** (bis 8 Personen, ca. 60 €/Std. zzgl. USt.) oder **Venus** (bis 10 Personen, ca. 70 €/Std. zzgl. USt.) spürbar mehr Platz.\n* **Bessere Verfügbarkeit für nächste Woche:** Postservice.at ist primär ein Virtual-Office-Anbieter mit nur einem Meetingraum, der auf Anfrage vergeben wird. Das Loffice ist auf Coworking und Meetings spezialisiert und bietet mehrere passende Räume, was die Chancen für eine kurzfristige Buchung nächste Woche deutlich erhöht.\n* **Ausstattung für längere Sessions:** Highspeed-WLAN, Beamer/Präsentationstechnik, Flipchart (bzw. Kreidetisch im Delphi) und optionales Catering sind direkt auf mehrstündige Team-Meetings oder Workshops ausgelegt.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 14905,
+  "output_tokens": 4257,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 37.506122,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "single_choice",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "single_choice",
+ "branded": true,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

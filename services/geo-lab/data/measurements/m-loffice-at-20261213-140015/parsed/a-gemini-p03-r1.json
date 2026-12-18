@@ -1,0 +1,779 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "prompt_id": "p03",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Ruby Workspaces",
+   "entity_id": "e21",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Ruby Workspaces – Ruby Paul *(1st District, Postgasse 8b)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 693,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Ruby Workspaces – Ruby Paul *(1st District, Postgasse 8b)*",
+   "url": null,
+   "source": "prose",
+   "offset": 733,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Ruby Workspaces – Ruby Paul *(1st District, Postgasse 8b)*",
+   "url": null,
+   "source": "prose",
+   "offset": 743,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Large TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 852,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Zoku Vienna *(2nd District / near Prater)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1023,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prater",
+   "entity_id": "e225",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Prater",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1063,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Work",
+   "entity_id": "e14",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Work Is Not A Job",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1156,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Cowork Vienna *(6th District / near Naschmarkt)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1439,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Large Meeting Room",
+   "entity_id": "e261",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Large Meeting Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1555,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LOFT1080",
+   "entity_id": "e170",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "LOFT1080 *(8th District, Josefstadt)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1937,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Josefstadt",
+   "entity_id": "e171",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "LOFT1080 *(8th District, Josefstadt)*",
+   "url": null,
+   "source": "prose",
+   "offset": 1968,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(7th District, Lindengasse & partner hubs)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2119,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(7th District, Lindengasse & partner hubs)*",
+   "url": null,
+   "source": "prose",
+   "offset": 2159,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Pod",
+   "entity_id": "e82",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "The Pod",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2225,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2253,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES by Bene",
+   "entity_id": "e22",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "MEETING SUITES by Bene *(4th District, Weyringergasse 30 / 1st & 22nd Districts)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2504,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES",
+   "entity_id": "e139",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "MEETING SUITES",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2508,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weyringergasse",
+   "entity_id": "e172",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "MEETING SUITES by Bene *(4th District, Weyringergasse 30 / 1st & 22nd Districts)*",
+   "url": null,
+   "source": "prose",
+   "offset": 2549,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Comparison portals: If you want to filter by district, exact group size, and hourly price, you can also search Spacebase or JustRoom and filter for *Screen/TV*, *WiFi*, and *Drinks/Catering*.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3272,
+   "alt_names": []
+  },
+  {
+   "name_raw": "JustRoom",
+   "entity_id": "e10",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Comparison portals: If you want to filter by district, exact group size, and hourly price, you can also search Spacebase or JustRoom and filter for *Screen/TV*, *WiFi*, and *Drinks/Catering*.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3289,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Included",
+   "entity_id": "e69",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "WiFi & Drinks Included",
+   "url": null,
+   "source": "known_entity",
+   "offset": 227,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Urania",
+   "entity_id": "e173",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "andys.cc *(multiple locations across Vienna, e.g., Stephansplatz, Urania, Messe, Belvedere, Naschmarkt, Euro Plaza)*",
+   "url": null,
+   "source": "prose",
+   "offset": 329,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Messe",
+   "entity_id": "e174",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "andys.cc *(multiple locations across Vienna, e.g., Stephansplatz, Urania, Messe, Belvedere, Naschmarkt, Euro Plaza)*",
+   "url": null,
+   "source": "prose",
+   "offset": 337,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Belvedere",
+   "entity_id": "e175",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "andys.cc *(multiple locations across Vienna, e.g., Stephansplatz, Urania, Messe, Belvedere, Naschmarkt, Euro Plaza)*",
+   "url": null,
+   "source": "prose",
+   "offset": 344,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "andys.cc *(multiple locations across Vienna, e.g., Stephansplatz, Urania, Messe, Belvedere, Naschmarkt, Euro Plaza)*",
+   "url": null,
+   "source": "prose",
+   "offset": 355,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Euro Plaza",
+   "entity_id": "e63",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "andys.cc *(multiple locations across Vienna, e.g., Stephansplatz, Urania, Messe, Belvedere, Naschmarkt, Euro Plaza)*",
+   "url": null,
+   "source": "prose",
+   "offset": 367,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 693,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Several",
+   0
+  ],
+  [
+   "Vienna",
+   72
+  ],
+  [
+   "WiFi",
+   150
+  ],
+  [
+   "Providers",
+   190
+  ],
+  [
+   "Screen",
+   205
+  ],
+  [
+   "WiFi & Drinks Included",
+   213
+  ],
+  [
+   "Base Booking",
+   243
+  ],
+  [
+   "Vienna",
+   300
+  ],
+  [
+   "Stephansplatz",
+   314
+  ],
+  [
+   "Urania",
+   329
+  ],
+  [
+   "Messe",
+   337
+  ],
+  [
+   "Belvedere",
+   344
+  ],
+  [
+   "Naschmarkt",
+   355
+  ],
+  [
+   "Euro Plaza",
+   367
+  ],
+  [
+   "Rooms",
+   386
+  ],
+  [
+   "Small",
+   395
+  ],
+  [
+   "Tech",
+   459
+  ],
+  [
+   "Presentation",
+   467
+  ],
+  [
+   "WiFi",
+   502
+  ],
+  [
+   "Drinks",
+   523
+  ],
+  [
+   "Coffee",
+   533
+  ],
+  [
+   "Rooms",
+   585
+  ],
+  [
+   "Ruby Workspaces",
+   697
+  ],
+  [
+   "Ruby Paul",
+   715
+  ],
+  [
+   "District",
+   733
+  ],
+  [
+   "Postgasse",
+   743
+  ],
+  [
+   "Rooms",
+   764
+  ],
+  [
+   "Soundproofed",
+   773
+  ],
+  [
+   "Tech",
+   838
+  ],
+  [
+   "Large TV",
+   846
+  ],
+  [
+   "WiFi",
+   892
+  ],
+  [
+   "Drinks",
+   904
+  ],
+  [
+   "Unlimited",
+   914
+  ],
+  [
+   "Zoku Vienna",
+   1027
+  ],
+  [
+   "District",
+   1047
+  ],
+  [
+   "Prater",
+   1063
+  ],
+  [
+   "Rooms",
+   1078
+  ],
+  [
+   "Small",
+   1087
+  ],
+  [
+   "MeetingLoft",
+   1118
+  ],
+  [
+   "Work Is Not A Job",
+   1156
+  ],
+  [
+   "Room",
+   1174
+  ],
+  [
+   "Tech",
+   1212
+  ],
+  [
+   "TV",
+   1224
+  ],
+  [
+   "HDMI",
+   1240
+  ],
+  [
+   "Airtame",
+   1258
+  ],
+  [
+   "WiFi",
+   1302
+  ],
+  [
+   "Drinks",
+   1314
+  ],
+  [
+   "Unlimited",
+   1324
+  ],
+  [
+   "Cowork Vienna",
+   1443
+  ],
+  [
+   "District",
+   1465
+  ],
+  [
+   "Naschmarkt",
+   1481
+  ],
+  [
+   "Rooms",
+   1500
+  ],
+  [
+   "Coaching Room",
+   1510
+  ],
+  [
+   "Large Meeting Room",
+   1555
+  ],
+  [
+   "Tech",
+   1610
+  ],
+  [
+   "The Coaching Room",
+   1618
+  ],
+  [
+   "Large Meeting Room",
+   1663
+  ],
+  [
+   "WiFi",
+   1747
+  ],
+  [
+   "Drinks",
+   1759
+  ],
+  [
+   "Filter",
+   1769
+  ],
+  [
+   "Providers",
+   1866
+  ],
+  [
+   "All-In",
+   1882
+  ],
+  [
+   "Packages",
+   1890
+  ],
+  [
+   "Water Included",
+   1902
+  ],
+  [
+   "Drink Flat-Rates",
+   1919
+  ],
+  [
+   "LOFT1080",
+   1941
+  ],
+  [
+   "District",
+   1958
+  ],
+  [
+   "Josefstadt",
+   1968
+  ],
+  [
+   "Offers",
+   1985
+  ],
+  [
+   "ALL IN",
+   1998
+  ],
+  [
+   "WiFi",
+   2046
+  ],
+  [
+   "Impact Hub Vienna",
+   2123
+  ],
+  [
+   "District",
+   2149
+  ],
+  [
+   "Lindengasse",
+   2159
+  ],
+  [
+   "Rooms",
+   2194
+  ],
+  [
+   "Small",
+   2203
+  ],
+  [
+   "The Pod",
+   2225
+  ],
+  [
+   "The Aquarium",
+   2253
+  ],
+  [
+   "The Lounge",
+   2291
+  ],
+  [
+   "Tech & Drinks",
+   2328
+  ],
+  [
+   "Large",
+   2345
+  ],
+  [
+   "WiFi",
+   2400
+  ],
+  [
+   "MEETING SUITES",
+   2508
+  ],
+  [
+   "Bene",
+   2526
+  ],
+  [
+   "District",
+   2539
+  ],
+  [
+   "Weyringergasse",
+   2549
+  ],
+  [
+   "Districts",
+   2580
+  ],
+  [
+   "Rooms",
+   2598
+  ],
+  [
+   "Includes",
+   2607
+  ],
+  [
+   "Think Tanks",
+   2632
+  ],
+  [
+   "Tech & Drinks",
+   2685
+  ],
+  [
+   "Large",
+   2702
+  ],
+  [
+   "K",
+   2709
+  ],
+  [
+   "WiFi",
+   2745
+  ],
+  [
+   "Quick Booking Tips",
+   2845
+  ],
+  [
+   "Hot",
+   2868
+  ],
+  [
+   "Most",
+   2891
+  ],
+  [
+   "Ruby Paul",
+   2935
+  ],
+  [
+   "Zoku",
+   2948
+  ],
+  [
+   "Cowork Vienna",
+   2960
+  ],
+  [
+   "If",
+   3023
+  ],
+  [
+   "LOFT1080",
+   3123
+  ],
+  [
+   "MEETING SUITES",
+   3137
+  ],
+  [
+   "Comparison",
+   3159
+  ],
+  [
+   "If",
+   3181
+  ],
+  [
+   "Spacebase",
+   3274
+  ],
+  [
+   "JustRoom",
+   3291
+  ],
+  [
+   "Screen",
+   3318
+  ],
+  [
+   "TV",
+   3325
+  ],
+  [
+   "WiFi",
+   3331
+  ],
+  [
+   "Drinks",
+   3343
+  ],
+  [
+   "Catering",
+   3350
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

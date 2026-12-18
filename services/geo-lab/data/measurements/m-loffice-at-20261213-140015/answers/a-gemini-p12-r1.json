@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p12-r1",
+ "attempt_id": "a-gemini-p12-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p12",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:09:07+00:00",
+ "seconds": 45.689,
+ "ok": true,
+ "error": null,
+ "prompt_text": "ruhiger Raum Wien 1 Stunde",
+ "raw_text": "Je nachdem, wofür Sie den Raum brauchen (und ob Sie ihn **sofort heute am Sonntag** suchen oder für einen Wochentag planen), kommen in Wien verschiedene Optionen infrage:\n\n---\n\n### 1. Leise arbeiten, lesen oder kurz runterkommen (auch heute am Sonntag offen)\n*Hinweis: In Lesesälen gilt Ruhepflicht – für Telefonate oder Videocalls nicht geeignet.*\n* **Österreichische Nationalbibliothek (ÖNB – Heldenplatz, 1010):** Mo–So 09:00–21:00 Uhr, sehr ruhige Lesesäle mit WLAN (Tageskarte ca. 3,50 €).\n* **MAK-Bibliothek (Stubenring, 1010):** Sonntags meist 10:00–18:00 Uhr geöffnet; kostenloser Zugang mit Gratis-Ticket von der Museumskassa.\n* **AKH-Lesesaal (Ebene 5, Leitstelle 5C, 1090):** Mo–So 09:00–21:30 Uhr, kostenlos (an Sonntagen oft gut besucht).\n\n---\n\n### 2. Ungestört telefonieren, Videocall oder eigenes Büro (1 Stunde)\nViele klassische Coworking-Spaces sind am Sonntag ohne Dauermitgliedschaft (24/7-Tarif) geschlossen. Für **unter der Woche** oder zum **Prüfen der heutigen Verfügbarkeit**:\n* **Stundenweise direkt buchbar:**\n  * **Spacebase** oder **imGrätzl (Raumteiler):** Online-Plattformen, auf denen Sie gezielt nach Datum, Bezirk und Stundenverfügbarkeit filtern können (vereinzelt auch am Wochenende buchbar).\n  * **Postservice.at** (1010, Seitenstettengasse): Kleiner Besprechungsraum ab ca. 25 €/Stunde (regulär unter der Woche).\n  * **Spaces / Regus** (z. B. Hauptbahnhof, Mariahilfer Straße, Innere Stadt): Stundenweise Meetingräume über App/Website buchbar (Verfügbarkeit am Sonntag standortabhängig – meist an Öffnungszeiten gebunden).\n* **Tagespass inkl. Telefonkabinen (Phone Booths):**\n  * **Ruby Paul** (1010), **Das Packhaus** (Wien Mitte) oder **Sissi Works** (1030) – lohnt sich meist ab 2–3 Stunden, wenn ein Tagespass günstiger ist als ein ganzer Meetingraum.\n* **Hotel-Workspaces (auch am Wochenende belebt, aber teils mit Rückzugsecken):**\n  * **The Social Hub** (1020) oder **Zoku Vienna** (1020) – am besten kurz vorab telefonisch klären, ob spontan ein ruhiger Meetingraum/Booth für 1 Stunde frei ist.\n\n---\n\n### 3. Komplette Privatsphäre / zum Ausruhen\n* **Tageszimmer über ByHours, Dayuse.at oder DayBreakHotels:** Viele Hotels (z. B. rund um Hauptbahnhof und Westbahnhof) bieten stundenweise Zimmer – allerdings beginnen die kürzesten Pakete in der Regel bei **3 Stunden** (z. B. bei ByHours).\n* **Flughafen Wien (Terminal 3):** **Zzzleepandgo**-Kabinen (kleine geschlossene Ruhe-/Schlafkabinen, flexibel nutzbar).\n\n---\n\nFalls ich gezielter suchen soll: **Wofür** brauchen Sie den Raum (Call/Meeting, ruhiges Arbeiten, Ausruhen/Privat), in **welchem Bezirk** und **für heute (Sonntag)** oder einen anderen Tag?",
+ "citations": [],
+ "usage": {
+  "input_tokens": 14100,
+  "output_tokens": 3347,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 43.502339,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "de",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

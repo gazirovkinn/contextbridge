@@ -1,0 +1,612 @@
+{
+ "answer_id": "a-claude-cli-p11-r2",
+ "prompt_id": "p11",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spaces: Räume sind ab 29 € pro Stunde buchbar. Der Preis hängt von Standort, Raumgröße, Teilnehmerzahl und Extras wie Hybridtechnik ab (Spaces Wien).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 313,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 396,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 426,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Am Kärntner Ring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 541,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworkingcafe",
+   "entity_id": "e30",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Coworkingcafe, Marxergasse (1030): Die Angebote liegen bei etwa 20 bis 35 € pro Stunde. Ein größerer Raum für 10 bis 20 Personen kostet ab 30 € pro Stunde (Coworkingcafe).",
+   "url": "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "source": "bulleted",
+   "offset": 726,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zoku Wien",
+   "entity_id": "e5",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Zoku Wien: Ein Raum für 6 bis 10 Personen kostet ab 64 € pro Person für 4 Stunden. Für 6 Personen wären das rund 384 €, deutlich mehr als bei den anderen Anbietern (Zoku).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1298,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Vergleichsportal Hubble",
+   "entity_id": "e125",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Vergleichsportal Hubble: Der Durchschnitt liegt bei etwa 60 $ pro Stunde, ohne Netto-Bezug und ohne Ausstattungsdetails (Hubble).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1515,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Hubble",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1643,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Bildschirm oder Hybridtechnik und teils auch Getränke sind manchmal Aufpreis-Extras.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1926,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 313,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+  "https://cdn.cpi-europe.com/uploads/production/5ce265bcd4a196176e2acbe9/fd945fd457126f6d9736d9dd9e57fbcb.pdf",
+  "https://livezoku.com/vienna/?p=3952",
+  "https://hubblehq.com/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "spacesworks.com",
+  "regus.com",
+  "coworkingcafe.com",
+  "cdn.cpi-europe.com",
+  "livezoku.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Kurz",
+   2
+  ],
+  [
+   "Ja",
+   17
+  ],
+  [
+   "Personen",
+   27
+  ],
+  [
+   "Wien",
+   47
+  ],
+  [
+   "Räume",
+   72
+  ],
+  [
+   "Stunde",
+   99
+  ],
+  [
+   "Ich",
+   107
+  ],
+  [
+   "Raum",
+   128
+  ],
+  [
+   "Preis",
+   151
+  ],
+  [
+   "Netto-Angabe",
+   158
+  ],
+  [
+   "Plätze",
+   174
+  ],
+  [
+   "Bildschirm",
+   182
+  ],
+  [
+   "WLAN",
+   197
+  ],
+  [
+   "Die Preise",
+   227
+  ],
+  [
+   "Preise",
+   254
+  ],
+  [
+   "Typische Preise",
+   265
+  ],
+  [
+   "Wien",
+   284
+  ],
+  [
+   "Anbieterseiten",
+   295
+  ],
+  [
+   "Spaces",
+   317
+  ],
+  [
+   "Räume",
+   327
+  ],
+  [
+   "Stunde",
+   350
+  ],
+  [
+   "Der Preis",
+   366
+  ],
+  [
+   "Standort",
+   386
+  ],
+  [
+   "Raumgröße",
+   396
+  ],
+  [
+   "Teilnehmerzahl",
+   407
+  ],
+  [
+   "Extras",
+   426
+  ],
+  [
+   "Hybridtechnik",
+   437
+  ],
+  [
+   "Spaces Wien",
+   456
+  ],
+  [
+   "Regus",
+   529
+  ],
+  [
+   "Am Kärntner Ring",
+   538
+  ],
+  [
+   "Konferenzräume",
+   567
+  ],
+  [
+   "Stunde",
+   594
+  ],
+  [
+   "Ganztagsbuchungen",
+   602
+  ],
+  [
+   "Regus",
+   630
+  ],
+  [
+   "Regus Wien",
+   657
+  ],
+  [
+   "Coworkingcafe",
+   730
+  ],
+  [
+   "Marxergasse",
+   745
+  ],
+  [
+   "Die Angebote",
+   767
+  ],
+  [
+   "Stunde",
+   812
+  ],
+  [
+   "Ein",
+   820
+  ],
+  [
+   "Raum",
+   833
+  ],
+  [
+   "Personen",
+   852
+  ],
+  [
+   "Stunde",
+   880
+  ],
+  [
+   "Coworkingcafe",
+   889
+  ],
+  [
+   "Wienerberg",
+   976
+  ],
+  [
+   "Ein Meetingraum",
+   990
+  ],
+  [
+   "Stunde",
+   1022
+  ],
+  [
+   "Ihrer Grenze",
+   1044
+  ],
+  [
+   "Die Räume",
+   1058
+  ],
+  [
+   "Bildschirme",
+   1074
+  ],
+  [
+   "WLAN",
+   1090
+  ],
+  [
+   "Netto-Angabe",
+   1116
+  ],
+  [
+   "Die Broschüre",
+   1139
+  ],
+  [
+   "Broschüre",
+   1176
+  ],
+  [
+   "Zoku Wien",
+   1302
+  ],
+  [
+   "Ein Raum",
+   1315
+  ],
+  [
+   "Personen",
+   1337
+  ],
+  [
+   "Person",
+   1365
+  ],
+  [
+   "Stunden",
+   1378
+  ],
+  [
+   "Für",
+   1387
+  ],
+  [
+   "Personen",
+   1393
+  ],
+  [
+   "Anbietern",
+   1458
+  ],
+  [
+   "Zoku",
+   1470
+  ],
+  [
+   "Vergleichsportal Hubble",
+   1519
+  ],
+  [
+   "Der Durchschnitt",
+   1546
+  ],
+  [
+   "Stunde",
+   1587
+  ],
+  [
+   "Netto-Bezug",
+   1600
+  ],
+  [
+   "Ausstattungsdetails",
+   1621
+  ],
+  [
+   "Hubble",
+   1643
+  ],
+  [
+   "Was Sie",
+   1699
+  ],
+  [
+   "Bei Business-Anbietern",
+   1728
+  ],
+  [
+   "Regus",
+   1755
+  ],
+  [
+   "Spaces",
+   1765
+  ],
+  [
+   "Preise",
+   1777
+  ],
+  [
+   "USt",
+   1815
+  ],
+  [
+   "Bei",
+   1820
+  ],
+  [
+   "Seiten",
+   1828
+  ],
+  [
+   "Bitte",
+   1893
+  ],
+  [
+   "Sie",
+   1906
+  ],
+  [
+   "Buchen",
+   1918
+  ],
+  [
+   "Bildschirm",
+   1928
+  ],
+  [
+   "Hybridtechnik",
+   1944
+  ],
+  [
+   "Getränke",
+   1973
+  ],
+  [
+   "Aufpreis-Extras",
+   1996
+  ],
+  [
+   "Die Preise",
+   2015
+  ],
+  [
+   "Lage",
+   2037
+  ],
+  [
+   "Tageszeit",
+   2046
+  ],
+  [
+   "Zentrale Standorte",
+   2060
+  ],
+  [
+   "Empfehlung",
+   2095
+  ],
+  [
+   "Filtern Sie",
+   2109
+  ],
+  [
+   "Spaces",
+   2125
+  ],
+  [
+   "Regus",
+   2136
+  ],
+  [
+   "Personen",
+   2149
+  ],
+  [
+   "Datum",
+   2159
+  ],
+  [
+   "Uhrzeit",
+   2169
+  ],
+  [
+   "Dort",
+   2178
+  ],
+  [
+   "Sie Ausstattung",
+   2189
+  ],
+  [
+   "Netto",
+   2209
+  ],
+  [
+   "Brutto-Preis",
+   2216
+  ],
+  [
+   "Ein Raum",
+   2237
+  ],
+  [
+   "Personen",
+   2252
+  ],
+  [
+   "Bildschirm",
+   2265
+  ],
+  [
+   "WLAN",
+   2280
+  ],
+  [
+   "Wien",
+   2295
+  ],
+  [
+   "Bereich",
+   2309
+  ],
+  [
+   "Stunde",
+   2348
+  ],
+  [
+   "Das",
+   2363
+  ],
+  [
+   "Einschätzung",
+   2377
+  ],
+  [
+   "Ab-Preisen",
+   2398
+  ],
+  [
+   "Angabe",
+   2430
+  ],
+  [
+   "Wenn Sie",
+   2439
+  ],
+  [
+   "Bezirk",
+   2452
+  ],
+  [
+   "Datum",
+   2460
+  ],
+  [
+   "Uhrzeit",
+   2470
+  ],
+  [
+   "Räumen",
+   2521
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

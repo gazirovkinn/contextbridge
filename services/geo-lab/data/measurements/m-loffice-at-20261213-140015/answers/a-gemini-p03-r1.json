@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p03-r1",
+ "attempt_id": "a-gemini-p03-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p03",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:02:24+00:00",
+ "seconds": 61.128,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Which providers in Vienna rent out small rooms for workshops or trainings with a screen, WiFi and drinks included?",
+ "raw_text": "Several coworking spaces, boutique venues, and serviced meeting hubs in Vienna rent out small workshop and training rooms with a presentation screen, WiFi, and drinks included.\n\n---\n\n### 1. Providers with Screen, WiFi & Drinks Included in the Base Booking\n\n* **andys.cc** *(multiple locations across Vienna, e.g., Stephansplatz, Urania, Messe, Belvedere, Naschmarkt, Euro Plaza)*\n  * **Rooms:** Small meeting and team rooms (from 4 up to 10–12 people).\n  * **Tech:** Presentation screen and high-speed WiFi included.\n  * **Drinks:** Coffee, tea, and water are included in the booking. Rooms can be booked online or via their app without a membership (hourly rates generally start around €45).\n* **Ruby Workspaces – Ruby Paul** *(1st District, Postgasse 8b)*\n  * **Rooms:** Soundproofed, light-filled small and medium meeting rooms.\n  * **Tech:** Large TV screens, whiteboards, and high-speed WiFi.\n  * **Drinks:** Unlimited barista-style coffee, specialty tea, water, and fresh fruit are included in meeting room bookings.\n* **Zoku Vienna** *(2nd District / near Prater)*\n  * **Rooms:** Small creative spaces such as *MeetingLoft* (28 m², 3–8 people) and *Work Is Not A Job Room* (18 m², up to 10 people).\n  * **Tech:** 55\" TV screen (with HDMI and wireless Airtame connectivity), flipcharts, and fast WiFi.\n  * **Drinks:** Unlimited coffee and tea are included directly in the meeting rooms (additional food/drink packages are optional).\n* **Cowork Vienna** *(6th District / near Naschmarkt)*\n  * **Rooms:** *Coaching Room* (~20 m², up to 4 people) and *Large Meeting Room* (~18 m², up to 8–10 people).\n  * **Tech:** The Coaching Room includes a screen, and the Large Meeting Room has a bright projector; both come with flipcharts and high-speed WiFi.\n  * **Drinks:** Filter coffee, tea, water, and a fruit basket are included in the room rental rate.\n\n---\n\n### 2. Providers with \"All-In\" Packages or Water Included + Drink Flat-Rates\n\n* **LOFT1080** *(8th District, Josefstadt)*\n  * Offers an **\"ALL IN\" package** where 55\"/65\" screens, sound, WiFi, snacks, and hot/cold drinks (coffee and tea) are included all day.\n* **Impact Hub Vienna** *(7th District, Lindengasse & partner hubs)*\n  * **Rooms:** Small spaces such as *The Pod* (up to 4 people), *The Aquarium* (up to 10 people), and *The Lounge* (up to 10 people).\n  * **Tech & Drinks:** Large displays (65\"–85\"), whiteboards/flipcharts, fast WiFi, and fresh water in the room are included; coffee, snacks, and catering can be added as a package.\n* **MEETING SUITES by Bene** *(4th District, Weyringergasse 30 / 1st & 22nd Districts)*\n  * **Rooms:** Includes small breakout \"Think Tanks\" alongside larger workshop suites.\n  * **Tech & Drinks:** Large 4K displays (64\"–98\") and high-speed WiFi; drinks are available via a coffee and soda flat-rate or bookable beverage trolleys.\n\n---\n\n### Quick Booking Tips\n* **Hot vs. cold drinks:** Most coworking providers (like *andys.cc*, *Ruby Paul*, *Zoku*, and *Cowork Vienna*) include **coffee, tea, and water** by default. If you specifically want soft drinks or juices included, look for flat-rate/all-in packages (e.g., *LOFT1080* or *MEETING SUITES*).\n* **Comparison portals:** If you want to filter by district, exact group size, and hourly price, you can also search **Spacebase** or **JustRoom** and filter for *Screen/TV*, *WiFi*, and *Drinks/Catering*.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 43093,
+  "output_tokens": 4698,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 58.17086,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

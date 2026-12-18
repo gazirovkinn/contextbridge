@@ -1,0 +1,672 @@
+{
+ "answer_id": "a-claude-cli-p17-r2",
+ "prompt_id": "p17",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "UID angeben",
+   "entity_id": "e146",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "UID angeben. Tragen Sie bei der Buchung oder im Kundenkonto Firmenname, Adresse und Ihre UID-Nummer ein, zum Beispiel ATU12345678. Tun Sie das vor der Buchung oder Zahlung, denn nachträgliche Rechnung",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1165,
+   "alt_names": []
+  },
+  {
+   "name_raw": "UID-Nummer",
+   "entity_id": "e147",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "UID angeben. Tragen Sie bei der Buchung oder im Kundenkonto Firmenname, Adresse und Ihre UID-Nummer ein, zum Beispiel ATU12345678. Tun Sie das vor der Buchung oder Zahlung, denn nachträgliche Rechnung",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1260,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Österreichische Vorschriften",
+   "entity_id": "e148",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Österreichische Vorschriften. Ab 400 € brutto muss die Rechnung den Namen und die Adresse des Empfängers enthalten. Ab 10.000 € brutto kommt die UID des Empfängers dazu. Sie können Ihre UID aber auch ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1534,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business Center",
+   "entity_id": "e269",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Business Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 249,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "WeWork",
+   "entity_id": "e56",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Beispiel WeWork",
+   "url": null,
+   "source": "known_entity",
+   "offset": 320,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "IWG",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Anbieter wählen. In Wien gibt es Coworking-Anbieter und Business Center mit stundenweise buchbaren Meetingräumen, zum Beispiel WeWork, Regus/IWG, Talent Garden, Impact Hub und Spaces. Daneben gibt es ",
+   "url": null,
+   "source": "prose",
+   "offset": 334,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Talent Garden",
+   "entity_id": "e15",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Anbieter wählen. In Wien gibt es Coworking-Anbieter und Business Center mit stundenweise buchbaren Meetingräumen, zum Beispiel WeWork, Regus/IWG, Talent Garden, Impact Hub und Spaces. Daneben gibt es ",
+   "url": null,
+   "source": "prose",
+   "offset": 339,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Impact Hub",
+   "entity_id": "e3",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Anbieter wählen. In Wien gibt es Coworking-Anbieter und Business Center mit stundenweise buchbaren Meetingräumen, zum Beispiel WeWork, Regus/IWG, Talent Garden, Impact Hub und Spaces. Daneben gibt es ",
+   "url": null,
+   "source": "prose",
+   "offset": 354,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 722,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 862,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 10,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1165,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Verfügbarkeit",
+   2
+  ],
+  [
+   "Nächster Dienstag",
+   26
+  ],
+  [
+   "Ich",
+   68
+  ],
+  [
+   "Live-Verfügbarkeit",
+   81
+  ],
+  [
+   "Sie",
+   110
+  ],
+  [
+   "Sie",
+   132
+  ],
+  [
+   "Anbieter",
+   143
+  ],
+  [
+   "So",
+   167
+  ],
+  [
+   "Sie",
+   176
+  ],
+  [
+   "Anbieter",
+   191
+  ],
+  [
+   "In Wien",
+   210
+  ],
+  [
+   "Coworking-Anbieter",
+   226
+  ],
+  [
+   "Business Center",
+   249
+  ],
+  [
+   "Meetingräumen",
+   292
+  ],
+  [
+   "Beispiel WeWork",
+   311
+  ],
+  [
+   "Regus",
+   328
+  ],
+  [
+   "IWG",
+   334
+  ],
+  [
+   "Talent Garden",
+   339
+  ],
+  [
+   "Impact Hub",
+   354
+  ],
+  [
+   "Spaces",
+   369
+  ],
+  [
+   "Daneben",
+   377
+  ],
+  [
+   "Marktplätze",
+   393
+  ],
+  [
+   "Appear Here",
+   409
+  ],
+  [
+   "Spacebring",
+   422
+  ],
+  [
+   "Hubs",
+   438
+  ],
+  [
+   "Suchen Sie",
+   444
+  ],
+  [
+   "Meetingraum",
+   461
+  ],
+  [
+   "Wien",
+   480
+  ],
+  [
+   "Filter",
+   492
+  ],
+  [
+   "Nehmen Sie Datum",
+   509
+  ],
+  [
+   "Dauer",
+   534
+  ],
+  [
+   "Stunden",
+   542
+  ],
+  [
+   "Beispiel",
+   555
+  ],
+  [
+   "Uhr",
+   570
+  ],
+  [
+   "Personen",
+   581
+  ],
+  [
+   "Achten Sie",
+   591
+  ],
+  [
+   "Raumgrößen",
+   606
+  ],
+  [
+   "Plätzen",
+   625
+  ],
+  [
+   "Auf Ausstattung",
+   667
+  ],
+  [
+   "Konditionen",
+   687
+  ],
+  [
+   "Wichtig",
+   709
+  ],
+  [
+   "Bildschirm",
+   722
+  ],
+  [
+   "Beamer",
+   738
+  ],
+  [
+   "Videokonferenz",
+   746
+  ],
+  [
+   "WLAN",
+   762
+  ],
+  [
+   "Catering",
+   768
+  ],
+  [
+   "Barrierefreiheit",
+   781
+  ],
+  [
+   "Viele Anbieter",
+   799
+  ],
+  [
+   "Mindestbuchungsdauern",
+   820
+  ],
+  [
+   "Stunden",
+   853
+  ],
+  [
+   "Prüfen Sie",
+   862
+  ],
+  [
+   "Stornobedingungen",
+   882
+  ],
+  [
+   "Bei",
+   906
+  ],
+  [
+   "Bedarf",
+   924
+  ],
+  [
+   "Das",
+   954
+  ],
+  [
+   "Dienstag",
+   977
+  ],
+  [
+   "Vorweihnachtszeit",
+   993
+  ],
+  [
+   "Räume",
+   1021
+  ],
+  [
+   "Die Online-Kalender",
+   1061
+  ],
+  [
+   "Rechnung",
+   1110
+  ],
+  [
+   "UID",
+   1123
+  ],
+  [
+   "Ja",
+   1130
+  ],
+  [
+   "Regel",
+   1149
+  ],
+  [
+   "UID",
+   1169
+  ],
+  [
+   "Tragen Sie",
+   1184
+  ],
+  [
+   "Buchung",
+   1203
+  ],
+  [
+   "Kundenkonto Firmenname",
+   1219
+  ],
+  [
+   "Adresse",
+   1243
+  ],
+  [
+   "Ihre",
+   1255
+  ],
+  [
+   "UID-Nummer",
+   1262
+  ],
+  [
+   "Beispiel ATU12345678",
+   1284
+  ],
+  [
+   "Tun Sie",
+   1306
+  ],
+  [
+   "Buchung",
+   1330
+  ],
+  [
+   "Zahlung",
+   1343
+  ],
+  [
+   "Rechnungskorrekturen",
+   1371
+  ],
+  [
+   "Wenn",
+   1413
+  ],
+  [
+   "Feld",
+   1426
+  ],
+  [
+   "Schreiben Sie",
+   1445
+  ],
+  [
+   "Anbieter",
+   1463
+  ],
+  [
+   "Sie",
+   1483
+  ],
+  [
+   "Rechnung",
+   1492
+  ],
+  [
+   "Ihre Firma",
+   1505
+  ],
+  [
+   "UID",
+   1520
+  ],
+  [
+   "Österreichische Vorschriften",
+   1538
+  ],
+  [
+   "Ab",
+   1570
+  ],
+  [
+   "Rechnung",
+   1595
+  ],
+  [
+   "Namen",
+   1608
+  ],
+  [
+   "Adresse",
+   1622
+  ],
+  [
+   "Empfängers",
+   1634
+  ],
+  [
+   "Ab",
+   1656
+  ],
+  [
+   "UID",
+   1685
+  ],
+  [
+   "Empfängers",
+   1693
+  ],
+  [
+   "Sie",
+   1710
+  ],
+  [
+   "Ihre UID",
+   1721
+  ],
+  [
+   "Beträgen",
+   1754
+  ],
+  [
+   "Für",
+   1772
+  ],
+  [
+   "Vorsteuerabzug",
+   1780
+  ],
+  [
+   "Rechnung",
+   1819
+  ],
+  [
+   "Umsatzsteuer",
+   1841
+  ],
+  [
+   "Firma",
+   1872
+  ],
+  [
+   "Die Raummiete",
+   1881
+  ],
+  [
+   "Grundstücksleistung",
+   1904
+  ],
+  [
+   "Deshalb",
+   1925
+  ],
+  [
+   "Anbieter",
+   1940
+  ],
+  [
+   "USt",
+   1973
+  ],
+  [
+   "Sie",
+   2001
+  ],
+  [
+   "UID",
+   2023
+  ],
+  [
+   "Ein Reverse-Charge-Vermerk",
+   2034
+  ],
+  [
+   "Fragen Sie",
+   2085
+  ],
+  [
+   "Zweifel Ihre Buchhaltung",
+   2099
+  ],
+  [
+   "Steuerberatung",
+   2129
+  ],
+  [
+   "Rechnung",
+   2149
+  ],
+  [
+   "Online-Zahlung",
+   2162
+  ],
+  [
+   "Bei Zahlung",
+   2180
+  ],
+  [
+   "Kreditkarte",
+   2196
+  ],
+  [
+   "Sie",
+   2217
+  ],
+  [
+   "Quittung",
+   2234
+  ],
+  [
+   "Fordern Sie",
+   2244
+  ],
+  [
+   "Rechnung",
+   2265
+  ],
+  [
+   "UID",
+   2278
+  ],
+  [
+   "Manche Anbieter",
+   2299
+  ],
+  [
+   "Zahlung",
+   2334
+  ],
+  [
+   "Rechnung",
+   2346
+  ],
+  [
+   "Wenn Sie",
+   2360
+  ],
+  [
+   "Ihren Stadtbezirk",
+   2373
+  ],
+  [
+   "Wunschstandort",
+   2396
+  ],
+  [
+   "Uhrzeit",
+   2416
+  ],
+  [
+   "Ihr Budget",
+   2428
+  ],
+  [
+   "Anbieter",
+   2466
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": false,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

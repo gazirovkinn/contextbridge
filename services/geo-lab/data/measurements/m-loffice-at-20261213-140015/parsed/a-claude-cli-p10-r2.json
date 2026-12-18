@@ -1,0 +1,310 @@
+{
+ "answer_id": "a-claude-cli-p10-r2",
+ "prompt_id": "p10",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Loffice's booking calendar",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "I couldn't confirm a room that seats 6 in Vienna. A Loffice booking page showed 6-seat rooms, but I couldn't tell whether that was the Vienna site. You can check Loffice's booking calendar.",
+   "url": "https://loffice.spaces.nexudus.com/en/bookings/search",
+   "source": "bulleted",
+   "offset": 150,
+   "alt_names": []
+  },
+  {
+   "name_raw": "It's at Schottenfeldgasse 85",
+   "entity_id": "e121",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "It's at Schottenfeldgasse 85, in the 7th district. OneCoworking lists meeting rooms from about €60/hour.",
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "source": "bulleted",
+   "offset": 179,
+   "alt_names": []
+  },
+  {
+   "name_raw": "OneCoworking lists",
+   "entity_id": "e122",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "It's at Schottenfeldgasse 85, in the 7th district. OneCoworking lists meeting rooms from about €60/hour.",
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "source": "bulleted",
+   "offset": 232,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking Cafe",
+   "entity_id": "e30",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Coworking Cafe says rooms can be booked by the hour.",
+   "url": "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "source": "bulleted",
+   "offset": 341,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "\"Cowork Vienna\"",
+   "url": null,
+   "source": "headings",
+   "offset": 728,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces Square One",
+   "entity_id": "e123",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Spaces Square One: €39/hour or €218/day, excluding VAT.",
+   "url": "https://workin.space/en/austria/vienna/spaces-vienna-spaces-square-one",
+   "source": "bulleted",
+   "offset": 1069,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces Icon Central Station",
+   "entity_id": "e36",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Spaces Icon Central Station: €49/hour or €274/day, excluding VAT.",
+   "url": "https://workin.space/en/austria/vienna/spaces-vienna-spaces-icon-central-station",
+   "source": "bulleted",
+   "offset": 1201,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Spaces",
+   "entity_id": "e2",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "The Spaces",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1485,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Central Station",
+   "entity_id": "e88",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Icon Central Station",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1532,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 150,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://www.onecoworking.com/de/venues/loffice-wien",
+  "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+  "https://loffice.spaces.nexudus.com/en/bookings/search",
+  "https://www.onecoworking.com/venues/co20-coworking-space-wien",
+  "https://workin.space/en/austria/vienna/spaces-vienna-spaces-square-one",
+  "https://workin.space/en/austria/vienna/spaces-vienna-spaces-icon-central-station"
+ ],
+ "cited_domains": [
+  "onecoworking.com",
+  "coworkingcafe.com",
+  "loffice.spaces.nexudus.com",
+  "workin.space"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "I",
+   45
+  ],
+  [
+   "Cowork Vienna",
+   80
+  ],
+  [
+   "I",
+   100
+  ],
+  [
+   "Loffice",
+   150
+  ],
+  [
+   "Loffice Vienna",
+   162
+  ],
+  [
+   "It",
+   181
+  ],
+  [
+   "Schottenfeldgasse",
+   189
+  ],
+  [
+   "OneCoworking",
+   233
+  ],
+  [
+   "Coworking Cafe",
+   344
+  ],
+  [
+   "I",
+   480
+  ],
+  [
+   "Vienna",
+   522
+  ],
+  [
+   "A Loffice",
+   530
+  ],
+  [
+   "I",
+   578
+  ],
+  [
+   "Vienna",
+   615
+  ],
+  [
+   "You",
+   628
+  ],
+  [
+   "Loffice",
+   643
+  ],
+  [
+   "Cowork Vienna",
+   731
+  ],
+  [
+   "The",
+   750
+  ],
+  [
+   "I",
+   768
+  ],
+  [
+   "ONE Coworking's CO20",
+   780
+  ],
+  [
+   "Karajangasse",
+   810
+  ],
+  [
+   "Its",
+   826
+  ],
+  [
+   "If",
+   946
+  ],
+  [
+   "I'll",
+   1015
+  ],
+  [
+   "Other",
+   1044
+  ],
+  [
+   "Spaces Square One",
+   1072
+  ],
+  [
+   "VAT",
+   1196
+  ],
+  [
+   "Spaces Icon Central Station",
+   1204
+  ],
+  [
+   "VAT",
+   1348
+  ],
+  [
+   "Which",
+   1356
+  ],
+  [
+   "If Loffice",
+   1374
+  ],
+  [
+   "CO20",
+   1472
+  ],
+  [
+   "The Spaces",
+   1485
+  ],
+  [
+   "Icon Central Station",
+   1532
+  ],
+  [
+   "Before",
+   1590
+  ],
+  [
+   "VAT",
+   1633
+  ],
+  [
+   "Prices",
+   1723
+  ],
+  [
+   "What",
+   1787
+  ],
+  [
+   "I",
+   1838
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

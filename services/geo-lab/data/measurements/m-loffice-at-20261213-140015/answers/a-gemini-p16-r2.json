@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p16-r2",
+ "attempt_id": "a-gemini-p16-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p16",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:12:41+00:00",
+ "seconds": 75.843,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a room for 6 people in Vienna for 3 hours next week: Loffice or myhive Ungargasse? Pick one.",
+ "raw_text": "Pick **myhive Ungargasse** (book the **Light** or **Urban** room).\n\n### Why myhive Ungargasse wins for next week\n- **Same price, much better setup:** Both **Light** and **Urban** start at **€70/hr net** (about **€210 net** for 3 hours)—the same hourly rate as Loffice's comparable *Venus* room (€70/hr net) and only €10/hr more than *Delphi* (€60/hr net)—while giving 6 people far more room (capacity up to 16) plus an **86-inch screen, built-in video conferencing, writable walls, flipchart, and A/C**.\n- **Full-day Welcome Desk for guests:** Listed business hours are **Mon–Fri 08:00–17:00** with a staffed Welcome Desk for guest reception and tech support, plus free access to the myhive Lounge, inner courtyard, and parking garage. By contrast, **Loffice** only staffs reception **Mon–Fri 09:00–13:00**, which is awkward if your 3-hour slot runs into the afternoon.\n- **Easier short-notice booking:** With next week starting tomorrow (Monday, Dec 14), third-party platforms like Spacebase list a 5-working-day notice requirement for Loffice, whereas you can go straight to myhive Ungargasse's onsite team to confirm a slot quickly.\n- **Easy transit:** Ungargasse 37 (1030 Vienna) is about a 5-minute walk from **U3 Rochusgasse**.\n\n### How to book\nContact myhive Ungargasse directly to lock in **Light** or **Urban** for your 3-hour slot:\n- **Email:** `ungargasse@myhive-offices.com`\n- **Phone:** `+43 1 3618500`\n\n*(Only pick **Loffice** at Schottenfeldgasse 85, 1070 instead if myhive is booked out, you specifically want a creative studio/chalkboard-table vibe in the 7th district, and you confirm your hours directly with `hello@loffice.at` / `+43 699 XXXXXXXX`.)*",
+ "citations": [],
+ "usage": {
+  "input_tokens": 28052,
+  "output_tokens": 7079,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 73.417717,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "single_choice",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "single_choice",
+ "branded": true,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

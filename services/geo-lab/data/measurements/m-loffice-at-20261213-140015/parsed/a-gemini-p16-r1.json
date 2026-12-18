@@ -1,0 +1,271 @@
+{
+ "answer_id": "a-gemini-p16-r1",
+ "prompt_id": "p16",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "LOFFICE Wien",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Pick LOFFICE Wien (Schottenfeldgasse 85, 1070).",
+   "url": null,
+   "source": "prose",
+   "offset": 5,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Delphi (up to 8 people, chalkboard table for brainstorming): €60/hr net (€180 excl. VAT for 3 hours).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 228,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Venus (up to 10 people, projector, Wi-Fi, flipchart): €70/hr net (€210 excl. VAT for 3 hours).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 342,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 748,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Light",
+   "entity_id": "e84",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "*(The only reason to switch to myhive Ungargasse—rooms Light or Urban, up to 16 people, from €70/hr net—is if you specifically need built-in video conferencing on an 86\" screen, a staffed Welcome Desk",
+   "url": null,
+   "source": "prose",
+   "offset": 1271,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Urban",
+   "entity_id": "e85",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "*(The only reason to switch to myhive Ungargasse—rooms Light or Urban, up to 16 people, from €70/hr net—is if you specifically need built-in video conferencing on an 86\" screen, a staffed Welcome Desk",
+   "url": null,
+   "source": "prose",
+   "offset": 1284,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Wien Mitte / Landstraße",
+   "entity_id": "e296",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "*(The only reason to switch to myhive Ungargasse—rooms Light or Urban, up to 16 people, from €70/hr net—is if you specifically need built-in video conferencing on an 86\" screen, a staffed Welcome Desk",
+   "url": null,
+   "source": "prose",
+   "offset": 1476,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Landstraße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1491,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Pick",
+   "url": null,
+   "source": "known_entity",
+   "offset": 0,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 228,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Pick",
+   0
+  ],
+  [
+   "LOFFICE Wien",
+   7
+  ],
+  [
+   "Schottenfeldgasse",
+   23
+  ],
+  [
+   "Why LOFFICE",
+   57
+  ],
+  [
+   "Right-sized",
+   111
+  ],
+  [
+   "Instead",
+   145
+  ],
+  [
+   "Delphi",
+   232
+  ],
+  [
+   "VAT",
+   322
+  ],
+  [
+   "Venus",
+   346
+  ],
+  [
+   "Wi-Fi",
+   383
+  ],
+  [
+   "VAT",
+   429
+  ],
+  [
+   "Built-in",
+   451
+  ],
+  [
+   "LOFFICE",
+   470
+  ],
+  [
+   "Easier",
+   594
+  ],
+  [
+   "For",
+   625
+  ],
+  [
+   "Spacebase",
+   748
+  ],
+  [
+   "Two",
+   871
+  ],
+  [
+   "LOFFICE",
+   913
+  ],
+  [
+   "Access",
+   926
+  ],
+  [
+   "Reception",
+   942
+  ],
+  [
+   "Mon",
+   970
+  ],
+  [
+   "Fri",
+   974
+  ],
+  [
+   "If",
+   993
+  ],
+  [
+   "Cancellation",
+   1083
+  ],
+  [
+   "Cancellations",
+   1099
+  ],
+  [
+   "The",
+   1214
+  ],
+  [
+   "Ungargasse",
+   1252
+  ],
+  [
+   "Light",
+   1273
+  ],
+  [
+   "Urban",
+   1286
+  ],
+  [
+   "Welcome Desk",
+   1416
+  ],
+  [
+   "Wien Mitte",
+   1478
+  ],
+  [
+   "Landstraße",
+   1491
+  ],
+  [
+   "CAT",
+   1520
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

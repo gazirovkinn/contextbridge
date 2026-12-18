@@ -1,0 +1,262 @@
+{
+ "answer_id": "a-claude-cli-p15-r1",
+ "prompt_id": "p15",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Meine Empfehlung",
+   "entity_id": "e55",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Meine Empfehlung",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "Meine Empfehlung: Loffice.",
+   "url": null,
+   "source": "mention",
+   "offset": 20,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Bei Postservice",
+   "url": null,
+   "source": "known_entity",
+   "offset": 186,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Passende Raumgröße",
+   "entity_id": "e142",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Passende Raumgröße: Es gibt einen „Mini Meeting Room\" mit 6 Plätzen und den Raum „Venus\" für bis zu 10 Personen. Mit 6 Personen hast du also Spielraum.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 239,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 327,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 5,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": null,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://www.onecoworking.com/de/venues/loffice-wien",
+  "https://loffice.spaces.nexudus.com/de/bookings/search",
+  "https://workin.space/de/coworking/osterreich/viena/wien/postservice-virtual-office-geschaeftadressen-und-buros"
+ ],
+ "cited_domains": [
+  "onecoworking.com",
+  "loffice.spaces.nexudus.com",
+  "workin.space"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Meine Empfehlung",
+   2
+  ],
+  [
+   "Loffice",
+   20
+  ],
+  [
+   "Online",
+   36
+  ],
+  [
+   "Loffice",
+   54
+  ],
+  [
+   "Buchungsportal",
+   70
+  ],
+  [
+   "Nexudus",
+   86
+  ],
+  [
+   "Verfügbarkeit",
+   110
+  ],
+  [
+   "Woche",
+   136
+  ],
+  [
+   "Bei Postservice",
+   182
+  ],
+  [
+   "Vergleichbares",
+   214
+  ],
+  [
+   "Passende Raumgröße",
+   243
+  ],
+  [
+   "Es",
+   265
+  ],
+  [
+   "Mini Meeting Room",
+   280
+  ],
+  [
+   "Plätzen",
+   305
+  ],
+  [
+   "Raum",
+   321
+  ],
+  [
+   "Venus",
+   327
+  ],
+  [
+   "Personen",
+   348
+  ],
+  [
+   "Mit",
+   358
+  ],
+  [
+   "Personen",
+   364
+  ],
+  [
+   "Spielraum",
+   386
+  ],
+  [
+   "Preis",
+   401
+  ],
+  [
+   "Drittanbieter",
+   410
+  ],
+  [
+   "Meetingräume",
+   431
+  ],
+  [
+   "Stunde",
+   461
+  ],
+  [
+   "Stunden",
+   491
+  ],
+  [
+   "Postservice",
+   500
+  ],
+  [
+   "Verzeichnis",
+   523
+  ],
+  [
+   "Stunde",
+   553
+  ],
+  [
+   "Beide Angaben",
+   578
+  ],
+  [
+   "Betreiber",
+   610
+  ],
+  [
+   "Der Raum",
+   621
+  ],
+  [
+   "Postservice",
+   634
+  ],
+  [
+   "Nebenangebot",
+   668
+  ],
+  [
+   "Virtual-Office-Geschäft",
+   685
+  ],
+  [
+   "Prüfe",
+   711
+  ],
+  [
+   "Buchung",
+   725
+  ],
+  [
+   "Preis",
+   747
+  ],
+  [
+   "Raums",
+   757
+  ],
+  [
+   "Der Preis",
+   779
+  ],
+  [
+   "Personen-Raum",
+   830
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

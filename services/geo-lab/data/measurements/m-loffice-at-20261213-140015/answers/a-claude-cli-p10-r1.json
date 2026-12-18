@@ -1,0 +1,106 @@
+{
+ "answer_id": "a-claude-cli-p10-r1",
+ "attempt_id": "a-claude-cli-p10-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p10",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:06:33+00:00",
+ "seconds": 15.778,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Loffice vs Cowork Vienna for a meeting room in Vienna for 6 people: which is better?",
+ "raw_text": "I can't say one is clearly better, because the searches didn't turn up enough comparable data. I also couldn't tell which \"Cowork Vienna\" you mean.\n\n**Loffice Vienna** (Schottenfeldgasse 85, 7th district)\n- A [OneCoworking listing](https://www.onecoworking.com/de/venues/loffice-wien) shows meeting rooms from **€60/hour**. It doesn't say how many people that rate covers, so check that a room fits 6.\n- Loffice's own Vienna page says rooms can be booked by the hour, but it gives no price.\n- One Loffice booking page showed 6-seat rooms, but it looks like the Budapest locations, so I wouldn't rely on it.\n\n**\"Cowork Vienna\"**\n- I found no venue by that exact name with a meeting room price or capacity. The nearest match is [Co-Work Vienna (Stiegengasse 11)](https://www.onecoworking.com/venues/co-work-vienna). It lists meeting rooms but shows no price or capacity. A €17/hour figure on that page is for a different address (Lindengasse), so it may not apply.\n- If you mean a different venue, tell me and I'll look again.\n\n**Other prices in Vienna, for comparison**\n- [Hubble](https://hubblehq.com/en-us/meeting-rooms/vienna) lists small rooms for 1–7 people at about $47/hour.\n- [Cowoly](https://www.onecoworking.com/venues/cowoly-coworking) lists rooms for 1–8 people from €40/hour.\n- [Spaces](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms) lists rooms from €29/hour.\n\nLoffice's €60/hour is above these small-room rates, so it isn't an obvious bargain. Price is only part of the choice, though.\n\n**How to decide**\n1. Ask both venues for the hourly rate for a room that seats 6 on your date.\n2. Ask what's included: screen or projector, whiteboard, coffee and water, and any cleaning fee.\n3. Pick the one that's closer to where your attendees are. Loffice is in the 7th district, near the Westbahnhof and Neubau.\n\nListing sites can be out of date, so confirm prices with the venues directly. If you tell me your date, budget and neighborhood, I can narrow this down.\n\nSources:\n- [OneCoworking – Loffice Wien](https://www.onecoworking.com/de/venues/loffice-wien)\n- [OneCoworking – Co-Work Vienna](https://www.onecoworking.com/venues/co-work-vienna)\n- [Hubble – Vienna meeting rooms](https://hubblehq.com/en-us/meeting-rooms/vienna)\n- [OneCoworking – Cowoly](https://www.onecoworking.com/venues/cowoly-coworking)\n- [Spaces – Vienna meeting rooms](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)",
+ "citations": [
+  {
+   "url": "https://www.onecoworking.com/de/venues/loffice-wien",
+   "title": "OneCoworking listing"
+  },
+  {
+   "url": "https://www.onecoworking.com/venues/co-work-vienna",
+   "title": "Co-Work Vienna (Stiegengasse 11)"
+  },
+  {
+   "url": "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "title": "Hubble"
+  },
+  {
+   "url": "https://www.onecoworking.com/venues/cowoly-coworking",
+   "title": "Cowoly"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6820,
+  "output_tokens": 1189,
+  "cost_usd": 0.0514519
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Loffice Vienna meeting room 6 people price",
+   "Cowork Vienna meeting room rental price capacity"
+  ],
+  "search_result_urls": [
+   "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "https://livezoku.com/vienna/?p=3606",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://www.office-hub.com/at/listings/6-person-private-office-7b-lassallestrasse-wien-1020-a0t3m00000WKOgFAAX",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://livezoku.com/vienna/meetingloft/",
+   "https://livezoku.com/vienna/?p=4159",
+   "https://loffice.spaces.nexudus.com/en/bookings/search",
+   "https://hubblehq.com/en-us/pass/office-space/10818/brains-and-bodies",
+   "https://www.alliancevirtualoffices.com/at/vienna-meeting-room",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.onecoworking.com/de/venues/loffice-wien",
+   "https://www.viennaairport.com/en/coworking/packages",
+   "https://www.onecoworking.com/venues/co20-coworking-space-wien",
+   "https://www.regus.com/offices/austria/vienna/coworking-space",
+   "https://www.regus.com/en/at/wien/vienna/coworking",
+   "https://www.onecoworking.com/venues/cowerk-wien",
+   "https://www.onecoworking.com/venues/coworkingloft-seminarloft-hauptbahnhof",
+   "https://www.regus.com/en/at/wien/coworking",
+   "https://www.onecoworking.com/venues/coworking-rochuspark",
+   "https://regus.com/en-gb/austria/vienna/coworking",
+   "https://www.onecoworking.com/venues/cowoly-coworking",
+   "https://www.onecoworking.com/venues/co-work-vienna",
+   "https://www.spacesworks.com/en/at/vienna/coworking"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "comparison",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "comparison",
+ "branded": true,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

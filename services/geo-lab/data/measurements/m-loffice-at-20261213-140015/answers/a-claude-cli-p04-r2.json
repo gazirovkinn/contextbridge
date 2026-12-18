@@ -1,0 +1,89 @@
+{
+ "answer_id": "a-claude-cli-p04-r2",
+ "attempt_id": "a-claude-cli-p04-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p04",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:21:11+00:00",
+ "seconds": 11.805,
+ "ok": true,
+ "error": null,
+ "prompt_text": "meeting room rental Vienna",
+ "raw_text": "Meeting rooms in Vienna, Austria usually cost about €25–35 per hour at the low end. Premium rooms go up to about €85 per hour.\n\n**Providers**\n- **Regus** charges from about €25 to €85 per hour. You can book from one hour up to a full week. Full-day bookings get about 30% off.\n- **Spaces** has Vienna rooms from about €29 per hour. One Kaisermühlen listing is €35 per hour. A full-day booking is about 30% cheaper than the hourly rate.\n- **Hubble** is a marketplace with several Vienna rooms. Its page gives $30–80 per hour, averaging about $60. It doesn't say which Vienna that covers, so treat those figures with caution.\n\n**Tips**\n- The search also returned pages for Vienna, Virginia (USA). Check that you're on the Austria page.\n- Prices change with location, room size and the day you book. Check the live price for your date and group size.\n- Book the full day if you need the room for more than a few hours. The discount usually makes it cheaper.\n\nIf you tell me the date, group size, district and budget, I can narrow this down.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Kaisermühlen](https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms)\n- [Hubble – Meeting Rooms in Vienna](https://hubblehq.com/en-us/meeting-rooms/vienna)\n- [Regus – Vienna, Virginia (US)](https://regus.com/en-us/austria/vienna/meeting-rooms)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+   "title": "Spaces – Kaisermühlen"
+  },
+  {
+   "url": "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "title": "Hubble – Meeting Rooms in Vienna"
+  },
+  {
+   "url": "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "title": "Regus – Vienna, Virginia (US)"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5025,
+  "output_tokens": 710,
+  "cost_usd": 0.0267154
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "meeting room rental Vienna hourly price"
+  ],
+  "search_result_urls": [
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.regus.com/en-gb/austria/meeting-rooms",
+   "https://old.regus.com/offices/united-states/virginia/vienna/meeting-rooms",
+   "https://spacesworks.com/en/at/meeting-rooms",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "answer_id": "a-claude-cli-p20-r1",
+ "attempt_id": "a-claude-cli-p20-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p20",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:13:29+00:00",
+ "seconds": 16.569,
+ "ok": true,
+ "error": null,
+ "prompt_text": "book workshop room Vienna",
+ "raw_text": "I can't book a room for you, but here are Vienna venues that rent workshop and meeting rooms. Availability and prices change, so check each listing.\n\n| Venue | Notes |\n|---|---|\n| [Spaces](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms) | Hourly rates from about €29, with half-day and full-day options. |\n| [Regus](https://www.regus.com/en/at/wien/vienna/meeting-rooms) | Rooms by the hour or day. Popular slots go fast. |\n| [Studio 1200](https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna) | 40 m² room with a garden in the 20th district. It's listed at about $286 per day. |\n| [Workshop Space Vienna](https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna) | 82 m² room for up to about 14 seated, with a whiteboard and TV, near the U6 metro. |\n| [Ruum Eventraum](https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna) | Boardroom for about 14, listed from around $110 per day. |\n| [Davinci Meeting Rooms](https://www.davincimeetingrooms.com/austria/vienna-coworking-space) | Hourly rooms from about $13/hr. |\n| [Hubble](https://hubblehq.com/meeting-rooms/vienna) | Marketplace listing a few Vienna rooms. |\n\nTo narrow this down, tell me:\n1. **Date and time**, or how many hours or days you need.\n2. **Group size.**\n3. **Budget**, and whether you want a particular district.\n4. **Needs**, such as a projector, whiteboards, catering or a flexible layout.\n\nWith those, I can suggest the best two or three options. I can also draft the inquiry email for you to send.\n\nSources:\n- [Spaces – Vienna meeting rooms](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Regus – Vienna meeting rooms](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Studio 1200](https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna)\n- [Workshop Space Vienna](https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna)\n- [Ruum Eventraum](https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna)\n- [Davinci Meeting Rooms](https://www.davincimeetingrooms.com/austria/vienna-coworking-space)\n- [Hubble](https://hubblehq.com/meeting-rooms/vienna)",
+ "citations": [
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus"
+  },
+  {
+   "url": "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "title": "Studio 1200"
+  },
+  {
+   "url": "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+   "title": "Workshop Space Vienna"
+  },
+  {
+   "url": "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna",
+   "title": "Ruum Eventraum"
+  },
+  {
+   "url": "https://www.davincimeetingrooms.com/austria/vienna-coworking-space",
+   "title": "Davinci Meeting Rooms"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "Hubble"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5356,
+  "output_tokens": 1412,
+  "cost_usd": 0.036191600000000004
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "workshop room rental Vienna book meeting space hourly"
+  ],
+  "search_result_urls": [
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://spacesworks.com/en/at/meeting-rooms",
+   "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://www.davincimeetingrooms.com/austria/vienna-coworking-space",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://liquidspace.com/US/VA/vienna/conference-rooms",
+   "https://liquidspace.com/AT/Vienna/vienna/training-room-rental"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i3",
+ "language": "en",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

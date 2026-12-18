@@ -1,0 +1,91 @@
+{
+ "answer_id": "a-claude-cli-p18-r2",
+ "attempt_id": "a-claude-cli-p18-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p18",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:12:52+00:00",
+ "seconds": 14.257,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Meetingraum Wien jetzt buchen",
+ "raw_text": "Ich kann selbst nichts buchen, aber hier sind Anbieter in Wien, bei denen du direkt online reservieren kannst:\n\n- **Regus:** Stundenweise, halbtags oder ganztags buchbar, ab ca. 29 €/Stunde. Laut Anbieter gibt es 18 Standorte in Wien, etwa nahe Hauptbahnhof und Flughafen. Ganztags-Buchungen sind laut Anbieter automatisch um 30 % reduziert.\n- **Spaces:** Ab ca. 29 €/Stunde. Der Preis hängt von Standort, Raumgröße, Personenzahl und Extras wie Catering oder Hybrid-Technik ab.\n- **Coworkingcafe:** Räume ab ca. 20 €/Stunde. Ein Raum im 1030 Wien kostet ab etwa 30 €/Stunde bzw. 280 €/Tag.\n- **Hubblehq:** Plattform mit wenigen Räumen. Die Preise liegen bei etwa 30–80 $/Stunde.\n- **Einzelinserat auf weekend.at:** 31 m² im 1180 Wien für 80 € netto, auch am Wochenende. Das ist ein Mietangebot pro Inserat und nicht ausdrücklich stundenweise.\n\nDie Preise stammen aus Suchergebnissen und können veraltet sein. Verfügbarkeit und aktuelle Preise solltest du direkt beim Anbieter prüfen.\n\nWenn du mir diese Angaben gibst, kann ich gezielter suchen:\n- Datum und Uhrzeit\n- Anzahl der Personen\n- Bezirk oder Lage (z. B. Innenstadt, Nähe Hauptbahnhof)\n- Ausstattung (Beamer, Videokonferenz, Catering)\n- Budget\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Coworkingcafe – Meeting rooms Austria](https://www.coworkingcafe.com/meeting-rooms/at/?Page=2)\n- [Hubblehq – Meeting Rooms in Vienna](https://hubblehq.com/meeting-rooms/vienna)\n- [weekend.at – Meetingraum 1180 Wien](https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "title": "Coworkingcafe – Meeting rooms Austria"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "Hubblehq – Meeting Rooms in Vienna"
+  },
+  {
+   "url": "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "title": "weekend.at – Meetingraum 1180 Wien"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5709,
+  "output_tokens": 1058,
+  "cost_usd": 0.03304940000000001
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Meetingraum mieten Wien stundenweise buchen"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+   "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls",
+   "https://www.spacesworks.com/en/at/schwarzlackenau/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

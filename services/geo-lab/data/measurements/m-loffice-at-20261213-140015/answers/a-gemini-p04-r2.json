@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p04-r2",
+ "attempt_id": "a-gemini-p04-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p04",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:21:28+00:00",
+ "seconds": 28.111,
+ "ok": true,
+ "error": null,
+ "prompt_text": "meeting room rental Vienna",
+ "raw_text": "Here is an overview of the main options for renting a meeting room in Vienna by the hour or day, grouped by style and use case:\n\n### 1. Online Comparison & Booking Platforms\nBest if you want to compare prices, capacities, seating layouts, and unique spaces across the city in one place:\n* **Spacebase** – Wide selection of corporate boardrooms, lofts, studios, and workshop spaces in Vienna, filterable by hourly/daily rate, capacity, layout (U-shape, theater, etc.), equipment, and catering.\n* **Peerspace** – Useful for unconventional or creative venues (e.g., lofts, rooftop spaces, studios) alongside standard meeting rooms.\n\n### 2. Corporate Business Centers\nBest for formal client pitches, interviews, or board meetings with reception support and predictable office infrastructure:\n* **Regus** – Multiple Vienna locations (including near major transit hubs like Wien Westbahnhof), with hourly/full-day rates, reception services, screens, whiteboards, and video conferencing.\n* **Spaces** – Sister brand to Regus with more design-forward interiors in central areas (e.g., Innere Stadt, Mariahilfer Straße, Schottenring, Landstraße, Hauptbahnhof, Favoriten).\n* **COLLECTION Business Center** – Located in the Goldenes Quartier (Innere Stadt), suited for executive meetings requiring a prestigious central address.\n* **MEETING SUITES by Bene** – Dedicated, high-end meeting and seminar suites for 2–50 people with integrated AV and catering options.\n\n### 3. Coworking & Creative Workshop Hubs\nBest for team offsites, brainstorming, workshops, and hybrid meetings:\n* **Impact Hub Vienna** (7th District, Lindengasse & partner labs) – Rooms for up to ~10 people (plus larger event floors up to 150) starting around €17–€42/hour, featuring screens, 360° hybrid meeting cameras (Meeting Owls), and sustainable catering options.\n* **Ruby Workspaces** (e.g., Ruby Paul at Schwedenplatz, 1st District) – Stylish, central rooms bookable by the hour or day for meetings, coaching, or team updates.\n* **Talent Garden Vienna** (9th District, Liechtensteinstraße) – Smaller rooms (2–6 people), modern workshop rooms (up to ~50 people), and a larger event space with streaming setup.\n* **Mindspace** & **andys.cc** – Central flexible workspaces with app/online booking, Wi-Fi, screens, and coffee facilities.\n* **Co-Work Vienna** (near Naschmarkt, 4th/5th District) – Smaller, quiet boutique rooms (e.g., 18 m² with roof terrace access) with transparent pricing (~€28/hour or €180/day including coffee, tea, fruit, and cleaning).\n\n---\n\nIf you'd like specific recommendations, let me know:\n1. **How many people** will attend (and preferred seating style, e.g., boardroom vs. workshop)?\n2. **Preferred district or transit hub** (e.g., 1st District, Hauptbahnhof, Westbahnhof, 7th District)?\n3. **Duration & approximate budget** (hourly vs. full day)?\n4. **Must-haves** (hybrid video conferencing, catering, flipcharts/whiteboards, wheelchair access)?",
+ "citations": [],
+ "usage": {
+  "input_tokens": 11875,
+  "output_tokens": 1468,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 25.658057,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "en",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

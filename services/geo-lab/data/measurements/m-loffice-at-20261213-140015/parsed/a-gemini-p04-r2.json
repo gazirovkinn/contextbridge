@@ -1,0 +1,536 @@
+{
+ "answer_id": "a-gemini-p04-r2",
+ "prompt_id": "p04",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spacebase – Wide selection of corporate boardrooms, lofts, studios, and workshop spaces in Vienna, filterable by hourly/daily rate, capacity, layout (U-shape, theater, etc.), equipment, and catering.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 287,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Peerspace",
+   "entity_id": "e189",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Peerspace – Useful for unconventional or creative venues (e.g., lofts, rooftop spaces, studios) alongside standard meeting rooms.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 493,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus – Multiple Vienna locations (including near major transit hubs like Wien Westbahnhof), with hourly/full-day rates, reception services, screens, whiteboards, and video conferencing.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 788,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Spaces – Sister brand to Regus with more design-forward interiors in central areas (e.g., Innere Stadt, Mariahilfer Straße, Schottenring, Landstraße, Hauptbahnhof, Favoriten).",
+   "url": null,
+   "source": "prose",
+   "offset": 1077,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Spaces – Sister brand to Regus with more design-forward interiors in central areas (e.g., Innere Stadt, Mariahilfer Straße, Schottenring, Landstraße, Hauptbahnhof, Favoriten).",
+   "url": null,
+   "source": "prose",
+   "offset": 1091,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schottenring",
+   "entity_id": "e64",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Spaces – Sister brand to Regus with more design-forward interiors in central areas (e.g., Innere Stadt, Mariahilfer Straße, Schottenring, Landstraße, Hauptbahnhof, Favoriten).",
+   "url": null,
+   "source": "prose",
+   "offset": 1111,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Landstraße",
+   "entity_id": "e24",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Spaces – Sister brand to Regus with more design-forward interiors in central areas (e.g., Innere Stadt, Mariahilfer Straße, Schottenring, Landstraße, Hauptbahnhof, Favoriten).",
+   "url": null,
+   "source": "prose",
+   "offset": 1125,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Favoriten",
+   "entity_id": "e38",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Spaces – Sister brand to Regus with more design-forward interiors in central areas (e.g., Innere Stadt, Mariahilfer Straße, Schottenring, Landstraße, Hauptbahnhof, Favoriten).",
+   "url": null,
+   "source": "prose",
+   "offset": 1151,
+   "alt_names": []
+  },
+  {
+   "name_raw": "COLLECTION Business Center",
+   "entity_id": "e20",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "COLLECTION Business Center – Located in the Goldenes Quartier (Innere Stadt), suited for executive meetings requiring a prestigious central address.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1163,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES by Bene",
+   "entity_id": "e22",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "MEETING SUITES by Bene – Dedicated, high-end meeting and seminar suites for 2–50 people with integrated AV and catering options.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1318,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MEETING SUITES",
+   "entity_id": "e139",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "MEETING SUITES",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1322,
+   "alt_names": []
+  },
+  {
+   "name_raw": "& Creative Workshop Hubs",
+   "entity_id": "e184",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Coworking & Creative Workshop Hubs\nBest",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1471,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna (7th District, Lindengasse & partner labs) – Rooms for up to ~10 people (plus larger event floors up to 150) starting around €17–€42/hour, featuring screens, 360° hybrid meeting came",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1567,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna (7th District, Lindengasse & partner labs) – Rooms for up to ~10 people (plus larger event floors up to 150) starting around €17–€42/hour, featuring screens, 360° hybrid meeting came",
+   "url": null,
+   "source": "prose",
+   "offset": 1596,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna (7th District, Lindengasse & partner labs) – Rooms for up to ~10 people (plus larger event floors up to 150) starting around €17–€42/hour, featuring screens, 360° hybrid meeting came",
+   "url": null,
+   "source": "prose",
+   "offset": 1606,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Workspaces",
+   "entity_id": "e21",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Ruby Workspaces (e.g., Ruby Paul at Schwedenplatz, 1st District) – Stylish, central rooms bookable by the hour or day for meetings, coaching, or team updates.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1827,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1869,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Talent Garden Vienna",
+   "entity_id": "e15",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Talent Garden Vienna (9th District, Liechtensteinstraße) – Smaller rooms (2–6 people), modern workshop rooms (up to ~50 people), and a larger event space with streaming setup.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1992,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Liechtensteinstraße",
+   "entity_id": "e190",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Talent Garden Vienna (9th District, Liechtensteinstraße) – Smaller rooms (2–6 people), modern workshop rooms (up to ~50 people), and a larger event space with streaming setup.",
+   "url": null,
+   "source": "prose",
+   "offset": 2034,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mindspace",
+   "entity_id": "e191",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Mindspace & andys.cc – Central flexible workspaces with app/online booking, Wi-Fi, screens, and coffee facilities.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2174,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Co-Work Vienna (near Naschmarkt, 4th/5th District) – Smaller, quiet boutique rooms (e.g., 18 m² with roof terrace access) with transparent pricing (~€28/hour or €180/day including coffee, tea, fruit, ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2299,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2326,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Westbahnhof",
+   "entity_id": "e40",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Preferred district or transit hub (e.g., 1st District, Hauptbahnhof, Westbahnhof, 7th District)?",
+   "url": null,
+   "source": "prose",
+   "offset": 2751,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 287,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Here",
+   0
+  ],
+  [
+   "Vienna",
+   70
+  ],
+  [
+   "Online Comparison & Booking Platforms\nBest",
+   136
+  ],
+  [
+   "Spacebase",
+   291
+  ],
+  [
+   "Wide",
+   305
+  ],
+  [
+   "Vienna",
+   384
+  ],
+  [
+   "U-shape",
+   443
+  ],
+  [
+   "Peerspace",
+   497
+  ],
+  [
+   "Useful",
+   511
+  ],
+  [
+   "Corporate Business Centers\nBest",
+   637
+  ],
+  [
+   "Regus",
+   792
+  ],
+  [
+   "Multiple Vienna",
+   802
+  ],
+  [
+   "Wien Westbahnhof",
+   868
+  ],
+  [
+   "Spaces",
+   985
+  ],
+  [
+   "Sister",
+   996
+  ],
+  [
+   "Regus",
+   1012
+  ],
+  [
+   "Innere Stadt",
+   1077
+  ],
+  [
+   "Mariahilfer Straße",
+   1091
+  ],
+  [
+   "Schottenring",
+   1111
+  ],
+  [
+   "Landstraße",
+   1125
+  ],
+  [
+   "Hauptbahnhof",
+   1137
+  ],
+  [
+   "Favoriten",
+   1151
+  ],
+  [
+   "COLLECTION Business Center",
+   1167
+  ],
+  [
+   "Located",
+   1198
+  ],
+  [
+   "Goldenes Quartier",
+   1213
+  ],
+  [
+   "Innere Stadt",
+   1232
+  ],
+  [
+   "MEETING SUITES",
+   1322
+  ],
+  [
+   "Bene",
+   1340
+  ],
+  [
+   "Dedicated",
+   1349
+  ],
+  [
+   "AV",
+   1428
+  ],
+  [
+   "Coworking & Creative Workshop Hubs\nBest",
+   1461
+  ],
+  [
+   "Impact Hub Vienna",
+   1571
+  ],
+  [
+   "District",
+   1596
+  ],
+  [
+   "Lindengasse",
+   1606
+  ],
+  [
+   "Rooms",
+   1636
+  ],
+  [
+   "Meeting Owls",
+   1778
+  ],
+  [
+   "Ruby Workspaces",
+   1831
+  ],
+  [
+   "Ruby Paul",
+   1856
+  ],
+  [
+   "Schwedenplatz",
+   1869
+  ],
+  [
+   "District",
+   1888
+  ],
+  [
+   "Stylish",
+   1900
+  ],
+  [
+   "Talent Garden Vienna",
+   1996
+  ],
+  [
+   "District",
+   2024
+  ],
+  [
+   "Liechtensteinstraße",
+   2034
+  ],
+  [
+   "Smaller",
+   2057
+  ],
+  [
+   "Mindspace",
+   2178
+  ],
+  [
+   "Central",
+   2207
+  ],
+  [
+   "Wi-Fi",
+   2260
+  ],
+  [
+   "Co-Work Vienna",
+   2303
+  ],
+  [
+   "Naschmarkt",
+   2326
+  ],
+  [
+   "District",
+   2346
+  ],
+  [
+   "Smaller",
+   2358
+  ],
+  [
+   "If",
+   2526
+  ],
+  [
+   "How",
+   2584
+  ],
+  [
+   "Preferred",
+   2680
+  ],
+  [
+   "District",
+   2727
+  ],
+  [
+   "Hauptbahnhof",
+   2737
+  ],
+  [
+   "Westbahnhof",
+   2751
+  ],
+  [
+   "District",
+   2768
+  ],
+  [
+   "Duration",
+   2784
+  ],
+  [
+   "Must-haves",
+   2844
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p11-r1",
+ "attempt_id": "a-gemini-p11-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p11",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:08:53+00:00",
+ "seconds": 79.863,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Was kostet ein Meetingraum für 6 Personen in Wien pro Stunde, und gibt es welche unter 70 Euro netto mit Bildschirm und WLAN?",
+ "raw_text": "### 1. Was kostet ein Meetingraum für 6 Personen in Wien pro Stunde?\n\nFür einen Besprechungsraum für ca. 6 Personen liegen die Preise in Wien meist zwischen **25 € und 65 € netto pro Stunde** (zzgl. 20 % USt.). Laut Marktübersichten liegt der **Median bei rund 49 € bis 57 € netto/Stunde**:\n\n* **Günstige Coworking-Spaces & Büro-Services:** ca. **25 € – 40 € netto/Stunde**\n* **Mittleres Segment / Business-Center:** ca. **40 € – 65 € netto/Stunde**\n* **Premium-Workspaces & Boutique-Hotels:** ab ca. **70 € – 80 €+ netto/Stunde** (z. B. starten Räume bei *Ruby Workspaces* ab rund 80 €/Stunde)\n\n**Wichtig bei der Kalkulation:** Viele Anbieter verlangen eine **Mindestbuchungsdauer** (oft 2 oder 3 Stunden) oder bieten bei längerer Nutzung günstigere Halbtags- bzw. Tagespauschalen an.\n\n---\n\n### 2. Gibt es Räume unter 70 € netto/Stunde mit Bildschirm und WLAN?\n\n**Ja, es gibt mehrere zentral gelegene Optionen deutlich unter 70 € netto/Stunde**, die sowohl über einen Bildschirm als auch über WLAN verfügen:\n\n#### Direkt stundenweise buchbar (mit Bildschirm & WLAN)\n* **Postservice.at** *(1010 Wien, Seitenstettengasse 5/37 – Nähe Schwedenplatz)*\n  * **Preis:** ab **25 € netto / Stunde**\n  * **Kapazität:** 2–6 Personen\n  * **Ausstattung:** Bildschirm, High-Speed-WLAN, Whiteboard, Kaffee inklusive.\n* **Impact Hub Vienna** *(Wien)*\n  * **Preis:** **32 € netto / Stunde** (*The Aquarium*, 18 m², bis 10 Personen) oder **42 € netto / Stunde** (*The Lounge*, 15 m², bis 10 Personen); größere Räume wie *Leuven/Sonderborg* (bis 10 Personen) kosten **50 € netto / Stunde**.\n  * **Ausstattung:** Großer Bildschirm (z. B. 65\"-Screen im *Aquarium*, 85\"-Screen in *Leuven/Sonderborg*), schnelles WLAN, Whiteboard, Flipchart (Video-Konferenzsystem wie Meeting Owl optional ab 10 €/Std. zubuchbar).\n* **Spaces** *(mehrere Standorte in Wien, z. B. Julius-Tandler-Platz 3, 1090 Wien)*\n  * **Preis:** Meetingräume starten in Wien je nach Standort ab **29 € bis 45 € netto / Stunde** (u. a. für 6-Personen-Räume verfügbar).\n  * **Ausstattung:** Business-WLAN und Präsentationsbildschirm bzw. Konferenztechnik.\n\n#### Weitere Optionen unter 70 € netto/Stunde (mit Mindestbuchung oder Beamer)\n* **Cremewerk** *(1200 Wien, Dresdner Straße 80)*: Ab **100 € netto für mindestens 2 Stunden** (rechnerisch **50 € netto / Stunde**), Platz für bis zu 12 Personen, inkl. interaktivem **86\"-Touch-Bildschirm**, Kamera, Whiteboard-Funktion und WLAN.\n* **Das Kommod** *(1060 Wien)*: **25 € netto / Stunde** (Mindestdauer 3 Stunden) für bis zu 6 Personen – inkl. High-Speed-WLAN, Whiteboard/Flipchart, Kaffee/Tee, allerdings mit **Full-HD-Beamer** statt TV-Bildschirm.\n* **Co-Work Vienna** *(1060 Wien, Stiegengasse 11)*: **28 € netto / Stunde** (großer Raum für 6–10 Personen) inkl. High-Speed-WLAN, Kaffee/Tee und **Beamer** statt Bildschirm.\n\n**Tipp:** Für einen tagesaktuellen Verfügbarkeits- und Bezirkscheck lassen sich auf Plattformen wie **Spacebase** oder **workin.space** direkt Filter für *6 Personen*, *max. Stundenpreis* sowie *Bildschirm/TV* und *WLAN* setzen.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 26182,
+  "output_tokens": 5428,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 77.577431,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

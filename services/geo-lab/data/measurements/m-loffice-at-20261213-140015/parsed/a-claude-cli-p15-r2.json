@@ -1,0 +1,287 @@
+{
+ "answer_id": "a-claude-cli-p15-r2",
+ "prompt_id": "p15",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Meine Empfehlung",
+   "entity_id": "e55",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Meine Empfehlung: Loffice.",
+   "url": null,
+   "source": "headings",
+   "offset": 0,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "Loffice hat einen „Mini Meeting Room\" mit 6 Plätzen und Oberlicht. Er lässt sich über das Online-Buchungssystem direkt mit Datum und Uhrzeit reservieren. Das ist bei kurzfristiger Planung für nächste ",
+   "url": null,
+   "source": "bulleted",
+   "offset": 20,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice",
+   "entity_id": "e28",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Postservice",
+   "url": null,
+   "source": "known_entity",
+   "offset": 381,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Der Besprechungsraum",
+   "entity_id": "e136",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Der Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 486,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 4,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 0,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://loffice.spaces.nexudus.com/de/bookings/search",
+  "https://www.onecoworking.com/de/venues/loffice-wien",
+  "https://workin.space/de/coworking/osterreich/viena/wien/postservice-virtual-office-geschaeftadressen-und-buros"
+ ],
+ "cited_domains": [
+  "loffice.spaces.nexudus.com",
+  "onecoworking.com",
+  "workin.space"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Meine Empfehlung",
+   2
+  ],
+  [
+   "Loffice",
+   20
+  ],
+  [
+   "Die Preise",
+   32
+  ],
+  [
+   "Anbieter",
+   76
+  ],
+  [
+   "Loffice",
+   105
+  ],
+  [
+   "Gründen",
+   135
+  ],
+  [
+   "Loffice",
+   153
+  ],
+  [
+   "Mini Meeting Room",
+   172
+  ],
+  [
+   "Plätzen",
+   197
+  ],
+  [
+   "Oberlicht",
+   209
+  ],
+  [
+   "Er",
+   220
+  ],
+  [
+   "Online-Buchungssystem",
+   243
+  ],
+  [
+   "Datum",
+   276
+  ],
+  [
+   "Uhrzeit",
+   286
+  ],
+  [
+   "Das",
+   307
+  ],
+  [
+   "Planung",
+   333
+  ],
+  [
+   "Woche",
+   353
+  ],
+  [
+   "Vorteil",
+   370
+  ],
+  [
+   "Postservice",
+   381
+  ],
+  [
+   "Drittanbieter-Listing",
+   402
+  ],
+  [
+   "Virtual-Office",
+   438
+  ],
+  [
+   "Geschäftsadressen-Anbieter",
+   458
+  ],
+  [
+   "Der Besprechungsraum",
+   486
+  ],
+  [
+   "Personen",
+   520
+  ],
+  [
+   "Bedarf",
+   548
+  ],
+  [
+   "Das",
+   567
+  ],
+  [
+   "Sie",
+   578
+  ],
+  [
+   "Bestätigung",
+   622
+  ],
+  [
+   "Preis",
+   645
+  ],
+  [
+   "Ein Drittanbieter",
+   654
+  ],
+  [
+   "Loffice Meetingräume",
+   682
+  ],
+  [
+   "Std",
+   716
+  ],
+  [
+   "Das",
+   721
+  ],
+  [
+   "Räume",
+   749
+  ],
+  [
+   "Für",
+   780
+  ],
+  [
+   "Stunden",
+   786
+  ],
+  [
+   "Den",
+   820
+  ],
+  [
+   "Preis",
+   832
+  ],
+  [
+   "Kalender",
+   848
+  ],
+  [
+   "Auswahl",
+   862
+  ],
+  [
+   "Termins",
+   874
+  ],
+  [
+   "Bei Postservice",
+   883
+  ],
+  [
+   "Preis",
+   915
+  ],
+  [
+   "Bevor Sie",
+   932
+  ],
+  [
+   "Sie",
+   958
+  ],
+  [
+   "Loffice-Kalender",
+   965
+  ],
+  [
+   "Preis",
+   986
+  ],
+  [
+   "Verfügbarkeit",
+   1000
+  ],
+  [
+   "Ihren Termin",
+   1018
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "answer_id": "a-claude-cli-p08-r1",
+ "attempt_id": "a-claude-cli-p08-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p08",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:04:37+00:00",
+ "seconds": 16.229,
+ "ok": true,
+ "error": null,
+ "prompt_text": "best private meeting rooms Vienna",
+ "raw_text": "Here are the main options for private meeting rooms in Vienna. I haven't verified current prices or availability, so check those before you book.\n\n**Best all-round value: Regus and Spaces**\n- Both list about 18 locations in Vienna, including Neubau and Favoriten, with rooms from about €29 per hour.\n- You can book by the hour, half day or full day. Regus advertises 20% off half-day bookings (morning 09:00–13:00 or afternoon 13:00–17:00).\n- The two sites seem to share the same inventory, so compare them for the best deal.\n\n**Most distinctive: Zoku Vienna (\"Not a Bored Room\")**\n- It's a small private room for about 6 to 8 people, with a projector and a private terrace.\n- A 4-hour booking starts at €64 per person, and 8 hours starts at €97 per person.\n\n**Other options**\n- **Hubble:** Lists 5 rooms across 3 Vienna locations, at roughly $30–80 per hour.\n- **Alliance Virtual Offices:** Has rooms at Wien Mitte Business Center and on Gertrude-Fröhlich-Sandner-Straße. Pricing is by inquiry only.\n- **LiquidSpace:** A marketplace for booking rooms. The results didn't show prices.\n- **IntercityHotel Wien:** Hotel meeting and event rooms, which suit larger or more formal gatherings.\n\n**Which to pick**\n- For a cheap, simple booking, use Regus or Spaces.\n- For a workshop or a team day with a different feel, use Zoku.\n- For a central business address, ask Alliance at Wien Mitte.\n\nIf you tell me the group size, date, budget and preferred district, I can narrow this down.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Zoku Vienna – Not a Bored Room](https://livezoku.com/vienna/?p=3952)\n- [Hubble – Meeting Rooms in Vienna](https://hubblehq.com/en-us/meeting-rooms/vienna)\n- [Alliance Virtual Offices – Vienna meeting room](https://www.alliancevirtualoffices.com/at/vienna-meeting-room)\n- [LiquidSpace – Vienna conference rooms](https://liquidspace.com/AT/Vienna/vienna/conference-rooms)\n- [IntercityHotel Wien – Meeting & Event](https://hrewards.com/en/intercityhotel-wien/meeting-event)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "title": "Zoku Vienna – Not a Bored Room"
+  },
+  {
+   "url": "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "title": "Hubble – Meeting Rooms in Vienna"
+  },
+  {
+   "url": "https://www.alliancevirtualoffices.com/at/vienna-meeting-room",
+   "title": "Alliance Virtual Offices – Vienna meeting room"
+  },
+  {
+   "url": "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+   "title": "LiquidSpace – Vienna conference rooms"
+  },
+  {
+   "url": "https://hrewards.com/en/intercityhotel-wien/meeting-event",
+   "title": "IntercityHotel Wien – Meeting & Event"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5329,
+  "output_tokens": 1181,
+  "cost_usd": 0.0338544
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "best private meeting rooms to rent Vienna"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://eventflare.io/venues/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://liquidspace.com/AT/Vienna/vienna/conference-rooms",
+   "https://www.spacesworks.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.spacesworks.com/en/at/schwarzlackenau/meeting-rooms",
+   "https://hrewards.com/en/intercityhotel-wien/meeting-event",
+   "https://liquidspace.com/US/VA/vienna/boardroom-rentals",
+   "https://liquidspace.com/US/VA/vienna/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://www.alliancevirtualoffices.com/at/vienna-meeting-room"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "en",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

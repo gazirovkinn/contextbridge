@@ -1,0 +1,57 @@
+{
+ "answer_id": "a-gemini-p09-r2",
+ "attempt_id": "a-gemini-p09-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p09",
+ "rep": 2,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:06:56+00:00",
+ "seconds": 46.198,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Loffice oder Meeting Suites by Bene: welcher Meetingraum in Wien ist für 6 Personen besser?",
+ "raw_text": "Für **6 Personen** sind beide Standorte in Wien sehr gut geeignet, zielen aber auf unterschiedliche Meeting-Typen ab: **Meeting Suites by Bene** ist in der Regel **etwas günstiger, technisch stärker für hybride Meetings und repräsentativer**, während das **Loffice** durch seinen **kreativen Loft-Charme im 7. Bezirk** vor allem bei Workshops und lockeren Team-Sessions punktet.\n\n---\n\n### Direktvergleich für 6 Personen\n\n| Kriterium | **Meeting Suites by Bene** | **Loffice Wien** |\n| :--- | :--- | :--- |\n| **Adresse & Lage** | Weyringergasse 30, **1040 Wien** (direkt beim **Hauptbahnhof**, U1, S-/Fernzüge; Parken im Haus) | Schottenfeldgasse 85, **1070 Wien** (Neubau; U3 Zieglergasse / U6 Thaliastraße & Burggasse, Bim 5/33/46) |\n| **Passende Räume** | **Ports Suite** (22 m², 4–8 Pers.) oder **Studio Suite** (25 m², 6–8 Pers.) | **Delphi** (~20 m², bis 8 Pers.) oder **Venus** (~22–24 m², bis 10 Pers.) |\n| **Preis (zzgl. USt.)** | **50 € / Std.** (Ports) bzw. **60 € / Std.** (Studio) – mit Prepaid-Credits etwas günstiger | **60 € / Std.** (Delphi) bzw. **70 € / Std.** (Venus) |\n| **Mindestbuchung** | ab **2 Stunden** | stundenweise (Event-Loft ab 3 Std.) |\n| **Technik & Fokus** | 4K-Meetingboard (Plug & Play), Audio-/Videokonferenzsystem (inkl. MS Teams), Klimaanlage, dimmbares Licht, Whiteboard & Flipchart | Beamer/Präsentationstechnik (Venus), Highspeed-WLAN, Flipchart; im Delphi charakteristischer Kreidetafel-Tisch |\n| **Atmosphäre** | Hochwertiges Corporate- & Design-Ambiente (*„Office away from home“*), ruhige Business-Atmosphäre | Kreativer, lockerer Industrial-Loft-Stil (ehem. Schuhfabrik) mit Upcycling-Möbeln & Coworking-Vibe |\n| **Verpflegung & Extras** | Empfangsservice, Loungebereiche, Teeküchen & Terrasse; Catering buchbar (**keine externen Speisen erlaubt**) | Persönlicher Support, offene Küche, begrünte Innenhof-Terrasse, **hundefreundlich**, Catering über regionale Partner |\n\n---\n\n### Welcher ist für euch besser?\n\n**Wähle *Meeting Suites by Bene*, wenn …**\n* **auswärtige Gäste per Zug anreisen** (wenige Gehminuten vom Hauptbahnhof) oder Parkplätze direkt im Haus gebraucht werden.\n* **hybride Meetings / Videocalls** zentral sind – das fest installierte 4K-Meetingboard samt Kamera/Audio ist gegenüber einer klassischen Beamer-Lösung klar im Vorteil.\n* ihr ein **repräsentatives Kunden- oder Executive-Meeting** habt und Wert auf Klimaanlage, Akustik und hochwertige Designmöbel legt (und dabei mit der *Ports Suite* ab 50 €/Std. sogar günstiger seid).\n\n**Wähle *Loffice*, wenn …**\n* das Team aus Wien kommt und ihr die **kreative Atmosphäre im 7. Bezirk** (Neubau) schätzt.\n* ihr ein **Brainstorming, einen Strategie-Workshop oder ein internes Team-Meeting** plant, bei dem ein steriles Business-Umfeld eher stört (z. B. der *Delphi*-Raum mit Kreidetisch).\n* ihr Wert auf eine **lockere Umgebung** legt oder jemand einen **Hund** mitbringen möchte.\n\n*(Hinweis: Preise verstehen sich jeweils netto zzgl. 20 % USt.; genaue Verfügbarkeit und gewünschte Verpflegungspakete am besten direkt bei [meeting-suites.com](https://www.meeting-suites.com) bzw. [loffice.at](https://www.loffice.at) prüfen.)*",
+ "citations": [
+  {
+   "url": "https://www.meeting-suites.com",
+   "title": "meeting-suites.com"
+  },
+  {
+   "url": "https://www.loffice.at",
+   "title": "loffice.at"
+  }
+ ],
+ "usage": {
+  "input_tokens": 14451,
+  "output_tokens": 3611,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 43.617086,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "comparison",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "comparison",
+ "branded": true,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "role": "primary",
+ "mode": "verifiable",
+ "plan_id": "plan-loffice-delphi-meetingraum-v1",
+ "plan_version": 1,
+ "content_hash": "56f73a7875c4bd89dc9b44f72ed175eadc1c20812dfa4aa0e76475eb3721f19a",
+ "preset": "width_first",
+ "engines": [
+  "claude-cli",
+  "gemini"
+ ],
+ "budget_calls": 92,
+ "pilot_reps": 2,
+ "max_reps": 4,
+ "target_halfwidth": null,
+ "cells": [
+  {
+   "prompt_id": "p01",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base+stability",
+   "reps_target": 4,
+   "reps_done": 4
+  },
+  {
+   "prompt_id": "p01",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base+stability",
+   "reps_target": 4,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p02",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p02",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p03",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p03",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p04",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p04",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 1
+  },
+  {
+   "prompt_id": "p05",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base+stability",
+   "reps_target": 4,
+   "reps_done": 4
+  },
+  {
+   "prompt_id": "p05",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base+stability",
+   "reps_target": 4,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p06",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p06",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p07",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p07",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p08",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p08",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p09",
+   "engine": "claude-cli",
+   "family": "comparison",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p09",
+   "engine": "gemini",
+   "family": "comparison",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p10",
+   "engine": "claude-cli",
+   "family": "comparison",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p10",
+   "engine": "gemini",
+   "family": "comparison",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p11",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base+stability",
+   "reps_target": 4,
+   "reps_done": 4
+  },
+  {
+   "prompt_id": "p11",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base+stability",
+   "reps_target": 4,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p12",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p12",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p13",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p13",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p14",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p14",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p15",
+   "engine": "claude-cli",
+   "family": "single_choice",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p15",
+   "engine": "gemini",
+   "family": "single_choice",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p16",
+   "engine": "claude-cli",
+   "family": "single_choice",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p16",
+   "engine": "gemini",
+   "family": "single_choice",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p17",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p17",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 0
+  },
+  {
+   "prompt_id": "p18",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p18",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 0
+  },
+  {
+   "prompt_id": "p19",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p19",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 0
+  },
+  {
+   "prompt_id": "p20",
+   "engine": "claude-cli",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 2
+  },
+  {
+   "prompt_id": "p20",
+   "engine": "gemini",
+   "family": "non_branded",
+   "adaptive": false,
+   "skipped": false,
+   "set": "base",
+   "reps_target": 2,
+   "reps_done": 0
+  }
+ ],
+ "history": [],
+ "stop_reason": "queue_incomplete",
+ "why": "verifiable measurement (Fedor's schema): queue of the approved plan version",
+ "calls_made": 77,
+ "stop_reason_text": "очередь выполнена не полностью: незавершённые позиции подберёт следующий geolab run",
+ "engines_stopped": {
+  "gemini": "ошибка сбора"
+ },
+ "failures": {
+  "gemini": 7
+ },
+ "engines_stopped_kind": {
+  "gemini": "error"
+ }
+}

@@ -1,0 +1,634 @@
+{
+ "answer_id": "a-claude-cli-p11-r3",
+ "prompt_id": "p11",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Typische Preise in Wien",
+   "entity_id": "e127",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Typische Preise in Wien (6 Personen, pro Stunde)",
+   "url": null,
+   "source": "headings",
+   "offset": 201,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Bei Workin.space",
+   "url": null,
+   "source": "known_entity",
+   "offset": 278,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Halbtags",
+   "entity_id": "e200",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Halbtags",
+   "url": null,
+   "source": "known_entity",
+   "offset": 343,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Raumgröße",
+   "entity_id": "e102",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Raumgröße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 666,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus Wien",
+   "entity_id": "e2",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Ab 29 €: Regus und Spaces nennen diesen Einstiegspreis. Er gilt vermutlich für kleinere Räume. Der Preis hängt von Standort, Raumgröße und Teilnehmerzahl ab. (Regus Wien, Spaces)",
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 700,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Zipcube",
+   "entity_id": "e37",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Zipcube",
+   "url": null,
+   "source": "known_entity",
+   "offset": 855,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Conference Room",
+   "entity_id": "e128",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Etwa 84–85 €: Zipcube „Conference Room“ (WLAN gelistet) und „MR 01“ liegen darüber. (Conference Room, MR 01)",
+   "url": "https://www.zipcube.com/de/ap/meeting/miuegraotzdk",
+   "source": "bulleted",
+   "offset": 1223,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MR 01",
+   "entity_id": "e129",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Etwa 84–85 €: Zipcube „Conference Room“ (WLAN gelistet) und „MR 01“ liegen darüber. (Conference Room, MR 01)",
+   "url": "https://www.zipcube.com/de/ap/meeting/mgvp75pxj1g0",
+   "source": "bulleted",
+   "offset": 1294,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bei Regus",
+   "entity_id": "e130",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Bei Regus (Icon Tower) gibt es einen Raum für 6 Personen. (LiquidSpace)",
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "source": "bulleted",
+   "offset": 1377,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Icon Tower",
+   "entity_id": "e41",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Icon Tower",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1390,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Bei Regus (Icon Tower) gibt es einen Raum für 6 Personen. (LiquidSpace)",
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "source": "bulleted",
+   "offset": 1438,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Radisson RED Vienna",
+   "entity_id": "e9",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Das Radisson RED Vienna hat ebenfalls einen Raum für 6 Personen, aber ohne Preisangabe. (Headbox)",
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "source": "bulleted",
+   "offset": 1541,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ein Inserat im 18",
+   "entity_id": "e131",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Ein Inserat im 18. Bezirk nennt einen Raum mit großem Screen für 80 € netto. Der Zeitraum ist nicht angegeben. (Weekend.at)",
+   "url": "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "source": "bulleted",
+   "offset": 1741,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2211,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Räume Bildschirm",
+   "entity_id": "e132",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Ich kann gezielt nach einem Bezirk oder einem Termin suchen und prüfen, welche Räume Bildschirm und WLAN ausdrücklich ausweisen.",
+   "url": null,
+   "source": "prose",
+   "offset": 2508,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bildschirm",
+   "entity_id": "e126",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Bildschirm",
+   "url": null,
+   "source": "known_entity",
+   "offset": 86,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 16,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 201,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://workin.space/de/tagungsraum/osterreich/viena",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.zipcube.com/de/ap/meeting/m9sdryof9cak",
+  "https://www.zipcube.com/de/ap/meeting/miuegraotzdk",
+  "https://www.zipcube.com/de/ap/meeting/mgvp75pxj1g0",
+  "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+  "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+  "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011"
+ ],
+ "cited_domains": [
+  "workin.space",
+  "regus.com",
+  "spacesworks.com",
+  "zipcube.com",
+  "liquidspace.com",
+  "headbox.com",
+  "weekend.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Kurz",
+   2
+  ],
+  [
+   "Ja",
+   17
+  ],
+  [
+   "Räume",
+   29
+  ],
+  [
+   "Personen",
+   41
+  ],
+  [
+   "Stunde",
+   71
+  ],
+  [
+   "Ob",
+   79
+  ],
+  [
+   "Bildschirm",
+   86
+  ],
+  [
+   "WLAN",
+   101
+  ],
+  [
+   "Preise",
+   123
+  ],
+  [
+   "Angeboten",
+   171
+  ],
+  [
+   "Typische Preise",
+   203
+  ],
+  [
+   "Wien",
+   222
+  ],
+  [
+   "Personen",
+   230
+  ],
+  [
+   "Stunde",
+   244
+  ],
+  [
+   "Etwa",
+   258
+  ],
+  [
+   "Bei Workin.space",
+   274
+  ],
+  [
+   "Regus-Räume",
+   304
+  ],
+  [
+   "Personen",
+   324
+  ],
+  [
+   "Halbtags",
+   343
+  ],
+  [
+   "Ob",
+   407
+  ],
+  [
+   "Preise",
+   414
+  ],
+  [
+   "Ab",
+   539
+  ],
+  [
+   "Regus",
+   550
+  ],
+  [
+   "Spaces",
+   560
+  ],
+  [
+   "Einstiegspreis",
+   581
+  ],
+  [
+   "Er",
+   597
+  ],
+  [
+   "Räume",
+   629
+  ],
+  [
+   "Der Preis",
+   636
+  ],
+  [
+   "Standort",
+   656
+  ],
+  [
+   "Raumgröße",
+   666
+  ],
+  [
+   "Teilnehmerzahl",
+   680
+  ],
+  [
+   "Regus Wien",
+   701
+  ],
+  [
+   "Spaces",
+   770
+  ],
+  [
+   "Ab",
+   844
+  ],
+  [
+   "Zipcube",
+   855
+  ],
+  [
+   "Concentrate Room",
+   875
+  ],
+  [
+   "Boardroom",
+   896
+  ],
+  [
+   "Personen",
+   914
+  ],
+  [
+   "WLAN",
+   938
+  ],
+  [
+   "Der Preis",
+   947
+  ],
+  [
+   "Seite",
+   971
+  ],
+  [
+   "Abschnitt",
+   980
+  ],
+  [
+   "Andere Räume",
+   991
+  ],
+  [
+   "Er",
+   1006
+  ],
+  [
+   "Raum",
+   1062
+  ],
+  [
+   "Zipcube",
+   1070
+  ],
+  [
+   "Etwa",
+   1136
+  ],
+  [
+   "Zipcube",
+   1152
+  ],
+  [
+   "Conference Room",
+   1161
+  ],
+  [
+   "WLAN",
+   1179
+  ],
+  [
+   "MR",
+   1199
+  ],
+  [
+   "Conference Room",
+   1224
+  ],
+  [
+   "MR",
+   1295
+  ],
+  [
+   "Weitere Angebote",
+   1358
+  ],
+  [
+   "Bei Regus",
+   1379
+  ],
+  [
+   "Icon Tower",
+   1390
+  ],
+  [
+   "Raum",
+   1416
+  ],
+  [
+   "Personen",
+   1427
+  ],
+  [
+   "LiquidSpace",
+   1439
+  ],
+  [
+   "Das Radisson RED Vienna",
+   1543
+  ],
+  [
+   "Raum",
+   1587
+  ],
+  [
+   "Personen",
+   1598
+  ],
+  [
+   "Preisangabe",
+   1618
+  ],
+  [
+   "Headbox",
+   1633
+  ],
+  [
+   "Ein Inserat",
+   1743
+  ],
+  [
+   "Bezirk",
+   1762
+  ],
+  [
+   "Raum",
+   1781
+  ],
+  [
+   "Screen",
+   1797
+  ],
+  [
+   "Der Zeitraum",
+   1820
+  ],
+  [
+   "Einschätzung",
+   1978
+  ],
+  [
+   "Mit",
+   1995
+  ],
+  [
+   "Stunde",
+   2016
+  ],
+  [
+   "Personen",
+   2029
+  ],
+  [
+   "Regus",
+   2052
+  ],
+  [
+   "Spaces",
+   2058
+  ],
+  [
+   "Zipcube-Boardroom",
+   2074
+  ],
+  [
+   "Budget",
+   2095
+  ],
+  [
+   "WLAN",
+   2105
+  ],
+  [
+   "Anbietern",
+   2121
+  ],
+  [
+   "Regus",
+   2135
+  ],
+  [
+   "Spaces",
+   2142
+  ],
+  [
+   "Zipcube",
+   2153
+  ],
+  [
+   "Regel",
+   2168
+  ],
+  [
+   "Ausstattung",
+   2178
+  ],
+  [
+   "Ein Bildschirm",
+   2191
+  ],
+  [
+   "TV",
+   2211
+  ],
+  [
+   "Prüfe",
+   2265
+  ],
+  [
+   "Buchung",
+   2283
+  ],
+  [
+   "Preise",
+   2294
+  ],
+  [
+   "Österreich",
+   2304
+  ],
+  [
+   "B2B-Bereich",
+   2325
+  ],
+  [
+   "USt",
+   2367
+  ],
+  [
+   "Achte",
+   2389
+  ],
+  [
+   "Hinweis",
+   2406
+  ],
+  [
+   "Warenkorb",
+   2417
+  ],
+  [
+   "Ich",
+   2429
+  ],
+  [
+   "Bezirk",
+   2457
+  ],
+  [
+   "Termin",
+   2475
+  ],
+  [
+   "Räume Bildschirm",
+   2508
+  ],
+  [
+   "WLAN",
+   2529
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

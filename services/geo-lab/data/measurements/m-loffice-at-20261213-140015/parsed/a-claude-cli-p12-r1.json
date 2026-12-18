@@ -1,0 +1,354 @@
+{
+ "answer_id": "a-claude-cli-p12-r1",
+ "prompt_id": "p12",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Coworking-Arbeitsplatz",
+   "entity_id": "e135",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Coworking-Arbeitsplatz: Bei Regus in der Mariahilfer Straße wird ein Arbeitsplatz mit etwa 9 € pro Stunde genannt (Tagespreis etwa 69 €).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 178,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Bei Regus",
+   "entity_id": "e130",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Bei Regus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 208,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilfer Straße",
+   "entity_id": "e31",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Mariahilfer Straße",
+   "url": null,
+   "source": "known_entity",
+   "offset": 225,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Besprechungsraum: Er ist am ruhigsten und kostet bei Regus etwa 49 € pro Stunde. Regus hat mehrere Standorte in Wien.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 322,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotels",
+   "entity_id": "e186",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Manche Hotels",
+   "url": null,
+   "source": "known_entity",
+   "offset": 487,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Spaces (Hauptbahnhof, Mariahilfer Straße): Dort gibt es Coworking und Meetingräume. Die Preise stehen auf der Anbieterseite.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 655,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking",
+   "entity_id": "e77",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Coworking",
+   "url": null,
+   "source": "known_entity",
+   "offset": 717,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 178,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/meeting-rooms",
+  "https://workin.space/de/oesterreich/wien/regus-vienna-mariahilfer-strasse",
+  "https://www.spacesworks.com/de/wien/icon",
+  "https://www.1000thingsmagazine.com/de/a/61320/diese-hotels-vermieten-ihre-zimmer-als-homeoffice/"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "workin.space",
+  "spacesworks.com",
+  "1000thingsmagazine.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Ich",
+   0
+  ],
+  [
+   "Wenn",
+   48
+  ],
+  [
+   "Stunde",
+   65
+  ],
+  [
+   "Raum",
+   86
+  ],
+  [
+   "Wien",
+   94
+  ],
+  [
+   "Arbeiten",
+   103
+  ],
+  [
+   "Telefonieren",
+   113
+  ],
+  [
+   "Lernen",
+   131
+  ],
+  [
+   "Möglichkeiten",
+   162
+  ],
+  [
+   "Coworking-Arbeitsplatz",
+   182
+  ],
+  [
+   "Bei Regus",
+   208
+  ],
+  [
+   "Mariahilfer Straße",
+   225
+  ],
+  [
+   "Arbeitsplatz",
+   253
+  ],
+  [
+   "Stunde",
+   283
+  ],
+  [
+   "Tagespreis",
+   299
+  ],
+  [
+   "Besprechungsraum",
+   326
+  ],
+  [
+   "Er",
+   346
+  ],
+  [
+   "Regus",
+   381
+  ],
+  [
+   "Stunde",
+   401
+  ],
+  [
+   "Regus",
+   409
+  ],
+  [
+   "Standorte",
+   427
+  ],
+  [
+   "Wien",
+   440
+  ],
+  [
+   "Hotelzimmer",
+   450
+  ],
+  [
+   "Homeoffice",
+   466
+  ],
+  [
+   "Manche Hotels",
+   480
+  ],
+  [
+   "Zimmer",
+   504
+  ],
+  [
+   "Das",
+   521
+  ],
+  [
+   "Coworking-Platz",
+   550
+  ],
+  [
+   "Genannt",
+   588
+  ],
+  [
+   "Beispiel",
+   605
+  ],
+  [
+   "MeetingLoft",
+   619
+  ],
+  [
+   "Tag",
+   650
+  ],
+  [
+   "Spaces",
+   659
+  ],
+  [
+   "Hauptbahnhof",
+   667
+  ],
+  [
+   "Mariahilfer Straße",
+   681
+  ],
+  [
+   "Dort",
+   704
+  ],
+  [
+   "Coworking",
+   717
+  ],
+  [
+   "Meetingräume",
+   731
+  ],
+  [
+   "Die Preise",
+   745
+  ],
+  [
+   "Anbieterseite",
+   771
+  ],
+  [
+   "Die Preise",
+   787
+  ],
+  [
+   "Quellen",
+   836
+  ],
+  [
+   "Prüfe",
+   845
+  ],
+  [
+   "Buchung",
+   863
+  ],
+  [
+   "Anbieter",
+   883
+  ],
+  [
+   "Wenn",
+   894
+  ],
+  [
+   "Raum",
+   916
+  ],
+  [
+   "Das",
+   964
+  ],
+  [
+   "Raum",
+   977
+  ],
+  [
+   "Lernen",
+   986
+  ],
+  [
+   "Online-Meeting",
+   1002
+  ],
+  [
+   "Ausruhen",
+   1022
+  ],
+  [
+   "Musizieren",
+   1040
+  ],
+  [
+   "Dazu",
+   1057
+  ],
+  [
+   "Bezirk",
+   1077
+  ],
+  [
+   "Budget",
+   1089
+  ],
+  [
+   "Personenzahl",
+   1104
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "answer_id": "a-claude-cli-p16-r2",
+ "attempt_id": "a-claude-cli-p16-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p16",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:11:19+00:00",
+ "seconds": 12.437,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a room for 6 people in Vienna for 3 hours next week: Loffice or myhive Ungargasse? Pick one.",
+ "raw_text": "**I'd pick myhive Ungargasse.**\n\n- **It has a confirmed, bookable option.** myhive's page lists a meeting room by the hour from €70 net. It has an 86\" screen, video conferencing, a flipchart and writable walls. That is more than you need for 6 people, since the room fits up to 16.\n- **It's easy to reach.** The location is close to central Vienna and has a courtyard and a parking garage.\n- **I couldn't confirm any of this for Loffice.** I found no room sizes or prices, only that meeting rooms can be booked by the hour at its Schottenfeldgasse 85 location.\n\nThe €70 is for the smallest room I could confirm, so it may not be the rate for a 6-person booking. For a firm price, email ungargasse@myhive-offices.com or call +43 1 3618500. Ask about 3-hour packages and net versus gross pricing, because Austrian VAT will probably be added.\n\nIf price matters most, Regus and Spaces list Vienna meeting rooms from about €29 per hour. Neither is one of your two options, and I haven't checked their 6-person rates.\n\nSources:\n- [myhive Ungargasse conference rooms](https://myhive-offices.com/en/locations/ungargasse/myconference)\n- [Coworkingcafe: Ungargasse 37](https://www.coworkingcafe.com/coworking-property/at/wien/wien/ungargasse-37)\n- [Coworkingcafe: Loffice Vienna](https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna)\n- [Regus Vienna meeting rooms](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces Vienna meeting rooms](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)",
+ "citations": [
+  {
+   "url": "https://myhive-offices.com/en/locations/ungargasse/myconference",
+   "title": "myhive Ungargasse conference rooms"
+  },
+  {
+   "url": "https://www.coworkingcafe.com/coworking-property/at/wien/wien/ungargasse-37",
+   "title": "Coworkingcafe: Ungargasse 37"
+  },
+  {
+   "url": "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "title": "Coworkingcafe: Loffice Vienna"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus Vienna meeting rooms"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces Vienna meeting rooms"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6774,
+  "output_tokens": 846,
+  "cost_usd": 0.0464851
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "myhive Ungargasse Vienna meeting room 6 people price per hour",
+   "Loffice Vienna meeting room 6 persons price per hour"
+  ],
+  "search_result_urls": [
+   "https://www.coworkingcafe.com/coworking-property/at/wien/wien/ungargasse-37",
+   "https://www.coworkingcafe.com/coworking-property/at/wien/wien/ungargasse-37/?width=288",
+   "https://cdn.cpi-europe.com/uploads/production/5ce265bcd4a196176e2acbe9/d07c4ffc67ead6aa24820f1965cef49a.pdf",
+   "https://myhive-offices.com/en/locations/ungargasse/myconference",
+   "https://www.coworkingcafe.com/coworking-property/at/wien/wien/wienerbergstrasse-11-1",
+   "https://meeting.vienna.info/en/event-planning/venue-finder/myhive-ungargasse-689718",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en-gb/austria/meeting-rooms",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://workaround.io/at/en/listing/5030",
+   "https://www.regus.com/en/at/niederosterreich/wiener-neustadt/meeting-rooms",
+   "https://www.regus.com/en-us/austria/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/schwarzlackenau/meeting-rooms",
+   "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://hubblehq.com/pass/office-space/10818/brains-and-bodies",
+   "https://www.regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://www.regus.com/id-id/austria/vienna/meeting-rooms",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://www.regus.com/en/at/vienna",
+   "https://www.regus.com/en-us/austria/vienna/coworking"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "single_choice",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "single_choice",
+ "branded": true,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

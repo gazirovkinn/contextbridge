@@ -1,0 +1,48 @@
+{
+ "answer_id": "a-gemini-p19-r1",
+ "attempt_id": "a-gemini-p19-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p19",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:21:39+00:00",
+ "seconds": 22.066,
+ "ok": true,
+ "error": null,
+ "prompt_text": "How can I book a meeting room for 6 people in Vienna for a specific date, and how do I get the exact hourly price and an invoice?",
+ "raw_text": "To book a meeting room for **6 people in Vienna** on a specific date, lock in the **exact hourly rate**, and receive a **compliant invoice**, follow this process:\n\n---\n\n### 1. Choose Where to Book (Online Portals with Live Pricing)\nUsing a platform with live calendar availability lets you see the exact price for your specific date and time slot before paying:\n\n* **Marketplace Aggregators (compare multiple venues & styles):**\n  * **Spacebase** (`spacebase.com`) – Filter by **Vienna**, **6+ people**, and your exact **date/hours** to compare coworking spaces, hotels, and boutique studios side by side.\n  * **JustRoom** (`justroom.at`) – Austrian-focused directory for comparing meeting rooms across Vienna districts.\n* **Major Flexible Workspace Chains (instant online booking):**\n  * **Regus / Spaces** (`regus.com`, `spacesworks.com`) – Multiple central Vienna locations (e.g., Innere Stadt, Schottenring, Mariahilfer Straße, Hauptbahnhof/Icon). You select the date, time window, and 6-person room size directly in their booking flow.\n* **Local Vienna Coworking & Business Centers:**\n  * **andys.cc** (`andys.cc`) or **Co-Work Vienna** (`coworkvienna.com`) – Often offer competitive rates and include coffee, water, and presentation screens in the base rate.\n\n*(For orientation, 6-person rooms in Vienna typically run around **€28–€65/hour net (excl. 20% Austrian VAT)** depending on the district and inclusions.)*\n\n---\n\n### 2. How to Get the Exact Hourly Price for Your Date\nHourly rates change based on time of day, minimum booking duration, equipment, and VAT display. To see the **final exact price** before confirming:\n1. **Enter your exact date, start time, and end time** (some venues enforce a 2-hour minimum or charge setup/cleaning fees for short bookings).\n2. **Verify Net vs. Gross (VAT):** Business portals often list prices **net (excl. 20% Austrian VAT)** until the checkout summary.\n3. **Check what is included vs. add-ons:** Confirm whether the hourly rate already includes a screen/HDMI/video-conferencing setup, flipchart, and beverages, or if those add a per-person or flat fee at checkout.\n4. **Watch for \"Instant Book\" vs. \"Request\":** Instant-book listings give a binding price immediately; request-based venues send a formal quote valid for your specific date before charging you.\n\n---\n\n### 3. How to Get a Proper Business Invoice\nMost online booking platforms and Vienna business centers generate a PDF tax invoice automatically—**as long as your billing details are entered before payment**:\n\n1. **Add Company & Tax Info Before Checkout:** In your account profile or at the checkout step, enter:\n   * Legal company name and billing address\n   * Your **UID / EU VAT number** (important if your company is VAT-registered in the EU outside Austria for reverse-charge invoicing, or in Austria for VAT deduction)\n   * Any internal PO / reference number you need printed on the invoice\n2. **Download the Invoice:**\n   * **Spacebase:** Automatically emails a PDF invoice once payment processes, and lets you download it anytime under **Bookings / Requests** in your dashboard.\n   * **Regus / Spaces:** Available as an automated corporate invoice in your online account profile.\n   * **Direct local venues:** Send an Austrian-compliant B2B invoice via email upon booking confirmation or after the meeting (confirm whether payment is upfront by card or by bank transfer).\n\n---\n\n### Next Step\nIf you share your **target date**, **start/end time**, **preferred Vienna district** (e.g., 1st District, near Hauptbahnhof, Mariahilf), and whether you need **video-conferencing or catering**, I can help narrow down specific venues to check.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 5483,
+  "output_tokens": 2397,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 19.392247,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "en",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

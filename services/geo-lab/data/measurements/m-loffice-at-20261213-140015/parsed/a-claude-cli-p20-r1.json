@@ -1,0 +1,261 @@
+{
+ "answer_id": "a-claude-cli-p20-r1",
+ "prompt_id": "p20",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Spaces | Hourly rates from about €29, with half-day and full-day options.",
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "source": "table",
+   "offset": 178,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Hourly",
+   "url": null,
+   "source": "known_entity",
+   "offset": 252,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio 1200",
+   "entity_id": "e33",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Studio 1200 | 40 m² room with a garden in the 20th district. It's listed at about $286 per day.",
+   "url": "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "source": "table",
+   "offset": 437,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 794,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruum Eventraum",
+   "entity_id": "e60",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Ruum Eventraum | Boardroom for about 14, listed from around $110 per day.",
+   "url": "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna",
+   "source": "table",
+   "offset": 819,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Davinci Meeting Rooms",
+   "entity_id": "e155",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Davinci Meeting Rooms | Hourly rooms from about $13/hr.",
+   "url": "https://www.davincimeetingrooms.com/austria/vienna-coworking-space",
+   "source": "table",
+   "offset": 971,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hubble",
+   "entity_id": "e7",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hubble | Marketplace listing a few Vienna rooms.",
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "source": "table",
+   "offset": 1101,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Needs",
+   "entity_id": "e156",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Needs, such as a projector, whiteboards, catering or a flexible layout.",
+   "url": null,
+   "source": "numbered",
+   "offset": 1366,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 178,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+  "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+  "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna",
+  "https://www.davincimeetingrooms.com/austria/vienna-coworking-space",
+  "https://hubblehq.com/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "spacesworks.com",
+  "regus.com",
+  "eventlocations.com",
+  "davincimeetingrooms.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna",
+   42
+  ],
+  [
+   "Availability",
+   94
+  ],
+  [
+   "Venue",
+   152
+  ],
+  [
+   "Notes",
+   160
+  ],
+  [
+   "Spaces",
+   181
+  ],
+  [
+   "Hourly",
+   252
+  ],
+  [
+   "Regus",
+   322
+  ],
+  [
+   "Rooms",
+   386
+  ],
+  [
+   "Popular",
+   412
+  ],
+  [
+   "Studio",
+   440
+  ],
+  [
+   "It",
+   598
+  ],
+  [
+   "Workshop Space Vienna",
+   638
+  ],
+  [
+   "TV",
+   794
+  ],
+  [
+   "U6",
+   807
+  ],
+  [
+   "Ruum Eventraum",
+   822
+  ],
+  [
+   "Boardroom",
+   912
+  ],
+  [
+   "Davinci Meeting Rooms",
+   974
+  ],
+  [
+   "Hourly",
+   1067
+  ],
+  [
+   "Hubble",
+   1104
+  ],
+  [
+   "Marketplace",
+   1157
+  ],
+  [
+   "Vienna",
+   1183
+  ],
+  [
+   "To",
+   1200
+  ],
+  [
+   "Date",
+   1235
+  ],
+  [
+   "Group",
+   1293
+  ],
+  [
+   "Budget",
+   1312
+  ],
+  [
+   "Needs",
+   1371
+  ],
+  [
+   "With",
+   1446
+  ],
+  [
+   "I",
+   1458
+  ],
+  [
+   "I",
+   1503
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

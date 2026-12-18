@@ -1,0 +1,582 @@
+{
+ "answer_id": "a-gemini-p10-r2",
+ "prompt_id": "p10",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "table",
+ "brands": [
+  {
+   "name_raw": "Loffice Vienna",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "For a 6-person meeting in Vienna, Cowork Vienna is generally the better value and more comfortable all-rounder, while Loffice Vienna is the better pick if you want a bigger industrial-loft aesthetic o",
+   "url": null,
+   "source": "prose",
+   "offset": 122,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Large Meeting Room",
+   "entity_id": "e261",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Room Options (for 6) | Large Meeting Room (~18 m², seats up to 8 comfortably) | Delphi (~20 m², up to 8; chalkboard table)<br>Venus (~22–24 m², up to 10; standard setup)",
+   "url": null,
+   "source": "table",
+   "offset": 684,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Room Options (for 6) | Large Meeting Room (~18 m², seats up to 8 comfortably) | Delphi (~20 m², up to 8; chalkboard table)<br>Venus (~22–24 m², up to 10; standard setup)",
+   "url": null,
+   "source": "table",
+   "offset": 745,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Room Options (for 6) | Large Meeting Room (~18 m², seats up to 8 comfortably) | Delphi (~20 m², up to 8; chalkboard table)<br>Venus (~22–24 m², up to 10; standard setup)",
+   "url": null,
+   "source": "table",
+   "offset": 795,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Drinks & Food",
+   "entity_id": "e262",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Drinks & Food | Included: Coffee, tea, water, and a fruit basket (easy Naschmarkt food nearby) | Open kitchen & regional catering (breakfast, coffee breaks, snacks) available on request",
+   "url": null,
+   "source": "table",
+   "offset": 1112,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Included",
+   "entity_id": "e69",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Included",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1136,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Tech & Equipment",
+   "entity_id": "e263",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Tech & Equipment | Daylight projector, high-speed Wi-Fi (with LTE backup), 1–2 flipcharts, whiteboard (on request) | Projector & screen (Venus), chalkboard table (Delphi), flipchart, moderation kit, h",
+   "url": null,
+   "source": "table",
+   "offset": 1314,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Comfort & Extras",
+   "entity_id": "e76",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Comfort & Extras | Quiet air conditioning, direct access to a 50+ m² rooftop terrace & courtyard | High ceilings, lots of natural daylight, on-site reception support, courtyard/terrace areas",
+   "url": null,
+   "source": "table",
+   "offset": 1538,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Transit",
+   "entity_id": "e264",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Transit | Short walk to U4 (*Kettenbrückengasse*), U3, and buses 57A / 13A | ~10–12 min walk to U3 / U6; close to trams 5, 33, 46 and bus 48A",
+   "url": null,
+   "source": "table",
+   "offset": 1741,
+   "alt_names": []
+  },
+  {
+   "name_raw": "57A / 13A",
+   "entity_id": "e265",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Transit | Short walk to U4 (*Kettenbrückengasse*), U3, and buses 57A / 13A | ~10–12 min walk to U3 / U6; close to trams 5, 33, 46 and bus 48A",
+   "url": null,
+   "source": "table",
+   "offset": 1805,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking Vienna",
+   "entity_id": "e77",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "*Note on naming:* If by \"Cowork Vienna\" you meant Coworking Vienna (CO20) at Karajangasse in the 20th district, they offer a dedicated 6-person meeting room for €150 net/day (with a TV screen, whitebo",
+   "url": null,
+   "source": "prose",
+   "offset": 3180,
+   "alt_names": []
+  },
+  {
+   "name_raw": "20th district",
+   "entity_id": "e266",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "*Note on naming:* If by \"Cowork Vienna\" you meant Coworking Vienna (CO20) at Karajangasse in the 20th district, they offer a dedicated 6-person meeting room for €150 net/day (with a TV screen, whitebo",
+   "url": null,
+   "source": "prose",
+   "offset": 3231,
+   "alt_names": []
+  },
+  {
+   "name_raw": "TV",
+   "entity_id": "e51",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "TV",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3324,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "For a 6-person meeting in Vienna, Cowork Vienna is generally the better value and more comfortable all-rounder, while Loffice Vienna is the better pick if you want a bigger industrial-loft aesthetic o",
+   "url": null,
+   "source": "prose",
+   "offset": 34,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Coworking Vienna / CO20",
+   "entity_id": "e267",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "*(Note: This compares Cowork Vienna on Stiegengasse in the 6th district. If you meant Coworking Vienna / CO20 in the 20th district, see the brief note at the end.)*",
+   "url": null,
+   "source": "prose",
+   "offset": 363,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 524,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 566,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 684,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "Vienna",
+   26
+  ],
+  [
+   "Cowork Vienna",
+   36
+  ],
+  [
+   "Loffice Vienna",
+   124
+  ],
+  [
+   "Note",
+   275
+  ],
+  [
+   "This",
+   281
+  ],
+  [
+   "Cowork Vienna",
+   297
+  ],
+  [
+   "Stiegengasse",
+   316
+  ],
+  [
+   "If",
+   350
+  ],
+  [
+   "Coworking Vienna",
+   365
+  ],
+  [
+   "CO20",
+   384
+  ],
+  [
+   "Side-by-Side Comparison",
+   456
+  ],
+  [
+   "Feature",
+   483
+  ],
+  [
+   "Cowork Vienna",
+   495
+  ],
+  [
+   "Naschmarkt",
+   524
+  ],
+  [
+   "Loffice Vienna",
+   541
+  ],
+  [
+   "Neubau",
+   566
+  ],
+  [
+   "Address",
+   604
+  ],
+  [
+   "Stiegengasse",
+   616
+  ],
+  [
+   "Vienna",
+   638
+  ],
+  [
+   "Schottenfeldgasse",
+   647
+  ],
+  [
+   "Vienna",
+   674
+  ],
+  [
+   "Room Options",
+   687
+  ],
+  [
+   "Large Meeting Room",
+   714
+  ],
+  [
+   "Delphi",
+   775
+  ],
+  [
+   "Venus",
+   825
+  ],
+  [
+   "Pricing",
+   877
+  ],
+  [
+   "VAT",
+   892
+  ],
+  [
+   "Delphi",
+   1035
+  ],
+  [
+   "Venus",
+   1062
+  ],
+  [
+   "Full-day",
+   1074
+  ],
+  [
+   "Drinks & Food",
+   1116
+  ],
+  [
+   "Included",
+   1136
+  ],
+  [
+   "Coffee",
+   1148
+  ],
+  [
+   "Naschmarkt",
+   1193
+  ],
+  [
+   "Open",
+   1219
+  ],
+  [
+   "Tech & Equipment",
+   1318
+  ],
+  [
+   "Daylight",
+   1339
+  ],
+  [
+   "Wi-Fi",
+   1370
+  ],
+  [
+   "LTE",
+   1382
+  ],
+  [
+   "Projector",
+   1437
+  ],
+  [
+   "Venus",
+   1457
+  ],
+  [
+   "Delphi",
+   1483
+  ],
+  [
+   "Wi-Fi",
+   1530
+  ],
+  [
+   "Comfort & Extras",
+   1542
+  ],
+  [
+   "Quiet",
+   1563
+  ],
+  [
+   "High",
+   1647
+  ],
+  [
+   "Transit",
+   1745
+  ],
+  [
+   "Short",
+   1757
+  ],
+  [
+   "U4",
+   1773
+  ],
+  [
+   "Kettenbrückengasse",
+   1780
+  ],
+  [
+   "U3",
+   1804
+  ],
+  [
+   "A",
+   1824
+  ],
+  [
+   "A",
+   1830
+  ],
+  [
+   "U3",
+   1857
+  ],
+  [
+   "U6",
+   1862
+  ],
+  [
+   "A",
+   1909
+  ],
+  [
+   "Which Should You Choose",
+   1925
+  ],
+  [
+   "Choose Cowork Vienna",
+   1955
+  ],
+  [
+   "Budget",
+   1988
+  ],
+  [
+   "At",
+   2018
+  ],
+  [
+   "Loffice",
+   2091
+  ],
+  [
+   "You",
+   2155
+  ],
+  [
+   "It",
+   2209
+  ],
+  [
+   "Biedermeier",
+   2252
+  ],
+  [
+   "Convenience",
+   2319
+  ],
+  [
+   "U-Bahn",
+   2338
+  ],
+  [
+   "Being",
+   2360
+  ],
+  [
+   "Naschmarkt",
+   2377
+  ],
+  [
+   "U4",
+   2396
+  ],
+  [
+   "Choose Loffice Vienna",
+   2455
+  ],
+  [
+   "You",
+   2489
+  ],
+  [
+   "Set",
+   2545
+  ],
+  [
+   "Loffice",
+   2614
+  ],
+  [
+   "Delphi",
+   2690
+  ],
+  [
+   "You",
+   2755
+  ],
+  [
+   "Loffice",
+   2797
+  ],
+  [
+   "You",
+   2988
+  ],
+  [
+   "Venus",
+   3021
+  ],
+  [
+   "Cowork Vienna",
+   3096
+  ],
+  [
+   "Note",
+   3131
+  ],
+  [
+   "If",
+   3148
+  ],
+  [
+   "Cowork Vienna",
+   3155
+  ],
+  [
+   "Coworking Vienna",
+   3182
+  ],
+  [
+   "CO20",
+   3200
+  ],
+  [
+   "Karajangasse",
+   3211
+  ],
+  [
+   "TV",
+   3324
+  ],
+  [
+   "It",
+   3396
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

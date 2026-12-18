@@ -1,0 +1,173 @@
+{
+ "answer_id": "a-claude-cli-p14-r1",
+ "prompt_id": "p14",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Regus: One Vienna page says rooms cost €25–85 per hour, and another says from €29. Half-day bookings get 20% off and full days get 30% off.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 72,
+   "alt_names": []
+  },
+  {
+   "name_raw": "HubbleHQ",
+   "entity_id": "e25",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "HubbleHQ: This aggregator lists Vienna at about $30–80 per hour. It gives an average of about $60, and the price depends on group size.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 367,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 2,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 72,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://regus.com/en-us/austria/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+  "https://www.regus.com/en/at/meeting-rooms",
+  "https://spacesworks.com/en/at/meeting-rooms",
+  "https://hubblehq.com/meeting-rooms/vienna"
+ ],
+ "cited_domains": [
+  "regus.com",
+  "spacesworks.com",
+  "hubblehq.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Vienna",
+   0
+  ],
+  [
+   "Regus",
+   76
+  ],
+  [
+   "One Vienna",
+   85
+  ],
+  [
+   "Half-day",
+   161
+  ],
+  [
+   "Spaces",
+   222
+  ],
+  [
+   "Rooms",
+   232
+  ],
+  [
+   "The Kaisermühlen",
+   308
+  ],
+  [
+   "HubbleHQ",
+   371
+  ],
+  [
+   "This",
+   383
+  ],
+  [
+   "Vienna",
+   405
+  ],
+  [
+   "It",
+   438
+  ],
+  [
+   "Austria-wide",
+   513
+  ],
+  [
+   "Regus",
+   529
+  ],
+  [
+   "Spaces",
+   539
+  ],
+  [
+   "That",
+   581
+  ],
+  [
+   "Vienna",
+   611
+  ],
+  [
+   "Vienna",
+   624
+  ],
+  [
+   "Some",
+   660
+  ],
+  [
+   "Black Friday",
+   679
+  ],
+  [
+   "Regus",
+   707
+  ],
+  [
+   "Check",
+   767
+  ],
+  [
+   "VAT",
+   838
+  ],
+  [
+   "To",
+   844
+  ],
+  [
+   "If",
+   960
+  ],
+  [
+   "I",
+   1011
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

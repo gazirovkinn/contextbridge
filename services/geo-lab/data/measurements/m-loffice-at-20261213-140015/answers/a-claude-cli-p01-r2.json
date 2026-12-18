@@ -1,0 +1,100 @@
+{
+ "answer_id": "a-claude-cli-p01-r2",
+ "attempt_id": "a-claude-cli-p01-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p01",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:20:26+00:00",
+ "seconds": 17.088,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wo kann ich in Wien stundenweise einen Besprechungsraum für 6 Personen mieten, am besten zentral gelegen?",
+ "raw_text": "Für 6 Personen und zentrale Lage in Wien kommen diese Anbieter infrage:\n\n**Anbieter mit Stundenbuchung**\n- **Regus**: Es gibt mehrere Standorte in Wien. Ein Raum am Kohlmarkt (Innere Stadt) lag laut einer Übersicht bei etwa 59 € pro Stunde. Am Standort Mariahilfer Straße 123 waren es etwa 39 € pro Stunde. Bei Ganztagesbuchungen gibt es teils Rabatt.\n- **Spaces**: Die Räume beginnen laut Anbieter bei etwa 29 € pro Stunde. Welche Standorte für 6 Personen passen, sehen Sie in der Suche.\n- **LiquidSpace, Spaces Vienna Icon (Hauptbahnhof)**: Der Anbieter nennt dort einen privaten Meetingraum für 6 Personen. Die Lage ist gut an den Verkehr angebunden, aber nicht direkt in der Innenstadt.\n- **Radisson RED Vienna (Schottenring)**: Das Hotel hat einen kleinen Raum für bis zu 6 Personen mit TV/Projektor und Whiteboard oder Flipchart. Der Standort ist sehr zentral.\n- **Plattformen wie Eventflare, Zipcube, Headbox und Workin.space**: Dort finden Sie kleine Räume mit Filter nach Personenzahl und Bezirk. Oft nennen sie die genaue Adresse erst nach der Buchung.\n\n**Tipps**\n- Die Preise stammen teils aus undatierten Übersichten. Prüfen Sie sie vor der Buchung auf der jeweiligen Seite.\n- Für zentrale Lage suchen Sie nach den Bezirken 1010, 1020 (Schottenring) oder 1030 (Hauptbahnhof/Landstraße).\n- Fragen Sie nach Zusatzkosten für Technik, Catering und Mindestbuchungsdauer.\n\nWenn Sie mir Datum, Uhrzeit und Budget nennen, grenze ich die Auswahl gerne weiter ein.\n\nQuellen:\n- [Spaces Vienna: Meeting room rental](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Regus: Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [LiquidSpace: Private Meeting Room for 6](https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room)\n- [Headbox: Radisson RED Vienna](https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063)\n- [Workin.space: Tagungsräume Wien](https://workin.space/de/tagungsraum/osterreich/viena)\n- [Eventflare: Mini meeting room](https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings)\n- [Zipcube: Concentrate Room 6](https://www.zipcube.com/de/ap/meeting/m9sdryof9cak)",
+ "citations": [
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces Vienna: Meeting room rental"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus: Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "title": "LiquidSpace: Private Meeting Room for 6"
+  },
+  {
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "title": "Headbox: Radisson RED Vienna"
+  },
+  {
+   "url": "https://workin.space/de/tagungsraum/osterreich/viena",
+   "title": "Workin.space: Tagungsräume Wien"
+  },
+  {
+   "url": "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "title": "Eventflare: Mini meeting room"
+  },
+  {
+   "url": "https://www.zipcube.com/de/ap/meeting/m9sdryof9cak",
+   "title": "Zipcube: Concentrate Room 6"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5627,
+  "output_tokens": 1400,
+  "cost_usd": 0.0359794
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Besprechungsraum stundenweise mieten Wien Zentrum 6 Personen Meetingraum"
+  ],
+  "search_result_urls": [
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "https://eventflare.io/spaces/vienna/meeting-space-for-small-scale-gatherings",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://eventflare.io/spaces/charming-meeting-room-for-formal-encounters",
+   "https://www.spacesworks.com/sv/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.zipcube.com/uk/ap/meeting/m755mhfkja4g",
+   "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.zipcube.com/de/ap/meeting/m9sdryof9cak",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://workin.space/de/tagungsraum/osterreich/viena"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "answer_id": "a-gemini-p16-r2",
+ "prompt_id": "p16",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "210 net",
+   "entity_id": "e297",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Same price, much better setup: Both Light and Urban start at €70/hr net (about €210 net for 3 hours)—the same hourly rate as Loffice's comparable *Venus* room (€70/hr net) and only €10/hr more than *D",
+   "url": null,
+   "source": "bulleted",
+   "offset": 210,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 2,
+   "is_offer": true,
+   "snippet": "Full-day Welcome Desk for guests: Listed business hours are Mon–Fri 08:00–17:00 with a staffed Welcome Desk for guest reception and tech support, plus free access to the myhive Lounge, inner courtyard",
+   "url": null,
+   "source": "bulleted",
+   "offset": 260,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Venus",
+   "entity_id": "e44",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Venus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 282,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi",
+   "entity_id": "e43",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Delphi",
+   "url": null,
+   "source": "known_entity",
+   "offset": 334,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 983,
+   "alt_names": []
+  },
+  {
+   "name_raw": "U3 Rochusgasse",
+   "entity_id": "e298",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Easy transit: Ungargasse 37 (1030 Vienna) is about a 5-minute walk from U3 Rochusgasse.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1214,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Email",
+   "entity_id": "e299",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Email: ungargasse@myhive-offices.com",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1342,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Phone",
+   "entity_id": "e300",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Phone: +43 1 3618500",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1387,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Pick",
+   "entity_id": "e143",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Pick",
+   "url": null,
+   "source": "known_entity",
+   "offset": 0,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Light",
+   "entity_id": "e84",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Pick myhive Ungargasse (book the Light or Urban room).",
+   "url": null,
+   "source": "prose",
+   "offset": 37,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Urban",
+   "entity_id": "e85",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Pick myhive Ungargasse (book the Light or Urban room).",
+   "url": null,
+   "source": "prose",
+   "offset": 50,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 11,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 210,
+ "offer_position": 2,
+ "offer_in_top3": true,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Pick",
+   0
+  ],
+  [
+   "Ungargasse",
+   14
+  ],
+  [
+   "Light",
+   39
+  ],
+  [
+   "Urban",
+   52
+  ],
+  [
+   "Why",
+   72
+  ],
+  [
+   "Ungargasse",
+   83
+  ],
+  [
+   "Same",
+   117
+  ],
+  [
+   "Both",
+   150
+  ],
+  [
+   "Light",
+   157
+  ],
+  [
+   "Urban",
+   171
+  ],
+  [
+   "Loffice",
+   260
+  ],
+  [
+   "Venus",
+   282
+  ],
+  [
+   "Delphi",
+   334
+  ],
+  [
+   "A",
+   497
+  ],
+  [
+   "C",
+   499
+  ],
+  [
+   "Full-day Welcome Desk",
+   508
+  ],
+  [
+   "Listed",
+   544
+  ],
+  [
+   "Mon",
+   572
+  ],
+  [
+   "Fri",
+   576
+  ],
+  [
+   "Welcome Desk",
+   609
+  ],
+  [
+   "Lounge",
+   691
+  ],
+  [
+   "By",
+   736
+  ],
+  [
+   "Loffice",
+   751
+  ],
+  [
+   "Mon",
+   785
+  ],
+  [
+   "Fri",
+   789
+  ],
+  [
+   "Easier",
+   874
+  ],
+  [
+   "With",
+   905
+  ],
+  [
+   "Monday",
+   939
+  ],
+  [
+   "Dec",
+   947
+  ],
+  [
+   "Spacebase",
+   983
+  ],
+  [
+   "Loffice",
+   1037
+  ],
+  [
+   "Ungargasse",
+   1084
+  ],
+  [
+   "Easy",
+   1140
+  ],
+  [
+   "Ungargasse",
+   1156
+  ],
+  [
+   "Vienna",
+   1176
+  ],
+  [
+   "U3 Rochusgasse",
+   1216
+  ],
+  [
+   "How",
+   1239
+  ],
+  [
+   "Contact",
+   1251
+  ],
+  [
+   "Ungargasse",
+   1266
+  ],
+  [
+   "Light",
+   1299
+  ],
+  [
+   "Urban",
+   1312
+  ],
+  [
+   "Email",
+   1346
+  ],
+  [
+   "Phone",
+   1391
+  ],
+  [
+   "Only",
+   1419
+  ],
+  [
+   "Loffice",
+   1431
+  ],
+  [
+   "Schottenfeldgasse",
+   1444
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

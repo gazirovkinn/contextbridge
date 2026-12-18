@@ -1,0 +1,447 @@
+{
+ "answer_id": "a-gemini-p14-r2",
+ "prompt_id": "p14",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(7th district – Neubau)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 210,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 251,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lviv",
+   "entity_id": "e81",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lviv (standing room, up to 4 people): €15/hr net (€105/day)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 262,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Pod",
+   "entity_id": "e82",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The Pod (up to 4 people): €17/hr net (€110/day)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 334,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "The Aquarium (up to 10 people): €32/hr net (€220/day)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 394,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Postservice.at *(1st district – near Schwedenplatz)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 559,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 602,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Cowork Vienna *(near Naschmarkt – 4th/5th district)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 743,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 770,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Regus / IWG *(multiple locations across Vienna, including outskirts/Twin Towers & Hauptbahnhof)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 961,
+   "alt_names": [
+    "IWG"
+   ]
+  },
+  {
+   "name_raw": "Twin Towers &",
+   "entity_id": "e70",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Twin Towers & Hauptbahnhof",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1035,
+   "alt_names": []
+  },
+  {
+   "name_raw": "imGrätzl.at",
+   "entity_id": "e13",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "imGrätzl.at (\"Raumteiler\"): Neighborhood spaces, shared studios, and small offices rented out hourly by local businesses or creatives, often starting around €10–€15/hr.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1232,
+   "alt_names": [
+    "\"Raumteiler\""
+   ]
+  },
+  {
+   "name_raw": "wienXtra",
+   "entity_id": "e293",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "wienXtra (Jugendinfo) & Gebietsbetreuung Stadterneuerung (GB\\*): Free meeting spaces available on weekdays/by arrangement for youth groups, non-profits, or open neighborhood/community initiatives (not",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1411,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Spacebase – Good for filtering Vienna rooms by hourly price (some basic/side rooms start around €12–€15/hr) and district.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1762,
+   "alt_names": []
+  },
+  {
+   "name_raw": "MatchOffice",
+   "entity_id": "e10",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "workin.space & MatchOffice – Useful for comparing business centers and coworking rooms.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1911,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2285,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Hourly Rates",
+   "url": null,
+   "source": "known_entity",
+   "offset": 196,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 17,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 210,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Affordable",
+   0
+  ],
+  [
+   "Vienna",
+   35
+  ],
+  [
+   "Cheapest Direct Venues",
+   172
+  ],
+  [
+   "Hourly Rates",
+   196
+  ],
+  [
+   "Impact Hub Vienna",
+   214
+  ],
+  [
+   "Neubau",
+   251
+  ],
+  [
+   "Lviv",
+   266
+  ],
+  [
+   "The Pod",
+   338
+  ],
+  [
+   "The Aquarium",
+   398
+  ],
+  [
+   "Notes",
+   463
+  ],
+  [
+   "NGOs",
+   471
+  ],
+  [
+   "Postservice.at",
+   563
+  ],
+  [
+   "Schwedenplatz",
+   602
+  ],
+  [
+   "Small",
+   622
+  ],
+  [
+   "Usually",
+   708
+  ],
+  [
+   "Wi-Fi",
+   725
+  ],
+  [
+   "Cowork Vienna",
+   747
+  ],
+  [
+   "Naschmarkt",
+   770
+  ],
+  [
+   "Bright",
+   806
+  ],
+  [
+   "Wi-Fi",
+   926
+  ],
+  [
+   "Regus",
+   965
+  ],
+  [
+   "IWG",
+   973
+  ],
+  [
+   "Vienna",
+   1007
+  ],
+  [
+   "Twin Towers & Hauptbahnhof",
+   1035
+  ],
+  [
+   "Entry-level",
+   1068
+  ],
+  [
+   "Ultra-Budget & Community Options",
+   1187
+  ],
+  [
+   "Grätzl.at",
+   1238
+  ],
+  [
+   "Raumteiler",
+   1250
+  ],
+  [
+   "Neighborhood",
+   1266
+  ],
+  [
+   "Xtra",
+   1419
+  ],
+  [
+   "Jugendinfo",
+   1425
+  ],
+  [
+   "Gebietsbetreuung Stadterneuerung",
+   1443
+  ],
+  [
+   "GB",
+   1477
+  ],
+  [
+   "Free",
+   1486
+  ],
+  [
+   "Best Aggregators",
+   1661
+  ],
+  [
+   "Compare & Book Live\nIf",
+   1681
+  ],
+  [
+   "Spacebase",
+   1766
+  ],
+  [
+   "Good",
+   1780
+  ],
+  [
+   "Vienna",
+   1799
+  ],
+  [
+   "MatchOffice",
+   1913
+  ],
+  [
+   "Useful",
+   1929
+  ],
+  [
+   "Quick Booking Tips",
+   1998
+  ],
+  [
+   "Check Net",
+   2021
+  ],
+  [
+   "Gross",
+   2035
+  ],
+  [
+   "Austrian",
+   2044
+  ],
+  [
+   "VAT",
+   2112
+  ],
+  [
+   "USt",
+   2117
+  ],
+  [
+   "Half-day",
+   2160
+  ],
+  [
+   "Once",
+   2179
+  ],
+  [
+   "District",
+   2285
+  ],
+  [
+   "Rooms",
+   2307
+  ],
+  [
+   "U-Bahn",
+   2434
+  ],
+  [
+   "If",
+   2443
+  ],
+  [
+   "I",
+   2578
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

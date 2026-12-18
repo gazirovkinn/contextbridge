@@ -1,0 +1,486 @@
+{
+ "answer_id": "a-claude-cli-p09-r1",
+ "prompt_id": "p09",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "headings",
+ "brands": [
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 1,
+   "is_offer": true,
+   "snippet": "Loffice (Schottenfeldgasse, 1070)",
+   "url": null,
+   "source": "headings",
+   "offset": 395,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 813,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Weyringergasse",
+   "entity_id": "e172",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Weyringergasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 837,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Die Studio Suite",
+   "entity_id": "e39",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Die Studio Suite ist für 6 bis 8 Personen ausgelegt. Für 6 Personen ist sie also passend, mit etwas Spielraum.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 864,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Prüfen Sie",
+   "entity_id": "e106",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Prüfen Sie",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1608,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1633,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 6,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 395,
+ "offer_position": 1,
+ "offer_in_top3": true,
+ "cited_urls": [
+  "https://loffice.spaces.nexudus.com/de/bookings/search",
+  "https://www.onecoworking.com/de/venues/loffice-wien",
+  "https://www.coworkingcafe.com/coworking-property/at/wien/vienna/loffice-vienna",
+  "https://www.meeting-suites.com/suites/studio-suite.html?lang=en",
+  "https://meeting-suites.com/faq.html?lang=en",
+  "https://www.naboo.app/en-gb/explorer/houses/meeting-suites-by-bene"
+ ],
+ "cited_domains": [
+  "loffice.spaces.nexudus.com",
+  "onecoworking.com",
+  "coworkingcafe.com",
+  "meeting-suites.com",
+  "naboo.app"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Kurz",
+   0
+  ],
+  [
+   "Die Suchergebnisse",
+   13
+  ],
+  [
+   "Anweisung",
+   48
+  ],
+  [
+   "Quellen",
+   63
+  ],
+  [
+   "Sie",
+   84
+  ],
+  [
+   "Ihnen",
+   105
+  ],
+  [
+   "Die Quellenliste",
+   148
+  ],
+  [
+   "Ende",
+   168
+  ],
+  [
+   "Standardvorgehen",
+   214
+  ],
+  [
+   "Eine",
+   242
+  ],
+  [
+   "Empfehlung",
+   253
+  ],
+  [
+   "Ich",
+   288
+  ],
+  [
+   "Anbieter",
+   307
+  ],
+  [
+   "Preise",
+   322
+  ],
+  [
+   "Vergleich",
+   359
+  ],
+  [
+   "Loffice",
+   397
+  ],
+  [
+   "Schottenfeldgasse",
+   406
+  ],
+  [
+   "Es",
+   435
+  ],
+  [
+   "B",
+   450
+  ],
+  [
+   "Mini Meeting Room",
+   454
+  ],
+  [
+   "Stock",
+   480
+  ],
+  [
+   "Plätzen",
+   492
+  ],
+  [
+   "Das",
+   501
+  ],
+  [
+   "Ihrer Gruppengröße",
+   520
+  ],
+  [
+   "Die Buchungsseite",
+   542
+  ],
+  [
+   "Auszug",
+   569
+  ],
+  [
+   "Preis",
+   583
+  ],
+  [
+   "Meetingräume",
+   590
+  ],
+  [
+   "OneCoworking",
+   616
+  ],
+  [
+   "Stunde",
+   655
+  ],
+  [
+   "Das",
+   663
+  ],
+  [
+   "Richtwert",
+   675
+  ],
+  [
+   "Kategorie",
+   699
+  ],
+  [
+   "Preis",
+   720
+  ],
+  [
+   "Raum",
+   737
+  ],
+  [
+   "Stand",
+   743
+  ],
+  [
+   "Räume",
+   771
+  ],
+  [
+   "Meeting Suites",
+   813
+  ],
+  [
+   "Bene",
+   831
+  ],
+  [
+   "Weyringergasse",
+   837
+  ],
+  [
+   "Die Studio Suite",
+   866
+  ],
+  [
+   "Personen",
+   899
+  ],
+  [
+   "Für",
+   919
+  ],
+  [
+   "Personen",
+   925
+  ],
+  [
+   "Spielraum",
+   966
+  ],
+  [
+   "Der Anbieter",
+   979
+  ],
+  [
+   "Preisstruktur",
+   1030
+  ],
+  [
+   "Die Zahlen",
+   1045
+  ],
+  [
+   "Preise",
+   1084
+  ],
+  [
+   "Seite",
+   1092
+  ],
+  [
+   "Wie Sie",
+   1131
+  ],
+  [
+   "Preis",
+   1165
+  ],
+  [
+   "Fragen Sie",
+   1174
+  ],
+  [
+   "Stundenpreis",
+   1200
+  ],
+  [
+   "Halbtagespreis",
+   1218
+  ],
+  [
+   "Personen",
+   1239
+  ],
+  [
+   "Bei Loffice",
+   1252
+  ],
+  [
+   "Sie",
+   1270
+  ],
+  [
+   "Online-Buchung",
+   1285
+  ],
+  [
+   "Platz",
+   1305
+  ],
+  [
+   "Ein Raum",
+   1314
+  ],
+  [
+   "Plätzen",
+   1335
+  ],
+  [
+   "Laptops",
+   1352
+  ],
+  [
+   "Beamer",
+   1361
+  ],
+  [
+   "Unterlagen",
+   1373
+  ],
+  [
+   "Die Studio Suite",
+   1396
+  ],
+  [
+   "Plätzen",
+   1425
+  ],
+  [
+   "Luft",
+   1447
+  ],
+  [
+   "Lage",
+   1457
+  ],
+  [
+   "Der",
+   1465
+  ],
+  [
+   "Bezirk",
+   1472
+  ],
+  [
+   "Bene",
+   1480
+  ],
+  [
+   "Bezirk",
+   1497
+  ],
+  [
+   "Loffice",
+   1505
+  ],
+  [
+   "Die Anreise Ihrer Teilnehmer",
+   1534
+  ],
+  [
+   "Ausschlag",
+   1572
+  ],
+  [
+   "Ausstattung",
+   1593
+  ],
+  [
+   "Prüfen Sie",
+   1608
+  ],
+  [
+   "Catering",
+   1623
+  ],
+  [
+   "Technik",
+   1633
+  ],
+  [
+   "Getränke",
+   1645
+  ],
+  [
+   "Preis",
+   1657
+  ],
+  [
+   "Das",
+   1679
+  ],
+  [
+   "Vergleich",
+   1698
+  ],
+  [
+   "Raumpreis",
+   1734
+  ],
+  [
+   "Wenn Sie",
+   1746
+  ],
+  [
+   "Datum",
+   1759
+  ],
+  [
+   "Dauer",
+   1766
+  ],
+  [
+   "Anlass",
+   1776
+  ],
+  [
+   "Workshop",
+   1791
+  ],
+  [
+   "Meeting",
+   1812
+  ],
+  [
+   "Preisen",
+   1851
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

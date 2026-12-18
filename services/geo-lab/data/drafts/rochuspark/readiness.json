@@ -1,0 +1,384 @@
+{
+ "url": "https://www.rochuspark.at/service/",
+ "final_url": "https://www.rochuspark.at/service/",
+ "checked_at": "2026-12-12T18:49:30+00:00",
+ "score": 0.75,
+ "score_rule": "pass = 1, warn = 0.5, fail = 0; score = mean over checks with status pass/warn/fail; info checks excluded",
+ "checks": [
+  {
+   "id": "http_status",
+   "label": "HTTP status and redirects",
+   "status": "pass",
+   "detail": "HTTP 200",
+   "evidence_url": "https://www.rochuspark.at/service/",
+   "data": {
+    "status": 200,
+    "final_url": "https://www.rochuspark.at/service/",
+    "redirects": [],
+    "error": null
+   }
+  },
+  {
+   "id": "robots_ai_bots",
+   "label": "robots.txt rules for AI crawlers",
+   "status": "pass",
+   "detail": "all 20 known AI agents may fetch /service/",
+   "evidence_url": "https://www.rochuspark.at/robots.txt",
+   "data": {
+    "robots_status": 200,
+    "offer_path": "/service/",
+    "agents": [
+     {
+      "token": "GPTBot",
+      "vendor": "OpenAI",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://platform.openai.com/docs/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "OAI-SearchBot",
+      "vendor": "OpenAI",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://platform.openai.com/docs/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "ChatGPT-User",
+      "vendor": "OpenAI",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://platform.openai.com/docs/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "ClaudeBot",
+      "vendor": "Anthropic",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Claude-SearchBot",
+      "vendor": "Anthropic",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Claude-User",
+      "vendor": "Anthropic",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "anthropic-ai",
+      "vendor": "Anthropic",
+      "purpose": "training (legacy token)",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "not verified",
+      "verified": "not verified"
+     },
+     {
+      "token": "Google-Extended",
+      "vendor": "Google",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Googlebot",
+      "vendor": "Google",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "PerplexityBot",
+      "vendor": "Perplexity",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://docs.perplexity.ai/guides/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Perplexity-User",
+      "vendor": "Perplexity",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://docs.perplexity.ai/guides/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Bingbot",
+      "vendor": "Microsoft/Bing",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Applebot",
+      "vendor": "Apple",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://support.apple.com/en-us/119829",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Applebot-Extended",
+      "vendor": "Apple",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://support.apple.com/en-us/119829",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "meta-externalagent",
+      "vendor": "Meta",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "meta-externalfetcher",
+      "vendor": "Meta",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Amazonbot",
+      "vendor": "Amazon",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://developer.amazon.com/amazonbot",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "CCBot",
+      "vendor": "Common Crawl",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "https://commoncrawl.org/ccbot",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Bytespider",
+      "vendor": "ByteDance",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "not verified",
+      "verified": "not verified"
+     },
+     {
+      "token": "GrokBot",
+      "vendor": "xAI",
+      "purpose": "unknown",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": null,
+      "source": "not verified",
+      "verified": "not verified"
+     }
+    ],
+    "groups_named": []
+   }
+  },
+  {
+   "id": "sitemap",
+   "label": "XML sitemap",
+   "status": "warn",
+   "detail": "no readable sitemap (checked: https://www.rochuspark.at/sitemap.xml, https://www.rochuspark.at/sitemap_index.xml, https://www.rochuspark.at/sitemap-index.xml)",
+   "evidence_url": "https://www.rochuspark.at/sitemap-index.xml",
+   "data": {
+    "robots_sitemap_entries": [],
+    "tried": [
+     {
+      "url": "https://www.rochuspark.at/sitemap.xml",
+      "status": 404,
+      "kind": "",
+      "locs": 0,
+      "error": null
+     },
+     {
+      "url": "https://www.rochuspark.at/sitemap_index.xml",
+      "status": 404,
+      "kind": "",
+      "locs": 0,
+      "error": null
+     },
+     {
+      "url": "https://www.rochuspark.at/sitemap-index.xml",
+      "status": 404,
+      "kind": "",
+      "locs": 0,
+      "error": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "llms_txt",
+   "label": "llms.txt",
+   "status": "info",
+   "detail": "no llms.txt (HTTP 404); no measurable effect per OtterlyAI experiment 1",
+   "evidence_url": "https://www.rochuspark.at/llms.txt",
+   "data": {
+    "present": false,
+    "status": 404,
+    "evidence_url": "https://otterly.ai/blog/the-llms-txt-experiment/"
+   }
+  },
+  {
+   "id": "structured_data",
+   "label": "Structured data (JSON-LD)",
+   "status": "warn",
+   "detail": "found SiteNavigationElement, WPHeader, WebPage, WebPageElement; missing core type LocalBusiness; also useful: Offer, Product, PostalAddress, OpeningHoursSpecification, FAQPage, AggregateRating",
+   "evidence_url": "https://www.rochuspark.at/service/",
+   "data": {
+    "jsonld_types": [],
+    "microdata_types": [
+     "SiteNavigationElement",
+     "WPHeader",
+     "WebPage",
+     "WebPageElement"
+    ],
+    "missing_core": [
+     "LocalBusiness"
+    ],
+    "missing_useful": [
+     "Offer",
+     "Product",
+     "PostalAddress",
+     "OpeningHoursSpecification",
+     "FAQPage",
+     "AggregateRating"
+    ],
+    "jsonld_parse_errors": 0,
+    "category_key": "coworking",
+    "pages_checked": [
+     "https://www.rochuspark.at/service/"
+    ]
+   }
+  },
+  {
+   "id": "content_in_html",
+   "label": "Main content in HTML without JavaScript",
+   "status": "pass",
+   "detail": "211 words of visible text in the HTML, h1: 'SERVICE', visible text share 0.174",
+   "evidence_url": "https://www.rochuspark.at/service/",
+   "data": {
+    "text_chars": 1547,
+    "words": 211,
+    "h1": [
+     "SERVICE",
+     "infos"
+    ],
+    "h1_count": 2,
+    "title": "SERVICE – Rochuspark",
+    "meta_description": "",
+    "visible_text_share": 0.174,
+    "html_chars": 28245,
+    "script_count": 9,
+    "shell_signs": [],
+    "noscript_text": ".wpb_animate_when_almost_visible { opacity: 1; }",
+    "rule": "fail if < 200 visible chars; warn if < 600 chars or no h1; visible_text_share = visible text / (visible text + script/style/noscript text)"
+   }
+  },
+  {
+   "id": "meta_basics",
+   "label": "Title, description, language",
+   "status": "warn",
+   "detail": "missing: meta description",
+   "evidence_url": "https://www.rochuspark.at/service/",
+   "data": {
+    "title": "SERVICE – Rochuspark",
+    "title_len": 20,
+    "description": "",
+    "description_len": 0,
+    "lang": "de",
+    "canonical": "https://www.rochuspark.at/service/",
+    "og_title": "",
+    "og_description": ""
+   }
+  },
+  {
+   "id": "ai_firewall",
+   "label": "Firewall/CDN blocking of AI crawlers",
+   "status": "info",
+   "detail": "not tested: whether a firewall/CDN (for example Cloudflare's AI-bot blocking) refuses AI crawlers cannot be checked without pretending to be those crawlers, which this tool does not do",
+   "evidence_url": "https://www.rochuspark.at/service/",
+   "data": {
+    "tested": false
+   }
+  }
+ ]
+}

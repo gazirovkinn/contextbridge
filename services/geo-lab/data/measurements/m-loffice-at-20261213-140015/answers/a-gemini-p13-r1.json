@@ -1,0 +1,57 @@
+{
+ "answer_id": "a-gemini-p13-r1",
+ "attempt_id": "a-gemini-p13-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p13",
+ "rep": 1,
+ "engine": "gemini",
+ "model": "Gemini 4 Hydrogen (High)",
+ "ts": "2026-12-13T13:10:20+00:00",
+ "seconds": 67.953,
+ "ok": true,
+ "error": null,
+ "prompt_text": "I need a quiet, private room in Vienna for a job interview tomorrow for just one or two hours, without a half-day minimum. Any options?",
+ "raw_text": "Yes—several spaces in Vienna let you book a private room strictly **by the hour** (no half-day minimum) with online booking for tomorrow (Monday).\n\n### Best Options for a 1–2 Hour Interview\n\n1. **andys.cc** *(Best value for a 1-person video interview)*\n   * **What you get:** Dedicated **Web Conference Rooms** (1 person, equipped with screen, camera, and speaker) starting from **€20/hour** (excl. VAT), or larger team rooms from €45/hour.\n   * **Locations:** Multiple central spots (e.g., Stephansplatz, Urania, Belvedere, Messe, Euro Plaza).\n   * **Booking:** Non-members can book online or via the `andys` app with no membership required (bookable in 15-minute increments).\n   * *Tip:* Skip the regular Day Pass if you want a guaranteed time slot—the Day Pass includes phone booths, whereas the Web Conference Room reserves a private room specifically for your hours.\n\n2. **Impact Hub Vienna** *(1070 Neubau — Lindengasse 56/18–19)*\n   * **What you get:** **The Pod** (up to 4 people, 8 m², fitted with acoustic panels) for **€17/hour** (excl. VAT), or **Lviv** (standing room, up to 4 people) for **€15/hour** (excl. VAT). Larger rooms start at €32/hour.\n   * **Booking:** Non-members can book directly online per hour at [vienna.impacthub.net/find-a-meeting-room](https://vienna.impacthub.net/find-a-meeting-room/). Note that their front desk hours are Mon–Fri 09:00–18:00.\n\n3. **Regus / Spaces** *(Best for guaranteed instant confirmation on a Sunday)*\n   * **What you get:** Quiet, professional interview/meeting rooms starting from **€29/hour** (excl. VAT), with prime central locations like Vienna Opera or Kohlmarkt running roughly €41–€54+/hour.\n   * **Locations:** Hauptbahnhof (Icon Tower / BahnhofCity), Vienna Opera (Kärntner Ring), Kohlmarkt, Westbahnhof, Millennium Tower, DC Tower.\n   * **Booking:** Instant guest checkout online or via the Regus/Spaces app (no membership needed) for a 1- or 2-hour slot, with immediate confirmation and access instructions.\n\n4. **Spacebase (Aggregator)** *(Best if you need a specific district)*\n   * Use [spacebase.com](https://www.spacebase.com/) filtered for **Vienna** and turn on the **Instant Booking** filter so you only see rooms you can confirm immediately today for tomorrow without waiting on manual host approval.\n\n---\n\n### Quick Notes & What to Avoid\n* **Watch out for minimums elsewhere:** **Zoku Vienna** generally requires a half-day (4-hour) package, and **Loffice** often has a 3-hour minimum on larger spaces.\n* **Libraries:** **Hauptbücherei** and **ÖNB** do not offer advance online reservations for private/call booths, and quiet reading rooms aren't suitable for speaking in an interview.\n* **High-end backup:** **Ruby Paul Workspaces** (1010, Postgasse) has soundproof central rooms, though pricing starts at **€80/hour** and direct online availability for non-members can vary.\n* **Arrival buffer:** If your interview is early tomorrow morning, **Regus/Spaces** or **andys.cc** (app-based access) are the safest bets to book today and walk straight in without waiting for staff check-in.",
+ "citations": [
+  {
+   "url": "https://vienna.impacthub.net/find-a-meeting-room/",
+   "title": "vienna.impacthub.net/find-a-meeting-room"
+  },
+  {
+   "url": "https://www.spacebase.com/",
+   "title": "spacebase.com"
+  }
+ ],
+ "usage": {
+  "input_tokens": 25669,
+  "output_tokens": 5011,
+  "cost_usd": null
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_finding": "likely: search_web available and used in a direct probe; not observable per answer via agy-delegate",
+  "num_turns": 1,
+  "resolved_model": "Gemini 4 Hydrogen (High)",
+  "agy_status": "SUCCESS",
+  "agy_seconds": 65.60761,
+  "isolated": "partial",
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "agy",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i5",
+ "language": "en",
+ "question_type": "condition",
+ "branded": false,
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

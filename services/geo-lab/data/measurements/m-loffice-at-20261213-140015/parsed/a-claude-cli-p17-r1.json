@@ -1,0 +1,536 @@
+{
+ "answer_id": "a-claude-cli-p17-r1",
+ "prompt_id": "p17",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Firmenname und Adresse",
+   "entity_id": "e144",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Firmenname und Adresse müssen genau mit deinem Unternehmen übereinstimmen.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1286,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Rechtliche Mindestangaben",
+   "entity_id": "e145",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Rechtliche Mindestangaben (§ 11 UStG):",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1367,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Nettopreise",
+   "entity_id": "e50",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Nettopreise",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1693,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Regus",
+   "url": null,
+   "source": "known_entity",
+   "offset": 285,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "WeWork",
+   "entity_id": "e56",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Anbieter wählen. In Wien bieten das z. B. Regus, Spaces, WeWork, Talent Garden, Coworking-Spaces und Hotels mit Tagungsräumen an. Bei Google Maps oder auf den Anbieterseiten findest du sie mit „Meetin",
+   "url": null,
+   "source": "prose",
+   "offset": 300,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Talent Garden",
+   "entity_id": "e15",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Anbieter wählen. In Wien bieten das z. B. Regus, Spaces, WeWork, Talent Garden, Coworking-Spaces und Hotels mit Tagungsräumen an. Bei Google Maps oder auf den Anbieterseiten findest du sie mit „Meetin",
+   "url": null,
+   "source": "prose",
+   "offset": 308,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Hotels",
+   "entity_id": "e186",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hotels",
+   "url": null,
+   "source": "known_entity",
+   "offset": 344,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Stornofristen",
+   "entity_id": "e163",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Stornofristen",
+   "url": null,
+   "source": "known_entity",
+   "offset": 824,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Extras",
+   "entity_id": "e183",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Extras",
+   "url": null,
+   "source": "known_entity",
+   "offset": 842,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 9,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 1286,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "Datum",
+   2
+  ],
+  [
+   "Heute",
+   11
+  ],
+  [
+   "Sonntag",
+   21
+  ],
+  [
+   "Nächster Dienstag",
+   47
+  ],
+  [
+   "Ich",
+   95
+  ],
+  [
+   "Ablauf",
+   158
+  ],
+  [
+   "Prüfung",
+   175
+  ],
+  [
+   "Anbieters",
+   200
+  ],
+  [
+   "Verfügbarkeit",
+   215
+  ],
+  [
+   "Anbieter",
+   241
+  ],
+  [
+   "In Wien",
+   260
+  ],
+  [
+   "B",
+   282
+  ],
+  [
+   "Regus",
+   285
+  ],
+  [
+   "Spaces",
+   292
+  ],
+  [
+   "WeWork",
+   300
+  ],
+  [
+   "Talent Garden",
+   308
+  ],
+  [
+   "Coworking-Spaces",
+   323
+  ],
+  [
+   "Hotels",
+   344
+  ],
+  [
+   "Tagungsräumen",
+   355
+  ],
+  [
+   "Bei Google Maps",
+   373
+  ],
+  [
+   "Anbieterseiten",
+   402
+  ],
+  [
+   "Meetingraum Wien",
+   437
+  ],
+  [
+   "Personen",
+   456
+  ],
+  [
+   "Online-Buchungstool",
+   472
+  ],
+  [
+   "Gib Datum",
+   502
+  ],
+  [
+   "Zeit",
+   522
+  ],
+  [
+   "B",
+   531
+  ],
+  [
+   "Personenzahl",
+   548
+  ],
+  [
+   "Bezirk",
+   569
+  ],
+  [
+   "Die",
+   581
+  ],
+  [
+   "Anbieter",
+   593
+  ],
+  [
+   "Echtzeit-Verfügbarkeit",
+   609
+  ],
+  [
+   "Preis",
+   636
+  ],
+  [
+   "Bei",
+   658
+  ],
+  [
+   "Anbietern",
+   670
+  ],
+  [
+   "Schreib",
+   703
+  ],
+  [
+   "Raum",
+   718
+  ],
+  [
+   "Personen",
+   729
+  ],
+  [
+   "Di",
+   739
+  ],
+  [
+   "Stunden",
+   752
+  ],
+  [
+   "Beamer",
+   761
+  ],
+  [
+   "Whiteboard",
+   768
+  ],
+  [
+   "Frag",
+   787
+  ],
+  [
+   "Mindestbuchungsdauer",
+   802
+  ],
+  [
+   "Stornofristen",
+   824
+  ],
+  [
+   "Extras",
+   842
+  ],
+  [
+   "Catering",
+   853
+  ],
+  [
+   "Kurzfristig",
+   868
+  ],
+  [
+   "Bei",
+   890
+  ],
+  [
+   "Termin",
+   900
+  ],
+  [
+   "Tagen",
+   912
+  ],
+  [
+   "Anbietern",
+   941
+  ],
+  [
+   "Vorweihnachtliche Dienstage",
+   972
+  ],
+  [
+   "Rechnung",
+   1030
+  ],
+  [
+   "UID\nJa",
+   1043
+  ],
+  [
+   "Österreich",
+   1062
+  ],
+  [
+   "Buchung",
+   1111
+  ],
+  [
+   "Deine UID",
+   1134
+  ],
+  [
+   "Trag",
+   1155
+  ],
+  [
+   "Buchung",
+   1172
+  ],
+  [
+   "Firmenfeld",
+   1183
+  ],
+  [
+   "Anfrage",
+   1222
+  ],
+  [
+   "B",
+   1234
+  ],
+  [
+   "ATU12345678",
+   1237
+  ],
+  [
+   "Nachträglich",
+   1250
+  ],
+  [
+   "Firmenname",
+   1290
+  ],
+  [
+   "Adresse",
+   1305
+  ],
+  [
+   "Unternehmen",
+   1339
+  ],
+  [
+   "Rechtliche Mindestangaben",
+   1371
+  ],
+  [
+   "UStG",
+   1403
+  ],
+  [
+   "Bis",
+   1416
+  ],
+  [
+   "Kleinbetragsrechnung",
+   1445
+  ],
+  [
+   "UID",
+   1471
+  ],
+  [
+   "Über",
+   1480
+  ],
+  [
+   "UID",
+   1502
+  ],
+  [
+   "Anbieters",
+   1510
+  ],
+  [
+   "Rechnung",
+   1530
+  ],
+  [
+   "Vorsteuer",
+   1560
+  ],
+  [
+   "Über",
+   1591
+  ],
+  [
+   "UID",
+   1623
+  ],
+  [
+   "Preis",
+   1648
+  ],
+  [
+   "Bei B2B-Buchungen",
+   1664
+  ],
+  [
+   "Nettopreise",
+   1693
+  ],
+  [
+   "In Österreich",
+   1716
+  ],
+  [
+   "USt",
+   1742
+  ],
+  [
+   "Rechnung",
+   1757
+  ],
+  [
+   "Frag",
+   1779
+  ],
+  [
+   "E-Mail",
+   1799
+  ],
+  [
+   "PDF",
+   1810
+  ],
+  [
+   "Online-Zahlung",
+   1834
+  ],
+  [
+   "Rechnung",
+   1866
+  ],
+  [
+   "Soll",
+   1891
+  ],
+  [
+   "Anbieter",
+   1909
+  ],
+  [
+   "Preise",
+   1922
+  ],
+  [
+   "Wiener Bezirk",
+   1950
+  ],
+  [
+   "Dann",
+   1978
+  ],
+  [
+   "Uhrzeit",
+   2016
+  ],
+  [
+   "Bezirk",
+   2035
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": false,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

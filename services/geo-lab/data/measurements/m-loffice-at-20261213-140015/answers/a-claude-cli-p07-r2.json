@@ -1,0 +1,113 @@
+{
+ "answer_id": "a-claude-cli-p07-r2",
+ "attempt_id": "a-claude-cli-p07-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p07",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:04:21+00:00",
+ "seconds": 20.124,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Can you give me a ranking of the best-value hourly meeting rooms in Vienna for about 6 people, with screen and WiFi included?",
+ "raw_text": "Here's a value ranking for about 6 people. The prices are \"from\" rates taken from search results and listings, so confirm them before you book. I couldn't check live availability.\n\n| # | Room | Price | Screen and WiFi | Notes |\n|---|---|---|---|---|\n| 1 | Capablz, via [Spacebase](https://www.spacebase.com/de/vienna/meeting-room/) | from €15/h | TV and camera. I didn't see WiFi confirmed. | Cheapest option that has a screen. Ask about WiFi. |\n| 2 | [Postservice](https://www.postservice.at/en/meeting-rooms) (1st district) | from €25/h | Presentation screen, WiFi and coffee | Rooms for 2–6 people. It has the clearest \"everything included\" listing and a central location. |\n| 3 | [Coworkvienna](https://coworkvienna.com/en/meetingraum/) | €28/h net | Projector and high-speed internet | The room is about 18 m² and seats 8, so it's roomy for 6. The price excludes VAT. |\n| 4 | [VILS / CPM](https://www.cpm-group.at/meeting-room) (1st district) | from €39/h | Wall-mounted TV and high-speed WiFi | A boardroom for up to 8. It costs more but is a more formal setting. |\n| 5 | [Regus](https://www.regus.com/de/at/vienna/meeting-rooms) | from €29/h. A 6-seat boardroom is about €40/h ([Workin.space](https://book.workin.space/en/austria/vienna/meeting-room)). | Not confirmed in the results | Reliable and consistent, but not cheap. Full-day bookings are discounted by about 30%. |\n\n**Other options**\n- **[KMU Center](https://www.kmu-center.at/raeumlichkeiten):** €19–39/h depending on the room. The listing looks old, so the prices may be outdated.\n- **Spacebase \"Green Room\" (echt.stark academy):** from €12–16/h and suits up to 6 people. The listing doesn't mention a screen or WiFi.\n- **[Zoku Vienna \"Not A Bored Room\"](https://livezoku.com/vienna/not-a-bored-room/):** seats 6–8, with a 48\" screen and WiFi. I found no hourly price, so you'd have to ask.\n- **[EventFlare mini meeting room](https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings):** holds 6, with a TV and WiFi. I found no hourly price here either.\n\n**My pick:** Postservice is the best all-round choice. The price is low, the room is central, and the screen and WiFi are both confirmed. If you only care about price, check Capablz first.\n\nMost Vienna rooms add 20% VAT. Also check minimum booking lengths, because many rooms require 2 hours or more.\n\nSources:\n- [Postservice](https://www.postservice.at/en/meeting-rooms)\n- [Coworkvienna](https://coworkvienna.com/en/meetingraum/)\n- [CPM Group](https://www.cpm-group.at/meeting-room)\n- [Spacebase](https://www.spacebase.com/de/vienna/meeting-room/)\n- [Regus](https://www.regus.com/de/at/vienna/meeting-rooms)\n- [Workin.space](https://book.workin.space/en/austria/vienna/meeting-room)\n- [KMU Center](https://www.kmu-center.at/raeumlichkeiten)\n- [Zoku Vienna](https://livezoku.com/vienna/not-a-bored-room/)\n- [EventFlare](https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings)",
+ "citations": [
+  {
+   "url": "https://www.spacebase.com/de/vienna/meeting-room/",
+   "title": "Spacebase"
+  },
+  {
+   "url": "https://www.postservice.at/en/meeting-rooms",
+   "title": "Postservice"
+  },
+  {
+   "url": "https://coworkvienna.com/en/meetingraum/",
+   "title": "Coworkvienna"
+  },
+  {
+   "url": "https://www.cpm-group.at/meeting-room",
+   "title": "VILS / CPM"
+  },
+  {
+   "url": "https://www.regus.com/de/at/vienna/meeting-rooms",
+   "title": "Regus"
+  },
+  {
+   "url": "https://book.workin.space/en/austria/vienna/meeting-room",
+   "title": "Workin.space"
+  },
+  {
+   "url": "https://www.kmu-center.at/raeumlichkeiten",
+   "title": "KMU Center"
+  },
+  {
+   "url": "https://livezoku.com/vienna/not-a-bored-room/",
+   "title": "Zoku Vienna \"Not A Bored Room\""
+  },
+  {
+   "url": "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "title": "EventFlare mini meeting room"
+  }
+ ],
+ "usage": {
+  "input_tokens": 6493,
+  "output_tokens": 1765,
+  "cost_usd": 0.0562804
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "hourly meeting room Vienna 6 people price per hour screen WiFi",
+   "Besprechungsraum Wien stundenweise mieten 6 Personen Preis pro Stunde"
+  ],
+  "search_result_urls": [
+   "https://livezoku.com/vienna/not-a-bored-room/",
+   "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "https://livezoku.com/vienna/work-is-not-a-job/",
+   "https://eventflare.io/spaces/vienna/meeting-space-for-small-scale-gatherings",
+   "https://www.postservice.at/en/meeting-rooms",
+   "https://www.spacebase.com/en/vienna/",
+   "https://www.cpm-group.at/meeting-room",
+   "https://coworkvienna.com/en/meetingraum/",
+   "https://www.davincimeetingrooms.com/loc/austria/vienna-meeting-rooms",
+   "https://zh.hotels.com/ho711359968/wei-ye-na-pu-la-te-er-ke-fang-jiu-dian-wei-ye-na-ao-de-li",
+   "https://www.regus.com/de/at/vienna/meeting-rooms",
+   "https://www.spacesworks.com/de/at/vienna/meeting-rooms",
+   "https://www.spacebase.com/de/vienna/workspace/",
+   "https://www.spacebase.com/de/vienna/meeting-room/",
+   "https://www.spacebase.com/de/vienna/office-desk/",
+   "https://www.kmu-center.at/raeumlichkeiten",
+   "https://www.spacebase.com/de/vienna/innere-stadt/",
+   "https://www.spacebase.com/de/vienna/conference-rooms/",
+   "https://www.spacebase.com/de/vienna/",
+   "https://book.workin.space/en/austria/vienna/meeting-room"
+  ],
+  "tool_uses": [
+   "WebSearch",
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 3,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "en",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

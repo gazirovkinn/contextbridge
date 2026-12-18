@@ -1,0 +1,347 @@
+{
+ "answer_id": "a-claude-cli-p03-r2",
+ "prompt_id": "p03",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Zoku Vienna",
+   "entity_id": "e5",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Zoku Vienna, \"Not a Bored Room\": This 17 m² room seats up to 8 people. It has a 48\" screen for presenting and fast WiFi. Drinks are an add-on package: €36 per person for 4 hours (soft drinks, beer, wi",
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "source": "bulleted",
+   "offset": 254,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Spaces: Meeting rooms start at about €29 per hour. The listing doesn't confirm drinks or screens for each room.",
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 827,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio 1200",
+   "entity_id": "e33",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Studio 1200: It has a projector with screen, WiFi and a coffee machine. It's larger, with capacity up to 120. Pricing is on request.",
+   "url": "https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "source": "bulleted",
+   "offset": 1198,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sinnvollführen Wien",
+   "entity_id": "e93",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Sinnvollführen Wien: Every room has WiFi and a wireless projector connection. The largest seminar room suits 12 to 30 people, and the listing has no pricing.",
+   "url": "https://www.eventlocations.com/de/venues/sinnvollfuehren-wien",
+   "source": "bulleted",
+   "offset": 1435,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Seminarraum Berg7",
+   "entity_id": "e48",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Seminarraum Berg7: It's about 61 m² and seats 28, with a projector and flipchart. It's listed from about $69.55 per hour. WiFi and drinks aren't mentioned.",
+   "url": "https://www.eventlocations.com/de/venues/seminarraum-berg7-wien",
+   "source": "bulleted",
+   "offset": 1927,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sargfabrik Seminarraum",
+   "entity_id": "e94",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Sargfabrik Seminarraum: It's 104 m² for up to 60 people, at €375 per day or €270 per half day. Drinks and biscuits come as a separate break package. The factsheet doesn't mention a projector or WiFi.",
+   "url": "https://sargfabrik.at/assets/factsheet-seminarraum_ab_202601.pdf",
+   "source": "bulleted",
+   "offset": 2156,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Schani",
+   "entity_id": "e23",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Hotel Schani: Drinks are charged per person on top of room hire, about €11.90 for a half day. Its boardroom is soundproof and technically equipped.",
+   "url": "https://www.schanihotels.com/assets/SeminarmappeHotelSchaniWien.pdf",
+   "source": "bulleted",
+   "offset": 2430,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 7,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 254,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://livezoku.com/vienna/?p=3952",
+  "https://livezoku.com/vienna/work",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.eventlocations.com/de/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+  "https://www.eventlocations.com/de/venues/sinnvollfuehren-wien",
+  "https://www.eventlocations.com/de/venues/workshop-space-vienna-vienna",
+  "https://www.eventlocations.com/de/venues/seminarraum-berg7-wien",
+  "https://sargfabrik.at/assets/factsheet-seminarraum_ab_202601.pdf",
+  "https://www.schanihotels.com/assets/SeminarmappeHotelSchaniWien.pdf",
+  "https://www.schanihotels.com/assets/FolderBoardroomHotelSchaniWien.pdf"
+ ],
+ "cited_domains": [
+  "livezoku.com",
+  "spacesworks.com",
+  "regus.com",
+  "eventlocations.com",
+  "sargfabrik.at",
+  "schanihotels.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "Vienna",
+   16
+  ],
+  [
+   "WiFi",
+   81
+  ],
+  [
+   "The",
+   116
+  ],
+  [
+   "Prices",
+   147
+  ],
+  [
+   "Best",
+   223
+  ],
+  [
+   "Zoku Vienna",
+   259
+  ],
+  [
+   "Not",
+   273
+  ],
+  [
+   "Bored Room",
+   279
+  ],
+  [
+   "This",
+   332
+  ],
+  [
+   "It",
+   370
+  ],
+  [
+   "WiFi",
+   414
+  ],
+  [
+   "Drinks",
+   420
+  ],
+  [
+   "Zoku",
+   547
+  ],
+  [
+   "More",
+   696
+  ],
+  [
+   "Zoku",
+   722
+  ],
+  [
+   "Serviced-office",
+   781
+  ],
+  [
+   "Spaces",
+   832
+  ],
+  [
+   "Meeting",
+   904
+  ],
+  [
+   "The",
+   947
+  ],
+  [
+   "Regus",
+   1013
+  ],
+  [
+   "You",
+   1078
+  ],
+  [
+   "Equipment",
+   1126
+  ],
+  [
+   "Workshop",
+   1168
+  ],
+  [
+   "Studio",
+   1203
+  ],
+  [
+   "It",
+   1315
+  ],
+  [
+   "WiFi",
+   1347
+  ],
+  [
+   "It",
+   1374
+  ],
+  [
+   "Pricing",
+   1412
+  ],
+  [
+   "Sinnvollführen Wien",
+   1440
+  ],
+  [
+   "Every",
+   1527
+  ],
+  [
+   "WiFi",
+   1542
+  ],
+  [
+   "The",
+   1584
+  ],
+  [
+   "Workshop Space Vienna",
+   1669
+  ],
+  [
+   "It",
+   1766
+  ],
+  [
+   "Catering",
+   1822
+  ],
+  [
+   "Seminarraum Berg7",
+   1932
+  ],
+  [
+   "It",
+   2019
+  ],
+  [
+   "It",
+   2082
+  ],
+  [
+   "WiFi",
+   2122
+  ],
+  [
+   "Sargfabrik Seminarraum",
+   2161
+  ],
+  [
+   "It",
+   2254
+  ],
+  [
+   "Drinks",
+   2325
+  ],
+  [
+   "The",
+   2379
+  ],
+  [
+   "WiFi",
+   2424
+  ],
+  [
+   "Hotel Schani",
+   2435
+  ],
+  [
+   "Drinks",
+   2521
+  ],
+  [
+   "Its",
+   2601
+  ],
+  [
+   "When",
+   2730
+  ],
+  [
+   "Also",
+   2861
+  ],
+  [
+   "WiFi",
+   2901
+  ],
+  [
+   "If",
+   2916
+  ],
+  [
+   "I",
+   2965
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

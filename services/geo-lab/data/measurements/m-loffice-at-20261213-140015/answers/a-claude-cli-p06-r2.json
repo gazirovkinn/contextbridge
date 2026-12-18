@@ -1,0 +1,95 @@
+{
+ "answer_id": "a-claude-cli-p06-r2",
+ "attempt_id": "a-claude-cli-p06-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p06",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:03:23+00:00",
+ "seconds": 17.349,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Top Meetingräume Wien günstig",
+ "raw_text": "# Günstige Meetingräume in Wien\n\nDie günstigsten Angebote, die ich gefunden habe, liegen bei etwa 27 bis 29 € pro Stunde:\n\n| Anbieter | Preis | Hinweis |\n|---|---|---|\n| **Vienna Airport Conference & Innovation Center** | ca. 27 €/Std. oder 130 €/Tag | Kleine Räume (9–11 m²). Der Standort ist am Flughafen, nicht in der Innenstadt. |\n| **Spaces** | ab 29 €/Std. | Der Preis hängt von Standort, Raumgröße, Personenzahl und Extras wie Catering oder Hybrid-Technik ab. |\n| **Regus** | ab 29 €/Std. | Bei ganztägiger Buchung gibt der Anbieter einen Rabatt von etwa 30 % auf den Stundenpreis an. |\n| **Stephansdom Rooms** | Preis nicht angegeben | Altbau-Seminarräume mit 12–51 m², Flipchart, TV-Screen und WLAN. Sie liegen zentral. |\n| **Zipcube** | ab 336 €/Std. | Für bis zu 100 Personen. Das ist ein Großraum und nicht günstig. |\n\nDas Inserat auf Weekend.at (31 m² im 18. Bezirk, ab 110 € netto) gilt nur für einen halben Arbeitstag pro Woche über den ganzen Monat. Für einzelne Termine passt es also nicht.\n\n**Tipps zum Sparen**\n- Bei mehr als etwa 4 Stunden lohnt sich meist die Tagespauschale.\n- Vergleiche die Gesamtkosten. Technik, Catering und Reinigung kosten oft extra.\n- Frag bei mehreren Anbietern direkt an. Die Preise hängen vom Standort und vom Wochentag ab, und es gibt immer wieder Aktionen.\n- Die Listenpreise können sich geändert haben. Prüfe sie vor der Buchung auf der jeweiligen Seite.\n\nWenn du mir Personenzahl, Datum, Dauer und Bezirk nennst, suche ich gezielter.\n\nSources:\n- [Vienna Airport Preisliste 2026](https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf)\n- [Spaces Wien Meetingräume](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Regus Wien Meetingräume](https://www.regus.com/en/at/wien/meeting-rooms)\n- [Stephansdom Rooms Vienna](https://www.eventlocations.com/de/venues/stephandsdom-rooms-vienna)\n- [Weekend.at Inserat](https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011)\n- [Zipcube](https://www.zipcube.com/de/ap/meeting/md0wmaet79ls)",
+ "citations": [
+  {
+   "url": "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+   "title": "Vienna Airport Preisliste 2026"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces Wien Meetingräume"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/meeting-rooms",
+   "title": "Regus Wien Meetingräume"
+  },
+  {
+   "url": "https://www.eventlocations.com/de/venues/stephandsdom-rooms-vienna",
+   "title": "Stephansdom Rooms Vienna"
+  },
+  {
+   "url": "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "title": "Weekend.at Inserat"
+  },
+  {
+   "url": "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls",
+   "title": "Zipcube"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5788,
+  "output_tokens": 1229,
+  "cost_usd": 0.0353156
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "günstige Meetingräume Wien mieten Preis pro Stunde"
+  ],
+  "search_result_urls": [
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.eventlocations.com/de/venues/stephandsdom-rooms-vienna",
+   "https://www.onecoworking.com/de/venues/coworkingloft-seminarloft-hauptbahnhof",
+   "https://www.regus.com/cs/at/wien/heiligenstadt/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

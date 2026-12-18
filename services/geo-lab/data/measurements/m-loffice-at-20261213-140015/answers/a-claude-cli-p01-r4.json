@@ -1,0 +1,104 @@
+{
+ "answer_id": "a-claude-cli-p01-r4",
+ "attempt_id": "a-claude-cli-p01-r4",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p01",
+ "rep": 4,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:13:48+00:00",
+ "seconds": 18.899,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Wo kann ich in Wien stundenweise einen Besprechungsraum für 6 Personen mieten, am besten zentral gelegen?",
+ "raw_text": "Diese Optionen in Wien passen für 6 Personen und liegen größtenteils zentral:\n\n**Zentral (1. Bezirk und Umgebung)**\n- **Regus am Kohlmarkt 8-10:** Raum für 1 bis 6 Personen, laut Übersicht von workin.space etwa 59 € pro Stunde.\n- **Regus am Fleischmarkt 1:** laut derselben Liste ebenfalls etwa 59 € pro Stunde.\n- **Regus am Kärntner Ring 5-7:** Konferenzräume gibt es stunden- oder tageweise. Die Preise liegen laut Regus je nach Ausstattung zwischen 25 und 85 € pro Stunde.\n- **Radisson RED Vienna (Nähe U-Bahn Schottenring):** Der Raum „RED Small“ fasst bis zu 6 Personen. Er hat Tageslicht, TV/Beamer und Flipchart und ist über Headbox buchbar.\n\n**Weitere Möglichkeiten**\n- **Spaces (gehört zu Regus):** Die Preise beginnen laut Anbieter bei etwa 29 € pro Stunde.\n- **LiquidSpace:** Es gibt einen privaten Raum für 6 Personen bei Spaces Vienna Icon, nahe dem Hauptbahnhof.\n- **Zipcube und Eventflare:** Beide Plattformen vermitteln kleine Meetingräume. Auf Eventflare sind manche Räume eher für ganze Tage oder Mieten ausgelegt als für einzelne Stunden.\n- **Zoku Vienna:** Der Raum „Not A Bored Room“ ist für 6 bis 8 Personen gedacht. Er liegt im Prater (2. Bezirk) und damit nicht direkt im Zentrum.\n\n**Tipps**\n- Die Preise stammen teils aus Drittübersichten und sind vielleicht nicht aktuell. Prüfen Sie Preis und Verfügbarkeit deshalb direkt beim Anbieter.\n- Klären Sie vorher, ob die Preise netto sind und ob Technik und Getränke dabei sind.\n- Für zentrale Lage und unkomplizierte Stundenbuchung ist Regus am Kohlmarkt oder Kärntner Ring meist die einfachste Wahl. Spaces ist oft günstiger.\n\nWenn Sie mir Datum, Uhrzeit, Budget und Ausstattungswünsche nennen, grenze ich die Auswahl gern weiter ein.\n\nSources:\n- [Regus Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Tagungsräume Wien (workin.space)](https://workin.space/de/tagungsraum/osterreich/viena)\n- [Radisson RED Vienna (Headbox)](https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063)\n- [Spaces Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [LiquidSpace Private Meeting Room for 6](https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room)\n- [Zoku Vienna](https://livezoku.com/vienna/?p=3952)\n- [Eventflare Mini meeting room](https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings)\n- [Zipcube Concentrate Room 6](https://www.zipcube.com/de/ap/meeting/m9sdryof9cak)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://workin.space/de/tagungsraum/osterreich/viena",
+   "title": "Tagungsräume Wien (workin.space)"
+  },
+  {
+   "url": "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "title": "Radisson RED Vienna (Headbox)"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "title": "LiquidSpace Private Meeting Room for 6"
+  },
+  {
+   "url": "https://livezoku.com/vienna/?p=3952",
+   "title": "Zoku Vienna"
+  },
+  {
+   "url": "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "title": "Eventflare Mini meeting room"
+  },
+  {
+   "url": "https://www.zipcube.com/de/ap/meeting/m9sdryof9cak",
+   "title": "Zipcube Concentrate Room 6"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5708,
+  "output_tokens": 1646,
+  "cost_usd": 0.0387328
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Besprechungsraum stundenweise mieten Wien Zentrum 6 Personen"
+  ],
+  "search_result_urls": [
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://liquidspace.com/at/wien/vienna/spaces-vienna-icon-central-station/meeting-room",
+   "https://eventflare.io/spaces/charming-meeting-room-for-formal-encounters",
+   "https://eventflare.io/spaces/vienna/mini-meeting-room-for-client-meetings",
+   "https://eventflare.io/spaces/vienna/meeting-space-for-small-scale-gatherings",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.zipcube.com/uk/ap/meeting/m755mhfkja4g",
+   "https://www.headbox.com/spaces/65348-book-red-small-radisson-red-vienna-wien?token=1796248181063",
+   "https://livezoku.com/vienna/?p=3952",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://eventflare.io/spaces/quintessential-space-with-a-minimalistic-approach",
+   "https://www.zipcube.com/de/ap/meeting/m9sdryof9cak",
+   "https://workin.space/de/tagungsraum/osterreich/viena"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "stability",
+ "family": "non_branded",
+ "intent_id": "i1",
+ "language": "de",
+ "question_type": "open_search",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

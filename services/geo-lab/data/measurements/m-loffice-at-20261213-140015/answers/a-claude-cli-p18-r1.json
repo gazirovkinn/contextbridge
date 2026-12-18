@@ -1,0 +1,96 @@
+{
+ "answer_id": "a-claude-cli-p18-r1",
+ "attempt_id": "a-claude-cli-p18-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p18",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:12:48+00:00",
+ "seconds": 15.177,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Meetingraum Wien jetzt buchen",
+ "raw_text": "Ich kann selbst keine Buchung abschließen. Ich habe aber Anbieter für stundenweise Meetingräume in Wien gefunden. Die Buchung machen Sie direkt auf deren Seiten.\n\n**Anbieter und Preise**\n- **Spaces:** Meetingräume in Wien gibt es ab 29 € pro Stunde. Der Preis hängt von Standort, Raumgröße, Teilnehmerzahl und Extras wie Catering oder Hybrid-Technik ab.\n- **Regus:** Die Seite nennt Konferenzräume ab etwa 45 € pro Stunde, unter anderem am Kärntner Ring. Ganztagsbuchungen sind laut Regus um 30 % günstiger als stundenweise Buchungen.\n- **Coworkingcafe:** Einige Räume kosten ab 20 bis 30 € pro Stunde oder 280 € pro Tag. Bei anderen gibt es einen Fixpreis auf Anfrage.\n- **Hubble:** Es gibt 5 Meetingräume an 3 Standorten in Wien.\n- **Weekend.at:** Ein privates Inserat im 18. Bezirk hat 31 m² und kostet 80 € netto. Laut Titel ist der Raum auch am Wochenende nutzbar. Ob er stundenweise buchbar ist, weiß ich nicht.\n\nDie Preise stammen von verschiedenen Seiten und Zeitpunkten. Zu Verfügbarkeit in Echtzeit und zu Buchungsfristen habe ich nichts gefunden. Prüfen Sie beides deshalb vor der Buchung beim Anbieter.\n\n**Damit ich gezielter suchen kann, brauche ich:**\n1. Datum und Uhrzeit\n2. Anzahl der Personen\n3. Bezirk oder Lage, zum Beispiel nahe Hauptbahnhof oder Innenstadt\n4. Ausstattung, zum Beispiel Beamer, Videokonferenz oder Catering\n\nMit diesen Angaben suche ich passende Räume heraus.\n\nSources:\n- [Regus – Meeting rooms in Vienna](https://www.regus.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Spaces – Region Wien](https://www.spacesworks.com/en/at/wien/meeting-rooms)\n- [Hubble – Meeting Rooms in Vienna](https://hubblehq.com/meeting-rooms/vienna)\n- [Coworkingcafe – Meeting rooms Austria](https://www.coworkingcafe.com/meeting-rooms/at/?Page=2)\n- [Weekend.at – Meetingraum im 18. Bezirk](https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011)",
+ "citations": [
+  {
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Regus – Meeting rooms in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "title": "Spaces – Region Wien"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "Hubble – Meeting Rooms in Vienna"
+  },
+  {
+   "url": "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "title": "Coworkingcafe – Meeting rooms Austria"
+  },
+  {
+   "url": "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "title": "Weekend.at – Meetingraum im 18. Bezirk"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5478,
+  "output_tokens": 1186,
+  "cost_usd": 0.0344768
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "Meetingraum Wien mieten stundenweise buchen"
+  ],
+  "search_result_urls": [
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.spacesworks.com/sv/at/wien/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://regus.com/sv-se/austria/vienna/meeting-rooms",
+   "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls",
+   "https://www.regus.com/cs/at/wien/heiligenstadt/meeting-rooms",
+   "https://www.coworkingcafe.com/meeting-rooms/at/?Page=2",
+   "https://www.spacesworks.com/en/at/wien/kaisermuhlen/meeting-rooms",
+   "https://www.spacesworks.com/en/at/schwarzlackenau/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

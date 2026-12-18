@@ -1,0 +1,531 @@
+{
+ "answer_id": "a-gemini-p14-r1",
+ "prompt_id": "p14",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna *(1070, Lindengasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 211,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 243,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lviv",
+   "entity_id": "e81",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Lviv (standing room, up to 4 people): €15/hr (excl. 20% VAT)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 259,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Pod",
+   "entity_id": "e82",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "The Pod (up to 4 people): €17/hr (excl. 20% VAT)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 332,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "The Aquarium (up to 10 people): €32/hr (excl. 20% VAT)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 393,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Sissi Works",
+   "entity_id": "e79",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Sissi Works *(1140, Hadikgasse)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 458,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Postservice.at *(1010, Seitenstettengasse — 1st District)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 585,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "District",
+   "url": null,
+   "source": "known_entity",
+   "offset": 639,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Cowork Vienna *(near Naschmarkt)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 750,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 777,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Regus / Spaces *(multiple locations, e.g., Hauptbahnhof, Twin Towers)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 910,
+   "alt_names": [
+    "Spaces"
+   ]
+  },
+  {
+   "name_raw": "Twin Towers",
+   "entity_id": "e70",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Regus / Spaces *(multiple locations, e.g., Hauptbahnhof, Twin Towers)*",
+   "url": null,
+   "source": "prose",
+   "offset": 973,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Das Packhaus *(1030, Marxergasse 24 near Wien Mitte)*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1115,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Streetview Room",
+   "entity_id": "e289",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Streetview Room (up to 10 people, ~30 m², beamer/whiteboard/flipchart): €30/hr (VAT exempt).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1177,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Gardenview Room",
+   "entity_id": "e290",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Gardenview Room (up to 20 people, ~60 m²): €40/hr.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1282,
+   "alt_names": []
+  },
+  {
+   "name_raw": "imGrätzl",
+   "entity_id": "e13",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "imGrätzl (\"Raumteiler\") (imgraetzl.at): Local neighborhood spaces, coaching rooms, and studios across all Vienna districts. Small rooms (15–35 m²) typically run €10–€25/hr; medium seminar rooms €24–€5",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1401,
+   "alt_names": [
+    "\"Raumteiler\""
+   ]
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Spacebase (spacebase.com): Filterable by hourly budget and district. Basic creative spaces/small rooms in Vienna start around €6–€16/hr (excl. tax), with standard rooms averaging €24–€44/hr.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1623,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Workin.space (workin.space) & MatchOffice (matchoffice.at): Useful for comparing budget hourly rooms outside the 1st district.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1830,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hidden Extras",
+   "entity_id": "e291",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Hidden Extras: Confirm whether projectors/screens, coffee, and cleaning fees (common on peer-to-peer listings like imGrätzl) are included.",
+   "url": null,
+   "source": "numbered",
+   "offset": 2160,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Half-Day Blocks",
+   "entity_id": "e292",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Half-Day Blocks: If you need 3–4 hours, a half-day rate (e.g., €89–€100) is often cheaper than paying per hour.",
+   "url": null,
+   "source": "numbered",
+   "offset": 2306,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Hourly",
+   "url": null,
+   "source": "known_entity",
+   "offset": 0,
+   "alt_names": [],
+   "intro": true
+  },
+  {
+   "name_raw": "Coworking &",
+   "entity_id": "e77",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Cheapest Direct Coworking & Business Options",
+   "url": null,
+   "source": "known_entity",
+   "offset": 181,
+   "alt_names": [],
+   "intro": true
+  }
+ ],
+ "n_brands": 22,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 211,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "Hourly",
+   0
+  ],
+  [
+   "Vienna",
+   31
+  ],
+  [
+   "Cheapest Direct Coworking & Business Options",
+   165
+  ],
+  [
+   "Impact Hub Vienna",
+   215
+  ],
+  [
+   "Lindengasse",
+   243
+  ],
+  [
+   "Lviv",
+   263
+  ],
+  [
+   "VAT",
+   325
+  ],
+  [
+   "The Pod",
+   336
+  ],
+  [
+   "VAT",
+   386
+  ],
+  [
+   "The Aquarium",
+   397
+  ],
+  [
+   "VAT",
+   453
+  ],
+  [
+   "Sissi Works",
+   462
+  ],
+  [
+   "Hadikgasse",
+   484
+  ],
+  [
+   "Meeting",
+   501
+  ],
+  [
+   "Postservice.at",
+   589
+  ],
+  [
+   "Seitenstettengasse",
+   614
+  ],
+  [
+   "District",
+   639
+  ],
+  [
+   "Central",
+   654
+  ],
+  [
+   "Wi-Fi",
+   712
+  ],
+  [
+   "Cowork Vienna",
+   754
+  ],
+  [
+   "Naschmarkt",
+   777
+  ],
+  [
+   "Wi-Fi",
+   875
+  ],
+  [
+   "Regus",
+   914
+  ],
+  [
+   "Spaces",
+   922
+  ],
+  [
+   "Hauptbahnhof",
+   959
+  ],
+  [
+   "Twin Towers",
+   973
+  ],
+  [
+   "Small",
+   991
+  ],
+  [
+   "VAT",
+   1050
+  ],
+  [
+   "Das Packhaus",
+   1119
+  ],
+  [
+   "Marxergasse",
+   1142
+  ],
+  [
+   "Wien Mitte",
+   1162
+  ],
+  [
+   "Streetview Room",
+   1181
+  ],
+  [
+   "VAT",
+   1267
+  ],
+  [
+   "Gardenview Room",
+   1286
+  ],
+  [
+   "Cheapest Platforms & Peer-to-Peer Marketplaces",
+   1353
+  ],
+  [
+   "Grätzl",
+   1407
+  ],
+  [
+   "Raumteiler",
+   1416
+  ],
+  [
+   "Local",
+   1449
+  ],
+  [
+   "Vienna",
+   1515
+  ],
+  [
+   "Small",
+   1533
+  ],
+  [
+   "Spacebase",
+   1627
+  ],
+  [
+   "Filterable",
+   1658
+  ],
+  [
+   "Basic",
+   1700
+  ],
+  [
+   "Vienna",
+   1737
+  ],
+  [
+   "Workin.space",
+   1834
+  ],
+  [
+   "MatchOffice",
+   1870
+  ],
+  [
+   "Useful",
+   1904
+  ],
+  [
+   "Cost-Saving Checklist",
+   1981
+  ],
+  [
+   "Net",
+   2008
+  ],
+  [
+   "Gross",
+   2016
+  ],
+  [
+   "Most",
+   2025
+  ],
+  [
+   "Austrian VAT",
+   2074
+  ],
+  [
+   "VAT-exempt",
+   2120
+  ],
+  [
+   "Das Packhaus",
+   2145
+  ],
+  [
+   "Hidden Extras",
+   2165
+  ],
+  [
+   "Confirm",
+   2182
+  ],
+  [
+   "Grätzl",
+   2284
+  ],
+  [
+   "Half-Day Blocks",
+   2311
+  ],
+  [
+   "If",
+   2330
+  ],
+  [
+   "If",
+   2426
+  ],
+  [
+   "I",
+   2547
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

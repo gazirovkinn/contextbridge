@@ -1,0 +1,29 @@
+[
+ {
+  "content_hash": "56f73a7875c4bd89dc9b44f72ed175eadc1c20812dfa4aa0e76475eb3721f19a",
+  "approved_by": "LEAD-B2",
+  "approved_at": "2026-12-13T13:58:03+01:00",
+  "mode": "lead-demo",
+  "mode_label": "подтверждено лидом для демо-прогона",
+  "plan_id": "plan-loffice-delphi-meetingraum-v1",
+  "plan_version": 1,
+  "calls_total": 92,
+  "note": null,
+  "restored": {
+   "by": "E2",
+   "at": "2026-12-13T14:19:33+01:00",
+   "note": "restored by E2 after the deletion of geo-lab at 14:02 (E3 probe p05): measurement copies were written at 14:00:15 and lost; source named in each record",
+   "sources": [
+    "STATE_LOG.md line of LEAD-B2 13.12 13:58",
+    "_status/recovery/ade196a111d02315d.jsonl",
+    "queue.json meta (plan_id, content_hash written by the run at 14:00:15)"
+   ]
+  },
+  "copied_to_draft": {
+   "by": "F8",
+   "at": "2026-12-13T21:30:00+01:00",
+   "from": "data/measurements/m-loffice-at-20261213-140015 (E2's restored copy)",
+   "why": "lead decision LEAD-B3: gates are not re-run; the draft takes the measurement's restored gate records"
+  }
+ }
+]

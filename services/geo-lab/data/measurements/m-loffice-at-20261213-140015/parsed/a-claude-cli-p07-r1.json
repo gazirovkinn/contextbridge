@@ -1,0 +1,297 @@
+{
+ "answer_id": "a-claude-cli-p07-r1",
+ "prompt_id": "p07",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "numbered",
+ "brands": [
+  {
+   "name_raw": "dieTischlerei \"Hinterzimmer",
+   "entity_id": "e110",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "dieTischlerei \"Hinterzimmer\" (Spacebase): from about €17/h. It's listed for 1–6 people. Check whether a screen is included or costs extra.",
+   "url": null,
+   "source": "numbered",
+   "offset": 568,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Cowork Vienna",
+   "entity_id": "e12",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Cowork Vienna",
+   "url": null,
+   "source": "known_entity",
+   "offset": 719,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Regus: from about €29/h. That's the minimum price, and it's probably for smaller rooms. A 6-person room will likely cost more. Regus usually includes WiFi and presentation equipment, but check.",
+   "url": null,
+   "source": "numbered",
+   "offset": 871,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Workin.space",
+   "entity_id": "e10",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Workin.space",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1077,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "For a shortlist, filter on Spacebase or Workin.space by \"6 people\" and \"screen/display\", then compare the final prices including VAT.",
+   "url": null,
+   "source": "prose",
+   "offset": 1754,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 5,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 568,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacebase.com/en/vienna/conference-rooms/",
+  "https://book.workin.space/en/austria/vienna/meeting-room",
+  "https://coworkvienna.com/en/offer/",
+  "https://www.regus.com/de/at/vienna/meeting-rooms",
+  "https://www.spacebase.com/de/vienna/meeting-room/"
+ ],
+ "cited_domains": [
+  "spacebase.com",
+  "book.workin.space",
+  "coworkvienna.com",
+  "regus.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "The",
+   51
+  ],
+  [
+   "WiFi",
+   118
+  ],
+  [
+   "The",
+   148
+  ],
+  [
+   "Ranking",
+   236
+  ],
+  [
+   "VAT",
+   300
+  ],
+  [
+   "Green Room",
+   331
+  ],
+  [
+   "Spacebase",
+   344
+  ],
+  [
+   "It",
+   374
+  ],
+  [
+   "The",
+   424
+  ],
+  [
+   "It",
+   509
+  ],
+  [
+   "I",
+   539
+  ],
+  [
+   "Tischlerei",
+   576
+  ],
+  [
+   "Hinterzimmer",
+   588
+  ],
+  [
+   "Spacebase",
+   603
+  ],
+  [
+   "It",
+   635
+  ],
+  [
+   "Check",
+   663
+  ],
+  [
+   "Cowork Vienna",
+   719
+  ],
+  [
+   "VAT",
+   759
+  ],
+  [
+   "A",
+   766
+  ],
+  [
+   "WiFi",
+   820
+  ],
+  [
+   "Regus",
+   876
+  ],
+  [
+   "That",
+   903
+  ],
+  [
+   "A",
+   966
+  ],
+  [
+   "Regus",
+   1005
+  ],
+  [
+   "WiFi",
+   1028
+  ],
+  [
+   "Workin.space",
+   1077
+  ],
+  [
+   "This",
+   1122
+  ],
+  [
+   "Workin.space",
+   1170
+  ],
+  [
+   "Caveats",
+   1261
+  ],
+  [
+   "Averages",
+   1273
+  ],
+  [
+   "Spacebase",
+   1300
+  ],
+  [
+   "Vienna",
+   1345
+  ],
+  [
+   "The Workin.space",
+   1353
+  ],
+  [
+   "VAT",
+   1418
+  ],
+  [
+   "Most",
+   1425
+  ],
+  [
+   "VAT",
+   1449
+  ],
+  [
+   "If",
+   1454
+  ],
+  [
+   "Cheap",
+   1501
+  ],
+  [
+   "The",
+   1519
+  ],
+  [
+   "Screens",
+   1592
+  ],
+  [
+   "Availability",
+   1643
+  ],
+  [
+   "I",
+   1659
+  ],
+  [
+   "Prices",
+   1707
+  ],
+  [
+   "For",
+   1727
+  ],
+  [
+   "Spacebase",
+   1754
+  ],
+  [
+   "Workin.space",
+   1767
+  ],
+  [
+   "VAT",
+   1856
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

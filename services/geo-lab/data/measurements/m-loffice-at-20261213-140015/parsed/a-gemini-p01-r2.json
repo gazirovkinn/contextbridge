@@ -1,0 +1,1175 @@
+{
+ "answer_id": "a-gemini-p01-r2",
+ "prompt_id": "p01",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Postservice.at",
+   "entity_id": "e6",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Postservice.at / Mergus (Am Gestade 3, 1010 Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 413,
+   "alt_names": [
+    "Mergus"
+   ]
+  },
+  {
+   "name_raw": "Schwedenplatz",
+   "entity_id": "e223",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Zwischen Schwedenplatz",
+   "url": null,
+   "source": "known_entity",
+   "offset": 492,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Besprechungsraum",
+   "entity_id": "e136",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Besprechungsraum",
+   "url": null,
+   "source": "known_entity",
+   "offset": 540,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Halbtags",
+   "entity_id": "e200",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Halbtags",
+   "url": null,
+   "source": "known_entity",
+   "offset": 652,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Impact Hub Vienna (Lindengasse 56, 1070 Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 691,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 714,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Neubau",
+   "entity_id": "e29",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "Neubau",
+   "url": null,
+   "source": "known_entity",
+   "offset": 779,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 910,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Coworking &",
+   "entity_id": "e77",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "Coworking & Workspaces",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1346,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Works",
+   "entity_id": "e162",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "Ruby Works – Ruby Paul (Postgasse 8b, 1010/1030 Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 1370,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruby Paul",
+   "entity_id": "e21",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Ruby Paul",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1387,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Postgasse",
+   "entity_id": "e169",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "Postgasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1398,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Alte Post",
+   "entity_id": "e197",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "Alte Post",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1475,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Urania",
+   "entity_id": "e173",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Urania",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1698,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1707,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Meeting Suites",
+   "entity_id": "e139",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Meeting Suites",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1877,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Studio Suite",
+   "entity_id": "e39",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Studio Suite",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2024,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Business Center",
+   "entity_id": "e269",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "Business Center",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2132,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Collection Business Center",
+   "entity_id": "e20",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Collection Business Center (Tuchlauben / Goldenes Quartier, 1010 Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2160,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Regus (mehrere Standorte in 1010 Wien)",
+   "url": null,
+   "source": "bulleted",
+   "offset": 2391,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kohlmarkt",
+   "entity_id": "e218",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Kohlmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2460,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Kärntner Ring",
+   "entity_id": "e243",
+   "position": 22,
+   "is_offer": false,
+   "snippet": "Kärntner Ring",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2496,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Spacebase & workin.space: Große Auswahl an Coworking-Spaces, Business Centern und Hotel-Tagungsräumen im 1. Bezirk.",
+   "url": "https://www.spacebase.com",
+   "source": "bulleted",
+   "offset": 3123,
+   "alt_names": []
+  },
+  {
+   "name_raw": "imGrätzl",
+   "entity_id": "e13",
+   "position": 24,
+   "is_offer": false,
+   "snippet": "imGrätzl: Bietet auch kleinere, oft charmante Altbau-Räume und lokale Studios zu fairen Stundensätzen (z. B. im Börseviertel ab ca. 41 €/Stunde).",
+   "url": "https://www.imgraetzl.at",
+   "source": "bulleted",
+   "offset": 3306,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Technik",
+   "entity_id": "e245",
+   "position": 25,
+   "is_offer": false,
+   "snippet": "Technik",
+   "url": null,
+   "source": "known_entity",
+   "offset": 3529,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Stornofristen",
+   "entity_id": "e163",
+   "position": 26,
+   "is_offer": false,
+   "snippet": "Stornofristen: Achten Sie auf flexible Stornierungsbedingungen (ideal: bis 24 Stunden vor Termin kostenfrei).",
+   "url": null,
+   "source": "bulleted",
+   "offset": 3832,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 26,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 413,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.spacebase.com",
+  "https://www.workin.space",
+  "https://www.imgraetzl.at"
+ ],
+ "cited_domains": [
+  "spacebase.com",
+  "workin.space",
+  "imgraetzl.at"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "de",
+ "name_mentions": [
+  [
+   "In",
+   0
+  ],
+  [
+   "Lage",
+   13
+  ],
+  [
+   "Wien",
+   21
+  ],
+  [
+   "Bezirk",
+   45
+  ],
+  [
+   "Nachbarbezirken",
+   77
+  ],
+  [
+   "Bezirk",
+   106
+  ],
+  [
+   "Anbieter",
+   135
+  ],
+  [
+   "Sie Besprechungsräume",
+   155
+  ],
+  [
+   "Personen",
+   183
+  ],
+  [
+   "Die Preise",
+   236
+  ],
+  [
+   "Lage",
+   264
+  ],
+  [
+   "Ausstattung",
+   273
+  ],
+  [
+   "Stunde",
+   326
+  ],
+  [
+   "MwSt",
+   349
+  ],
+  [
+   "Günstig",
+   370
+  ],
+  [
+   "Wien",
+   407
+  ],
+  [
+   "Postservice.at",
+   417
+  ],
+  [
+   "Mergus",
+   434
+  ],
+  [
+   "Am Gestade",
+   442
+  ],
+  [
+   "Wien",
+   461
+  ],
+  [
+   "Lage",
+   475
+  ],
+  [
+   "Zwischen Schwedenplatz",
+   483
+  ],
+  [
+   "Hohem Markt",
+   510
+  ],
+  [
+   "Angebot",
+   529
+  ],
+  [
+   "Besprechungsraum",
+   540
+  ],
+  [
+   "Personen",
+   565
+  ],
+  [
+   "WLAN",
+   585
+  ],
+  [
+   "Kaffee",
+   594
+  ],
+  [
+   "Preis",
+   608
+  ],
+  [
+   "Ab",
+   617
+  ],
+  [
+   "Stunde",
+   637
+  ],
+  [
+   "Halbtags",
+   652
+  ],
+  [
+   "Ganztagspauschalen",
+   662
+  ],
+  [
+   "Impact Hub Vienna",
+   695
+  ],
+  [
+   "Lindengasse",
+   714
+  ],
+  [
+   "Wien",
+   735
+  ],
+  [
+   "Lage",
+   749
+  ],
+  [
+   "Zentral",
+   757
+  ],
+  [
+   "Bezirk",
+   771
+  ],
+  [
+   "Neubau",
+   779
+  ],
+  [
+   "U-Bahn",
+   801
+  ],
+  [
+   "Straßenbahn",
+   808
+  ],
+  [
+   "Angebot",
+   838
+  ],
+  [
+   "Direkt",
+   849
+  ],
+  [
+   "Räume",
+   872
+  ],
+  [
+   "Personen",
+   892
+  ],
+  [
+   "B",
+   905
+  ],
+  [
+   "The Aquarium",
+   910
+  ],
+  [
+   "Boardroom-Setup",
+   928
+  ],
+  [
+   "The Lounge",
+   951
+  ],
+  [
+   "WLAN",
+   986
+  ],
+  [
+   "Screen",
+   996
+  ],
+  [
+   "Whiteboard",
+   1004
+  ],
+  [
+   "Flipchart",
+   1019
+  ],
+  [
+   "Preis",
+   1036
+  ],
+  [
+   "Ab",
+   1045
+  ],
+  [
+   "MwSt",
+   1065
+  ],
+  [
+   "Stunde",
+   1071
+  ],
+  [
+   "The Aquarium",
+   1082
+  ],
+  [
+   "KMU Center",
+   1102
+  ],
+  [
+   "Wien",
+   1119
+  ],
+  [
+   "Lage",
+   1133
+  ],
+  [
+   "Wenige Gehminuten",
+   1141
+  ],
+  [
+   "Stephansdom",
+   1163
+  ],
+  [
+   "Angebot",
+   1191
+  ],
+  [
+   "Business",
+   1202
+  ],
+  [
+   "Workshopräume",
+   1216
+  ],
+  [
+   "Beamer",
+   1234
+  ],
+  [
+   "Videokonferenzsystem",
+   1245
+  ],
+  [
+   "Preis",
+   1273
+  ],
+  [
+   "Ab",
+   1282
+  ],
+  [
+   "Stunde",
+   1296
+  ],
+  [
+   "Modern",
+   1319
+  ],
+  [
+   "Coworking & Workspaces",
+   1346
+  ],
+  [
+   "Ruby Works",
+   1374
+  ],
+  [
+   "Ruby Paul",
+   1387
+  ],
+  [
+   "Postgasse",
+   1398
+  ],
+  [
+   "Wien",
+   1422
+  ],
+  [
+   "Lage",
+   1436
+  ],
+  [
+   "Direkt",
+   1444
+  ],
+  [
+   "Rand",
+   1454
+  ],
+  [
+   "Bezirks",
+   1466
+  ],
+  [
+   "Alte Post",
+   1475
+  ],
+  [
+   "Stubenring",
+   1491
+  ],
+  [
+   "Wien Mitte",
+   1504
+  ],
+  [
+   "Angebot",
+   1523
+  ],
+  [
+   "Stilvoll",
+   1534
+  ],
+  [
+   "Meetingräume",
+   1557
+  ],
+  [
+   "Boutique-Hotel-Stil",
+   1573
+  ],
+  [
+   "Workshops",
+   1613
+  ],
+  [
+   "Kundengespräche",
+   1628
+  ],
+  [
+   "Coworking & Meeting",
+   1655
+  ],
+  [
+   "B",
+   1679
+  ],
+  [
+   "Stephansplatz",
+   1682
+  ],
+  [
+   "Urania",
+   1698
+  ],
+  [
+   "Naschmarkt",
+   1707
+  ],
+  [
+   "Lage",
+   1727
+  ],
+  [
+   "Sehr",
+   1735
+  ],
+  [
+   "Standorte",
+   1749
+  ],
+  [
+   "U-Bahn-Knotenpunkten",
+   1769
+  ],
+  [
+   "Angebot",
+   1797
+  ],
+  [
+   "Moderne Team",
+   1808
+  ],
+  [
+   "Konferenzräume",
+   1826
+  ],
+  [
+   "Website",
+   1855
+  ],
+  [
+   "App",
+   1868
+  ],
+  [
+   "Meeting Suites",
+   1877
+  ],
+  [
+   "Bene",
+   1895
+  ],
+  [
+   "Wien",
+   1906
+  ],
+  [
+   "B",
+   1915
+  ],
+  [
+   "Börseplatz-Nähe",
+   1918
+  ],
+  [
+   "Lage",
+   1943
+  ],
+  [
+   "Beste Innenstadtlage",
+   1951
+  ],
+  [
+   "Angebot",
+   1979
+  ],
+  [
+   "Hochwertige Design-Räume",
+   1990
+  ],
+  [
+   "B",
+   2019
+  ],
+  [
+   "Studio Suite",
+   2024
+  ],
+  [
+   "Personen",
+   2047
+  ],
+  [
+   "Medientechnik",
+   2077
+  ],
+  [
+   "Repräsentativ",
+   2105
+  ],
+  [
+   "Business Center",
+   2132
+  ],
+  [
+   "Wien",
+   2154
+  ],
+  [
+   "Collection Business Center",
+   2164
+  ],
+  [
+   "Tuchlauben",
+   2192
+  ],
+  [
+   "Goldenes Quartier",
+   2205
+  ],
+  [
+   "Wien",
+   2229
+  ],
+  [
+   "Lage",
+   2243
+  ],
+  [
+   "Direkt",
+   2251
+  ],
+  [
+   "Stephansplatz",
+   2263
+  ],
+  [
+   "Angebot",
+   2284
+  ],
+  [
+   "Exklusive Boardrooms",
+   2295
+  ],
+  [
+   "Personen",
+   2329
+  ],
+  [
+   "Empfangsservice",
+   2342
+  ],
+  [
+   "Flatscreen",
+   2359
+  ],
+  [
+   "Flipchart",
+   2371
+  ],
+  [
+   "WLAN",
+   2385
+  ],
+  [
+   "Regus",
+   2395
+  ],
+  [
+   "Standorte",
+   2410
+  ],
+  [
+   "Wien",
+   2428
+  ],
+  [
+   "Lage",
+   2442
+  ],
+  [
+   "U",
+   2450
+  ],
+  [
+   "Kohlmarkt",
+   2460
+  ],
+  [
+   "Fleischmarkt",
+   2478
+  ],
+  [
+   "Kärntner Ring",
+   2496
+  ],
+  [
+   "Schwarzenbergplatz",
+   2521
+  ],
+  [
+   "Angebot",
+   2550
+  ],
+  [
+   "Direkt",
+   2561
+  ],
+  [
+   "Website",
+   2572
+  ],
+  [
+   "App",
+   2585
+  ],
+  [
+   "Standort",
+   2619
+  ],
+  [
+   "B",
+   2631
+  ],
+  [
+   "Kohlmarkt",
+   2637
+  ],
+  [
+   "Stunde",
+   2661
+  ],
+  [
+   "Spaces",
+   2676
+  ],
+  [
+   "B",
+   2687
+  ],
+  [
+   "Kärntner Ring",
+   2690
+  ],
+  [
+   "Hauptbahnhof",
+   2706
+  ],
+  [
+   "Icon Central",
+   2721
+  ],
+  [
+   "Lage",
+   2743
+  ],
+  [
+   "Sehr",
+   2751
+  ],
+  [
+   "Öffi-Anbindung",
+   2761
+  ],
+  [
+   "Gäste",
+   2795
+  ],
+  [
+   "Zug",
+   2805
+  ],
+  [
+   "Hauptbahnhof",
+   2812
+  ],
+  [
+   "Angebot",
+   2842
+  ],
+  [
+   "Stunden",
+   2853
+  ],
+  [
+   "Meetingräume",
+   2897
+  ],
+  [
+   "Spaces-Portal",
+   2919
+  ],
+  [
+   "Buchungsplattformen",
+   2947
+  ],
+  [
+   "Verfügbarkeitsvergleich\nWenn Sie",
+   2984
+  ],
+  [
+   "Zeitraum",
+   3034
+  ],
+  [
+   "Preise",
+   3054
+  ],
+  [
+   "Termine",
+   3073
+  ],
+  [
+   "Spacebase",
+   3128
+  ],
+  [
+   "Große Auswahl",
+   3216
+  ],
+  [
+   "Coworking-Spaces",
+   3233
+  ],
+  [
+   "Business Centern",
+   3251
+  ],
+  [
+   "Hotel-Tagungsräumen",
+   3272
+  ],
+  [
+   "Bezirk",
+   3298
+  ],
+  [
+   "Grätzl",
+   3313
+  ],
+  [
+   "Bietet",
+   3350
+  ],
+  [
+   "Altbau-Räume",
+   3386
+  ],
+  [
+   "Studios",
+   3410
+  ],
+  [
+   "Stundensätzen",
+   3428
+  ],
+  [
+   "B",
+   3446
+  ],
+  [
+   "Börseviertel",
+   3452
+  ],
+  [
+   "Stunde",
+   3477
+  ],
+  [
+   "Kurze Tipps",
+   3494
+  ],
+  [
+   "Buchung",
+   3514
+  ],
+  [
+   "Technik",
+   3529
+  ],
+  [
+   "Klären Sie",
+   3547
+  ],
+  [
+   "Sie",
+   3568
+  ],
+  [
+   "Videokonferenz-System",
+   3576
+  ],
+  [
+   "Teilnehmer",
+   3611
+  ],
+  [
+   "Adapter",
+   3638
+  ],
+  [
+   "HDMI",
+   3647
+  ],
+  [
+   "USB-C",
+   3652
+  ],
+  [
+   "Verpflegung",
+   3674
+  ],
+  [
+   "Bei",
+   3689
+  ],
+  [
+   "Anbietern",
+   3703
+  ],
+  [
+   "Wasser",
+   3718
+  ],
+  [
+   "Kaffee",
+   3729
+  ],
+  [
+   "Business Centern",
+   3766
+  ],
+  [
+   "Catering",
+   3788
+  ],
+  [
+   "Kaffee",
+   3797
+  ],
+  [
+   "Person",
+   3812
+  ],
+  [
+   "Stornofristen",
+   3836
+  ],
+  [
+   "Achten Sie",
+   3853
+  ],
+  [
+   "Stornierungsbedingungen",
+   3877
+  ],
+  [
+   "Stunden",
+   3916
+  ],
+  [
+   "Termin",
+   3928
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

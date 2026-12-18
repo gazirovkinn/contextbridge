@@ -1,0 +1,95 @@
+{
+ "answer_id": "a-claude-cli-p06-r1",
+ "attempt_id": "a-claude-cli-p06-r1",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p06",
+ "rep": 1,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:03:06+00:00",
+ "seconds": 18.183,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Top Meetingräume Wien günstig",
+ "raw_text": "# Günstige Meetingräume in Wien\n\nDie Suchergebnisse nennen diese Anbieter:\n\n| Anbieter | Preis | Hinweis |\n|---|---|---|\n| **Spaces** | ab ca. 29 €/Std. | Mehrere Standorte in Wien |\n| **Regus** | ab ca. 29 €/Std. | Ganztagesbuchungen laut Anbieter etwa 30 % günstiger als die Summe der Stundenpreise |\n| **Vienna Airport Conference Center** | kleine Räume ab 27 €/Std. oder 130 €/Tag | Der größere Raum „Heuriger“ (32 m²) kostet 70 €/Std. oder 440 €/Tag. Die Lage am Flughafen ist nur für manche Treffen praktisch. |\n| **Weekend.at** (Raum im 18. Bezirk) | ab 110 € netto | 31 m². Die Abrechnungseinheit (Stunde oder Tag) ist unklar, bitte nachfragen. |\n\nDie Seite des Coworkingloft Hauptbahnhof zeigt „ab 925 €/Std.“. Das ist vermutlich ein Anzeigefehler. Ich würde dort direkt nachfragen.\n\n**Tipps zum Sparen**\n- Ein ganzer Tag ist oft günstiger als mehrere einzelne Stunden.\n- Die Preise hängen von Raumgröße, Personenzahl, Technik und Catering ab. Vergleichen Sie deshalb immer das Gesamtangebot.\n- Fragen Sie bei Coworking-Spaces nach Rabatten für Mitglieder oder Wiederholungsbuchungen.\n- Prüfen Sie, ob die Preise netto oder brutto (mit 20 % USt.) angegeben sind.\n\nDie Preise stammen aus Suchergebnissen und können sich ändern. Prüfen Sie sie vor der Buchung auf der Anbieterseite.\n\nWenn Sie mir Personenzahl, Bezirk, Datum und Budget nennen, suche ich gezielter.\n\nSources:\n- [Spaces – Meeting room rental in Vienna](https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms)\n- [Regus – Meeting rooms in the Region of Austria Wien](https://www.regus.com/en/at/wien/meeting-rooms)\n- [Vienna Airport Conference Center – Preisliste 2026](https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf)\n- [Weekend.at – Meetingraum](https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011)\n- [Coworkingloft Seminarloft Hauptbahnhof](https://www.onecoworking.com/de/venues/coworkingloft-seminarloft-hauptbahnhof)\n- [HubbleHQ – Meeting Rooms in Vienna](https://hubblehq.com/meeting-rooms/vienna)",
+ "citations": [
+  {
+   "url": "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "title": "Spaces – Meeting room rental in Vienna"
+  },
+  {
+   "url": "https://www.regus.com/en/at/wien/meeting-rooms",
+   "title": "Regus – Meeting rooms in the Region of Austria Wien"
+  },
+  {
+   "url": "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+   "title": "Vienna Airport Conference Center – Preisliste 2026"
+  },
+  {
+   "url": "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "title": "Weekend.at – Meetingraum"
+  },
+  {
+   "url": "https://www.onecoworking.com/de/venues/coworkingloft-seminarloft-hauptbahnhof",
+   "title": "Coworkingloft Seminarloft Hauptbahnhof"
+  },
+  {
+   "url": "https://hubblehq.com/meeting-rooms/vienna",
+   "title": "HubbleHQ – Meeting Rooms in Vienna"
+  }
+ ],
+ "usage": {
+  "input_tokens": 5519,
+  "output_tokens": 1304,
+  "cost_usd": 0.0359912
+ },
+ "engine_meta": {
+  "web_search": true,
+  "web_search_available": true,
+  "search_queries": [
+   "günstige Meetingräume Wien mieten Preis pro Stunde"
+  ],
+  "search_result_urls": [
+   "https://hubblehq.com/en-us/meeting-rooms/vienna",
+   "https://hubblehq.com/meeting-rooms/vienna",
+   "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en/at/wien/meeting-rooms",
+   "https://viennaairport.com/jart/prj3/va/uploads/data-uploads/Conference%20Center/VACPreisliste2026.pdf",
+   "https://regus.com/en-us/austria/vienna/meeting-rooms",
+   "https://www.zipcube.com/de/ap/meeting/md0wmaet79ls",
+   "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "https://www.regus.com/en-gb/united-states/virginia/vienna/meeting-rooms",
+   "https://www.weekend.at/de/immobilie/superschoener-meetingraum-auch-sa-so/OBGC202601281919337303ac0daf011",
+   "https://www.spacesworks.com/en/at/wien/meeting-rooms",
+   "https://www.eventlocations.com/de/venues/stephandsdom-rooms-vienna",
+   "https://www.onecoworking.com/de/venues/coworkingloft-seminarloft-hauptbahnhof",
+   "https://www.regus.com/cs/at/wien/heiligenstadt/meeting-rooms",
+   "https://www.regus.com/en/at/meeting-rooms",
+   "https://www.regus.com/zh-hant/at/wien/meeting-rooms"
+  ],
+  "tool_uses": [
+   "WebSearch"
+  ],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 2,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i2",
+ "language": "de",
+ "question_type": "ranking",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}

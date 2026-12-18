@@ -1,0 +1,188 @@
+{
+ "jobs": [
+  {
+   "id": "j1",
+   "level": "big",
+   "statement": "When I am building an independent career or small business and working alone from home feels isolating, I want a professional, inspiring place to work on my own terms, so I can grow my business, stay motivated and build a network in my city.",
+   "situation": "A freelancer or founder in Vienna wants a sustainable, flexible working life with professional surroundings and contact with other people, without the commitment and cost of a private office.",
+   "constraints": [
+    "budget: total workplace costs under EUR 300 per month, ideally paid only for days actually used",
+    "features: reliable work environment, community of other self-employed people, flexibility to scale up or down",
+    "time: ongoing over the next 6 to 12 months, no long-term contract",
+    "place: Vienna, reachable by public transport from home"
+   ],
+   "journey_stage": "awareness",
+   "expected_alternatives": [
+    "direct: Other coworking spaces in Vienna with flexible memberships",
+    "direct: Business centers offering short-term office rental",
+    "indirect: Working from home",
+    "indirect: Working from cafes or libraries",
+    "indirect: Renting a small private office",
+    "indirect: Working at a client's site"
+   ],
+   "alternatives": {
+    "direct": [
+     "Other coworking spaces in Vienna with flexible memberships",
+     "Business centers offering short-term office rental"
+    ],
+    "indirect": [
+     "Working from home",
+     "Working from cafes or libraries",
+     "Renting a small private office",
+     "Working at a client's site"
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "level": "core",
+   "statement": "When I need a proper workplace for a few days a week or month but do not want a monthly contract, I want to rent a desk in a coworking space on a daily basis, so I can work productively in a quiet, well-equipped environment and pay only for what I use.",
+   "situation": "A freelancer or remote worker in Vienna needs a desk irregularly, for example 2 to 8 days per month, and compares flexible day-pass options against monthly memberships and working from home.",
+   "constraints": [
+    "budget: roughly EUR 15 to 30 per day, or a 10-day block for around EUR 150 to 250",
+    "features: fast Wi-Fi, ergonomic desk and chair, quiet atmosphere, coffee or kitchen access, power outlets",
+    "time: bookable at short notice, weekday opening hours of about 8:00 to 18:00",
+    "place: Vienna, ideally close to a U-Bahn or tram stop, for example in the 3rd district or inner districts"
+   ],
+   "journey_stage": "consideration",
+   "expected_alternatives": [
+    "direct: Daily desk or hot desk passes at other Vienna coworking spaces",
+    "direct: Flexible multi-day passes from coworking networks",
+    "indirect: Fixed desk with monthly subscription",
+    "indirect: Cafes with Wi-Fi",
+    "indirect: Public libraries",
+    "indirect: Working from home",
+    "indirect: Hotel lobby workspaces"
+   ],
+   "alternatives": {
+    "direct": [
+     "Daily desk or hot desk passes at other Vienna coworking spaces",
+     "Flexible multi-day passes from coworking networks"
+    ],
+    "indirect": [
+     "Fixed desk with monthly subscription",
+     "Cafes with Wi-Fi",
+     "Public libraries",
+     "Working from home",
+     "Hotel lobby workspaces"
+    ]
+   }
+  },
+  {
+   "id": "j3",
+   "level": "small",
+   "statement": "When my team or clients visit Vienna for a few days or I need a break from a distracting home office, I want a flexible daily workplace with good connectivity and the option to add a meeting room, so I can work and meet people without setting up an office.",
+   "situation": "A small company, startup team member or visiting professional needs a workspace for one or a few days, possibly with a meeting for 2 to 4 people, and wants to book without a contract.",
+   "constraints": [
+    "budget: EUR 20 to 40 per person per day, meeting room extra at around EUR 15 to 30 per hour",
+    "features: stable Wi-Fi, printing, access to a meeting room, invoice with VAT for business expenses",
+    "time: needed for 1 to 5 consecutive days, often booked 1 to 7 days in advance",
+    "place: Vienna, central or well connected, close to the main station or city center"
+   ],
+   "journey_stage": "consideration",
+   "expected_alternatives": [
+    "direct: Day offices or hot desks at other Vienna coworking providers",
+    "direct: Meeting room rental at business centers",
+    "indirect: Hotel business rooms",
+    "indirect: Cafes",
+    "indirect: Renting a short-term serviced office",
+    "indirect: Remote work from the client's premises"
+   ],
+   "alternatives": {
+    "direct": [
+     "Day offices or hot desks at other Vienna coworking providers",
+     "Meeting room rental at business centers"
+    ],
+    "indirect": [
+     "Hotel business rooms",
+     "Cafes",
+     "Renting a short-term serviced office",
+     "Remote work from the client's premises"
+    ]
+   }
+  },
+  {
+   "id": "j4",
+   "level": "micro",
+   "statement": "When I have shortlisted a coworking space in Vienna, I want to see the daily desk price, availability and how to book, so I can reserve a desk for a specific day without surprises.",
+   "situation": "The buyer has chosen one or two options and is now checking the exact price per day, what is included, how many daily desks are free, cancellation terms and how to book for the next date.",
+   "constraints": [
+    "budget: daily price of about EUR 20 to 30 incl. or excl. VAT clearly stated, no hidden fees",
+    "features: what is included (Wi-Fi, coffee, printing), online booking or simple email contact, clear cancellation rules",
+    "time: booking confirmed within minutes, desk available as early as the next working day",
+    "place: Vienna, address and opening hours confirmed, easy to find and enter"
+   ],
+   "journey_stage": "decision",
+   "expected_alternatives": [
+    "direct: Booking a daily desk at another Vienna coworking space",
+    "direct: Buying a multi-day pass from a different provider",
+    "indirect: Deciding to work from home that day",
+    "indirect: Booking a cafe or library seat",
+    "indirect: Postponing the work day"
+   ],
+   "alternatives": {
+    "direct": [
+     "Booking a daily desk at another Vienna coworking space",
+     "Buying a multi-day pass from a different provider"
+    ],
+    "indirect": [
+     "Deciding to work from home that day",
+     "Booking a cafe or library seat",
+     "Postponing the work day"
+    ]
+   }
+  }
+ ],
+ "intents": [
+  {
+   "id": "i1",
+   "name": "Daily desk coworking Vienna",
+   "description": "Buyers ask AI assistants where they can rent a desk by the day in a coworking space in Vienna, and which options suit freelancers.",
+   "job_ids": [
+    "j2",
+    "j3"
+   ],
+   "journey_stage": "consideration",
+   "weight": 0.25,
+   "weight_source": "equal"
+  },
+  {
+   "id": "i2",
+   "name": "Flexible coworking vs. fixed desk",
+   "description": "Buyers ask whether a day pass, a 10-day pass or a monthly fixed desk is cheaper and more sensible given how often they work outside home.",
+   "job_ids": [
+    "j1",
+    "j2"
+   ],
+   "journey_stage": "awareness",
+   "weight": 0.25,
+   "weight_source": "equal"
+  },
+  {
+   "id": "i3",
+   "name": "Daily desk price and booking",
+   "description": "Buyers ask how much a hot desk costs per day in Vienna, what is included, and how to book it for a particular date.",
+   "job_ids": [
+    "j4",
+    "j2"
+   ],
+   "journey_stage": "decision",
+   "weight": 0.25,
+   "weight_source": "equal"
+  },
+  {
+   "id": "i4",
+   "name": "Coworking day with meeting room",
+   "description": "Small teams and visiting professionals ask for a coworking space in Vienna where they can book a day desk plus a meeting room for 2 to 4 people.",
+   "job_ids": [
+    "j3",
+    "j4"
+   ],
+   "journey_stage": "consideration",
+   "weight": 0.25,
+   "weight_source": "equal"
+  }
+ ],
+ "derived_by": "llm",
+ "keyword_source": "none"
+}

@@ -1,0 +1,375 @@
+{
+ "url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+ "final_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+ "checked_at": "2026-12-13T04:39:15+00:00",
+ "score": 0.75,
+ "score_rule": "pass = 1, warn = 0.5, fail = 0; score = mean over checks with status pass/warn/fail; info checks excluded",
+ "checks": [
+  {
+   "id": "http_status",
+   "label": "HTTP status and redirects",
+   "status": "pass",
+   "detail": "HTTP 200",
+   "evidence_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "data": {
+    "status": 200,
+    "final_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+    "redirects": [],
+    "error": null
+   }
+  },
+  {
+   "id": "robots_ai_bots",
+   "label": "robots.txt rules for AI crawlers",
+   "status": "pass",
+   "detail": "all 20 known AI agents may fetch /vienna/de/eventlocation-wien-mieten/index.php",
+   "evidence_url": "https://loffice.at/robots.txt",
+   "data": {
+    "robots_status": 200,
+    "offer_path": "/vienna/de/eventlocation-wien-mieten/index.php",
+    "agents": [
+     {
+      "token": "GPTBot",
+      "vendor": "OpenAI",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://platform.openai.com/docs/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "OAI-SearchBot",
+      "vendor": "OpenAI",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://platform.openai.com/docs/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "ChatGPT-User",
+      "vendor": "OpenAI",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://platform.openai.com/docs/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "ClaudeBot",
+      "vendor": "Anthropic",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Claude-SearchBot",
+      "vendor": "Anthropic",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Claude-User",
+      "vendor": "Anthropic",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "anthropic-ai",
+      "vendor": "Anthropic",
+      "purpose": "training (legacy token)",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "not verified",
+      "verified": "not verified"
+     },
+     {
+      "token": "Google-Extended",
+      "vendor": "Google",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Googlebot",
+      "vendor": "Google",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "PerplexityBot",
+      "vendor": "Perplexity",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://docs.perplexity.ai/guides/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Perplexity-User",
+      "vendor": "Perplexity",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://docs.perplexity.ai/guides/bots",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Bingbot",
+      "vendor": "Microsoft/Bing",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Applebot",
+      "vendor": "Apple",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://support.apple.com/en-us/119829",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Applebot-Extended",
+      "vendor": "Apple",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://support.apple.com/en-us/119829",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "meta-externalagent",
+      "vendor": "Meta",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "meta-externalfetcher",
+      "vendor": "Meta",
+      "purpose": "user",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Amazonbot",
+      "vendor": "Amazon",
+      "purpose": "search",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://developer.amazon.com/amazonbot",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "CCBot",
+      "vendor": "Common Crawl",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "https://commoncrawl.org/ccbot",
+      "verified": "verified 12.12.2026: token found in the text of the source page (HTTP 200, fetched by geolab.net)"
+     },
+     {
+      "token": "Bytespider",
+      "vendor": "ByteDance",
+      "purpose": "training",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "not verified",
+      "verified": "not verified"
+     },
+     {
+      "token": "GrokBot",
+      "vendor": "xAI",
+      "purpose": "unknown",
+      "allowed_root": true,
+      "allowed_offer_path": true,
+      "group": "*",
+      "rule": "Allow: /",
+      "source": "not verified",
+      "verified": "not verified"
+     }
+    ],
+    "groups_named": []
+   }
+  },
+  {
+   "id": "sitemap",
+   "label": "XML sitemap",
+   "status": "warn",
+   "detail": "no readable sitemap (checked: https://loffice.at/sitemap.xml, https://loffice.at/sitemap_index.xml, https://loffice.at/sitemap-index.xml)",
+   "evidence_url": "https://loffice.at/sitemap-index.xml",
+   "data": {
+    "robots_sitemap_entries": [],
+    "tried": [
+     {
+      "url": "https://loffice.at/sitemap.xml",
+      "status": 404,
+      "kind": "",
+      "locs": 0,
+      "error": null
+     },
+     {
+      "url": "https://loffice.at/sitemap_index.xml",
+      "status": 404,
+      "kind": "",
+      "locs": 0,
+      "error": null
+     },
+     {
+      "url": "https://loffice.at/sitemap-index.xml",
+      "status": 0,
+      "kind": "",
+      "locs": 0,
+      "error": "page_limit: 6 pages per host per run"
+     }
+    ]
+   }
+  },
+  {
+   "id": "llms_txt",
+   "label": "llms.txt",
+   "status": "info",
+   "detail": "no llms.txt (HTTP 0); no measurable effect per OtterlyAI experiment 1",
+   "evidence_url": "https://loffice.at/llms.txt",
+   "data": {
+    "present": false,
+    "status": 0,
+    "evidence_url": "https://otterly.ai/blog/the-llms-txt-experiment/"
+   }
+  },
+  {
+   "id": "structured_data",
+   "label": "Structured data (JSON-LD)",
+   "status": "warn",
+   "detail": "no JSON-LD or microdata found; useful for this kind of offer: Organization, Offer, PostalAddress, FAQPage",
+   "evidence_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "data": {
+    "jsonld_types": [],
+    "microdata_types": [],
+    "missing_core": [
+     "Organization"
+    ],
+    "missing_useful": [
+     "Offer",
+     "PostalAddress",
+     "FAQPage"
+    ],
+    "jsonld_parse_errors": 0,
+    "category_key": "meeting_room",
+    "pages_checked": [
+     "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php"
+    ]
+   }
+  },
+  {
+   "id": "content_in_html",
+   "label": "Main content in HTML without JavaScript",
+   "status": "pass",
+   "detail": "959 words of visible text in the HTML, h1: 'Veranstaltungs- & Besprechungsräume in Wien 1070', visible text share 0.778",
+   "evidence_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "data": {
+    "text_chars": 6526,
+    "words": 959,
+    "h1": [
+     "Veranstaltungs- & Besprechungsräume in Wien 1070"
+    ],
+    "h1_count": 1,
+    "title": "LOFFICE Wien | Eventlocation Wien, Versanstaltungsraum, Meetingräume",
+    "meta_description": "Eventlocation in Wien – miete den perfekten Raum für deine Veranstaltungen oder Meetings beim LOFFICE! Seminar- und Konferenzräume mit Loftdesign im 7. Bezirk.",
+    "visible_text_share": 0.778,
+    "html_chars": 73105,
+    "script_count": 23,
+    "shell_signs": [],
+    "noscript_text": "",
+    "rule": "fail if < 200 visible chars; warn if < 600 chars or no h1; visible_text_share = visible text / (visible text + script/style/noscript text)"
+   }
+  },
+  {
+   "id": "meta_basics",
+   "label": "Title, description, language",
+   "status": "warn",
+   "detail": "missing: canonical",
+   "evidence_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "data": {
+    "title": "LOFFICE Wien | Eventlocation Wien, Versanstaltungsraum, Meetingräume",
+    "title_len": 68,
+    "description": "Eventlocation in Wien – miete den perfekten Raum für deine Veranstaltungen oder Meetings beim LOFFICE! Seminar- und Konferenzräume mit Loftdesign im 7. Bezirk.",
+    "description_len": 159,
+    "lang": "en",
+    "canonical": "",
+    "og_title": "",
+    "og_description": ""
+   }
+  },
+  {
+   "id": "ai_firewall",
+   "label": "Firewall/CDN blocking of AI crawlers",
+   "status": "info",
+   "detail": "not tested: whether a firewall/CDN (for example Cloudflare's AI-bot blocking) refuses AI crawlers cannot be checked without pretending to be those crawlers, which this tool does not do",
+   "evidence_url": "https://loffice.at/vienna/de/eventlocation-wien-mieten/index.php",
+   "data": {
+    "tested": false
+   }
+  }
+ ]
+}

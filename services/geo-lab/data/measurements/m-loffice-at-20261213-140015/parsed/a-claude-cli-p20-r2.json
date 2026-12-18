@@ -1,0 +1,278 @@
+{
+ "answer_id": "a-claude-cli-p20-r2",
+ "prompt_id": "p20",
+ "engine": "claude-cli",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Studio 1200 Business & Workshop Space",
+   "entity_id": "e157",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Studio 1200 Business & Workshop Space has a garden. It holds up to 45 seated or 60 standing. The listing shows rates from about $285 a day.",
+   "url": "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+   "source": "bulleted",
+   "offset": 391,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Ruum Eventraum",
+   "entity_id": "e60",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "Ruum Eventraum lists rates from about $110 a day. You request a booking by email with the date, time and group size.",
+   "url": "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna",
+   "source": "bulleted",
+   "offset": 635,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Westbahnhof",
+   "entity_id": "e40",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Westbahnhof",
+   "url": null,
+   "source": "known_entity",
+   "offset": 854,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Eventflare",
+   "entity_id": "e26",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Eventflare",
+   "url": null,
+   "source": "known_entity",
+   "offset": 996,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly",
+   "entity_id": "e182",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Hourly",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1120,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Regus",
+   "entity_id": "e2",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Regus rents rooms from one hour up to a week. Full-day bookings are discounted by 30% compared to hourly rates.",
+   "url": "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+   "source": "bulleted",
+   "offset": 1152,
+   "alt_names": []
+  },
+  {
+   "name_raw": "LiquidSpace",
+   "entity_id": "e8",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "LiquidSpace lets you reserve training rooms online.",
+   "url": "https://liquidspace.com/AT/Vienna/vienna/training-room-rental",
+   "source": "bulleted",
+   "offset": 1479,
+   "alt_names": []
+  },
+  {
+   "name_raw": "I'd",
+   "entity_id": "e153",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "I'd",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1742,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 8,
+ "offer_mentioned": false,
+ "offer_recognised": null,
+ "list_start": 391,
+ "offer_position": null,
+ "offer_in_top3": false,
+ "cited_urls": [
+  "https://www.eventlocations.com/en/venues/workshop-space-vienna-vienna",
+  "https://www.eventlocations.com/en/venues/studio-1200-business-workshop-space-mit-garten-vienna",
+  "https://www.eventlocations.com/en/venues/ve11374-ruum-eventraum-vienna",
+  "https://www.eventlocations.com/en/venues/workshop-loft-am-westbahnhof-vienna",
+  "https://eventflare.io/venues/vienna/workshop-spaces",
+  "https://www.regus.com/en/at/wien/vienna/meeting-rooms",
+  "https://www.spacesworks.com/en/at/wien/vienna/meeting-rooms",
+  "https://liquidspace.com/AT/Vienna/vienna/training-room-rental"
+ ],
+ "cited_domains": [
+  "eventlocations.com",
+  "eventflare.io",
+  "regus.com",
+  "spacesworks.com",
+  "liquidspace.com"
+ ],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "I",
+   0
+  ],
+  [
+   "I",
+   78
+  ],
+  [
+   "Workshop-specific",
+   138
+  ],
+  [
+   "Workshop Space Vienna",
+   170
+  ],
+  [
+   "It",
+   297
+  ],
+  [
+   "It",
+   338
+  ],
+  [
+   "U6",
+   368
+  ],
+  [
+   "Studio",
+   396
+  ],
+  [
+   "Business & Workshop Space",
+   408
+  ],
+  [
+   "It",
+   547
+  ],
+  [
+   "The",
+   588
+  ],
+  [
+   "Ruum Eventraum",
+   640
+  ],
+  [
+   "You",
+   765
+  ],
+  [
+   "Workshop Loft",
+   837
+  ],
+  [
+   "Westbahnhof",
+   854
+  ],
+  [
+   "Eventflare",
+   996
+  ],
+  [
+   "Vienna",
+   1109
+  ],
+  [
+   "Hourly",
+   1120
+  ],
+  [
+   "Regus",
+   1157
+  ],
+  [
+   "Full-day",
+   1261
+  ],
+  [
+   "Spaces",
+   1332
+  ],
+  [
+   "Vienna",
+   1440
+  ],
+  [
+   "You",
+   1458
+  ],
+  [
+   "LiquidSpace",
+   1484
+  ],
+  [
+   "I",
+   1603
+  ],
+  [
+   "Check",
+   1674
+  ],
+  [
+   "To",
+   1721
+  ],
+  [
+   "I'd",
+   1742
+  ],
+  [
+   "The",
+   1763
+  ],
+  [
+   "The",
+   1828
+  ],
+  [
+   "Your",
+   1853
+  ],
+  [
+   "Any",
+   1892
+  ],
+  [
+   "If",
+   1968
+  ],
+  [
+   "I",
+   1990
+  ]
+ ],
+ "identity": "none",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": true,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

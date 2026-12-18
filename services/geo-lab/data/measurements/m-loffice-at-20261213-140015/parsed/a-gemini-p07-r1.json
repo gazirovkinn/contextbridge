@@ -1,0 +1,988 @@
+{
+ "answer_id": "a-gemini-p07-r1",
+ "prompt_id": "p07",
+ "engine": "gemini",
+ "parser_version": "d2-parser-0.4",
+ "list_style": "bulleted",
+ "brands": [
+  {
+   "name_raw": "Top Best-Value Ranking",
+   "entity_id": "e211",
+   "position": 1,
+   "is_offer": false,
+   "snippet": "Top Best-Value Ranking",
+   "url": null,
+   "source": "headings",
+   "offset": 374,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Co-Work Vienna",
+   "entity_id": "e14",
+   "position": 2,
+   "is_offer": false,
+   "snippet": "1. Co-Work Vienna — Large Meeting / Seminar Room *(Best Overall Value)*",
+   "url": null,
+   "source": "headings",
+   "offset": 410,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Naschmarkt",
+   "entity_id": "e176",
+   "position": 3,
+   "is_offer": false,
+   "snippet": "Naschmarkt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 531,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mariahilf",
+   "entity_id": "e305",
+   "position": 4,
+   "is_offer": false,
+   "snippet": "Mariahilf",
+   "url": null,
+   "source": "known_entity",
+   "offset": 544,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hourly Rate",
+   "entity_id": "e212",
+   "position": 5,
+   "is_offer": false,
+   "snippet": "Hourly Rate: €28 net/hr (€33.60 incl. VAT) · *4-hr pack: €100 net*",
+   "url": null,
+   "source": "bulleted",
+   "offset": 555,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Included",
+   "entity_id": "e69",
+   "position": 6,
+   "is_offer": false,
+   "snippet": "Included: High-speed Wi-Fi, beamer (projector), 1–2 flipcharts, whiteboard (on request), A/C, filter coffee, tea, water, fruit basket, and access to a 50 m² roof terrace.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 682,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Das Packhaus",
+   "entity_id": "e17",
+   "position": 7,
+   "is_offer": false,
+   "snippet": "2. Das Packhaus — Streetview Room *(Best for No-VAT Total Cost & Space)*",
+   "url": null,
+   "source": "headings",
+   "offset": 943,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Streetview Room",
+   "entity_id": "e289",
+   "position": 8,
+   "is_offer": false,
+   "snippet": "Streetview Room",
+   "url": null,
+   "source": "known_entity",
+   "offset": 960,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Impact Hub Vienna",
+   "entity_id": "e3",
+   "position": 9,
+   "is_offer": false,
+   "snippet": "3. Impact Hub Vienna — \"The Aquarium\" *(Best Value with a Flat Screen, Not a Projector)*",
+   "url": null,
+   "source": "headings",
+   "offset": 1354,
+   "alt_names": []
+  },
+  {
+   "name_raw": "The Aquarium",
+   "entity_id": "e83",
+   "position": 10,
+   "is_offer": false,
+   "snippet": "The Aquarium",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1377,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Lindengasse",
+   "entity_id": "e62",
+   "position": 11,
+   "is_offer": false,
+   "snippet": "Lindengasse",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1460,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Mergus GmbH",
+   "entity_id": "e6",
+   "position": 12,
+   "is_offer": false,
+   "snippet": "4. Mergus GmbH *(Best 1st-District Budget Option for 3+ Hour Meetings)*",
+   "url": null,
+   "source": "headings",
+   "offset": 1940,
+   "alt_names": []
+  },
+  {
+   "name_raw": "District",
+   "entity_id": "e42",
+   "position": 13,
+   "is_offer": false,
+   "snippet": "District Budget Option",
+   "url": null,
+   "source": "known_entity",
+   "offset": 1967,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Innere Stadt",
+   "entity_id": "e19",
+   "position": 14,
+   "is_offer": false,
+   "snippet": "Innere Stadt",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2053,
+   "alt_names": []
+  },
+  {
+   "name_raw": "dieTischlerei",
+   "entity_id": "e213",
+   "position": 15,
+   "is_offer": false,
+   "snippet": "5. dieTischlerei — \"Hinterzimmer\" *(Best Quiet Workshop Room Outside the Center)*",
+   "url": null,
+   "source": "headings",
+   "offset": 2368,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Favoriten",
+   "entity_id": "e38",
+   "position": 16,
+   "is_offer": false,
+   "snippet": "Favoriten",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2494,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spacebase",
+   "entity_id": "e4",
+   "position": 17,
+   "is_offer": false,
+   "snippet": "Spacebase",
+   "url": null,
+   "source": "known_entity",
+   "offset": 2607,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Schani Wien Hauptbahnhof",
+   "entity_id": "e214",
+   "position": 18,
+   "is_offer": false,
+   "snippet": "6. Hotel Schani Wien Hauptbahnhof — \"Schani's Boardroom\" *(Best for Plug-and-Play Hybrid Calls & Train Access)*",
+   "url": null,
+   "source": "headings",
+   "offset": 2769,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Euro Plaza",
+   "entity_id": "e63",
+   "position": 19,
+   "is_offer": false,
+   "snippet": "Location: Multiple Vienna locations (including 1060, 1120, 1210, Euro Plaza, Stephansplatz)",
+   "url": null,
+   "source": "prose",
+   "offset": 3466,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Hotel Schani",
+   "entity_id": "e23",
+   "position": 20,
+   "is_offer": false,
+   "snippet": "Hotel Schani | 1100 | €50 gross (~€41.67 net) | 75\" touch screen | Yes | 4K cam & 360° mic included",
+   "url": null,
+   "source": "table",
+   "offset": 4419,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Spaces",
+   "entity_id": "e2",
+   "position": 21,
+   "is_offer": false,
+   "snippet": "Spaces (IWG, multiple central locations): Advertised from €29–35/hr, though entry rates often apply to smaller 2–4 person rooms rather than 6-person rooms.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 4908,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Loffice",
+   "entity_id": "e1",
+   "position": 22,
+   "is_offer": true,
+   "snippet": "Loffice (1070, Schottenfeldgasse): Their Delphi Room (up to 8 people) includes Wi-Fi, screen/projector tech, and a chalkboard table, at a higher €60 net/hr.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5074,
+   "alt_names": []
+  },
+  {
+   "name_raw": "Delphi Room",
+   "entity_id": "e215",
+   "position": 23,
+   "is_offer": false,
+   "snippet": "Loffice (1070, Schottenfeldgasse): Their Delphi Room (up to 8 people) includes Wi-Fi, screen/projector tech, and a chalkboard table, at a higher €60 net/hr.",
+   "url": null,
+   "source": "bulleted",
+   "offset": 5121,
+   "alt_names": []
+  }
+ ],
+ "n_brands": 23,
+ "offer_mentioned": true,
+ "offer_recognised": true,
+ "list_start": 374,
+ "offer_position": 22,
+ "offer_in_top3": false,
+ "cited_urls": [],
+ "cited_domains": [],
+ "offer_cited": false,
+ "sentiment": null,
+ "sentiment_label": null,
+ "offer_facts": [],
+ "comparison": null,
+ "judged_by": "rules",
+ "ok": true,
+ "lang": "en",
+ "name_mentions": [
+  [
+   "For",
+   0
+  ],
+  [
+   "Vienna",
+   40
+  ],
+  [
+   "Wi-Fi",
+   52
+  ],
+  [
+   "Note",
+   263
+  ],
+  [
+   "Austrian",
+   269
+  ],
+  [
+   "VAT",
+   331
+  ],
+  [
+   "USt",
+   337
+  ],
+  [
+   "Top Best-Value Ranking",
+   378
+  ],
+  [
+   "Co-Work Vienna",
+   412
+  ],
+  [
+   "Large Meeting",
+   429
+  ],
+  [
+   "Seminar Room",
+   445
+  ],
+  [
+   "Best Overall Value",
+   462
+  ],
+  [
+   "Location",
+   487
+  ],
+  [
+   "Stiegengasse",
+   499
+  ],
+  [
+   "Naschmarkt",
+   531
+  ],
+  [
+   "Mariahilf",
+   544
+  ],
+  [
+   "Hourly Rate",
+   559
+  ],
+  [
+   "VAT",
+   603
+  ],
+  [
+   "Capacity",
+   636
+  ],
+  [
+   "Up",
+   648
+  ],
+  [
+   "Included",
+   686
+  ],
+  [
+   "High-speed Wi-Fi",
+   698
+  ],
+  [
+   "A",
+   781
+  ],
+  [
+   "C",
+   783
+  ],
+  [
+   "Watch-out",
+   867
+  ],
+  [
+   "Sundays",
+   905
+  ],
+  [
+   "Das Packhaus",
+   945
+  ],
+  [
+   "Streetview Room",
+   960
+  ],
+  [
+   "Best for No-VAT Total Cost & Space",
+   980
+  ],
+  [
+   "Location",
+   1021
+  ],
+  [
+   "Marxergasse",
+   1033
+  ],
+  [
+   "EG",
+   1050
+  ],
+  [
+   "Wien Mitte",
+   1081
+  ],
+  [
+   "Hourly Rate",
+   1097
+  ],
+  [
+   "VAT-exempt",
+   1135
+  ],
+  [
+   "USt-befreit",
+   1148
+  ],
+  [
+   "Capacity",
+   1166
+  ],
+  [
+   "Up",
+   1178
+  ],
+  [
+   "Included",
+   1207
+  ],
+  [
+   "High-speed Wi-Fi",
+   1219
+  ],
+  [
+   "Watch-out",
+   1287
+  ],
+  [
+   "Coffee",
+   1300
+  ],
+  [
+   "Impact Hub Vienna",
+   1356
+  ],
+  [
+   "The Aquarium",
+   1377
+  ],
+  [
+   "Best Value",
+   1395
+  ],
+  [
+   "Flat Screen",
+   1413
+  ],
+  [
+   "Not",
+   1426
+  ],
+  [
+   "Projector",
+   1432
+  ],
+  [
+   "Location",
+   1448
+  ],
+  [
+   "Lindengasse",
+   1460
+  ],
+  [
+   "U3 Zieglergasse",
+   1497
+  ],
+  [
+   "Hourly Rate",
+   1518
+  ],
+  [
+   "VAT",
+   1562
+  ],
+  [
+   "NGOs",
+   1598
+  ],
+  [
+   "Capacity",
+   1620
+  ],
+  [
+   "Up",
+   1632
+  ],
+  [
+   "Included",
+   1683
+  ],
+  [
+   "Fast Wi-Fi",
+   1695
+  ],
+  [
+   "Watch-out",
+   1793
+  ],
+  [
+   "An OWL",
+   1806
+  ],
+  [
+   "Their",
+   1883
+  ],
+  [
+   "The Lounge",
+   1897
+  ],
+  [
+   "Mergus GmbH",
+   1942
+  ],
+  [
+   "Best",
+   1958
+  ],
+  [
+   "District Budget Option",
+   1967
+  ],
+  [
+   "Hour Meetings",
+   1997
+  ],
+  [
+   "Location",
+   2017
+  ],
+  [
+   "Am Gestade",
+   2029
+  ],
+  [
+   "Innere Stadt",
+   2053
+  ],
+  [
+   "Hourly Rate",
+   2071
+  ],
+  [
+   "From",
+   2088
+  ],
+  [
+   "VAT",
+   2117
+  ],
+  [
+   "Capacity",
+   2126
+  ],
+  [
+   "Up",
+   2138
+  ],
+  [
+   "Included",
+   2157
+  ],
+  [
+   "High-speed Wi-Fi",
+   2169
+  ],
+  [
+   "Watch-out",
+   2227
+  ],
+  [
+   "District",
+   2349
+  ],
+  [
+   "Tischlerei",
+   2373
+  ],
+  [
+   "Hinterzimmer",
+   2387
+  ],
+  [
+   "Best Quiet Workshop Room Outside",
+   2405
+  ],
+  [
+   "Center",
+   2442
+  ],
+  [
+   "Location",
+   2455
+  ],
+  [
+   "Gudrunstraße",
+   2467
+  ],
+  [
+   "Favoriten",
+   2494
+  ],
+  [
+   "Hourly Rate",
+   2509
+  ],
+  [
+   "VAT",
+   2551
+  ],
+  [
+   "Spacebase",
+   2607
+  ],
+  [
+   "Capacity",
+   2622
+  ],
+  [
+   "Up",
+   2634
+  ],
+  [
+   "Included",
+   2653
+  ],
+  [
+   "Wi-Fi",
+   2665
+  ],
+  [
+   "WC",
+   2756
+  ],
+  [
+   "Hotel Schani Wien Hauptbahnhof",
+   2771
+  ],
+  [
+   "Schani's Boardroom",
+   2805
+  ],
+  [
+   "Best for Plug-and-Play Hybrid Calls & Train",
+   2829
+  ],
+  [
+   "Access",
+   2873
+  ],
+  [
+   "Location",
+   2886
+  ],
+  [
+   "Near Vienna Central Station",
+   2898
+  ],
+  [
+   "Hourly Rate",
+   2941
+  ],
+  [
+   "VAT",
+   2971
+  ],
+  [
+   "Capacity",
+   2995
+  ],
+  [
+   "Up",
+   3007
+  ],
+  [
+   "Included",
+   3028
+  ],
+  [
+   "Ultra-highspeed Wi-Fi",
+   3040
+  ],
+  [
+   "K",
+   3091
+  ],
+  [
+   "Why",
+   3155
+  ],
+  [
+   "Higher",
+   3178
+  ],
+  [
+   "VAT",
+   3268
+  ],
+  [
+   "K",
+   3286
+  ],
+  [
+   "Best for Short",
+   3335
+  ],
+  [
+   "Minute-Increment Bookings",
+   3355
+  ],
+  [
+   "Location",
+   3387
+  ],
+  [
+   "Multiple Vienna",
+   3399
+  ],
+  [
+   "Euro Plaza",
+   3466
+  ],
+  [
+   "Stephansplatz",
+   3478
+  ],
+  [
+   "Hourly Rate",
+   3497
+  ],
+  [
+   "From",
+   3514
+  ],
+  [
+   "VAT",
+   3543
+  ],
+  [
+   "Capacity",
+   3552
+  ],
+  [
+   "Included",
+   3579
+  ],
+  [
+   "High-speed Wi-Fi",
+   3591
+  ],
+  [
+   "A",
+   3681
+  ],
+  [
+   "C",
+   3683
+  ],
+  [
+   "Bookable",
+   3686
+  ],
+  [
+   "Quick Comparison",
+   3751
+  ],
+  [
+   "Venue",
+   3771
+  ],
+  [
+   "District",
+   3779
+  ],
+  [
+   "Rate",
+   3790
+  ],
+  [
+   "Display Type",
+   3802
+  ],
+  [
+   "Wi-Fi",
+   3817
+  ],
+  [
+   "Notable Catch",
+   3825
+  ],
+  [
+   "Perk",
+   3841
+  ],
+  [
+   "Co-Work Vienna",
+   3898
+  ],
+  [
+   "Beamer",
+   3949
+  ],
+  [
+   "Yes",
+   3958
+  ],
+  [
+   "Coffee",
+   3964
+  ],
+  [
+   "Das Packhaus",
+   4006
+  ],
+  [
+   "VAT-exempt",
+   4036
+  ],
+  [
+   "Beamer",
+   4051
+  ],
+  [
+   "Yes",
+   4060
+  ],
+  [
+   "Spacious",
+   4066
+  ],
+  [
+   "Impact Hub",
+   4103
+  ],
+  [
+   "Aquarium",
+   4115
+  ],
+  [
+   "Large",
+   4161
+  ],
+  [
+   "Yes",
+   4181
+  ],
+  [
+   "NGO",
+   4191
+  ],
+  [
+   "Mergus",
+   4222
+  ],
+  [
+   "Beamer",
+   4262
+  ],
+  [
+   "Yes",
+   4271
+  ],
+  [
+   "Tischlerei",
+   4320
+  ],
+  [
+   "Beamer",
+   4365
+  ],
+  [
+   "Yes",
+   4374
+  ],
+  [
+   "Private WC",
+   4380
+  ],
+  [
+   "Hotel Schani",
+   4423
+  ],
+  [
+   "Yes",
+   4492
+  ],
+  [
+   "K",
+   4499
+  ],
+  [
+   "Various",
+   4544
+  ],
+  [
+   "Screen",
+   4576
+  ],
+  [
+   "Yes",
+   4601
+  ],
+  [
+   "Honorable Mentions",
+   4640
+  ],
+  [
+   "With Caveats",
+   4660
+  ],
+  [
+   "Postservice.at",
+   4678
+  ],
+  [
+   "Seitenstettengasse",
+   4700
+  ],
+  [
+   "Only",
+   4723
+  ],
+  [
+   "Wi-Fi",
+   4763
+  ],
+  [
+   "Spaces",
+   4912
+  ],
+  [
+   "IWG",
+   4920
+  ],
+  [
+   "Advertised",
+   4956
+  ],
+  [
+   "Loffice",
+   5078
+  ],
+  [
+   "Schottenfeldgasse",
+   5093
+  ],
+  [
+   "Their",
+   5115
+  ],
+  [
+   "Delphi Room",
+   5123
+  ],
+  [
+   "Wi-Fi",
+   5163
+  ]
+ ],
+ "identity": "clean",
+ "identity_evidence": null,
+ "lookalike_mentioned": false,
+ "judge_note": "",
+ "labels": {
+  "engine": "gemini",
+  "model": "Gemini 4 Hydrogen (High)",
+  "web_search": "on (likely; not observable per answer)",
+  "web_search_used": null,
+  "locale": "en-AT",
+  "surface": "cli"
+ }
+}

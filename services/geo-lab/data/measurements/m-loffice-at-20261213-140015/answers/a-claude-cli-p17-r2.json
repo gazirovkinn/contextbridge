@@ -1,0 +1,49 @@
+{
+ "answer_id": "a-claude-cli-p17-r2",
+ "attempt_id": "a-claude-cli-p17-r2",
+ "measurement_id": "m-loffice-at-20261213-140015",
+ "prompt_id": "p17",
+ "rep": 2,
+ "engine": "claude-cli",
+ "model": "claude-sonnet-5-5",
+ "ts": "2026-12-13T13:12:21+00:00",
+ "seconds": 14.722,
+ "ok": true,
+ "error": null,
+ "prompt_text": "Ich möchte einen Meetingraum in Wien für 6 Personen am nächsten Dienstag für drei Stunden buchen. Wie prüfe ich die Verfügbarkeit und bekomme ich eine Rechnung mit UID?",
+ "raw_text": "**Verfügbarkeit prüfen**\n\nNächster Dienstag ist der **15.12.2026**. Ich kann die Live-Verfügbarkeit nicht für Sie abfragen, solange Sie keinen Anbieter gewählt haben. So gehen Sie vor:\n\n1. **Anbieter wählen.** In Wien gibt es Coworking-Anbieter und Business Center mit stundenweise buchbaren Meetingräumen, zum Beispiel WeWork, Regus/IWG, Talent Garden, Impact Hub und Spaces. Daneben gibt es Marktplätze wie Appear Here, Spacebring oder Hubs. Suchen Sie nach „Meetingraum mieten Wien“.\n2. **Filter setzen.** Nehmen Sie Datum 15.12., Dauer 3 Stunden (zum Beispiel 10–13 Uhr) und 6 Personen. Achten Sie auf Raumgrößen mit 6–8 Plätzen, damit es nicht zu eng wird.\n3. **Auf Ausstattung und Konditionen achten.** Wichtig sind Bildschirm oder Beamer, Videokonferenz, WLAN, Catering und Barrierefreiheit. Viele Anbieter haben Mindestbuchungsdauern, meist 1–2 Stunden. Prüfen Sie auch die Stornobedingungen.\n4. **Bei kurzfristigem Bedarf anrufen oder mailen.** Das gilt vor allem für Dienstag in der Vorweihnachtszeit, weil die Räume dann oft schnell ausgebucht sind. Die Online-Kalender sind nicht immer aktuell.\n\n**Rechnung mit UID**\n\nJa, das ist in der Regel möglich:\n\n- **UID angeben.** Tragen Sie bei der Buchung oder im Kundenkonto Firmenname, Adresse und Ihre **UID-Nummer** ein, zum Beispiel ATU12345678. Tun Sie das **vor** der Buchung oder Zahlung, denn nachträgliche Rechnungskorrekturen sind oft mühsam.\n- **Wenn es kein Feld dafür gibt.** Schreiben Sie dem Anbieter kurz, dass Sie eine Rechnung auf Ihre Firma mit UID brauchen.\n- **Österreichische Vorschriften.** Ab 400 € brutto muss die Rechnung den Namen und die Adresse des Empfängers enthalten. Ab 10.000 € brutto kommt die UID des Empfängers dazu. Sie können Ihre UID aber auch bei kleineren Beträgen angeben. Für den Vorsteuerabzug ist eine ordnungsgemäße Rechnung wichtig.\n- **Umsatzsteuer bei ausländischer Firma.** Die Raummiete ist eine Grundstücksleistung. Deshalb weisen Anbieter meist **österreichische USt (20 %)** aus, auch wenn Sie eine ausländische UID haben. Ein Reverse-Charge-Vermerk ist hier eher unüblich. Fragen Sie im Zweifel Ihre Buchhaltung oder Steuerberatung.\n- **Rechnung bei Online-Zahlung.** Bei Zahlung per Kreditkarte bekommen Sie oft nur eine Quittung. Fordern Sie dann die Rechnung mit UID ausdrücklich an. Manche Anbieter bieten stattdessen Zahlung auf Rechnung an.\n\nWenn Sie mir Ihren Stadtbezirk oder Wunschstandort, die Uhrzeit und Ihr Budget nennen, suche ich passende Anbieter heraus.",
+ "citations": [],
+ "usage": {
+  "input_tokens": 1960,
+  "output_tokens": 1760,
+  "cost_usd": 0.0202334
+ },
+ "engine_meta": {
+  "web_search": false,
+  "web_search_available": true,
+  "search_queries": [],
+  "search_result_urls": [],
+  "tool_uses": [],
+  "isolated": true,
+  "resolved_model": "claude-sonnet-5-5",
+  "num_turns": 1,
+  "attempts": 1
+ },
+ "status": "answered",
+ "surface": "cli",
+ "collector": "claude-cli",
+ "set": "base",
+ "family": "non_branded",
+ "intent_id": "i4",
+ "language": "de",
+ "question_type": "purchase",
+ "branded": false,
+ "labels": {
+  "engine": "claude-cli",
+  "model": "claude-sonnet-5-5",
+  "web_search": "on",
+  "web_search_used": false,
+  "locale": "de-AT",
+  "surface": "cli"
+ }
+}
