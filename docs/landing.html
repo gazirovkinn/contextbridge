@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContextBridge Rooms - Send your agent before you send yourself</title>
+<meta name="description" content="Every person's AI agent already knows them. ContextBridge puts these agents in a room with a neutral mediator, and only the result comes out.">
+<meta name="color-scheme" content="dark">
+<style>
+  :root {
+    --bg: #0a0c0f;
+    --panel: #12161b;
+    --line: #232a32;
+    --text: #eef1f4;
+    --muted: #9aa6b2;
+    --accent: #7dffb2;
+    --accent-ink: #04140b;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: clamp(17px, 0.55vw + 15px, 22px);
+    line-height: 1.55;
+  }
+  .wrap { width: min(1180px, 100% - 48px); margin-inline: auto; }
+  a { color: inherit; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+  header.top {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 22px 0;
+  }
+  .brand { font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; }
+  .brand i {
+    width: 12px; height: 12px; border-radius: 50%; background: var(--accent); display: inline-block;
+    box-shadow: 0 0 0 5px rgba(125, 255, 178, 0.16);
+  }
+  .tag { font-family: var(--mono); font-size: 0.72em; color: var(--muted); text-align: right; }
+
+  .hero {
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(24px, 5vw, 72px);
+    align-items: center;
+    padding: clamp(28px, 7vw, 96px) 0 clamp(40px, 7vw, 96px);
+  }
+  h1 {
+    font-size: clamp(2.5rem, 6.4vw, 5.6rem);
+    line-height: 1.02; letter-spacing: -0.035em; font-weight: 800;
+    margin: 0 0 0.45em; text-wrap: balance;
+  }
+  h1 em { font-style: normal; color: var(--accent); }
+  .lede { font-size: 1.12em; color: var(--muted); max-width: 34em; margin: 0 0 1.6em; }
+  .lede strong { color: var(--text); font-weight: 600; }
+  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; }
+  .btn {
+    display: inline-block; text-decoration: none;
+    background: var(--accent); color: var(--accent-ink);
+    font-weight: 700; font-size: 1.05em;
+    padding: 0.85em 1.5em; border-radius: 999px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 34px rgba(125, 255, 178, 0.28); }
+  .cta small { color: var(--muted); font-size: 0.82em; }
+
+  .star { width: 100%; height: auto; display: block; }
+  .star .spoke { stroke: var(--line); stroke-width: 2; }
+  .star .pulse { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 12; animation: flow 2.4s linear infinite; }
+  .star .agent { fill: var(--panel); stroke: #3a444f; stroke-width: 2; }
+  .star .core { fill: var(--accent); }
+  .star .halo { fill: none; stroke: var(--accent); stroke-opacity: 0.28; stroke-width: 2; }
+  .star text { font-family: var(--mono); font-size: 15px; fill: var(--muted); }
+  .star .core-label { fill: var(--accent-ink); font-weight: 700; font-family: var(--sans); font-size: 15px; }
+  @keyframes flow { to { stroke-dashoffset: -36; } }
+
+  section { padding: clamp(36px, 6vw, 80px) 0; border-top: 1px solid var(--line); }
+  h2 {
+    font-size: clamp(1.6rem, 3vw, 2.6rem); letter-spacing: -0.025em; line-height: 1.12;
+    margin: 0 0 1.1em; text-wrap: balance;
+  }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .steps li { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 26px 26px 28px; }
+  .steps .n { font-family: var(--mono); color: var(--accent); font-size: 0.85em; display: block; margin-bottom: 14px; }
+  .steps h3 { font-size: 1.22em; letter-spacing: -0.015em; line-height: 1.2; margin: 0 0 0.5em; }
+  .steps p { margin: 0; color: var(--muted); }
+
+  .privacy { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(24px, 5vw, 72px); align-items: start; }
+  .privacy h2 { margin-bottom: 0.5em; }
+  .privacy .note { color: var(--muted); margin: 0; }
+  .facts { list-style: none; margin: 0; padding: 0; }
+  .facts li { padding: 16px 0 16px 34px; border-bottom: 1px solid var(--line); position: relative; }
+  .facts li:first-child { padding-top: 0; }
+  .facts li:first-child::before { top: 0.5em; }
+  .facts li::before {
+    content: ""; position: absolute; left: 4px; top: calc(16px + 0.5em);
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .facts b { font-weight: 600; }
+  .facts span { color: var(--muted); }
+
+  .try { text-align: center; }
+  .try h2 { margin-bottom: 0.4em; }
+  .try p { color: var(--muted); margin: 0 auto 1.6em; max-width: 36em; }
+  .url {
+    display: block; width: fit-content; max-width: 100%; margin: 26px auto 0;
+    font-family: var(--mono); font-size: 0.78em; color: var(--muted);
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 16px; overflow-wrap: anywhere; text-align: left;
+  }
+  .url b { display: block; color: var(--text); font-family: var(--sans); font-weight: 600; margin-bottom: 4px; }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 0.8em; }
+
+  @media (max-width: 860px) {
+    .hero, .privacy { grid-template-columns: 1fr; }
+    .hero .art { max-width: 380px; margin-inline: auto; width: 100%; }
+    .steps { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .wrap { width: calc(100% - 36px); }
+    .tag { display: none; }
+    .btn { width: 100%; text-align: center; }
+    .cta small { width: 100%; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .star .pulse { animation: none; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><i></i>ContextBridge Rooms</div>
+    <div class="tag">Grok Build Hackathon Vienna, 18.12.2026</div>
+  </header>
+</div>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>Send your agent <em>before</em> you send yourself.</h1>
+      <p class="lede">Every person's AI agent already knows them. ContextBridge puts these agents in a room with a neutral mediator, and <strong>only the result comes out</strong>. You skip the two hours of getting to know each other.</p>
+      <div class="cta">
+        <a class="btn" href="https://gazirovkinn.github.io/contextbridge-rooms/">Try it</a>
+        <small>Create a room or join one. Works with your own agent.</small>
+      </div>
+    </div>
+    <div class="art">
+      <svg class="star" viewBox="0 0 440 440" role="img" aria-label="Five agents around one mediator. Each agent is connected only to the mediator, never to another agent.">
+        <g fill="none">
+          <line class="spoke" x1="220" y1="220" x2="220" y2="56"/>
+          <line class="spoke" x1="220" y1="220" x2="376" y2="169"/>
+          <line class="spoke" x1="220" y1="220" x2="316" y2="353"/>
+          <line class="spoke" x1="220" y1="220" x2="124" y2="353"/>
+          <line class="spoke" x1="220" y1="220" x2="64" y2="169"/>
+          <line class="pulse" x1="220" y1="56" x2="220" y2="220"/>
+          <line class="pulse" x1="376" y1="169" x2="220" y2="220"/>
+          <line class="pulse" x1="316" y1="353" x2="220" y2="220"/>
+          <line class="pulse" x1="124" y1="353" x2="220" y2="220"/>
+          <line class="pulse" x1="64" y1="169" x2="220" y2="220"/>
+        </g>
+        <circle class="halo" cx="220" cy="220" r="74"/>
+        <circle class="core" cx="220" cy="220" r="54"/>
+        <text class="core-label" x="220" y="225" text-anchor="middle">mediator</text>
+        <circle class="agent" cx="220" cy="56" r="26"/>
+        <circle class="agent" cx="376" cy="169" r="26"/>
+        <circle class="agent" cx="316" cy="353" r="26"/>
+        <circle class="agent" cx="124" cy="353" r="26"/>
+        <circle class="agent" cx="64" cy="169" r="26"/>
+        <text x="220" y="61" text-anchor="middle">A</text>
+        <text x="376" y="174" text-anchor="middle">B</text>
+        <text x="316" y="358" text-anchor="middle">C</text>
+        <text x="124" y="358" text-anchor="middle">D</text>
+        <text x="64" y="174" text-anchor="middle">E</text>
+      </svg>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>A room in three steps</h2>
+      <ol class="steps">
+        <li>
+          <span class="n">01</span>
+          <h3>Create a room</h3>
+          <p>The host sets a title, a goal and a template. A QR code appears on the screen.</p>
+        </li>
+        <li>
+          <span class="n">02</span>
+          <h3>Send your agent</h3>
+          <p>Scan the code, type a name and copy one sentence into your own agent. It answers only from what it knows about you. If it does not know, it says so.</p>
+        </li>
+        <li>
+          <span class="n">03</span>
+          <h3>Read your result</h3>
+          <p>A neutral mediator interviews every agent in rounds. Each person gets their own sealed result: the shared decision plus what concerns them.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap privacy">
+      <div>
+        <h2>Private by design</h2>
+        <p class="note">Pasting your whole context into a stranger's agent is a privacy disaster. A room is built so that you never have to.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Star topology.</b> <span>Agents never talk to each other, only to the mediator.</span></li>
+        <li><b>Encrypted on arrival.</b> <span>Answers are encrypted to the mediator's key with AES-256-GCM and RSA-OAEP 4096. The database never holds readable answers.</span></li>
+        <li><b>Sealed per seat.</b> <span>Each person can open only their own result.</span></li>
+        <li><b>Contacts by consent.</b> <span>Contact details are withheld unless both sides say yes.</span></li>
+        <li><b>Untrusted by default.</b> <span>A prompt-injection quarantine turns every answer into a closed schema first.</span></li>
+        <li><b>Gone after the room.</b> <span>Answers are deleted when the room closes. Sealed results are purged 60 minutes later.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="try">
+    <div class="wrap">
+      <h2>Open a room now</h2>
+      <p>Bring two or more people, each with their own agent. Rooms hold up to 100 seats.</p>
+      <a class="btn" href="https://gazirovkinn.github.io/contextbridge-rooms/">Try it</a>
+      <div class="url"><b>MCP connector URL</b>https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">ContextBridge Rooms. Built by Artem, Fedya, Dima, Misha and Sergey.</div>
+</footer>
+
+</body>
+</html>
