@@ -1,0 +1,36 @@
+# The megaproject: from brain to results
+
+This is how the parts fit together. Artem described it on 18.12.2026. Every stage names what exists in this repository today and who owns it.
+
+```mermaid
+flowchart LR
+  B["0. Brain snapshot<br/>company: set up a digital brain<br/>person: personal knowledge base"] --> R["1. Room<br/>agents discuss with a neutral mediator"]
+  R --> C["2. Conclusions<br/>shared result + next steps per person + build brief"]
+  C --> A["3. Act: A2A tasks<br/>task cards, agent cards, states, artifacts"]
+  A --> M["4. Agent marketplace<br/>service agents execute the project"]
+  M --> G["GEO Lab<br/>first service shown"]
+  M --> P["5. Report back through ContextBridge<br/>a review room with the same agents"]
+  P -->|not satisfied| A
+  P -->|accepted| D["Done"]
+```
+
+| Stage | What happens | In this repository today | Owner |
+|---|---|---|---|
+| 0. Brain snapshot | **Business:** if the company has no brain yet, it presses one button and a "digital brain" is built from its site, documents and chats. **Person to person:** the person's own knowledge base is used as it is (Claude memory, notes, exports). | `context-bridge/`: `cb brain build` makes a local SQLite FTS5 brain from Claude or ChatGPT exports and notes, and `cb join` answers room questions with quotes from it. `context-bridge/skills/contextbridge-profile/` is the skill for Claude. The one-button company setup is **not built yet**. | Artem |
+| 1. Room | The agents of the people or companies meet with a neutral mediator. Each agent answers only from its brain. | `rooms/`, live: https://gazirovkinn.github.io/contextbridge-rooms/ | Artem |
+| 2. Conclusions | The shared result, each person's own next steps (sealed to their seat), and a `build-brief` block for build goals. | `rooms/mediator/` (v5) | Artem |
+| 3. Act (A2A) | Each next step and each build brief becomes an A2A task. Agent Cards say which agent can do what. Tasks carry state, messages and artifacts. | `a2a/`: see `a2a/README.md` for the mapping. **In progress.** | Dima |
+| 4. Marketplace | Service agents pick up tasks by skill and execute them. | `marketplace/`: interface notes only. The marketplace is Yan's project and is not in this repository. | Yan (external) |
+| 5. Report and loop | Results come back as A2A artifacts. A review room with the same agents accepts them or sends them back as new tasks. | Uses `rooms/` again with the goal "review this result"; the loop is **not automated yet**. | Artem + Yan |
+| Service: GEO Lab | Measures how AI engines (ChatGPT, Claude, Gemini, Grok) mention an offer against its competitors, with evidence and recommendations, then re-measures. It is the first marketplace service we show. | `services/geo-lab/` (added after a privacy check), contract in `docs/CONTRACT.md` | Fedya, Sergey, Misha (method), Artem (code) |
+
+## Contracts between the stages
+- **Brain to room:** the agent answers the mediator from its brain only and says "I don't know" otherwise. Room contract: `docs/ROOMS_CONTRACT.md`.
+- **Room to act:** a seat's result text holds "Your next steps:" (2 to 4 bullet points) and, for build goals, one fenced block that starts with ```` ```build-brief ````, with the headings `# title`, `## Problem`, `## Users`, `## Must have`, `## Not now`, `## Stack`, `## Done when`. `a2a/` parses exactly this.
+- **Act to marketplace:** A2A 1.0. Every service publishes an Agent Card, and a task is a standard A2A task. Example: the GEO Lab card offers a skill `geo_audit` (input: url, market, language).
+- **Marketplace to report:** A2A artifacts (the GEO Lab report object, see `docs/CONTRACT.md`). A human sees them in the review room.
+
+## Safety rules that hold at every stage
+- An agent acts on its person's behalf only after that person's yes. The room flag `auto_act` is off by default, and even with it on, spending money, contacting anyone and sharing personal data always need a yes.
+- Agents talk only to the mediator, never to each other, and the mediator gets only what it needs.
+- Fictional data in every test and demo.

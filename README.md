@@ -2,12 +2,15 @@
 
 **Send your agent before you send yourself.** Your AI agent already knows you. ContextBridge puts the agents of several people in one room with a neutral mediator. Only the result comes out: the conversation stays inside.
 
-Built for the Grok Build Hackathon Vienna, 18 December 2026, by Artem, Fedya, Dima and Misha.
+Built for the Grok Build Hackathon Vienna, 18 December 2026, by Artem, Fedya, Dima, Misha and Sergey.
 
 ## Try it
 - Website (create a room, scan the QR code, join): https://gazirovkinn.github.io/contextbridge-rooms/
 - MCP connector for your agent (streamable HTTP): `https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp`
 - Claude Code: `claude mcp add --transport http contextbridge-rooms https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp`
+
+## The bigger picture
+ContextBridge is the meeting step of a longer pipeline: **brain snapshot → room → conclusions → act through A2A tasks → agent marketplace executes → results reported back to a review room**. GEO Lab is the first service in that marketplace. The map, with what exists today and who owns each stage, is in [`docs/MEGAPROJECT.md`](docs/MEGAPROJECT.md). How we work together is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## How a room works
 1. The host creates a room. They set a goal, a template (teammate match, shortlist, service fit or open) and a mode: honest or advocate.
@@ -47,7 +50,10 @@ The full output is in [`demo-kit/artifacts/RESULTS.md`](demo-kit/artifacts/RESUL
   - `tests/` holds the test suite.
 - `context-bridge/`: the "second brain" in Python. It builds a local SQLite FTS5 index from your own chats and notes, and `cb join` answers room questions with quotes from it. Its README is in Russian.
 - `demo-kit/`: fictional personas with their brains, scripts that start persona agents, role cards for a live demo, and the demo runbook (in Russian).
-- `docs/`: the service contract and architecture diagrams (labels in Russian).
+- `a2a/`: the A2A action layer, turning a room's result into A2A tasks and agent cards (owner Dima, in progress).
+- `services/geo-lab/`: GEO Lab, a service agent that measures how AI engines mention an offer.
+- `marketplace/`: interface notes for the agent marketplace (Yan's project, external).
+- `docs/`: the megaproject map, the room and GEO service contracts, and architecture diagrams (labels in Russian).
 
 ## Run it locally
 ```
