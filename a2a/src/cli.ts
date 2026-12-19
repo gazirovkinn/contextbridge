@@ -4,6 +4,8 @@
 //   node src/cli.ts geo-agent           runs the mock GEO Lab agent (PORT, default 8791)
 //   node src/cli.ts match <tasks.json>  ranks registered services for each task card (registry/registry.json)
 //   node src/cli.ts report <tasks.json> the review room goal and a status table for the people
+//   node src/cli.ts loop <tasks.json> <review_result.txt> [--max-iterations N] [--json]
+//                                       reads the review-verdict block and makes new task cards for requested changes
 
 import { readFileSync } from "node:fs";
 import type { AddressInfo } from "node:net";
@@ -13,6 +15,7 @@ import { dispatch, matchSkill } from "./dispatch.ts";
 import { GeoLabMock, geoAgentCard, loadGeoStub } from "./geo_agent.ts";
 import { parseRoomResult, parseRoomResultObject } from "./result.ts";
 import type { RoomConclusions } from "./result.ts";
+import { applyReview, DEFAULT_MAX_ITERATIONS, formatOutcome } from "./loop.ts";
 import { formatMatches, loadRegistry, match } from "./registry.ts";
 import { buildReview } from "./report.ts";
 import { createA2AServer } from "./server.ts";
@@ -56,6 +59,18 @@ function readTasks(path: string): Task[] {
   const bad = list.filter((t) => !ok(t)).length;
   if (bad) console.error(`Note: ${bad} entr${bad === 1 ? "y is" : "ies are"} not a task card and ${bad === 1 ? "was" : "were"} skipped.`);
   return list.filter(ok);
+}
+
+/** The text of a review room's result: the shared part of a saved room_result answer, or a plain text. */
+function readReview(path: string): string {
+  const raw = readFileSync(path, "utf8");
+  try {
+    const doc = JSON.parse(raw) as { result?: { shared?: unknown } };
+    if (typeof doc?.result?.shared === "string") return doc.result.shared;
+  } catch {
+    // a plain result text
+  }
+  return raw;
 }
 
 async function demo() {
@@ -110,6 +125,18 @@ if (command === "cards" && args[1]) {
 } else if (command === "report" && args[1]) {
   const { goal, table } = buildReview(readTasks(args[1]));
   console.log(`Review room goal (${goal.length} of 2000 characters; a person pastes it into the room site):\n\n${goal}\n\nStatus:\n\n${table}`);
+} else if (command === "loop" && args[1] && args[2]) {
+  const out = applyReview(readTasks(args[1]), readReview(args[2]), { maxIterations: Number(option("--max-iterations") ?? DEFAULT_MAX_ITERATIONS) });
+  if (flag("--json")) console.log(JSON.stringify({ verdict: out.verdict, notes: out.notes, tasks: out.tasks, newTasks: out.newTasks }, null, 2));
+  else {
+    console.log(formatOutcome(out));
+    if (out.newTasks.length) {
+      console.log(`\nNew task cards:\n${formatCards(out.newTasks)}`);
+      for (const t of out.newTasks) console.log(`    task ${t.metadata.index}: ${t.metadata.parent_task_id ? `parent task ${t.metadata.parent_task_id}` : `parent room ${t.metadata.parent_room_code}`} (${t.metadata.parent_reason})`);
+      const reg = loadRegistry();
+      console.log(`\nMatch for the new tasks:\n${formatMatches(out.newTasks.map((t) => match(t, reg)), out.newTasks)}`);
+    }
+  }
 } else if (command === "demo") {
   await demo();
 } else if (command === "geo-agent") {
@@ -120,6 +147,6 @@ if (command === "cards" && args[1]) {
     console.log(`geo-lab mock: ${publicUrl}/.well-known/agent-card.json, JSON-RPC at ${publicUrl}/a2a (send "A2A-Version: 1.0")`);
   });
 } else {
-  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent\n  node src/cli.ts match <tasks.json> [--json]\n  node src/cli.ts report <tasks.json>");
+  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent\n  node src/cli.ts match <tasks.json> [--json]\n  node src/cli.ts report <tasks.json>\n  node src/cli.ts loop <tasks.json> <review_result.txt> [--max-iterations N] [--json]");
   process.exit(2);
 }

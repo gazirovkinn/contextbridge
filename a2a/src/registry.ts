@@ -9,6 +9,7 @@
 
 import { readFileSync } from "node:fs";
 import type { Task } from "./a2a.ts";
+import type { SkillMatch } from "./dispatch.ts";
 import type { Json } from "./mcp.ts";
 import { cardText } from "./tasks.ts";
 
@@ -249,3 +250,6 @@ export function formatMatches(results: MatchResult[], tasks: Task[]): string {
 
 /** The first candidate that dispatch() can send to, or null. */
 export const firstDispatchable = (r: MatchResult): Candidate | null => r.candidates.find((c) => c.dispatchable && c.fit === "full") ?? null;
+
+/** The shape dispatch() takes, for a candidate whose Agent Card has been read (from the file or the running agent). */
+export const toSkillMatch = (c: Candidate, agentCard: Json): SkillMatch => ({ agentCard, skillId: c.skill_id, input: c.input });
