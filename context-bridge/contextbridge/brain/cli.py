@@ -13,7 +13,7 @@ from . import privacy as pv
 from . import sources as src
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent.parent
-COMMANDS = ("build", "review", "init", "ingest", "interview", "status", "private", "search", "ask", "get", "card",
+COMMANDS = ("build", "snapshot", "check", "review", "init", "ingest", "interview", "status", "private", "search", "ask", "get", "card",
             "serve")
 
 
@@ -306,6 +306,57 @@ def cmd_build(a) -> int:
     return 0
 
 
+def cmd_snapshot(a) -> int:
+    from .. import snapshot as sn
+    progress = None if a.json else (lambda url, status: print(f"  read {status} {url}", file=sys.stderr))
+    res = sn.snapshot(a.out, site=a.site, docs=a.docs, file=a.file, owner=a.owner, name=a.name, mode=a.mode,
+                      max_pages=a.max_pages, delay=a.delay, max_bytes=a.max_page_kb * 1024, progress=progress)
+    if a.json:
+        _out(res)
+        return 0
+    b = Brain.open(Path(res["path"]))
+    try:
+        done = iv.answered_ids(b)
+        qs = iv.questions_for("company")
+        P = _q(a.out)
+        note = (f"Interview: {sum(1 for q, _ in qs if q in done)} of {len(qs)} company questions answered. The website "
+                f"rarely says what the company is looking for; answer: cb brain interview --path {P}")
+        lines = sn.report_lines(res)
+        if res.get("items"):
+            lines += ["", f"Brain items ({len(res['items'])}), each with the page or line it came from:"]
+            for it in res["items"][:60]:
+                lines.append(f"  [{it['source']}] {it['title'][:70]}  <- {it['from']}")
+            if len(res["items"]) > 60:
+                lines.append(f"  ... {len(res['items']) - 60} more (cb brain status --path {P})")
+        print("\n".join(lines + [""]))
+        print(build_summary(b, str(a.out), res["results"], note))
+        if res.get("report"):
+            print(f"Crawl report: {Path(res['path']) / sn.REPORT_NAME}")
+    finally:
+        b.close()
+    return 0
+
+
+def cmd_check(a) -> int:
+    from . import company_file as cf
+    text = Path(a.file).expanduser().read_text("utf-8", errors="replace")
+    res = cf.check(text)
+    if a.json:
+        _out(res)
+        return 0 if res["ok"] else 1
+    print(("OK" if res["ok"] else "NOT OK") + f": {a.file}   company: {res['company'] or '-'}   facts: {res['facts']}   "
+          + ", ".join(f"{k} {v}" for k, v in res["sections"].items()))
+    for e in res["errors"]:
+        print(f"  error:   {e}")
+    for w in res["warnings"]:
+        print(f"  warning: {w}")
+    if res["left_out"]:
+        print("  left out on purpose (not stored): " + "; ".join(res["left_out"][:10]))
+    if res["ok"]:
+        print(f"next: cb brain snapshot --file {_q(a.file)} --out DIR   (add --site URL to read the website too)")
+    return 0 if res["ok"] else 1
+
+
 def cmd_review(a) -> int:
     path = _path(a)
     releasing = any([a.release, a.release_ref, a.release_category, a.release_all_pending])
@@ -400,6 +451,35 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--answers", default=None, metavar="FILE", help="interview answers (JSON or '## id' markdown)")
     p.add_argument("--persona", default=None, metavar="ID", help=argparse.SUPPRESS)   # fictional demo corpus
     p.add_argument("--json", action="store_true")
+    p = sub.add_parser(
+        "snapshot", help="a company brain in one step: read the public website (and documents, or a company brain "
+                         "file) into a brain",
+        description="Build or refresh a company brain in one step. Reads the company's public website (same site "
+                    "only, robots.txt obeyed, page cap, polite delay, size cap per page, binary files skipped), "
+                    "optionally a folder of its documents and a company brain file written with "
+                    "docs/COMPANY_BRAIN_PROMPT.md. Website text is untrusted: sentences that read like instructions to "
+                    "an agent are dropped and listed; the privacy pass runs as for every source. Every brain item "
+                    "records the page it came from. The brain stays in --out on this computer.")
+    p.add_argument("--site", default=None, metavar="URL", help="the company's public website (start page)")
+    p.add_argument("--docs", action="append", default=None, metavar="DIR",
+                   help="a folder of company documents (repeatable; in mode careful they wait for your review)")
+    p.add_argument("--file", default=None, metavar="FILE",
+                   help="a company brain file from docs/COMPANY_BRAIN_PROMPT.md (checked first)")
+    p.add_argument("--out", required=True, metavar="DIR", help="brain folder (created if missing)")
+    p.add_argument("--owner", default=None, help="owner id (default: from the site's host name)")
+    p.add_argument("--name", default=None, help="display name of the company (default: the host name)")
+    p.add_argument("--mode", choices=list(pv.MODES), default=None,
+                   help="careful (default) = website pages and the brain file askable, documents wait for review | "
+                        "all = everything askable except special categories")
+    p.add_argument("--max-pages", type=int, default=25, metavar="N", help="page cap (default 25)")
+    p.add_argument("--delay", type=float, default=1.0, metavar="SECONDS",
+                   help="pause between requests (default 1.0; a robots.txt Crawl-delay raises it)")
+    p.add_argument("--max-page-kb", type=int, default=1024, metavar="KB",
+                   help="size cap per page; a longer page is cut (default 1024)")
+    p.add_argument("--json", action="store_true")
+    p = sub.add_parser("check", help="check a company brain file (docs/COMPANY_BRAIN_PROMPT.md) against the format")
+    p.add_argument("file", metavar="FILE")
+    p.add_argument("--json", action="store_true")
     p = add("review", "what is private and why; release it (the owner's explicit command, never a room's)")
     p.add_argument("--json", action="store_true")
     g = p.add_mutually_exclusive_group()
@@ -462,6 +542,10 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if a.cmd == "build":
             return cmd_build(a)
+        if a.cmd == "snapshot":
+            return cmd_snapshot(a)
+        if a.cmd == "check":
+            return cmd_check(a)
         if a.cmd == "review":
             return cmd_review(a)
         if a.cmd == "init":

@@ -6,7 +6,8 @@ Marks the pass owns (it recomputes them from scratch on every run, so a refresh 
   status, credentials, third-party names and contacts; 15 of the 16 probe phrases instead of 14)
   (GDPR art. 9 wants an explicit act of the owner for these; the release is one command away);
 - `pending_review` on every chunk of a source the owner did not write for this purpose (chat exports, notes, Drive,
-  fixtures), in mode `careful` only. Interview answers and the memory-export answer are askable at once.
+  fixtures), in mode `careful` only. Interview answers, the memory-export answer, the company brain file and the
+  owner's own public website pages (cb brain snapshot) are askable at once.
 
 FIX1 (round-3 evaluation, findings 1, 2 and 4):
 - the pass runs INSIDE every ingest transaction (`Store.ingest` -> `sync`), so a chunk is never committed, and never
@@ -36,7 +37,10 @@ MODES = ("all", "careful")
 DEFAULT_MODE = "careful"          # FIX1 point 2: no mode given -> careful
 SPECIAL = "special_category:"
 PENDING = "pending_review"
-OWNER_WRITTEN_TYPES = ("interview", "memory_export")
+OWNER_WRITTEN_TYPES = ("interview", "memory_export", "company_file")
+# pages the owner itself published on its public website (cb brain snapshot --site): askable at once in mode careful,
+# because the owner already showed them to everyone; the special-category check still runs on them
+PUBLISHED_TYPES = ("website",)
 RELEASE_LOG_MAX = 50
 CATEGORIES = tuple(sorted(set(_SPECIAL_CATEGORIES) | set(SENSITIVE_PATTERNS)))   # every name the pass can write
 
@@ -106,7 +110,7 @@ def desired_marks(b, mode: str | None, source: str | None = None) -> dict[tuple[
         if doc_cats:
             out[("ref", src, ref)] = SPECIAL + ",".join(sorted(doc_cats))
             continue
-        if mode == "careful" and not pending_all and types.get(src) not in OWNER_WRITTEN_TYPES:
+        if mode == "careful" and not pending_all and types.get(src) not in OWNER_WRITTEN_TYPES + PUBLISHED_TYPES:
             released = any(k == "pending" and s == src and (t == "*" or doc.startswith(t)) for k, s, t in rel)
             if not released:
                 out[("ref", src, ref)] = PENDING
