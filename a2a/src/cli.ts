@@ -1,6 +1,7 @@
 // Command line for the action layer.
 //   node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]
-//   node src/cli.ts demo [--yes]        the full loop against the mock GEO Lab agent
+//   node src/cli.ts demo [--yes]        the full loop against the mock GEO Lab agent; with --yes it goes on:
+//                                       registry match, report back, a review with changes, a second run, acceptance
 //   node src/cli.ts geo-agent           runs the mock GEO Lab agent (PORT, default 8791)
 //   node src/cli.ts match <tasks.json>  ranks registered services for each task card (registry/registry.json)
 //   node src/cli.ts report <tasks.json> the review room goal and a status table for the people
@@ -16,8 +17,8 @@ import { GeoLabMock, geoAgentCard, loadGeoStub } from "./geo_agent.ts";
 import { parseRoomResult, parseRoomResultObject } from "./result.ts";
 import type { RoomConclusions } from "./result.ts";
 import { applyReview, DEFAULT_MAX_ITERATIONS, formatOutcome } from "./loop.ts";
-import { formatMatches, loadRegistry, match } from "./registry.ts";
-import { buildReview } from "./report.ts";
+import { firstDispatchable, formatMatches, loadRegistry, match, toSkillMatch } from "./registry.ts";
+import { buildReview, withResult } from "./report.ts";
 import { createA2AServer } from "./server.ts";
 import { cardText, formatCards, toTaskCards } from "./tasks.ts";
 import type { Task } from "./a2a.ts";
@@ -104,12 +105,63 @@ async function demo() {
     }
     const report = done.artifacts[0]?.parts.find((p) => p.data)?.data as { data_source?: string; caveats?: string[] } | undefined;
     console.log(`\n   data_source: ${report?.data_source}, caveats: ${(report?.caveats ?? []).join("; ")}`);
-    console.log("\nNext in the pipeline: the artifact goes to a review room. That step is not automated.");
+    await demoLoop(cards, hit.c, done, card);
   } finally {
     agent.close();
     server.closeAllConnections();
     server.close();
   }
+}
+
+const indent = (text: string) => text.split("\n").map((l) => `   ${l}`).join("\n");
+const fixtureText = (name: string) => readFileSync(new URL(`../fixtures/${name}`, import.meta.url), "utf8");
+
+/** Steps 6 to 12 of the demo: registry match, report back, review with changes, second run, review accepted. */
+async function demoLoop(cards: Task[], sent: Task, sentResult: Task, agentCard: Record<string, unknown>) {
+  const reg = loadRegistry();
+  console.log("\n6. Registry match for every card (registry/registry.json, no model):");
+  cards.forEach((c, i) => {
+    const r = match(c, reg);
+    const list = r.candidates.map((x) => `${x.service_id}/${x.skill_id} [${x.state}${x.dispatchable ? ", dispatchable" : ""}${x.fit === "part" ? ", part fit" : ""}]`).join(", ");
+    console.log(`   card ${i + 1}: ${list || "no candidate, a person does it"}`);
+  });
+  console.log(`   The card sent in step 4 matches ${firstDispatchable(match(sent, reg))?.service_id}, the first candidate dispatch() can reach.`);
+
+  let tasks = cards.map((c) => (c.id === sent.id ? withResult(c, sentResult, "geo-lab-mock") : c));
+  const first = buildReview(tasks);
+  console.log(`\n7. Report back. Review room goal (${first.goal.length} of 2000 characters, a person pastes it into the room site):\n`);
+  console.log(indent(first.goal));
+  console.log(`\n${indent(first.table)}`);
+
+  const changes = applyReview(tasks, fixtureText("fictional_review_changes_requested.txt"));
+  console.log("\n8. Review room result (fictional fixture): verdict " + changes.verdict);
+  for (const t of changes.newTasks) {
+    console.log(`   new task ${t.metadata.index}, iteration ${t.metadata.iteration}: ${cardText(t)}`);
+    console.log(`      parent: ${t.metadata.parent_task_id ? `task ${t.metadata.parent_task_id}` : `room ${t.metadata.parent_room_code}`} (${t.metadata.parent_reason})`);
+  }
+
+  console.log("\n9. Match the new tasks:");
+  const picks = changes.newTasks.map((t) => ({ t, c: firstDispatchable(match(t, reg)) }));
+  for (const { t, c } of picks) console.log(`   new task ${t.metadata.index}: ${c ? `${c.service_id}/${c.skill_id}, input ${JSON.stringify(c.input)}` : "no candidate, a person does it"}`);
+
+  const pick = picks.find((x) => x.c);
+  tasks = changes.newTasks;
+  if (pick?.c) {
+    console.log(`\n10. Second run. The demo takes --yes as the person's yes for new task ${pick.t.metadata.index} too; a real run asks again.`);
+    const remote = await dispatch(pick.t, toSkillMatch(pick.c, agentCard), { ownerApproved: true });
+    const done = await waitForTask(jsonRpcUrl(agentCard), remote.id, { pollMs: 100, onState: (t) => console.log(`   state: ${t.status.state}`) });
+    console.log(`   artifacts: ${done.artifacts.map((a) => a.name).join(", ")}`);
+    tasks = tasks.map((t) => (t.id === pick.t.id ? withResult(t, done, pick.c!.service_id) : t));
+  }
+  const second = buildReview(tasks);
+  console.log(`\n11. Report back, iteration 2. Review room goal (${second.goal.length} characters):\n`);
+  console.log(indent(second.goal));
+
+  const accepted = applyReview(tasks, fixtureText("fictional_review_accepted.txt"));
+  console.log(`\n12. Review room result (fictional fixture): verdict ${accepted.verdict}`);
+  for (const n of accepted.notes) console.log(`   ${n}`);
+  console.log(`\n${indent(buildReview(accepted.tasks).table)}`);
+  console.log(`\nDone: accepted after ${accepted.iteration} iterations (cap ${accepted.maxIterations}). No room was created and no model was called; the two review results are fixtures.`);
 }
 
 const command = args[0];

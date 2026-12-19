@@ -160,3 +160,19 @@ test("command line: loop prints the verdict, the new cards with parents, and the
   assert.match(capped, /Iteration cap reached \(1 of 1\)/);
   assert.ok(!capped.includes("New task cards"));
 });
+
+test("command line demo --yes: after the first artifact it walks match, report, changes, second run, acceptance", () => {
+  const cli = fileURLToPath(new URL("../src/cli.ts", import.meta.url));
+  const out = execFileSync(process.execPath, [cli, "demo", "--yes"], { encoding: "utf8" });
+  const steps = out.split("\n").filter((l) => /^\d+\. /.test(l)).map((l) => l.split(/[ :.(]/).slice(0, 3).join(" "));
+  assert.deepEqual(steps.map((s) => s.split(" ")[0]), ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"]);
+  assert.match(out, /card 1: geo-lab\/geo_audit \[local\], geo-lab-mock\/geo_audit \[mock, dispatchable\]/);
+  assert.match(out, /\n   Review:\n   Results of room DEMO-0001, iteration 1\./);
+  assert.match(out, /8\. Review room result \(fictional fixture\): verdict changes_requested/);
+  assert.match(out, /new task 1: geo-lab-mock\/geo_audit, input \{"url":"https:\/\/example\.org\/club"\}/);
+  assert.match(out, /10\. Second run[\s\S]*state: TASK_STATE_COMPLETED\n   artifacts: geo-report, geo-recommendations/);
+  assert.match(out, /Results of room DEMO-0001, iteration 2\./);
+  assert.match(out, /12\. Review room result \(fictional fixture\): verdict accepted/);
+  assert.match(out, /1\s+completed\s+review\s+2\s+geo-lab-mock\s+2\s+accepted/);
+  assert.match(out, /Done: accepted after 2 iterations \(cap 3\)\./);
+});
