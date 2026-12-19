@@ -107,6 +107,8 @@ Deno.test({ name: "v6 shortlist: candidates get own next steps without ranks or 
     assertStringIncludes(h, "Shortlist: 3 of 5 interviewed candidates.");
     const hs = assertSteps(h, "host");
     assertEquals(hs, SL_HOST_STEPS);
+    // v6 (S6): candidates that honestly answer "unknown" to criteria they do not meet are not weak agents.
+    assert(!h.includes("little usable input"), h);
   } finally {
     await local.stop();
   }

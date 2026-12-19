@@ -881,7 +881,9 @@ export class MediatorWorker {
   private countWeak(st: RoomState, seats: string[]): number {
     let weak = 0;
     for (const id of seats) {
-      const ans = this.seatAnswers(st, id).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key);
+      // Shortlist criterion questions say "give evidence, or say unknown": unknown there is an honest "my owner does
+      // not meet this", not a weak agent, so they are not counted.
+      const ans = this.seatAnswers(st, id).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key && !a.key.startsWith("crit."));
       if (isWeakSeat(ans.map((a) => a.plain))) weak++;
     }
     return weak;
