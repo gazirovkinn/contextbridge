@@ -2,7 +2,7 @@
   "name": "contextbridge-a2a",
   "version": "0.1.0",
   "private": true,
-  "description": "ContextBridge action layer: room result to A2A 1.0 task cards, agent cards, a room bridge and a mock GEO Lab service agent.",
+  "description": "ContextBridge action layer: room result to A2A 1.0 task cards, agent cards, a room bridge and a mock GEO Lab service agent, a service registry stand-in, report back and the review loop.",
   "type": "module",
   "engines": {
     "node": ">=22.18"
@@ -12,7 +12,7 @@
     "cards": "node src/cli.ts cards",
     "demo": "node src/cli.ts demo",
     "geo-agent": "node src/cli.ts geo-agent",
-    "test": "node --test test/units.test.ts test/result.test.ts test/tasks.test.ts test/bridge.test.ts test/geo_loop.test.ts",
+    "test": "node --test test/units.test.ts test/result.test.ts test/tasks.test.ts test/bridge.test.ts test/geo_loop.test.ts test/registry.test.ts",
     "test:live": "A2A_BRIDGE_LIVE=1 node --test test/live_smoke.test.ts"
   }
 }

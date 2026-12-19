@@ -2,6 +2,7 @@
 //   node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]
 //   node src/cli.ts demo [--yes]        the full loop against the mock GEO Lab agent
 //   node src/cli.ts geo-agent           runs the mock GEO Lab agent (PORT, default 8791)
+//   node src/cli.ts match <tasks.json>  ranks registered services for each task card (registry/registry.json)
 
 import { readFileSync } from "node:fs";
 import type { AddressInfo } from "node:net";
@@ -11,8 +12,10 @@ import { dispatch, matchSkill } from "./dispatch.ts";
 import { GeoLabMock, geoAgentCard, loadGeoStub } from "./geo_agent.ts";
 import { parseRoomResult, parseRoomResultObject } from "./result.ts";
 import type { RoomConclusions } from "./result.ts";
+import { formatMatches, loadRegistry, match } from "./registry.ts";
 import { createA2AServer } from "./server.ts";
 import { cardText, formatCards, toTaskCards } from "./tasks.ts";
+import type { Task } from "./a2a.ts";
 
 const args = process.argv.slice(2);
 const flag = (name: string) => args.includes(name);
@@ -27,6 +30,30 @@ function readResult(path: string): { conclusions: RoomConclusions; autoAct: bool
     // not JSON: a plain result text
   }
   return { conclusions: parseRoomResult(raw), autoAct: false };
+}
+
+/** A list of task cards: a JSON array, { tasks: [...] }, or a saved room result (turned into cards first). */
+function readTasks(path: string): Task[] {
+  const raw = readFileSync(path, "utf8");
+  let doc: unknown;
+  try {
+    doc = JSON.parse(raw);
+  } catch {
+    return toTaskCards(parseRoomResult(raw), { roomCode: option("--room") ?? "UNKNOWN" });
+  }
+  const d = doc as { tasks?: unknown; result?: unknown };
+  const list = Array.isArray(doc) ? doc : Array.isArray(d?.tasks) ? d.tasks : null;
+  if (!list) {
+    const { conclusions, autoAct } = readResult(path);
+    return toTaskCards(conclusions, { roomCode: option("--room") ?? "UNKNOWN", autoAct });
+  }
+  const ok = (t: unknown): t is Task => {
+    const x = t as Task;
+    return !!x && typeof x.id === "string" && typeof x.status?.state === "string" && Array.isArray(x.history) && typeof x.metadata === "object" && x.metadata !== null;
+  };
+  const bad = list.filter((t) => !ok(t)).length;
+  if (bad) console.error(`Note: ${bad} entr${bad === 1 ? "y is" : "ies are"} not a task card and ${bad === 1 ? "was" : "were"} skipped.`);
+  return list.filter(ok);
 }
 
 async function demo() {
@@ -73,6 +100,11 @@ if (command === "cards" && args[1]) {
   const { conclusions, autoAct } = readResult(args[1]);
   const cards = toTaskCards(conclusions, { roomCode: option("--room") ?? "UNKNOWN", autoAct });
   console.log(flag("--json") ? JSON.stringify(cards, null, 2) : formatCards(cards, conclusions.problems));
+} else if (command === "match" && args[1]) {
+  const tasks = readTasks(args[1]);
+  const reg = loadRegistry();
+  const results = tasks.map((t) => match(t, reg));
+  console.log(flag("--json") ? JSON.stringify(results, null, 2) : formatMatches(results, tasks));
 } else if (command === "demo") {
   await demo();
 } else if (command === "geo-agent") {
@@ -83,6 +115,6 @@ if (command === "cards" && args[1]) {
     console.log(`geo-lab mock: ${publicUrl}/.well-known/agent-card.json, JSON-RPC at ${publicUrl}/a2a (send "A2A-Version: 1.0")`);
   });
 } else {
-  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent");
+  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent\n  node src/cli.ts match <tasks.json> [--json]");
   process.exit(2);
 }

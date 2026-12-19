@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "note": "Stand-in for the marketplace (stage 4). A real marketplace replaces this file and src/registry.ts behind the same match() answer. Shape: a2a/README.md, 'Registry entry'.",
+  "services": [
+    {
+      "id": "geo-lab-mock",
+      "name": "GEO Lab (mock service agent)",
+      "agent_card": "a2a/cards/geo-lab-mock.json",
+      "protocol": "A2A-JSONRPC",
+      "state": "mock",
+      "cost": "Free. Serves the stub report from docs/stub_geo_report.json and calls no engine.",
+      "skills": [
+        {
+          "id": "geo_audit",
+          "description": "How AI engines mention an offer URL against its competitors: mention rate, top-3 rate, position, share of voice, top gaps, caveats. Stub data.",
+          "tags": ["geo", "ai-visibility", "audit", "competitors"],
+          "keywords": ["ai answers", "ai engines", "mention rate", "share of voice", "visibility"],
+          "input": { "required": ["url"], "optional": ["market", "language", "depth"] }
+        }
+      ]
+    },
+    {
+      "id": "geo-lab",
+      "name": "GEO Lab",
+      "agent_card": "services/geo-lab/agent-card.json",
+      "protocol": "MCP",
+      "state": "local",
+      "cost": "Quick audits serve a saved measurement and call no engine. Standard (live) audits call paid AI engine APIs and are off unless the operator enables them.",
+      "skills": [
+        {
+          "id": "geo_audit",
+          "description": "Audit the AI-answer visibility of an offer URL per engine and intent, with 95% intervals, competitors, top gaps and caveats.",
+          "tags": ["geo", "ai-visibility", "audit", "llm-search", "competitors"],
+          "keywords": ["ai answers", "ai engines", "mention rate", "share of voice", "visibility"],
+          "input": { "required": ["url"], "optional": ["market", "language", "depth", "context", "claims"] }
+        },
+        {
+          "id": "geo_recommend",
+          "description": "Evidence-backed actions for a finished audit job: effort, expected effect, when to re-measure.",
+          "tags": ["geo", "recommendations", "evidence", "experiments"],
+          "keywords": ["what to change", "recommend"],
+          "input": { "required": ["job_id"], "optional": ["max"] }
+        }
+      ]
+    }
+  ]
+}
