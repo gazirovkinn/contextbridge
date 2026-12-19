@@ -591,9 +591,18 @@ export function createApiClient(config = {}) {
     return { available: true, response: res };
   }
 
+  /** "Build a brain from a website": POST /api/snapshot. Live only (it fetches a website). */
+  async function buildSnapshot(url, maxPages) {
+    if (staticMode) return { available: false, staticMode: true };
+    const body = { url: String(url || '').slice(0, 500), max_pages: Number(maxPages) || 10 };
+    const res = await fetchJson(joinBase(basePath, '/api/snapshot'), buildInit('snapshot', {}, 'POST', body));
+    return { available: true, response: res };
+  }
+
   return {
     getBrainStatus,
     askBrain,
+    buildSnapshot,
     isStatic: () => staticMode,
     hasLaunchToken: () => Boolean(launchToken),
     isTokenRejected: () => tokenRejected,

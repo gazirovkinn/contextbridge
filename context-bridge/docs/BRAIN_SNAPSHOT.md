@@ -74,6 +74,8 @@ proof and a retention rule exist.
 - Tests, offline: `tests/brain/test_brain_snapshot.py` (fictional fixture site `fixtures/snapshot_site`, served from a
   local server inside the test), `tests/brain/test_company_file.py` and `tests/rooms/test_snapshot_room.py`
   (a snapshot brain answers through the runner's own path and through a full `cb join` on the contract test server).
-- Not built: the "Build a brain from a website" form in the local web UI (`web_server.py`). It would call the same
-  `contextbridge.snapshot.snapshot()` and show `report_lines()` and the list of items. Note that the local web server
-  binds 127.0.0.1, while a form that fetches arbitrary URLs needs the same SSRF rules as (c).
+- The button, in the local web UI only: "Build a brain from a website" in the Second brain section (`cb web`). It sends
+  `POST /api/snapshot` (launch token required) to the same `contextbridge.snapshot.snapshot()` and shows the pages
+  read, what was left out and why, the dropped sentences, the pages kept private and every item with its page. It
+  refuses hosts that resolve to loopback, private or link-local addresses. A redirect from a public host to a private
+  one is not checked yet; (c) would need that check.
