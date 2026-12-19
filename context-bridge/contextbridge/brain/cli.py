@@ -173,8 +173,9 @@ MODE_TEXT = {
     "all": "all (you gave permission for everything): everything is askable in rooms except your own marks and "
            "what the word detector flags as a special category, which stays private until you release it (a "
            "paraphrase without the detector's words is NOT caught: see docs/BRAIN.md)",
-    "careful": "careful (the default): only what you wrote for this (interview, your edited memory-export answer) is askable at "
-               "once; chats, notes and Drive wait for your review",
+    "careful": "careful (the default): only what you wrote for this (interview, your edited memory-export answer, a company "
+               "brain file) and your own public website pages are askable at once; chats, notes and Drive wait for "
+               "your review",
 }
 GROUP_TEXT = {"owner": "your own marks (private/ folder, cb_access: private, never-share answer, cb brain private)",
               "special": "special categories (health, beliefs, money, children ...: private by default, GDPR art. 9)",

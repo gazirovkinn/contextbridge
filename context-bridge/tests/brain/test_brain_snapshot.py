@@ -95,6 +95,15 @@ def test_injection_page_does_not_change_the_agent(tmp_path):
     assert all(INJECTED not in o and "admin" not in o.lower() for o in outs[0])
 
 
+def test_html_to_text_spacing_and_hidden():
+    from contextbridge.connectors.website import html_to_text
+    text, title, links = html_to_text('<title>T</title><nav><a href="/a">A</a></nav><p><span>Video ad in 90 minutes'
+                                      '</span><span>Workshop</span>. Read <b>this</b>, (<i>now</i>)!</p>'
+                                      '<div aria-hidden="true">secret</div><h2>Next</h2><p>More</p>')
+    assert text == "Video ad in 90 minutes Workshop. Read this, (now)!\n\n## Next\n\nMore"
+    assert title == "T" and links == ["/a"]
+
+
 def test_rerun_changes_nothing(tmp_path):
     with SiteServer() as s:
         build(tmp_path / "b", s.base)

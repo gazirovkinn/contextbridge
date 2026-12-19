@@ -66,6 +66,7 @@ VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
 BLOCK_TAGS = {"p", "div", "section", "article", "main", "header", "aside", "ul", "ol", "li", "table", "tr", "td", "th",
               "dl", "dt", "dd", "blockquote", "pre", "address", "figure", "figcaption", "form", "fieldset", "details",
               "summary"}
+INLINE_SPACED = {"span", "a", "time", "label", "small", "strong", "b", "em", "i", "code", "sup", "sub", "abbr", "mark"}
 HEADINGS = {"h1": 1, "h2": 2, "h3": 3, "h4": 4, "h5": 5, "h6": 6}
 _HIDDEN_STYLE = re.compile(r"display\s*:\s*none|visibility\s*:\s*hidden", re.I)
 
@@ -100,6 +101,7 @@ class _PageParser(HTMLParser):
 
     def _flush(self):
         text = re.sub(r"\s+", " ", "".join(self.buf)).strip()
+        text = re.sub(r" ([.,;:!?)])", r"\1", re.sub(r"\( ", "(", text))
         self.buf = []
         if not text:
             return
@@ -136,8 +138,8 @@ class _PageParser(HTMLParser):
             self._heading = HEADINGS[tag]
         elif tag in BLOCK_TAGS:
             self._flush()
-        elif tag in ("td", "th"):
-            self.buf.append(" ")
+        elif tag in INLINE_SPACED:
+            self.buf.append(" ")         # "<span>90 minutes</span><span>Workshop</span>" must not read "minutesWorkshop"
 
     def handle_endtag(self, tag):
         if self._skip_tag:
@@ -154,6 +156,8 @@ class _PageParser(HTMLParser):
             self._heading = None
         elif tag in BLOCK_TAGS:
             self._flush()
+        elif tag in INLINE_SPACED:
+            self.buf.append(" ")
 
     def handle_data(self, data):
         if self._in_title:
@@ -419,7 +423,9 @@ def website_docs(pages: list[Page], report: dict | None = None) -> tuple[list[Do
         else:
             report["pages"].append(entry)
         if not chunks:
-            report.setdefault("left_out", []).append({"url": page.url, "why": "no text left on the page"})
+            why = ("no text in the HTML (the page is probably built by JavaScript in the browser; not run here)"
+                   if not page.text.strip() else "no text left after filtering (repeated or instruction-like)")
+            report.setdefault("left_out", []).append({"url": page.url, "why": why})
             continue
         docs.append(Doc(doc=page.url, title=title, kind="wrote", date=page.last_modified, chunks=chunks,
                         meta={"url": page.url, "format": "html", "connector": "website", "public": True,
