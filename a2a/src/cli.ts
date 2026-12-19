@@ -3,6 +3,7 @@
 //   node src/cli.ts demo [--yes]        the full loop against the mock GEO Lab agent
 //   node src/cli.ts geo-agent           runs the mock GEO Lab agent (PORT, default 8791)
 //   node src/cli.ts match <tasks.json>  ranks registered services for each task card (registry/registry.json)
+//   node src/cli.ts report <tasks.json> the review room goal and a status table for the people
 
 import { readFileSync } from "node:fs";
 import type { AddressInfo } from "node:net";
@@ -13,6 +14,7 @@ import { GeoLabMock, geoAgentCard, loadGeoStub } from "./geo_agent.ts";
 import { parseRoomResult, parseRoomResultObject } from "./result.ts";
 import type { RoomConclusions } from "./result.ts";
 import { formatMatches, loadRegistry, match } from "./registry.ts";
+import { buildReview } from "./report.ts";
 import { createA2AServer } from "./server.ts";
 import { cardText, formatCards, toTaskCards } from "./tasks.ts";
 import type { Task } from "./a2a.ts";
@@ -105,6 +107,9 @@ if (command === "cards" && args[1]) {
   const reg = loadRegistry();
   const results = tasks.map((t) => match(t, reg));
   console.log(flag("--json") ? JSON.stringify(results, null, 2) : formatMatches(results, tasks));
+} else if (command === "report" && args[1]) {
+  const { goal, table } = buildReview(readTasks(args[1]));
+  console.log(`Review room goal (${goal.length} of 2000 characters; a person pastes it into the room site):\n\n${goal}\n\nStatus:\n\n${table}`);
 } else if (command === "demo") {
   await demo();
 } else if (command === "geo-agent") {
@@ -115,6 +120,6 @@ if (command === "cards" && args[1]) {
     console.log(`geo-lab mock: ${publicUrl}/.well-known/agent-card.json, JSON-RPC at ${publicUrl}/a2a (send "A2A-Version: 1.0")`);
   });
 } else {
-  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent\n  node src/cli.ts match <tasks.json> [--json]");
+  console.error("Usage:\n  node src/cli.ts cards <room_result.json | result.txt> [--room CODE] [--json]\n  node src/cli.ts demo [--yes]\n  node src/cli.ts geo-agent\n  node src/cli.ts match <tasks.json> [--json]\n  node src/cli.ts report <tasks.json>");
   process.exit(2);
 }
