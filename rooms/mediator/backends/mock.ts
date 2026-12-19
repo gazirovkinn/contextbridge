@@ -127,6 +127,43 @@ function mockSteps(p: Prof, conclusion: string): { alias: string; steps: string[
   return { alias: p.alias, steps: steps.slice(0, 4) };
 }
 
+/** v6: teammate_match steps for both outcomes, from the alias's own profile only. */
+function mockTmSteps(p: Prof): { alias: string; if_match: string[]; otherwise: string[] } {
+  const own = (l: keyof SeatProfile) => p.profile[l].map((i) => i.text);
+  const if_match = ["Set up a first call with your match and agree who owns which part."];
+  if (own("offers")[0]) if_match.push(`Prepare a short example of your owner's work in ${own("offers")[0]} to show your match.`);
+  if (own("constraints")[0]) if_match.push(`Share your owner's working window with your match: ${own("constraints").slice(0, 2).join(", ")}.`);
+  const otherwise = [`Look for a teammate in another room who brings ${own("needs")[0] ?? "the skills your owner lacks"}.`];
+  if (own("interests")[0]) otherwise.push(`Keep a short project idea on ${own("interests")[0]} ready for the next room.`);
+  return { alias: p.alias, if_match: if_match.slice(0, 4), otherwise: otherwise.slice(0, 4) };
+}
+
+/** v6: a candidate's own steps, from its own profile and its own gaps (criteria are public inside the room). */
+function mockSlSteps(p: Prof, missing: string[]): { alias: string; steps: string[] } {
+  const own = (l: keyof SeatProfile) => p.profile[l].map((i) => i.text);
+  const steps: string[] = [];
+  if (missing[0]) steps.push(`Collect one piece of evidence for ${missing[0]} before the host gets in touch.`);
+  if (own("offers")[0]) steps.push(`Prepare a short example that shows your owner's ${own("offers")[0]}.`);
+  if (own("constraints")[0]) steps.push(`Confirm your owner's availability: ${own("constraints").slice(0, 2).join(", ")}.`);
+  return { alias: p.alias, steps: steps.slice(0, 4) };
+}
+
+/** v6: a review verdict from the profiles: needs named by participants are requested changes; none -> accepted. */
+function mockReview(ps: Prof[]): Record<string, unknown> {
+  const needs = [...new Set(ps.flatMap((p) => p.profile.needs.map((i) => i.text)))].sort();
+  const offers = [...new Set(ps.flatMap((p) => p.profile.offers.map((i) => i.text)))].sort();
+  if (!needs.length && !offers.length) {
+    return { verdict: "undecided", basis: "participants", reasons: ["The participants gave too little to decide."], requested_changes: [] };
+  }
+  if (!needs.length) return { verdict: "accepted", basis: "participants", reasons: [`The participants found the work sound on ${offers.slice(0, 3).join(", ")}.`], requested_changes: [] };
+  return {
+    verdict: "changes_requested",
+    basis: "participants",
+    reasons: [`The participants still miss ${needs.slice(0, 3).join(", ")}.`],
+    requested_changes: needs.slice(0, 5).map((t) => `Add ${t}.`),
+  };
+}
+
 const TECH = new Set(["rust", "python", "typescript", "react", "frontend", "backend", "postgres", "sql", "web development", "mobile apps", "kubernetes"]);
 
 /** v5 (S4): a build brief from the profiles' shared terms (only when the worker says the goal is a build goal). */
@@ -212,7 +249,9 @@ export class MockBackend implements Backend {
       }
       case "tm_final": {
         const ps = inp.profiles as Prof[];
-        return { pairs: pairs(ps).map(([a, b]) => tmPair(a, b)), followups: [] };
+        const out: Record<string, unknown> = { pairs: pairs(ps).map(([a, b]) => tmPair(a, b)), followups: [] };
+        if (this.v5) out.next_steps = ps.map(mockTmSteps);
+        return out;
       }
       case "sl_criteria": {
         const prof = inp.requester_profile as SeatProfile | undefined;
@@ -231,7 +270,12 @@ export class MockBackend implements Backend {
       case "sl_rank": {
         const crit = inp.criteria as Criterion[];
         const cands = inp.candidates as Prof[];
+        const missingOf = (c: Prof) => {
+          const have = new Set([...c.profile.offers, ...c.profile.claims, ...c.profile.interests].map((i) => i.text));
+          return crit.filter((k) => !have.has(k.text)).map((k) => k.text);
+        };
         return {
+          ...(this.v5 ? { next_steps: cands.map((c) => mockSlSteps(c, missingOf(c))) } : {}),
           ranking: cands.map((c) => {
             const have = new Set([...c.profile.offers, ...c.profile.claims, ...c.profile.interests].map((i) => i.text));
             const met = crit.filter((k) => have.has(k.text));
@@ -293,6 +337,7 @@ export class MockBackend implements Backend {
           out.conclusions = conclusions.map((text) => ({ text, basis: "participants" }));
           out.next_steps = ps.map((p) => mockSteps(p, common.slice(0, 2).join(", ") || "no shared ground yet"));
           if (inp.build_goal === true) out.build_brief = mockBrief(ps, common);
+          if (inp.review_room === true) out.review_verdict = mockReview(ps);
         }
         return out;
       }

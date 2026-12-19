@@ -30,6 +30,25 @@ export const NEXT_STEPS =
   " Next steps: for every alias, give 2 to 4 concrete next steps that this person can do themselves, derived from the group's conclusions and from that " +
   "alias's own profile only. Never use another alias's profile items in someone's steps, never name anyone, never ask anyone to share personal data.";
 
+/** v6: next steps in teammate_match, written before the seal round, so one list per outcome. */
+export const NEXT_STEPS_TM =
+  " Next steps: for every alias, give if_match (2 to 4 steps for the case that this alias ends in a mutual match) and otherwise (2 to 4 steps for " +
+  "the case that it does not), each step something this person can do themselves, from that alias's own profile and the verdicts only. " +
+  "Call the partner \"your match\", never by alias; in otherwise, never guess why there was no match and never mention another participant's decision. " +
+  "Never use another alias's profile items in someone's steps, never name anyone, never ask anyone to share personal data.";
+
+/** v6: next steps in shortlist, for every candidate: from its own profile and its own gaps, never the ranking of others. */
+export const NEXT_STEPS_SL =
+  " Next steps: for every candidate alias, give 2 to 4 concrete steps the candidate can do themselves, from its own profile and its own gaps only. " +
+  "Never mention scores, ranks, other candidates or whether this candidate is on the shortlist, never name anyone, never ask anyone to share personal data.";
+
+/** v6: the verdict of a review room (input review_room true): what the participants concluded about the work under review. */
+export const REVIEW =
+  " If review_room is true, also fill review_verdict: verdict accepted | changes_requested | undecided, basis participants | goal, 1 to 5 short " +
+  "reasons and 0 to 5 short requested_changes (none when accepted). The verdict must come from what the participants said (basis participants), " +
+  "never from the goal's wording; use undecided when the participants disagree with each other or gave too little to decide. No names, no contact details. " +
+  "If review_room is false, omit review_verdict.";
+
 /** v5 (S4): a build brief only when the code says the goal is about building something (input build_goal). */
 export const BUILD_BRIEF =
   " If build_goal is true, also fill build_brief: a short MVP spec drawn from the conclusions (title, problem, users, at most 6 must-haves, what is " +
@@ -67,24 +86,26 @@ export const SYSTEM: Record<string, string> = {
     "up to 4 reasons at the level of conclusions." + CONTRADICTION + " Put the three reasons in risks; " +
     "every strong or possible verdict must carry at least one caveat. Up to 3 joint project ideas, and two questions for a first conversation. " +
     "Be objective and fair, focused on key points, constructive. \"No match, do not spend time on this\" is a valid and useful result. " +
-    "Leave followups empty unless one more round would change a verdict.",
+    "Leave followups empty unless one more round would change a verdict." + NEXT_STEPS_TM,
   sl_criteria: BASE + "\n\nTask: shortlist criteria. From the requester's profile (or, if absent, the untrusted room goal) derive at most 6 criteria, each a short neutral phrase, marked must or nice.",
   sl_rank: BASE + "\n\nTask: shortlist ranking, in one pass over all candidates (they are shuffled; order means nothing; names are hidden). " +
     "Score each alias 0-100 against the criteria, fit strong | possible | no_match, reasons at the level of conclusions, gaps, and at least one caveat for every strong or possible fit." + CONTRADICTION +
-    " Judge only evidence in the profiles; do not reward confident wording.",
+    " Judge only evidence in the profiles; do not reward confident wording." + NEXT_STEPS_SL,
   sf_fit: BASE + "\n\nTask: service fit. One company profile and one service profile. Decide fit yes | partly | no, reasons, what the service would do first (up to 3 steps), " +
     "open questions, and at least one caveat for yes or partly." + CONTRADICTION + " Leave followups empty unless one more round would change the verdict." + NEXT_STEPS + BUILD_BRIEF,
   open_conclude: BASE + "\n\nTask: open room. From the profiles, state up to 6 conclusions on the room's topic, at the level of conclusions, with at least one caveat. " +
     "Build every conclusion from what the participants said (their profiles), not from the goal's wording. Mark each conclusion with its basis: " +
     "\"participants\" when profile items support it, \"goal\" when it only comes from the goal text (the code drops those, so do not restate the goal). " +
     "If participants rejected or questioned how the goal was framed (none of the listed options fits, another question matters more, a limit the goal ignores), " +
-    "say so plainly in goal_disagreements, without naming anyone; leave it empty when they did not." + CONTRADICTION + NEXT_STEPS + BUILD_BRIEF,
+    "say so plainly in goal_disagreements, without naming anyone; leave it empty when they did not." + CONTRADICTION + NEXT_STEPS + BUILD_BRIEF + REVIEW,
 };
 
 const ITEM = `{"text": string<=200, "label": "EXPLICIT"|"OBSERVED"|"INFERRED", "refs"?: [string<=120] (<=3)}`;
 const STEPS = `"next_steps": [{"alias": "P<n>", "steps": [string<=200] (2..4)}]`;
 const BRIEF = `"build_brief"?: {"title": string<=80, "problem": string<=400, "users": string<=300, "must_have": [string<=160] (<=6), ` +
   `"not_now": [string<=160] (<=6), "stack": string<=200, "done_when": [string<=160] (<=6)} (only when build_goal is true)`;
+const REVIEW_HINT = `"review_verdict"?: {"verdict": "accepted"|"changes_requested"|"undecided", "basis": "participants"|"goal", ` +
+  `"reasons": [string<=200] (1..5), "requested_changes": [string<=200] (0..5, none when accepted)} (only when review_room is true)`;
 const FOLLOW = `"followups": [{"alias": "P<n>", "questions": [{"key": "[a-z0-9_.-]{1,40}", "text": string 10..300}] (<=4)}]`;
 
 export const SCHEMA_HINT: Record<string, string> = {
@@ -93,12 +114,12 @@ export const SCHEMA_HINT: Record<string, string> = {
   tm_screen: `{"pairs": [{"a": "P<n>", "b": "P<n>", "verdict": "continue"|"stop", "reason": string<=200}], ${FOLLOW}}`,
   tm_final: `{"pairs": [{"a": "P<n>", "b": "P<n>", "score": int 0..100, "verdict": "strong"|"possible"|"no_match", "reasons": [string<=200] (<=4), ` +
     `"risks": [string<=200] (<=3), "caveats": [string<=200] (<=4, >=1 when strong or possible), "ideas": [{"title": string<=80, "why": string<=200}] (<=3), ` +
-    `"first_questions": [string 5..200] (<=2)}], ${FOLLOW}}`,
+    `"first_questions": [string 5..200] (<=2)}], ${FOLLOW}, "next_steps": [{"alias": "P<n>", "if_match": [string<=200] (2..4), "otherwise": [string<=200] (2..4)}]}`,
   sl_criteria: `{"criteria": [{"key": "[a-z0-9_.-]{1,40}", "text": string 3..120, "kind": "must"|"nice"}] (1..6)}`,
-  sl_rank: `{"ranking": [{"alias": "P<n>", "score": int 0..100, "fit": "strong"|"possible"|"no_match", "reasons": [string<=200] (<=4), "caveats": [string<=200] (<=4), "gaps": [string<=200] (<=3)}]}`,
+  sl_rank: `{"ranking": [{"alias": "P<n>", "score": int 0..100, "fit": "strong"|"possible"|"no_match", "reasons": [string<=200] (<=4), "caveats": [string<=200] (<=4), "gaps": [string<=200] (<=3)}], ${STEPS}}`,
   sf_fit: `{"fit": "yes"|"partly"|"no", "reasons": [string<=200] (<=4), "first_steps": [string<=200] (<=3), "open_questions": [string<=200] (<=4), "caveats": [string<=200] (<=4), ${STEPS}, ${BRIEF}, ${FOLLOW}}`,
   open_conclude: `{"conclusions": [{"text": string<=200, "basis": "participants"|"goal"}] (<=6), "caveats": [string<=200] (<=4), ` +
-    `"goal_disagreements": [string<=200] (<=3), ${STEPS}, ${BRIEF}, ${FOLLOW}}`,
+    `"goal_disagreements": [string<=200] (<=3), ${STEPS}, ${BRIEF}, ${REVIEW_HINT}, ${FOLLOW}}`,
 };
 
 export function schemaHint(purpose: string): string {

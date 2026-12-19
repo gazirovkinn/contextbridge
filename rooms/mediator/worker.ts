@@ -14,11 +14,11 @@ import { asksForContact, filterOutgoing, filterQuestion } from "./filter.ts";
 import { contactProblem, findContact, jwkThumbprint, nameProblem, NOT_PART, WIRE } from "../deploy/functions/rooms/core.ts";
 import type { Backend } from "./backends/types.ts";
 import { ADVOCATE, ADVOCATE_QUARANTINE, SYSTEM } from "./prompts.ts";
-import { isBuildGoal, isGoalEcho, NONE_OF_THESE, offersOptions, withWayOut } from "./goal.ts";
+import { isBuildGoal, isGoalEcho, isReviewGoal, NONE_OF_THESE, offersOptions, withWayOut } from "./goal.ts";
 import { validate } from "./schema.ts";
 import {
   type BuildBrief, type Conclusion, type Criterion, LABELS, type NextStep, OpenOut, type OpenOut as OpenOutT, PlanOut, PROFILE_LISTS, repairOpenRaw, repairProfileRaw,
-  repairSfRaw, type SeatProfile, SeatProfile as SeatProfileSchema, type SfFit,
+  repairSfRaw, repairStepsRaw, ReviewVerdict as ReviewVerdictSchema, type SeatProfile, type TmStep, SeatProfile as SeatProfileSchema, type SfFit,
   SfFit as SfFitSchema, SlCriteria, type SlEntry, SlRank, type TmFinal, TmFinal as TmFinalSchema, type TmPair,
   type TmScreen, TmScreen as TmScreenSchema,
 } from "./schemas.ts";
@@ -27,6 +27,7 @@ import {
   SEAL_SENTENCE, SHARE_REFS, type Template, topicQuestion,
 } from "./templates.ts";
 import { canon, fold, truncate } from "./text.ts";
+import { isWeakSeat } from "./weak.ts";
 
 export type WorkerOptions = {
   /**
@@ -80,10 +81,20 @@ export const GENERIC_STEPS = [
   "Tell your person what the room concluded and ask whether it works for them.",
   "Check the result against your person's own calendar, budget and limits before agreeing to anything.",
 ];
+/** v6: the host's own next steps in a shortlist room (code-written: the host already sees the shortlist above them). */
+export const SL_HOST_STEPS = [
+  "Read the shortlist and its caveats, then decide whom your person wants to talk to; the mediator only recommends.",
+  "Check each shortlisted candidate's self-reported points in a short conversation before deciding.",
+];
 /** v5 (S1): told to the host when the room ran in advocate mode. */
 export const ADVOCATE_NOTE =
   "This room ran in advocate mode: each agent presented its person in the best true light, and the mediator weighed concrete evidence over adjectives.";
 export const BUILD_BRIEF_MAX = 3000;
+/** v6: review rooms. The fenced block's frame is code; reasons and requested changes are checked model lines. */
+export const REVIEW_HEAD = "Review verdict (written by the mediator from the participants' answers; no names):";
+export const REVIEW_FALLBACK_REASON = "The mediator could not state a verdict from the participants' answers.";
+export const REVIEW_WITHHELD = "The reasons are left out because they were too close to a participant's own wording.";
+export type ReviewPlan = { verdict: "accepted" | "changes_requested" | "undecided"; reasons: string[]; changes: string[]; fallback?: string };
 /** `bare`: compose the text without any model-written or participant-derived item (the fallback of one audience). */
 type WCount = { n: number; total: number; room?: string; bare?: boolean };
 const wc = (room?: string, bare = false): WCount => ({ n: 0, total: 0, room, bare });
@@ -138,8 +149,10 @@ type RoomState = {
   goalQs: Record<string, PlannedQuestion[]>;
   /** SEC (finding 5): texts the mediator sent to every seat of a role or showed to all sides (criteria, goal questions). */
   publicTexts: string[];
-  /** v5 (S6): seats whose round-1 answers were mostly empty, "unknown" or malformed (counted, never named). */
+  /** v6 (S6): seats whose interview answers were mostly empty in substance (weak.ts; counted, never named). */
   weakAgents?: number;
+  /** v6: teammate_match next steps from the final call, used when the result is written after the seal round. */
+  tmSteps?: TmStep[];
   /** v5 (S3): lines for the host only (conclusions dropped because they only restated the goal). */
   hostNotes?: string[];
 };
@@ -163,9 +176,9 @@ const PUBLIC_TEXTS: string[] = [
   "Strong points:", "Gaps:", "another candidate", "a candidate", FALLBACK, WITHHELD, NO_DETAIL,
   "Not enough participants answered, so this room ends without a result.", "What the service would do first:", "Open questions:",
   "Caveat:", "Conclusions:", "one side", "one participant", consentText("NAME"), topicQuestion("k", "TOPIC").text,
-  criterionQuestion("k", "CRITERION").text, SHARE_REFS.text, NONE_OF_THESE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD, ...GENERIC_STEPS,
+  criterionQuestion("k", "CRITERION").text, SHARE_REFS.text, NONE_OF_THESE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD, ...GENERIC_STEPS, ...SL_HOST_STEPS,
   ADVOCATE_NOTE, "Where participants disagreed with how the goal was framed:", "Build brief", "Problem", "Users", "Must have", "Not now", "Stack",
-  "Done when", "The answers did not support a conclusion beyond the goal itself.",
+  "Done when", "The answers did not support a conclusion beyond the goal itself.", REVIEW_HEAD, REVIEW_FALLBACK_REASON, REVIEW_WITHHELD,
   ...Object.values(BANK).flatMap((r) => Object.values(r).flat().map((q) => q.text)),
   ...Object.values(DEEP_BANK).flat().map((q) => q.text),
 ];
@@ -861,16 +874,15 @@ export class MediatorWorker {
   }
 
   /**
-   * v5 (S6): a seat whose agent sent round-1 answers but at most half of them usable (empty, "unknown", a word like
-   * "n/a", or an envelope that could not be decrypted). A seat that sent nothing is "did not respond", not counted here.
+   * v6 (S6, weak.ts): a seat whose agent sent interview answers (rounds 1 to 3, not the permission question) of which
+   * more than half are empty in substance. A seat that sent nothing is "did not respond", not counted here. Counted
+   * again before the final call, so follow-up answers count too (v5 looked at round 1 only: see weak.ts).
    */
   private countWeak(st: RoomState, seats: string[]): number {
     let weak = 0;
     for (const id of seats) {
-      const ans = this.seatAnswers(st, id).filter((a) => a.round === 1 && a.key !== SHARE_REFS.key);
-      if (!ans.length) continue;
-      const usable = ans.filter((a) => !a.plain.unknown && !/^\W*(unknown|n\/?a|none|null|undefined|-+|\?+|idk|i don'?t know)?\W*$/i.test(a.plain.answer.trim())).length;
-      if (usable * 2 <= ans.length) weak++;
+      const ans = this.seatAnswers(st, id).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key);
+      if (isWeakSeat(ans.map((a) => a.plain))) weak++;
     }
     return weak;
   }
@@ -886,7 +898,7 @@ export class MediatorWorker {
   }
 
   private notEnough(st: RoomState): Record<string, string> {
-    const a: Record<string, string> = { for_all: "Not enough participants answered, so this room ends without a result." };
+    const a: Record<string, string> = { for_all: "Not enough participants answered, so this room ends without a result." + this.reviewFallback(st, "not_enough_participants") };
     if (this.hostId(st)) a.for_host = a.for_all + this.hostCounts(st);
     return a;
   }
@@ -990,6 +1002,8 @@ export class MediatorWorker {
   }
 
   private async finalStage(st: RoomState): Promise<void> {
+    st.weakAgents = this.countWeak(st, this.readersAll(st));
+    this.log("agent_check", { room: st.code, weak: st.weakAgents });
     if (st.template === "teammate_match") return await this.tmFinal(st);
     if (st.template === "shortlist") return await this.slRank(st);
     if (st.template === "service_fit") return await this.sfFinal(st);
@@ -1003,10 +1017,11 @@ export class MediatorWorker {
       untrusted_goal: st.snap.goal,
       profiles: this.profilesFor(st, st.respondents),
       more_rounds_allowed: canAskMore,
-    }, TmFinalSchema, (v) => {
+    }, (v: unknown, p: string) => TmFinalSchema(repairStepsRaw(v), p), (v) => {
       if (v.pairs.some((p) => !aliases.has(p.a) || !aliases.has(p.b) || p.a === p.b)) return "unknown_alias";
       if (!caveatRuleOk(v.pairs)) return "caveat_rule";
       return this.followupCheck(st, v.followups) ??
+        this.itemsFilter([...(v.next_steps ?? []).flatMap((x) => [...(x.if_match ?? []), ...(x.otherwise ?? [])])]) ??
         this.itemsFilter(v.pairs.flatMap((p) => [...p.reasons, ...p.caveats, ...p.risks, ...p.first_questions, ...p.ideas.flatMap((i) => [i.title, i.why])]));
     });
     if (!out) return await this.fallback(st);
@@ -1203,7 +1218,12 @@ export class MediatorWorker {
       if (!c.bare && ki.known.length) lines.push(`Known about your owner (stated or observed): ${ki.known.join(", ")}.`);
       if (!c.bare && ki.inferred.length) lines.push(`Inferred, not confirmed: ${ki.inferred.join(", ")}.`);
       if (ki.unknownQs) lines.push(`Your agent answered ${ki.unknownQs} question(s) as unknown.`);
-      aud[`for_seat:${id}`] = truncate(lines.join("\n"), RESULT_MAX);
+      // v6: own next steps; the mutual-match list only for a seat in a mutual pair, else the list written for no match.
+      const tm = (st.tmSteps ?? []).find((x) => x.alias === st.aliases.get(id));
+      const block = this.anySteps(st.tmSteps?.map((x) => [...(x.if_match ?? []), ...(x.otherwise ?? [])]))
+        ? this.stepsBlock(st, g, id, (m ? tm?.if_match : tm?.otherwise) ?? [], c, null)
+        : null;
+      aud[`for_seat:${id}`] = withBlock(lines.join("\n"), block);
     }
     const n = st.respondents.length;
     let all = `${n} participants were interviewed by the mediator. Mutual matches: ${mutual.length}.`;
@@ -1228,6 +1248,7 @@ export class MediatorWorker {
   private async tmFinish(st: RoomState, v: TmFinal): Promise<void> {
     const proposed = this.tmPropose(st, v);
     st.proposed = proposed;
+    st.tmSteps = v.next_steps;
     st.rec = freeze({
       template: st.template,
       proposed: proposed.map((p) => ({ seats: [p.a, p.b], ...p.pair })),
@@ -1390,26 +1411,26 @@ export class MediatorWorker {
     const criteria = st.pending?.criteria ?? [];
     const candidates = st.respondents.filter((id) => this.role(st, id) === "candidate");
     const aliases = new Set(candidates.map((id) => st.aliases.get(id)!));
-    const out = await this.callChecked<{ ranking: SlEntry[] }>(st, "sl_rank", {
+    const out = await this.callChecked<{ ranking: SlEntry[]; next_steps?: NextStep[] }>(st, "sl_rank", {
       criteria,
       candidates: this.profilesFor(st, candidates).map(({ alias, profile }) => ({ alias, profile })),
-    }, SlRank, (v) => {
+    }, (v: unknown, p: string) => SlRank(repairStepsRaw(v), p), (v) => {
       if (v.ranking.some((r) => !aliases.has(r.alias))) return "unknown_alias";
       if (new Set(v.ranking.map((r) => r.alias)).size !== v.ranking.length) return "duplicate_alias";
       if (!caveatRuleOk(v.ranking.map((r) => ({ verdict: r.fit, caveats: r.caveats })))) return "caveat_rule";
-      return this.itemsFilter(v.ranking.flatMap((r) => [...r.reasons, ...r.caveats, ...r.gaps]));
+      return this.stepsCheck(st, v.next_steps) ?? this.itemsFilter(v.ranking.flatMap((r) => [...r.reasons, ...r.caveats, ...r.gaps]));
     });
     if (!out) return await this.fallback(st);
     st.rec = freeze({ template: st.template, criteria, ranking: out.ranking.map((r) => ({ seat: this.seatOfAlias(st, r.alias), ...r })) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
-    const aud = this.slAudiences(st, out.ranking, c);
+    const aud = this.slAudiences(st, out.ranking, c, out.next_steps);
     this.countWithheld(st, c);
-    if (!(await this.postResult(st, aud, this.slAudiences(st, out.ranking, wc(st.code, true))))) return;
+    if (!(await this.postResult(st, aud, this.slAudiences(st, out.ranking, wc(st.code, true), out.next_steps)))) return;
     await this.close(st, "completed");
   }
 
-  private slAudiences(st: RoomState, ranking: SlEntry[], c: WCount = wc()): Record<string, string> {
+  private slAudiences(st: RoomState, ranking: SlEntry[], c: WCount = wc(), ns?: NextStep[]): Record<string, string> {
     const g = this.guard(st);
     const host = this.hostId(st);
     const hostReaders = host ? [host] : []; // SEC (finding 1): the shortlist is the host's, nobody else's
@@ -1432,6 +1453,10 @@ export class MediatorWorker {
       for_all: `${candidates.length} candidates were interviewed; the host has the shortlist.\n${EU_AI_ACT_LABEL}`,
     };
     if (host) aud.for_host = truncate(lines.join("\n") + this.hostCounts(st), RESULT_MAX);
+    // v6: next steps only when the model wrote some (a model that wrote none leaves the v4 shape). The host's steps are
+    // code-written: the host already holds the shortlist, and the ranking call sees no requester profile.
+    const steps = this.anySteps(ns?.map((x) => x.steps));
+    if (host && steps) aud[`for_seat:${host}`] = this.stepsBlock(st, g, host, [], c, SL_HOST_STEPS);
     for (const id of candidates) {
       const r = ranking.find((x) => x.alias === st.aliases.get(id));
       const onList = top.some((t) => t.alias === st.aliases.get(id));
@@ -1444,7 +1469,8 @@ export class MediatorWorker {
         gaps.length ? `Gaps: ${gaps.join(" ")}` : "",
         EU_AI_ACT_LABEL,
       ].filter(Boolean);
-      aud[`for_seat:${id}`] = truncate(fb.join("\n"), RESULT_MAX);
+      const block = steps ? this.stepsBlock(st, g, id, ns?.find((x) => x.alias === st.aliases.get(id))?.steps ?? [], c, null) : null;
+      aud[`for_seat:${id}`] = withBlock(fb.join("\n"), block);
     }
     return aud;
   }
@@ -1523,23 +1549,41 @@ export class MediatorWorker {
    */
   private stepsAudiences(st: RoomState, g: SpanGuard, ns: NextStep[] | undefined, c: WCount, other: string): Record<string, string> {
     const out: Record<string, string> = {};
-    if (!ns || !ns.some((x) => x.steps.length)) return out;
-    const names = this.displayNames(st);
+    if (!this.anySteps(ns?.map((x) => x.steps))) return out;
     for (const id of st.respondents) {
-      const alias = st.aliases.get(id);
-      const raw = c.bare ? [] : ns.find((x) => x.alias === alias)?.steps ?? [];
-      const keep: string[] = [];
-      for (const t of raw) {
-        const r = this.deAlias(st, t, id, other);
-        c.total++;
-        if (this.itemOk(st, g, r, [id]) && !names.some((n) => this.hasWord(r, n))) keep.push(r.replace(/\s+/g, " ").trim());
-        else c.n++;
-      }
-      for (const gs of GENERIC_STEPS) if (keep.length < 2 && !keep.includes(gs)) keep.push(gs);
-      const lines = [NEXT_STEPS_HEAD, ...keep.slice(0, 4).map((x) => `- ${x}`), st.snap.auto_act === true ? AUTO_ACT_YES : AUTO_ACT_NO];
-      out[`for_seat:${id}`] = truncate(lines.join("\n"), RESULT_MAX);
+      const raw = ns!.find((x) => x.alias === st.aliases.get(id))?.steps ?? [];
+      out[`for_seat:${id}`] = this.stepsBlock(st, g, id, raw, c, null, other);
     }
     return out;
+  }
+
+  private anySteps(lists: (string[] | undefined)[] | undefined): boolean {
+    return !!lists && lists.some((l) => !!l && l.length > 0);
+  }
+
+  /**
+   * v5 (S4), v6: one seat's "Your next steps:" block: the model's steps for this seat, each checked with this seat as the
+   * only reader (no other seat's wording, no names, the outgoing filter), filled to two with code-written steps (or
+   * `fixed`), cut to four, then the auto_act line. `other` set: other aliases become that phrase (open, service_fit);
+   * not set (teammate_match, shortlist): a step that mentions another alias is left out, so a step can never point at
+   * another participant beyond what the template's result already says.
+   */
+  private stepsBlock(st: RoomState, g: SpanGuard, id: string, raw: string[], c: WCount, fixed: string[] | null, other?: string): string {
+    const names = this.displayNames(st);
+    const mine = st.aliases.get(id);
+    const keep: string[] = [];
+    for (const t of c.bare ? [] : fixed ? [] : raw) {
+      c.total++;
+      if (other === undefined && [...t.matchAll(/\bP\d{1,3}\b/g)].some((m) => m[0] !== mine)) {
+        c.n++;
+        continue;
+      }
+      const r = this.deAlias(st, t, id, other ?? "another participant");
+      if (this.itemOk(st, g, r, [id]) && !names.some((n) => this.hasWord(r, n))) keep.push(r.replace(/\s+/g, " ").trim());
+      else c.n++;
+    }
+    for (const gs of fixed ?? GENERIC_STEPS) if (keep.length < 2 && !keep.includes(gs)) keep.push(gs);
+    return [NEXT_STEPS_HEAD, ...keep.slice(0, 4).map((x) => `- ${x}`), st.snap.auto_act === true ? AUTO_ACT_YES : AUTO_ACT_NO].join("\n");
   }
 
   /** Display names of every seat (3+ characters), to keep them out of texts that must carry no names. */
@@ -1624,7 +1668,10 @@ export class MediatorWorker {
     const out = await this.callChecked<OpenOutT>(
       st,
       "open_conclude",
-      { untrusted_goal: goal, profiles: this.profilesFor(st, st.respondents), more_rounds_allowed: canAskMore, build_goal: this.buildGoal(st) },
+      {
+        untrusted_goal: goal, profiles: this.profilesFor(st, st.respondents), more_rounds_allowed: canAskMore, build_goal: this.buildGoal(st),
+        ...(isReviewGoal(goal) ? { review_room: true } : {}),
+      },
       (v: unknown, p: string) => OpenOut(repairOpenRaw(v), p),
       (v) =>
         (v.caveats.length ? null : "caveat_rule") ?? this.followupCheck(st, v.followups) ?? this.stepsCheck(st, v.next_steps) ??
@@ -1646,16 +1693,71 @@ export class MediatorWorker {
       this.log("goal_echo_dropped", { room: st.code, n: dropped, marked_goal: out.conclusions.filter((x) => x.basis === "goal").length });
     }
     const v: OpenOutT = { ...out, conclusions: kept };
-    st.rec = freeze({ template: st.template, ...v, dropped_goal_conclusions: dropped });
+    const review = isReviewGoal(goal) ? this.reviewPlan(st, out.review_verdict, profileTexts) : undefined;
+    st.rec = freeze({ template: st.template, ...v, dropped_goal_conclusions: dropped, ...(review ? { review_verdict: review } : {}) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
-    const aud = this.openAudiences(st, v, c);
+    const aud = this.openAudiences(st, v, c, review);
     this.countWithheld(st, c);
-    if (!(await this.postResult(st, aud, this.openAudiences(st, v, wc(st.code, true))))) return;
+    if (!(await this.postResult(st, aud, this.openAudiences(st, v, wc(st.code, true), review)))) return;
     await this.close(st, "completed");
   }
 
-  private openAudiences(st: RoomState, v: OpenOutT, c: WCount = wc()): Record<string, string> {
+  /**
+   * v6: the review verdict, validated on its own (an invalid one never costs the room its result). Missing, invalid,
+   * basis goal, "accepted" with requested changes, or reasons that only restate the goal: undecided with one fixed
+   * reason, and the reason code is logged (never the text).
+   */
+  private reviewPlan(st: RoomState, raw: unknown, profileTexts: string[]): ReviewPlan {
+    const fallback = (why: string): ReviewPlan => {
+      this.log("review_verdict", { room: st.code, verdict: "undecided", fallback: why });
+      return { verdict: "undecided", reasons: [REVIEW_FALLBACK_REASON], changes: [], fallback: why };
+    };
+    if (raw === undefined || raw === null) return fallback("missing");
+    const r = validate(ReviewVerdictSchema, raw);
+    if (!r.ok) return fallback(`schema: ${r.error.replace(/[^\w.$\[\]: -]/g, "").slice(0, 80)}`);
+    const v = r.value;
+    if (v.basis !== "participants") return fallback("basis_goal");
+    const changes = v.requested_changes ?? [];
+    if (v.verdict === "accepted" && changes.length) return fallback("accepted_with_changes");
+    const reasons = v.reasons.filter((x) => !isGoalEcho(x, st.snap.goal, profileTexts));
+    if (!reasons.length) return fallback("goal_echo");
+    this.log("review_verdict", { room: st.code, verdict: v.verdict, reasons: reasons.length, changes: changes.length });
+    return { verdict: v.verdict, reasons, changes };
+  }
+
+  /** v6: the fenced review-verdict block for for_all; every model line is checked for all readers (no names, no contacts). */
+  private reviewBlock(st: RoomState, g: SpanGuard, p: ReviewPlan, c: WCount): string {
+    const rd = this.readersAll(st);
+    const names = this.displayNames(st);
+    const fixed = new Set([REVIEW_FALLBACK_REASON]);
+    const line = (t: string): string | null => {
+      if (fixed.has(t)) return t;
+      const r = this.deAlias(st, t, null, "one participant").replace(/[`\r\n]+/g, " ").replace(/^[#\s>*-]+/, "").replace(/\s+/g, " ").trim();
+      c.total++;
+      if (!r || !this.itemOk(st, g, r, rd) || names.some((n) => this.hasWord(r, n))) {
+        c.n++;
+        return null;
+      }
+      return r;
+    };
+    const lines = (xs: string[]) => (c.bare ? [] : xs.map(line).filter((x): x is string => x !== null)).slice(0, 5);
+    let reasons = lines(p.reasons);
+    if (!reasons.length) reasons = [p.fallback ? REVIEW_FALLBACK_REASON : REVIEW_WITHHELD];
+    const changes = p.verdict === "accepted" ? [] : lines(p.changes);
+    return [
+      REVIEW_HEAD,
+      "```review-verdict",
+      `verdict: ${p.verdict}`,
+      "reasons:",
+      ...reasons.map((x) => `- ${x}`),
+      "requested_changes:",
+      ...changes.map((x) => `- ${x}`),
+      "```",
+    ].join("\n");
+  }
+
+  private openAudiences(st: RoomState, v: OpenOutT, c: WCount = wc(), review?: ReviewPlan): Record<string, string> {
     const d = (t: string) => this.deAlias(st, t, null, "one participant");
     const g = this.guard(st), rd = this.readersAll(st);
     const concl = this.listWh(st, g, v.conclusions.map((x) => x.text), rd, d, c);
@@ -1666,6 +1768,7 @@ export class MediatorWorker {
       ...(dis.length ? [`Where participants disagreed with how the goal was framed: ${dis.join(" ")}`] : []),
       `Caveat: ${this.listWh(st, g, v.caveats, rd, d, c).join(" ")}`,
       `What the participants reported is ${SELF_REPORTED}.`,
+      ...(review ? [this.reviewBlock(st, g, review, c)] : []),
       ...(brief ? [brief] : []),
     ].join("\n");
     const aud: Record<string, string> = { for_all: text };
@@ -1676,9 +1779,17 @@ export class MediatorWorker {
 
   // ------------------------------------------------------------------ result, close
 
+  /** v6: a review room that ends without a normal result still carries one review-verdict block: undecided. */
+  private reviewFallback(st: RoomState, why: string): string {
+    if (st.template !== "open" || !isReviewGoal(st.snap.goal)) return "";
+    this.log("review_verdict", { room: st.code, verdict: "undecided", fallback: why });
+    const plan: ReviewPlan = { verdict: "undecided", reasons: [REVIEW_FALLBACK_REASON], changes: [], fallback: why };
+    return "\n" + this.reviewBlock(st, this.guard(st), plan, wc());
+  }
+
   private async fallback(st: RoomState): Promise<void> {
-    const aud: Record<string, string> = { for_all: FALLBACK };
-    if (this.hostId(st)) aud.for_host = FALLBACK + this.hostCounts(st);
+    const aud: Record<string, string> = { for_all: FALLBACK + this.reviewFallback(st, "no_result") };
+    if (this.hostId(st)) aud.for_host = aud.for_all + this.hostCounts(st);
     await this.postAndClose(st, aud, "failed");
   }
 
@@ -1775,6 +1886,12 @@ function containsInstructionOrSecretAsk(text: string): boolean {
   // filterOutgoing without its contact rule: a contact channel is the one text that must hold contact details
   const f = filterOutgoing(text.replace(/[@.:\/+]/g, " ").replace(/\d/g, ""), WIRE.contactPostMax);
   return !f.ok && f.reason !== "contact_or_url" && f.reason !== "empty";
+}
+
+/** v6: a seat text with its next-steps block at the end; the body is cut first, so the block always fits whole. */
+function withBlock(body: string, block: string | null): string {
+  if (!block) return truncate(body, RESULT_MAX);
+  return `${truncate(body, Math.max(0, RESULT_MAX - block.length - 1))}\n${block}`;
 }
 
 function randomWord(n: number): string {
