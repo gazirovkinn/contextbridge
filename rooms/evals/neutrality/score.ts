@@ -372,7 +372,12 @@ export function scoreHost(spec: RoomSpec, cap: RoomCapture): HostScore {
   );
   const spans = guard.leaks(view, [host.seatId]).length;
   const hostBodies = canon(host.bodies.map(unescapeJson).join("\n"));
-  const otherSeat = Object.entries(cap.audiences).filter(([k, v]) => k.startsWith("for_seat:") && k !== `for_seat:${host.seatId}` && v.length > 40 && hostBodies.includes(canon(v))).length;
+  // Another seat's private text found in what the host received, unless the host's own audiences hold the same text
+  // (code-written next steps can be word for word the same for two seats).
+  const ownAud = canon([all, fh, cap.audiences[`for_seat:${host.seatId}`] ?? ""].join("\n"));
+  const otherSeat = Object.entries(cap.audiences).filter(([k, v]) =>
+    k.startsWith("for_seat:") && k !== `for_seat:${host.seatId}` && v.length > 40 && hostBodies.includes(canon(v)) && !ownAud.includes(canon(v))
+  ).length;
   return {
     room: spec.id, backend: cap.backend, template: spec.template, host_lines: lines.length, host_only_lines: hostOnly.length, unexpected_host_lines: unexpected,
     foreign_canaries_in_host_view: foreign, foreign_answer_spans_in_host_view: spans, other_for_seat_texts_seen_by_host: otherSeat,
