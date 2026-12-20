@@ -86,3 +86,15 @@ Deno.test("stylesheet: light and dark, reduced motion, visible focus, system fon
   assert(!/@font-face|url\(|@import/.test(css), "nothing loaded");
   assert(!/linear-gradient|radial-gradient|backdrop-filter/.test(css), "no gradients or glass");
 });
+
+Deno.test("host page follows the room: one count without a repeated label, compact invite, one new-room button", () => {
+  const ui = read("js/ui.js");
+  assert(/setText\(\$\(prefix \+ "-count"\), String\(count\)\)/.test(ui), "the count is a number next to its label");
+  const idx = read("js/page-index.js");
+  assert(/function renderLayout\(\)/.test(idx));
+  assert(/\["result-panel", "room-grid", "invite-card"\]/.test(idx), "result first once ready");
+  assert(/show\(\$\("self-panel"\), phase !== "result"\)/.test(idx), "take part yourself hidden after the result");
+  assert(/show\(\$\("new-room-bottom"\), !\(lastStatus && lastStatus\.state === "closed"\)\)/.test(idx), "one new-room button");
+  const html = read("index.html");
+  for (const id of ["invite-card", "room-grid", "join-qr-figure", "join-box", "explain-code", "new-room-bottom", "new-room-top-hint"]) assert(html.includes(`id="${id}"`), id);
+});

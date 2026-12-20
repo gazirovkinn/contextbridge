@@ -271,6 +271,8 @@
     renderRounds();
     renderMode();
     show($("new-room-top-row"), !!lastStatus && lastStatus.state === "closed");
+    show($("new-room-bottom"), !(lastStatus && lastStatus.state === "closed")); // one "Create another room" button at a time
+    renderLayout();
     renderLock();
     const btn = $("start-btn");
     const canStart = core.canStart(lastStatus) && key !== "st_unreachable";
@@ -290,6 +292,34 @@
       if (i === cur) li.setAttribute("aria-current", "step");
       else li.removeAttribute("aria-current");
     });
+  }
+
+  /**
+   * v6: the host page follows the room. Open: the invite card (code, link, QR) leads. Running: nobody can join, so the
+   * invite card shrinks to one line with the code and the status block comes first. Result or closed: the result comes
+   * first and "take part yourself" is hidden. Nodes are moved, not rebuilt, so ids, listeners and tab order stay right.
+   */
+  let layoutPhase = null;
+  function renderLayout() {
+    const st = lastStatus && lastStatus.state;
+    const phase = st === "running" ? "running" : st === "closing" || st === "closed" ? "result" : "open";
+    const compact = phase !== "open";
+    $("invite-card").classList.toggle("is-compact", compact);
+    show($("join-qr-figure"), !compact);
+    show($("join-box"), !compact);
+    show($("explain-code"), !compact);
+    show($("self-panel"), phase !== "result");
+    $("room-grid").classList.toggle("is-single", phase === "result");
+    if (phase === layoutPhase) return;
+    layoutPhase = phase;
+    const view = $("room-view");
+    const foot = view.querySelector(".room-foot");
+    const order = phase === "open"
+      ? ["invite-card", "room-grid", "result-panel"]
+      : phase === "running"
+      ? ["room-grid", "invite-card", "result-panel"]
+      : ["result-panel", "room-grid", "invite-card"];
+    for (const id of order) view.insertBefore($(id), foot);
   }
 
   function clearPending() {
@@ -489,6 +519,7 @@
     clearPending();
     show($("manage-msg"), false);
     clear($("join-qr"));
+    layoutPhase = null;
     show($("room-view"), false);
     show($("new-room-top-row"), false);
     show($("create-view"), true);

@@ -122,19 +122,20 @@
         <p id="reload-row" hidden><button type="button" id="reload-btn" class="btn-secondary" data-i18n="btn_reload">Reload the page</button></p>
         <p id="room-mode" class="hint" hidden></p>
       </div>
-      <p class="actions" id="new-room-top-row" hidden>
-        <button type="button" id="new-room-top" class="btn-primary" aria-describedby="new-room-hint" data-i18n="new_room">Create another room</button>
-      </p>
+      <div class="actions" id="new-room-top-row" hidden>
+        <button type="button" id="new-room-top" class="btn-primary" aria-describedby="new-room-top-hint" data-i18n="new_room">Create another room</button>
+        <p class="hint" id="new-room-top-hint" data-i18n="forget_room"></p>
+      </div>
 
-      <div class="card invite">
+      <div class="card invite" id="invite-card">
         <h2 class="visually-hidden" data-i18n="invite_title">Invite people</h2>
         <div class="stage">
           <div class="stage-code">
             <p class="field-label" data-i18n="room_code_label">Room code</p>
             <p id="room-code" class="code-big"></p>
             <p class="code-actions"><button type="button" id="copy-code" class="btn-small" data-i18n="copy_code">Copy the code</button></p>
-            <p class="hint" data-i18n="explain_code"></p>
-            <div class="join-box">
+            <p class="hint" id="explain-code" data-i18n="explain_code"></p>
+            <div class="join-box" id="join-box">
               <p class="field-label" data-i18n="join_link_label">Join link</p>
               <p class="copy-row"><a id="join-link" class="link-text" target="_blank" rel="noopener noreferrer"></a></p>
               <p class="copy-row">
@@ -143,15 +144,15 @@
               </p>
             </div>
           </div>
-          <figure class="stage-qr">
+          <figure class="stage-qr" id="join-qr-figure">
             <div id="join-qr" class="qr"></div>
             <figcaption><strong data-i18n="scan_to_join">Scan to join</strong><br><span data-i18n="scan_to_join_hint"></span></figcaption>
           </figure>
         </div>
       </div>
 
-      <div class="room-grid">
-        <div class="panel">
+      <div class="room-grid" id="room-grid">
+        <div class="panel" id="status-panel">
           <h2 data-i18n="status_title">Room status</h2>
           <dl class="facts">
             <dt data-i18n="label_people">In the room</dt><dd><span id="host-count"></span><ul id="host-names" class="names"></ul><p id="host-names-hint" class="hint" hidden></p></dd>
@@ -207,10 +208,12 @@
 
       <div class="room-foot">
         <p class="hint" data-i18n="host_note"></p>
-        <p class="actions">
-          <button type="button" id="new-room" class="btn-secondary" aria-describedby="new-room-hint" data-i18n="new_room">Create another room</button>
-        </p>
-        <p class="hint" id="new-room-hint" data-i18n="forget_room"></p>
+        <div id="new-room-bottom">
+          <p class="actions">
+            <button type="button" id="new-room" class="btn-secondary" aria-describedby="new-room-hint" data-i18n="new_room">Create another room</button>
+          </p>
+          <p class="hint" id="new-room-hint" data-i18n="forget_room"></p>
+        </div>
       </div>
     </section>
 

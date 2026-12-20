@@ -211,7 +211,7 @@
   /** Fills a status panel (shared by index and join): people count, mediator, progress, closes-at. Names are drawn by the host page only. */
   function renderStatusPanel(prefix, st) {
     const count = Number.isFinite(st.participants) ? st.participants : 0;
-    setText($(prefix + "-count"), CBR.t("people_count", { n: count }));
+    setText($(prefix + "-count"), String(count)); // v6: the row label ("In the room") already names it
     const med = $(prefix + "-mediator");
     setText(med, st.mediator_ready ? CBR.t("mediator_on") : CBR.t("mediator_off"));
     if (med) med.className = st.mediator_ready ? "pill pill-ok" : "pill pill-warn";

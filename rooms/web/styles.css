@@ -273,6 +273,14 @@ details.more > .more-body { padding: var(--s2) 0 var(--s3); }
 @supports (font-size: 1cqi) {
   .stage-code .code-big, .stage .stage-code .code-big { font-size: clamp(1.4rem, 16.5cqi, 7.5rem); }
 }
+/* v6: once nobody can join, the invite card is one quiet line: the code and its copy button */
+.invite.is-compact { box-shadow: none; padding: var(--s3) clamp(1rem, 2.5vw, 1.75rem); }
+.invite.is-compact .stage { grid-template-columns: 1fr; }
+.invite.is-compact .stage-code { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); container-type: normal; }
+.invite.is-compact .stage-code .code-big { font-size: var(--t-xl); margin: 0; letter-spacing: 0.06em; }
+.invite.is-compact .field-label, .invite.is-compact .code-actions { margin: 0; }
+.room-grid.is-single { grid-template-columns: 1fr; }
+#new-room-top-row .hint { margin: 0; flex: 1 1 18rem; }
 .code-actions { display: flex; flex-wrap: wrap; gap: var(--s2); margin: 0 0 var(--s4); }
 .join-box { border-top: 1px solid var(--line); padding-top: var(--s4); margin-top: var(--s4); }
 .copy-row { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; }
