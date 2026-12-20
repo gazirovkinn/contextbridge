@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
+import { skipUnlessSavedRuns } from './saved_runs.js';
 
 import { computeEvidenceBreakdown, computePublicView } from '../lib/cards.js';
 import { formatAskedWeightLine, getBackendOptions, isOfflineBackend, normalizeSettings } from '../lib/settings.js';
@@ -613,7 +614,7 @@ describe('point 6: async robustness, stale-response guard, poll deadline, retry 
 });
 
 describe('point 4 & point 11: CSS class coverage, all exported sample runs, and zero remote URLs', () => {
-  it('renders every exported run in web/sample/api/runs/ through the pure pipeline without throwing', () => {
+  it('renders every exported run in web/sample/api/runs/ through the pure pipeline without throwing', { skip: skipUnlessSavedRuns() }, () => {
     const runsIndex = JSON.parse(readWebFile('sample/api/runs.json'));
     assert.ok(Array.isArray(runsIndex) && runsIndex.length > 0);
 
@@ -632,7 +633,7 @@ describe('point 4 & point 11: CSS class coverage, all exported sample runs, and 
     }
   });
 
-  it('has a CSS rule in style.css for every class emitted by the renderers across all states and exported runs', () => {
+  it('has a CSS rule in style.css for every class emitted by the renderers across all states and exported runs', { skip: skipUnlessSavedRuns() }, () => {
     const css = readWebFile('style.css');
     const htmlChunks = [];
 

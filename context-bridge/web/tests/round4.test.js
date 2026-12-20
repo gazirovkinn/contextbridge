@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
+import { skipUnlessSavedRuns } from './saved_runs.js';
 
 import { echoHeading, normalizeAttackResponse, renderAttackResult } from '../lib/attack.js';
 import { formatWithheldLine } from '../lib/stage.js';
@@ -87,10 +88,12 @@ describe('E4 (c): server.auto_policy is one line next to the consent section', (
 });
 
 describe('E4 (d): service recommendations and caveats collapse on stage', () => {
-  const run = readJson('sample/api/runs/demo-real-aiclub-geo.json');
-  const norm = normalizeResult(run.result, { meta: run.meta, transcript: run.transcript });
+  // the saved service run is read only when present; the tests that need it are skipped otherwise
+  const skip = skipUnlessSavedRuns('demo-real-aiclub-geo');
+  const run = skip ? null : readJson('sample/api/runs/demo-real-aiclub-geo.json');
+  const norm = skip ? null : normalizeResult(run.result, { meta: run.meta, transcript: run.transcript });
 
-  it('shows title, effort, fit score and one line per recommendation; details behind "Show details"', () => {
+  it('shows title, effort, fit score and one line per recommendation; details behind "Show details"', { skip }, () => {
     const html = renderResult(norm, { listLimit: 2, expandedMore: new Set() });
     const n = norm.service.recommendations.length;
     assert.ok(n >= 1);
@@ -102,14 +105,14 @@ describe('E4 (d): service recommendations and caveats collapse on stage', () => 
     for (const rec of norm.service.recommendations) assert.ok(html.includes(rec.action.slice(0, 30).replace(/&/g, '&amp;')));
   });
 
-  it('opens one recommendation fully and leaves the others collapsed', () => {
+  it('opens one recommendation fully and leaves the others collapsed', { skip }, () => {
     const html = renderResult(norm, { listLimit: 2, expandedMore: new Set(['rec-open-0']) });
     assert.ok(html.includes('Expected effect:'));
     assert.ok(html.includes('Hide details'));
     assert.equal((html.match(/rec-card--collapsed/g) || []).length, norm.service.recommendations.length - 1);
   });
 
-  it('puts the caveats behind "Show" with their count, and the full page view is unchanged', () => {
+  it('puts the caveats behind "Show" with their count, and the full page view is unchanged', { skip }, () => {
     const caveats = norm.service.caveats;
     assert.ok(caveats.length >= 1);
     const collapsed = renderResult(norm, { listLimit: 2, expandedMore: new Set() });
@@ -123,7 +126,7 @@ describe('E4 (d): service recommendations and caveats collapse on stage', () => 
     assert.ok(full.includes('Expected effect:'));
   });
 
-  it('every emitted class is styled', () => {
+  it('every emitted class is styled', { skip }, () => {
     const css = read('style.css');
     const html =
       renderResult(norm, { listLimit: 2, expandedMore: new Set() }) +

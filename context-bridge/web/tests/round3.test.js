@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
+import { skipUnlessSavedRuns } from './saved_runs.js';
 
 import {
   LAUNCH_TOKEN_MESSAGE,
@@ -250,7 +251,7 @@ describe('round 3 point 2: stage layout (collapsed defaults, order, expand actio
     assert.equal(findItemSection('it_nonexist', { ownerCardA: miraOwner }), null);
   });
 
-  it('collapses the transcript to one summary line per round with event and model-call counts', () => {
+  it('collapses the transcript to one summary line per round with event and model-call counts', { skip: skipUnlessSavedRuns('demo-mock-mira-jonas') }, () => {
     const run = readJson('sample/api/runs/demo-mock-mira-jonas.json');
     const grouped = groupEventsByRound(run.transcript, 'mira', 'jonas');
     const sums = summarizeRounds(grouped);
@@ -269,7 +270,7 @@ describe('round 3 point 2: stage layout (collapsed defaults, order, expand actio
     assert.equal((forced.match(/class="event-card /g) || []).length, run.transcript.length);
   });
 
-  it('limits reasons, gaps, not-confirmed and idea details on stage and expands them by key', () => {
+  it('limits reasons, gaps, not-confirmed and idea details on stage and expands them by key', { skip: skipUnlessSavedRuns('demo-mock-mira-jonas') }, () => {
     const run = readJson('sample/api/runs/demo-mock-mira-jonas.json');
     const norm = normalizeResult(run.result, { meta: run.meta, transcript: run.transcript });
     const limited = renderResult(norm, { listLimit: 2, expandedMore: new Set() });
@@ -285,7 +286,7 @@ describe('round 3 point 2: stage layout (collapsed defaults, order, expand actio
     assert.ok(renderResult(norm, { listLimit: 2, expandedMore: new Set(['idea-0']) }).includes('Why this pair:</strong>'));
   });
 
-  it('has no font-size below 0.85rem in the new CSS and styles every new class', () => {
+  it('has no font-size below 0.85rem in the new CSS and styles every new class', { skip: skipUnlessSavedRuns('demo-mock-mira-tomas') }, () => {
     const css = read('style.css');
     const tooSmall = [...css.matchAll(/font-size:\s*([0-9.]+)rem/g)].map((m) => Number(m[1])).filter((v) => v < 0.85);
     assert.deepEqual(tooSmall, []);
@@ -311,7 +312,7 @@ describe('round 3 point 2: stage layout (collapsed defaults, order, expand actio
 
 describe('round 3 point 2: the designed non-match', () => {
   for (const runId of ['demo-mock-mira-tomas', 'demo-live-mira-tomas']) {
-    it(`renders ${runId} as one calm statement with score, why, cost and no ideas`, () => {
+    it(`renders ${runId} as one calm statement with score, why, cost and no ideas`, { skip: skipUnlessSavedRuns(runId) }, () => {
       const run = readJson(`sample/api/runs/${runId}.json`);
       const norm = normalizeResult(run.result, { meta: run.meta, transcript: run.transcript });
       assert.equal(norm.kind, 'no_match');
@@ -432,7 +433,7 @@ describe('round 3 point 4: service result v1.1 (DESIGN 18.7)', () => {
     assert.ok(html.indexOf('service-v11') < html.indexOf('GEO audit report'));
   });
 
-  it('renders nothing extra when the v1.1 fields are absent, and reads them from the service object too', () => {
+  it('renders nothing extra when the v1.1 fields are absent, and reads them from the service object too', { skip: skipUnlessSavedRuns('demo-real-aiclub-geo') }, () => {
     // The "fields absent" case is built here: the four v1.1 fields are removed from a copy of the kept service run
     // at every depth (result, service, report), so the test no longer depends on how old the exported sample is.
     const V11_KEYS = ['data_source', 'context_used', 'offer_matches_request', 'claim_checks'];
@@ -458,7 +459,7 @@ describe('round 3 point 4: service result v1.1 (DESIGN 18.7)', () => {
 });
 
 describe('round 3 point 5: every saved run renders in the stage configuration', () => {
-  it('renders all runs in sample/api/runs/ collapsed and expanded without throwing', () => {
+  it('renders all runs in sample/api/runs/ collapsed and expanded without throwing', { skip: skipUnlessSavedRuns() }, () => {
     const runs = readJson('sample/api/runs.json');
     for (const entry of runs) {
       const run = readJson(`sample/api/runs/${entry.run_id}.json`);

@@ -130,6 +130,9 @@ def test_question_schema_file_exists_and_is_used_without_fallback():
     assert ex._validator("question.schema.json") is not None
 
 
+@pytest.mark.skipif(not glob.glob(str(PROJECT / "runs" / "*" / "transcript.jsonl")),
+                    reason="saved runs absent: no runs/*/transcript.jsonl (the public repository leaves saved runs "
+                           "out on purpose; this test needs a checkout that has runs/)")
 def test_saved_runs_answers_validate():
     n = 0
     for f in glob.glob(str(PROJECT / "runs" / "*" / "transcript.jsonl")):
