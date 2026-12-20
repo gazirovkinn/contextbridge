@@ -3,7 +3,7 @@
 (function (root) {
   "use strict";
   const CBR = root.CBR;
-  const { $, setText, show, clear, drawQr, wireCopy, makePoller, initLang, renderStatusPanel, setStatusLine, statusKind } = CBR.ui;
+  const { $, setText, show, clear, drawQr, wireCopy, renderDoc, makePoller, initLang, renderStatusPanel, setStatusLine, statusKind } = CBR.ui;
   const core = CBR.core;
   const STORE_KEY = "cbr.host.v1";
   const MAX_AGE_MS = 12 * 60 * 60 * 1000;
@@ -109,6 +109,7 @@
       renderCreateError();
       const first = Object.keys(FIELDS).find((k) => v.errors[k]);
       const id = first && FIELDS[first];
+      if (id && $("more-options").contains($(id))) $("more-options").open = true;
       if (id) $(id).focus();
       return;
     }
@@ -263,6 +264,8 @@
     if (!host) return;
     const key = lastStatusKey || "st_loading";
     setStatusLine($("room-status"), key, statusKind(key));
+    renderStage();
+    show($("reload-row"), key === "st_unreachable");
     if (lastStatus) renderStatusPanel("host", lastStatus);
     renderNames();
     renderRounds();
@@ -275,6 +278,18 @@
     const hint = core.startHintKey(lastStatus);
     setText($("start-hint"), hint ? CBR.t(hint) : "");
     show($("start-btn").parentElement, !lastStatus || lastStatus.state === "open");
+  }
+
+  /** v6: the stage in words: people join, interview, result. The current stage carries aria-current. */
+  function renderStage() {
+    const st = lastStatus && lastStatus.state;
+    const cur = st === "running" ? 1 : st === "closing" || st === "closed" ? 2 : st === "open" ? 0 : -1;
+    const items = $("stage-track").querySelectorAll("li");
+    items.forEach((li, i) => {
+      li.classList.toggle("is-done", cur > i);
+      if (i === cur) li.setAttribute("aria-current", "step");
+      else li.removeAttribute("aria-current");
+    });
   }
 
   function clearPending() {
@@ -422,8 +437,8 @@
   }
 
   function setResultText(node, text) {
-    // Line breaks are kept by CSS (white-space: pre-wrap); the text itself is a text node.
-    node.textContent = text;
+    // v6: drawn as a document (paragraphs, lists, next steps, build brief); every piece is a text node.
+    renderDoc(node, text);
   }
 
   function renderResult() {
@@ -537,6 +552,11 @@
     $("new-room").addEventListener("click", leaveRoom);
     $("new-room-top").addEventListener("click", leaveRoom);
     wireCopy($("copy-join"), () => joinLink());
+    wireCopy($("copy-code"), () => (host ? core.formatCode(host.code) : ""), "copy_code");
+    wireCopy($("copy-result-for-you"), () => (result ? result.for_you : ""), "copy_text");
+    wireCopy($("copy-result-shared"), () => (result ? result.shared : ""), "copy_text");
+    wireCopy($("copy-result-contact"), () => (result ? result.contact : ""), "copy_text");
+    $("reload-btn").addEventListener("click", () => root.location.reload());
     $("copy-self").addEventListener("click", onCopySelf);
     $("show-token").addEventListener("click", onShowToken);
     host = loadHost();
