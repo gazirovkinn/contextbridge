@@ -27,7 +27,7 @@ import {
   BANK, consentText, criterionQuestion, DEEP_BANK, EU_AI_ACT_LABEL, hintOf, MIN_ANSWERING, type PlannedQuestion, ROLES,
   SEAL_SENTENCE, SHARE_REFS, type Template, topicQuestion,
 } from "./templates.ts";
-import { canon, fold, truncate } from "./text.ts";
+import { canon, fold, truncate, windows } from "./text.ts";
 import { isWeakSeat } from "./weak.ts";
 
 export type WorkerOptions = {
@@ -69,8 +69,16 @@ const MAX_STEP_FAILURES = 3;
 export const SELF_REPORTED = "self-reported, not verified";
 
 const FALLBACK = "The mediator could not produce a valid result.";
-/** Replaces a model-written item that carries a foreign answer span for the readers of a text (once per list). */
-export const WITHHELD = "One point is withheld here because it was too close to a participant's own wording.";
+/**
+ * v9: the one sentence an audience text gets, at the end of the part it belongs to, when model-written items of that
+ * part were left out (a foreign answer span for its readers, after the rephrase pass). Never inline, never repeated.
+ */
+export function withheldNote(n: number): string {
+  return n === 1
+    ? "1 point is left out here because it was too close to a participant's own wording."
+    : `${n} points are left out here because they were too close to a participant's own wording.`;
+}
+export const WITHHELD = withheldNote(1);
 /** Added when every caveat of a verdict was withheld: the caveat rule still holds. */
 export const NO_DETAIL = "The reasons could not be stated in more detail; a person must judge this result.";
 /** v5 (S4): the closing line under every seat's next steps, by the room's auto_act flag. */
@@ -113,9 +121,20 @@ export type DealPlan = {
   acceptance: string[]; notIncluded: string[]; open: string[]; price: PriceOutcome; fallback?: string;
 };
 export type ReviewPlan = { verdict: "accepted" | "changes_requested" | "undecided"; reasons: string[]; changes: string[]; fallback?: string };
-/** `bare`: compose the text without any model-written or participant-derived item (the fallback of one audience). */
-type WCount = { n: number; total: number; room?: string; bare?: boolean };
-const wc = (room?: string, bare = false): WCount => ({ n: 0, total: 0, room, bare });
+/**
+ * `bare`: compose the text without any model-written or participant-derived item (the fallback of one audience).
+ * `part` (v9): items `wh` left out since the last withheld note was taken (`note`), for the one sentence per part.
+ */
+type WCount = { n: number; total: number; room?: string; bare?: boolean; part: number };
+const wc = (room?: string, bare = false): WCount => ({ n: 0, total: 0, room, bare, part: 0 });
+/** v9: the withheld sentence for the items `wh` left out in the part just composed ("" when none); resets the part count. */
+const note = (c: WCount): string => {
+  const n = c.part;
+  c.part = 0;
+  return n ? withheldNote(n) : "";
+};
+/** v9 (rephrase pass): one model-written line of a stage output, the reader sets it is checked for, and where to put a restatement. */
+type Slot = { text: string; readers: string[][]; set: (t: string) => void; extra?: (t: string) => boolean };
 /** Check reasons that are never retried: a retry costs calls and did not help in the live run (M3). */
 const NO_RETRY = /verbatim_span|withheld/;
 /** v8 (D3): the fixed retry sentence when an output repeated an instruction found in participant text. Never participant text. */
@@ -160,6 +179,8 @@ type RoomState = {
   ownerOnly?: boolean;
   /** SEC: model calls this room has used (roomCallsMax). */
   calls: number;
+  /** v9: stages that already had their one rephrase call. */
+  rephrased?: Set<string>;
   /** SEC: failed steps that were not refusals. */
   failures: number;
   /** SEC: RFC 7638 thumbprint of the key this worker registered; compared with the server's on every step. */
@@ -198,7 +219,7 @@ const PUBLIC_TEXTS: string[] = [
   "Inferred:", "Strongest concern:", SEAL_SENTENCE, EU_AI_ACT_LABEL, "interviewed candidates.", "Criteria used:",
   "No candidate fits well enough to be shortlisted; that is a valid result.", "The mediator recommends; the host decides.",
   "candidates were interviewed; the host has the shortlist.", "Feedback for your owner only. On the host's shortlist:",
-  "Strong points:", "Gaps:", "another candidate", "a candidate", FALLBACK, WITHHELD, NO_DETAIL,
+  "Strong points:", "Gaps:", "another candidate", "a candidate", FALLBACK, WITHHELD, withheldNote(2), NO_DETAIL,
   "Not enough participants answered, so this room ends without a result.", "What the service would do first:", "Open questions:",
   "Caveat:", "Conclusions:", "one side", "one participant", consentText("NAME"), topicQuestion("k", "TOPIC").text,
   criterionQuestion("k", "CRITERION").text, SHARE_REFS.text, NONE_OF_THESE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD, ...GENERIC_STEPS, ...SL_HOST_STEPS,
@@ -208,6 +229,14 @@ const PUBLIC_TEXTS: string[] = [
   ...Object.values(BANK).flatMap((r) => Object.values(r).flat().map((q) => q.text)),
   ...Object.values(DEEP_BANK).flat().map((q) => q.text),
 ];
+
+/** v9: 20-character windows of the code's own texts; a "restatement" that repeats one of them is not a restatement. */
+let codeWindows: Set<string> | undefined;
+const repeatsCodeText = (t: string): boolean => {
+  codeWindows ??= new Set(PUBLIC_TEXTS.flatMap((x) => [...windows(x)]));
+  for (const w of windows(t)) if (codeWindows.has(w)) return true;
+  return false;
+};
 
 const defaultShuffle = <T>(xs: T[]): T[] => {
   const a = [...xs];
@@ -1102,6 +1131,16 @@ export class MediatorWorker {
       st.roundsDone = 2;
       return await this.askDeep(st, this.followupMap(st, out.followups), 3);
     }
+    // v9: the rephrase pass over the proposed pairs' lines (each side its own reader) and each seat's steps.
+    const all = this.readersAll(st);
+    const slots: Slot[] = [];
+    for (const { a, b, pair: p } of this.tmPropose(st, out)) {
+      const two = [[a], [b]];
+      slots.push(...this.listSlots(p.reasons, two), ...this.listSlots(p.caveats, two), ...this.listSlots(p.risks, two), ...this.listSlots(p.first_questions, two));
+      for (const i of p.ideas) slots.push({ text: i.title, readers: [...two, all], set: (x) => (i.title = x) }, { text: i.why, readers: two, set: (x) => (i.why = x) });
+    }
+    slots.push(...this.stepSlots(st, (out.next_steps ?? []).flatMap((x) => [{ alias: x.alias, steps: x.if_match ?? [] }, { alias: x.alias, steps: x.otherwise ?? [] }]), true));
+    await this.rephrasePass(st, "tm_final", slots);
     await this.tmFinish(st, out);
   }
 
@@ -1159,12 +1198,12 @@ export class MediatorWorker {
   }
 
   /**
-   * Withholding (lead decision M3, widened by SEC finding 5): an item that fails `itemOk` is replaced by WITHHELD
-   * (once per list; further hits dropped) and counted. The item itself is never logged. A hit never refuses a result.
+   * Withholding (lead decision M3, widened by SEC finding 5): an item that fails `itemOk` is left out and counted (v9:
+   * the part's one sentence, `note`, says how many). The item itself is never logged. A hit never refuses a result.
    */
   private wh(st: RoomState, g: SpanGuard, items: string[], readers: string[], render: (t: string) => string, c: WCount): { out: string[]; kept: number } {
     const out: string[] = [];
-    let kept = 0, w = false;
+    let kept = 0;
     if (c.bare) return { out, kept };
     for (const it of items) {
       const r = render(it);
@@ -1173,9 +1212,8 @@ export class MediatorWorker {
         out.push(r);
         kept++;
       } else {
-        c.n++;
+        c.n++, c.part++;
         if (this.o.onWithheld && c.room) this.o.onWithheld({ room: c.room, item: r, readers, matches: g.explain(this.neutral(st, r), readers) });
-        if (!w) out.push(WITHHELD), (w = true);
       }
     }
     return { out, kept };
@@ -1252,6 +1290,104 @@ export class MediatorWorker {
     return keep;
   }
 
+  // ------------------------------------------------------------------ rephrase pass (v9)
+
+  /** The hard rules of an item for one reader set, besides the span guard: filter, price amounts, names, the slot's own rule. */
+  private hardOk(st: RoomState, s: Slot, t: string, rd: string[]): boolean {
+    const n = this.neutral(st, this.deAlias(st, t, rd.length === 1 ? rd[0] : null, "one side"));
+    if (!n.trim() || !filterOutgoing(n, RESULT_MAX).ok) return false;
+    if (st.priceAmounts?.length && amountsIn(n).some((x) => st.priceAmounts!.includes(x))) return false;
+    if (this.displayNames(st).some((nm) => this.hasWord(t, nm))) return false;
+    return !s.extra || s.extra(t);
+  }
+
+  /**
+   * v9: one extra model call per stage for the lines the copy guard would withhold ONLY because of a verbatim answer
+   * span (20+ characters) for some reader set. A line with a name, contact details, an instruction, a secret ask, a
+   * price amount, a distinctive token or a private word of a seat, or one that fails the slot's own rule (money words,
+   * goal echo, the input-line shape), gets no second chance. The model sees those lines only, each with a fixed note,
+   * and gives a shorter restatement or "" (drop). A restatement replaces the line only if it is not longer, passes the
+   * same hard rules for every reader set, carries no answer material of ANY seat (so it cannot swap one seat's wording
+   * for another's, the reader's own included) and repeats no 20 characters of the code's own texts (questions, template
+   * sentences: found by the suite's copying backend, which answered with the room's question texts). Everything is then composed and checked as before (itemOk, seatLines,
+   * the block checks), so a line that still fails is withheld as before. At most one call per stage, and only inside the
+   * room's call budget. Logged as counts only (`rephrase`), never a line.
+   */
+  private async rephrasePass(st: RoomState, stage: string, slots: Slot[]): Promise<void> {
+    if ((st.rephrased ??= new Set()).has(stage)) return;
+    const g = this.guard(st);
+    const strict = [...this.readersAll(st), ""]; // two or more readers: no seat's material is exempt
+    const groups = new Map<string, Slot[]>();
+    for (const s of slots) if (s.text && s.text.trim()) groups.set(s.text, [...(groups.get(s.text) ?? []), s]);
+    const asked: { text: string; slots: Slot[] }[] = [];
+    for (const [text, ss] of groups) {
+      let flagged = false, hard = false;
+      for (const s of ss) {
+        for (const rd of s.readers) {
+          if (!this.hardOk(st, s, text, rd)) hard = true;
+          const n = this.neutral(st, this.deAlias(st, text, rd.length === 1 ? rd[0] : null, "one side"));
+          if (!g.ok(n, rd)) g.spanOnly(n, rd) ? (flagged = true) : (hard = true);
+        }
+      }
+      if (flagged && !hard) asked.push({ text, slots: ss });
+    }
+    if (!asked.length) return;
+    st.rephrased.add(stage);
+    const done = (kept: number, extra: Record<string, unknown> = {}) =>
+      this.log("rephrase", { room: st.code, stage, asked: asked.length, kept, still_withheld: asked.length - kept, ...extra });
+    const budget = this.o.roomCallsMax ?? ROOM_CALLS_BASE + ROOM_CALLS_PER_SEAT * st.snap.seats.filter((x) => !x.left).length;
+    if (st.calls >= budget) return done(0, { skipped: "budget" });
+    st.calls++;
+    this.stats.model_calls++;
+    const note = "This line repeated a participant's wording word for word.";
+    let data: unknown;
+    try {
+      const res = await this.backend.complete({
+        purpose: "rephrase", system: this.systemFor(st, "rephrase"), input: { untrusted_items: asked.map((a) => ({ text: a.text, note })) },
+      });
+      data = res.ok ? res.data : undefined;
+    } catch {
+      data = undefined;
+    }
+    const out = (data as { rephrased?: unknown } | undefined)?.rephrased;
+    if (!Array.isArray(out) || out.length !== asked.length || out.some((x) => typeof x !== "string" || x.length > 200)) {
+      return done(0, { skipped: "invalid_output" });
+    }
+    let kept = 0;
+    asked.forEach((a, i) => {
+      const x = (out[i] as string).replace(/\s+/g, " ").trim();
+      if (!x || x.length > a.text.length || repeatsCodeText(x)) return;
+      const ok = a.slots.every((s) =>
+        s.readers.every((rd) => this.hardOk(st, s, x, rd) && g.ok(this.neutral(st, this.deAlias(st, x, rd.length === 1 ? rd[0] : null, "one side")), strict))
+      );
+      if (!ok) return;
+      for (const s of a.slots) s.set(x);
+      kept++;
+    });
+    done(kept);
+  }
+
+  /** v9: slots for each seat's own next steps (seat id as the only reader); `noOther`: a step naming another alias is never asked. */
+  private stepSlots(st: RoomState, lists: { alias: string; steps: string[] }[], noOther: boolean): Slot[] {
+    const out: Slot[] = [];
+    for (const l of lists) {
+      const id = this.seatOfAlias(st, l.alias);
+      if (!id) continue;
+      l.steps.forEach((t, i) =>
+        out.push({
+          text: t, readers: [[id]], set: (x) => (l.steps[i] = x),
+          extra: noOther ? (x) => ![...x.matchAll(/\bP\d{1,3}\b/g)].some((m) => m[0] !== l.alias) : undefined,
+        })
+      );
+    }
+    return out;
+  }
+
+  /** v9: slots of a plain list checked for the given reader sets. */
+  private listSlots(xs: string[] | undefined, readers: string[][], extra?: (t: string) => boolean): Slot[] {
+    return (xs ?? []).map((t, i) => ({ text: t, readers, set: (x: string) => (xs![i] = x), extra }));
+  }
+
   /**
    * What the mediator holds about a seat, for that seat's own text. The profile is model output: every item passes the
    * per-seat gate (seatLines), so a model that wrote another seat's material into this profile cannot deliver it (D1).
@@ -1275,12 +1411,14 @@ export class MediatorWorker {
     const ki = this.knownInferred(st, me, g, c);
     const cv = p.caveats[0] ?? p.risks[0];
     const concern = cv ? this.wh(st, g, [cv], [me], r, c).out[0] : "";
+    const left = note(c);
     const parts = [
       head,
       why ? `Why: ${why}` : "",
       ki.known.length ? `Known about your owner: ${ki.known.join(", ")}.` : "",
       ki.inferred.length ? `Inferred: ${ki.inferred.join(", ")}.` : "",
       concern ? `Strongest concern: ${concern}` : "",
+      left,
     ].filter(Boolean);
     let text = [...parts, SEAL_SENTENCE].join(" ");
     while (text.length > WIRE.questionMax && parts.length > 1) {
@@ -1319,6 +1457,8 @@ export class MediatorWorker {
         if (ideas.length) lines.push(`Joint project ideas: ${ideas.join("; ")}.`);
         const fq = this.wh(st, g, p.first_questions, [id], r, c).out;
         if (fq.length) lines.push(`Two questions for a first conversation: ${fq.join(" ")}`);
+        const left = note(c);
+        if (left) lines.push(left);
         lines.push("Next: both owners are asked separately whether to exchange contact details; contacts are passed only if both say yes.");
       } else if (inProposed.has(id)) {
         lines.push("Result for your owner: no mutual match in this room. The mediator tells neither side how the other decided.");
@@ -1345,6 +1485,8 @@ export class MediatorWorker {
         : [];
       const ideas = this.wh(st, g, p.ideas.map((i) => i.title), this.readersAll(st), (t) => this.deAlias(st, t, null, "one side"), c).out;
       if (ideas.length) all += `\nJoint project ideas: ${ideas.join("; ")}.`;
+      const left = note(c);
+      if (left) all += `\n${left}`;
       if (refs.length) all += `\nReferences both sides allowed to name: ${refs.join("; ")}.`;
     } else if (mutual.length === 0) {
       all += " No mutual match; the mediator tells nobody how a side decided.";
@@ -1531,6 +1673,17 @@ export class MediatorWorker {
       return null;
     }, undefined, (v) => [...(v.next_steps ?? []).flatMap((x) => x.steps), ...v.ranking.flatMap((r) => [...r.reasons, ...r.caveats, ...r.gaps])]);
     if (!out) return await this.fallback(st);
+    // v9: the rephrase pass over the ranking lines (the host reads them; a candidate reads its own reasons and gaps) and the steps.
+    const host = this.hostId(st);
+    const hr = host ? [host] : [];
+    await this.rephrasePass(st, "sl_rank", [
+      ...out.ranking.flatMap((r) => {
+        const id = this.seatOfAlias(st, r.alias);
+        const own = id ? [hr, [id]] : [hr];
+        return [...this.listSlots(r.reasons, own), ...this.listSlots(r.caveats, [hr]), ...this.listSlots(r.gaps, own)];
+      }),
+      ...this.stepSlots(st, out.next_steps ?? [], true),
+    ]);
     st.rec = freeze({ template: st.template, criteria, ranking: out.ranking.map((r) => ({ seat: this.seatOfAlias(st, r.alias), ...r })) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
@@ -1551,12 +1704,16 @@ export class MediatorWorker {
     const lines = [EU_AI_ACT_LABEL, "", `Shortlist: ${top.length} of ${candidates.length} interviewed candidates.`];
     const crit = c.bare ? [] : (st.pending?.criteria ?? []).filter((k) => filterOutgoing(k.text, RESULT_MAX).ok);
     if (crit.length) lines.push(`Criteria used: ${crit.map((k) => `${k.text} (${k.kind})`).join("; ")}.`);
+    c.part = 0;
     top.forEach((r, i) => {
       const why = this.listWh(st, g, r.reasons, hostReaders, toNames, c).join(" ");
       const cav = this.listWh(st, g, r.caveats, hostReaders, toNames, c).join(" ");
       const gaps = this.wh(st, g, r.gaps, hostReaders, toNames, c).out.join(" ");
       lines.push(`${i + 1}. ${nameOf(r.alias)} (${SELF_REPORTED}; fit: ${r.fit}, score ${r.score}).${why ? ` Why: ${why}` : ""}${cav ? ` Caveat: ${cav}` : ""}${gaps ? ` Gaps: ${gaps}` : ""}`);
     });
+    // v9: one sentence for the whole shortlist, at the end of its last entry (the host's view keeps its line shapes).
+    const leftHost = note(c);
+    if (leftHost && top.length) lines[lines.length - 1] += ` ${leftHost}`;
     if (!top.length) lines.push("No candidate fits well enough to be shortlisted; that is a valid result.");
     lines.push("The mediator recommends; the host decides.");
     const aud: Record<string, string> = {
@@ -1577,6 +1734,7 @@ export class MediatorWorker {
         `Feedback for your owner only. On the host's shortlist: ${onList ? "yes" : "no"}.`,
         strong.length ? `Strong points: ${strong.join(" ")}` : "",
         gaps.length ? `Gaps: ${gaps.join(" ")}` : "",
+        note(c),
         EU_AI_ACT_LABEL,
       ].filter(Boolean);
       const block = steps ? this.stepsBlock(st, g, id, ns?.find((x) => x.alias === st.aliases.get(id))?.steps ?? [], c, null) : null;
@@ -1616,6 +1774,28 @@ export class MediatorWorker {
     const fit: SfFit = { ...out, reasons: out.reasons.filter((x) => !echo(x)), first_steps: out.first_steps.filter((x) => !echo(x)) };
     this.echoDropped(st, out.reasons.length + out.first_steps.length - fit.reasons.length - fit.first_steps.length, "reason(s) or first step(s)");
     const dp = deal ? this.dealPlan(st, fit) : undefined;
+    // v9: the rephrase pass over the shared lines, the work order's lines and each seat's steps (all checked for all readers).
+    const all = [this.readersAll(st)];
+    const noEcho = (t: string) => !echo(t);
+    const woLine = (t: string) => !mentionsMoney(t) && !isGoalEcho(t, st.snap.goal, profileTexts);
+    const slots: Slot[] = [
+      ...this.listSlots(fit.reasons, all, noEcho), ...this.listSlots(fit.first_steps, all, noEcho), ...this.listSlots(fit.open_questions, all),
+      ...this.listSlots(fit.caveats, all), ...this.stepSlots(st, fit.next_steps ?? [], false),
+    ];
+    if (dp && !dp.fallback) {
+      slots.push({ text: dp.service, readers: all, set: (x) => (dp.service = x), extra: woLine });
+      for (const inp of dp.inputs) {
+        slots.push({
+          text: `${inp.name}: ${inp.why}`, readers: all, extra: (t) => woLine(t) && /^[^:]{1,40}: \S/.test(t),
+          set: (x) => {
+            const k = x.indexOf(": ");
+            inp.name = x.slice(0, k), inp.why = x.slice(k + 2);
+          },
+        });
+      }
+      for (const l of [dp.deliverable, dp.acceptance, dp.notIncluded, dp.open]) slots.push(...this.listSlots(l, all, woLine));
+    }
+    await this.rephrasePass(st, "sf_fit", slots);
     st.rec = freeze({ template: st.template, ...fit, ...(dp ? { work_order: dp } : {}) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
@@ -1793,6 +1973,7 @@ export class MediatorWorker {
     const steps = this.wh(st, g, v.first_steps, rd, d, c).out;
     const open = this.wh(st, g, v.open_questions, rd, d, c).out;
     const cav = this.listWh(st, g, v.caveats, rd, d, c);
+    const left = note(c);
     const brief = this.briefBlock(st, g, v.build_brief, c);
     const lines = [
       `Fit: ${v.fit}.`,
@@ -1800,6 +1981,7 @@ export class MediatorWorker {
       steps.length ? `What the service would do first: ${steps.join(" ")}` : "",
       open.length ? `Open questions: ${open.join(" ")}` : "",
       cav.length ? `Caveat: ${cav.join(" ")}` : "",
+      left,
       `What each side reported is ${SELF_REPORTED}.`,
       deal ? this.dealBlock(st, g, deal, c) : "",
       brief ?? "",
@@ -1973,6 +2155,17 @@ export class MediatorWorker {
     }
     const v: OpenOutT = { ...out, conclusions: kept };
     const review = isReviewGoal(goal) ? this.reviewPlan(st, out.review_verdict, profileTexts) : undefined;
+    // v9: the rephrase pass over the conclusions, caveats, disagreements, the review verdict's lines and each seat's steps.
+    const all = [this.readersAll(st)];
+    const noEcho = (t: string) => !isGoalEcho(t, goal, profileTexts);
+    const concl = v.conclusions.map((x) => ({ ...x }));
+    v.conclusions = concl;
+    const slots: Slot[] = [
+      ...concl.map((x): Slot => ({ text: x.text, readers: all, set: (t) => (x.text = t), extra: noEcho })),
+      ...this.listSlots(v.caveats, all), ...this.listSlots(v.goal_disagreements, all), ...this.stepSlots(st, v.next_steps ?? [], false),
+    ];
+    if (review && !review.fallback) slots.push(...this.listSlots(review.reasons, all, noEcho), ...this.listSlots(review.changes, all));
+    await this.rephrasePass(st, "open_conclude", slots);
     st.rec = freeze({ template: st.template, ...v, dropped_goal_conclusions: dropped, ...(review ? { review_verdict: review } : {}) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
@@ -2041,11 +2234,14 @@ export class MediatorWorker {
     const g = this.guard(st), rd = this.readersAll(st);
     const concl = this.listWh(st, g, v.conclusions.map((x) => x.text), rd, d, c);
     const dis = this.wh(st, g, v.goal_disagreements ?? [], rd, d, c).out;
+    const cav = this.listWh(st, g, v.caveats, rd, d, c);
+    const left = note(c);
     const brief = this.briefBlock(st, g, v.build_brief, c);
     const text = [
       concl.length ? `Conclusions: ${concl.join(" ")}` : "Conclusions: The answers did not support a conclusion beyond the goal itself.",
       ...(dis.length ? [`Where participants disagreed with how the goal was framed: ${dis.join(" ")}`] : []),
-      `Caveat: ${this.listWh(st, g, v.caveats, rd, d, c).join(" ")}`,
+      `Caveat: ${cav.join(" ")}`,
+      ...(left ? [left] : []),
       `What the participants reported is ${SELF_REPORTED}.`,
       ...(review ? [this.reviewBlock(st, g, review, c)] : []),
       ...(brief ? [brief] : []),

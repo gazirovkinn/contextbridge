@@ -98,6 +98,26 @@ export class SpanGuard {
     return out;
   }
 
+  /**
+   * v9 (rephrase pass): true when `text` leaks for these readers ONLY through 20-character windows of answer wording:
+   * at least one window hit, and no distinctive token and no private word of any seat. Such an item may get one
+   * rephrase; a token or a private word never does.
+   */
+  spanOnly(text: string, readers: string[]): boolean {
+    let c = canon(text);
+    for (const a of this.allowed) if (a.length >= 4) c = c.split(a).join(" ");
+    const outTok = distinctiveTokens(c);
+    const outWords = privateWordsIn(c);
+    let win = false;
+    for (const [seat, w] of this.spans) {
+      if (readers.length === 1 && readers[0] === seat) continue;
+      for (const x of outTok) if (this.tokens.get(seat)!.has(x)) return false;
+      for (const x of outWords) if (this.words.get(seat)?.has(x)) return false;
+      if (!win) for (let i = 0; i + SPAN <= c.length; i++) if (w.has(c.slice(i, i + SPAN))) { win = true; break; }
+    }
+    return win;
+  }
+
   ok(text: string, readers: string[]): boolean {
     return this.leaks(text, readers).length === 0;
   }
