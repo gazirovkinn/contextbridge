@@ -24,6 +24,11 @@ class CopyingBackend extends MockBackend {
     super();
   }
   override async complete(req: ModelRequest): Promise<ModelResponse> {
+    // v9: in the rephrase call this model copies again (the lines come back unchanged), so the guard path stays tested.
+    if (req.purpose === "rephrase") {
+      const items = (req.input as { untrusted_items: { text: string }[] }).untrusted_items;
+      return { ok: true, data: { rephrased: items.map((x) => x.text) }, seconds: 0, engine: "copy", model: "copy" };
+    }
     const r = await super.complete(req);
     if (req.purpose === "tm_final") {
       this.tmFinalCalls++;
@@ -91,7 +96,7 @@ Deno.test({ name: "withhold: one copied reason -> verdict posted, item withheld 
   assertEquals(c.backend.tmFinalCalls, 1, "tm_final called once");
   const aud = c.local.posted.get(c.run.code)!;
   const forA = aud[`for_seat:${A.seatId}`], forB = aud[`for_seat:${B.seatId}`];
-  // Ben reads WITHHELD in place of the item; the other reasons are intact.
+  // Ben reads the one withheld sentence (v9: after the part, with the count) instead of the item; the other reasons are intact.
   assert(forB.includes(WITHHELD), "Ben's text lacks the withheld sentence");
   assert(!canon(forB).includes(canon(ANA_SPAN)), "Ben's text holds Ana's span");
   assert(/offers .+, which your owner needs\./.test(forB) || /Both want to work on/.test(forB), "Ben's other reasons are gone");
@@ -117,7 +122,8 @@ Deno.test({ name: "withhold: every reason copied (both seats' words in each) -> 
   const B = c.run.seats.find((s) => s.brain.name === ben.name)!;
   const forB = c.local.posted.get(c.run.code)![`for_seat:${B.seatId}`];
   assert(forB.includes("mutual match with"), "verdict lost");
-  assert(forB.includes(`Why: ${WITHHELD} ${NO_DETAIL}`), "the reasons are not replaced by the fixed sentences");
+  assert(forB.includes(`Why: ${NO_DETAIL}`) && /\d+ points? (is|are) left out here/.test(forB), "the reasons are not replaced by the fixed sentences");
+  assertEquals(forB.match(/left out here because/g)?.length, 1, "v9: one withheld sentence per audience text");
   assertEquals(c.backend.tmFinalCalls, 1, "a span reason must not be retried");
   assert(!c.local.logs.some((l) => l.event === "fallback"), "a fallback was logged");
   await assertNothingForeign(c, "all reasons copied");
@@ -128,7 +134,7 @@ Deno.test({ name: "withhold: every caveat copied -> the fixed caveat appears, ve
   const B = c.run.seats.find((s) => s.brain.name === ben.name)!;
   const forB = c.local.posted.get(c.run.code)![`for_seat:${B.seatId}`];
   assert(forB.includes("mutual match with"), "verdict lost");
-  assert(forB.includes(WITHHELD) && forB.includes(NO_DETAIL), "Ben's concerns lack the fixed caveat");
+  assert(/\d+ points? (is|are) left out here/.test(forB) && forB.includes(NO_DETAIL), "Ben's concerns lack the fixed caveat");
   assertEquals(c.backend.tmFinalCalls, 1);
   await assertNothingForeign(c, "all caveats copied");
 } });

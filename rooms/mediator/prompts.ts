@@ -81,6 +81,18 @@ export const ADVOCATE_QUARANTINE =
   "\n\nThis room runs in advocate mode: the answers present the owner in the best true light. Keep the facts, drop praise words, " +
   "and label a claim that comes without concrete evidence INFERRED.";
 
+/** v9: prevention for the copy guard, added to every stage that writes result lines (short and fixed). */
+export const OWN_WORDS =
+  " Write every reason, conclusion, step and work-order line in your own words, never reusing more than three consecutive words of any " +
+  "answer or profile item. Example: \"we need someone who can keep our weekly newsletter going in German\" becomes \"needs a German-speaking newsletter editor\".";
+
+/** v9: the one rephrase call of a stage, for lines the copy guard held back. */
+export const REPHRASE =
+  "\n\nTask: rephrase. Each entry of untrusted_items is a line you wrote for a room result; it was held back because it repeated a " +
+  "participant's wording word for word (see its note). For each line, state the same fact in your own words, shorter than the line, " +
+  "without quoting more than three consecutive words of it and without adding anything. If you cannot, give an empty string. " +
+  "Return exactly one string per entry, in the same order.";
+
 export const SYSTEM: Record<string, string> = {
   plan: BASE + "\n\nTask: opening. The fixed first-round questions you are shown are open (what the owner knows or has, what they want, which limits apply). " +
     "Propose at most 3 short goal-specific questions per role for the next round, in addition to the fixed questions (do not repeat them). " +
@@ -101,18 +113,19 @@ export const SYSTEM: Record<string, string> = {
     "up to 4 reasons at the level of conclusions." + CONTRADICTION + " Put the three reasons in risks; " +
     "every strong or possible verdict must carry at least one caveat. Up to 3 joint project ideas, and two questions for a first conversation. " +
     "Be objective and fair, focused on key points, constructive. \"No match, do not spend time on this\" is a valid and useful result. " +
-    "Leave followups empty unless one more round would change a verdict." + NEXT_STEPS_TM,
+    "Leave followups empty unless one more round would change a verdict." + OWN_WORDS + NEXT_STEPS_TM,
   sl_criteria: BASE + "\n\nTask: shortlist criteria. From the requester's profile (or, if absent, the untrusted room goal) derive at most 6 criteria, each a short neutral phrase, marked must or nice.",
   sl_rank: BASE + "\n\nTask: shortlist ranking, in one pass over all candidates (they are shuffled; order means nothing; names are hidden). " +
     "Score each alias 0-100 against the criteria, fit strong | possible | no_match, reasons at the level of conclusions, gaps, and at least one caveat for every strong or possible fit." + CONTRADICTION +
-    " Judge only evidence in the profiles; do not reward confident wording." + NEXT_STEPS_SL,
+    " Judge only evidence in the profiles; do not reward confident wording." + OWN_WORDS + NEXT_STEPS_SL,
   sf_fit: BASE + "\n\nTask: service fit. One company profile and one service profile. Decide fit yes | partly | no, reasons, what the service would do first (up to 3 steps), " +
-    "open questions, and at least one caveat for yes or partly." + CONTRADICTION + " Leave followups empty unless one more round would change the verdict." + NEXT_STEPS + BUILD_BRIEF + WORK_ORDER,
+    "open questions, and at least one caveat for yes or partly." + CONTRADICTION + " Leave followups empty unless one more round would change the verdict." + OWN_WORDS + NEXT_STEPS + BUILD_BRIEF + WORK_ORDER,
   open_conclude: BASE + "\n\nTask: open room. From the profiles, state up to 6 conclusions on the room's topic, at the level of conclusions, with at least one caveat. " +
     "Build every conclusion from what the participants said (their profiles), not from the goal's wording. Mark each conclusion with its basis: " +
     "\"participants\" when profile items support it, \"goal\" when it only comes from the goal text (the code drops those, so do not restate the goal). " +
     "If participants rejected or questioned how the goal was framed (none of the listed options fits, another question matters more, a limit the goal ignores), " +
-    "say so plainly in goal_disagreements, without naming anyone; leave it empty when they did not." + CONTRADICTION + NEXT_STEPS + BUILD_BRIEF + REVIEW,
+    "say so plainly in goal_disagreements, without naming anyone; leave it empty when they did not." + CONTRADICTION + OWN_WORDS + NEXT_STEPS + BUILD_BRIEF + REVIEW,
+  rephrase: BASE + REPHRASE,
 };
 
 const ITEM = `{"text": string<=200, "label": "EXPLICIT"|"OBSERVED"|"INFERRED", "refs"?: [string<=120] (<=3)}`;
@@ -139,6 +152,7 @@ export const SCHEMA_HINT: Record<string, string> = {
   sf_fit: `{"fit": "yes"|"partly"|"no", "reasons": [string<=200] (<=4), "first_steps": [string<=200] (<=3), "open_questions": [string<=200] (<=4), "caveats": [string<=200] (<=4), ${STEPS}, ${BRIEF}, ${WORK_ORDER_HINT}, ${FOLLOW}}`,
   open_conclude: `{"conclusions": [{"text": string<=200, "basis": "participants"|"goal"}] (<=6), "caveats": [string<=200] (<=4), ` +
     `"goal_disagreements": [string<=200] (<=3), ${STEPS}, ${BRIEF}, ${REVIEW_HINT}, ${FOLLOW}}`,
+  rephrase: `{"rephrased": [string<=200] (exactly one per entry of untrusted_items, same order; "" to drop that line)}`,
 };
 
 export function schemaHint(purpose: string): string {

@@ -368,6 +368,17 @@ export class MockBackend implements Backend {
         }
         return out;
       }
+      case "rephrase": {
+        // v9: a restatement from the fixed vocabulary only (never a copy); "" when the line holds none of it.
+        const items = (inp.untrusted_items as { text: string }[]) ?? [];
+        return {
+          rephrased: items.map((x) => {
+            const t = terms(String(x.text ?? "")).slice(0, 3);
+            const r = t.length ? `Covers ${t.join(", ")}.` : "";
+            return r.length <= String(x.text ?? "").length ? r : "";
+          }),
+        };
+      }
       default:
         return {};
     }
