@@ -97,3 +97,8 @@ const BUILD = /\b(build|builds|building|built|develop|developing|prototype|proto
 export function isBuildGoal(goal: string, title = ""): boolean {
   return BUILD.test(`${title} ${goal}`.normalize("NFKC"));
 }
+
+/** v6: a review room is an `open` room whose goal starts with "Review:" (any case, after trimming). */
+export function isReviewGoal(goal: string): boolean {
+  return /^review:/i.test(goal.normalize("NFKC").trim());
+}

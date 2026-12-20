@@ -10,6 +10,7 @@ import { ClaudeCliBackend } from "./backends/claude_cli.ts";
 import { XaiBackend } from "./backends/xai.ts";
 import { RunLog } from "./backends/runlog.ts";
 import { schemaHint } from "./prompts.ts";
+import { LogFile } from "./logfile.ts";
 
 export type CliOptions = {
   server: string;
@@ -31,6 +32,8 @@ export type CliOptions = {
    * development cap of runs.jsonl (40 lines in all) no longer applies. 0 = not set: the development caps stay.
    */
   totalCalls: number;
+  /** v6: --log-file <path>: every log event is also appended there as one masked JSON line, written at once. */
+  logFile?: string;
 };
 
 const BACKENDS = ["mock", "mock-hostile", "claude-cli", "xai"] as const;
@@ -68,6 +71,12 @@ export function parseArgs(argv: string[]): CliOptions {
       case "--once": o.once = true; break;
       case "--local": o.local = true; break;
       case "--key-file": o.keyFile = v(); break;
+      case "--log-file": {
+        const p = v();
+        if (!p || p.startsWith("--")) throw new Error("--log-file needs a path");
+        o.logFile = p;
+        break;
+      }
       case "--key":
         throw new Error("The mediator key is never an argument: use env ROOMS_MEDIATOR_KEY, --key-file or --local.");
       case "--": break;
@@ -80,8 +89,18 @@ export function parseArgs(argv: string[]): CliOptions {
   return o;
 }
 
-export function workerOptions(o: CliOptions): WorkerOptions {
+/** v6: the worker's log sink: stderr as before, plus the log file (masked, one line per event) when one is given. */
+export function logSink(file?: LogFile): (e: Record<string, unknown>) => void {
+  return (e) => {
+    const line = { ts: new Date().toISOString(), ...e };
+    console.error(JSON.stringify(line));
+    file?.write(line);
+  };
+}
+
+export function workerOptions(o: CliOptions, file?: LogFile): WorkerOptions {
   return {
+    log: logSink(file),
     roundsMax: 1 + o.followupRounds, questionsMax: o.questionsMax, roundWaitMs: o.roundWaitS * 1000, sealWaitMs: o.sealWaitS * 1000,
     consentWaitMs: o.consentWaitS * 1000, topK: o.topK, ...(o.roomCalls !== undefined ? { roomCallsMax: o.roomCalls } : {}),
   };
@@ -118,10 +137,16 @@ async function main() {
     Deno.exit(2);
   }
   const key = await readKey(o);
-  const worker = new MediatorWorker(new MediatorApi(o.server, key), makeBackend(o.backend, o.maxCalls, undefined, o.totalCalls), workerOptions(o));
+  const file = o.logFile ? LogFile.open(o.logFile) : undefined;
+  // The three lines of main itself go to stderr exactly as before; the file gets them with a time stamp.
+  const log = (e: Record<string, unknown>) => {
+    console.error(JSON.stringify(e));
+    file?.write({ ts: new Date().toISOString(), ...e });
+  };
+  const worker = new MediatorWorker(new MediatorApi(o.server, key), makeBackend(o.backend, o.maxCalls, undefined, o.totalCalls), workerOptions(o, file));
   const ac = new AbortController();
   Deno.addSignalListener("SIGINT", () => ac.abort());
-  console.error(JSON.stringify({ event: "mediator_start", server: o.server, backend: o.backend, follow_up_rounds: o.followupRounds, once: o.once, room_calls: o.roomCalls ?? `${ROOM_CALLS_BASE} + ${ROOM_CALLS_PER_SEAT} per seat`, total_calls: o.totalCalls || null }));
+  log({ event: "mediator_start", server: o.server, backend: o.backend, follow_up_rounds: o.followupRounds, once: o.once, room_calls: o.roomCalls ?? `${ROOM_CALLS_BASE} + ${ROOM_CALLS_PER_SEAT} per seat`, total_calls: o.totalCalls || null });
   if (o.once) {
     // Work until no room this worker holds is left open (after at least one room was seen).
     let seen = false;
@@ -129,7 +154,7 @@ async function main() {
       try {
         await worker.tick(ac.signal);
       } catch (e) {
-        console.error(JSON.stringify({ event: "poll_error", kind: e instanceof Error ? e.name : "error" }));
+        log({ event: "poll_error", kind: e instanceof Error ? e.name : "error" });
         await new Promise((r) => setTimeout(r, 1000));
       }
       if (worker.openRooms() > 0) seen = true;
@@ -139,7 +164,8 @@ async function main() {
   } else {
     await worker.run(ac.signal);
   }
-  console.error(JSON.stringify({ event: "mediator_stop", ...worker.stats, keys_held: worker.vault.size() }));
+  log({ event: "mediator_stop", ...worker.stats, keys_held: worker.vault.size() });
+  file?.close();
 }
 
 if (import.meta.main) await main();

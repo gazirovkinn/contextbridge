@@ -99,6 +99,9 @@ export type TmScreen = { pairs: { a: string; b: string; verdict: "continue" | "s
 export const VERDICTS = ["strong", "possible", "no_match"] as const;
 export type Verdict = typeof VERDICTS[number];
 const Reason = str(1, 200);
+/** v6: a seat's own next steps in teammate_match, written before the seal round: one list for a mutual match, one otherwise. */
+const TmSteps = arr(obj({ alias: str(2, 4, ALIAS), if_match: arr(str(1, 200), 0, 4), otherwise: arr(str(1, 200), 0, 4) }, ["if_match", "otherwise"]), 0, 100);
+export type TmStep = { alias: string; if_match?: string[]; otherwise?: string[] };
 export const TmFinal = obj({
   pairs: arr(obj({
     a: str(2, 4, ALIAS),
@@ -112,12 +115,13 @@ export const TmFinal = obj({
     first_questions: arr(str(5, 200), 0, 2),
   }), 0, 1000),
   followups: Followups,
-});
+  next_steps: TmSteps,
+}, ["next_steps"]);
 export type TmPair = {
   a: string; b: string; score: number; verdict: Verdict; reasons: string[]; risks: string[]; caveats: string[];
   ideas: { title: string; why: string }[]; first_questions: string[];
 };
-export type TmFinal = { pairs: TmPair[]; followups: Followup[] };
+export type TmFinal = { pairs: TmPair[]; followups: Followup[]; next_steps?: TmStep[] };
 
 // ---- shortlist ----
 export const SlCriteria = obj({
@@ -133,7 +137,9 @@ export const SlRank = obj({
     caveats: arr(Reason, 0, 4),
     gaps: arr(Reason, 0, 3),
   }), 0, 100),
-});
+  // v6: each candidate's own next steps (same shape as open / service_fit).
+  next_steps: arr(obj({ alias: str(2, 4, ALIAS), steps: arr(str(1, 200), 0, 4) }), 0, 100),
+}, ["next_steps"]);
 export type SlEntry = { alias: string; score: number; fit: Verdict; reasons: string[]; caveats: string[]; gaps: string[] };
 
 // ---- v5 (S4): per-seat next steps and the build brief, shared by the open and service_fit final calls ----
@@ -171,16 +177,33 @@ export type SfFit = {
 /** v5 (S3): every conclusion says where it comes from; "goal" = only from the goal's wording (dropped by the code). */
 export const BASES = ["participants", "goal"] as const;
 export type Conclusion = { text: string; basis: typeof BASES[number] };
+/**
+ * v6: the verdict of a review room (an open room whose goal starts with "Review:"). Validated on its own by the worker
+ * (ReviewVerdict), so an invalid verdict costs the room only its verdict (printed as undecided), never its result.
+ */
+export const VERDICT_WORDS = ["accepted", "changes_requested", "undecided"] as const;
+export type ReviewVerdict = { verdict: typeof VERDICT_WORDS[number]; basis: typeof BASES[number]; reasons: string[]; requested_changes: string[] };
+export const ReviewVerdict = obj({
+  verdict: enumOf(VERDICT_WORDS),
+  basis: enumOf(BASES),
+  reasons: arr(Reason, 1, 5),
+  requested_changes: arr(Reason, 0, 5),
+}, ["requested_changes"]);
+/** Any value: the raw review verdict passes the open schema untouched and is checked by ReviewVerdict in the worker. */
+const Raw: Schema<unknown> = (v) => ({ ok: true, value: v });
+
 export const OpenOut = obj({
   conclusions: arr(obj({ text: Reason, basis: enumOf(BASES) }), 0, 6),
   caveats: arr(Reason, 0, 4),
   goal_disagreements: arr(Reason, 0, 3),
   next_steps: NextSteps,
   build_brief: BuildBrief,
+  review_verdict: Raw,
   followups: Followups,
-}, ["goal_disagreements", "next_steps", "build_brief"]);
+}, ["goal_disagreements", "next_steps", "build_brief", "review_verdict"]);
 export type OpenOut = {
-  conclusions: Conclusion[]; caveats: string[]; goal_disagreements?: string[]; next_steps?: NextStep[]; build_brief?: BuildBrief; followups: Followup[];
+  conclusions: Conclusion[]; caveats: string[]; goal_disagreements?: string[]; next_steps?: NextStep[]; build_brief?: BuildBrief;
+  review_verdict?: unknown; followups: Followup[];
 };
 
 const cutText = (t: string, n: number) => {
@@ -249,3 +272,22 @@ export const SCHEMAS: Record<string, Schema<any>> = {
   plan: PlanOut, quarantine: SeatProfile, tm_screen: TmScreen, tm_final: TmFinal, sl_criteria: SlCriteria,
   sl_rank: SlRank, sf_fit: SfFit, open_conclude: OpenOut,
 };
+
+/**
+ * v6: the same cutting for the next steps of the teammate_match and shortlist final calls (over-long steps are cut,
+ * extra ones dropped, a null list removed), so a long step never costs the room its verdict. Nothing is invented.
+ */
+export function repairStepsRaw(v: unknown): unknown {
+  if (typeof v !== "object" || v === null || Array.isArray(v)) return v;
+  const rec = { ...(v as Record<string, unknown>) };
+  if (rec.next_steps === null) delete rec.next_steps;
+  else if (Array.isArray(rec.next_steps)) {
+    rec.next_steps = (rec.next_steps as unknown[]).filter((x) => x && typeof x === "object" && !Array.isArray(x)).slice(0, 100).map((x) => {
+      const o = x as Record<string, unknown>;
+      const out: Record<string, unknown> = { alias: o.alias };
+      for (const k of ["steps", "if_match", "otherwise"]) if (o[k] !== undefined && o[k] !== null) out[k] = strList(o[k], 4, 200);
+      return out;
+    });
+  }
+  return rec;
+}
