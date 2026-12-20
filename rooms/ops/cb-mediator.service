@@ -1,0 +1,56 @@
+# systemd unit for the ContextBridge rooms mediator (one worker per deployment: see RUNBOOK.md, step 5).
+# Installed by install.sh as /etc/systemd/system/cb-mediator.service. Values come from /etc/cb-mediator/mediator.env.
+[Unit]
+Description=ContextBridge rooms mediator (Claude API backend)
+Wants=network-online.target
+After=network-online.target
+# Stop retrying after 10 crashes in 10 minutes (a wrong key would otherwise loop for ever).
+StartLimitIntervalSec=600
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=cbmediator
+Group=cbmediator
+# Read as root before the service drops to cbmediator; the file is root-only (mode 600).
+EnvironmentFile=/etc/cb-mediator/mediator.env
+Environment=DENO_DIR=/var/lib/cb-mediator/deno-cache
+Environment=DENO_NO_UPDATE_CHECK=1
+WorkingDirectory=/opt/cb-mediator/rooms
+# Network only to the rooms server and the Claude API; env only the two keys; files only its own folders.
+ExecStart=/usr/local/bin/deno run --no-prompt \
+  --allow-net=${ROOMS_SERVER_HOST},api.anthropic.com \
+  --allow-env=ROOMS_MEDIATOR_KEY,ROOMS_ANTHROPIC_API_KEY \
+  --allow-read=/opt/cb-mediator/rooms,/var/lib/cb-mediator \
+  --allow-write=/var/lib/cb-mediator,/var/log/cb-mediator \
+  mediator/main.ts --server ${ROOMS_SERVER} --backend anthropic \
+  --model-map ${ROOMS_MODEL_MAP} --max-usd ${ROOMS_MAX_USD} \
+  --total-calls 1000000 \
+  --usage-file /var/lib/cb-mediator/usage.json \
+  --runs-file /var/lib/cb-mediator/runs.jsonl \
+  --log-file /var/log/cb-mediator/mediator.log
+# The worker stops cleanly on SIGINT (it finishes the step it is in). Open rooms cannot survive a stop: their keys
+# live only in memory (DESIGN 6). After 30 s systemd kills it.
+KillSignal=SIGINT
+TimeoutStopSec=30
+Restart=always
+RestartSec=10
+
+# Hardening: no new privileges, read-only system, no home folders, private /tmp, no devices.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+ReadWritePaths=/var/lib/cb-mediator /var/log/cb-mediator
+UMask=0077
+# Memory ceiling: the e2-micro has 1 GB in all.
+MemoryMax=600M
+
+[Install]
+WantedBy=multi-user.target

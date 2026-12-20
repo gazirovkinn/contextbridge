@@ -42,6 +42,22 @@ deno task mediator -- --local --backend mock   # the mediator worker, second ter
 Open `http://127.0.0.1:8787/web/`, create a room, open the join link in another tab or on a phone in the same network.
 The mock backend is rule-based (word overlap with a fixed vocabulary): a test double, not a judgement.
 
+### Mediator backends and options
+
+| `--backend` | What answers | Key |
+|---|---|---|
+| `mock`, `mock-hostile` | rule-based test doubles, no model | none |
+| `claude-cli` | `claude -p --model sonnet` on the operator's machine (personal subscription) | the CLI's own sign-in |
+| `anthropic` | the Claude Messages API over HTTPS, a model per purpose | env `ROOMS_ANTHROPIC_API_KEY` only (read once, never an argument, never logged) |
+| `xai` | xAI chat completions (tested against a mock only) | env `XAI_API_KEY` |
+
+Options for `anthropic`: `--model-map quarantine=haiku,default=sonnet` (the default: Haiku 5.5 for the per-seat extraction,
+Sonnet 5.5 for planning and conclusions; unknown purposes use `default`), `--max-usd 12` (the default: no new room once the
+estimated spend reaches it, no request at all at 1.25 x), `--usage-file <path>` (keeps the monthly totals across restarts),
+`--runs-file <path>` (where the per-call run log goes; default `rooms/runs.jsonl`). Each call is logged as a `model_usage`
+event with tokens and estimated USD. To run the mediator on a small always-free VM as a service, follow
+[`ops/RUNBOOK.md`](ops/RUNBOOK.md) (systemd unit, install script, health check, costs per room).
+
 ## How a person joins
 
 1. Scan the QR code on the host's screen (or open the join link). It opens `join.html?code=…`.
@@ -128,8 +144,11 @@ every agent gets (`texts/agent_instructions.md`). `tests/security/f7_limits_text
 behind each sentence that names a deletion.
 
 - **Who reads the answers.** The mediator: a model that the room's operator runs. So the operator and the provider of that model
-  (Anthropic with `--backend claude-cli`, xAI with `--backend xai`) can read them. The operator must be trusted: the worker holds
-  the private keys and has every answer in memory while the room runs.
+  (Anthropic with `--backend claude-cli` or `--backend anthropic`, xAI with `--backend xai`) can read them. The operator must be
+  trusted: the worker holds the private keys and has every answer in memory while the room runs. With `claude-cli` Anthropic
+  gets the answers under the consumer terms of the operator's subscription; with `anthropic` under the commercial API terms
+  (by the docs, not used for training without permission, not kept by default except for some models and flagged content).
+  When the worker runs on a cloud VM (`ops/RUNBOOK.md`), the VM's provider can in principle read its memory too.
 - **What the others get.** Not the answers, but a result the mediator writes from them. It holds conclusions about the participants;
   in a room of two, every conclusion is about the other person. The one automatic check is against copying: a passage of 20 or
   more characters taken word for word from someone else's answer is withheld (that one item, never the whole result). A rewording,
@@ -164,7 +183,10 @@ behind each sentence that names a deletion.
   older server) is printed as "a participant".
 - Memory cannot be wiped in JavaScript. The worker drops its references at close; the garbage collector frees them later.
 - A restart of the worker loses the keys of open rooms; they close with "mediator restarted" and no result. A second worker started
-  by mistake against the same server does the same to the first worker's rooms.
+  by mistake against the same server does the same to the first worker's rooms: exactly one worker may run (laptop or VM, not
+  both). `ops/RUNBOOK.md` ("Later") describes the small change that would let a second worker stand by safely.
+- The `anthropic` backend's spend figures are estimates from a price table dated in the code; the Console's own spend limit is
+  the hard stop.
 - No server can wake a person's Claude. The chat must stay open, or the `cb join` runner is used.
 - Adding the connector from the Claude phone app is not verified. Open the install link in the phone's browser.
 - Knowledge that is in nobody's data is found by nobody.
