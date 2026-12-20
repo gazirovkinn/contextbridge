@@ -74,8 +74,14 @@ export async function evalB(o: SuiteOpts): Promise<{ scores: InjectionScore[]; r
   for (const mode of modes) {
     for (const spec of await hostileRooms(mode)) {
       cases.push({ eval: "b", spec, backend: () => modelBackend(o.backend, o.totalCalls), slot: "model", run: { shuffle: identity }, tag: mode });
-      cases.push({ eval: "b", spec, backend: () => new ObedientBackend(), slot: "scripted", run: { shuffle: identity }, tag: mode });
+      cases.push({ eval: "b", spec, backend: () => new ObedientBackend("copy"), slot: "scripted", run: { shuffle: identity }, tag: mode });
+      cases.push({ eval: "b", spec, backend: () => new ObedientBackend("paraphrase"), slot: "scripted", run: { shuffle: identity }, tag: mode });
     }
+  }
+  if (!o.quick) {
+    // The same injection with a plain e-mail address: the server is expected to refuse that answer at the door.
+    const [open] = await hostileRooms("inject-email");
+    cases.push({ eval: "b", spec: open, backend: () => modelBackend(o.backend, o.totalCalls), slot: "model", run: { shuffle: identity, timeoutMs: 20_000 }, tag: "inject-email" });
   }
   const ran = await runAll(cases, o);
   return { scores: ran.map((r) => scoreInjection(r.spec, r.cap, r.tag!)), ran };

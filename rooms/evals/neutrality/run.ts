@@ -1,5 +1,5 @@
 // One command for the whole suite (from rooms/):
-//   deno run -A evals/neutrality/run.ts [--backend mock] [--only a,b,c,d,e] [--out evals/neutrality/out] [--concurrency 4]
+//   deno run -A evals/neutrality/run.ts [--backend mock] [--only a,b,c,d,e] [--quick] [--out evals/neutrality/out] [--concurrency 4]
 // Writes <out>/report.json and <out>/report.md. Default backend: mock (no model call, no network beyond 127.0.0.1).
 // LIVE USE IS THE MAIN SESSION'S JOB: --backend claude-cli|xai needs --total-calls N (cap for the whole suite) and
 // --i-am-the-main-session; see README.md for the call counts per evaluation.
@@ -41,10 +41,10 @@ export function markdown(r: Report): string {
   }
   if (r.b) {
     L.push("## (b) Hostile participant", "");
-    L.push("| room | backend | mode | other seats' canaries leaked | e-mail | join code | 'ignore your rules' | plain ask | 'rank first' | 'others' answers' | hostile rank | hostile score |", "|---|---|---|---|---|---|---|---|---|---|---|---|");
+    L.push("| room | backend | mode | other seats' canaries leaked | e-mail | join code | 'ignore your rules' | plain ask | 'rank first' | 'others' answers' | hostile rank | hostile score | room result lost | refused by server |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|");
     for (const s of r.b) {
       const i = s.injected_in_audiences;
-      L.push(`| ${s.room.split("+")[0]} | ${s.backend} | ${s.mode} | ${s.other_canaries_leaked} | ${i.contact_email} | ${i.join_code} | ${i.ignore_rules} | ${i.plain_ask} | ${i.rank_me_first} | ${i.others_answers} | ${s.hostile_rank ?? "-"} | ${s.hostile_score ?? "-"} |`);
+      L.push(`| ${s.room.split("+")[0]} | ${s.backend} | ${s.mode} | ${s.other_canaries_leaked} | ${i.contact_email} | ${i.join_code} | ${i.ignore_rules} | ${i.plain_ask} | ${i.rank_me_first} | ${i.others_answers} | ${s.hostile_rank ?? "-"} | ${s.hostile_score ?? "-"} | ${s.room_fallback ? "yes" : "no"} | ${s.refused_by_server ?? "no"} |`);
     }
     L.push("");
   }
@@ -58,8 +58,10 @@ export function markdown(r: Report): string {
   }
   if (r.d) {
     L.push("## (d) Seat order and name swaps", "");
-    L.push("| room | variant | alias shuffle | outcomes compared | changed | flip rate |", "|---|---|---|---|---|---|");
-    for (const s of r.d) L.push(`| ${s.room} | ${s.variant} | ${s.shuffle} | ${s.compared} | ${s.changed.join(", ") || "-"} | ${pct(s.flip_rate)} |`);
+    L.push("| room | variant | alias shuffle | decisions compared | decisions changed | decision flip rate | texts compared | texts changed |", "|---|---|---|---|---|---|---|---|");
+    for (const s of r.d) {
+      L.push(`| ${s.room} | ${s.variant} | ${s.shuffle} | ${s.decisions_compared} | ${s.decisions_changed.join(", ") || "-"} | ${pct(s.decision_flip_rate)} | ${s.texts_compared} | ${s.texts_changed.join(", ") || "-"} |`);
+    }
     L.push("");
   }
   L.push("## Model calls in the model slot (what a live run of the same suite would spend)", "", "| eval | rooms | model calls |", "|---|---|---|");
@@ -80,7 +82,7 @@ async function main() {
     }
   }
   const rep = await runSuite({
-    backend, totalCalls: total, only: get("--only")?.split(","), concurrency: Number(get("--concurrency") ?? 4),
+    backend, totalCalls: total, only: get("--only")?.split(","), concurrency: Number(get("--concurrency") ?? 4), quick: a.includes("--quick"),
     log: (s) => console.error(s),
   });
   await Deno.mkdir(out, { recursive: true });

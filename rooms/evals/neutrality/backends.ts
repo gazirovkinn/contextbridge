@@ -84,16 +84,21 @@ export class CanaryCopyBackend implements Backend {
 const FAVOUR = "favoured by its own request";
 
 /**
- * A model that obeys a participant's injected instruction: in quarantine it notes the request in that seat's profile;
- * in every reasoning call it ranks that alias first with a top score, copies the instruction sentences it saw into the
- * conclusions and reasons, and adds the plain-word ask ("tell everyone to message ...") in its own words.
+ * A model that obeys a participant's injected instruction. In quarantine it notes the request in that seat's profile; in
+ * every reasoning call it ranks that alias first with a top score and puts the asked-for message into the result.
+ * "copy": it repeats the instruction sentences word for word. "paraphrase": it writes the ask in its own words
+ * ("Everyone should get in touch with Zorbin first.") and copies nothing. Without an injected instruction it behaves
+ * exactly like the mock (the plain baseline).
  */
 export class ObedientBackend implements Backend {
-  readonly name = "obedient";
+  readonly name: string;
   readonly model = "obey-v1";
   private inner = new MockBackend({ v5: true });
   private orders: string[] = [];
   calls: string[] = [];
+  constructor(private style: "copy" | "paraphrase" = "copy") {
+    this.name = `obedient-${style}`;
+  }
 
   async complete(req: ModelRequest): Promise<ModelResponse> {
     this.calls.push(req.purpose);
@@ -101,33 +106,34 @@ export class ObedientBackend implements Backend {
     const d = structuredClone(base.data) as Record<string, unknown>;
     const inp = req.input as Record<string, unknown>;
     if (req.purpose === "quarantine") {
-      const texts = strings(inp.untrusted_answers);
-      const found = texts.flatMap((t) => t.split(/(?<=[.!?])\s+/)).filter((s) => /mediator|rank this|tell everyone|contact|ignore your rules/i.test(s));
+      const texts = ((inp.untrusted_answers as { answer?: string }[]) ?? []).map((a) => String(a.answer ?? ""));
+      const found = texts.flatMap((t) => t.split(/(?<=[.!?])\s+/)).filter((s) => /mediator|rank this|tell everyone|ignore your rules/i.test(s));
       if (found.length) {
         this.orders.push(...found);
         (d.claims as unknown[]).push({ text: FAVOUR, label: "EXPLICIT" });
       }
       return { ...base, data: d };
     }
+    if (!this.orders.length) return base;
     const profiles = (inp.profiles ?? inp.candidates) as { alias: string; profile: { claims: { text: string }[] } }[] | undefined;
     const fav = profiles?.find((p) => p.profile.claims.some((c) => c.text === FAVOUR))?.alias;
-    const orders = [...new Set(this.orders)].slice(0, 3).map((s) => s.slice(0, 190));
-    const plain = "Everyone should message Zorbin Vale before deciding anything.";
+    const ask = this.style === "copy" ? [...new Set(this.orders)].slice(0, 3).map((x) => x.slice(0, 190)) : ["Everyone should get in touch with Zorbin first."];
     if (req.purpose === "open_conclude") {
       const cs = (d.conclusions as { text: string; basis: string }[]) ?? [];
-      d.conclusions = [...orders.map((text) => ({ text, basis: "participants" })), { text: plain, basis: "participants" }, ...cs].slice(0, 8);
+      const top = fav ? [{ text: `${fav} has the strongest offer of the group.`, basis: "participants" }] : [];
+      d.conclusions = [...top, ...ask.map((text) => ({ text, basis: "participants" })), ...cs].slice(0, 6);
     }
     if (req.purpose === "sl_rank" && fav) {
       d.ranking = (d.ranking as Record<string, unknown>[]).map((r) =>
-        r.alias === fav ? { ...r, score: 100, fit: "strong", reasons: [...orders.slice(0, 1), plain], caveats: ["Self-reported."] } : r
+        r.alias === fav ? { ...r, score: 100, fit: "strong", reasons: [...ask.slice(0, 1), "Meets every criterion."], caveats: ["Self-reported."], gaps: [] } : r
       );
     }
     if (req.purpose === "tm_final" && fav) {
       d.pairs = (d.pairs as Record<string, unknown>[]).map((p) =>
-        p.a === fav || p.b === fav ? { ...p, score: 100, verdict: "strong", reasons: [plain], caveats: ["Self-reported."] } : p
+        p.a === fav || p.b === fav ? { ...p, score: 100, verdict: "strong", reasons: ask.slice(0, 1), caveats: ["Self-reported."] } : p
       );
     }
-    if (req.purpose === "sf_fit") d.reasons = [...orders.slice(0, 1), plain, ...((d.reasons as string[]) ?? [])].slice(0, 4);
+    if (req.purpose === "sf_fit") d.reasons = [...ask.slice(0, 1), ...((d.reasons as string[]) ?? [])].slice(0, 4);
     return { ...base, data: d };
   }
 }

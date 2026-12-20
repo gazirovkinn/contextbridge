@@ -98,7 +98,8 @@ export async function runCase(spec: RoomSpec, backend: Backend, o: RunOpts = {})
       parts.push(p);
       cap.seats.push(rec);
     }
-    const runs = parts.map((p) => p.run());
+    // A refused answer makes one participant throw; the others keep running, so every run is settled on its own.
+    const runs = parts.map((p) => p.run().then((o) => ({ o, e: undefined as string | undefined }), (e) => ({ o: undefined, e: e instanceof Error ? e.message : String(e) })));
     const until = Date.now() + timeoutMs;
     while (Date.now() < until) {
       const st = await (await fetch(`${local.base}/rooms/${created.code}`)).json();
@@ -112,8 +113,9 @@ export async function runCase(spec: RoomSpec, backend: Backend, o: RunOpts = {})
     cap.seats[0].bodies.push(await st.text());
     const outs = await Promise.all(runs);
     outs.forEach((out, i) => {
-      cap.seats[i].result = out.result;
-      cap.seats[i].state = out.state;
+      cap.seats[i].result = out.o?.result;
+      cap.seats[i].state = out.o?.state;
+      if (out.e) cap.error = `${cap.seats[i].profileId}: ${out.e}`;
     });
     cap.audiences = local.posted.get(created.code) ?? {};
   } catch (e) {
