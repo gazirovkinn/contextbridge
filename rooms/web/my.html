@@ -22,18 +22,22 @@
   <main id="main">
     <!-- v5: a seat's own view. The link is my.html#code=XXXXXXXX&v=<view token>: read-only, never in a query string. -->
     <section id="my-view" aria-labelledby="my-h">
-      <h1 id="my-h" data-i18n="my_page_title">What my agent said</h1>
-      <p id="my-room-title" class="room-title" hidden></p>
-      <p class="lead" data-i18n="my_lead"></p>
-      <p id="my-status" class="status-line" aria-live="polite"></p>
-      <dl class="facts" id="my-facts" hidden>
-        <dt data-i18n="my_seat">Your seat</dt><dd id="my-seat"></dd>
-        <dt data-i18n="label_room">Room</dt><dd id="my-code"></dd>
-      </dl>
-      <p id="my-mode" class="hint" hidden></p>
-      <p id="my-result" class="status-line" hidden></p>
+      <div class="my-head">
+        <h1 id="my-h" data-i18n="my_page_title">What my agent said</h1>
+        <p id="my-room-title" class="room-title" hidden></p>
+        <p class="private-line" data-i18n="my_private">Only someone with this exact link can open this page.</p>
+        <p class="hint" data-i18n="my_lead"></p>
+        <p id="my-status" class="status-line" aria-live="polite"></p>
+        <p id="my-result" class="status-line" hidden></p>
+        <dl class="facts" id="my-facts" hidden>
+          <dt data-i18n="my_seat">Your seat</dt><dd id="my-seat"></dd>
+          <dt data-i18n="label_room">Room</dt><dd id="my-code" class="mono"></dd>
+        </dl>
+        <p id="my-mode" class="hint" hidden></p>
+        <p class="live-line"><span id="my-live"></span>
+          <button type="button" id="my-refresh" class="btn-small" data-i18n="my_refresh">Refresh</button></p>
+      </div>
       <div id="my-rounds"></div>
-      <p class="actions"><button type="button" id="my-refresh" class="btn-secondary" data-i18n="my_refresh">Refresh</button></p>
     </section>
 
     <section class="panel" id="limits" aria-labelledby="limits-h">

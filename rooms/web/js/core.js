@@ -163,6 +163,70 @@
     return `cb join ${code} --brain ~/ContextBridge/brain/me --name "${n}" --server ${String(base).replace(/\/+$/, "")}`;
   }
 
+  // ---- result text as a document (v6 web): pure, no DOM; the page writes every block with textContent ----
+  const BRIEF_RE = /```build-brief[^\n]*\n([\s\S]*?)(?:\n```[^\n]*|$)/g;
+  const NEXT_STEPS_RE = /^your next steps:?$/i;
+  const LIST_RE = /^\s*[-*\u2022]\s+/;
+  const HEAD_RE = /^#{1,4}\s+/;
+
+  /** Splits plain text into lines of paragraphs, headings, lists and the "Your next steps" block. */
+  function textBlocks(text, out) {
+    const lines = String(text).split("\n");
+    let para = [];
+    const flush = () => {
+      if (para.length) out.push({ type: "p", text: para.join("\n") });
+      para = [];
+    };
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].replace(/\s+$/, "");
+      if (!line.trim()) {
+        flush();
+        continue;
+      }
+      if (NEXT_STEPS_RE.test(line.trim())) {
+        flush();
+        const items = [];
+        while (i + 1 < lines.length && LIST_RE.test(lines[i + 1])) items.push(lines[++i].replace(LIST_RE, "").trim());
+        let tail = "";
+        if (i + 1 < lines.length && lines[i + 1].trim() && !HEAD_RE.test(lines[i + 1])) tail = lines[++i].trim();
+        out.push({ type: "steps", head: line.trim(), items, tail });
+        continue;
+      }
+      if (HEAD_RE.test(line)) {
+        flush();
+        out.push({ type: "h", text: line.replace(HEAD_RE, "").trim() });
+        continue;
+      }
+      if (LIST_RE.test(line)) {
+        flush();
+        const items = [line.replace(LIST_RE, "").trim()];
+        while (i + 1 < lines.length && LIST_RE.test(lines[i + 1])) items.push(lines[++i].replace(LIST_RE, "").trim());
+        out.push({ type: "list", items });
+        continue;
+      }
+      para.push(line);
+    }
+    flush();
+  }
+
+  /**
+   * A result text as blocks: { type: "p" | "h", text }, { type: "list", items }, { type: "steps", head, items, tail },
+   * { type: "brief", body, raw }. A fenced build-brief block stays whole (raw keeps the fence, for copying).
+   */
+  function parseResultText(text) {
+    const s = String(text == null ? "" : text).replace(/\r\n?/g, "\n");
+    const out = [];
+    let last = 0;
+    BRIEF_RE.lastIndex = 0;
+    for (const m of s.matchAll(BRIEF_RE)) {
+      textBlocks(s.slice(last, m.index), out);
+      out.push({ type: "brief", body: m[1].replace(/\s+$/, ""), raw: m[0].trim() });
+      last = m.index + m[0].length;
+    }
+    textBlocks(s.slice(last), out);
+    return out;
+  }
+
   // ---- status interpretation ----
   const STATES = ["open", "running", "closing", "closed"];
 
@@ -282,5 +346,6 @@
     errorKey,
     pollDelay,
     progressPercent,
+    parseResultText,
   };
 })(globalThis);

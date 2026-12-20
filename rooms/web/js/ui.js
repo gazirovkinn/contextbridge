@@ -79,8 +79,11 @@
     }
   }
 
-  /** Wires a copy button: getText() supplies the text; the button confirms and a live region announces. */
-  function wireCopy(button, getText) {
+  /**
+   * Wires a copy button: getText() supplies the text; the button confirms and a live region announces.
+   * labelKey (default "copy") is the button's own label, put back after the confirmation.
+   */
+  function wireCopy(button, getText, labelKey) {
     let timer = null;
     button.addEventListener("click", async () => {
       const ok = await copyText(getText());
@@ -90,10 +93,50 @@
       announce(label);
       clearTimeout(timer);
       timer = setTimeout(() => {
-        button.textContent = CBR.t("copy");
+        button.textContent = CBR.t(labelKey || "copy");
         button.classList.remove("is-copied");
       }, 2200);
     });
+  }
+
+  function el(tag, cls, text) {
+    const n = doc.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  /** v6: draws a result text as a readable document (paragraphs, headings, lists, next steps, build brief). Text only. */
+  function renderDoc(node, text) {
+    clear(node);
+    for (const b of CBR.core.parseResultText(text)) {
+      if (b.type === "p") node.appendChild(el("p", null, b.text));
+      else if (b.type === "h") node.appendChild(el("h4", null, b.text));
+      else if (b.type === "list") {
+        const ul = el("ul");
+        for (const it of b.items) ul.appendChild(el("li", null, it));
+        node.appendChild(ul);
+      } else if (b.type === "steps") {
+        const box = el("section", "doc-steps");
+        box.appendChild(el("h4", null, b.head.replace(/:$/, "")));
+        const ul = el("ul");
+        for (const it of b.items) ul.appendChild(el("li", null, it));
+        box.appendChild(ul);
+        if (b.tail) box.appendChild(el("p", null, b.tail));
+        node.appendChild(box);
+      } else if (b.type === "brief") {
+        const box = el("section", "doc-brief");
+        const head = el("div", "doc-brief-head");
+        head.appendChild(el("h4", null, CBR.t("result_brief")));
+        const btn = el("button", "btn-small", CBR.t("copy_brief"));
+        btn.type = "button";
+        wireCopy(btn, () => b.raw, "copy_brief");
+        head.appendChild(btn);
+        box.appendChild(head);
+        box.appendChild(el("pre", null, b.body));
+        node.appendChild(box);
+      }
+    }
   }
 
   function announce(text) {
@@ -168,7 +211,7 @@
   /** Fills a status panel (shared by index and join): people count, mediator, progress, closes-at. Names are drawn by the host page only. */
   function renderStatusPanel(prefix, st) {
     const count = Number.isFinite(st.participants) ? st.participants : 0;
-    setText($(prefix + "-count"), CBR.t("people_count", { n: count }));
+    setText($(prefix + "-count"), String(count)); // v6: the row label ("In the room") already names it
     const med = $(prefix + "-mediator");
     setText(med, st.mediator_ready ? CBR.t("mediator_on") : CBR.t("mediator_off"));
     if (med) med.className = st.mediator_ready ? "pill pill-ok" : "pill pill-warn";
@@ -202,5 +245,5 @@
     return key === "st_waiting_mediator" || key === "st_full" || key === "st_locked" ? "warn" : "error";
   }
 
-  CBR.ui = { $, setText, show, clear, drawQr, copyText, wireCopy, announce, makePoller, initLang, renderStatusPanel, setStatusLine, statusKind };
+  CBR.ui = { $, setText, show, clear, drawQr, copyText, wireCopy, renderDoc, announce, makePoller, initLang, renderStatusPanel, setStatusLine, statusKind };
 })(globalThis);
