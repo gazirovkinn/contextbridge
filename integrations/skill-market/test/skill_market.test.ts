@@ -322,3 +322,28 @@ test("live: deal room, rule approval, run, delivery, review (changes), rework, d
     server.close();
   }
 });
+
+test("deal goal: public listing facts within the room's goal limit; never a private price; clean truncation", () => {
+  const c = loadCatalog();
+  const priv = JSON.parse(fx("seller_private.json")) as Record<string, { min_price: { amount_cents: number } }>;
+  const need = (JSON.parse(fx("buyer_need.json")) as { need: string; spending_rule: { per_purchase_cents: number } });
+  const amount = (cents: number) => (cents / 100).toFixed(2);
+  for (const l of c.listings) {
+    const g = dealGoal(need.need, l);
+    assert.ok(g.length <= 2000 && g.startsWith("Deal: "), l.id);
+    for (const i of l.inputs) assert.ok(g.includes(`Input ${i.name} (`) && g.includes(i.description), `${l.id} ${i.name}`);
+    for (const x of [...l.returns.map((r) => r.slice(1)), ...l.limits]) assert.ok(g.includes(x), `${l.id}: ${x}`);
+    assert.ok(g.includes(`seller bond ${amount(l.seller_bond.amount_cents)}`) && g.includes(`listed price is ${amount(l.price.amount_cents)}`));
+    // Neither private number: the seller's minimum, the buyer's ceiling.
+    for (const cents of [priv[l.id].min_price.amount_cents, need.spending_rule.per_purchase_cents]) assert.ok(!g.includes(amount(cents)), `${l.id}: ${cents}`);
+  }
+  // Truncation: whole fact lines go from the end; the task, the description's first sentence and the closing ask stay.
+  const l = getListing(c, "contract-risk-scanner");
+  const full = dealGoal(need.need, l).split("\n");
+  const short = dealGoal(need.need, l, 900).split("\n");
+  assert.ok(short.join("\n").length <= 900 && short.length < full.length);
+  assert.deepEqual(short.slice(0, -1), full.slice(0, short.length - 1)); // a prefix of whole lines
+  assert.equal(short.at(-1), full.at(-1)); // the ask
+  const tiny = dealGoal("x ".repeat(400), l, 1000);
+  assert.ok(tiny.length <= 1000 && tiny.includes("Reads a plain-text contract and flags risky clauses") && tiny.endsWith("Never state either number."));
+});
