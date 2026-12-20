@@ -103,7 +103,7 @@ async function main() {
         : dealReviewGoal(l, orderFrom(need("--result-file")), tasksOf(need("--task")));
       const r = await openRoom({
         server: need("--server"), goal, title: `${cmd === "deal-open" ? "Deal" : "Review"}: ${l.name}`.slice(0, 120),
-        template: cmd === "deal-open" ? "service_fit" : "open", hostName: "Skill market (host)",
+        template: cmd === "deal-open" ? "service_fit" : "open", hostName: "Skill Market",
         joins: [
           { name: "Buyer agent", role: cmd === "deal-open" ? "company" : undefined, brain: opt("--buyer-brain") ?? "<buyer brain dir>" },
           { name: "Seller agent", role: cmd === "deal-open" ? "service" : undefined, brain: opt("--seller-brain") ?? "<seller brain dir>" },
