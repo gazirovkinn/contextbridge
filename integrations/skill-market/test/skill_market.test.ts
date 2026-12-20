@@ -365,8 +365,17 @@ test("deal goal: public listing facts within the room's goal limit; never a priv
   for (const l of c.listings) {
     const g = dealGoal(need.need, l);
     assert.ok(g.length <= 2000 && g.startsWith("Deal: "), l.id);
-    for (const i of l.inputs) assert.ok(g.includes(`Input ${i.name} (`) && g.includes(i.description), `${l.id} ${i.name}`);
-    for (const x of [...l.returns.map((r) => r.slice(1)), ...l.limits]) assert.ok(g.includes(x), `${l.id}: ${x}`);
+    // A listing whose public facts fit the room's goal limit carries all of them; a longer one (the contract scanner,
+    // since its listing names both finding kinds and the rework rules) loses whole fact lines from the end.
+    const whole = dealGoal(need.need, l, 100_000);
+    if (whole.length <= 2000) {
+      for (const i of l.inputs) assert.ok(g.includes(`Input ${i.name} (`) && g.includes(i.description), `${l.id} ${i.name}`);
+      for (const x of [...l.returns.map((r) => r.slice(1)), ...l.limits]) assert.ok(g.includes(x), `${l.id}: ${x}`);
+    } else {
+      const gl = g.split("\n"), wl = whole.split("\n");
+      assert.deepEqual(gl.slice(0, -1), wl.slice(0, gl.length - 1), `${l.id}: a prefix of whole lines`);
+      assert.equal(gl.at(-1), wl.at(-1), `${l.id}: the closing ask stays`);
+    }
     assert.ok(g.includes(`seller bond ${amount(l.seller_bond.amount_cents)}`) && g.includes(`listed price is ${amount(l.price.amount_cents)}`));
     // Neither private number: the seller's minimum, the buyer's ceiling.
     for (const cents of [priv[l.id].min_price.amount_cents, need.spending_rule.per_purchase_cents]) assert.ok(!g.includes(amount(cents)), `${l.id}: ${cents}`);
