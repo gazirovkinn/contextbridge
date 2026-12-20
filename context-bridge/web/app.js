@@ -7,6 +7,7 @@
 import { createApiClient, isStaticQuery, readLaunchToken, stripLaunchTokenParam } from './lib/api.js';
 import { STAGE_DEFAULTS, findItemSection, summarizeRounds } from './lib/stage.js';
 import { ATTACK_PRESETS, normalizeAttackExamples, renderAttackPanel } from './lib/attack.js';
+import { renderSnapshotResult } from './lib/snapshot.js';
 import { BRAIN_IDS, brainIdFor, normalizeBrainAnswer, normalizeBrainStatus, renderBrainPanel } from './lib/brain.js';
 import { computePublicView, resolveReference } from './lib/cards.js';
 import { escapeHtml, slugToken } from './lib/escape.js';
@@ -1313,6 +1314,24 @@ function bindEvents() {
     const allOpen = rounds.length > 0 && rounds.every((r) => state.openRounds.has(r.key));
     state.openRounds = allOpen ? new Set() : new Set(rounds.map((r) => r.key));
     renderTranscriptSection();
+  });
+
+  // "Build a brain from a website" (stage 0): the same code as `cb brain snapshot --site` on the local server.
+  document.getElementById('snapshot-form')?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const out = document.getElementById('snapshot-result');
+    const url = document.getElementById('snapshot-url')?.value || '';
+    const pages = document.getElementById('snapshot-pages')?.value || '10';
+    if (!out) return;
+    out.innerHTML = renderSnapshotResult(null, { busy: true });
+    try {
+      const res = await api.buildSnapshot(url, pages);
+      out.innerHTML = res.available
+        ? renderSnapshotResult(res.response)
+        : renderSnapshotResult(null, { unavailable: 'Building a brain needs the local server: run `uv run cb web`.' });
+    } catch (err) {
+      out.innerHTML = renderSnapshotResult(null, { error: `Build failed: ${err?.message || 'unknown error'}` });
+    }
   });
 
   // Second brain: nav toggle, view switch, ask, brain picker, question text (delegated).

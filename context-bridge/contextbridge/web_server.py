@@ -15,6 +15,9 @@ is missing) and the JSON API:
   POST /api/attack {victim, attacker, question, backend: mock-leaky|mock}   (DESIGN 18.3)
   GET  /api/brain/{id}                       -> brain manifest summary (token; read-only open)
   POST /api/brain/{id}/ask {question, view: owner|room} -> {answer, evidence, confidence, unknown} (mock only)
+  POST /api/snapshot {url, max_pages}         -> what was read and left out, the brain items (docs/BRAIN_SNAPSHOT.md)
+    "Build a brain from a website": the same code as `cb brain snapshot --site`; the brain goes to
+    <state_dir>/snapshots/<host>; only public http(s) hosts (no loopback, private or link-local address)
     Only the four fictional brains brains/{mira,jonas,leila,aiclub}, chosen by id (never a path from the client);
     owner view = Brain.open(read_only=True), room view = Brain.open(room_mode=True); no model call, no write.
 
@@ -347,6 +350,62 @@ def brain_ask(bid: str, question, view: str, brains_dir: Path = BRAINS_DIR) -> d
             "engine": basis.get("engine"), "model_called": basis.get("model_called")}
 
 
+SNAPSHOT_MAX_PAGES = 25
+
+
+def _public_host(url: str) -> bool:
+    """True when every address the URL's host resolves to is a public one (no loopback, private, link-local,
+    reserved or multicast address): the form must not become a way to read the owner's local network."""
+    import ipaddress
+    import socket
+    host = urlparse(url).hostname
+    if not host:
+        return False
+    try:
+        infos = socket.getaddrinfo(host, None)
+    except OSError:
+        return False
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0].split("%", 1)[0])
+        if not ip.is_global:
+            return False
+    return bool(infos)
+
+
+def build_snapshot(url, max_pages, state_dir: Path, *, delay: float = 1.0, allow_private: bool = False,
+                   fetch=None) -> dict:
+    """Run `contextbridge.snapshot.snapshot` for the page's form and return what the page shows."""
+    from .snapshot import owner_id_for, snapshot
+    if not isinstance(url, str) or not url.strip() or len(url) > 500:
+        raise ApiError(400, "url must be a web address")
+    url = url.strip() if "://" in url else "https://" + url.strip()
+    if urlparse(url).scheme not in ("http", "https") or not urlparse(url).hostname:
+        raise ApiError(400, "url must start with http:// or https://")
+    try:
+        max_pages = int(max_pages if max_pages is not None else 10)
+    except (TypeError, ValueError):
+        raise ApiError(400, f"max_pages must be 1..{SNAPSHOT_MAX_PAGES}")
+    if not 1 <= max_pages <= SNAPSHOT_MAX_PAGES:
+        raise ApiError(400, f"max_pages must be 1..{SNAPSHOT_MAX_PAGES}")
+    if not allow_private and not _public_host(url):
+        raise ApiError(400, "only public websites: the host is unknown or a local or private address")
+    oid = owner_id_for(url, None)
+    out = Path(state_dir) / "snapshots" / oid
+    try:
+        res = snapshot(out, site=url, max_pages=max_pages, delay=delay, **({"fetch": fetch} if fetch else {}))
+    except ValueError as e:
+        raise ApiError(422, str(e)[:500])
+    rep, inv = res["report"], res["privacy"]
+    return {"owner": oid, "path_label": f"snapshots/{oid}", "origin": rep.get("origin"), "robots": rep.get("robots"),
+            "pages": [{k: p.get(k) for k in ("url", "title", "chunks", "truncated")} for p in rep.get("pages", [])],
+            "left_out": rep.get("left_out", []), "not_visited": rep.get("not_visited", 0),
+            "dropped_sentences": rep.get("dropped_sentences", []),
+            "repeated_paragraphs": rep.get("repeated_paragraphs", 0),
+            "items": [{"title": i["title"], "from": i["from"]} for i in res["items"]],
+            "askable": inv["chunks"] - inv["private"], "private": inv["private"],
+            "private_documents": [{"doc": d["doc"], "reasons": d["reasons"]} for d in inv["documents"]]}
+
+
 def _read(path: Path):
     try:
         return json.loads(path.read_text("utf-8")) if path.exists() else None
@@ -450,7 +509,7 @@ def _accepts_auto_policy() -> bool:
 class Config:
     def __init__(self, *, web_dir=WEB_DIR, runs_dir=None, state_dir=None, allow_live=False, consent_timeout=60.0,
                  personas_dir=PERSONAS_DIR, runner=None, auto_policy=False, token: str | None = None,
-                 brains_dir=BRAINS_DIR):
+                 brains_dir=BRAINS_DIR, snapshot_delay: float = 1.0, snapshot_allow_private: bool = False):
         from .negotiation.orchestrator import RUNS_DIR, STATE_DIR
         # launch token: random per start; `token` is a test hook only (there is no way to switch the check off)
         self.token = token if (isinstance(token, str) and len(token) >= 16) else secrets.token_urlsafe(24)
@@ -462,6 +521,8 @@ class Config:
         self.consent_timeout = consent_timeout
         self.personas_dir = Path(personas_dir)
         self.brains_dir = Path(brains_dir)
+        self.snapshot_delay = float(snapshot_delay)
+        self.snapshot_allow_private = bool(snapshot_allow_private)   # test hook: the fixture site is on 127.0.0.1
         self.live = LiveRuns()
         self.runner = runner  # tests inject a fake run_negotiation; None = the real one
 
@@ -643,6 +704,11 @@ def make_handler(cfg: Config):
                 done = status in ("done", "failed") and not cfg.live.running(rid)
                 return self._json({"events": [e for e in run["transcript"] if e.get("seq", -1) > after],
                                    "done": done, "status": status})
+            if method == "POST" and parts == ["snapshot"]:
+                # the gate already required the launch token (every POST)
+                b = self._body()
+                return self._json(build_snapshot(b.get("url"), b.get("max_pages"), cfg.state_dir,
+                                                 delay=cfg.snapshot_delay, allow_private=cfg.snapshot_allow_private))
             if method == "POST" and parts == ["negotiate"]:
                 b = self._body()
                 ids = persona_ids(cfg.personas_dir)

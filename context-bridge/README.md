@@ -54,6 +54,15 @@ uv run cb brain build --owner <you> --name "<Your Name>" --mode careful \
 # ещё: --memory-export FILE, --drive DIR (повторяемый), --answers FILE (интервью), --kind company, --path DIR
 ```
 
+A company without a brain gets one in one step (stage 0, `docs/BRAIN_SNAPSHOT.md`). This is the one brain command
+that uses the network: it reads the company's public website (same site, robots.txt, at most 25 pages, one request a
+second). The company's own assistant can write the rest with `docs/COMPANY_BRAIN_PROMPT.md`:
+
+```bash
+uv run cb brain check company_brain.md
+uv run cb brain snapshot --site https://example.org --file company_brain.md --out ~/ContextBridge/brain/<company>
+```
+
 3. Посмотреть, что стало приватным, и освободить (только ваше явное действие, записывается в `brain.json`):
 
 ```bash

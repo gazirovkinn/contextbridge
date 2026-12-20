@@ -40,7 +40,7 @@ commands:
   negotiate    run a negotiation between two agents       (B3)
   demo         demo run                                   (B3)
   room         rank all candidates for one person (cb room --me <id>)   (C3)
-  brain        the local second brain: init | ingest | interview | status | private | search | ask | get | card | serve   (E1)
+  brain        the local second brain: build | snapshot | check | init | ingest | interview | status | private | search | ask | get | card | serve   (E1)
   join         join a room as a headless participant      (E2)
   web          local web demo on 127.0.0.1:8765           (B3)
   eval         run the evaluation                         (B4)

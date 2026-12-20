@@ -226,6 +226,16 @@
         </p>
       </header>
       <div id="brain-container"></div>
+      <div class="snapshot-panel">
+        <h3>Build a brain from a website</h3>
+        <p class="brain-muted">Same as <code>cb brain snapshot --site</code>: one site only, robots.txt obeyed, up to 25 pages, one request a second. The brain stays on this computer.</p>
+        <form id="snapshot-form" class="snapshot-form">
+          <label>Website <input id="snapshot-url" type="url" placeholder="example.org" required></label>
+          <label>Pages <input id="snapshot-pages" type="number" min="1" max="25" value="10"></label>
+          <button type="submit" class="btn btn--secondary btn--sm">Build</button>
+        </form>
+        <div id="snapshot-result" aria-live="polite"></div>
+      </div>
     </section>
 
     <!-- 4. Consent & Reveal -->
