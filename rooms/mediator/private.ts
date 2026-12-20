@@ -32,6 +32,13 @@ export function markedPrivate(sentence: string): boolean {
   return PRIVATE_MARK.some((r) => r.test(c));
 }
 
+/** The sentence without its marking phrases: the phrase words themselves ("private", "share") are never private words. */
+export function withoutMarks(sentence: string): string {
+  let c = canon(sentence).replace(/[’‘]/g, "'");
+  for (const r of PRIVATE_MARK) c = c.replace(new RegExp(r.source, "gu"), " ");
+  return c;
+}
+
 /** Sentences of a text (split after . ! ? and at line breaks). */
 export function sentencesOf(text: string): string[] {
   return text.split(/(?<=[.!?])\s+|\n+/u).map((x) => x.trim()).filter(Boolean);
@@ -59,8 +66,9 @@ export function privateWordsBySeat(
     const all = new Set<string>(), p = new Set<string>(), o = new Set<string>();
     for (const t of m.texts) {
       for (const s of sentencesOf(t)) {
-        const ws = privateWordsIn(s);
-        for (const w of ws) (markedPrivate(s) ? p : o).add(w), all.add(w);
+        const marked = markedPrivate(s);
+        for (const w of privateWordsIn(s)) all.add(w);
+        for (const w of privateWordsIn(marked ? withoutMarks(s) : s)) (marked ? p : o).add(w);
       }
     }
     anyOf.set(m.seatId, all), priv.set(m.seatId, p), open.set(m.seatId, o);

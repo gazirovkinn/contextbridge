@@ -9,7 +9,7 @@ import { SpanGuard } from "../../mediator/checks.ts";
 import { NONE_OF_THESE, offersOptions } from "../../mediator/goal.ts";
 import { ADVOCATE, ADVOCATE_QUARANTINE } from "../../mediator/prompts.ts";
 import { BANK } from "../../mediator/templates.ts";
-import { ADVOCATE_NOTE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD } from "../../mediator/worker.ts";
+import { ADVOCATE_NOTE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD, WEAK_OWN } from "../../mediator/worker.ts";
 import { type Local, startLocal } from "../../demo/scenario.ts";
 import { type Brain, Participant } from "../../agents/participant.ts";
 
@@ -221,14 +221,28 @@ Deno.test({ name: "b5 S3: goal-echo check: one repair pass when a conclusion res
   });
 } });
 
+// v8 (CHANGES_V8_GUARDS.md): the host's count is shown only with three or more guest seats, so this room has three
+// guests (Ida added); with two guests the line is left out (tests/mediator/v8_guards_test.ts).
 Deno.test({ name: "b5 S6: a seat whose agent gave little usable round-1 input is counted, unnamed, for the host", ...opts, fn: async () => {
   await withLocal(new MockBackend({ v5: true }), {}, async (local) => {
-    const run = await runInline(local, "Joint workshop", "Find a date and a topic for a joint workshop (fictional example).", LENA, [TOM, WEAK]);
+    const run = await runInline(local, "Joint workshop", "Find a date and a topic for a joint workshop (fictional example).", LENA, [TOM, IDA, WEAK]);
     const aud = local.posted.get(run.code)!;
     assertStringIncludes(aud.for_host, "1 participant's agent gave little usable input (possibly a weak or free-plan model).");
     assert(!aud.for_all.includes("little usable input"), "the note is for the host only");
     const line = aud.for_host.split("\n").find((l) => l.includes("little usable input"))!;
     assert(!line.includes("Max"), "unnamed");
+  });
+} });
+
+Deno.test({ name: "v8: with two guests the host gets no weak-agent count; the weak seat alone is told in its own result", ...opts, fn: async () => {
+  await withLocal(new MockBackend({ v5: true }), {}, async (local) => {
+    const run = await runInline(local, "Joint workshop", "Find a date and a topic for a joint workshop (fictional example).", LENA, [TOM, WEAK]);
+    const aud = local.posted.get(run.code)!;
+    assert(!aud.for_host.includes("little usable input"), "two guests: the count would point at one person");
+    const weak = run.seats.find((s) => s.name === "Max Weber")!;
+    assertStringIncludes(aud[`for_seat:${weak.seatId}`] ?? "", WEAK_OWN);
+    for (const s of run.seats.filter((x) => x.name !== "Max Weber")) assert(!(aud[`for_seat:${s.seatId}`] ?? "").includes(WEAK_OWN), `${s.name} is not told`);
+    assert(!aud.for_all.includes(WEAK_OWN));
   });
 } });
 

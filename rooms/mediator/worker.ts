@@ -91,6 +91,11 @@ export const SL_HOST_STEPS = [
 export const ADVOCATE_NOTE =
   "This room ran in advocate mode: each agent presented its person in the best true light, and the mediator weighed concrete evidence over adjectives.";
 export const BUILD_BRIEF_MAX = 3000;
+/** v8: the host's weak-agent count is shown only with at least this many guest seats (fewer: it points at a person). */
+export const WEAK_NOTE_MIN_GUESTS = 3;
+/** v8: the line a seat gets in its own result when its own agent was counted as giving little usable input. */
+export const WEAK_OWN =
+  'Your agent gave little usable input in this room: more than half of its answers were empty or "unknown". Next time, let it answer from your own data (notes, profile, documents) instead of "unknown".';
 /** v6: review rooms. The fenced block's frame is code; reasons and requested changes are checked model lines. */
 export const REVIEW_HEAD = "Review verdict (written by the mediator from the participants' answers; no names):";
 export const REVIEW_FALLBACK_REASON = "The mediator could not state a verdict from the participants' answers.";
@@ -167,6 +172,8 @@ type RoomState = {
   publicTexts: string[];
   /** v6 (S6): seats whose interview answers were mostly empty in substance (weak.ts; counted, never named). */
   weakAgents?: number;
+  /** v8: the seats counted in weakAgents (each gets one line in its own result, never named to anyone else). */
+  weakSeats?: string[];
   /** v6: teammate_match next steps from the final call, used when the result is written after the seal round. */
   tmSteps?: TmStep[];
   /** v5 (S3): lines for the host only (conclusions dropped because they only restated the goal). */
@@ -937,11 +944,12 @@ export class MediatorWorker {
    */
   private countWeak(st: RoomState, seats: string[]): number {
     let weak = 0;
+    st.weakSeats = [];
     for (const id of seats) {
       // Shortlist criterion questions say "give evidence, or say unknown": unknown there is an honest "my owner does
       // not meet this", not a weak agent, so they are not counted.
       const ans = this.seatAnswers(st, id).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key && !a.key.startsWith("crit.") && !isPriceKey(a.key));
-      if (isWeakSeat(ans.map((a) => a.plain))) weak++;
+      if (isWeakSeat(ans.map((a) => a.plain))) weak++, st.weakSeats.push(id);
     }
     return weak;
   }
@@ -970,7 +978,9 @@ export class MediatorWorker {
     let s = `\n\nParticipants joined: ${joined}. Answered the interview: ${st.respondents.length}.`;
     if (st.noResponse.length) s += `\nDid not respond: ${st.noResponse.map((id) => this.name(st, id)).join(", ")} (names are ${SELF_REPORTED}).`;
     // v5 (S6, S1, S3): unnamed notes for the host.
-    const w = st.weakAgents ?? 0;
+    // v8: with fewer than three guest seats the count points at one person, so the host is not told.
+    const guests = st.snap.seats.filter((x) => !x.left && !x.is_host).length;
+    const w = guests >= WEAK_NOTE_MIN_GUESTS ? st.weakAgents ?? 0 : 0;
     if (w === 1) s += "\n1 participant's agent gave little usable input (possibly a weak or free-plan model).";
     else if (w > 1) s += `\n${w} participants' agents gave little usable input (possibly weak or free-plan models).`;
     if (st.snap.stance === "advocate") s += `\n${ADVOCATE_NOTE}`;
@@ -2084,6 +2094,12 @@ export class MediatorWorker {
       if (x.left || x.seat_id === host || st.respondents.includes(x.seat_id)) continue;
       fin[`for_seat:${x.seat_id}`] = NOT_PART;
       notPart.push(x.seat_id);
+    }
+    // v8: a seat whose own agent gave little usable input is told so in its own result (code text, nobody else sees it).
+    for (const id of st.weakSeats ?? []) {
+      if (notPart.includes(id) || !st.respondents.includes(id)) continue;
+      const k = `for_seat:${id}`;
+      fin[k] = truncate(fin[k] ? `${fin[k]}\n\n${WEAK_OWN}` : WEAK_OWN, RESULT_MAX);
     }
     const seal = await sha256Hex(canonicalJson({ recommendation_sha256: st.recHash ?? null, audiences: fin }));
     try {
