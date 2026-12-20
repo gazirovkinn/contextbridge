@@ -38,11 +38,17 @@ export const PAGE = String.raw`<!doctype html>
   .chip.r { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
   .anchors a { font-size: var(--t-sm); color: var(--accent); }
   .anchors button { font: inherit; font-size: var(--t-xs); border: 1px solid var(--line-strong); background: var(--surface); border-radius: var(--radius-sm); padding: 2px 8px; cursor: pointer; }
-  .results { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--s2); }
+  .results { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: var(--s2); }
+  .results .box { max-height: 340px; overflow: auto; }
+  .results .box.open { max-height: none; }
+  .results .box h3 { cursor: pointer; position: sticky; top: -6px; background: var(--surface); padding: 2px 0; }
+  .goal { max-height: 4.6em; overflow: hidden; cursor: pointer; }
+  .goal.open { max-height: none; }
   .box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 6px 8px; font-size: var(--t-sm); white-space: pre-wrap; word-break: break-word; }
   .box h3 { margin: 0 0 4px; font-size: var(--t-sm); }
   table.dec { border-collapse: collapse; width: 100%; font-size: var(--t-xs); background: var(--surface); }
   table.dec th, table.dec td { border: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; word-break: break-word; }
+  table.dec th:nth-child(-n+3), table.dec td:nth-child(-n+3) { white-space: nowrap; word-break: normal; }
   table.dec tr.withheld td.d { color: var(--err); font-weight: 600; }
   table.dec tr.would_withhold td.d { color: var(--warn); font-weight: 600; }
   table.dec tr.rephrased td.d { color: var(--accent); font-weight: 600; }
@@ -142,7 +148,8 @@ export const PAGE = String.raw`<!doctype html>
     var tb = document.getElementById("tlbox"), st = tb ? [tb.scrollTop, tb.scrollLeft] : [0, 0], wy = window.scrollY;
     var m = document.getElementById("main"); m.textContent = "";
     m.appendChild(el("h1", "", v.code + " - " + (v.title || v.template)));
-    m.appendChild(el("div", "meta", v.template + "  |  guards " + v.guard_profile + "  |  " + v.backend + "  |  " + v.state + "\nGoal: " + v.goal));
+    m.appendChild(el("div", "meta", v.template + "  |  guards " + v.guard_profile + "  |  " + v.backend + "  |  " + v.state));
+    var gl = el("div", "meta goal", "Goal (click to open): " + v.goal); gl.onclick = function () { gl.classList.toggle("open"); }; m.appendChild(gl);
     var c = v.counts, cs = el("div", "counts");
     [["rounds", c.rounds], ["Q&A", c.questions + "/" + c.answers], ["model calls", c.model_calls], ["model s", c.model_seconds], ["elapsed s", c.elapsed_s],
      ["tokens", c.tokens_in + "/" + c.tokens_out], ["usd", c.usd], ["kept", c.kept], ["withheld", sum(c.withheld)], ["would withhold", sum(c.would_withhold)], ["rephrased", c.rephrased]]
@@ -161,7 +168,7 @@ export const PAGE = String.raw`<!doctype html>
     v.results.forEach(function (aud) {
       var grid = el("div", "results");
       Object.keys(aud).forEach(function (k) {
-        var b = el("div", "box"); b.appendChild(el("h3", "", k.indexOf("for_seat:") === 0 ? "for " + seatName(v, k.slice(9)) : k));
+        var b = el("div", "box"); var bh = el("h3", "", (k.indexOf("for_seat:") === 0 ? "for " + seatName(v, k.slice(9)) : k) + "  (click to open)"); bh.onclick = function () { b.classList.toggle("open"); }; b.appendChild(bh);
         b.appendChild(document.createTextNode(aud[k])); grid.appendChild(b);
       });
       m.appendChild(grid);
