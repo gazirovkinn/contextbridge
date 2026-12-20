@@ -17,14 +17,19 @@
         { "name": "max_notice_days", "type": "number", "required": false, "description": "The longest termination notice in days the buyer accepts; 90 when not given." }
       ],
       "returns": [
-        "A list of findings, each with rule, severity, clause number, line, first words of the clause, why it is risky and a suggested edit.",
-        "A check list of all seven rules, each marked found, not found or not checked."
+        "Findings of two kinds. A clause finding names the rule, severity, clause number, line, the clause's first words, why it is risky and a suggested edit.",
+        "A missing-term finding names a term no clause sets (for example a liability cap). It has no clause number and no line, by design, and says so.",
+        "If a rule has both kinds, the missing-term finding links to the clause (related_clause): one topic, not a duplicate.",
+        "A check list of all seven rules, each marked found, not found or not checked.",
+        "On rework, every change request gets an answer: applied, with what was done, or not_supported, with the reason."
       ],
       "limits": [
         "Plain text only: no PDF, no scanned images, no tables.",
         "Seven fixed rules only; it is not legal advice and does not replace a lawyer.",
-   "The seven rules: automatic renewal, liability cap, one-sided price changes, termination notice, service-level credits, data-processing terms, governing law.",
-        "English contract wording only."
+        "The seven rules: automatic renewal, liability cap, one-sided price changes, termination notice, service-level credits, data-processing terms, governing law.",
+        "English contract wording only.",
+        "Rework understands only: a notice limit in days, a governing-law list, drop or merge findings without a clause, merge duplicates, only severity X or higher, full clause text.",
+        "Rework can also confirm the check list, severity and edits, or the limits used. Anything else, such as legal judgement or a new rule, is not_supported."
       ],
       "price": { "amount_cents": 400, "currency": "SIM-USD" },
       "seller_bond": { "amount_cents": 200, "currency": "SIM-USD" },

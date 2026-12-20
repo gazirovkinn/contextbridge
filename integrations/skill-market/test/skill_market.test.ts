@@ -82,18 +82,52 @@ test("escrow: hold, rework, release; refund; limits refused; no yes refused", ()
   assert.ok(e.entries.some((x) => x.kind === "refused"));
 });
 
-test("contract scanner finds the planted risks; the rework line sets the notice limit", () => {
+test("contract scanner finds the planted risks; two kinds of finding, linked; the rework line sets the notice limit", () => {
   const text = fx("contract_saas_fictional.txt");
   const r1 = scanContract({ contract_text: text, allowed_governing_law: ["Austria", "Germany"] });
   const rules = r1.findings.map((f) => f.rule);
   for (const rule of ["auto_renewal", "liability", "unilateral_price_change", "sla_credits_missing", "data_processing_terms_missing", "governing_law"]) assert.ok(rules.includes(rule), rule);
   assert.ok(!rules.includes("long_termination_notice"));
   assert.equal(r1.checks.length, 7);
-  assert.ok(r1.findings.every((f) => f.severity && f.suggested_edit && f.clause));
+  assert.equal(r1.rules_version, "contract-risk-rules/2");
+  assert.ok(r1.findings.every((f) => f.severity && f.suggested_edit && f.where));
+  assert.ok(r1.findings.filter((f) => f.kind === "clause").every((f) => f.clause && f.line && f.quote && text.split("\n")[f.line - 1].includes(f.clause)));
   assert.equal(r1.findings.find((f) => f.rule === "auto_renewal")?.clause, "2.2");
+  const liab = r1.findings.filter((f) => f.rule === "liability");
+  assert.deepEqual(liab.map((f) => [f.kind, f.clause, f.line, f.related_clause]), [["clause", "5.1", 21, null], ["missing_term", null, null, "5.1"]]);
+  assert.equal(liab[1].where, "the whole contract: no clause sets a liability cap");
   const r2 = scanContract({ contract_text: text, allowed_governing_law: ["Austria"], change_requests: ["Result 1: flag termination notice periods longer than 30 days", "make it prettier"] });
   assert.equal(r2.findings.find((f) => f.rule === "long_termination_notice")?.clause, "6.1");
-  assert.equal(r2.rework.not_understood.length, 1);
+  assert.deepEqual(r2.rework.requests.map((a) => a.status), ["applied", "not_supported"]);
+});
+
+test("contract scanner rework: each supported change kind applies and is answered", () => {
+  const base = { contract_text: fx("contract_saas_fictional.txt"), allowed_governing_law: ["Austria", "Germany"], max_notice_days: 30 };
+  const run = (line: string) => { const r = scanContract({ ...base, change_requests: [line] }); assert.equal(r.rework.requests[0].status, "applied", line); return r; };
+  assert.equal(run("Flag notice periods longer than 75 days").parameters.max_notice_days, 75);
+  assert.deepEqual(run("Governing law must be Ireland or Delaware").parameters.allowed_governing_law, ["Ireland", "Delaware"]);
+  const merged = run("Merge the duplicate liability finding or give the clause-less one a valid clause number and opening words.");
+  assert.ok(merged.findings.every((f) => f.kind === "clause"));
+  assert.match(merged.findings.find((f) => f.rule === "liability")!.notes[0], /no clause sets a liability cap/);
+  assert.match(merged.rework.requests[0].detail, /merged as a note: liability into clause 5\.1/);
+  const note = run("Give the missing-term liability finding a usable locator or an explicit note that no clause exists.");
+  assert.deepEqual(note.rework.requests[0].kinds, ["missing_term_note"]);
+  assert.match(note.rework.requests[0].detail, /no clause of the contract sets the term/);
+  const dup = scanContract({ ...base, contract_text: base.contract_text + "\n9. Extra\n9.1 The Provider's liability is unlimited for data loss.\n", change_requests: ["Merge duplicate findings of the same rule"] });
+  assert.equal(dup.findings.filter((f) => f.rule === "liability").length, 1);
+  assert.equal(run("Only show findings of severity high or higher").findings.filter((f) => f.severity !== "high").length, 0);
+  const full = run("Add the full clause text for each finding");
+  assert.ok(full.findings.some((f) => f.quote && f.quote.length > 90));
+  for (const line of ["Show the check list with all seven rules, each carrying exactly one status.", "Confirm that every finding has a non-empty suggested edit and a severity label.", "Confirm that the notice cap and jurisdiction checks ran with the company's limits."]) run(line);
+});
+
+test("contract scanner rework: an unsupported request is answered not_supported with a reason", () => {
+  const r = scanContract({ contract_text: fx("contract_saas_fictional.txt"), change_requests: ["Tell us whether clause 7.2 is enforceable and how to negotiate it", "Also check clause 7.2 on sub-contractors", "make it prettier"] });
+  assert.deepEqual(r.rework.requests.map((a) => a.status), ["not_supported", "not_supported", "not_supported"]);
+  assert.match(r.rework.requests[0].detail, /legal judgement/);
+  assert.match(r.rework.requests[1].detail, /cannot add a rule/);
+  assert.match(r.rework.requests[2].detail, /understands: a notice limit/);
+  assert.ok(r.rework.not_understood.every((x) => x.startsWith("not supported:")));
 });
 
 test("three-way match finds the planted mismatches", () => {

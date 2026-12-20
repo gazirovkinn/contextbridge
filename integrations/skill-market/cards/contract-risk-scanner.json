@@ -1,6 +1,6 @@
 {
   "name": "Contract risk scanner (skill-market executor, fictional seller)",
-  "description": "Checks plain contract text against seven fixed risk rules (auto-renewal, liability, one-sided price change, long notice, service credits, data processing terms, governing law) and returns findings with clause, line, severity and a suggested edit. Deterministic rules, no model. Never fetches a URL and never runs code from its input.",
+  "description": "Checks plain contract text against seven fixed risk rules (auto-renewal, liability, one-sided price change, long notice, service credits, data processing terms, governing law) and returns findings with severity and a suggested edit: clause findings name clause, line and first words; missing-term findings name a term no clause sets. Deterministic rules, no model. Never fetches a URL and never runs code from its input.",
   "supportedInterfaces": [
     {
       "url": "http://127.0.0.1:8811/a2a",
@@ -28,7 +28,7 @@
     {
       "id": "contract_risk_scan",
       "name": "Contract risk scanner",
-      "description": "Checks plain contract text against seven fixed risk rules (auto-renewal, liability, one-sided price change, long notice, service credits, data processing terms, governing law) and returns findings with clause, line, severity and a suggested edit.",
+      "description": "Checks plain contract text against seven fixed risk rules (auto-renewal, liability, one-sided price change, long notice, service credits, data processing terms, governing law) and returns findings with severity and a suggested edit: clause findings name clause, line and first words; missing-term findings name a term no clause sets.",
       "tags": [
         "contract",
         "legal",
