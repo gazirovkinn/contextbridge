@@ -23,6 +23,8 @@
 //   node src/cli.ts ledger [--ledger L]
 //   node src/cli.ts serve --listing ID [--port N]                         runs one executor on 127.0.0.1
 //   node src/cli.ts cards                                                 writes cards/*.json from the code
+//   node src/cli.ts mcp [--http --port N] [--state-dir DIR] [--rooms-server BASE] [--runner-backend claude-cli|mock]
+//        [--runner-model sonnet] [--cb-dir DIR] [--seller-name "Seller Agent"]   the marketplace's MCP server (src/mcp_server.ts)
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
@@ -34,6 +36,7 @@ import { skillAgentCard } from "./executors/agent.ts";
 import { EXECUTORS, executorFor, serveExecutor } from "./executors/index.ts";
 import { deliveryLoaded, hasDelivery, loadDelivery } from "./delivery.ts";
 import { runLive } from "./live.ts";
+import { createMarket, serveHttp, serveStdio } from "./mcp_server.ts";
 import { dealGoal, dealReviewGoal, findingsOf, hostResultText, openRoom, PACKAGE_DIR, readResultFile, resolveSkillInput, runDemo, sendWorkOrder, settle } from "./flow.ts";
 import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
 import type { SellerPrivate } from "./listing.ts";
@@ -268,6 +271,19 @@ async function main() {
       out(`${String(s.card.name)} on ${s.base} (Agent Card at ${s.base}/.well-known/agent-card.json). Ctrl+C stops it.`);
       return;
     }
+    case "mcp": {
+      // stdout belongs to the protocol in stdio mode: nothing else is printed there
+      const market = createMarket({
+        stateDir: resolve(opt("--state-dir") ?? resolve(PACKAGE_DIR, "out/mcp-state")), roomsServer: opt("--rooms-server"),
+        runnerBackend: opt("--runner-backend") ?? "claude-cli", runnerModel: opt("--runner-model") ?? "sonnet", cbDir: opt("--cb-dir") ? resolve(opt("--cb-dir")!) : undefined,
+        sellerName: opt("--seller-name"), buyerId: opt("--buyer-id"), catalog,
+      });
+      if (flag("--http")) {
+        const h = await serveHttp(market, Number(opt("--port") ?? 8790));
+        process.stderr.write(`Skill market MCP server (Streamable HTTP, stateless) on ${h.url}. All money simulated.\n`);
+      } else serveStdio(market);
+      return;
+    }
     case "cards": {
       for (const [id, x] of Object.entries(EXECUTORS)) {
         const path = resolve(PACKAGE_DIR, `cards/${id}.json`);
@@ -277,7 +293,7 @@ async function main() {
       return;
     }
     default:
-      out("Commands: demo, match, seller-brain, deal-goal, deal-open, work-order, rule, approve, run, deliver, review-goal, review-open, live, settle, ledger, serve, cards. See the head of src/cli.ts and INTEGRATION.md.");
+      out("Commands: demo, match, seller-brain, deal-goal, deal-open, work-order, rule, approve, run, deliver, review-goal, review-open, live, settle, ledger, serve, cards, mcp. See the head of src/cli.ts and INTEGRATION.md.");
   }
 }
 
