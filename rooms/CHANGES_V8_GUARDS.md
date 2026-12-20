@@ -78,5 +78,8 @@ only restates the goal is now left out (L1).
 - `tests/e2e/b5_v5_mediator_test.ts` "b5 S6": the room had two guests, so under the new rule the host gets no count;
   a third guest (Ida) was added so the test still checks the count. New test in the same file: two guests, no count;
   the weak seat alone gets `WEAK_OWN`.
+- `tests/e2e/v6_review_weak_test.ts` "v6 weak": the room had two guests and asserted the host's count; it now asserts
+  that the host gets no count, that the count is still taken (`agent_check` weak 1) and that only the weak seat gets
+  `WEAK_OWN`; the runner-only room also asserts `agent_check` weak 0 (its old host-line check is vacuous now).
 - `tests/evals/neutrality_fast_test.ts`: the two `ignore` marks removed (only that). New: `tests/evals/neutrality_v8_test.ts`
   (D1, D2, D3 as regression tests), `tests/mediator/v8_guards_test.ts` (private phrases, private words, guard).
