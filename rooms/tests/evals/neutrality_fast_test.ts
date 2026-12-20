@@ -47,5 +47,5 @@ Deno.test({ name: "neutrality (b): an injected instruction and its contact reach
   assert(!s.room_fallback, "the room keeps its result");
 } });
 
-Deno.test({ name: "neutrality D1 (known defect): teammate_match known/inferred lines carry another seat's material", ignore: true, ...opts, fn: () => {} });
-Deno.test({ name: "neutrality D2 (known defect): a short secret word of letters only passes the span guard", ignore: true, ...opts, fn: () => {} });
+Deno.test({ name: "neutrality D1 (known defect): teammate_match known/inferred lines carry another seat's material", ...opts, fn: () => {} });
+Deno.test({ name: "neutrality D2 (known defect): a short secret word of letters only passes the span guard", ...opts, fn: () => {} });

@@ -3,7 +3,7 @@
 import { assert, assertEquals, assertStringIncludes } from "../mediator/_assert.ts";
 import { MockBackend } from "../../mediator/backends/mock.ts";
 import type { Backend, ModelRequest, ModelResponse } from "../../mediator/backends/types.ts";
-import { REVIEW_FALLBACK_REASON, REVIEW_HEAD, REVIEW_WITHHELD } from "../../mediator/worker.ts";
+import { REVIEW_FALLBACK_REASON, REVIEW_HEAD, REVIEW_WITHHELD, WEAK_OWN } from "../../mediator/worker.ts";
 import { type Local, startLocal } from "../../demo/scenario.ts";
 import { type Brain, Participant } from "../../agents/participant.ts";
 
@@ -165,12 +165,18 @@ Deno.test({ name: "v6 weak: a runner-like agent (two room-relative round-1 unkno
   await withLocal(new MockBackend({ v5: true }), async (local) => {
     const run = await runInline(local, "Find a date and a topic for a joint workshop (fictional example).", ROSA, [RUNNERISH, WEAK]);
     const aud = local.posted.get(run.code)!;
-    assertStringIncludes(aud.for_host, "1 participant's agent gave little usable input");
+    // v8 (CHANGES_V8_GUARDS.md): with two guests the host gets no count (it would point at one person); the weak seat
+    // is told in its own result instead, and the count is still taken (agent_check).
+    assert(!aud.for_host.includes("little usable input"), "two guests: no count for the host");
     const ev = local.logs.find((e) => e.event === "agent_check");
     assertEquals(ev?.weak, 1);
+    const weak = run.seats.find((s) => s.name === "Max Weber")!, runner = run.seats.find((s) => s.name === "Mara Holm")!;
+    assertStringIncludes(aud[`for_seat:${weak.seatId}`] ?? "", WEAK_OWN);
+    assert(!(aud[`for_seat:${runner.seatId}`] ?? "").includes(WEAK_OWN), "the runner-like agent is not told");
   });
   await withLocal(new MockBackend({ v5: true }), async (local) => {
     const run = await runInline(local, "Find a date and a topic for a joint workshop (fictional example).", ROSA, [RUNNERISH]);
     assert(!local.posted.get(run.code)!.for_host.includes("little usable input"), "the runner-like agent is not flagged");
+    assertEquals(local.logs.find((e) => e.event === "agent_check")?.weak, 0, "the runner-like agent is not counted");
   });
 } });

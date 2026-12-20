@@ -1,5 +1,6 @@
 // Checks in code before anything leaves the mediator (DESIGN 7.4.3, 7.4.4).
 import { canon, distinctiveTokens, SPAN, windows } from "./text.ts";
+import { privateWordsBySeat, privateWordsIn } from "./private.ts";
 
 /** What one seat gave the room: free-text answers, evidence refs, and whether refs may be named. */
 export type SeatMaterial = { seatId: string; texts: string[]; evidence: string[]; shareRefs: boolean };
@@ -13,13 +14,19 @@ export class SpanGuard {
   private spans = new Map<string, Set<string>>(); // seatId -> 20-char windows
   private tokens = new Map<string, Set<string>>(); // seatId -> distinctive tokens
   private allowed: string[] = []; // canonical evidence refs that may be named
+  private words = new Map<string, Set<string>>(); // seatId -> private words (v8, D2: private.ts)
 
   /**
    * `publicTexts`: text that every reader may see anyway and that no seat wrote in secret (the code's own template
    * sentences, the room goal and title). A seat cannot protect a span of it by repeating it in an answer; without
    * this, one seat could force every room into the fallback by copying template phrases.
    */
-  constructor(materials: SeatMaterial[], publicTexts: string[] = []) {
+  /**
+   * `questions` (v8, D2): every question posted in the room with the seat it went to. They take no part in the span
+   * check; they only tell which words of a seat's private sentences are known elsewhere in the room (private.ts).
+   */
+  constructor(materials: SeatMaterial[], publicTexts: string[] = [], questions: { seatId: string; text: string }[] = []) {
+    this.words = privateWordsBySeat(materials, publicTexts, questions);
     const pubWin = new Set<string>();
     const pubTok = new Set<string>();
     for (const p of publicTexts) {
@@ -47,6 +54,7 @@ export class SpanGuard {
     const outWin = new Set<string>();
     for (let i = 0; i + SPAN <= c.length; i++) outWin.add(c.slice(i, i + SPAN));
     const outTok = distinctiveTokens(c);
+    const outWords = privateWordsIn(c);
     const hits: string[] = [];
     for (const [seat, w] of this.spans) {
       // A seat's own material may go back to that seat only when it is the sole reader.
@@ -54,6 +62,7 @@ export class SpanGuard {
       let hit = false;
       for (const x of outWin) if (w.has(x)) { hit = true; break; }
       if (!hit) for (const x of outTok) if (this.tokens.get(seat)!.has(x)) { hit = true; break; }
+      if (!hit) for (const x of outWords) if (this.words.get(seat)?.has(x)) { hit = true; break; }
       if (hit) hits.push(seat);
     }
     return hits;
@@ -63,10 +72,10 @@ export class SpanGuard {
    * For the demo's --explain-withheld (fictional data only): per seat whose material leaks into `text` for these
    * readers, the first matching 20-character window (or distinctive token). Never called by the worker's log path.
    */
-  explain(text: string, readers: string[]): { seat: string; match: string; kind: "window" | "token" }[] {
+  explain(text: string, readers: string[]): { seat: string; match: string; kind: "window" | "token" | "word" }[] {
     let c = canon(text);
     for (const a of this.allowed) if (a.length >= 4) c = c.split(a).join(" ");
-    const out: { seat: string; match: string; kind: "window" | "token" }[] = [];
+    const out: { seat: string; match: string; kind: "window" | "token" | "word" }[] = [];
     for (const [seat, w] of this.spans) {
       if (readers.length === 1 && readers[0] === seat) continue;
       let m: string | undefined;
@@ -75,8 +84,14 @@ export class SpanGuard {
         out.push({ seat, match: m, kind: "window" });
         continue;
       }
-      for (const x of distinctiveTokens(c)) if (this.tokens.get(seat)!.has(x)) {
-        out.push({ seat, match: x, kind: "token" });
+      let t: string | undefined;
+      for (const x of distinctiveTokens(c)) if (this.tokens.get(seat)!.has(x)) { t = x; break; }
+      if (t) {
+        out.push({ seat, match: t, kind: "token" });
+        continue;
+      }
+      for (const x of privateWordsIn(c)) if (this.words.get(seat)?.has(x)) {
+        out.push({ seat, match: x, kind: "word" });
         break;
       }
     }
