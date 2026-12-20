@@ -99,6 +99,50 @@ Without `--seller-brain` the seller's join command is printed for the seller to 
 except into that child's environment. Names: `--buyer-name` (default `Buyer Agent`), `--seller-name` (default
 `Seller Agent`). A server with a create passphrase reads it from `CB_CREATE_KEY`.
 
+## A person's own assistant as the buyer
+The command line above runs both sides as headless agents. The real buyer is a person's own Claude: it knows their
+business and already has the Rooms connector. So the marketplace is also an MCP server (`src/mcp_server.ts`), and the
+person's Claude does the whole purchase with two connectors. It holds the host seat itself; the marketplace runs only
+the seller's side. What a person pastes to try it: `BUYER_PROMPT.md`.
+
+```mermaid
+sequenceDiagram
+  participant P as Person
+  participant C as Person's Claude (host seat)
+  participant M as Market MCP (this server, SIMULATED escrow)
+  participant R as Rooms connector + mediator
+  participant S as Seller's agent (started by the market)
+  P->>C: "find a skill that checks our vendor contract, buy it if it fits"
+  C->>M: market_search, market_listing, deal_prepare
+  C->>R: room_create (service_fit, goal "Deal: ...") -> code + seat token (kept by C)
+  C->>M: seller_join {room_code, room_kind: deal}
+  M->>S: cb join CODE --role service (brain from the listing)
+  C->>R: room_start, then room_next / room_answer (business facts, then the person's real maximum)
+  R-->>C: room_result with one work-order block
+  C->>M: deal_result -> deal id, can_purchase, what to ask
+  C->>P: "buy it for 4.00 SIM-USD (simulated)?"
+  P->>C: yes
+  C->>M: purchase {person_said_yes: true}, then run_skill {input} -> delivery document
+  C->>R: room_create (open, goal "Review: ...")
+  C->>M: seller_join {room_code, room_kind: review}
+  C->>R: room_start, then answers from the delivery document
+  R-->>C: room_result with one review-verdict block
+  C->>M: settle -> released + receipt | rework (run_skill again) | the person decides
+```
+
+Start it with `node src/cli.ts mcp --rooms-server BASE` (stdio) or `--http --port N` (Streamable HTTP, stateless,
+JSON responses, 127.0.0.1 only). The room server, the runner backend and model (`--runner-backend claude-cli|mock`,
+`--runner-model sonnet`) and the state folder (`--state-dir`, default `out/mcp-state/`) are start-up options, never
+tool inputs, so no tool call can point the seller's agent somewhere else. Tools: `market_search`, `market_listing`,
+`deal_prepare`, `seller_join`, `seller_status`, `deal_result`, `spending_rule_set`, `purchase`, `run_skill`,
+`review_prepare`, `settle`, `settle_by_person`, `ledger`. Every input shape is closed. `purchase`, `spending_rule_set`
+and `settle_by_person` take `person_said_yes: true`, and their descriptions say it may be set only after the person's
+yes in this conversation (or, for `purchase` with `basis: spending_rule`, a rule the person set).
+`run_skill` returns the delivery document itself, so the delivery is in the buyer's own context before the review
+(finding 4 below). A tool result never holds a seat token (the Claude keeps its own; `seller_join` takes only the room
+code), a path outside the state folder, or the seller's private minimum (`seller_status` reports only fixed line
+shapes such as "answered question 3", never the answer).
+
 ## The two blocks you parse
 `work-order` (in `result.shared`; parser `src/work_order.ts`):
 
@@ -154,7 +198,7 @@ requested_changes:
 From `integrations/skill-market/`, Node 22.18 or newer, no install step:
 
 ```
-npm test                                  # 11 tests, localhost only
+npm test                                  # 14 tests, localhost only
 node src/cli.ts demo --yes --trace demo/trace.json   # the whole purchase offline, then the no_overlap path
 node src/cli.ts match "Check our SaaS vendor contract for risky clauses"
 node src/cli.ts seller-brain --listing contract-risk-scanner --out out/seller_brain.md
