@@ -68,7 +68,7 @@
     } else if (it.unknown === true && !it.answer) {
       a.className = "qa-a muted";
       as.className = "qa-side qa-side-a is-unknown";
-      a.textContent = CBR.t("my_unknown");
+      a.textContent = CBR.t("my_unknown_short");
     } else a.textContent = typeof it.answer === "string" ? it.answer : "";
     as.appendChild(a);
     if (it.open !== true && typeof it.confidence_label === "string" && /^[A-Z]{1,10}$/.test(it.confidence_label)) {

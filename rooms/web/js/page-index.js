@@ -551,7 +551,7 @@
     $("lock-btn").addEventListener("click", onLock);
     $("new-room").addEventListener("click", leaveRoom);
     $("new-room-top").addEventListener("click", leaveRoom);
-    wireCopy($("copy-join"), () => joinLink());
+    wireCopy($("copy-join"), () => joinLink(), "copy_link");
     wireCopy($("copy-code"), () => (host ? core.formatCode(host.code) : ""), "copy_code");
     wireCopy($("copy-result-for-you"), () => (result ? result.for_you : ""), "copy_text");
     wireCopy($("copy-result-shared"), () => (result ? result.shared : ""), "copy_text");

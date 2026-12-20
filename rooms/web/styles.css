@@ -325,9 +325,9 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 999px; }
 .result-panel > .hint { padding: 0 clamp(1rem, 2.5vw, 1.75rem); }
 .result-part { padding: var(--s4) clamp(1rem, 2.5vw, 1.75rem) var(--s5); border-top: 1px solid var(--line); }
 .result-part:first-of-type { border-top: 0; }
-.result-part-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2) var(--s4); margin-bottom: var(--s3); }
+.result-part-head { max-width: 46rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2) var(--s4); margin-bottom: var(--s3); }
 .result-part-head h3 { margin: 0; }
-.result-text, .doc { font-family: var(--font-doc); font-size: 1.08rem; line-height: 1.6; max-width: 68ch; overflow-wrap: anywhere; }
+.result-text, .doc { font-family: var(--font-doc); font-size: 1.08rem; line-height: 1.6; max-width: 46rem; overflow-wrap: anywhere; }
 .doc p { margin: 0 0 var(--s3); white-space: pre-wrap; }
 .doc h4 { font-family: var(--font); font-size: var(--t-md); font-weight: 650; margin: var(--s5) 0 var(--s2); }
 .doc ul { margin: 0 0 var(--s4); padding-left: 1.25rem; }
@@ -352,7 +352,8 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 999px; }
 }
 .live-line { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); align-items: center; font-size: var(--t-sm); color: var(--ink-2); margin: 0; }
 .live-line .btn-small { min-height: 40px; }
-#my-facts { margin: 0; }
+#my-facts { margin: 0; grid-template-columns: max-content 1fr; gap: var(--s1) var(--s4); }
+#my-facts dd { margin: 0; }
 .round { margin: var(--s6) 0 0; }
 .round > h2 { font-size: var(--t-lg); display: flex; align-items: center; gap: var(--s3); }
 .round > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }

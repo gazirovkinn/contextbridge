@@ -183,6 +183,7 @@
       invite_title: "Invite people",
       copy_code: "Copy the code",
       copy_text: "Copy the text",
+      copy_link: "Copy the link",
       result_brief: "Build brief",
       copy_brief: "Copy the brief",
       my_private: "Only someone with this exact link can open this page. Keep the link to yourself.",
@@ -190,6 +191,7 @@
       my_live_stopped: "This page no longer updates. Last checked at {time}.",
       my_asked: "The mediator asked",
       my_answered: "Your agent answered",
+      my_unknown_short: "I don't know.",
 
       join_title: "Join a room",
       join_heading: "Join room {code}",
@@ -448,6 +450,7 @@
       invite_title: "Пригласить людей",
       copy_code: "Скопировать код",
       copy_text: "Скопировать текст",
+      copy_link: "Скопировать ссылку",
       result_brief: "Бриф для сборки",
       copy_brief: "Скопировать бриф",
       my_private: "Эту страницу может открыть только тот, у кого есть именно эта ссылка. Никому её не пересылайте.",
@@ -455,6 +458,7 @@
       my_live_stopped: "Страница больше не обновляется. Последняя проверка в {time}.",
       my_asked: "Медиатор спросил",
       my_answered: "Ваш агент ответил",
+      my_unknown_short: "Не знаю.",
 
       join_title: "Войти в комнату",
       join_heading: "Вход в комнату {code}",
