@@ -82,7 +82,8 @@ function parseOne(raw: string, unknown = false): Price {
   });
   const nums = s.match(NUMBER) ?? [];
   if (nums.length === 0) return { ok: false, reason: "no_number" };
-  if (nums.length > 1) return { ok: false, reason: "several_numbers" };
+  // The same amount said twice ("the ceiling is 6.00, so the highest price is 6.00") is still one price.
+  if (nums.length > 1 && new Set(nums.map((n) => toNumber(n))).size > 1) return { ok: false, reason: "several_numbers" };
   if (found.size === 0) return { ok: false, reason: "no_currency" };
   if (found.size > 1) return { ok: false, reason: "several_currencies" };
   const amount = toNumber(nums[0]!);
