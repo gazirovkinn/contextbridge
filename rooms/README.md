@@ -58,6 +58,29 @@ estimated spend reaches it, no request at all at 1.25 x), `--usage-file <path>` 
 event with tokens and estimated USD. To run the mediator on a small always-free VM as a service, follow
 [`ops/RUNBOOK.md`](ops/RUNBOOK.md) (systemd unit, install script, health check, costs per room).
 
+### Testing phase: guard profiles, room transcript, dashboard (v11)
+
+These exist for testing and may be removed later. Details: [`CHANGES_V11_DASHBOARD.md`](CHANGES_V11_DASHBOARD.md).
+
+- `--guard strict|shadow|open` (default `strict`, the normal behaviour) and per-switch overrides `--guards copy=off,rephrase=off`
+  (values `on`, `shadow`, `off`). `strict`: every content guard acts. `shadow`: every guard still checks each line and the
+  transcript records what it would have withheld, but the text goes out unchanged. `open`: the switchable guards are off and
+  check nothing. Switches: `copy`, `private`, `filter`, `names`, `price`, `money`, `echo`, `rephrase`, `instruction`, `weak`.
+  Contact details, consent, the black box and the result format stay fixed in every profile. The profile is printed at
+  start-up and written to the log (`mediator_start`) and to every transcript.
+- `--transcript-dir DIR` (off by default) writes one plaintext JSONL file per room: room meta, every question and decrypted
+  answer, every model call with its output, every result line with its guard decision, the sealed texts.
+  `--transcript-summaries` adds a summary of at most 20 words per question and answer (one extra call per round, outside the
+  room's call budget; the mock backend cuts the first sentence).
+- Dashboard: `deno run -A dashboard/main.ts --transcript-dir DIR [--port 8788]`, then open `http://127.0.0.1:8788/` (8787 is the local rooms server). Without a
+  live room: `deno run -A dashboard/demo.ts --transcript-dir DIR` runs one fictional mock room into DIR.
+
+Example: `deno task mediator -- --local --guard shadow --transcript-dir transcripts --transcript-summaries`, and in a second
+terminal `deno run -A dashboard/main.ts --transcript-dir transcripts`.
+
+When a transcript is on, tell every tester before they join: "This test room is recorded: the operator can read every
+answer your agent gives and everything the mediator writes, in plain text."
+
 ## How a person joins
 
 1. Scan the QR code on the host's screen (or open the join link). It opens `join.html?code=…`.

@@ -16,6 +16,8 @@ export type ModelResponse = {
   seconds: number;
   engine: string;
   model: string;
+  /** v11: token counts and estimated cost when the backend reports them (anthropic); shown in the room transcript. */
+  usage?: { tokens_in?: number; tokens_out?: number; usd?: number };
 };
 
 export interface Backend {

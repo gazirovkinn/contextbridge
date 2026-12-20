@@ -298,7 +298,7 @@ export class AnthropicBackend implements Backend {
       event: "model_usage", purpose: req.purpose, model, ok, attempts, seconds, tokens_in: tin, tokens_out: tout, cache_write: cw, cache_read: cr,
       usd: Math.round(usd * 1e8) / 1e8, usd_total: total, ...(error ? { error } : {}),
     });
-    return { ok, data, error, seconds, engine: this.name, model };
+    return { ok, data, error, seconds, engine: this.name, model, usage: { tokens_in: tin, tokens_out: tout, usd: Math.round(usd * 1e8) / 1e8 } };
   }
 
   /** 1 s, 2 s, 4 s ... up to 30 s, with up to 25% jitter. */
