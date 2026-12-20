@@ -47,6 +47,16 @@ const MULTIPLIER = /\b(?:thousand|million|billion|mio|mn|bn)\b|\d ?[kKmM]\b/;
  * the text). "unknown", a range, two numbers, a multiplier word, no currency or two currencies are all rejected.
  */
 export function parsePrice(raw: string, unknown = false): Price {
+  const whole = parseOne(raw, unknown);
+  if (whole.ok || (whole.reason !== "several_numbers" && whole.reason !== "several_currencies")) return whole;
+  // A live agent often answers in a sentence and then adds context ("... is 3 USD. The listed price is 4 USD.").
+  // The question asks for one number, so the first sentence is the answer when it holds exactly one price.
+  const first = String(raw ?? "").normalize("NFKC").replace(/\s+/g, " ").trim().split(/(?<=[.!?;])\s+(?=[A-ZА-ЯÄÖÜ])/)[0] ?? "";
+  const one = first && first.length < String(raw ?? "").trim().length ? parseOne(first, false) : whole;
+  return one.ok ? one : whole;
+}
+
+function parseOne(raw: string, unknown = false): Price {
   if (unknown) return { ok: false, reason: "unknown" };
   let s = String(raw ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
   if (!s) return { ok: false, reason: "unknown" };
