@@ -1,0 +1,1071 @@
+{
+  "title": "A skill purchase with ContextBridge as the communication layer (fictional, simulated money)",
+  "simulated": "SIMULATED MONEY: no real payment, no wallet, no key, no network. Amounts are SIM-USD test units.",
+  "generated_by": "integrations/skill-market/src/cli.ts demo --yes",
+  "clock": "fixed demo clock from 2026-12-20T10:00:00Z, 7 seconds per ledger line",
+  "parties": {
+    "buyer": {
+      "agent": "brightwell-ops",
+      "company": "Brightwell Analytics (fictional)"
+    },
+    "seller": {
+      "name": "Northfold Clause Tools (fictional)",
+      "listing": "contract-risk-scanner",
+      "listing_name": "Contract risk scanner"
+    },
+    "mediator": "ContextBridge room service (neutral; offline here: saved results)"
+  },
+  "path_a": [
+    {
+      "n": 1,
+      "key": "need",
+      "title": "1. Need and match",
+      "summary": "buyer agent brightwell-ops: \"Check a SaaS vendor hosting contract for risky clauses before we si...\" -> 1 candidate, best contract-risk-scanner (score 10, 4.00 SIM-USD (simulated))",
+      "buyer": {
+        "saw": [
+          "the public catalog: names, descriptions, listed prices"
+        ],
+        "did": [
+          "stated the task: Check a SaaS vendor hosting contract for risky clauses before we sign it: auto renewal, liability cap, price changes, notice, data processing and governing law, with a suggested edit for each risk.",
+          "match() ranked the catalog: contract-risk-scanner (score 10)"
+        ],
+        "did_not_see": [
+          "any seller's private minimum price"
+        ]
+      },
+      "mediator": {
+        "saw": [],
+        "did": [
+          "not involved yet"
+        ],
+        "did_not_see": []
+      },
+      "seller": {
+        "saw": [],
+        "did": [
+          "published a listing: name, description, inputs, limits, listed price, bond"
+        ],
+        "did_not_see": [
+          "that this buyer is looking",
+          "the buyer's business context and budget"
+        ]
+      },
+      "detail": {
+        "kind": "match",
+        "candidates": [
+          {
+            "id": "contract-risk-scanner",
+            "name": "Contract risk scanner",
+            "seller": "Northfold Clause Tools (fictional)",
+            "score": 10,
+            "reason": "the task text has tags contract, risk, saas; the task text has keywords \"risky clauses\", \"auto renewal\", \"liability cap\", \"governing law\"; missing input: contract_text; cannot be sent until the input is complete; local; cost: 4.00 SIM-USD (simulated) per run, seller bond 2.00 SIM-USD (simulated)",
+            "price": "4.00 SIM-USD (simulated)"
+          }
+        ]
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 0,
+        "bonds_held_cents": 0,
+        "paid_to_sellers_cents": 0,
+        "refunded_to_buyers_cents": 0,
+        "deals": {}
+      },
+      "ledger": []
+    },
+    {
+      "n": 2,
+      "key": "deal-room",
+      "title": "2. Deal room",
+      "summary": "room \"service_fit\", goal \"Deal: ...\" -> work order: fit yes, price overlap, 4 acceptance lines",
+      "buyer": {
+        "saw": [
+          "the deal goal (task + public listing)",
+          "the mediator's questions to it",
+          "the shared work order"
+        ],
+        "did": [
+          "answered from the buyer brain: contract type, notice policy 30 days, governing law Austria or Germany, data processing needed",
+          "answered the private price question: budget ceiling 6.00 SIM-USD (only the mediator read it)"
+        ],
+        "did_not_see": [
+          "the seller's private minimum (3.00 SIM-USD)",
+          "the seller agent's answers"
+        ]
+      },
+      "mediator": {
+        "saw": [
+          "both agents' answers, encrypted to its key",
+          "both private numbers"
+        ],
+        "did": [
+          "interviewed both sides in rounds",
+          "compared the two private numbers: overlap",
+          "released one work-order block in the shared result"
+        ],
+        "did_not_see": []
+      },
+      "seller": {
+        "saw": [
+          "the deal goal",
+          "the mediator's questions to it",
+          "the shared work order"
+        ],
+        "did": [
+          "answered from the brain file made from the listing: inputs, limits, run time",
+          "answered the private price question: minimum 3.00 SIM-USD (only the mediator read it)"
+        ],
+        "did_not_see": [
+          "the buyer's budget ceiling (6.00 SIM-USD)",
+          "the buyer's business context beyond what the work order says",
+          "the buyer agent's answers"
+        ]
+      },
+      "detail": {
+        "kind": "deal",
+        "goal": "Deal: Check a SaaS vendor hosting contract for risky clauses before we sign it: auto renewal, liability cap, price changes, notice, data processing and governing law, with a suggested edit for each risk.\nCandidate skill: Contract risk scanner by Northfold Clause Tools (fictional). Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each.\nIt needs: contract_text (text), allowed_governing_law (string_list, optional), max_notice_days (number, optional).\nIt returns: A list of findings, each with rule, severity, clause number, line, first words of the clause, why it is risky and a suggested edit. A check list of all seven rules, each marked found, not found or not checked.\nIt cannot: Plain text only: no PDF, no scanned images, no tables. Seven fixed rules only; it is not legal advice and does not replace a lawyer. English contract wording only.\nListed price: 4.00 SIM-USD (simulated) per run, seller bond 2.00 SIM-USD (simulated).\nFind out whether this skill fits the buyer's need, what exactly it would do, which inputs it needs, what it delivers, how the buyer checks it, what is not included, and whether the buyer's private maximum and the seller's private minimum price overlap. Never state either number.",
+        "seller_brain_file": "# CONTEXTBRIDGE COMPANY BRAIN v1\ncompany: Northfold Clause Tools (fictional) - listing contract-risk-scanner\nwebsite: none\nwritten_on: 2026-12-20\n## ABOUT\n- Northfold Clause Tools (fictional) sells one skill on the marketplace here: Contract risk scanner. | source: marketplace listing\n- Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each. | source: marketplace listing\n## OFFERS\n- One run of Contract risk scanner returns a list of findings, each with rule, severity, clause number, line, first words of the clause, why it is risky and a suggested edit. | source: marketplace listing, returns\n- One run of Contract risk scanner returns a check list of all seven rules, each marked found, not found or not checked. | source: marketplace listing, returns\n- The skill runs as an agent that takes one A2A task per run and returns its results as task artifacts. | source: marketplace listing, executor\n## PRICES\n- The listed price is 4.00 SIM-USD (simulated) per run, paid into the marketplace escrow and released after the buyer accepts. | source: marketplace listing, price\n- We put a seller bond of 2.00 SIM-USD (simulated) into escrow with every run; it comes back when the run is settled. | source: marketplace listing, bond\n- Our private minimum price for one run of Contract risk scanner is 3.00 SIM-USD (simulated); we do not run it for less. | source: seller's own price floor, private to the mediator\n## HOW_WE_WORK\n- Input contract_text (plain text, required): The full contract as plain text with numbered clauses, up to 100 KB. | source: marketplace listing, inputs\n- Input allowed_governing_law (a list of short strings, optional): Jurisdictions the buyer accepts as governing law; without it that rule is not checked. | source: marketplace listing, inputs\n- Input max_notice_days (a number, optional): The longest termination notice in days the buyer accepts; 90 when not given. | source: marketplace listing, inputs\n- A typical run takes about 3 seconds. | source: marketplace listing, run time\n- One requested change after review is reworked inside the same price, up to three review rounds in total. | source: marketplace listing, rework\n## FACTS\n- What the skill cannot do: Plain text only: no PDF, no scanned images, no tables. | source: marketplace listing, limits\n- What the skill cannot do: Seven fixed rules only; it is not legal advice and does not replace a lawyer. | source: marketplace listing, limits\n- What the skill cannot do: English contract wording only. | source: marketplace listing, limits\n## LEFT_OUT\n- other buyers of this skill\n- how the rules were written\n",
+        "buyer_brain_file": "# CONTEXTBRIDGE COMPANY BRAIN v1\ncompany: Brightwell Analytics (fictional)\nwebsite: none\nwritten_on: 2026-12-20\n## ABOUT\n- Brightwell Analytics is a small company that runs a web analytics product for online shops. | source: fictional demo brief\n- Our operations agent buys small ready-made skills instead of building them when that is cheaper. | source: fictional demo brief\n## LOOKING_FOR\n- We need a vendor hosting contract checked for risky clauses before we sign it this month. | source: fictional demo brief\n- We want a list of risky clauses with a suggested edit for each, so our lawyer can negotiate faster. | source: fictional demo brief\n## HOW_WE_WORK\n- Our policy is that a vendor contract may require at most 30 days of notice to terminate. | source: internal purchasing policy (fictional)\n- We only sign contracts governed by the law of Austria or Germany. | source: internal purchasing policy (fictional)\n- The hosting vendor stores personal data of our shop customers, so a data processing agreement is required. | source: internal purchasing policy (fictional)\n- We never sign a contract with unlimited liability on our side. | source: internal purchasing policy (fictional)\n## PRICES\n- Our budget ceiling for one automated contract check is 6.00 SIM-USD test units. | source: purchasing rule for the operations agent (fictional)\n## FACTS\n- The contract to check is about 40 lines of plain English text with numbered clauses. | source: fictional demo brief\n## LEFT_OUT\n- the vendor's name and our customers\n",
+        "work_order_text": "fit: yes\nservice: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\ninputs_needed:\n- contract_text: the full contract as plain text with numbered clauses, because the skill reads only text\n- allowed_governing_law: the jurisdictions the buyer signs under, so that the governing law rule is checked\ndeliverable:\n- a list of findings, each with rule, severity, clause number, line and a suggested edit\n- a check list of all seven rules, each marked found, not found or not checked\nacceptance:\n- every finding names a clause number and quotes the first words of the clause\n- each of the seven rules is reported as found, not found or not checked\n- every finding has a severity and a suggested edit\n- the governing law is checked against Austria and Germany\nnot_included:\n- legal advice or a review by a lawyer\n- PDF or scanned contracts\n- negotiating with the vendor\nprice: overlap\nopen_questions:\n- whether a notice limit other than the skill's default of 90 days should apply",
+        "work_order": {
+          "fit": "yes",
+          "service": "Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.",
+          "inputs_needed": [
+            {
+              "name": "contract_text",
+              "why": "the full contract as plain text with numbered clauses, because the skill reads only text"
+            },
+            {
+              "name": "allowed_governing_law",
+              "why": "the jurisdictions the buyer signs under, so that the governing law rule is checked"
+            }
+          ],
+          "deliverable": [
+            "a list of findings, each with rule, severity, clause number, line and a suggested edit",
+            "a check list of all seven rules, each marked found, not found or not checked"
+          ],
+          "acceptance": [
+            "every finding names a clause number and quotes the first words of the clause",
+            "each of the seven rules is reported as found, not found or not checked",
+            "every finding has a severity and a suggested edit",
+            "the governing law is checked against Austria and Germany"
+          ],
+          "not_included": [
+            "legal advice or a review by a lawyer",
+            "PDF or scanned contracts",
+            "negotiating with the vendor"
+          ],
+          "price": "overlap",
+          "open_questions": [
+            "whether a notice limit other than the skill's default of 90 days should apply"
+          ]
+        },
+        "parse_problems": [],
+        "decision": "fit yes, price overlap: the buyer's person (or the spending rule) can approve."
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 0,
+        "bonds_held_cents": 0,
+        "paid_to_sellers_cents": 0,
+        "refunded_to_buyers_cents": 0,
+        "deals": {}
+      },
+      "ledger": [
+        "#01 2026-12-20T10:00:00.000Z deal_room      deal-0001  service_fit room, goal starts with Deal: (offline: saved result fixtures/deal_result_fit.txt)",
+        "#02 2026-12-20T10:00:07.000Z work_order     deal-0001  fit yes, price overlap; fit yes, price overlap: the buyer's person (or the spending rule) can approve."
+      ]
+    },
+    {
+      "n": 3,
+      "key": "approval",
+      "title": "3. Approval and escrow",
+      "summary": "spending rule 6.00 SIM-USD (simulated)/purchase, 20.00 SIM-USD (simulated)/month approves 4.00 SIM-USD (simulated); held in escrow with bond 2.00 SIM-USD (simulated)",
+      "buyer": {
+        "saw": [
+          "the work order",
+          "its own spending rule"
+        ],
+        "did": [
+          "the person set the spending rule in advance; the purchase is inside it, so the rule is the yes"
+        ],
+        "did_not_see": [
+          "the seller's minimum"
+        ]
+      },
+      "mediator": {
+        "saw": [],
+        "did": [
+          "not involved: money never passes the mediator"
+        ],
+        "did_not_see": [
+          "the escrow"
+        ]
+      },
+      "seller": {
+        "saw": [
+          "that the listed price and its bond are held"
+        ],
+        "did": [
+          "put the seller bond into escrow"
+        ],
+        "did_not_see": [
+          "the buyer's spending rule"
+        ]
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 400,
+        "bonds_held_cents": 200,
+        "paid_to_sellers_cents": 0,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "held"
+        }
+      },
+      "ledger": [
+        "#03 2026-12-20T10:00:14.000Z rule_set        spending rule: 6.00 SIM-USD (simulated) per purchase, 20.00 SIM-USD (simulated) per month",
+        "#04 2026-12-20T10:00:28.000Z approved       deal-0001 4.00 SIM-USD (simulated)  within the buyer's spending rule set in advance",
+        "#05 2026-12-20T10:00:35.000Z escrow_hold    deal-0001 4.00 SIM-USD (simulated)  listed price held in escrow until delivery is accepted or refunded",
+        "#06 2026-12-20T10:00:42.000Z bond_hold      deal-0001 2.00 SIM-USD (simulated)  seller bond held with the deal"
+      ]
+    },
+    {
+      "n": 4,
+      "key": "execute",
+      "title": "4. Execution over A2A",
+      "summary": "work order -> A2A task -> contract-risk-scanner executor: completed, 7 findings",
+      "buyer": {
+        "saw": [
+          "the findings artifact"
+        ],
+        "did": [
+          "sent the contract text and the allowed governing law as the skill input, with the work order attached"
+        ],
+        "did_not_see": [
+          "how the seller's rules are written"
+        ]
+      },
+      "mediator": {
+        "saw": [],
+        "did": [
+          "not involved"
+        ],
+        "did_not_see": [
+          "the contract text"
+        ]
+      },
+      "seller": {
+        "saw": [
+          "the work order",
+          "the contract text (only for this run)"
+        ],
+        "did": [
+          "ran seven fixed rules, no model; returned one artifact"
+        ],
+        "did_not_see": [
+          "the buyer's notice policy (it was not in the work order)",
+          "the buyer's budget"
+        ]
+      },
+      "detail": {
+        "kind": "findings",
+        "iteration": 1,
+        "task_text": "Work order for Contract risk scanner: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.",
+        "findings": [
+          {
+            "rule": "data_processing_terms_missing",
+            "severity": "high",
+            "clause": "1.2",
+            "line": 6,
+            "quote": "The Provider stores customer data, including personal data of the Customer's shop custo...",
+            "why": "Personal or customer data is processed, and the contract has no data processing terms.",
+            "suggested_edit": "Attach a data processing agreement (GDPR Article 28): processor duties, sub-processor list and approval, deletion at the end."
+          },
+          {
+            "rule": "unilateral_price_change",
+            "severity": "high",
+            "clause": "3.2",
+            "line": 14,
+            "quote": "The Provider may change the fees at any time by posting new prices on its website.",
+            "why": "One party can change the price alone.",
+            "suggested_edit": "Price changes need 90 days' written notice and give the customer the right to terminate before they apply."
+          },
+          {
+            "rule": "liability",
+            "severity": "high",
+            "clause": "5.1",
+            "line": 21,
+            "quote": "The Customer's liability for any breach of this Agreement is unlimited.",
+            "why": "A party's liability has no upper limit.",
+            "suggested_edit": "Cap each party's liability at the fees paid in the 12 months before the claim; keep uncapped only intent and gross negligence."
+          },
+          {
+            "rule": "liability",
+            "severity": "high",
+            "clause": "none",
+            "line": 0,
+            "quote": "(no clause: the term is missing)",
+            "why": "No clause caps liability; any claim can be of any size.",
+            "suggested_edit": "Add a mutual cap: each party's total liability is limited to the fees paid in the 12 months before the claim."
+          },
+          {
+            "rule": "auto_renewal",
+            "severity": "medium",
+            "clause": "2.2",
+            "line": 10,
+            "quote": "This Agreement renews automatically for successive twelve-month terms unless either par...",
+            "why": "The contract renews by itself unless someone acts in time.",
+            "suggested_edit": "Renewal only by written agreement of both parties, or a reminder 60 days before renewal and the right to cancel at any time after it."
+          },
+          {
+            "rule": "sla_credits_missing",
+            "severity": "medium",
+            "clause": "4.1",
+            "line": 17,
+            "quote": "The Provider aims for 99.5% monthly availability of the hosted service.",
+            "why": "A service level is promised, but nothing happens when it is missed.",
+            "suggested_edit": "Add service credits: for example 10% of the monthly fee for each 0.5% of availability below the target."
+          },
+          {
+            "rule": "governing_law",
+            "severity": "medium",
+            "clause": "8.1",
+            "line": 33,
+            "quote": "This Agreement is governed by the laws of the State of Delaware.",
+            "why": "The governing law is Delaware, not one of: Austria, Germany.",
+            "suggested_edit": "Change the governing law and the courts to one of the allowed jurisdictions."
+          }
+        ],
+        "checks": [
+          {
+            "rule": "auto_renewal",
+            "result": "found",
+            "detail": "clause 2.2"
+          },
+          {
+            "rule": "liability",
+            "result": "found",
+            "detail": "unlimited in clause 5.1; no liability cap"
+          },
+          {
+            "rule": "unilateral_price_change",
+            "result": "found",
+            "detail": "clause 3.2"
+          },
+          {
+            "rule": "long_termination_notice",
+            "result": "not found",
+            "detail": "no notice period above 90 days"
+          },
+          {
+            "rule": "sla_credits_missing",
+            "result": "found",
+            "detail": "service level in clause 4.1, no credits"
+          },
+          {
+            "rule": "data_processing_terms_missing",
+            "result": "found",
+            "detail": "data in clause 1.2, 7.1, no processing terms"
+          },
+          {
+            "rule": "governing_law",
+            "result": "found",
+            "detail": "governing law Delaware, allowed: Austria, Germany"
+          }
+        ]
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 400,
+        "bonds_held_cents": 200,
+        "paid_to_sellers_cents": 0,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "held"
+        }
+      },
+      "ledger": [
+        "#07 2026-12-20T10:00:56.000Z task_sent      deal-0001  A2A SendMessage to contract-risk-scanner executor (localhost), task card card-0001",
+        "#08 2026-12-20T10:01:03.000Z delivered      deal-0001  TASK_STATE_COMPLETED; 7 findings"
+      ]
+    },
+    {
+      "n": 5,
+      "key": "review",
+      "title": "5. Business review",
+      "summary": "review room \"Review: ...\" -> verdict changes_requested: Result 1: flag termination notice periods longer than 30 days, the...; escrow stays held",
+      "buyer": {
+        "saw": [
+          "the review goal",
+          "the shared verdict"
+        ],
+        "did": [
+          "judged the findings against the acceptance lines and its own policy: 60-day notice in clause 6.1 is above its 30-day limit"
+        ],
+        "did_not_see": [
+          "the seller agent's answers"
+        ]
+      },
+      "mediator": {
+        "saw": [
+          "both agents' review answers"
+        ],
+        "did": [
+          "released one review-verdict block: changes_requested with one change"
+        ],
+        "did_not_see": []
+      },
+      "seller": {
+        "saw": [
+          "the review goal",
+          "the shared verdict"
+        ],
+        "did": [
+          "confirmed from its brain that one requested change is reworked inside the price"
+        ],
+        "did_not_see": [
+          "why the buyer has a 30-day policy beyond the verdict line"
+        ]
+      },
+      "detail": {
+        "kind": "review",
+        "iteration": 1,
+        "goal": "Review:\nDeal deal-0001, Contract risk scanner by Northfold Clause Tools (fictional), iteration 1.\nWhat was ordered: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\nAcceptance criteria:\nA1. every finding names a clause number and quotes the first words of the clause\nA2. each of the seven rules is reported as found, not found or not checked\nA3. every finding has a severity and a suggested edit\nA4. the governing law is checked against Austria and Germany\nWhat came back:\n1. Done by contract-risk-scanner. 7 findings (4 high) in 17 clauses; 6 of 7 rules found something. Rules: contract-risk-rules/1. Findings: data_processing_terms_missing (high, clause 1.2); unilateral_price_change (high, clause 3.2); liability (high, clause 5.1); liability (high, clause none); auto_renewal (medium, clause 2.2); sla_credits_missing (medium, clause 4.1); governing_law (medium, clause 8.1). Rules not found: long_termination_notice (not found: no notice period above 90 days).\nJudge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.",
+        "verdict": {
+          "verdict": "changes_requested",
+          "reasons": [
+            "Findings name clauses, severities and suggested edits as the acceptance lines ask",
+            "The 60-day termination notice in clause 6.1 is not flagged, but the buyer's policy allows at most 30 days"
+          ],
+          "requested_changes": [
+            "Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit"
+          ],
+          "problems": []
+        },
+        "action": "Changes requested: 1 rework task for iteration 2, each sent only with the buyer's yes. Escrow stays held."
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 400,
+        "bonds_held_cents": 200,
+        "paid_to_sellers_cents": 0,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "held"
+        }
+      },
+      "ledger": [
+        "#09 2026-12-20T10:01:17.000Z review         deal-0001  review-verdict: changes_requested; Findings name clauses, severities and suggested edits as the acceptance lines ask",
+        "#10 2026-12-20T10:01:24.000Z rework_hold    deal-0001 4.00 SIM-USD (simulated)  1 change requested; escrow stays held for iteration 2"
+      ]
+    },
+    {
+      "n": 6,
+      "key": "rework",
+      "title": "5b. Rework",
+      "summary": "rework task (iteration 2) with the change -> 8 findings, now including long_termination_notice",
+      "buyer": {
+        "saw": [
+          "the new findings"
+        ],
+        "did": [
+          "said yes to the rework task (no extra charge: escrow still held)"
+        ],
+        "did_not_see": []
+      },
+      "mediator": {
+        "saw": [],
+        "did": [
+          "not involved"
+        ],
+        "did_not_see": []
+      },
+      "seller": {
+        "saw": [
+          "the change line from the verdict"
+        ],
+        "did": [
+          "read the change by its fixed rule: notice limit 30 days; ran again"
+        ],
+        "did_not_see": [
+          "the buyer's other policies"
+        ]
+      },
+      "detail": {
+        "kind": "findings",
+        "iteration": 2,
+        "task_text": "Rework 1 for Contract risk scanner: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.",
+        "findings": [
+          {
+            "rule": "data_processing_terms_missing",
+            "severity": "high",
+            "clause": "1.2",
+            "line": 6,
+            "quote": "The Provider stores customer data, including personal data of the Customer's shop custo...",
+            "why": "Personal or customer data is processed, and the contract has no data processing terms.",
+            "suggested_edit": "Attach a data processing agreement (GDPR Article 28): processor duties, sub-processor list and approval, deletion at the end."
+          },
+          {
+            "rule": "unilateral_price_change",
+            "severity": "high",
+            "clause": "3.2",
+            "line": 14,
+            "quote": "The Provider may change the fees at any time by posting new prices on its website.",
+            "why": "One party can change the price alone.",
+            "suggested_edit": "Price changes need 90 days' written notice and give the customer the right to terminate before they apply."
+          },
+          {
+            "rule": "liability",
+            "severity": "high",
+            "clause": "5.1",
+            "line": 21,
+            "quote": "The Customer's liability for any breach of this Agreement is unlimited.",
+            "why": "A party's liability has no upper limit.",
+            "suggested_edit": "Cap each party's liability at the fees paid in the 12 months before the claim; keep uncapped only intent and gross negligence."
+          },
+          {
+            "rule": "liability",
+            "severity": "high",
+            "clause": "none",
+            "line": 0,
+            "quote": "(no clause: the term is missing)",
+            "why": "No clause caps liability; any claim can be of any size.",
+            "suggested_edit": "Add a mutual cap: each party's total liability is limited to the fees paid in the 12 months before the claim."
+          },
+          {
+            "rule": "auto_renewal",
+            "severity": "medium",
+            "clause": "2.2",
+            "line": 10,
+            "quote": "This Agreement renews automatically for successive twelve-month terms unless either par...",
+            "why": "The contract renews by itself unless someone acts in time.",
+            "suggested_edit": "Renewal only by written agreement of both parties, or a reminder 60 days before renewal and the right to cancel at any time after it."
+          },
+          {
+            "rule": "sla_credits_missing",
+            "severity": "medium",
+            "clause": "4.1",
+            "line": 17,
+            "quote": "The Provider aims for 99.5% monthly availability of the hosted service.",
+            "why": "A service level is promised, but nothing happens when it is missed.",
+            "suggested_edit": "Add service credits: for example 10% of the monthly fee for each 0.5% of availability below the target."
+          },
+          {
+            "rule": "long_termination_notice",
+            "severity": "medium",
+            "clause": "6.1",
+            "line": 25,
+            "quote": "Either party may terminate this Agreement with 60 days' written notice to the end of a...",
+            "why": "A notice period of 60 days is longer than the limit of 30 days.",
+            "suggested_edit": "Shorten the notice period to the buyer's limit, or allow termination for convenience with 30 days' notice."
+          },
+          {
+            "rule": "governing_law",
+            "severity": "medium",
+            "clause": "8.1",
+            "line": 33,
+            "quote": "This Agreement is governed by the laws of the State of Delaware.",
+            "why": "The governing law is Delaware, not one of: Austria, Germany.",
+            "suggested_edit": "Change the governing law and the courts to one of the allowed jurisdictions."
+          }
+        ],
+        "checks": [
+          {
+            "rule": "auto_renewal",
+            "result": "found",
+            "detail": "clause 2.2"
+          },
+          {
+            "rule": "liability",
+            "result": "found",
+            "detail": "unlimited in clause 5.1; no liability cap"
+          },
+          {
+            "rule": "unilateral_price_change",
+            "result": "found",
+            "detail": "clause 3.2"
+          },
+          {
+            "rule": "long_termination_notice",
+            "result": "found",
+            "detail": "clause 6.1 (60 days), limit 30 days"
+          },
+          {
+            "rule": "sla_credits_missing",
+            "result": "found",
+            "detail": "service level in clause 4.1, no credits"
+          },
+          {
+            "rule": "data_processing_terms_missing",
+            "result": "found",
+            "detail": "data in clause 1.2, 7.1, no processing terms"
+          },
+          {
+            "rule": "governing_law",
+            "result": "found",
+            "detail": "governing law Delaware, allowed: Austria, Germany"
+          }
+        ],
+        "rework": {
+          "understood": [
+            "notice periods longer than 30 days are flagged (from: \"Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit\")"
+          ],
+          "not_understood": []
+        }
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 400,
+        "bonds_held_cents": 200,
+        "paid_to_sellers_cents": 0,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "held"
+        }
+      },
+      "ledger": [
+        "#11 2026-12-20T10:01:38.000Z task_sent      deal-0001  rework task card card-0005, parent card-0001",
+        "#12 2026-12-20T10:01:45.000Z delivered      deal-0001  TASK_STATE_COMPLETED; 8 findings"
+      ]
+    },
+    {
+      "n": 7,
+      "key": "settle",
+      "title": "6. Review accepted and settlement",
+      "summary": "verdict accepted -> escrow 4.00 SIM-USD (simulated) released to the seller, bond returned, receipt written",
+      "buyer": {
+        "saw": [
+          "the receipt"
+        ],
+        "did": [
+          "accepted the delivery in the review room"
+        ],
+        "did_not_see": [
+          "the seller's minimum, still"
+        ]
+      },
+      "mediator": {
+        "saw": [
+          "both agents' review answers"
+        ],
+        "did": [
+          "released review-verdict: accepted"
+        ],
+        "did_not_see": [
+          "the payment"
+        ]
+      },
+      "seller": {
+        "saw": [
+          "the release and the bond return"
+        ],
+        "did": [
+          "was paid the listed price (simulated)"
+        ],
+        "did_not_see": [
+          "the buyer's budget, still"
+        ]
+      },
+      "detail": {
+        "kind": "settlement",
+        "iteration": 2,
+        "goal": "Review:\nDeal deal-0001, Contract risk scanner by Northfold Clause Tools (fictional), iteration 2.\nWhat was ordered: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\nAcceptance criteria:\nA1. every finding names a clause number and quotes the first words of the clause\nA2. each of the seven rules is reported as found, not found or not checked\nA3. every finding has a severity and a suggested edit\nA4. the governing law is checked against Austria and Germany\nWhat came back:\n1. Done by contract-risk-scanner. 8 findings (4 high) in 17 clauses; 7 of 7 rules found something. Rules: contract-risk-rules/1. Findings: data_processing_terms_missing (high, clause 1.2); unilateral_price_change (high, clause 3.2); liability (high, clause 5.1); liability (high, clause none); auto_renewal (medium, clause 2.2); sla_credits_missing (medium, clause 4.1); long_termination_notice (medium, clause 6.1); governing_law (medium, clause 8.1). Rules not found: none. Rework applied: notice periods longer than 30 days are flagged (from: \"Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit\").\nJudge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.",
+        "verdict": {
+          "verdict": "accepted",
+          "reasons": [
+            "All four acceptance lines are met",
+            "The 60-day termination notice in clause 6.1 is now flagged against the 30-day limit"
+          ],
+          "requested_changes": [],
+          "problems": []
+        },
+        "action": "Accepted: escrow released to the seller, bond returned, receipt written.",
+        "receipt": {
+          "seq": 16,
+          "at": "2026-12-20T10:02:20.000Z",
+          "simulated": true,
+          "kind": "receipt",
+          "deal_id": "deal-0001",
+          "buyer": "brightwell-ops",
+          "seller": "northfold",
+          "listing_id": "contract-risk-scanner",
+          "amount_cents": 400,
+          "iteration": 2,
+          "note": "receipt: contract-risk-scanner for brightwell-ops, 4.00 SIM-USD (simulated), 2 iterations",
+          "currency": "SIM-USD"
+        }
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 0,
+        "bonds_held_cents": 0,
+        "paid_to_sellers_cents": 400,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "released"
+        }
+      },
+      "ledger": [
+        "#13 2026-12-20T10:01:59.000Z review         deal-0001  review-verdict: accepted; All four acceptance lines are met",
+        "#14 2026-12-20T10:02:06.000Z escrow_release deal-0001 4.00 SIM-USD (simulated)  released to the seller: accepted in review, iteration 2",
+        "#15 2026-12-20T10:02:13.000Z bond_return    deal-0001 2.00 SIM-USD (simulated)  seller bond returned",
+        "#16 2026-12-20T10:02:20.000Z receipt        deal-0001 4.00 SIM-USD (simulated)  receipt: contract-risk-scanner for brightwell-ops, 4.00 SIM-USD (simulated), 2 iterations"
+      ]
+    }
+  ],
+  "path_b": [
+    {
+      "n": 1,
+      "key": "need",
+      "title": "B1. Need and match",
+      "summary": "buyer agent brightwell-ops: \"Match our purchase orders, delivery receipts and invoices...\" -> best po-receipt-invoice-match (2.50 SIM-USD (simulated))",
+      "buyer": {
+        "saw": [
+          "the public catalog"
+        ],
+        "did": [
+          "stated the task",
+          "match() ranked the catalog"
+        ],
+        "did_not_see": [
+          "the seller's minimum"
+        ]
+      },
+      "mediator": {
+        "saw": [],
+        "did": [],
+        "did_not_see": []
+      },
+      "seller": {
+        "saw": [],
+        "did": [],
+        "did_not_see": [
+          "that this buyer is looking"
+        ]
+      },
+      "detail": {
+        "kind": "match",
+        "candidates": []
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 0,
+        "bonds_held_cents": 0,
+        "paid_to_sellers_cents": 400,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "released"
+        }
+      },
+      "ledger": []
+    },
+    {
+      "n": 2,
+      "key": "deal-room",
+      "title": "B2. Deal room: no overlap",
+      "summary": "work order: fit yes, price no_overlap -> stopped; nothing held",
+      "buyer": {
+        "saw": [
+          "the shared work order: price no_overlap"
+        ],
+        "did": [
+          "answered its private maximum to the mediator"
+        ],
+        "did_not_see": [
+          "the seller's minimum",
+          "how far apart the numbers are"
+        ]
+      },
+      "mediator": {
+        "saw": [
+          "both private numbers"
+        ],
+        "did": [
+          "wrote price: no_overlap, no number"
+        ],
+        "did_not_see": []
+      },
+      "seller": {
+        "saw": [
+          "the shared work order: price no_overlap"
+        ],
+        "did": [
+          "answered its private minimum to the mediator"
+        ],
+        "did_not_see": [
+          "the buyer's maximum",
+          "the buyer's business details beyond the work order"
+        ]
+      },
+      "detail": {
+        "kind": "deal",
+        "goal": "Deal: Match our purchase orders, delivery receipts and invoices each month to find duplicate invoices and invoice mismatches before we pay.\nCandidate skill: PO, receipt and invoice match by Ledgerline Ops (fictional). Matches a purchase order, a delivery receipt and invoices given as JSON and reports quantity, unit price and total mismatches, missing lines and duplicate invoice numbers.\nIt needs: purchase_order (json), receipt (json), invoices (json), tolerance_pct (number, optional).\nIt returns: A list of issues by line with check, severity, document and detail, and whether the set matches.\nIt cannot: JSON input only, up to 200 lines per document. It does not read scanned invoices and does not post anything to an accounting system.\nListed price: 2.50 SIM-USD (simulated) per run, seller bond 1.50 SIM-USD (simulated).\nFind out whether this skill fits the buyer's need, what exactly it would do, which inputs it needs, what it delivers, how the buyer checks it, what is not included, and whether the buyer's private maximum and the seller's private minimum price overlap. Never state either number.",
+        "work_order_text": "fit: yes\nservice: Match one month of the buyer's purchase orders, receipts and invoices and report mismatches by line.\ninputs_needed:\n- purchase_order: each order as JSON with lines, sku, quantity and unit price\n- receipt: each delivery receipt as JSON\n- invoices: the invoices of the month as JSON\ndeliverable:\n- a list of issues by line with check, severity and detail\nacceptance:\n- duplicate invoice numbers are reported\n- quantity and unit price mismatches are reported per line\nnot_included:\n- posting corrections to an accounting system\nprice: no_overlap\nopen_questions:",
+        "work_order": {
+          "fit": "yes",
+          "service": "Match one month of the buyer's purchase orders, receipts and invoices and report mismatches by line.",
+          "inputs_needed": [
+            {
+              "name": "purchase_order",
+              "why": "each order as JSON with lines, sku, quantity and unit price"
+            },
+            {
+              "name": "receipt",
+              "why": "each delivery receipt as JSON"
+            },
+            {
+              "name": "invoices",
+              "why": "the invoices of the month as JSON"
+            }
+          ],
+          "deliverable": [
+            "a list of issues by line with check, severity and detail"
+          ],
+          "acceptance": [
+            "duplicate invoice numbers are reported",
+            "quantity and unit price mismatches are reported per line"
+          ],
+          "not_included": [
+            "posting corrections to an accounting system"
+          ],
+          "price": "no_overlap",
+          "open_questions": []
+        },
+        "decision": "price: no_overlap. Nothing is bought, and neither side learned the other's number."
+      },
+      "escrow": {
+        "simulated": true,
+        "currency": "SIM-USD",
+        "in_escrow_cents": 0,
+        "bonds_held_cents": 0,
+        "paid_to_sellers_cents": 400,
+        "refunded_to_buyers_cents": 0,
+        "deals": {
+          "deal-0001": "released"
+        }
+      },
+      "ledger": [
+        "#17 2026-12-20T10:02:27.000Z deal_room      deal-0002  service_fit room (offline: fixtures/deal_result_no_overlap.txt)",
+        "#18 2026-12-20T10:02:34.000Z stopped        deal-0002  price: no_overlap. Nothing is bought, and neither side learned the other's number."
+      ]
+    }
+  ],
+  "ledger": [
+    {
+      "seq": 1,
+      "at": "2026-12-20T10:00:00.000Z",
+      "simulated": true,
+      "kind": "deal_room",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "note": "service_fit room, goal starts with Deal: (offline: saved result fixtures/deal_result_fit.txt)"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-20T10:00:07.000Z",
+      "simulated": true,
+      "kind": "work_order",
+      "deal_id": "deal-0001",
+      "listing_id": "contract-risk-scanner",
+      "note": "fit yes, price overlap; fit yes, price overlap: the buyer's person (or the spending rule) can approve."
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-20T10:00:14.000Z",
+      "simulated": true,
+      "kind": "rule_set",
+      "buyer": "brightwell-ops",
+      "per_purchase_cents": 600,
+      "per_month_cents": 2000,
+      "note": "spending rule: 6.00 SIM-USD (simulated) per purchase, 20.00 SIM-USD (simulated) per month"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-20T10:00:28.000Z",
+      "simulated": true,
+      "kind": "approved",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 400,
+      "note": "within the buyer's spending rule set in advance",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-20T10:00:35.000Z",
+      "simulated": true,
+      "kind": "escrow_hold",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 400,
+      "note": "listed price held in escrow until delivery is accepted or refunded",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-20T10:00:42.000Z",
+      "simulated": true,
+      "kind": "bond_hold",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 200,
+      "note": "seller bond held with the deal",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-20T10:00:56.000Z",
+      "simulated": true,
+      "kind": "task_sent",
+      "deal_id": "deal-0001",
+      "listing_id": "contract-risk-scanner",
+      "iteration": 1,
+      "note": "A2A SendMessage to contract-risk-scanner executor (localhost), task card card-0001"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-20T10:01:03.000Z",
+      "simulated": true,
+      "kind": "delivered",
+      "deal_id": "deal-0001",
+      "listing_id": "contract-risk-scanner",
+      "iteration": 1,
+      "note": "TASK_STATE_COMPLETED; 7 findings"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-20T10:01:17.000Z",
+      "simulated": true,
+      "kind": "review",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "iteration": 1,
+      "note": "review-verdict: changes_requested; Findings name clauses, severities and suggested edits as the acceptance lines ask"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-20T10:01:24.000Z",
+      "simulated": true,
+      "kind": "rework_hold",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 400,
+      "iteration": 2,
+      "note": "1 change requested; escrow stays held for iteration 2",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-20T10:01:38.000Z",
+      "simulated": true,
+      "kind": "task_sent",
+      "deal_id": "deal-0001",
+      "listing_id": "contract-risk-scanner",
+      "iteration": 2,
+      "note": "rework task card card-0005, parent card-0001"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-20T10:01:45.000Z",
+      "simulated": true,
+      "kind": "delivered",
+      "deal_id": "deal-0001",
+      "listing_id": "contract-risk-scanner",
+      "iteration": 2,
+      "note": "TASK_STATE_COMPLETED; 8 findings"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-20T10:01:59.000Z",
+      "simulated": true,
+      "kind": "review",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "iteration": 2,
+      "note": "review-verdict: accepted; All four acceptance lines are met"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-20T10:02:06.000Z",
+      "simulated": true,
+      "kind": "escrow_release",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 400,
+      "note": "released to the seller: accepted in review, iteration 2",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-20T10:02:13.000Z",
+      "simulated": true,
+      "kind": "bond_return",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 200,
+      "note": "seller bond returned",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-20T10:02:20.000Z",
+      "simulated": true,
+      "kind": "receipt",
+      "deal_id": "deal-0001",
+      "buyer": "brightwell-ops",
+      "seller": "northfold",
+      "listing_id": "contract-risk-scanner",
+      "amount_cents": 400,
+      "iteration": 2,
+      "note": "receipt: contract-risk-scanner for brightwell-ops, 4.00 SIM-USD (simulated), 2 iterations",
+      "currency": "SIM-USD"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-20T10:02:27.000Z",
+      "simulated": true,
+      "kind": "deal_room",
+      "deal_id": "deal-0002",
+      "buyer": "brightwell-ops",
+      "seller": "ledgerline",
+      "listing_id": "po-receipt-invoice-match",
+      "note": "service_fit room (offline: fixtures/deal_result_no_overlap.txt)"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-20T10:02:34.000Z",
+      "simulated": true,
+      "kind": "stopped",
+      "deal_id": "deal-0002",
+      "listing_id": "po-receipt-invoice-match",
+      "note": "price: no_overlap. Nothing is bought, and neither side learned the other's number."
+    }
+  ]
+}

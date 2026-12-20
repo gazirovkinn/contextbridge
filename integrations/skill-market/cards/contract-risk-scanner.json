@@ -1,0 +1,43 @@
+{
+  "name": "Contract risk scanner (skill-market executor, fictional seller)",
+  "description": "Checks plain contract text against seven fixed risk rules (auto-renewal, liability, one-sided price change, long notice, service credits, data processing terms, governing law) and returns findings with clause, line, severity and a suggested edit. Deterministic rules, no model. Never fetches a URL and never runs code from its input.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8811/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Northfold Clause Tools (fictional)",
+    "url": "https://example.org/skill-market"
+  },
+  "version": "0.1.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "contract_risk_scan",
+      "name": "Contract risk scanner",
+      "description": "Checks plain contract text against seven fixed risk rules (auto-renewal, liability, one-sided price change, long notice, service credits, data processing terms, governing law) and returns findings with clause, line, severity and a suggested edit.",
+      "tags": [
+        "contract",
+        "legal",
+        "risk",
+        "saas"
+      ],
+      "examples": [
+        "{ \"skill\": \"contract_risk_scan\", \"input\": { \"contract_text\": \"1.1 ...\", \"allowed_governing_law\": [\"Austria\"], \"max_notice_days\": 30 } }"
+      ]
+    }
+  ]
+}

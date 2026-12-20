@@ -1,0 +1,109 @@
+{
+  "purchase_order": {
+    "number": "PO-7731",
+    "lines": [
+      {
+        "sku": "CAB-USB-C",
+        "description": "USB-C cable, 1 m",
+        "qty": 100,
+        "unit_price": 3.2
+      },
+      {
+        "sku": "HUB-4P",
+        "description": "4-port hub",
+        "qty": 20,
+        "unit_price": 18.5
+      },
+      {
+        "sku": "STAND-AL",
+        "description": "Laptop stand",
+        "qty": 10,
+        "unit_price": 24.0
+      },
+      {
+        "sku": "MOUSE-W",
+        "description": "Wireless mouse",
+        "qty": 15,
+        "unit_price": 12.0
+      }
+    ]
+  },
+  "receipt": {
+    "number": "GR-5520",
+    "po_number": "PO-7731",
+    "lines": [
+      {
+        "sku": "CAB-USB-C",
+        "qty": 90
+      },
+      {
+        "sku": "HUB-4P",
+        "qty": 20
+      },
+      {
+        "sku": "STAND-AL",
+        "qty": 10
+      }
+    ]
+  },
+  "invoices": [
+    {
+      "number": "INV-1001",
+      "po_number": "PO-7731",
+      "lines": [
+        {
+          "sku": "CAB-USB-C",
+          "qty": 100,
+          "unit_price": 3.2,
+          "line_total": 320.0
+        },
+        {
+          "sku": "HUB-4P",
+          "qty": 20,
+          "unit_price": 19.9,
+          "line_total": 398.0
+        }
+      ],
+      "total": 718.0
+    },
+    {
+      "number": "INV-1002",
+      "po_number": "PO-7731",
+      "lines": [
+        {
+          "sku": "STAND-AL",
+          "qty": 10,
+          "unit_price": 24.0,
+          "line_total": 240.0
+        },
+        {
+          "sku": "GIFT-BAG",
+          "qty": 10,
+          "unit_price": 1.5,
+          "line_total": 15.0
+        }
+      ],
+      "total": 265.0
+    },
+    {
+      "number": "INV-1002",
+      "po_number": "PO-7731",
+      "lines": [
+        {
+          "sku": "STAND-AL",
+          "qty": 10,
+          "unit_price": 24.0,
+          "line_total": 240.0
+        },
+        {
+          "sku": "GIFT-BAG",
+          "qty": 10,
+          "unit_price": 1.5,
+          "line_total": 15.0
+        }
+      ],
+      "total": 265.0
+    }
+  ],
+  "tolerance_pct": 2
+}

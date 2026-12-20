@@ -1,0 +1,10 @@
+Review result for the contract scan.
+
+```review-verdict
+verdict: changes_requested
+reasons:
+- Findings name clauses, severities and suggested edits as the acceptance lines ask
+- The 60-day termination notice in clause 6.1 is not flagged, but the buyer's policy allows at most 30 days
+requested_changes:
+- Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit
+```
