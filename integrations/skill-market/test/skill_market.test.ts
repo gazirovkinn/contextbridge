@@ -2,7 +2,7 @@
 // the rooms client against a tiny fake server, and the offline demo end to end. No model, no network beyond 127.0.0.1.
 
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { mkdtempSync, readdirSync, readFileSync } from "node:fs";
 import http from "node:http";
 import type { AddressInfo } from "node:net";
 import { test } from "node:test";
@@ -10,9 +10,11 @@ import { ApprovalMissing, Escrow, EscrowStateError, LimitRefused } from "../src/
 import { scanContract } from "../src/executors/contract_scanner.ts";
 import { threeWayMatch } from "../src/executors/three_way_match.ts";
 import { normalizeEvent } from "../src/executors/webhook_normalizer.ts";
-import { dealGoal, runDemo } from "../src/flow.ts";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { dealGoal, hostResultText, openRoom, runDemo } from "../src/flow.ts";
 import { getListing, loadCatalog, matchNeed } from "../src/listing.ts";
-import { RoomsHost } from "../src/rooms_client.ts";
+import { nameProblem, RoomsHost } from "../src/rooms_client.ts";
 import { parseWorkOrder, purchaseDecision } from "../src/work_order.ts";
 
 const fx = (n: string) => readFileSync(new URL(`../fixtures/${n}`, import.meta.url), "utf8");
@@ -149,6 +151,52 @@ test("rooms client against a fake server: create, start, result; the host token 
     assert.ok(seen.includes("POST /rooms/ABCD2345/start auth") && seen.includes("GET /seat/result auth"));
     assert.ok(seen.includes("GET /rooms/ABCD2345 -"));
     assert.throws(() => new RoomsHost(""), /no default/);
+  } finally {
+    server.close();
+  }
+});
+
+test("buyer opens the room: host name rule, buyer's agent started with the token only in its environment, host result saved once", async () => {
+  assert.equal(nameProblem("Buyer Agent"), null);
+  for (const bad of ["Skill market (host)", "Agent 7", "A".repeat(31), "one two three four"]) assert.ok(nameProblem(bad));
+  const TOKEN = "host-token-secret-456-abcdefghijkl";
+  let started = false;
+  const server = http.createServer((req, res) => {
+    req.resume();
+    req.on("end", () => {
+      const send = (s: number, d: unknown) => { res.writeHead(s, { "content-type": "application/json" }); res.end(JSON.stringify(d)); };
+      if (req.url === "/rooms" && req.method === "POST") return send(200, { code: "WXYZ2345", join_url: null, host_seat: TOKEN, host_seat_id: "s_bbbbbb" });
+      if (req.url === "/rooms/WXYZ2345") return send(200, { code: "WXYZ2345", state: started ? "running" : "open", participants: 2, progress: 0, mediator_ready: true });
+      if (req.url === "/rooms/WXYZ2345/start") return (started = true), send(200, { state: "running" });
+      if (req.url === "/seat/result") return send(200, { state: "closed", result: { for_you: "Only for you: budget note.\n\n" + VALID.slice(VALID.indexOf("```work-order")), shared: VALID, generated_at: "x" } });
+      send(404, { error: { code: "not_found", message: "no" } });
+    });
+  });
+  await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
+  const logDir = mkdtempSync(join(tmpdir(), "sm-logs-"));
+  // stands in for `uv run cb join`: reports its arguments and whether it got a token, never the token itself
+  const stub = "const t=process.env.CB_SEAT_TOKEN; console.log('args', process.argv.slice(1).join(' ')); console.log('token', t ? 'given ' + t.length : 'none');";
+  try {
+    const lines: string[] = [];
+    await assert.rejects(openRoom({ server: "http://127.0.0.1:1", title: "T", goal: "Deal: x", template: "service_fit", buyer: { name: "Skill market (host)", brain: "." }, seller: { name: "Seller Agent" }, runner: { cbDir: ".", backend: "mock", model: "m", logDir }, log: () => {} }), /not a display name/);
+    const r = await openRoom({
+      server: `http://127.0.0.1:${(server.address() as AddressInfo).port}`, title: "Deal: x", goal: "Deal: check a contract", template: "service_fit",
+      buyer: { name: "Buyer Agent", brain: "." }, seller: { name: "Seller Agent", brain: ".", role: "service" },
+      runner: { cbDir: ".", backend: "mock", model: "m", logDir, command: [process.execPath, "-e", stub] }, log: (s) => lines.push(s), pollMs: 5,
+    });
+    assert.equal(r.code, "WXYZ2345");
+    const buyerLog = readFileSync(join(logDir, "WXYZ2345-buyer.log"), "utf8");
+    const sellerLog = readFileSync(join(logDir, "WXYZ2345-seller.log"), "utf8");
+    assert.match(buyerLog, /--seat-token-env CB_SEAT_TOKEN/);
+    assert.match(buyerLog, new RegExp(`token given ${TOKEN.length}`));
+    assert.match(sellerLog, /--role service/);
+    assert.match(sellerLog, /token none/);
+    assert.ok(!process.env.CB_SEAT_TOKEN);
+    for (const f of readdirSync(logDir)) assert.ok(!readFileSync(join(logDir, f), "utf8").includes(TOKEN));
+    assert.ok(!lines.join("\n").includes(TOKEN));
+    const saved = hostResultText(r.shared, r.forHost);
+    assert.match(saved, /Only for you: budget note/);
+    assert.equal(parseWorkOrder(saved).order?.price, "overlap");
   } finally {
     server.close();
   }

@@ -3,13 +3,15 @@
 //   node src/cli.ts match "<need text>"
 //   node src/cli.ts seller-brain --listing ID [--out FILE]                the seller's brain file made from the listing
 //   node src/cli.ts deal-goal --listing ID --need-file F
-//   node src/cli.ts deal-open --listing ID --need-file F --server BASE --out deal.txt [--buyer-brain DIR --seller-brain DIR]
+//   node src/cli.ts deal-open --listing ID --need-file F --server BASE --out deal.txt --buyer-brain DIR [--seller-brain DIR]
+//        [--buyer-name "Buyer Agent"] [--seller-name "Seller Agent"] [--runner-backend claude-cli] [--runner-model sonnet]
+//        [--cb-dir ../../context-bridge] [--log-dir out/logs]      the buyer's side creates the room and is its host seat
 //   node src/cli.ts work-order --result-file deal.txt [--json]
 //   node src/cli.ts rule --buyer B --per-purchase 6.00 --per-month 20.00 [--ledger L]
 //   node src/cli.ts approve --deal D --listing ID --buyer B --result-file deal.txt (--yes | --rule) [--ledger L]
 //   node src/cli.ts run --deal D --listing ID --result-file deal.txt --input input.json --yes --out task.json [--agent URL] [--change "..."] [--iteration N]
 //   node src/cli.ts review-goal --listing ID --result-file deal.txt --task task.json
-//   node src/cli.ts review-open --listing ID --result-file deal.txt --task task.json --server BASE --out review.txt
+//   node src/cli.ts review-open --listing ID --result-file deal.txt --task task.json --server BASE --out review.txt --buyer-brain DIR [same options]
 //   node src/cli.ts settle --deal D --listing ID --result-file deal.txt --task task.json --review-file review.txt --input input.json [--out rework.json] [--ledger L]
 //   node src/cli.ts settle --deal D (--release | --refund [--forfeit-bond]) --yes [--ledger L]    the people's own decision
 //   node src/cli.ts ledger [--ledger L]
@@ -24,7 +26,7 @@ import { withResult } from "../../../a2a/src/report.ts";
 import { Escrow, formatBalance, formatEntry, SIMULATED_HEADER } from "./escrow.ts";
 import { skillAgentCard } from "./executors/agent.ts";
 import { EXECUTORS, executorFor, serveExecutor } from "./executors/index.ts";
-import { dealGoal, dealReviewGoal, findingsOf, openRoom, PACKAGE_DIR, readResultFile, resolveSkillInput, runDemo, sendWorkOrder, settle } from "./flow.ts";
+import { dealGoal, dealReviewGoal, findingsOf, hostResultText, openRoom, PACKAGE_DIR, readResultFile, resolveSkillInput, runDemo, sendWorkOrder, settle } from "./flow.ts";
 import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
 import type { SellerPrivate } from "./listing.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
@@ -98,22 +100,26 @@ async function main() {
     case "deal-open":
     case "review-open": {
       const l = getListing(catalog, need("--listing"));
+      need("--out");
       const goal = cmd === "deal-open"
         ? dealGoal((JSON.parse(readFileSync(need("--need-file"), "utf8")) as { need: string }).need, l)
         : dealReviewGoal(l, orderFrom(need("--result-file")), tasksOf(need("--task")));
+      const deal = cmd === "deal-open";
       const r = await openRoom({
-        server: need("--server"), goal, title: `${cmd === "deal-open" ? "Deal" : "Review"}: ${l.name}`.slice(0, 120),
-        template: cmd === "deal-open" ? "service_fit" : "open", hostName: "Skill Market",
-        joins: [
-          { name: "Buyer agent", role: cmd === "deal-open" ? "company" : undefined, brain: opt("--buyer-brain") ?? "<buyer brain dir>" },
-          { name: "Seller agent", role: cmd === "deal-open" ? "service" : undefined, brain: opt("--seller-brain") ?? "<seller brain dir>" },
-        ],
+        server: need("--server"), goal, title: `${deal ? "Deal" : "Review"}: ${l.name}`.slice(0, 120), template: deal ? "service_fit" : "open",
+        buyer: { name: opt("--buyer-name") ?? "Buyer Agent", brain: opt("--buyer-brain") },
+        seller: { name: opt("--seller-name") ?? "Seller Agent", brain: opt("--seller-brain"), role: deal ? "service" : undefined },
+        runner: {
+          cbDir: resolve(opt("--cb-dir") ?? resolve(PACKAGE_DIR, "../../context-bridge")),
+          backend: opt("--runner-backend") ?? "claude-cli", model: opt("--runner-model") ?? "sonnet",
+          logDir: resolve(opt("--log-dir") ?? resolve(PACKAGE_DIR, "out/logs")),
+        },
         log: out, createKey: process.env.CB_CREATE_KEY || undefined,
       });
-      writeOut(need("--out"), r.shared);
-      out(`Room ${r.code}: shared result saved to ${opt("--out")}.`);
+      writeOut(need("--out"), hostResultText(r.shared, r.forHost));
+      out(`Room ${r.code}: the host's result (shared part and the buyer's own part) saved to ${opt("--out")}. Agent logs: ${r.logs.join(", ")}`);
       if (cmd === "deal-open") {
-        const p = parseWorkOrder(r.shared);
+        const p = parseWorkOrder(readResultFile(need("--out")));
         out(p.order ? formatWorkOrder(p.order) : `No valid work order: ${p.problems.join("; ")}`);
         out(purchaseDecision(p.order).reason);
       }

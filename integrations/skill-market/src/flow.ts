@@ -11,7 +11,8 @@
 // the room server the caller names.
 
 import { randomUUID } from "node:crypto";
-import { readFileSync } from "node:fs";
+import type { ChildProcess } from "node:child_process";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { STATE } from "../../../a2a/src/a2a.ts";
@@ -27,7 +28,7 @@ import type { Entry } from "./escrow.ts";
 import { serveExecutor } from "./executors/index.ts";
 import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
 import type { Catalog, Listing, SellerPrivate } from "./listing.ts";
-import { RoomsHost } from "./rooms_client.ts";
+import { nameProblem, RoomsHost, spawnLogged } from "./rooms_client.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
 import type { WorkOrder } from "./work_order.ts";
 
@@ -66,25 +67,93 @@ export function readResultFile(path: string): string {
   return raw;
 }
 
-export type JoinLine = { who: string; command: string };
-/** Live: create the room as host, print how the two agents join, start when both are in, wait for the result. */
+/** Where the two headless agents run when the integration starts them itself (`cb join`, context-bridge folder). */
+export type RunnerOptions = { cbDir: string; backend: string; model: string; logDir: string; command?: string[] };
+export type Side = { name: string; brain?: string };
+export const HOST_TOKEN_ENV = "CB_SEAT_TOKEN";
+
+const q = (s: string) => (/^[\w@%+=:,./-]+$/.test(s) ? s : `"${s.replace(/(["\\$`])/g, "\\$1")}"`);
+
+/**
+ * The host's saved result: the shared part, then the host's own part. A fenced block (work-order, review-verdict) that
+ * the shared part already holds is left out of the host's part, so the saved text holds each block once and the
+ * parsers (exactly one block) keep working.
+ */
+export function hostResultText(shared: string, forHost: string): string {
+  const own = forHost.replace(/```[a-z-]*\n[\s\S]*?\n```/g, (b) => (shared.includes(b) ? "(block as in the shared part above)" : b)).trim();
+  if (!own || own === shared.trim()) return shared;
+  return `${shared.trim()}\n\n--- for the buyer (host seat) only ---\n${own}\n`;
+}
+
+/**
+ * Live: THE BUYER'S SIDE opens the room. The buyer is the host seat (first role: company in a service_fit room); the
+ * seller's agent joins as a guest (role service in the deal room, no role in the review room). The buyer's own headless
+ * agent answers on the host seat: started here as a child process (`cb join --seat-token-env`), the host token only in
+ * that child's environment. The seller's agent is started too when its brain is given (a one-machine demo); otherwise
+ * its join command is printed. The room is started here when both seats are in and the mediator is ready. Returns the
+ * host's result.
+ */
 export async function openRoom(p: {
-  server: string; title: string; goal: string; template: "service_fit" | "open"; hostName: string;
-  joins: { name: string; role?: string; brain: string }[]; log: (s: string) => void; createKey?: string; timeoutMs?: number;
-}): Promise<{ code: string; shared: string; forHost: string }> {
+  server: string; title: string; goal: string; template: "service_fit" | "open";
+  buyer: Side; seller: Side & { role?: string }; runner: RunnerOptions;
+  log: (s: string) => void; createKey?: string; timeoutMs?: number; pollMs?: number;
+}): Promise<{ code: string; shared: string; forHost: string; logs: string[] }> {
+  for (const n of [p.buyer.name, p.seller.name]) {
+    const bad = nameProblem(n);
+    if (bad) throw new Error(bad);
+  }
+  if (p.buyer.name.toLowerCase() === p.seller.name.toLowerCase()) throw new Error("The buyer's and the seller's agent need different names.");
+  if (!p.buyer.brain) {
+    throw new Error("The buyer's agent answers on the host seat, whose token never leaves this process: give --buyer-brain DIR so it is started here.");
+  }
+  const cmd = p.runner.command ?? ["uv", "run", "cb", "join"];
+  const abs = (d: string) => resolve(d);
+  mkdirSync(p.runner.logDir, { recursive: true });
   const host = new RoomsHost(p.server);
-  const room = await host.createRoom({ title: p.title, goal: p.goal, template: p.template, hostName: p.hostName, createKey: p.createKey });
-  p.log(`Room ${room.code} created (${p.template}). Join link: ${room.join_url ?? "-"}`);
-  p.log("Each agent joins from its own machine (the host seat stays here, in memory):");
-  for (const j of p.joins) p.log(`  cb join ${room.code} --server ${host.base} --brain ${j.brain} --name "${j.name}"${j.role ? ` --role ${j.role}` : ""}`);
-  let last = "";
-  const onStatus = (s: { state: string; participants: number; progress: number; mediator_ready: boolean }) => {
-    const line = `  status: ${s.state}, ${s.participants} seats, mediator ${s.mediator_ready ? "ready" : "not ready"}, progress ${Math.round(s.progress * 100)}%`;
-    if (line !== last) p.log((last = line));
+  const room = await host.createRoom({ title: p.title, goal: p.goal, template: p.template, hostName: p.buyer.name, createKey: p.createKey });
+  p.log(`Room ${room.code} created by the buyer's side (${p.template}); host seat: ${p.buyer.name}. Join link: ${room.join_url ?? "-"}`);
+  const common = ["--server", host.base, "--backend", p.runner.backend, "--model", p.runner.model];
+  const goalFile = resolve(p.runner.logDir, `${room.code}-goal.txt`);
+  writeFileSync(goalFile, p.goal + "\n");
+  const buyerArgs = [...cmd.slice(1), room.code, "--brain", abs(p.buyer.brain), "--name", p.buyer.name, "--seat-token-env", HOST_TOKEN_ENV, "--goal-file", goalFile, ...common];
+  const sellerArgs = [...cmd.slice(1), room.code, "--brain", abs(p.seller.brain ?? "<seller brain dir>"), "--name", p.seller.name, ...(p.seller.role ? ["--role", p.seller.role] : []), ...common];
+  const children: { who: string; child: ChildProcess; log: string; exit: number | null }[] = [];
+  const watch = (who: string, child: ChildProcess, log: string) => {
+    const c = { who, child, log, exit: null as number | null };
+    child.on("exit", (code) => (c.exit = code ?? 1));
+    child.on("error", () => (c.exit = 127));
+    children.push(c);
   };
-  await host.startWhenJoined(1 + p.joins.length, { onStatus, timeoutMs: p.timeoutMs });
-  const r = await host.waitForResult({ onStatus, timeoutMs: p.timeoutMs });
-  return { code: room.code, shared: r.result?.shared ?? "", forHost: r.result?.for_you ?? "" };
+  const stopAll = () => children.forEach((c) => c.exit === null && c.child.kill("SIGINT"));
+  try {
+    const buyerLog = resolve(p.runner.logDir, `${room.code}-buyer.log`);
+    watch("buyer", host.spawnWithSeat(cmd[0], buyerArgs, { cwd: p.runner.cbDir, envName: HOST_TOKEN_ENV, logFile: buyerLog }), buyerLog);
+    p.log(`Buyer's agent started on the host seat (log ${buyerLog}).`);
+    if (p.seller.brain) {
+      const sellerLog = resolve(p.runner.logDir, `${room.code}-seller.log`);
+      watch("seller", spawnLogged(cmd[0], sellerArgs, { cwd: p.runner.cbDir, logFile: sellerLog }), sellerLog);
+      p.log(`Seller's agent started as a guest${p.seller.role ? ` (role ${p.seller.role})` : ""} (log ${sellerLog}).`);
+    } else {
+      p.log("The seller's agent joins from its own machine (in the context-bridge folder):");
+      p.log(`  ${[cmd[0], ...sellerArgs].map(q).join(" ")}`);
+    }
+    let last = "";
+    const onStatus = (s: { state: string; participants: number; progress: number; mediator_ready: boolean }) => {
+      const failed = children.find((c) => c.exit !== null && c.exit !== 0);
+      if (failed) throw new Error(`The ${failed.who}'s agent stopped (exit ${failed.exit}); see ${failed.log}`);
+      const line = `  status: ${s.state}, ${s.participants} seats, mediator ${s.mediator_ready ? "ready" : "not ready"}, progress ${Math.round(s.progress * 100)}%`;
+      if (line !== last) p.log((last = line));
+    };
+    await host.startWhenJoined(2, { onStatus, timeoutMs: p.timeoutMs, pollMs: p.pollMs });
+    const r = await host.waitForResult({ onStatus, timeoutMs: p.timeoutMs, pollMs: p.pollMs });
+    // the agents leave by themselves once the room is closed; give them a moment, then stop the ones still running
+    const until = Date.now() + 60_000;
+    while (children.some((c) => c.exit === null) && Date.now() < until) await new Promise((res) => setTimeout(res, 200));
+    return { code: room.code, shared: r.result?.shared ?? "", forHost: r.result?.for_you ?? "", logs: children.map((c) => c.log) };
+  } finally {
+    stopAll();
+    for (const c of children) if (host.scrubFile(c.log)) p.log(`Note: the host token was found in ${c.log} and removed.`);
+  }
 }
 
 // ---------- step 4: execution ----------
