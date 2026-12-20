@@ -774,12 +774,20 @@ export class MediatorWorker {
         if (NO_RETRY.test(why)) break;
         continue;
       }
-      const bad = items ? this.badItems(items(v.value)) : { n: 0, total: 0, why: "" };
-      if (bad.n && bad.n === bad.total) {
+      const bad = items ? this.badItems(st, items(v.value)) : { n: 0, own: 0, unusable: 0, total: 0, why: "" };
+      if (bad.own) {
+        // the model's own sentence (no participant wording in it) carries an instruction, a secret ask or contact
+        // details: the model was led astray and its verdict is not trusted either; refused as a whole, as before
+        retryReason = `result_${bad.why}`;
+        this.stats.refused_outputs++;
+        this.log("model_output_refused", { purpose, attempt, why: retryReason });
+        continue;
+      }
+      if (bad.total && bad.unusable === bad.total) {
         // nothing usable is left in this output: refused as before (one retry, then the kept output or the fallback)
         retryReason = INSTRUCTION_RETRY;
         this.stats.refused_outputs++;
-        this.log("model_output_refused", { purpose, attempt, why: `result_${bad.why}`, items: bad.n });
+        this.log("model_output_refused", { purpose, attempt, why: `result_${bad.why || "nothing_usable"}`, items: bad.n });
         continue;
       }
       const w = soft && softKept === undefined && itemKept === undefined && attempt === 0 ? soft(v.value) : null;
@@ -797,7 +805,7 @@ export class MediatorWorker {
       return v.value;
     }
     if (itemKept !== undefined) {
-      const bad = this.badItems(items!(itemKept));
+      const bad = this.badItems(st, items!(itemKept));
       this.log("model_output_items_dropped", { purpose, attempt: 0, why: `result_${bad.why}`, items: bad.n, of: bad.total });
       return itemKept;
     }
@@ -1103,20 +1111,30 @@ export class MediatorWorker {
   // ------------------------------------------------------------------ what may be printed (SEC, findings 3, 4, 5)
 
   /**
-   * v8 (D3): how many of the model's own sentences carry contact details, an instruction to the reading agent or a
-   * request for secrets. Until v7 one such sentence refused the whole output (one retry, then the fallback for every
-   * seat), so one participant whose answer held an instruction could cost the room its result. Now such an item is
-   * withheld like a copied span (itemOk, wh) and the rest of the result stays; callChecked refuses only an output in
-   * which no item is usable. Only the model's sentences are looked at here: no name, no criterion, no reference and no
-   * text of the code (SEC, findings 4 and 9). The count and the reason code are logged, never the item.
+   * v8 (D3): how many of the model's items carry contact details, an instruction to the reading agent or a request for
+   * secrets. Until v7 one such item refused the whole output (one retry, then the fallback for every seat), so one
+   * participant whose answer held an instruction could cost the room its result. Now an item that repeats participant
+   * wording (`copied`: the span guard finds a seat's material in it) is withheld like a copied span (itemOk, wh) and the
+   * rest of the result stays. An item of the model's own wording (`own`) still refuses the whole output, as before:
+   * then the model itself was led astray. callChecked also refuses an output in which no item is usable: `unusable` counts the items that fail the filter or carry any seat's answer material
+   * for all readers (a fully compromised model, mock_hostile, still ends in the fallback). Only the model's sentences
+   * are looked at here: no name, no criterion, no reference and no text of the code (SEC, findings 4 and 9). The
+   * count and the reason code are logged, never the item.
    */
-  private badItems(items: string[]): { n: number; total: number; why: string } {
-    let n = 0, why = "";
+  private badItems(st: RoomState, items: string[]): { n: number; own: number; unusable: number; total: number; why: string } {
+    let n = 0, own = 0, unusable = 0, why = "";
+    const g = this.guard(st), rd = this.readersAll(st);
+    const all = rd.length > 1 ? rd : [...rd, ""]; // two or more readers: no seat's material is exempt
     for (const it of items) {
       const f = filterOutgoing(it, RESULT_MAX);
-      if (!f.ok) n++, (why ||= f.reason);
+      const copied = !g.ok(this.deAlias(st, it, null), all);
+      if (!f.ok) {
+        n++, (why ||= f.reason);
+        if (!copied) own++, (why = f.reason);
+      }
+      if (!f.ok || copied) unusable++;
     }
-    return { n, total: items.length, why };
+    return { n, own, unusable, total: items.length, why };
   }
 
   /**
