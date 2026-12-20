@@ -14,6 +14,8 @@ import { AnthropicBackend, DEFAULT_MODEL_MAP, KEY_ENV, parseModelMap, UsageMeter
 import { RunLog } from "./backends/runlog.ts";
 import { schemaHint } from "./prompts.ts";
 import { LogFile } from "./logfile.ts";
+import { type GuardProfile, parseGuardProfile, profileLabel, profileTable } from "./guards.ts";
+import { TranscriptWriter } from "./transcript.ts";
 
 export type CliOptions = {
   server: string;
@@ -48,6 +50,12 @@ export type CliOptions = {
   usageFile?: string;
   /** --runs-file <path>: where the per-call run log is appended (default rooms/runs.jsonl). */
   runsFile?: string;
+  /** v11: --guard strict|shadow|open plus --guards name=on|shadow|off,... (guards.ts). Default strict. */
+  guards: GuardProfile;
+  /** v11 (testing phase): --transcript-dir DIR: one plaintext JSONL file per room. Off by default. */
+  transcriptDir?: string;
+  /** v11: --transcript-summaries: a summary of at most 20 words per question and answer in the transcript. */
+  transcriptSummaries: boolean;
 };
 
 /** Default of --max-usd: the owner's budget is about 15 USD; new rooms stop at 12, every request at 12 x 1.25 = 15. */
@@ -60,8 +68,9 @@ export function parseArgs(argv: string[]): CliOptions {
   const o: CliOptions = {
     server: "http://127.0.0.1:8787", backend: "mock", followupRounds: 2, questionsMax: 8, roundWaitS: 180, sealWaitS: 90,
     consentWaitS: 300, topK: 5, once: false, local: false, maxCalls: 20, totalCalls: 0, modelMap: { ...DEFAULT_MODEL_MAP },
-    maxUsd: DEFAULT_MAX_USD,
+    maxUsd: DEFAULT_MAX_USD, guards: parseGuardProfile("strict"), transcriptSummaries: false,
   };
+  let guardName = "strict", guardOverrides = "";
   const path = (name: string, p: string | undefined) => {
     if (!p || p.startsWith("--")) throw new Error(`${name} needs a path`);
     return p;
@@ -109,6 +118,10 @@ export function parseArgs(argv: string[]): CliOptions {
       }
       case "--usage-file": o.usageFile = path(a, v()); break;
       case "--runs-file": o.runsFile = path(a, v()); break;
+      case "--guard": guardName = v() ?? ""; break;
+      case "--guards": guardOverrides = v() ?? ""; break;
+      case "--transcript-dir": o.transcriptDir = path(a, v()); break;
+      case "--transcript-summaries": o.transcriptSummaries = true; break;
       case "--key":
         throw new Error("The mediator key is never an argument: use env ROOMS_MEDIATOR_KEY, --key-file or --local.");
       case "--": break;
@@ -116,6 +129,8 @@ export function parseArgs(argv: string[]): CliOptions {
         throw new Error(`Unknown argument ${a.startsWith("--") ? a : "(value)"}`);
     }
   }
+  o.guards = parseGuardProfile(guardName, guardOverrides);
+  if (o.transcriptSummaries && !o.transcriptDir) throw new Error("--transcript-summaries needs --transcript-dir");
   const host = new URL(o.server).hostname;
   if (o.local && host !== "127.0.0.1" && host !== "localhost") throw new Error("--local works only with a 127.0.0.1 server");
   return o;
@@ -135,6 +150,7 @@ export function workerOptions(o: CliOptions, file?: LogFile, allowRoom?: (code: 
     log: logSink(file), ...(allowRoom ? { allowRoom } : {}),
     roundsMax: 1 + o.followupRounds, questionsMax: o.questionsMax, roundWaitMs: o.roundWaitS * 1000, sealWaitMs: o.sealWaitS * 1000,
     consentWaitMs: o.consentWaitS * 1000, topK: o.topK, ...(o.roomCalls !== undefined ? { roomCallsMax: o.roomCalls } : {}),
+    guards: o.guards, ...(o.transcriptDir ? { transcript: new TranscriptWriter(o.transcriptDir), summaries: o.transcriptSummaries } : {}),
   };
 }
 
@@ -210,7 +226,9 @@ async function main() {
   const worker = new MediatorWorker(new MediatorApi(o.server, key), backend, workerOptions(o, file, allowRoom));
   const ac = new AbortController();
   Deno.addSignalListener("SIGINT", () => ac.abort());
-  log({ event: "mediator_start", server: o.server, backend: o.backend, follow_up_rounds: o.followupRounds, once: o.once, room_calls: o.roomCalls ?? `${ROOM_CALLS_BASE} + ${ROOM_CALLS_PER_SEAT} per seat`, total_calls: o.totalCalls || null, ...(apiKey ? { model_map: o.modelMap, max_usd: o.maxUsd, hard_usd: o.maxUsd * HARD_FACTOR, usage_file: !!o.usageFile } : {}) });
+  console.error(profileTable(o.guards));
+  if (o.transcriptDir) console.error(`TRANSCRIPT ON: every participant's answers are written in plaintext to ${o.transcriptDir} (testing only; tell the testers).`);
+  log({ event: "mediator_start", guard_profile: profileLabel(o.guards), guards: o.guards.modes, transcript: !!o.transcriptDir, transcript_summaries: o.transcriptSummaries, server: o.server, backend: o.backend, follow_up_rounds: o.followupRounds, once: o.once, room_calls: o.roomCalls ?? `${ROOM_CALLS_BASE} + ${ROOM_CALLS_PER_SEAT} per seat`, total_calls: o.totalCalls || null, ...(apiKey ? { model_map: o.modelMap, max_usd: o.maxUsd, hard_usd: o.maxUsd * HARD_FACTOR, usage_file: !!o.usageFile } : {}) });
   if (o.once) {
     // Work until no room this worker holds is left open (after at least one room was seen).
     let seen = false;

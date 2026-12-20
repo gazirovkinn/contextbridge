@@ -153,6 +153,7 @@ export const SCHEMA_HINT: Record<string, string> = {
   open_conclude: `{"conclusions": [{"text": string<=200, "basis": "participants"|"goal"}] (<=6), "caveats": [string<=200] (<=4), ` +
     `"goal_disagreements": [string<=200] (<=3), ${STEPS}, ${BRIEF}, ${REVIEW_HINT}, ${FOLLOW}}`,
   rephrase: `{"rephrased": [string<=200] (exactly one per entry of untrusted_items, same order; "" to drop that line)}`,
+  summarize: `{"summaries": [string<=160] (exactly one per entry of untrusted_items, same order; at most 20 words each)}`,
 };
 
 export function schemaHint(purpose: string): string {

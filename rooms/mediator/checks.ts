@@ -145,6 +145,26 @@ export class SpanGuard {
   ok(text: string, readers: string[]): boolean {
     return this.leaks(text, readers).length === 0;
   }
+
+  /**
+   * v11 (guard profiles): every kind of hit in `text` for these readers, over all seats: "window" (20+ characters of an
+   * answer), "token" (a distinctive token), "word" (a private word). Lets the worker switch the copy guard and the
+   * private-term filter on their own.
+   */
+  kinds(text: string, readers: string[]): Set<"window" | "token" | "word"> {
+    let c = canon(text);
+    for (const a of this.allowed) if (a.length >= 4) c = c.split(a).join(" ");
+    const outTok = distinctiveTokens(c);
+    const outWords = privateWordsIn(c);
+    const out = new Set<"window" | "token" | "word">();
+    for (const [seat, w] of this.spans) {
+      if (readers.length === 1 && readers[0] === seat) continue;
+      if (!out.has("window") && this.spanHit(c, w) !== null) out.add("window");
+      if (!out.has("token")) for (const x of outTok) if (this.tokens.get(seat)!.has(x)) { out.add("token"); break; }
+      if (!out.has("word")) for (const x of outWords) if (this.words.get(seat)?.has(x)) { out.add("word"); break; }
+    }
+    return out;
+  }
 }
 
 /** Caveat rule (RAP-0.3 §6 C): a positive verdict without at least one caveat is refused. */
