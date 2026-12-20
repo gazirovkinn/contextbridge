@@ -1580,6 +1580,9 @@ export class MediatorWorker {
   private async sfFinal(st: RoomState): Promise<void> {
     const canAskMore = st.roundsDone < this.o.roundsMax && st.round !== 3;
     const deal = this.isDeal(st);
+    // v8 (L1): the goal-echo check of open rooms, for the reasons and first steps of service_fit.
+    const profileTexts = this.profileTexts(st);
+    const echo = (t: string) => isGoalEcho(t, st.snap.goal, profileTexts);
     const out = await this.callChecked<SfFit>(
       st,
       "sf_fit",
@@ -1592,7 +1595,7 @@ export class MediatorWorker {
         if (!caveatRuleOk([{ verdict: v.fit, caveats: v.caveats }])) return "caveat_rule";
         return this.followupCheck(st, v.followups);
       },
-      undefined,
+      (v) => ([...v.reasons, ...v.first_steps].some(echo) ? "goal_echo: a reason or first step restates the room goal; build them from the profiles" : null),
       (v) => [...(v.next_steps ?? []).flatMap((x) => x.steps), ...v.reasons, ...v.first_steps, ...v.open_questions, ...v.caveats],
     );
     if (!out) return await this.fallback(st);
@@ -1600,13 +1603,15 @@ export class MediatorWorker {
       st.roundsDone = 2;
       return await this.askDeep(st, this.followupMap(st, out.followups), 3);
     }
-    const dp = deal ? this.dealPlan(st, out) : undefined;
-    st.rec = freeze({ template: st.template, ...out, ...(dp ? { work_order: dp } : {}) });
+    const fit: SfFit = { ...out, reasons: out.reasons.filter((x) => !echo(x)), first_steps: out.first_steps.filter((x) => !echo(x)) };
+    this.echoDropped(st, out.reasons.length + out.first_steps.length - fit.reasons.length - fit.first_steps.length, "reason(s) or first step(s)");
+    const dp = deal ? this.dealPlan(st, fit) : undefined;
+    st.rec = freeze({ template: st.template, ...fit, ...(dp ? { work_order: dp } : {}) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
-    const aud = this.sfAudiences(st, out, c, dp);
+    const aud = this.sfAudiences(st, fit, c, dp);
     this.countWithheld(st, c);
-    if (!(await this.postResult(st, aud, this.sfAudiences(st, out, wc(st.code, true), dp)))) return;
+    if (!(await this.postResult(st, aud, this.sfAudiences(st, fit, wc(st.code, true), dp)))) return;
     await this.close(st, "completed");
   }
 
@@ -1658,6 +1663,21 @@ export class MediatorWorker {
    * without what is not included, or a service line that only restates the goal: undecided with one fixed open
    * question and price unknown; the reason code is logged (never the text).
    */
+  /** Every profile item of the respondents (the participant support of the goal-echo check, goal.ts). */
+  private profileTexts(st: RoomState): string[] {
+    return st.respondents.flatMap((id) => {
+      const p = st.profiles.get(id);
+      return p ? PROFILE_LISTS.flatMap((l) => p[l].map((i) => i.text)) : [];
+    });
+  }
+
+  /** v8 (L1): lines that only restated the goal were left out: one unnamed host note and one log event (count only). */
+  private echoDropped(st: RoomState, n: number, what: string) {
+    if (!n) return;
+    (st.hostNotes ??= []).push(`${n} ${what} only restated the room goal and were left out; the result keeps what the participants said.`);
+    this.log("goal_echo_dropped", { room: st.code, n });
+  }
+
   private dealPlan(st: RoomState, out: SfFit): DealPlan {
     const price = this.dealPrice(st);
     const fallback = (why: string): DealPlan => this.dealFallbackPlan(st, why);
@@ -1672,15 +1692,18 @@ export class MediatorWorker {
     if (sure && !v.deliverable.length) return fallback("no_deliverable");
     if (sure && !v.acceptance.length) return fallback("no_acceptance");
     if (v.fit === "partly" && !(v.not_included ?? []).length) return fallback("partly_without_not_included");
-    const profileTexts = st.respondents.flatMap((id) => {
-      const p = st.profiles.get(id);
-      return p ? PROFILE_LISTS.flatMap((l) => p[l].map((i) => i.text)) : [];
-    });
+    const profileTexts = this.profileTexts(st);
     if (isGoalEcho(v.service, st.snap.goal, profileTexts)) return fallback("goal_echo");
+    // v8 (L1): a work-order line that only restates the goal is left out (a required list left empty says so: dealBlock).
+    const keep = (xs: string[]) => xs.filter((x) => !isGoalEcho(x, st.snap.goal, profileTexts));
+    const inputs = (v.inputs_needed ?? []).filter((x) => !isGoalEcho(`${x.name}: ${x.why}`, st.snap.goal, profileTexts));
     const plan: DealPlan = {
-      fit: v.fit, service: v.service, inputs: v.inputs_needed ?? [], deliverable: v.deliverable, acceptance: v.acceptance,
-      notIncluded: v.not_included ?? [], open: v.open_questions ?? [], price,
+      fit: v.fit, service: v.service, inputs, deliverable: keep(v.deliverable), acceptance: keep(v.acceptance),
+      notIncluded: keep(v.not_included ?? []), open: keep(v.open_questions ?? []), price,
     };
+    const n = (v.inputs_needed ?? []).length - inputs.length + v.deliverable.length - plan.deliverable.length + v.acceptance.length -
+      plan.acceptance.length + (v.not_included ?? []).length - plan.notIncluded.length + (v.open_questions ?? []).length - plan.open.length;
+    this.echoDropped(st, n, "work-order line(s)");
     this.log("work_order", { room: st.code, fit: plan.fit, price, deliverable: plan.deliverable.length, acceptance: plan.acceptance.length });
     return plan;
   }
