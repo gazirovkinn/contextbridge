@@ -669,7 +669,9 @@ export class MediatorWorker {
         shareRefs: this.shareRefs(st, seat.seat_id),
       });
     }
-    return new SpanGuard(mats, [...PUBLIC_TEXTS, st.snap.goal, st.snap.title, ...st.publicTexts]);
+    // v8 (D2): the questions of the room with their seat, so a word asked of another seat is not a private word.
+    const questions = st.snap.questions.map((q) => ({ seatId: q.seat_id, text: st.qtext.get(q.id)?.text ?? st.keyText.get(q.key ?? "") ?? "" }));
+    return new SpanGuard(mats, [...PUBLIC_TEXTS, st.snap.goal, st.snap.title, ...st.publicTexts], questions);
   }
 
   private readersAll(st: RoomState): string[] {
