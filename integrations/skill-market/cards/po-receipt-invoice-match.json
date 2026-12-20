@@ -1,0 +1,43 @@
+{
+  "name": "PO, receipt and invoice match (skill-market executor, fictional seller)",
+  "description": "Matches a purchase order, a delivery receipt and invoices given as JSON: quantity, unit price and total mismatches, missing lines, duplicate invoice numbers, with a tolerance. Deterministic rules, no model. Never fetches a URL and never runs code from its input.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8812/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Ledgerline Ops (fictional)",
+    "url": "https://example.org/skill-market"
+  },
+  "version": "0.1.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "three_way_match",
+      "name": "PO, receipt and invoice match",
+      "description": "Matches a purchase order, a delivery receipt and invoices given as JSON: quantity, unit price and total mismatches, missing lines, duplicate invoice numbers, with a tolerance.",
+      "tags": [
+        "finance-ops",
+        "invoice",
+        "purchase-order",
+        "accounts-payable"
+      ],
+      "examples": [
+        "{ \"skill\": \"three_way_match\", \"input\": { \"purchase_order\": {...}, \"receipt\": {...}, \"invoices\": [...], \"tolerance_pct\": 1 } }"
+      ]
+    }
+  ]
+}

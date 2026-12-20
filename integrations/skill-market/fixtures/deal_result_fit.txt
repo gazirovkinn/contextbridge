@@ -1,0 +1,24 @@
+Deal room result: the contract risk scanner fits this buyer's need.
+
+```work-order
+fit: yes
+service: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.
+inputs_needed:
+- contract_text: the full contract as plain text with numbered clauses, because the skill reads only text
+- allowed_governing_law: the jurisdictions the buyer signs under, so that the governing law rule is checked
+deliverable:
+- a list of findings, each with rule, severity, clause number, line and a suggested edit
+- a check list of all seven rules, each marked found, not found or not checked
+acceptance:
+- every finding names a clause number and quotes the first words of the clause
+- each of the seven rules is reported as found, not found or not checked
+- every finding has a severity and a suggested edit
+- the governing law is checked against Austria and Germany
+not_included:
+- legal advice or a review by a lawyer
+- PDF or scanned contracts
+- negotiating with the vendor
+price: overlap
+open_questions:
+- whether a notice limit other than the skill's default of 90 days should apply
+```

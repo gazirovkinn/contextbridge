@@ -1,0 +1,43 @@
+{
+  "name": "Webhook payload normalizer (skill-market executor, fictional seller)",
+  "description": "Maps event payloads of three providers (payments, shipping, forms) to one documented event shape and reports unknown fields. Deterministic rules, no model. Never fetches a URL and never runs code from its input.",
+  "supportedInterfaces": [
+    {
+      "url": "http://127.0.0.1:8813/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Pipewright Labs (fictional)",
+    "url": "https://example.org/skill-market"
+  },
+  "version": "0.1.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "webhook_normalize",
+      "name": "Webhook payload normalizer",
+      "description": "Maps event payloads of three providers (payments, shipping, forms) to one documented event shape and reports unknown fields.",
+      "tags": [
+        "webhook",
+        "integration",
+        "normalize",
+        "events"
+      ],
+      "examples": [
+        "{ \"skill\": \"webhook_normalize\", \"input\": { \"events\": [ { \"id\": \"evt_1\", \"type\": \"charge.succeeded\", \"created\": 1766224800, \"data\": { \"object\": { \"id\": \"ch_1\", \"amount\": 1200, \"currency\": \"eur\" } } } ] } }"
+      ]
+    }
+  ]
+}

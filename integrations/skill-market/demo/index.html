@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill purchase through ContextBridge (fictional, simulated money)</title>
+<style>
+:root { --bg:#fbfaf7; --fg:#1d1d1b; --muted:#66645e; --line:#dedbd3; --card:#ffffff; --buyer:#2f5d8a; --seller:#7a4b1f; --med:#3d6b4a; --warn:#8a2f2f; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161614; --fg:#ecebe6; --muted:#a4a29a; --line:#34332f; --card:#1f1f1c; --buyer:#8db7e0; --seller:#e0b089; --med:#9cc9a8; --warn:#e39a9a; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { max-width:1180px; margin:0 auto; padding:28px 20px 60px; }
+h1 { font-size:22px; margin:0 0 6px; } h2 { font-size:17px; margin:34px 0 10px; } h3 { font-size:15px; margin:0 0 4px; }
+.note { color:var(--muted); margin:0 0 4px; }
+.sim { display:inline-block; border:1px solid var(--warn); color:var(--warn); padding:2px 8px; border-radius:4px; font-size:13px; margin:8px 0; }
+.cols { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; margin-top:8px; }
+.colhead { font-size:12px; letter-spacing:.06em; text-transform:uppercase; font-weight:600; }
+.b { color:var(--buyer); } .s { color:var(--seller); } .m { color:var(--med); }
+.step { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin:12px 0; }
+.summary { margin:2px 0 8px; }
+.side { border-top:2px solid var(--line); padding-top:6px; font-size:14px; }
+.side.b { border-color:var(--buyer); } .side.s { border-color:var(--seller); } .side.m { border-color:var(--med); }
+.side ul { margin:2px 0 6px; padding-left:18px; color:var(--fg); }
+.label { font-size:12px; color:var(--muted); }
+.hidden li { color:var(--muted); }
+.escrow { font-size:13px; color:var(--muted); margin-top:8px; font-variant-numeric:tabular-nums; }
+details { margin-top:8px; } summary { cursor:pointer; color:var(--muted); font-size:13px; }
+pre { white-space:pre-wrap; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:10px; font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace; overflow:auto; max-height:420px; }
+table { border-collapse:collapse; width:100%; font-size:13px; } td,th { border-bottom:1px solid var(--line); padding:4px 6px; text-align:left; vertical-align:top; }
+.sev-high { color:var(--warn); font-weight:600; }
+@media (max-width:760px) { .cols { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>A skill purchase between two agents, with a neutral mediator</h1>
+<p class="note">A buyer's agent needs a vendor contract checked. A seller offers a contract risk scanner. Neither side shows the other its price limit or its business details: a neutral mediator interviews both and writes one work order. Every company, contract and number is fictional.</p>
+<p class="sim" id="sim">Simulated money only.</p>
+<div class="cols" aria-hidden="true"><div class="colhead b">Buyer's agent</div><div class="colhead m">Mediator</div><div class="colhead s">Seller's skill</div></div>
+<div id="a"></div>
+<h2>Second path: the price limits do not overlap</h2>
+<p class="note">Same buyer, another need. The mediator finds that the buyer's maximum is below the seller's minimum. Nothing is held, nothing is paid, and neither side learned the other's number.</p>
+<div id="b"></div>
+<h2>Ledger (append-only, simulated)</h2>
+<div id="ledger"></div>
+<p class="note" id="err" hidden>Could not load trace.json. Open this page through a static server in this folder, for example <code>python3 -m http.server -d demo 8000</code>.</p>
+</main>
+<script>
+"use strict";
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const money = (c) => (c / 100).toFixed(2) + " SIM-USD";
+function list(items, cls) { const ul = el("ul", cls); for (const x of items || []) ul.appendChild(el("li", "", x)); return ul; }
+function side(name, cls, s) {
+  const d = el("div", "side " + cls);
+  d.appendChild(el("div", "colhead " + cls, name));
+  if (s.saw && s.saw.length) { d.appendChild(el("div", "label", "saw")); d.appendChild(list(s.saw)); }
+  if (s.did && s.did.length) { d.appendChild(el("div", "label", "did")); d.appendChild(list(s.did)); }
+  if (s.did_not_see && s.did_not_see.length) { d.appendChild(el("div", "label", "did not see")); d.appendChild(list(s.did_not_see, "hidden")); }
+  return d;
+}
+function pre(title, text) { const d = el("details"); d.appendChild(el("summary", "", title)); d.appendChild(el("pre", "", text)); return d; }
+function findingsTable(f) {
+  const t = el("table"); const h = el("tr");
+  for (const x of ["rule", "severity", "clause", "first words", "suggested edit"]) h.appendChild(el("th", "", x));
+  t.appendChild(h);
+  for (const x of f) { const r = el("tr"); r.appendChild(el("td", "", x.rule)); r.appendChild(el("td", "sev-" + x.severity, x.severity)); r.appendChild(el("td", "", x.clause)); r.appendChild(el("td", "", x.quote)); r.appendChild(el("td", "", x.suggested_edit)); t.appendChild(r); }
+  const d = el("details"); d.open = true; d.appendChild(el("summary", "", f.length + " findings")); d.appendChild(t); return d;
+}
+function detail(step) {
+  const d = step.detail; const box = el("div"); if (!d) return box;
+  if (d.kind === "match") box.appendChild(pre("Candidates", d.candidates.map((c) => c.id + " - " + c.name + ", " + c.price + ", score " + c.score + "\n  " + c.reason).join("\n")));
+  if (d.kind === "deal") {
+    if (d.goal) box.appendChild(pre("Deal room goal", d.goal));
+    if (d.work_order_text) { const w = pre("Work order (the only thing both sides receive)", d.work_order_text); w.open = true; box.appendChild(w); }
+    if (d.seller_brain_file) box.appendChild(pre("Seller's brain file, made from the listing (only the seller's agent reads it)", d.seller_brain_file));
+    if (d.buyer_brain_file) box.appendChild(pre("Buyer's brain file (only the buyer's agent reads it)", d.buyer_brain_file));
+    if (d.decision) box.appendChild(el("p", "note", d.decision));
+  }
+  if (d.kind === "findings") { box.appendChild(el("p", "note", d.task_text)); box.appendChild(findingsTable(d.findings)); if (d.rework) box.appendChild(pre("How the seller's skill read the change", JSON.stringify(d.rework, null, 2))); }
+  if (d.kind === "review" || d.kind === "settlement") {
+    box.appendChild(pre("Review room goal", d.goal));
+    const v = d.verdict; box.appendChild(pre("Review verdict", "verdict: " + (v.verdict || "none") + "\nreasons:\n" + v.reasons.map((r) => "- " + r).join("\n") + "\nrequested_changes:\n" + v.requested_changes.map((r) => "- " + r).join("\n")));
+    box.appendChild(el("p", "note", d.action));
+  }
+  return box;
+}
+function render(steps, into) {
+  for (const s of steps) {
+    const card = el("section", "step");
+    card.appendChild(el("h3", "", s.title));
+    card.appendChild(el("p", "summary", s.summary));
+    const cols = el("div", "cols");
+    cols.appendChild(side("Buyer's agent", "b", s.buyer)); cols.appendChild(side("Mediator", "m", s.mediator)); cols.appendChild(side("Seller's skill", "s", s.seller));
+    card.appendChild(cols);
+    card.appendChild(detail(s));
+    const e = s.escrow;
+    card.appendChild(el("div", "escrow", "Escrow after this step (simulated): held " + money(e.in_escrow_cents) + ", seller bond held " + money(e.bonds_held_cents) + ", paid to sellers " + money(e.paid_to_sellers_cents) + ", refunded " + money(e.refunded_to_buyers_cents)));
+    into.appendChild(card);
+  }
+}
+fetch("trace.json", { cache: "no-store" }).then((r) => r.json()).then((t) => {
+  document.getElementById("sim").textContent = t.simulated;
+  render(t.path_a, document.getElementById("a"));
+  render(t.path_b, document.getElementById("b"));
+  const lines = t.ledger.map((e) => "#" + String(e.seq).padStart(2, "0") + " " + e.at.slice(11, 19) + " " + e.kind.padEnd(14) + " " + (e.deal_id || "") + (e.amount_cents !== undefined ? " " + money(e.amount_cents) : "") + (e.note ? "  " + e.note : ""));
+  const d = pre(t.ledger.length + " lines", lines.join("\n")); d.open = true;
+  document.getElementById("ledger").appendChild(d);
+}).catch(() => { document.getElementById("err").hidden = false; });
+</script>
+</body>
+</html>

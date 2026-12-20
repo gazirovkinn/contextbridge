@@ -1,0 +1,10 @@
+{
+  "buyer": "brightwell-ops",
+  "company": "Brightwell Analytics (fictional)",
+  "need": "Check a SaaS vendor hosting contract for risky clauses before we sign it: auto renewal, liability cap, price changes, notice, data processing and governing law, with a suggested edit for each risk.",
+  "spending_rule": { "per_purchase_cents": 600, "per_month_cents": 2000 },
+  "skill_input": {
+    "contract_text_file": "fixtures/contract_saas_fictional.txt",
+    "allowed_governing_law": ["Austria", "Germany"]
+  }
+}

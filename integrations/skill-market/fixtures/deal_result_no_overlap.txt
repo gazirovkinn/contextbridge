@@ -1,0 +1,19 @@
+Deal room result: the skill fits, but the price limits of the two sides do not overlap.
+
+```work-order
+fit: yes
+service: Match one month of the buyer's purchase orders, receipts and invoices and report mismatches by line.
+inputs_needed:
+- purchase_order: each order as JSON with lines, sku, quantity and unit price
+- receipt: each delivery receipt as JSON
+- invoices: the invoices of the month as JSON
+deliverable:
+- a list of issues by line with check, severity and detail
+acceptance:
+- duplicate invoice numbers are reported
+- quantity and unit price mismatches are reported per line
+not_included:
+- posting corrections to an accounting system
+price: no_overlap
+open_questions:
+```

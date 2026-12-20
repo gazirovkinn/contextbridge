@@ -1,0 +1,15 @@
+{
+  "name": "contextbridge-skill-market",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ContextBridge as the communication layer of a skill marketplace: deal room, work order, simulated escrow, A2A execution, business review, settlement. All money is simulated.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "demo": "node src/cli.ts demo --yes",
+    "cards": "node src/cli.ts cards"
+  }
+}

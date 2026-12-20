@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "note": "A fictional catalog. Sellers, prices and bonds are invented. All amounts are simulated SIM-USD units.",
+  "listings": [
+    {
+      "id": "contract-risk-scanner",
+      "name": "Contract risk scanner",
+      "seller": "Northfold Clause Tools (fictional)",
+      "category": "legal",
+      "description": "Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each.",
+      "skill_id": "contract_risk_scan",
+      "tags": ["contract", "legal", "risk", "saas"],
+      "keywords": ["risky clauses", "auto renewal", "liability cap", "governing law", "vendor contract"],
+      "inputs": [
+        { "name": "contract_text", "type": "text", "required": true, "description": "The full contract as plain text with numbered clauses, up to 100 KB." },
+        { "name": "allowed_governing_law", "type": "string_list", "required": false, "description": "Jurisdictions the buyer accepts as governing law; without it that rule is not checked." },
+        { "name": "max_notice_days", "type": "number", "required": false, "description": "The longest termination notice in days the buyer accepts; 90 when not given." }
+      ],
+      "returns": [
+        "A list of findings, each with rule, severity, clause number, line, first words of the clause, why it is risky and a suggested edit.",
+        "A check list of all seven rules, each marked found, not found or not checked."
+      ],
+      "limits": [
+        "Plain text only: no PDF, no scanned images, no tables.",
+        "Seven fixed rules only; it is not legal advice and does not replace a lawyer.",
+        "English contract wording only."
+      ],
+      "price": { "amount_cents": 400, "currency": "SIM-USD" },
+      "seller_bond": { "amount_cents": 200, "currency": "SIM-USD" },
+      "typical_run_seconds": 3,
+      "agent_card": "integrations/skill-market/cards/contract-risk-scanner.json"
+    },
+    {
+      "id": "po-receipt-invoice-match",
+      "name": "PO, receipt and invoice match",
+      "seller": "Ledgerline Ops (fictional)",
+      "category": "finance-ops",
+      "description": "Matches a purchase order, a delivery receipt and invoices given as JSON and reports quantity, unit price and total mismatches, missing lines and duplicate invoice numbers.",
+      "skill_id": "three_way_match",
+      "tags": ["finance-ops", "invoice", "purchase-order", "accounts-payable"],
+      "keywords": ["three way match", "duplicate invoice", "invoice mismatch", "purchase order", "delivery receipt"],
+      "inputs": [
+        { "name": "purchase_order", "type": "json", "required": true, "description": "The order: number and lines with sku, qty and unit_price." },
+        { "name": "receipt", "type": "json", "required": true, "description": "The delivery receipt: number, po_number and lines with sku and qty." },
+        { "name": "invoices", "type": "json", "required": true, "description": "One to twenty invoices: number, po_number, lines and total." },
+        { "name": "tolerance_pct", "type": "number", "required": false, "description": "Allowed unit price difference in percent of the order price; 0 when not given." }
+      ],
+      "returns": ["A list of issues by line with check, severity, document and detail, and whether the set matches."],
+      "limits": ["JSON input only, up to 200 lines per document.", "It does not read scanned invoices and does not post anything to an accounting system."],
+      "price": { "amount_cents": 250, "currency": "SIM-USD" },
+      "seller_bond": { "amount_cents": 150, "currency": "SIM-USD" },
+      "typical_run_seconds": 2,
+      "agent_card": "integrations/skill-market/cards/po-receipt-invoice-match.json"
+    },
+    {
+      "id": "webhook-normalizer",
+      "name": "Webhook payload normalizer",
+      "seller": "Pipewright Labs (fictional)",
+      "category": "integration",
+      "description": "Maps webhook event payloads of three providers for payments, shipping and forms to one documented event shape and reports unknown fields.",
+      "skill_id": "webhook_normalize",
+      "tags": ["webhook", "integration", "normalize", "events"],
+      "keywords": ["webhook payloads", "event shape", "unknown fields", "payload normalizer"],
+      "inputs": [
+        { "name": "events", "type": "json", "required": true, "description": "One to fifty event payloads as JSON objects." },
+        { "name": "provider", "type": "text", "required": false, "description": "alderpay, quillship or formbarn; detected from the shape when not given." }
+      ],
+      "returns": ["Every event in one shape: event_id, provider, type, occurred_at, subject_id, amount, currency, unknown fields."],
+      "limits": ["Three known providers only.", "It never calls a webhook URL and never stores the events."],
+      "price": { "amount_cents": 100, "currency": "SIM-USD" },
+      "seller_bond": { "amount_cents": 50, "currency": "SIM-USD" },
+      "typical_run_seconds": 1,
+      "agent_card": "integrations/skill-market/cards/webhook-normalizer.json"
+    }
+  ]
+}
