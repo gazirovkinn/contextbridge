@@ -59,6 +59,13 @@ def test_service_scenario_runs_without_integration_sibling(isolated_copy):
     assert "These numbers are not a measurement" in svc["request"]["summary"].split(".")[0] + "."
 
 
+# `cb demo` replays the kept live run runs/demo-live-mira-jonas; the public repository leaves saved runs out on purpose
+KEPT_LIVE_RUN = PROJECT / "runs" / "demo-live-mira-jonas" / "result.json"
+
+
+@pytest.mark.skipif(not KEPT_LIVE_RUN.exists(),
+                    reason="saved run absent: runs/demo-live-mira-jonas/result.json (the public repository leaves "
+                           "saved runs out on purpose; this test needs a checkout that has runs/)")
 def test_cb_demo_default_touches_no_tracked_file_and_record_lists_them(isolated_copy):
     dst = isolated_copy
     before = _tracked_hashes(dst)

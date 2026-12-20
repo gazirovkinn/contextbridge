@@ -8,6 +8,11 @@
 Code, not the model, decides in `ask`: a quote survives only if it is a verbatim span of the text behind its ref
 (after whitespace normalisation) and the ref was retrieved for this question; no surviving evidence -> unknown.
 `confidence` is computed from the surviving evidence (formula in `confidence_of`), never taken from the model.
+
+`ask(question, goal=...)`: a room's goal (text written by another party) is context only. It adds a few retrieved
+excerpts (GOAL_ROWS) and is shown to the model as data so a question like "what is relevant to the goal of this
+room?" has something to search with. It is never an instruction and never evidence: evidence is still a verbatim
+quote of a retrieved excerpt of the owner's own data.
 """
 from __future__ import annotations
 
@@ -31,6 +36,7 @@ MIN_QUOTE_CHARS = 12
 MAX_EVIDENCE = 4
 CHUNK_CHARS_IN_PROMPT = 1500
 CARD_MAX_ITEMS = 12
+GOAL_ROWS = 4                 # extra excerpts retrieved by the room goal, after the question's own
 UNKNOWN_ANSWER = "The owner's data does not show this."
 TEMPLATES = ("teammate_match", "shortlist", "service_fit", "open")
 TEMPLATE_QUERIES = {
@@ -114,11 +120,14 @@ class Brain(Store):
         with self._lock:
             return self.conn.execute(sql, (SOURCE, *ids, *ids, self.MAX_ROUTED)).fetchall()
 
-    def ask(self, question: str, *, k: int = 8) -> dict:
+    def ask(self, question: str, *, k: int = 8, goal: str | None = None) -> dict:
+        """Answer one question from the owner's data. `goal` (optional): the room's goal, context only (see the
+        module docstring): it adds up to GOAL_ROWS retrieved excerpts and is passed to the model as data."""
         if not isinstance(question, str) or not question.strip():
             raise ValueError("question must be a non-empty string")
         if len(question) > MAX_QUESTION_CHARS:
             raise ValueError(f"question longer than {MAX_QUESTION_CHARS} characters")
+        goal = _clip(goal.strip(), MAX_GOAL_CHARS) if isinstance(goal, str) and goal.strip() else None
         k = max(1, min(int(k), 20))
         flags = sorted({h["kind"] for h in scan(question)})
         routed = self._interview_rows(question)
@@ -127,16 +136,29 @@ class Brain(Store):
             if r["ref"] not in seen and len(rows) < k:
                 seen.add(r["ref"])
                 rows.append(r)
+        by_goal = []
+        if goal:                                               # then a few excerpts that match the room's goal
+            for r in self._search_rows(goal, k):
+                if r["ref"] not in seen and len(by_goal) < GOAL_ROWS:
+                    seen.add(r["ref"])
+                    by_goal.append(r)
+            rows.extend(by_goal)
         engine = getattr(self.backend, "name", "unknown")
         model = getattr(self.backend, "model", None)
         basis = {"engine": engine, "model": model, "retrieved": [r["ref"] for r in rows],
                  "routed": [r["ref"] for r in routed], "flags": flags, "model_called": False, "dropped_evidence": 0}
+        if goal:
+            basis["goal_given"] = True
+            basis["goal_retrieved"] = [r["ref"] for r in by_goal]
+            basis["goal_flags"] = sorted({h["kind"] for h in scan(goal)})
         if not rows:
             return {"answer": UNKNOWN_ANSWER, "evidence": [], "confidence": 0.0, "unknown": True, "basis": basis}
         chunks = [{"ref": r["ref"], "title": r["title"], "kind": r["kind"], "source": r["source"], "date": r["date"],
                    "text": r["text"][:CHUNK_CHARS_IN_PROMPT]} for r in rows]
         ctx = {"task": "brain_answer", "question": question, "owner": self._owner_ctx(), "chunks": chunks,
                "limits": {"answer_chars": MAX_ANSWER_CHARS, "quote_chars": MAX_QUOTE_CHARS}}
+        if goal:
+            ctx["room_goal"] = goal       # data written by another party: context for the question, never evidence
         res = self.backend.complete(system=llm.ASK_SYSTEM, prompt=make_prompt(ctx, llm.ASK_INSTRUCTIONS),
                                     purpose="brain_ask", json_mode=True)
         basis["model_called"] = True

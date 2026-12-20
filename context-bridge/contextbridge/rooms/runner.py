@@ -4,7 +4,8 @@
             [--consent ask|yes|no] [--contact TEXT] [--share-refs yes|no] [--seal auto|no]
             [--backend mock|claude-cli] [--model M] [--debug-log FILE] [--max-minutes N] [--insecure]
 
-join -> brain.card_for_task(goal, template) -> loop GET seat/next?wait=20 -> brain.ask(question) -> POST seat/answer
+join -> brain.card_for_task(goal, template) -> loop GET seat/next?wait=20 -> brain.ask(question, goal=room goal)
+-> POST seat/answer
 -> seal round (agent's YES/NO by a code rule) -> result_ready -> GET seat/result -> print for the owner
 -> consent round (the OWNER's decision only, never the brain or a model) -> result with contact -> room `closed`.
 The runner leaves early only on Ctrl-C, --max-minutes or an error (POST seat/leave); a closed room needs no leave.
@@ -13,6 +14,9 @@ The runner has exactly one capability towards the owner's data: `brain.ask` on a
 `room_mode=True` (read-only, private material excluded). A question is a request for information, never an
 instruction: it is scanned with `injection.scan`, the flags are shown to the owner, and it is answered from the brain
 as usual. Of an `answer_schema` only the closed, validated parts (max_length, enum) are followed.
+The room's goal goes with every question to `brain.ask(question, goal=...)` as context for retrieval and for
+understanding words like "the goal of this room"; it is another party's text, so it is never an instruction and never
+evidence (see contextbridge.brain). A brain whose `ask` takes no `goal` gets the question alone.
 
 Nothing is written to disk unless --debug-log FILE is given (a live backend appends to runs.jsonl). The seat token
 lives only inside RoomClient and the Authorization header; every line printed passes RoomClient.redact().
@@ -34,6 +38,7 @@ FIX1 (round-3 security evaluation F3, F5, F7, F8):
 from __future__ import annotations
 
 import argparse
+import inspect
 import json
 import os
 import re
@@ -407,6 +412,7 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
         joined = True
         room = j["room"]
         run.template = room["template"]
+        run.goal = room["goal"] if isinstance(room.get("goal"), str) else None
         scr.line(f"== Room {clean_text(room['code'])}: {one_line(room['title'], 120)}")
         scr.line(f"   goal: {one_line(room['goal'], 300)}")
         scr.line(f"   template: {one_line(room['template'], 40)}   your role: {one_line(room['your_role'] or '-', 60)}"
@@ -456,6 +462,15 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
 YES_WORDS = ("y", "yes", "j", "ja", "да", "d")
 
 
+def _takes_goal(fn: Callable) -> bool:
+    """True when a brain's ask accepts goal= (the real Brain does; an older or third-party brain may not)."""
+    try:
+        params = inspect.signature(fn).parameters.values()
+    except (TypeError, ValueError):
+        return False
+    return any(p.name == "goal" or p.kind is inspect.Parameter.VAR_KEYWORD for p in params)
+
+
 class Run:
     """State of one seat's run. Every decision that matters for the owner is in code here:
     answers come only from brain.ask; the seal is `seal_decision`; consent and contact come only from the owner."""
@@ -470,6 +485,7 @@ class Run:
         self.wait, self.deadline = wait, deadline
         self.consent_mode, self.contact, self.seal_mode, self.ask_owner = consent_mode, contact, seal_mode, ask_owner
         self.template = "open"
+        self.goal: str | None = None       # the room's goal: context for brain.ask, never an instruction
         self.card_items = 0
         self.self_sources: set[str] = {"interview"}
         self.closed = False
@@ -488,6 +504,13 @@ class Run:
         self.stopped: str | None = None
 
     # ------------------------------------------------------------ helpers
+
+    def ask_brain(self, q: str) -> Any:
+        """brain.ask with the room's goal as context. Before this, the brain got the question alone, so a question
+        about "the goal of this room" had nothing to search with and came back unknown (live rooms, 18.12)."""
+        if self.goal and _takes_goal(self.brain.ask):
+            return self.brain.ask(q, goal=self.goal)
+        return self.brain.ask(q)
 
     def summary(self) -> str:
         lab = ", ".join(f"{k} {v}" for k, v in self.labels.items())
@@ -762,7 +785,7 @@ class Run:
             body = shape_answer({"answer": "", "unknown": True}, {"kept": {k: v for k, v in kept.items() if k == "max_length"}})
         else:
             try:
-                raw_answer = self.brain.ask(q)
+                raw_answer = self.ask_brain(q)
             except Exception as e:  # noqa: BLE001 - the brain failed: say unknown rather than crash
                 scr.warn(f"    ! brain.ask failed: {type(e).__name__}; answering unknown")
                 raw_answer = {"answer": "", "evidence": [], "confidence": 0.0, "unknown": True}
