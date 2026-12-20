@@ -1171,10 +1171,34 @@ export class MediatorWorker {
     return text.replace(/\bP\d{1,3}\b/g, (a) => (me && st.aliases.get(me) === a ? "your owner" : other));
   }
 
-  /** What the mediator holds about a seat, for that seat's own text; an item that fails the outgoing filter is left out. */
-  private knownInferred(st: RoomState, seatId: string) {
+  /**
+   * v8 (D1): the one gate for every model-written line of a per-seat text (known / inferred lines, next steps). A line
+   * for seat `id` may carry that seat's own material, never a span, distinctive token or private word of another
+   * seat's answers, a name, a price amount, contact details or an instruction (itemOk with `id` as the only reader).
+   * Lines that fail are dropped and counted as withheld; the line itself is never logged.
+   */
+  private seatLines(st: RoomState, g: SpanGuard, id: string, lines: string[], c: WCount): string[] {
+    const names = this.displayNames(st);
+    const keep: string[] = [];
+    for (const t of lines) {
+      c.total++;
+      if (this.itemOk(st, g, t, [id]) && !names.some((n) => this.hasWord(t, n))) keep.push(t);
+      else {
+        c.n++;
+        if (this.o.onWithheld && c.room) this.o.onWithheld({ room: c.room, item: t, readers: [id], matches: g.explain(this.neutral(st, t), [id]) });
+      }
+    }
+    return keep;
+  }
+
+  /**
+   * What the mediator holds about a seat, for that seat's own text. The profile is model output: every item passes the
+   * per-seat gate (seatLines), so a model that wrote another seat's material into this profile cannot deliver it (D1).
+   */
+  private knownInferred(st: RoomState, seatId: string, g: SpanGuard, c: WCount) {
     const p = st.profiles.get(seatId) ?? this.emptyProfile();
-    const items = [...p.offers, ...p.claims].filter((i) => filterOutgoing(i.text, RESULT_MAX).ok);
+    const ok = new Set(c.bare ? [] : this.seatLines(st, g, seatId, [...new Set([...p.offers, ...p.claims].map((i) => i.text))], c));
+    const items = [...p.offers, ...p.claims].filter((i) => ok.has(i.text));
     const known = [...new Set(items.filter((i) => i.label !== "INFERRED").map((i) => i.text))].slice(0, 5);
     const inferred = [...new Set(items.filter((i) => i.label === "INFERRED").map((i) => i.text))].filter((t) => !known.includes(t)).slice(0, 5);
     const unknownQs = this.seatAnswers(st, seatId).filter((a) => a.plain.unknown && typeof a.round === "number" && !isPriceKey(a.key)).length;
@@ -1187,7 +1211,7 @@ export class MediatorWorker {
     if (c.bare) return bare;
     const r = (t: string) => this.deAlias(st, t, me);
     const why = this.listWh(st, g, p.reasons, [me], r, c).join(" ");
-    const ki = this.knownInferred(st, me);
+    const ki = this.knownInferred(st, me, g, c);
     const cv = p.caveats[0] ?? p.risks[0];
     const concern = cv ? this.wh(st, g, [cv], [me], r, c).out[0] : "";
     const parts = [
@@ -1217,7 +1241,7 @@ export class MediatorWorker {
     }
     const inProposed = new Set(proposed.flatMap((p) => [p.a, p.b]));
     for (const id of st.respondents) {
-      const ki = this.knownInferred(st, id);
+      const ki = this.knownInferred(st, id, g, c);
       const lines: string[] = [];
       const m = inMutual.get(id);
       if (m) {
@@ -1744,7 +1768,6 @@ export class MediatorWorker {
    * another participant beyond what the template's result already says.
    */
   private stepsBlock(st: RoomState, g: SpanGuard, id: string, raw: string[], c: WCount, fixed: string[] | null, other?: string, first?: string): string {
-    const names = this.displayNames(st);
     const mine = st.aliases.get(id);
     const keep: string[] = first ? [first] : [];
     for (const t of c.bare ? [] : fixed ? [] : raw) {
@@ -1754,8 +1777,8 @@ export class MediatorWorker {
         continue;
       }
       const r = this.deAlias(st, t, id, other ?? "another participant");
-      if (this.itemOk(st, g, r, [id]) && !names.some((n) => this.hasWord(r, n))) keep.push(r.replace(/\s+/g, " ").trim());
-      else c.n++;
+      c.total--; // seatLines counts it
+      keep.push(...this.seatLines(st, g, id, [r], c).map((x) => x.replace(/\s+/g, " ").trim()));
     }
     for (const gs of fixed ?? GENERIC_STEPS) if (keep.length < 2 && !keep.includes(gs)) keep.push(gs);
     return [NEXT_STEPS_HEAD, ...keep.slice(0, 4).map((x) => `- ${x}`), st.snap.auto_act === true ? AUTO_ACT_YES : AUTO_ACT_NO].join("\n");
