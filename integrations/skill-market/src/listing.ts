@@ -170,7 +170,7 @@ export function matchNeed(need: string, c: Catalog): { candidates: ListingMatch[
 // ---------- the seller's brain file ----------
 
 const fact = (s: string, source: string) => `- ${s.replace(/\s+/g, " ").trim().slice(0, 390)} | source: ${source}`;
-const typeWord = { text: "plain text", json: "a JSON object", string_list: "a list of short strings", number: "a number" } as const;
+export const typeWord = { text: "plain text", json: "a JSON object", string_list: "a list of short strings", number: "a number" } as const;
 
 /**
  * A seller-side company brain file (format: context-bridge/docs/COMPANY_BRAIN_PROMPT.md) written from the listing

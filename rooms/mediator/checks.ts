@@ -15,11 +15,16 @@ export class SpanGuard {
   private tokens = new Map<string, Set<string>>(); // seatId -> distinctive tokens
   private allowed: string[] = []; // canonical evidence refs that may be named
   private words = new Map<string, Set<string>>(); // seatId -> private words (v8, D2: private.ts)
+  private pub: string[] = []; // v10: canonical public texts (20+ characters), for whole-span containment
+  private pubWin = new Set<string>(); // v10: their 20-character windows (only to name a non-public window in explain)
 
   /**
    * `publicTexts`: text that every reader may see anyway and that no seat wrote in secret (the code's own template
    * sentences, the room goal and title). A seat cannot protect a span of it by repeating it in an answer; without
    * this, one seat could force every room into the fallback by copying template phrases.
+   * v10 (CHANGES_V10_PUBLIC_TEXT.md): the same holds for the room goal and title, which every participant was given.
+   * A span of a line that matches a seat's answer is exempt only when the whole span occurs in one public text; a span
+   * that goes one character beyond it is guarded as before, so text a seat attached to a public phrase never passes.
    */
   /**
    * `questions` (v8, D2): every question posted in the room with the seat it went to. They take no part in the span
@@ -27,10 +32,11 @@ export class SpanGuard {
    */
   constructor(materials: SeatMaterial[], publicTexts: string[] = [], questions: { seatId: string; text: string }[] = []) {
     this.words = privateWordsBySeat(materials, publicTexts, questions);
-    const pubWin = new Set<string>();
     const pubTok = new Set<string>();
     for (const p of publicTexts) {
-      for (const x of windows(p, SPAN)) pubWin.add(x);
+      const c = canon(p);
+      if (c.length >= SPAN) this.pub.push(c);
+      for (const x of windows(p, SPAN)) this.pubWin.add(x);
       for (const x of distinctiveTokens(p)) pubTok.add(x);
     }
     for (const m of materials) {
@@ -38,7 +44,9 @@ export class SpanGuard {
       const t = new Set<string>();
       const protectedTexts = [...m.texts, ...(m.shareRefs ? [] : m.evidence)];
       for (const s of protectedTexts) {
-        for (const x of windows(s, SPAN)) if (!pubWin.has(x)) w.add(x);
+        // v10: every window is kept, public ones too; `spanHit` exempts a matched span only when the WHOLE span lies
+        // inside one public text (until v9 each public window was dropped here, so a span could be stitched together).
+        for (const x of windows(s, SPAN)) w.add(x);
         for (const x of distinctiveTokens(s)) if (!pubTok.has(x)) t.add(x);
       }
       if (m.shareRefs) for (const e of m.evidence) this.allowed.push(canon(e));
@@ -51,16 +59,13 @@ export class SpanGuard {
   leaks(text: string, readers: string[]): string[] {
     let c = canon(text);
     for (const a of this.allowed) if (a.length >= 4) c = c.split(a).join(" ");
-    const outWin = new Set<string>();
-    for (let i = 0; i + SPAN <= c.length; i++) outWin.add(c.slice(i, i + SPAN));
     const outTok = distinctiveTokens(c);
     const outWords = privateWordsIn(c);
     const hits: string[] = [];
     for (const [seat, w] of this.spans) {
       // A seat's own material may go back to that seat only when it is the sole reader.
       if (readers.length === 1 && readers[0] === seat) continue;
-      let hit = false;
-      for (const x of outWin) if (w.has(x)) { hit = true; break; }
+      let hit = this.spanHit(c, w) !== null;
       if (!hit) for (const x of outTok) if (this.tokens.get(seat)!.has(x)) { hit = true; break; }
       if (!hit) for (const x of outWords) if (this.words.get(seat)?.has(x)) { hit = true; break; }
       if (hit) hits.push(seat);
@@ -78,8 +83,7 @@ export class SpanGuard {
     const out: { seat: string; match: string; kind: "window" | "token" | "word" }[] = [];
     for (const [seat, w] of this.spans) {
       if (readers.length === 1 && readers[0] === seat) continue;
-      let m: string | undefined;
-      for (let i = 0; i + SPAN <= c.length && !m; i++) if (w.has(c.slice(i, i + SPAN))) m = c.slice(i, i + SPAN);
+      const m = this.spanHit(c, w);
       if (m) {
         out.push({ seat, match: m, kind: "window" });
         continue;
@@ -113,9 +117,29 @@ export class SpanGuard {
       if (readers.length === 1 && readers[0] === seat) continue;
       for (const x of outTok) if (this.tokens.get(seat)!.has(x)) return false;
       for (const x of outWords) if (this.words.get(seat)?.has(x)) return false;
-      if (!win) for (let i = 0; i + SPAN <= c.length; i++) if (w.has(c.slice(i, i + SPAN))) { win = true; break; }
+      if (!win) win = this.spanHit(c, w) !== null;
     }
     return win;
+  }
+
+  /**
+   * v10: the consecutive 20-character windows of the canonical line `c` that occur in a seat's answers (`w`), merged into
+   * maximal spans. A span that lies whole inside one public text (goal, title, the code's own sentences) is exempt.
+   * Returns a window of the first span that is not exempt (preferably one that is in no public text), or null.
+   */
+  private spanHit(c: string, w: Set<string>): string | null {
+    for (let i = 0; i + SPAN <= c.length; i++) {
+      if (!w.has(c.slice(i, i + SPAN))) continue;
+      let j = i;
+      while (j + 1 + SPAN <= c.length && w.has(c.slice(j + 1, j + 1 + SPAN))) j++;
+      const span = c.slice(i, j + SPAN);
+      if (!this.pub.some((p) => p.includes(span))) {
+        for (let k = i; k <= j; k++) if (!this.pubWin.has(c.slice(k, k + SPAN))) return c.slice(k, k + SPAN);
+        return c.slice(i, i + SPAN);
+      }
+      i = j;
+    }
+    return null;
   }
 
   ok(text: string, readers: string[]): boolean {

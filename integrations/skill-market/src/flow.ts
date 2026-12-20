@@ -26,7 +26,7 @@ import { GOAL_MAX, resultLine, withResult } from "../../../a2a/src/report.ts";
 import { Escrow, formatBalance, formatEntry, SIMULATED_HEADER } from "./escrow.ts";
 import type { Entry } from "./escrow.ts";
 import { serveExecutor } from "./executors/index.ts";
-import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
+import { getListing, listingToBrainFile, loadCatalog, matchNeed, money, typeWord } from "./listing.ts";
 import type { Catalog, Listing, SellerPrivate } from "./listing.ts";
 import { nameProblem, RoomsHost, spawnLogged } from "./rooms_client.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
@@ -40,19 +40,31 @@ export const fixture = (name: string) => readFileSync(new URL(name, FIXTURES), "
 
 // ---------- step 2: deal room ----------
 
-/** The deal room goal: "Deal:", the task in the buyer's words, the listing's public description. Under 2,000 characters. */
-export function dealGoal(need: string, l: Listing): string {
+/**
+ * The deal room goal: "Deal:", the task in the buyer's words, and the listing's public facts, one per line, in the
+ * wording of the seller's brain file (listingToBrainFile), so that a seller agent quoting its listing quotes text every
+ * participant was already given (the span guard treats goal text as public: rooms/CHANGES_V10_PUBLIC_TEXT.md). Never
+ * the seller's private minimum or the buyer's ceiling: neither is an argument here. At most GOAL_MAX characters: fact
+ * lines are dropped whole from the end; the task, the first sentence of the description and the closing ask stay.
+ */
+export function dealGoal(need: string, l: Listing, max = GOAL_MAX): string {
   const head = `Deal: ${cut(oneLine(need), 500)}`;
-  const listing = [
-    `Candidate skill: ${l.name} by ${l.seller}. ${l.description}`,
-    `It needs: ${l.inputs.map((i) => `${i.name} (${i.type}${i.required ? "" : ", optional"})`).join(", ")}.`,
-    `It returns: ${l.returns.join(" ")}`,
-    `It cannot: ${l.limits.join(" ")}`,
-    `Listed price: ${money(l.price)} per run, seller bond ${money(l.seller_bond)}.`,
+  const lower = (s: string) => s.replace(/^[A-Z](?![A-Z])/, (c) => c.toLowerCase());
+  const candidate = (d: string) => oneLine(`Candidate skill: ${l.name} by ${l.seller}. ${d}`);
+  const facts = [
+    `The listed price is ${money(l.price)} per run; seller bond ${money(l.seller_bond)}.`,
+    ...l.returns.map((r) => `One run returns ${lower(r)}`),
+    ...l.inputs.map((i) => `Input ${i.name} (${typeWord[i.type]}, ${i.required ? "required" : "optional"}): ${i.description}`),
+    ...l.limits.map((x) => `What the skill cannot do: ${x}`),
   ].map((x) => cut(oneLine(x), 400));
   const ask = "Find out whether this skill fits the buyer's need, what exactly it would do, which inputs it needs, what it delivers, how the buyer checks it, what is not included, and whether the buyer's private maximum and the seller's private minimum price overlap. Never state either number.";
-  const text = [head, ...listing, ask].join("\n");
-  return cut(text, GOAL_MAX);
+  const build = (d: string, n: number) => [head, candidate(d), ...facts.slice(0, n), ask].join("\n");
+  for (let n = facts.length; n >= 0; n--) {
+    const t = build(l.description, n);
+    if (t.length <= max) return t;
+  }
+  const first = l.description.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? l.description;
+  return cut(build(first, 0), max);
 }
 
 /** Reads a saved room result: plain text, or a saved room_result answer (JSON with result.shared). Returns the shared text. */
