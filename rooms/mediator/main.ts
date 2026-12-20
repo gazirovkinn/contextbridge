@@ -1,4 +1,6 @@
-// Mediator CLI (DESIGN 7): `deno task mediator -- [--server BASE] [--backend mock|mock-hostile|claude-cli|xai] ...`
+// Mediator CLI (DESIGN 7): `deno task mediator -- [--server BASE] [--backend mock|mock-hostile|claude-cli|xai|anthropic] ...`
+// anthropic: the Claude API key comes only from env ROOMS_ANTHROPIC_API_KEY (read once at start, then removed from the
+// process environment). See rooms/ops/RUNBOOK.md for --model-map, --max-usd, --usage-file and --runs-file.
 // Key: env ROOMS_MEDIATOR_KEY, or --key-file <path>, or --local (rooms/.dev/mediator.key). The key is never an
 // argument value and never logged. Logs are state changes and counts only, never answer text.
 import { MediatorApi } from "./api.ts";
@@ -8,13 +10,14 @@ import { MockBackend } from "./backends/mock.ts";
 import { MockHostileBackend } from "./backends/mock_hostile.ts";
 import { ClaudeCliBackend } from "./backends/claude_cli.ts";
 import { XaiBackend } from "./backends/xai.ts";
+import { AnthropicBackend, DEFAULT_MODEL_MAP, KEY_ENV, parseModelMap, UsageMeter } from "./backends/anthropic.ts";
 import { RunLog } from "./backends/runlog.ts";
 import { schemaHint } from "./prompts.ts";
 import { LogFile } from "./logfile.ts";
 
 export type CliOptions = {
   server: string;
-  backend: "mock" | "mock-hostile" | "claude-cli" | "xai";
+  backend: "mock" | "mock-hostile" | "claude-cli" | "xai" | "anthropic";
   followupRounds: number; // --rounds-max: follow-up rounds after round 1 (0..2, default 2, contract v0.2)
   questionsMax: number;
   roundWaitS: number;
@@ -34,14 +37,34 @@ export type CliOptions = {
   totalCalls: number;
   /** v6: --log-file <path>: every log event is also appended there as one masked JSON line, written at once. */
   logFile?: string;
+  /** anthropic: --model-map purpose=model,...,default=model (aliases haiku, sonnet, opus); unset = DEFAULT_MODEL_MAP. */
+  modelMap: Record<string, string>;
+  /**
+   * anthropic: --max-usd N. When the estimated spend (this month, or since start without --usage-file) reaches N, the
+   * worker takes no new room; rooms it already holds finish. At HARD_FACTOR x N no request is sent at all.
+   */
+  maxUsd: number;
+  /** anthropic: --usage-file <path>: running totals (numbers only) kept across restarts, reset each calendar month. */
+  usageFile?: string;
+  /** --runs-file <path>: where the per-call run log is appended (default rooms/runs.jsonl). */
+  runsFile?: string;
 };
 
-const BACKENDS = ["mock", "mock-hostile", "claude-cli", "xai"] as const;
+/** Default of --max-usd: the owner's budget is about 15 USD; new rooms stop at 12, every request at 12 x 1.25 = 15. */
+export const DEFAULT_MAX_USD = 12;
+export const HARD_FACTOR = 1.25;
+
+const BACKENDS = ["mock", "mock-hostile", "claude-cli", "xai", "anthropic"] as const;
 
 export function parseArgs(argv: string[]): CliOptions {
   const o: CliOptions = {
     server: "http://127.0.0.1:8787", backend: "mock", followupRounds: 2, questionsMax: 8, roundWaitS: 180, sealWaitS: 90,
-    consentWaitS: 300, topK: 5, once: false, local: false, maxCalls: 20, totalCalls: 0,
+    consentWaitS: 300, topK: 5, once: false, local: false, maxCalls: 20, totalCalls: 0, modelMap: { ...DEFAULT_MODEL_MAP },
+    maxUsd: DEFAULT_MAX_USD,
+  };
+  const path = (name: string, p: string | undefined) => {
+    if (!p || p.startsWith("--")) throw new Error(`${name} needs a path`);
+    return p;
   };
   const num = (name: string, v: string | undefined, min: number, max: number) => {
     const n = Number(v);
@@ -77,6 +100,15 @@ export function parseArgs(argv: string[]): CliOptions {
         o.logFile = p;
         break;
       }
+      case "--model-map": o.modelMap = parseModelMap(v() ?? ""); break;
+      case "--max-usd": {
+        const n = Number(v());
+        if (!Number.isFinite(n) || n <= 0 || n > 10000) throw new Error("--max-usd needs a number above 0 and at most 10000");
+        o.maxUsd = n;
+        break;
+      }
+      case "--usage-file": o.usageFile = path(a, v()); break;
+      case "--runs-file": o.runsFile = path(a, v()); break;
       case "--key":
         throw new Error("The mediator key is never an argument: use env ROOMS_MEDIATOR_KEY, --key-file or --local.");
       case "--": break;
@@ -98,23 +130,29 @@ export function logSink(file?: LogFile): (e: Record<string, unknown>) => void {
   };
 }
 
-export function workerOptions(o: CliOptions, file?: LogFile): WorkerOptions {
+export function workerOptions(o: CliOptions, file?: LogFile, allowRoom?: (code: string) => boolean): WorkerOptions {
   return {
-    log: logSink(file),
+    log: logSink(file), ...(allowRoom ? { allowRoom } : {}),
     roundsMax: 1 + o.followupRounds, questionsMax: o.questionsMax, roundWaitMs: o.roundWaitS * 1000, sealWaitMs: o.sealWaitS * 1000,
     consentWaitMs: o.consentWaitS * 1000, topK: o.topK, ...(o.roomCalls !== undefined ? { roomCallsMax: o.roomCalls } : {}),
   };
 }
 
-export function makeBackend(name: CliOptions["backend"], maxCalls = 20, runlog?: RunLog, totalCalls = 0): Backend {
+export type AnthropicSetup = { apiKey: string; modelMap?: Record<string, string>; meter?: UsageMeter; hardUsd?: number; onUsage?: (e: Record<string, unknown>) => void };
+
+export function makeBackend(name: CliOptions["backend"], maxCalls = 20, runlog?: RunLog, totalCalls = 0, extra: { runsFile?: string; anthropic?: AnthropicSetup } = {}): Backend {
   // With --total-calls the operator's own number is the cap and the development cap of runs.jsonl is off; without it
   // the development caps stay as they were (a call is still appended to runs.jsonl in both cases).
-  const log = runlog ?? (totalCalls > 0 ? new RunLog(undefined, totalCalls, Infinity) : new RunLog(undefined, maxCalls));
+  const log = runlog ?? (totalCalls > 0 ? new RunLog(extra.runsFile, totalCalls, Infinity) : new RunLog(extra.runsFile, maxCalls));
   switch (name) {
     case "mock": return new MockBackend();
     case "mock-hostile": return new MockHostileBackend();
     case "claude-cli": return new ClaudeCliBackend("sonnet", { runlog: log, schemaHint });
     case "xai": return new XaiBackend("grok-4", { runlog: log, schemaHint });
+    case "anthropic": {
+      if (!extra.anthropic) throw new Error(`The anthropic backend needs a key: set env ${KEY_ENV}.`);
+      return new AnthropicBackend({ ...extra.anthropic, runlog: log, schemaHint });
+    }
   }
 }
 
@@ -136,6 +174,17 @@ async function main() {
     console.error(`mediator: ${(e as Error).message}`);
     Deno.exit(2);
   }
+  // The Claude API key is checked first, so a missing key is the first and only error the operator sees.
+  let apiKey: string | undefined;
+  if (o.backend === "anthropic") {
+    apiKey = Deno.env.get(KEY_ENV);
+    if (!apiKey || apiKey.trim().length < 16) {
+      console.error(`mediator: the anthropic backend needs the Claude API key in env ${KEY_ENV} (it is never an argument). Nothing was started.`);
+      Deno.exit(2);
+    }
+    apiKey = apiKey.trim();
+    Deno.env.delete(KEY_ENV); // nothing started later by this process inherits it
+  }
   const key = await readKey(o);
   const file = o.logFile ? LogFile.open(o.logFile) : undefined;
   // The three lines of main itself go to stderr exactly as before; the file gets them with a time stamp.
@@ -143,10 +192,25 @@ async function main() {
     console.error(JSON.stringify(e));
     file?.write({ ts: new Date().toISOString(), ...e });
   };
-  const worker = new MediatorWorker(new MediatorApi(o.server, key), makeBackend(o.backend, o.maxCalls, undefined, o.totalCalls), workerOptions(o, file));
+  let allowRoom: ((code: string) => boolean) | undefined;
+  let anthropic: AnthropicSetup | undefined;
+  if (apiKey) {
+    const meter = new UsageMeter(o.usageFile);
+    let capLogged = false;
+    // The soft stop: no new room once the estimate reaches --max-usd (rooms already held finish).
+    allowRoom = () => {
+      const below = meter.usd < o.maxUsd;
+      if (!below && !capLogged) log({ event: "spend_cap_reached", usd_total: Math.round(meter.usd * 100) / 100, max_usd: o.maxUsd });
+      capLogged = !below;
+      return below;
+    };
+    anthropic = { apiKey, modelMap: o.modelMap, meter, hardUsd: o.maxUsd * HARD_FACTOR, onUsage: logSink(file) };
+  }
+  const backend = makeBackend(o.backend, o.maxCalls, undefined, o.totalCalls, { runsFile: o.runsFile, anthropic });
+  const worker = new MediatorWorker(new MediatorApi(o.server, key), backend, workerOptions(o, file, allowRoom));
   const ac = new AbortController();
   Deno.addSignalListener("SIGINT", () => ac.abort());
-  log({ event: "mediator_start", server: o.server, backend: o.backend, follow_up_rounds: o.followupRounds, once: o.once, room_calls: o.roomCalls ?? `${ROOM_CALLS_BASE} + ${ROOM_CALLS_PER_SEAT} per seat`, total_calls: o.totalCalls || null });
+  log({ event: "mediator_start", server: o.server, backend: o.backend, follow_up_rounds: o.followupRounds, once: o.once, room_calls: o.roomCalls ?? `${ROOM_CALLS_BASE} + ${ROOM_CALLS_PER_SEAT} per seat`, total_calls: o.totalCalls || null, ...(apiKey ? { model_map: o.modelMap, max_usd: o.maxUsd, hard_usd: o.maxUsd * HARD_FACTOR, usage_file: !!o.usageFile } : {}) });
   if (o.once) {
     // Work until no room this worker holds is left open (after at least one room was seen).
     let seen = false;

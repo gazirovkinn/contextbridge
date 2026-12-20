@@ -1,4 +1,5 @@
-// Every real model call is appended to rooms/runs.jsonl: { ts, engine, model, purpose, ok, seconds, tokens? }.
+// Every real model call is appended to rooms/runs.jsonl (or --runs-file): { ts, engine, model, purpose, ok, seconds, tokens? }.
+// Newer optional fields (cache_write, cache_read, usd_total, attempts) are only added; old readers ignore them.
 // Hard cap in code: a claude-cli call is refused when the file already holds CAP claude-cli lines.
 
 export const CAP_CLAUDE_CLI = 40; // project cap, raised from 20 by the main session on 14.12 (was 80 in DESIGN 7.7); never beyond
@@ -21,6 +22,13 @@ export type RunLine = {
   tokens_in?: number;
   tokens_out?: number;
   cost_usd?: number;
+  /** anthropic backend: prompt tokens written to / read from the prompt cache (also counted in tokens_in). */
+  cache_write?: number;
+  cache_read?: number;
+  /** anthropic backend: estimated USD spent this month after this call (UsageMeter). */
+  usd_total?: number;
+  /** anthropic backend: HTTP requests sent for this call (retries on 429/529/5xx included). */
+  attempts?: number;
   run_id?: string;
   error?: string;
 };
