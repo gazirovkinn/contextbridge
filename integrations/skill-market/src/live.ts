@@ -17,7 +17,7 @@ import { Escrow, formatEntry, SIMULATED_HEADER } from "./escrow.ts";
 import { serveExecutor } from "./executors/index.ts";
 import { dealGoal, dealReviewGoal, findingsOf, hostResultText, openRoom, readResultFile, resolveSkillInput, sendWorkOrder, settle } from "./flow.ts";
 import type { RunnerOptions, Trace, TraceStep } from "./flow.ts";
-import { money } from "./listing.ts";
+import { money, priceLimitArg } from "./listing.ts";
 import type { Listing } from "./listing.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
 
@@ -32,6 +32,10 @@ export type LiveOptions = {
   outDir: string;
   /** A spending rule to set before the approval (cents). */
   rule?: { perPurchaseCents: number; perMonthCents: number };
+  /** The buyer's private maximum for the deal room ("6.00 SIM-USD"); without it the rule's per-purchase amount, if any. */
+  buyerPriceMax?: string;
+  /** The seller's private minimum ("3.00 SIM-USD"), from the market's private file; goes only to the seller's runner. */
+  sellerPriceMin?: string;
   /** Who says yes: the spending rule (--yes-rule), the person (--yes), or nobody yet (stop before money). */
   approval: "rule" | "person" | null;
   buyerName?: string;
@@ -86,8 +90,12 @@ export async function runLive(o: LiveOptions): Promise<{ trace: Trace; outcome: 
     o.print(`Done: ${outcome}. Trace ${resolve(out, "trace.json")}, ledger ${resolve(out, "ledger.jsonl")}.`);
     return { trace: t, outcome };
   };
-  const room = (template: "service_fit" | "open", title: string, goal: string, role?: string) =>
-    openRoom({ server: o.server, title: title.slice(0, 120), goal, template, buyer: names.buyer, seller: { ...names.seller, role }, runner, log: roomLog, createKey: o.createKey, pollMs: o.pollMs, timeoutMs: o.timeoutMs });
+  // the two private prices go only to the runners of the deal room (as --price-limit), never into a print, the trace or the ledger
+  const buyerMax = o.buyerPriceMax ?? (o.rule ? priceLimitArg(o.rule.perPurchaseCents) : undefined);
+  const room = (template: "service_fit" | "open", title: string, goal: string, role?: string) => {
+    const deal = template === "service_fit";
+    return openRoom({ server: o.server, title: title.slice(0, 120), goal, template, buyer: { ...names.buyer, priceLimit: deal ? buyerMax : undefined }, seller: { ...names.seller, role, priceLimit: deal ? o.sellerPriceMin : undefined }, runner, log: roomLog, createKey: o.createKey, pollMs: o.pollMs, timeoutMs: o.timeoutMs });
+  };
   let dealId = "";
 
   // 1 deal room
@@ -101,9 +109,9 @@ export async function runLive(o: LiveOptions): Promise<{ trace: Trace; outcome: 
   escrow.record("deal_room", { deal_id: dealId, buyer, seller, listing_id: l.id, note: `service_fit room ${d.code}, live` });
   escrow.record("work_order", { deal_id: dealId, listing_id: l.id, note: `fit ${parsed.order?.fit ?? "none"}, price ${parsed.order?.price ?? "none"}; ${decision.reason}` });
   step("deal-room", "2. Deal room (live)", `room ${d.code}: work order fit ${parsed.order?.fit ?? "none"}, price ${parsed.order?.price ?? "none"} -> ${decision.go ? "go" : "stop"}`, {
-    buyer: { saw: ["the deal goal", "the mediator's questions to it", "the shared result"], did: ["answered from the buyer's brain, including its private maximum (only the mediator read it)"], did_not_see: ["the seller's minimum", "the seller agent's answers"] },
+    buyer: { saw: ["the deal goal", "the mediator's questions to it", "the shared result"], did: ["answered from the buyer's brain; the private price question from its owner's own maximum (--price-limit, never the brain; only the mediator read it)"], did_not_see: ["the seller's minimum", "the seller agent's answers"] },
     mediator: { saw: ["both agents' answers", "both private numbers"], did: ["wrote the shared result with one work-order block"], did_not_see: [] },
-    seller: { saw: ["the deal goal", "the mediator's questions to it", "the shared result"], did: ["answered from the brain file made from the listing, including its private minimum"], did_not_see: ["the buyer's maximum", "the buyer agent's answers"] },
+    seller: { saw: ["the deal goal", "the mediator's questions to it", "the shared result"], did: ["answered from the brain file made from the listing; the private price question from the seller's own minimum (--price-limit, never the brain)"], did_not_see: ["the buyer's maximum", "the buyer agent's answers"] },
   }, { kind: "deal", goal, shared_result: d.shared, work_order_text: parsed.order ? formatWorkOrder(parsed.order) : "", work_order: parsed.order as unknown as Json, parse_problems: parsed.problems, decision: decision.reason });
   if (!parsed.order || !decision.go) {
     escrow.record("stopped", { deal_id: dealId, listing_id: l.id, note: decision.reason });

@@ -4,9 +4,10 @@
 //   2. a seller-side company brain file in the exact format `cb brain check` accepts
 //      (context-bridge/contextbridge/brain/company_file.py), so that a seller agent can sit in a deal room
 //      with `cb join` and answer the mediator from the listing alone.
-// The seller's private minimum price is NOT part of the listing. It is given only to listingToBrainFile(), which
-// writes it as its own line, so the seller's agent can answer the mediator's private price question. The mediator
-// never shows that number to the buyer (contract of the work-order block: `price` says only overlap or not).
+// The seller's private minimum price is NOT part of the listing and NOT part of the seller's brain file: it is the
+// seller's own setting, given to its agent as `cb join --price-limit` (priceLimitArg), which answers the mediator's
+// private price question with it and never asks the brain (five live deal rooms: the brain's answer was unreliable).
+// The mediator never shows that number to the buyer (contract of the work-order block: `price` says only overlap or not).
 //
 // All prices are SIMULATED units. No real money exists anywhere in this folder.
 
@@ -39,6 +40,11 @@ export type Listing = {
 };
 export type Catalog = { version: 1; note?: string; listings: Listing[] };
 export type SellerPrivate = { min_price: Money };
+
+/** A private price as the runner's --price-limit value: one number and one currency ("3.00 SIM-USD"). */
+export const priceLimitArg = (m: Money | number) => `${((typeof m === "number" ? m : m.amount_cents) / 100).toFixed(2)} ${CURRENCY}`;
+/** One number (at most two decimals) and one currency token, the shape `cb join --price-limit` accepts. */
+export const PRICE_LIMIT_RE = /^\d{1,9}(?:\.\d{1,2})? (?:[A-Z]{2,10}-)?[A-Z]{3}$/;
 
 export const money = (m: Money | number) => {
   const cents = typeof m === "number" ? m : m.amount_cents;
@@ -174,10 +180,11 @@ export const typeWord = { text: "plain text", json: "a JSON object", string_list
 
 /**
  * A seller-side company brain file (format: context-bridge/docs/COMPANY_BRAIN_PROMPT.md) written from the listing
- * alone. The agent that answers from it knows what the skill does, needs, returns, cannot do and costs, and the
- * seller's private minimum price, as its own line.
+ * alone. The agent that answers from it knows what the skill does, needs, returns, cannot do and costs. The seller's
+ * private minimum is not in it: a private limit has no place in a knowledge base that answers other questions; the
+ * seller's runner gets it as --price-limit.
  */
-export function listingToBrainFile(l: Listing, priv: SellerPrivate, o: { writtenOn?: string } = {}): string {
+export function listingToBrainFile(l: Listing, o: { writtenOn?: string } = {}): string {
   const src = "marketplace listing";
   const lines = [
     "# CONTEXTBRIDGE COMPANY BRAIN v1",
@@ -193,7 +200,6 @@ export function listingToBrainFile(l: Listing, priv: SellerPrivate, o: { written
     "## PRICES",
     fact(`The listed price is ${money(l.price)} per run, paid into the marketplace escrow and released after the buyer accepts.`, `${src}, price`),
     fact(`We put a seller bond of ${money(l.seller_bond)} into escrow with every run; it comes back when the run is settled.`, `${src}, bond`),
-    fact(`Our private minimum price for one run of ${l.name} is ${money(priv.min_price)}; we do not run it for less.`, "seller's own price floor, private to the mediator"),
     "## HOW_WE_WORK",
     ...l.inputs.map((i) => fact(`Input ${i.name} (${typeWord[i.type]}, ${i.required ? "required" : "optional"}): ${i.description}`, `${src}, inputs`)),
     fact(`A typical run takes about ${l.typical_run_seconds} seconds.`, `${src}, run time`),
