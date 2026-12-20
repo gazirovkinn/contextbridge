@@ -14,13 +14,14 @@ import { asksForContact, filterOutgoing, filterQuestion } from "./filter.ts";
 import { contactProblem, findContact, jwkThumbprint, nameProblem, NOT_PART, WIRE } from "../deploy/functions/rooms/core.ts";
 import type { Backend } from "./backends/types.ts";
 import { ADVOCATE, ADVOCATE_QUARANTINE, SYSTEM } from "./prompts.ts";
-import { isBuildGoal, isGoalEcho, isReviewGoal, NONE_OF_THESE, offersOptions, withWayOut } from "./goal.ts";
+import { isBuildGoal, isDealGoal, isGoalEcho, isReviewGoal, NONE_OF_THESE, offersOptions, withWayOut } from "./goal.ts";
+import { amountsIn, comparePrices, isPriceKey, mentionsMoney, parsePrice, PRICE_Q_BUYER, PRICE_Q_SELLER, type PriceOutcome } from "./price.ts";
 import { validate } from "./schema.ts";
 import {
   type BuildBrief, type Conclusion, type Criterion, LABELS, type NextStep, OpenOut, type OpenOut as OpenOutT, PlanOut, PROFILE_LISTS, repairOpenRaw, repairProfileRaw,
   repairSfRaw, repairStepsRaw, ReviewVerdict as ReviewVerdictSchema, type SeatProfile, type TmStep, SeatProfile as SeatProfileSchema, type SfFit,
   SfFit as SfFitSchema, SlCriteria, type SlEntry, SlRank, type TmFinal, TmFinal as TmFinalSchema, type TmPair,
-  type TmScreen, TmScreen as TmScreenSchema,
+  type TmScreen, TmScreen as TmScreenSchema, WorkOrder as WorkOrderSchema, repairWorkOrderRaw,
 } from "./schemas.ts";
 import {
   BANK, consentText, criterionQuestion, DEEP_BANK, EU_AI_ACT_LABEL, hintOf, MIN_ANSWERING, type PlannedQuestion, ROLES,
@@ -94,6 +95,18 @@ export const BUILD_BRIEF_MAX = 3000;
 export const REVIEW_HEAD = "Review verdict (written by the mediator from the participants' answers; no names):";
 export const REVIEW_FALLBACK_REASON = "The mediator could not state a verdict from the participants' answers.";
 export const REVIEW_WITHHELD = "The reasons are left out because they were too close to a participant's own wording.";
+/** v7: deal rooms. The fenced work-order block's frame and the price line are code; the other lines are checked model lines. */
+export const DEAL_HEAD = "Work order (written by the mediator from both sides' answers; no names, no prices):";
+export const DEAL_FALLBACK_QUESTION = "The mediator could not state a work order from the two sides' answers; both sides should restate the work before any payment.";
+export const DEAL_WITHHELD = "Left out because it was too close to one side's own wording.";
+export const DEAL_SERVICE_NONE = "Not decided in the room.";
+/** v7: the first next step of each side when the fit is yes or partly and the price ranges overlap (plain words, no amounts). */
+export const DEAL_BUYER_STEP = "Approve the work order with your person and place the payment in escrow.";
+export const DEAL_SELLER_STEP = "Wait for the buyer's approval of the work order, then run the work as it describes.";
+export type DealPlan = {
+  fit: "yes" | "partly" | "no" | "undecided"; service: string; inputs: { name: string; why: string }[]; deliverable: string[];
+  acceptance: string[]; notIncluded: string[]; open: string[]; price: PriceOutcome; fallback?: string;
+};
 export type ReviewPlan = { verdict: "accepted" | "changes_requested" | "undecided"; reasons: string[]; changes: string[]; fallback?: string };
 /** `bare`: compose the text without any model-written or participant-derived item (the fallback of one audience). */
 type WCount = { n: number; total: number; room?: string; bare?: boolean };
@@ -155,6 +168,8 @@ type RoomState = {
   tmSteps?: TmStep[];
   /** v5 (S3): lines for the host only (conclusions dropped because they only restated the goal). */
   hostNotes?: string[];
+  /** v7: the amounts written in the two private price answers; an item that contains one is never printed. */
+  priceAmounts?: number[];
 };
 
 /** Sentences written by this code (never by a seat): public, so a seat cannot claim a span of them (SpanGuard). */
@@ -179,6 +194,7 @@ const PUBLIC_TEXTS: string[] = [
   criterionQuestion("k", "CRITERION").text, SHARE_REFS.text, NONE_OF_THESE, AUTO_ACT_NO, AUTO_ACT_YES, NEXT_STEPS_HEAD, ...GENERIC_STEPS, ...SL_HOST_STEPS,
   ADVOCATE_NOTE, "Where participants disagreed with how the goal was framed:", "Build brief", "Problem", "Users", "Must have", "Not now", "Stack",
   "Done when", "The answers did not support a conclusion beyond the goal itself.", REVIEW_HEAD, REVIEW_FALLBACK_REASON, REVIEW_WITHHELD,
+  DEAL_HEAD, DEAL_FALLBACK_QUESTION, DEAL_WITHHELD, DEAL_SERVICE_NONE, DEAL_BUYER_STEP, DEAL_SELLER_STEP, PRICE_Q_BUYER.text, PRICE_Q_SELLER.text,
   ...Object.values(BANK).flatMap((r) => Object.values(r).flat().map((q) => q.text)),
   ...Object.values(DEEP_BANK).flat().map((q) => q.text),
 ];
@@ -417,6 +433,8 @@ export class MediatorWorker {
     const roles = ROLES[st.template];
     const plan: Record<string, PlannedQuestion[]> = {};
     for (const role of roles) plan[role] = [...(BANK[st.template][role] ?? [])];
+    // v7: a deal room asks each side one fixed private price question (never shown, never given to a model).
+    if (this.isDeal(st)) plan.company.push(PRICE_Q_BUYER), plan.service.push(PRICE_Q_SELLER);
     for (const role of roles) plan[role].push(SHARE_REFS);
     // Final gate: every planned question passes the filter (the bank included).
     for (const role of roles) plan[role] = plan[role].filter((q) => filterQuestion(q).ok);
@@ -452,7 +470,7 @@ export class MediatorWorker {
     }, PlanOut, (v) => {
       for (const q of v.questions) {
         if (!roles.includes(q.role)) return "unknown_role";
-        if (q.key === SHARE_REFS.key || q.key.startsWith("tm.") || q.key.startsWith("sl.") || q.key.startsWith("sf.") || q.key.startsWith("open.")) return "reserved_key";
+        if (q.key === SHARE_REFS.key || q.key.startsWith("tm.") || q.key.startsWith("sl.") || q.key.startsWith("sf.") || q.key.startsWith("open.") || q.key.startsWith("deal.")) return "reserved_key";
         const f = filterQuestion(q);
         if (!f.ok) return `question_${f.reason}`;
       }
@@ -772,7 +790,8 @@ export class MediatorWorker {
 
   /** Quarantine: one call per seat, that seat's answers only. */
   private async quarantine(st: RoomState, seatId: string) {
-    const ans = this.seatAnswers(st, seatId).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key);
+    // v7: the private price answers never reach a model (they feed only the code's price comparison).
+    const ans = this.seatAnswers(st, seatId).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key && !isPriceKey(a.key));
     const evidence = new Set(ans.flatMap((a) => a.plain.evidence ?? []));
     const input = {
       template: st.template,
@@ -851,7 +870,7 @@ export class MediatorWorker {
     const answered = new Set<string>();
     for (const a of st.answers.values()) {
       const q = this.questionKey(st, a.questionId);
-      if (q && q.round === 1 && q.key !== SHARE_REFS.key && !a.plain.unknown && a.plain.answer.trim() !== "") answered.add(a.seatId);
+      if (q && q.round === 1 && q.key !== SHARE_REFS.key && !isPriceKey(q.key) && !a.plain.unknown && a.plain.answer.trim() !== "") answered.add(a.seatId);
     }
     const takes = (x: { seat_id: string; role: string; is_host: boolean }) => asked.has(x.seat_id) && answered.has(x.seat_id) && !this.holdsForeignRole(st, x);
     st.respondents = live.filter(takes).map((x) => x.seat_id);
@@ -883,7 +902,7 @@ export class MediatorWorker {
     for (const id of seats) {
       // Shortlist criterion questions say "give evidence, or say unknown": unknown there is an honest "my owner does
       // not meet this", not a weak agent, so they are not counted.
-      const ans = this.seatAnswers(st, id).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key && !a.key.startsWith("crit."));
+      const ans = this.seatAnswers(st, id).filter((a) => typeof a.round === "number" && a.key !== SHARE_REFS.key && !a.key.startsWith("crit.") && !isPriceKey(a.key));
       if (isWeakSeat(ans.map((a) => a.plain))) weak++;
     }
     return weak;
@@ -900,7 +919,10 @@ export class MediatorWorker {
   }
 
   private notEnough(st: RoomState): Record<string, string> {
-    const a: Record<string, string> = { for_all: "Not enough participants answered, so this room ends without a result." + this.reviewFallback(st, "not_enough_participants") };
+    const a: Record<string, string> = {
+      for_all: "Not enough participants answered, so this room ends without a result." + this.reviewFallback(st, "not_enough_participants") +
+        this.dealFallback(st, "not_enough_participants"),
+    };
     if (this.hostId(st)) a.for_host = a.for_all + this.hostCounts(st);
     return a;
   }
@@ -1071,6 +1093,7 @@ export class MediatorWorker {
    */
   private itemOk(st: RoomState, g: SpanGuard, rendered: string, readers: string[]): boolean {
     const t = this.neutral(st, rendered);
+    if (st.priceAmounts?.length && amountsIn(t).some((n) => st.priceAmounts!.includes(n))) return false; // v7: never a price
     return g.ok(t, readers) && filterOutgoing(t, RESULT_MAX).ok;
   }
 
@@ -1154,7 +1177,7 @@ export class MediatorWorker {
     const items = [...p.offers, ...p.claims].filter((i) => filterOutgoing(i.text, RESULT_MAX).ok);
     const known = [...new Set(items.filter((i) => i.label !== "INFERRED").map((i) => i.text))].slice(0, 5);
     const inferred = [...new Set(items.filter((i) => i.label === "INFERRED").map((i) => i.text))].filter((t) => !known.includes(t)).slice(0, 5);
-    const unknownQs = this.seatAnswers(st, seatId).filter((a) => a.plain.unknown && typeof a.round === "number").length;
+    const unknownQs = this.seatAnswers(st, seatId).filter((a) => a.plain.unknown && typeof a.round === "number" && !isPriceKey(a.key)).length;
     return { known, inferred, unknownQs };
   }
 
@@ -1481,10 +1504,14 @@ export class MediatorWorker {
 
   private async sfFinal(st: RoomState): Promise<void> {
     const canAskMore = st.roundsDone < this.o.roundsMax && st.round !== 3;
+    const deal = this.isDeal(st);
     const out = await this.callChecked<SfFit>(
       st,
       "sf_fit",
-      { untrusted_goal: st.snap.goal, profiles: this.profilesFor(st, st.respondents), more_rounds_allowed: canAskMore, build_goal: this.buildGoal(st) },
+      {
+        untrusted_goal: st.snap.goal, profiles: this.profilesFor(st, st.respondents), more_rounds_allowed: canAskMore, build_goal: this.buildGoal(st),
+        ...(deal ? { deal_room: true } : {}),
+      },
       (v: unknown, p: string) => SfFitSchema(repairSfRaw(v), p),
       (v) => {
         if (!caveatRuleOk([{ verdict: v.fit, caveats: v.caveats }])) return "caveat_rule";
@@ -1497,16 +1524,160 @@ export class MediatorWorker {
       st.roundsDone = 2;
       return await this.askDeep(st, this.followupMap(st, out.followups), 3);
     }
-    st.rec = freeze({ template: st.template, ...out });
+    const dp = deal ? this.dealPlan(st, out) : undefined;
+    st.rec = freeze({ template: st.template, ...out, ...(dp ? { work_order: dp } : {}) });
     st.recHash = await sha256Hex(canonicalJson(st.rec));
     const c = wc(st.code);
-    const aud = this.sfAudiences(st, out, c);
+    const aud = this.sfAudiences(st, out, c, dp);
     this.countWithheld(st, c);
-    if (!(await this.postResult(st, aud, this.sfAudiences(st, out, wc(st.code, true))))) return;
+    if (!(await this.postResult(st, aud, this.sfAudiences(st, out, wc(st.code, true), dp)))) return;
     await this.close(st, "completed");
   }
 
-  private sfAudiences(st: RoomState, v: SfFit, c: WCount = wc()): Record<string, string> {
+  // ------------------------------------------------------------------ deal rooms (v7)
+
+  /** v7: a service_fit room whose goal starts with "Deal:". */
+  private isDeal(st: RoomState): boolean {
+    return st.template === "service_fit" && isDealGoal(st.snap.goal);
+  }
+
+  /** v7: the buyer is the one respondent of role company (the need), the seller the one of role service (the offer). */
+  private dealSides(st: RoomState): { buyer?: string; seller?: string } {
+    const of = (role: string) => st.respondents.filter((id) => this.role(st, id) === role);
+    const b = of("company"), s = of("service");
+    return b.length === 1 && s.length === 1 ? { buyer: b[0], seller: s[0] } : {};
+  }
+
+  /**
+   * v7: the price line, by code only: the two private answers are parsed (one number and one currency each) and compared.
+   * Only the outcome and a reason code are logged, never an answer or a number. The amounts are kept so that no item
+   * of any audience can carry them (itemOk).
+   */
+  private dealPrice(st: RoomState): PriceOutcome {
+    const own = (seat: string | undefined, key: string) => seat ? this.seatAnswers(st, seat).find((a) => a.key === key)?.plain : undefined;
+    const amounts = new Set<number>();
+    for (const x of st.snap.seats) {
+      for (const a of this.seatAnswers(st, x.seat_id)) {
+        if (!isPriceKey(a.key) || a.plain.unknown) continue;
+        const p = parsePrice(a.plain.answer);
+        if (p.ok) amounts.add(p.amount);
+        for (const n of amountsIn(a.plain.answer)) if (n >= 10) amounts.add(n);
+      }
+    }
+    st.priceAmounts = [...amounts];
+    const sides = this.dealSides(st);
+    if (!sides.buyer || !sides.seller) {
+      this.log("deal_price", { room: st.code, price: "unknown", reason: "roles_unclear" });
+      return "unknown";
+    }
+    const read = (p: AnswerPlain | undefined) => (p ? parsePrice(p.answer, !!p.unknown) : { ok: false as const, reason: "no_answer" });
+    const r = comparePrices(read(own(sides.buyer, PRICE_Q_BUYER.key)), read(own(sides.seller, PRICE_Q_SELLER.key)));
+    this.log("deal_price", { room: st.code, price: r.outcome, ...(r.reason ? { reason: r.reason } : {}) });
+    return r.outcome;
+  }
+
+  /**
+   * v7: the work order, validated on its own (an invalid one never costs the room its result). Missing, invalid, basis
+   * goal, a fit that contradicts the room's fit, yes or partly without deliverables or acceptance criteria, partly
+   * without what is not included, or a service line that only restates the goal: undecided with one fixed open
+   * question and price unknown; the reason code is logged (never the text).
+   */
+  private dealPlan(st: RoomState, out: SfFit): DealPlan {
+    const price = this.dealPrice(st);
+    const fallback = (why: string): DealPlan => this.dealFallbackPlan(st, why);
+    const raw = out.work_order;
+    if (raw === undefined || raw === null) return fallback("missing");
+    const r = validate(WorkOrderSchema, repairWorkOrderRaw(raw));
+    if (!r.ok) return fallback(`schema: ${r.error.replace(/[^\w.$\[\]: -]/g, "").slice(0, 80)}`);
+    const v = r.value;
+    if (v.basis !== "participants") return fallback("basis_goal");
+    if (v.fit !== "undecided" && v.fit !== out.fit) return fallback("fit_mismatch");
+    const sure = v.fit === "yes" || v.fit === "partly";
+    if (sure && !v.deliverable.length) return fallback("no_deliverable");
+    if (sure && !v.acceptance.length) return fallback("no_acceptance");
+    if (v.fit === "partly" && !(v.not_included ?? []).length) return fallback("partly_without_not_included");
+    const profileTexts = st.respondents.flatMap((id) => {
+      const p = st.profiles.get(id);
+      return p ? PROFILE_LISTS.flatMap((l) => p[l].map((i) => i.text)) : [];
+    });
+    if (isGoalEcho(v.service, st.snap.goal, profileTexts)) return fallback("goal_echo");
+    const plan: DealPlan = {
+      fit: v.fit, service: v.service, inputs: v.inputs_needed ?? [], deliverable: v.deliverable, acceptance: v.acceptance,
+      notIncluded: v.not_included ?? [], open: v.open_questions ?? [], price,
+    };
+    this.log("work_order", { room: st.code, fit: plan.fit, price, deliverable: plan.deliverable.length, acceptance: plan.acceptance.length });
+    return plan;
+  }
+
+  private dealFallbackPlan(st: RoomState, why: string): DealPlan {
+    this.log("work_order", { room: st.code, fit: "undecided", price: "unknown", fallback: why });
+    return { fit: "undecided", service: DEAL_SERVICE_NONE, inputs: [], deliverable: [], acceptance: [], notIncluded: [], open: [DEAL_FALLBACK_QUESTION], price: "unknown", fallback: why };
+  }
+
+  /**
+   * v7: the fenced work-order block for for_all. Frame, keys and the price word are code; every model line is checked for
+   * all readers (no other seat's wording, no names, no contacts, no amount of the price answers, no talk of money).
+   * A required list that the checks empty gets one fixed line that says so.
+   */
+  private dealBlock(st: RoomState, g: SpanGuard, p: DealPlan, c: WCount): string {
+    const rd = this.readersAll(st);
+    const names = this.displayNames(st);
+    const fixed = new Set([DEAL_FALLBACK_QUESTION, DEAL_SERVICE_NONE]);
+    const line = (t: string): string | null => {
+      if (fixed.has(t)) return t;
+      const r = this.deAlias(st, t, null, "one side").replace(/[`\r\n]+/g, " ").replace(/^[#\s>*-]+/, "").replace(/\s+/g, " ").trim();
+      c.total++;
+      if (!r || mentionsMoney(r) || !this.itemOk(st, g, r, rd) || names.some((n) => this.hasWord(r, n))) {
+        c.n++;
+        return null;
+      }
+      return r;
+    };
+    const lines = (xs: string[]) => (c.bare && !p.fallback ? [] : xs.map(line).filter((x): x is string => x !== null)).slice(0, 5);
+    const sure = p.fit === "yes" || p.fit === "partly";
+    const needed = (xs: string[], need: boolean) => {
+      const out = lines(xs);
+      return out.length || !need ? out : [DEAL_WITHHELD];
+    };
+    const service = (c.bare && !p.fallback ? null : line(p.service)) ?? DEAL_WITHHELD;
+    const inputs = (c.bare ? [] : p.inputs.map((x) => line(`${x.name}: ${x.why}`)).filter((x): x is string => x !== null && /^[^:]{1,40}: \S/.test(x))).slice(0, 8);
+    return [
+      DEAL_HEAD,
+      "```work-order",
+      `fit: ${p.fit}`,
+      `service: ${service}`,
+      "inputs_needed:",
+      ...inputs.map((x) => `- ${x}`),
+      "deliverable:",
+      ...needed(p.deliverable, sure).map((x) => `- ${x}`),
+      "acceptance:",
+      ...needed(p.acceptance, sure).map((x) => `- ${x}`),
+      "not_included:",
+      ...needed(p.notIncluded, p.fit === "partly").map((x) => `- ${x}`),
+      `price: ${p.price}`,
+      "open_questions:",
+      ...lines(p.open).map((x) => `- ${x}`),
+      "```",
+    ].join("\n");
+  }
+
+  /** v7: a deal room that ends without a normal result still carries one work-order block: undecided, price unknown. */
+  private dealFallback(st: RoomState, why: string): string {
+    if (!this.isDeal(st)) return "";
+    return "\n" + this.dealBlock(st, this.guard(st), this.dealFallbackPlan(st, why), wc());
+  }
+
+  /** v7: the first next step of each side, when the work can go ahead (fit yes or partly, price ranges overlap). */
+  private dealFirstSteps(st: RoomState, p: DealPlan | undefined): Map<string, string> {
+    const m = new Map<string, string>();
+    if (!p || p.fallback || p.price !== "overlap" || (p.fit !== "yes" && p.fit !== "partly")) return m;
+    const sides = this.dealSides(st);
+    if (sides.buyer) m.set(sides.buyer, DEAL_BUYER_STEP);
+    if (sides.seller) m.set(sides.seller, DEAL_SELLER_STEP);
+    return m;
+  }
+
+  private sfAudiences(st: RoomState, v: SfFit, c: WCount = wc(), deal?: DealPlan): Record<string, string> {
     const d = (t: string) => this.deAlias(st, t, null, "one side");
     const g = this.guard(st), rd = this.readersAll(st);
     const why = this.listWh(st, g, v.reasons, rd, d, c);
@@ -1521,11 +1692,12 @@ export class MediatorWorker {
       open.length ? `Open questions: ${open.join(" ")}` : "",
       cav.length ? `Caveat: ${cav.join(" ")}` : "",
       `What each side reported is ${SELF_REPORTED}.`,
+      deal ? this.dealBlock(st, g, deal, c) : "",
       brief ?? "",
     ].filter(Boolean).join("\n");
     const aud: Record<string, string> = { for_all: lines };
     if (this.hostId(st)) aud.for_host = lines + this.hostCounts(st);
-    Object.assign(aud, this.stepsAudiences(st, g, v.next_steps, c, "one side"));
+    Object.assign(aud, this.stepsAudiences(st, g, v.next_steps, c, "one side", this.dealFirstSteps(st, deal)));
     return aud;
   }
 
@@ -1549,12 +1721,13 @@ export class MediatorWorker {
    * seat's answer wording is left out (SpanGuard), and aliases become "your owner" / a neutral phrase. Fewer than two
    * usable steps are filled up with code-written ones. A model that gave no steps at all leaves the v4 shape (no block).
    */
-  private stepsAudiences(st: RoomState, g: SpanGuard, ns: NextStep[] | undefined, c: WCount, other: string): Record<string, string> {
+  private stepsAudiences(st: RoomState, g: SpanGuard, ns: NextStep[] | undefined, c: WCount, other: string, first?: Map<string, string>): Record<string, string> {
     const out: Record<string, string> = {};
-    if (!this.anySteps(ns?.map((x) => x.steps))) return out;
+    // v7: a deal room's code-written first step makes the block even when the model wrote no steps.
+    if (!this.anySteps(ns?.map((x) => x.steps)) && !first?.size) return out;
     for (const id of st.respondents) {
-      const raw = ns!.find((x) => x.alias === st.aliases.get(id))?.steps ?? [];
-      out[`for_seat:${id}`] = this.stepsBlock(st, g, id, raw, c, null, other);
+      const raw = ns?.find((x) => x.alias === st.aliases.get(id))?.steps ?? [];
+      out[`for_seat:${id}`] = this.stepsBlock(st, g, id, raw, c, null, other, first?.get(id));
     }
     return out;
   }
@@ -1570,10 +1743,10 @@ export class MediatorWorker {
    * not set (teammate_match, shortlist): a step that mentions another alias is left out, so a step can never point at
    * another participant beyond what the template's result already says.
    */
-  private stepsBlock(st: RoomState, g: SpanGuard, id: string, raw: string[], c: WCount, fixed: string[] | null, other?: string): string {
+  private stepsBlock(st: RoomState, g: SpanGuard, id: string, raw: string[], c: WCount, fixed: string[] | null, other?: string, first?: string): string {
     const names = this.displayNames(st);
     const mine = st.aliases.get(id);
-    const keep: string[] = [];
+    const keep: string[] = first ? [first] : [];
     for (const t of c.bare ? [] : fixed ? [] : raw) {
       c.total++;
       if (other === undefined && [...t.matchAll(/\bP\d{1,3}\b/g)].some((m) => m[0] !== mine)) {
@@ -1790,7 +1963,7 @@ export class MediatorWorker {
   }
 
   private async fallback(st: RoomState): Promise<void> {
-    const aud: Record<string, string> = { for_all: FALLBACK + this.reviewFallback(st, "no_result") };
+    const aud: Record<string, string> = { for_all: FALLBACK + this.reviewFallback(st, "no_result") + this.dealFallback(st, "no_result") };
     if (this.hostId(st)) aud.for_host = aud.for_all + this.hostCounts(st);
     await this.postAndClose(st, aud, "failed");
   }
@@ -1850,7 +2023,7 @@ export class MediatorWorker {
     this.stats.fallbacks++;
     this.log("room_aborted", { room: st.code, why });
     try {
-      const aud = { for_all: FALLBACK };
+      const aud = { for_all: FALLBACK + this.dealFallback(st, why.split(":")[0]) };
       await this.api.result(st.code, aud, await sha256Hex(canonicalJson({ recommendation_sha256: null, audiences: aud })));
     } catch (e) {
       this.log("fallback_not_posted", { room: st.code, kind: e instanceof ApiError ? e.code : "error" });

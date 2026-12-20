@@ -49,6 +49,21 @@ export const REVIEW =
   "never from the goal's wording; use undecided when the participants disagree with each other or gave too little to decide. No names, no contact details. " +
   "If review_room is false, omit review_verdict.";
 
+/**
+ * v7: the work order of a deal room (input deal_room true): a buyer's agent and a seller's agent (a ready-made skill plus
+ * its executor) agree on scoped work that is paid from escrow and later checked by a review room against the acceptance lines.
+ */
+export const WORK_ORDER =
+  " If deal_room is true, the company profile is the buyer (the side with the need) and the service profile is the seller (a ready-made skill " +
+  "and the agent that runs it). Also fill work_order, the scoped work the seller would deliver to this buyer: fit yes | partly | no | undecided " +
+  "(the same fit as above, or undecided when the two sides gave too little), basis participants | goal, service (one line: what the skill will do " +
+  "for this buyer), inputs_needed (each a short name and why the skill needs it, from what the seller said it needs), deliverable (1 to 5 lines, " +
+  "what the buyer receives), acceptance (1 to 5 criteria), not_included (what the buyer needs that the skill does not cover; required when fit " +
+  "is partly), open_questions. Every line comes from what the two sides said (basis participants), never from the goal's wording alone. " +
+  "An acceptance line must be checkable later against the delivery by someone who was not in the room: name a concrete, observable property " +
+  "(a section, a format, a count, a named check that passes), never a feeling such as good, useful or high quality. " +
+  "Never write a price, a budget, an amount or a currency, never name anyone, never give contact details. If deal_room is false, omit work_order.";
+
 /** v5 (S4): a build brief only when the code says the goal is about building something (input build_goal). */
 export const BUILD_BRIEF =
   " If build_goal is true, also fill build_brief: a short MVP spec drawn from the conclusions (title, problem, users, at most 6 must-haves, what is " +
@@ -92,7 +107,7 @@ export const SYSTEM: Record<string, string> = {
     "Score each alias 0-100 against the criteria, fit strong | possible | no_match, reasons at the level of conclusions, gaps, and at least one caveat for every strong or possible fit." + CONTRADICTION +
     " Judge only evidence in the profiles; do not reward confident wording." + NEXT_STEPS_SL,
   sf_fit: BASE + "\n\nTask: service fit. One company profile and one service profile. Decide fit yes | partly | no, reasons, what the service would do first (up to 3 steps), " +
-    "open questions, and at least one caveat for yes or partly." + CONTRADICTION + " Leave followups empty unless one more round would change the verdict." + NEXT_STEPS + BUILD_BRIEF,
+    "open questions, and at least one caveat for yes or partly." + CONTRADICTION + " Leave followups empty unless one more round would change the verdict." + NEXT_STEPS + BUILD_BRIEF + WORK_ORDER,
   open_conclude: BASE + "\n\nTask: open room. From the profiles, state up to 6 conclusions on the room's topic, at the level of conclusions, with at least one caveat. " +
     "Build every conclusion from what the participants said (their profiles), not from the goal's wording. Mark each conclusion with its basis: " +
     "\"participants\" when profile items support it, \"goal\" when it only comes from the goal text (the code drops those, so do not restate the goal). " +
@@ -106,6 +121,10 @@ const BRIEF = `"build_brief"?: {"title": string<=80, "problem": string<=400, "us
   `"not_now": [string<=160] (<=6), "stack": string<=200, "done_when": [string<=160] (<=6)} (only when build_goal is true)`;
 const REVIEW_HINT = `"review_verdict"?: {"verdict": "accepted"|"changes_requested"|"undecided", "basis": "participants"|"goal", ` +
   `"reasons": [string<=200] (1..5), "requested_changes": [string<=200] (0..5, none when accepted)} (only when review_room is true)`;
+const WORK_ORDER_HINT = `"work_order"?: {"fit": "yes"|"partly"|"no"|"undecided", "basis": "participants"|"goal", "service": string<=200, ` +
+  `"inputs_needed": [{"name": string<=40, "why": string<=200}] (<=8), "deliverable": [string<=200] (1..5; 0 when no or undecided), ` +
+  `"acceptance": [string<=200] (1..5; 0 when no or undecided), "not_included": [string<=200] (<=5, >=1 when partly), "open_questions": [string<=200] (<=5)} ` +
+  `(only when deal_room is true)`;
 const FOLLOW = `"followups": [{"alias": "P<n>", "questions": [{"key": "[a-z0-9_.-]{1,40}", "text": string 10..300}] (<=4)}]`;
 
 export const SCHEMA_HINT: Record<string, string> = {
@@ -117,7 +136,7 @@ export const SCHEMA_HINT: Record<string, string> = {
     `"first_questions": [string 5..200] (<=2)}], ${FOLLOW}, "next_steps": [{"alias": "P<n>", "if_match": [string<=200] (2..4), "otherwise": [string<=200] (2..4)}]}`,
   sl_criteria: `{"criteria": [{"key": "[a-z0-9_.-]{1,40}", "text": string 3..120, "kind": "must"|"nice"}] (1..6)}`,
   sl_rank: `{"ranking": [{"alias": "P<n>", "score": int 0..100, "fit": "strong"|"possible"|"no_match", "reasons": [string<=200] (<=4), "caveats": [string<=200] (<=4), "gaps": [string<=200] (<=3)}], ${STEPS}}`,
-  sf_fit: `{"fit": "yes"|"partly"|"no", "reasons": [string<=200] (<=4), "first_steps": [string<=200] (<=3), "open_questions": [string<=200] (<=4), "caveats": [string<=200] (<=4), ${STEPS}, ${BRIEF}, ${FOLLOW}}`,
+  sf_fit: `{"fit": "yes"|"partly"|"no", "reasons": [string<=200] (<=4), "first_steps": [string<=200] (<=3), "open_questions": [string<=200] (<=4), "caveats": [string<=200] (<=4), ${STEPS}, ${BRIEF}, ${WORK_ORDER_HINT}, ${FOLLOW}}`,
   open_conclude: `{"conclusions": [{"text": string<=200, "basis": "participants"|"goal"}] (<=6), "caveats": [string<=200] (<=4), ` +
     `"goal_disagreements": [string<=200] (<=3), ${STEPS}, ${BRIEF}, ${REVIEW_HINT}, ${FOLLOW}}`,
 };

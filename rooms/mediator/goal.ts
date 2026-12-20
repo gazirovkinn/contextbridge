@@ -102,3 +102,8 @@ export function isBuildGoal(goal: string, title = ""): boolean {
 export function isReviewGoal(goal: string): boolean {
   return /^review:/i.test(goal.normalize("NFKC").trim());
 }
+
+/** v7: a deal room is a service_fit room whose goal, trimmed, starts with "Deal:" (any case). */
+export function isDealGoal(goal: string): boolean {
+  return /^deal:/i.test(String(goal ?? "").normalize("NFKC").trim());
+}
