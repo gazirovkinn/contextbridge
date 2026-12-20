@@ -1,6 +1,6 @@
 // v11 room dashboard for the testing phase: reads the mediator's transcripts (`--transcript-dir`) and shows every room:
 // one lane per seat plus the mediator, raw text or summaries, guard decisions, the final texts of all audiences, counts.
-//   deno run -A dashboard/main.ts --transcript-dir DIR [--port 8787]
+//   deno run -A dashboard/main.ts --transcript-dir DIR [--port 8788]
 // Bound to 127.0.0.1 only. No external assets (the look is rooms/web/styles.css, served from disk). It shows every
 // participant's answers: use it only with testers who know.
 import { readTranscript, transcriptFile } from "../mediator/transcript.ts";
@@ -10,7 +10,7 @@ import { PAGE } from "./page.ts";
 export type DashOptions = { dir: string; port: number };
 
 export function parseArgs(argv: string[]): DashOptions {
-  const o: DashOptions = { dir: "", port: 8787 };
+  const o: DashOptions = { dir: "", port: 8788 }; // 8787 is the local rooms server
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--transcript-dir") o.dir = argv[++i] ?? "";
