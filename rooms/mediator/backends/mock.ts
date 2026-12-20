@@ -164,6 +164,32 @@ function mockReview(ps: Prof[]): Record<string, unknown> {
   };
 }
 
+/**
+ * v7: a deal room's work order from the two profiles only: what the seller's skill covers of the buyer's needs. fit
+ * follows the room's fit (yes, partly, no), undecided when the buyer named no need at all. Never a price.
+ */
+function mockWorkOrder(company: Prof, service: Prof, met: string[], open: string[], fit: string): Record<string, unknown> {
+  if (!company.profile.needs.length) {
+    return { fit: "undecided", basis: "participants", service: "The two sides did not say enough about the work.", deliverable: [], acceptance: [], open_questions: ["What exactly does the buyer need done?"] };
+  }
+  const limits = company.profile.constraints.map((i) => i.text);
+  const inputs = [
+    ...(met.length ? [{ name: "pages", why: `The skill reads the buyer's pages to check ${met.slice(0, 2).join(" and ")}.` }] : []),
+    ...(limits.length ? [{ name: "limits", why: `The buyer's limits shape the work: ${limits.slice(0, 3).join(", ")}.` }] : []),
+  ];
+  const sure = fit === "yes" || fit === "partly";
+  return {
+    fit,
+    basis: "participants",
+    service: met.length ? `The seller's skill delivers ${met.slice(0, 3).join(", ")} work for the buyer.` : "The seller's skill does not cover what the buyer needs.",
+    inputs_needed: inputs,
+    deliverable: sure ? met.slice(0, 5).map((m) => `A written ${m} report for the buyer.`) : [],
+    acceptance: sure ? met.slice(0, 5).map((m) => `The ${m} report has a findings section with at least three numbered findings.`) : [],
+    not_included: open.slice(0, 5),
+    open_questions: open.slice(0, 3).map((o) => `Who covers ${o} for the buyer?`),
+  };
+}
+
 const TECH = new Set(["rust", "python", "typescript", "react", "frontend", "backend", "postgres", "sql", "web development", "mobile apps", "kubernetes"]);
 
 /** v5 (S4): a build brief from the profiles' shared terms (only when the worker says the goal is a build goal). */
@@ -310,6 +336,7 @@ export class MockBackend implements Backend {
           out.next_steps = ps.map((p) => mockSteps(p, `fit ${fit}`));
           if (inp.build_goal === true) out.build_brief = mockBrief(ps, met);
         }
+        if (inp.deal_room === true) out.work_order = mockWorkOrder(company, service, met, open, fit);
         return out;
       }
       case "open_conclude": {

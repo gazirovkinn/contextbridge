@@ -158,6 +158,28 @@ export const BuildBrief = obj({
 export type BuildBrief = { title: string; problem: string; users: string; must_have: string[]; not_now: string[]; stack: string; done_when: string[] };
 
 // ---- service_fit ----
+/** Any value: a raw optional block passes the closed schema untouched and is validated on its own by the worker. */
+const RawBlock: Schema<unknown> = (v) => ({ ok: true, value: v });
+/**
+ * v7: the work order of a deal room (a service_fit room whose goal starts with "Deal:"). Validated on its own by the
+ * worker (WorkOrder), so an invalid work order costs the room only its work order (printed as undecided), never its result.
+ * The price line is never written by the model: the code compares the two private price answers.
+ */
+export const WO_FITS = ["yes", "partly", "no", "undecided"] as const;
+export type WorkOrder = {
+  fit: typeof WO_FITS[number]; basis: "participants" | "goal"; service: string; inputs_needed: { name: string; why: string }[];
+  deliverable: string[]; acceptance: string[]; not_included: string[]; open_questions: string[];
+};
+export const WorkOrder = obj({
+  fit: enumOf(WO_FITS),
+  basis: enumOf(["participants", "goal"] as const),
+  service: Reason,
+  inputs_needed: arr(obj({ name: str(1, 40, /^[^:`\n]+$/), why: Reason }), 0, 8),
+  deliverable: arr(Reason, 0, 5),
+  acceptance: arr(Reason, 0, 5),
+  not_included: arr(Reason, 0, 5),
+  open_questions: arr(Reason, 0, 5),
+}, ["inputs_needed", "not_included", "open_questions"]);
 export const SfFit = obj({
   fit: enumOf(["yes", "partly", "no"] as const),
   reasons: arr(Reason, 0, 4),
@@ -166,11 +188,12 @@ export const SfFit = obj({
   caveats: arr(Reason, 0, 4),
   next_steps: NextSteps,
   build_brief: BuildBrief,
+  work_order: RawBlock,
   followups: Followups,
-}, ["next_steps", "build_brief"]);
+}, ["next_steps", "build_brief", "work_order"]);
 export type SfFit = {
   fit: "yes" | "partly" | "no"; reasons: string[]; first_steps: string[]; open_questions: string[]; caveats: string[];
-  next_steps?: NextStep[]; build_brief?: BuildBrief; followups: Followup[];
+  next_steps?: NextStep[]; build_brief?: BuildBrief; work_order?: unknown; followups: Followup[];
 };
 
 // ---- open ----
@@ -287,6 +310,31 @@ export function repairStepsRaw(v: unknown): unknown {
       const out: Record<string, unknown> = { alias: o.alias };
       for (const k of ["steps", "if_match", "otherwise"]) if (o[k] !== undefined && o[k] !== null) out[k] = strList(o[k], 4, 200);
       return out;
+    });
+  }
+  return rec;
+}
+
+/**
+ * v7: the work order's lines are cut to their limits (over-long lines at a word, extra items dropped, a colon in an
+ * input name made a dash), so one long line never costs the room its work order. Nothing is invented.
+ */
+export function repairWorkOrderRaw(v: unknown): unknown {
+  if (typeof v !== "object" || v === null || Array.isArray(v)) return v;
+  const rec = { ...(v as Record<string, unknown>) };
+  if (typeof rec.service === "string") rec.service = cutText(rec.service, 200);
+  for (const [k, max] of [["deliverable", 5], ["acceptance", 5], ["not_included", 5], ["open_questions", 5]] as const) {
+    if (rec[k] === null) delete rec[k];
+    else rec[k] = strList(rec[k], max, 200);
+  }
+  if (rec.inputs_needed === null) delete rec.inputs_needed;
+  else if (Array.isArray(rec.inputs_needed)) {
+    rec.inputs_needed = rec.inputs_needed.filter((x) => x && typeof x === "object" && !Array.isArray(x)).slice(0, 8).map((x) => {
+      const o = x as Record<string, unknown>;
+      return {
+        name: typeof o.name === "string" ? cutText(o.name.replace(/[:`\r\n]+/g, " - "), 40) : o.name,
+        why: typeof o.why === "string" ? cutText(o.why, 200) : o.why,
+      };
     });
   }
   return rec;
