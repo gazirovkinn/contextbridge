@@ -27,7 +27,7 @@ import {
   BANK, consentText, criterionQuestion, DEEP_BANK, EU_AI_ACT_LABEL, hintOf, MIN_ANSWERING, type PlannedQuestion, ROLES,
   SEAL_SENTENCE, SHARE_REFS, type Template, topicQuestion,
 } from "./templates.ts";
-import { canon, fold, truncate } from "./text.ts";
+import { canon, fold, truncate, windows } from "./text.ts";
 import { isWeakSeat } from "./weak.ts";
 
 export type WorkerOptions = {
@@ -229,6 +229,14 @@ const PUBLIC_TEXTS: string[] = [
   ...Object.values(BANK).flatMap((r) => Object.values(r).flat().map((q) => q.text)),
   ...Object.values(DEEP_BANK).flat().map((q) => q.text),
 ];
+
+/** v9: 20-character windows of the code's own texts; a "restatement" that repeats one of them is not a restatement. */
+let codeWindows: Set<string> | undefined;
+const repeatsCodeText = (t: string): boolean => {
+  codeWindows ??= new Set(PUBLIC_TEXTS.flatMap((x) => [...windows(x)]));
+  for (const w of windows(t)) if (codeWindows.has(w)) return true;
+  return false;
+};
 
 const defaultShuffle = <T>(xs: T[]): T[] => {
   const a = [...xs];
@@ -1299,8 +1307,9 @@ export class MediatorWorker {
    * price amount, a distinctive token or a private word of a seat, or one that fails the slot's own rule (money words,
    * goal echo, the input-line shape), gets no second chance. The model sees those lines only, each with a fixed note,
    * and gives a shorter restatement or "" (drop). A restatement replaces the line only if it is not longer, passes the
-   * same hard rules for every reader set and carries no answer material of ANY seat (so it cannot swap one seat's wording
-   * for another's, the reader's own included). Everything is then composed and checked as before (itemOk, seatLines,
+   * same hard rules for every reader set, carries no answer material of ANY seat (so it cannot swap one seat's wording
+   * for another's, the reader's own included) and repeats no 20 characters of the code's own texts (questions, template
+   * sentences: found by the suite's copying backend, which answered with the room's question texts). Everything is then composed and checked as before (itemOk, seatLines,
    * the block checks), so a line that still fails is withheld as before. At most one call per stage, and only inside the
    * room's call budget. Logged as counts only (`rephrase`), never a line.
    */
@@ -1347,7 +1356,7 @@ export class MediatorWorker {
     let kept = 0;
     asked.forEach((a, i) => {
       const x = (out[i] as string).replace(/\s+/g, " ").trim();
-      if (!x || x.length > a.text.length) return;
+      if (!x || x.length > a.text.length || repeatsCodeText(x)) return;
       const ok = a.slots.every((s) =>
         s.readers.every((rd) => this.hardOk(st, s, x, rd) && g.ok(this.neutral(st, this.deAlias(st, x, rd.length === 1 ? rd[0] : null, "one side")), strict))
       );
