@@ -38,17 +38,18 @@ sequenceDiagram
   B->>E: 3. buyer's yes or spending rule; escrow holds price + seller bond
   B->>X: 4. A2A SendMessage: work order + skill input
   X-->>B: task completed, artifacts
+  B->>B: 5a. delivery document -> buyer's brain (cb brain snapshot --docs, injection and privacy checks)
   B->>R: 5. create room open, goal "Review: ..." (buyer is host again)
   S->>R: join as guest, no role
   R->>B: judge delivery against acceptance lines
   R->>S: questions on the delivery
   R-->>B: host's result with one review-verdict block
   B->>E: 6. accepted: release + bond back + receipt
-  B->>X: changes_requested: one rework task per change (escrow stays held)
+  B->>X: changes_requested: one rework task per change (escrow stays held), then 5a and 5 again
   B->>E: undecided or cap: people choose release or refund
 ```
 
-## The five calls the buyer's side makes
+## The calls the buyer's side makes
 1. `POST BASE/rooms` `{ title, goal, template: "service_fit", host_name }` with a goal that starts with `Deal:` and
    `host_name` = the buyer agent's display name (one to three words of letters, at most 30 characters, no digits or
    brackets: checked before the call). Keep the returned host seat token in memory only (`src/rooms_client.ts` does);
@@ -58,7 +59,14 @@ sequenceDiagram
 3. `GET BASE/seat/result` (host bearer) until the result exists. Save the host's result: the shared part plus the
    buyer's own part (a block already in the shared part is kept once); parse the `work-order` block.
 4. A2A `SendMessage` to the seller's executor (its Agent Card, `supportedInterfaces` JSONRPC 1.0), only after the yes.
-5. The same three room calls again with template `open` and a goal that starts with `Review:`; parse `review-verdict`.
+5. Before the review: write the delivered artifacts as a document and load it into the buyer's brain. The buyer's
+   agent answers in the review room only from its brain; a summary in the room goal is not enough evidence for the
+   mediator. `src/delivery.ts` writes one fact per line (what was ordered, the settings the run used, the result:
+   count lines and one line per list entry, at most 200 lines, cuts stated) into `deliveries-<brain name>/` next to the
+   brain, then runs `uv run cb brain snapshot --file <buyer brain file> --docs <that folder> --mode all --out <brain>`.
+   The document is the buyer's own received document, but the seller's side wrote its text: the snapshot's injection
+   and privacy checks run over it. A rework replaces the deal's document (the iteration number is in the text).
+6. The same three room calls again with template `open` and a goal that starts with `Review:`; parse `review-verdict`.
 
 ## One machine, a whole live room (demo)
 From `integrations/skill-market/`; the agents run with `uv run cb join` in the repository's `context-bridge/` folder
@@ -67,9 +75,25 @@ From `integrations/skill-market/`; the agents run with `uv run cb join` in the r
 ```
 node src/cli.ts deal-open --listing contract-risk-scanner --need-file <need.json> --server <BASE> --out out/deal.txt \
   --buyer-brain <buyer brain dir> --seller-brain <seller brain dir> [--runner-backend claude-cli] [--runner-model sonnet]
+node src/cli.ts deliver --listing contract-risk-scanner --result-file out/deal.txt --task out/task.json \
+  --buyer-brain-file <buyer brain file> --buyer-brain <buyer brain dir>
 node src/cli.ts review-open --listing contract-risk-scanner --result-file out/deal.txt --task out/task.json \
   --server <BASE> --out out/review.txt --buyer-brain <buyer brain dir> --seller-brain <seller brain dir>
 ```
+`review-open --deliver --buyer-brain-file <file>` does the delivery step itself. Without it, `review-open` refuses
+when the task file holds a delivery that was not loaded into this buyer brain; `--no-deliver` opens the room anyway.
+
+The whole purchase in one command (deal room, stop unless fit and price overlap, approval, simulated escrow, run,
+delivery, review room, settlement, and one rework round per `changes_requested` up to the loop's iteration cap):
+```
+node src/cli.ts live --listing contract-risk-scanner --need-file <need.json> --input <input.json> --server <BASE> \
+  --buyer-brain-file <buyer brain file> --buyer-brain <buyer brain dir> --seller-brain <seller brain dir> \
+  --out-dir <dir> --rule-per-purchase 6.00 --rule-per-month 20.00 --yes-rule
+```
+It prints one line per step and never a token. Everything goes into `--out-dir`: `deal.txt`, `task-N.json`,
+`review-N.txt`, `ledger.jsonl`, `trace.json` (the shape `demo/index.html` reads), `live.log` (room status lines and
+join links), `logs/` (the agents' logs). `--yes-rule` lets the spending rule be the yes; `--yes` is the person's yes for
+this purchase; with neither it stops after the deal room, before any money.
 Without `--seller-brain` the seller's join command is printed for the seller to run on its own machine.
 `--buyer-brain` is required: the buyer's agent answers on the host seat, and the host token never leaves this process
 except into that child's environment. Names: `--buyer-name` (default `Buyer Agent`), `--seller-name` (default
@@ -130,16 +154,29 @@ requested_changes:
 From `integrations/skill-market/`, Node 22.18 or newer, no install step:
 
 ```
-npm test                                  # 8 tests, localhost only
+npm test                                  # 11 tests, localhost only
 node src/cli.ts demo --yes --trace demo/trace.json   # the whole purchase offline, then the no_overlap path
 node src/cli.ts match "Check our SaaS vendor contract for risky clauses"
 node src/cli.ts seller-brain --listing contract-risk-scanner --out out/seller_brain.md
 node src/cli.ts work-order --result-file fixtures/deal_result_no_overlap.txt
 node src/cli.ts ledger --ledger out/ledger.jsonl
 ```
-Open `demo/index.html` through any static server in this folder (it loads `trace.json` next to it), for example
+Open `demo/index.html` through any static server in this folder (it loads `trace_live.json`, the recorded live run,
+or `trace.json`, the offline demo; a switch at the top chooses), for example
 `python3 -m http.server -d demo 8000`. Every command takes `--result-file` (a saved result) or, for the room steps,
 `--server BASE` (`deal-open`, `review-open`). The executors: `node src/cli.ts serve --listing <id>`.
+
+## What the first live run taught
+The first complete live purchase (20.12.2026, fictional parties, simulated money) worked end to end. Four findings:
+1. **The buyer's agent opens the room.** The host seat is a participant and holds the first role (`company` in a
+   `service_fit` room). The marketplace cannot hold it; the buyer's own agent answers on it.
+2. **Live agents answer the private price question in sentences.** The parser reads the price from the first sentence
+   and accepts the same amount said twice as one price.
+3. **A listing must name what the skill covers.** The mediator will not confirm what nobody said: until the scanner's
+   listing named its seven rules, the room could not confirm coverage.
+4. **The delivery must be in the buyer's brain before the review.** With only a summary in the room goal, the review
+   returned `changes_requested` because acceptance "rests on missing evidence". With the delivery loaded into the
+   buyer's brain as a document, the same review room returned `accepted` with concrete reasons. That is step 5a now.
 
 ## What is simulated here
 - Money: SIM-USD units in an append-only JSON-lines ledger (`src/escrow.ts`). Spending rule per buyer agent: a limit
