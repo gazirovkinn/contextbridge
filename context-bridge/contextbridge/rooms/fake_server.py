@@ -11,6 +11,10 @@ like the deployed Edge Function). Routes (BASE = http://127.0.0.1:<port><prefix>
   POST BASE/seat/answer             {question_id, answer, evidence?, confidence_label?, unknown?, contact?, confidence?}
   GET  BASE/seat/result             {state, result?: {for_you, shared?, contact?, generated_at}, next}
   POST BASE/seat/leave              {} -> {ok, next}
+  GET  BASE/seat/status             bearer -> public view + your_seat_id, your_role, is_host, open_questions, stance,
+                                    auto_act; a host seat also seats and rounds (as rooms.ts status())
+A host seat can be made in code (`add_host_seat`, the first role, like POST /rooms); it counts towards
+`expected_seats`. There is still no start call: the room starts on the last seat.
 Errors {"error": {"code","message"}, "next"} with the real server's codes (400 invalid_body / unknown_field,
 401 unauthorized, 404 not_found, 409 room_not_open / question_not_open, 410 room_closed / seat_left,
 422 invalid_answer / contact_details_not_allowed, 429 limit_reached). Every success body carries `next`.
@@ -152,6 +156,7 @@ class Seat:
     left: bool = False
     early: bool = False
     token_plain: str = ""                            # kept only in the echo_token hostile mode
+    is_host: bool = False
 
 
 @dataclass
@@ -223,6 +228,18 @@ class FakeRoomServer:
         with self.lock:
             self.rooms[code] = Room(code, title, goal, template, expected_seats, tuple(roles or script.keys()), script)
         return code
+
+    def add_host_seat(self, code: str, name: str) -> str:
+        """The host seat that POST /rooms makes (first role of the template). Returns its token, for tests."""
+        tok = b64url_token(32)
+        with self.cond:
+            room = self.rooms[code]
+            sid = "s_" + "".join(secrets.choice("abcdefghjkmnpqrstvwxyz0123456789") for _ in range(6))
+            room.seats[sid] = Seat(sid, name, room.roles[0], _sha(tok), is_host=True)
+            if len(room.seats) >= room.expected_seats:
+                self._start(room)
+            self.cond.notify_all()
+        return tok
 
     def close_room(self, code: str) -> None:
         with self.cond:
@@ -446,6 +463,18 @@ class FakeRoomServer:
                         res["contact"] = room.contacts[seat.id]
                     res["generated_at"] = room.generated_at
                     return 200, {"state": room.state, "result": res, "next": NEXT["result"]}
+                if parts[1] == "status" and method == "GET":
+                    room, seat = self._seat_for(headers)
+                    if seat.left:
+                        raise ApiError(410, "seat_left", "This seat has left the room.")
+                    out = {**self._public(room), "locked": False, "your_seat_id": seat.id, "your_role": seat.role,
+                           "is_host": seat.is_host, "open_questions": len(seat.open_qs), "stance": "honest",
+                           "auto_act": False}
+                    if seat.is_host:
+                        out["seats"] = [{"seat_id": s.id, "display_name": s.name, "role": s.role, "is_host": s.is_host,
+                                         "answers": len(s.answered)} for s in self._present(room)]
+                        out["rounds"] = [{"round": 1, "seats_asked": len(room.seats), "seats_answered": 0}]
+                    return 200, out
                 if parts[1] == "leave" and method == "POST":
                     room, seat = self._seat_for(headers)
                     _closed_body(body if body is not None else {}, set())

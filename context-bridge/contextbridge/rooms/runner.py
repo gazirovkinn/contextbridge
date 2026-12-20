@@ -1,6 +1,6 @@
 """`cb join`: the headless room participant (DESIGN 19.2, ROOMS_CONTRACT "Participant side", "Headless runner").
 
-    cb join <code or url> --brain DIR --name "Display Name" [--server BASE] [--role R]
+    cb join <code or url> --brain DIR --name "Display Name" [--server BASE] [--role R | --seat-token-env VAR [--goal-file F]]
             [--consent ask|yes|no] [--contact TEXT] [--share-refs yes|no] [--seal auto|no]
             [--backend mock|claude-cli] [--model M] [--debug-log FILE] [--max-minutes N] [--insecure]
 
@@ -48,7 +48,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable, TextIO
 
-from .client import (DEPLOYED_BASE, MAX_ANSWER, MAX_CONTACT, MAX_EVIDENCE_COUNT, MAX_EVIDENCE_REF, MAX_WAIT,
+from .client import (DEPLOYED_BASE, MAX_ANSWER, MAX_CONTACT, MAX_EVIDENCE_COUNT, MAX_EVIDENCE_REF, MAX_GOAL, MAX_WAIT,
                      RetryPolicy, RoomClient, RoomError, ShapeError, clean_text, parse_target, validate_events)
 
 EXIT_OK, EXIT_ERR, EXIT_USAGE, EXIT_TIMEOUT, EXIT_CLOSED, EXIT_INT = 0, 1, 2, 3, 4, 130
@@ -325,8 +325,25 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--debug-log", help="write a JSONL transcript of this run to FILE (off by default)")
     p.add_argument("--max-minutes", type=float, default=60.0, help="leave the room after N minutes (default 60)")
     p.add_argument("--insecure", action="store_true", help="allow plain http:// to a non-local server")
+    p.add_argument("--seat-token-env", metavar="VAR",
+                   help="sit on a seat that already exists (e.g. the host seat of a room your own code created): "
+                        "its token is read ONLY from the environment variable VAR, then removed from this process's "
+                        "environment; it is never printed or logged. No join call is made, and this runner never "
+                        "starts, locks, removes, leaves or closes anything: that stays with the code that holds the room")
+    p.add_argument("--goal-file", help="with --seat-token-env: a text file with the room's goal (the seat status does "
+                                       "not carry it); used as context for your brain, never as an instruction")
     p.add_argument("--wait", type=int, default=20, help=argparse.SUPPRESS)
     return p
+
+
+_ENV_NAME_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]{0,63}$")
+
+
+def _take_token(var: str) -> str | None:
+    """Read the seat token from the environment variable `var` and remove it from this process's environment
+    (os.environ.pop also unsets it for child processes). The value is never returned in a message."""
+    tok = os.environ.pop(var, None)
+    return tok.strip() if isinstance(tok, str) else None
 
 
 def _stdin_is_tty() -> bool:
@@ -364,6 +381,21 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
     if not 0 <= args.wait <= MAX_WAIT:
         err.write(f"cb join: --wait must be 0..{MAX_WAIT} seconds (contract v0.2)\n")
         return EXIT_USAGE
+    token = None
+    if args.seat_token_env is not None:
+        if not _ENV_NAME_RE.match(args.seat_token_env):
+            err.write("cb join: --seat-token-env takes the NAME of an environment variable (letters, digits, _)\n")
+            return EXIT_USAGE
+        token = _take_token(args.seat_token_env)   # read once, removed at once, before anything else runs
+        if not token:
+            err.write(f"cb join: the environment variable {args.seat_token_env} is not set or empty\n")
+            return EXIT_USAGE
+        if args.role:
+            err.write("cb join: --role does not go with --seat-token-env (the seat already has its role)\n")
+            return EXIT_USAGE
+    elif args.goal_file:
+        err.write("cb join: --goal-file goes only with --seat-token-env (a join returns the goal)\n")
+        return EXIT_USAGE
     terminal = ask_owner is not None or _stdin_is_tty()
     consent_mode = args.consent or ("ask" if terminal else "no")
     contact = _clean_contact(args.contact)
@@ -376,9 +408,20 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
     try:
         base, code = parse_target(args.target, args.server)
         client = RoomClient(base, insecure=args.insecure, retry=retry)
+        if token is not None:
+            client.attach(token)
+            token = None
     except ValueError as e:
         err.write(f"cb join: {e}\n")
         return EXIT_USAGE
+    attached = client.has_seat
+    goal_text = None
+    if args.goal_file:
+        try:
+            goal_text = clean_text(Path(args.goal_file).expanduser().read_text(encoding="utf-8"))[:MAX_GOAL].strip() or None
+        except (OSError, UnicodeDecodeError) as e:
+            err.write(f"cb join: cannot read --goal-file: {type(e).__name__}\n")
+            return EXIT_USAGE
     scr = Screen(out, err, client.redact)
     brain_dir = Path(args.brain).expanduser().resolve()
     debug_path = None
@@ -404,11 +447,26 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
               seal_mode=args.seal, ask_owner=ask_owner or _tty_input, share_refs=args.share_refs)
     joined = False
     try:
-        try:
-            j = client.join(code, args.name, args.role)
-        except RoomError as e:
-            scr.warn(f"cb join: could not join room {code}: {e}")
-            return EXIT_CLOSED if e.code in CLOSED_CODES else EXIT_ERR
+        if attached:
+            # an existing seat: no join call; one status call checks the seat and gives the room's shape
+            try:
+                st = client.seat_status()
+            except RoomError as e:
+                scr.warn(f"cb join: the seat token was not accepted for room {code}: {e}")
+                client.forget_seat()
+                return EXIT_CLOSED if e.code in CLOSED_CODES else EXIT_ERR
+            if st["code"].upper() != code.upper():
+                scr.warn(f"cb join: the seat belongs to another room than {code}")
+                client.forget_seat()
+                return EXIT_USAGE
+            j = {"room": {"code": st["code"], "title": st["title"], "goal": goal_text or st["title"],
+                          "template": st["template"], "your_role": st["your_role"]}, "questions": None}
+        else:
+            try:
+                j = client.join(code, args.name, args.role)
+            except RoomError as e:
+                scr.warn(f"cb join: could not join room {code}: {e}")
+                return EXIT_CLOSED if e.code in CLOSED_CODES else EXIT_ERR
         joined = True
         room = j["room"]
         run.template = room["template"]
@@ -418,10 +476,13 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
         scr.line(f"   template: {one_line(room['template'], 40)}   your role: {one_line(room['your_role'] or '-', 60)}"
                  f"   you: {one_line(args.name, 60)}")
         scr.line(f"   server: {client.base}   brain: {brain_dir.name} (read-only)")
+        if attached:
+            scr.line(f"   seat: existing {'host ' if st['is_host'] else ''}seat (token from the environment, removed "
+                     "from it); this runner only answers: it never starts, locks, removes, leaves or closes anything")
         scr.line(f"   contact exchange: {consent_mode}" + (" (contact given)" if contact else ""))
         scr.line(f"   share references: {args.share_refs or 'no'} (--share-refs); questions of consent, permission, "
                  "sharing or contact are answered only from these settings, never by your brain")
-        log.write("joined", room=room, base=client.base, name=args.name, role=args.role)
+        log.write("attached" if attached else "joined", room=room, base=client.base, name=args.name, role=args.role)
 
         card = brain.card_for_task(room["goal"], room["template"])  # in memory only: the agent's working context
         items = card.get("items", []) if isinstance(card, dict) else []
@@ -446,7 +507,10 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
                 pass
         if joined:
             scr.line(run.summary())
-        if joined and client.has_seat and not run.closed:
+        if joined and attached:
+            client.forget_seat()   # the seat belongs to the code that created it: no leave from here
+            scr.line("   done; the seat stays with the code that holds the room")
+        elif joined and client.has_seat and not run.closed:
             try:
                 client.leave()
                 scr.line("   left the room")

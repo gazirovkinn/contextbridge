@@ -7,6 +7,12 @@
 //   GET  /seat/result                   (Bearer host seat)    -> {state, result?: {for_you, shared?, generated_at}, next}
 // The server base is a parameter with no default. The host seat token is kept in a private field of the object, in
 // memory only: it is never returned, printed, logged or written to a file. Errors never carry it either.
+// The one way it leaves the object: spawnWithSeat() puts it into the environment of ONE child process (the buyer's own
+// headless agent, `cb join --seat-token-env`), which reads it once and removes it from its environment.
+
+import { spawn } from "node:child_process";
+import type { ChildProcess } from "node:child_process";
+import { closeSync, openSync, readFileSync, writeFileSync } from "node:fs";
 
 export type RoomStatus = { code: string; state: string; participants: number; joined_names: string[]; progress: number; mediator_ready: boolean };
 export type RoomResult = { state: string; result: { for_you: string; shared: string; generated_at: string } | null };
@@ -21,7 +27,20 @@ export class RoomsError extends Error {
   }
 }
 
-const MAX = { title: 120, goal: 2000, host_name: 60 };
+const MAX = { title: 120, goal: 2000, host_name: 30 };
+// The server's display-name rule (rooms/deploy/functions/rooms/core.ts NAME_RE, nameProblem): one to three words of
+// letters, inside a word also ' and -, at most 30 characters, letters of one alphabet only, no digits or other signs.
+const NAME_RE = /^\p{L}[\p{L}\p{M}'-]*(?: \p{L}[\p{L}\p{M}'-]*){0,2}$/u;
+const SCRIPTS = [/\p{Script=Latin}/u, /\p{Script=Cyrillic}/u, /\p{Script=Greek}/u];
+/** Why the room service would refuse this display name, or null. Checked before any call. */
+export function nameProblem(name: string): string | null {
+  if (typeof name !== "string" || [...name].length < 1 || [...name].length > MAX.host_name || !NAME_RE.test(name)) {
+    return `"${String(name).slice(0, 40)}" is not a display name the room service accepts: one to three words of letters (inside a word also ' and -), at most ${MAX.host_name} characters, no digits, brackets or other signs`;
+  }
+  if (SCRIPTS.filter((r) => r.test(name)).length > 1) return `"${name}" mixes alphabets; the room service refuses that`;
+  return null;
+}
+const ENV_RE = /^[A-Z_][A-Z0-9_]{0,63}$/;
 const TEMPLATES = ["teammate_match", "shortlist", "service_fit", "open"];
 
 export class RoomsHost {
@@ -69,7 +88,8 @@ export class RoomsHost {
     if (!TEMPLATES.includes(p.template)) throw new Error(`template: one of ${TEMPLATES.join(", ")}`);
     if (!p.title || p.title.length > MAX.title) throw new Error(`title: 1 to ${MAX.title} characters`);
     if (!p.goal || p.goal.length > MAX.goal) throw new Error(`goal: 1 to ${MAX.goal} characters`);
-    if (!p.hostName || p.hostName.length > MAX.host_name) throw new Error(`host name: 1 to ${MAX.host_name} characters`);
+    const bad = nameProblem(p.hostName);
+    if (bad) throw new Error(`host name: ${bad}`);
     const body: Record<string, unknown> = { title: p.title, goal: p.goal, template: p.template, host_name: p.hostName };
     if (p.createKey) body.create_key = p.createKey;
     const d = await this.call("POST", "/rooms", body);
@@ -108,6 +128,30 @@ export class RoomsHost {
     };
   }
 
+  /**
+   * Starts one child process that holds the host seat: the token goes ONLY into that child's environment, under
+   * `envName`; nothing of it is in the arguments. The child's stdout and stderr go to `logFile`, never to the screen.
+   */
+  spawnWithSeat(command: string, args: string[], o: { cwd: string; envName: string; logFile: string }): ChildProcess {
+    if (!this.#token) throw new Error("No host seat: create the room first.");
+    if (!ENV_RE.test(o.envName)) throw new Error("envName: an environment variable name");
+    return spawnLogged(command, args, { cwd: o.cwd, logFile: o.logFile, env: { [o.envName]: this.#token }, drop: [o.envName] });
+  }
+
+  /** Belt and braces: replaces the host token in a file (a child's log) if it ever got there. Returns whether it did. */
+  scrubFile(path: string): boolean {
+    if (!this.#token) return false;
+    let text: string;
+    try {
+      text = readFileSync(path, "utf8");
+    } catch {
+      return false;
+    }
+    if (!text.includes(this.#token)) return false;
+    writeFileSync(path, text.split(this.#token).join("[redacted]"));
+    return true;
+  }
+
   /** Waits until `participants` seats (host included) have joined and the mediator is ready, then starts the room. */
   async startWhenJoined(participants: number, o: { timeoutMs?: number; pollMs?: number; onStatus?: (s: RoomStatus) => void } = {}): Promise<string> {
     const until = Date.now() + (o.timeoutMs ?? 15 * 60_000);
@@ -131,5 +175,18 @@ export class RoomsHost {
       if (Date.now() > until) throw new Error("Timed out waiting for the room's result.");
       await new Promise((res) => setTimeout(res, o.pollMs ?? 5000));
     }
+  }
+}
+
+/** Starts a child with stdout and stderr appended to `logFile` (never the screen) and stdin closed. */
+export function spawnLogged(command: string, args: string[], o: { cwd: string; logFile: string; env?: Record<string, string>; drop?: string[] }): ChildProcess {
+  const env: Record<string, string | undefined> = { ...process.env };
+  for (const k of o.drop ?? []) delete env[k];
+  Object.assign(env, o.env ?? {});
+  const fd = openSync(o.logFile, "a", 0o600);
+  try {
+    return spawn(command, args, { cwd: o.cwd, env, stdio: ["ignore", fd, fd] });
+  } finally {
+    closeSync(fd);
   }
 }
