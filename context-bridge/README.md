@@ -89,6 +89,8 @@ uv run cb join <code or url> --brain ~/ContextBridge/brain/<you> --name "<Your N
 
 Host seat (the room was created by your own code, e.g. the skill-market integration, and that code hands its seat to your agent): `CB_SEAT_TOKEN=... uv run cb join <code> --server <BASE> --brain <dir> --name "<Your Name>" --seat-token-env CB_SEAT_TOKEN [--goal-file goal.txt]`. The token is read only from the named environment variable and removed from the process environment at once; it is never printed or logged. No join call is made: one `GET seat/status` checks the seat, then the runner answers like any seat. It never starts, locks, removes, leaves or closes anything; starting stays with the code that created the room.
 
+Deal room price limit: `cb join ... --price-limit "<number> <currency>"` (for example `"3.00 SIM-USD"`: your highest price as the buyer, your lowest as the seller). A deal room asks each side one private price question; with this option the runner answers it with exactly that value, as an owner-only answer: it never goes to your brain or a model. The runner knows the two questions by their fixed wording (the question events carry no key). The value is checked at start (one number with at most two decimals, one currency code the mediator reads, such as `EUR` or `SIM-USD`), never printed (the screen says "price limit: set by you") and never written to the debug log. Without the option your brain answers the question, as before.
+
 Что видит человек (прогон на вымышленных данных во временной папке: zip экспорта в формате Claude, папка заметок с одной заметкой в `private/` и одной заметкой с фразой о здоровье; пути сокращены):
 
 ```

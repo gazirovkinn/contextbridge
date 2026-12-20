@@ -13,7 +13,7 @@ import { normalizeEvent } from "../src/executors/webhook_normalizer.ts";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { dealGoal, hostResultText, openRoom, runDemo } from "../src/flow.ts";
-import { getListing, loadCatalog, matchNeed } from "../src/listing.ts";
+import { getListing, listingToBrainFile, loadCatalog, matchNeed } from "../src/listing.ts";
 import { nameProblem, RoomsHost } from "../src/rooms_client.ts";
 import { parseWorkOrder, purchaseDecision } from "../src/work_order.ts";
 
@@ -215,15 +215,20 @@ test("buyer opens the room: host name rule, buyer's agent started with the token
     await assert.rejects(openRoom({ server: "http://127.0.0.1:1", title: "T", goal: "Deal: x", template: "service_fit", buyer: { name: "Skill market (host)", brain: "." }, seller: { name: "Seller Agent" }, runner: { cbDir: ".", backend: "mock", model: "m", logDir }, log: () => {} }), /not a display name/);
     const r = await openRoom({
       server: `http://127.0.0.1:${(server.address() as AddressInfo).port}`, title: "Deal: x", goal: "Deal: check a contract", template: "service_fit",
-      buyer: { name: "Buyer Agent", brain: "." }, seller: { name: "Seller Agent", brain: ".", role: "service" },
+      buyer: { name: "Buyer Agent", brain: ".", priceLimit: "6.00 SIM-USD" }, seller: { name: "Seller Agent", brain: ".", role: "service", priceLimit: "3.00 SIM-USD" },
       runner: { cbDir: ".", backend: "mock", model: "m", logDir, command: [process.execPath, "-e", stub] }, log: (s) => lines.push(s), pollMs: 5,
     });
+    await assert.rejects(openRoom({ server: "http://127.0.0.1:1", title: "T", goal: "Deal: x", template: "service_fit", buyer: { name: "Buyer Agent", brain: ".", priceLimit: "about six" }, seller: { name: "Seller Agent" }, runner: { cbDir: ".", backend: "mock", model: "m", logDir }, log: () => {} }), /one number and one currency/);
     assert.equal(r.code, "WXYZ2345");
     const buyerLog = readFileSync(join(logDir, "WXYZ2345-buyer.log"), "utf8");
     const sellerLog = readFileSync(join(logDir, "WXYZ2345-seller.log"), "utf8");
     assert.match(buyerLog, /--seat-token-env CB_SEAT_TOKEN/);
     assert.match(buyerLog, new RegExp(`token given ${TOKEN.length}`));
     assert.match(sellerLog, /--role service/);
+    // the stand-in echoes its own arguments; the integration itself prints neither price
+    assert.match(buyerLog, /--price-limit 6\.00 SIM-USD/);
+    assert.match(sellerLog, /--price-limit 3\.00 SIM-USD/);
+    assert.ok(!/\b[36]\.00\b/.test(lines.join("\n")), "no private price in the integration's output");
     assert.match(sellerLog, /token none/);
     assert.ok(!process.env.CB_SEAT_TOKEN);
     for (const f of readdirSync(logDir)) assert.ok(!readFileSync(join(logDir, f), "utf8").includes(TOKEN));
@@ -252,6 +257,7 @@ test("match and the offline demo end to end: two iterations, release, receipt; p
 // ---------- wave 6: the delivery goes into the buyer's brain before the review ----------
 
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { writeFileSync } from "node:fs";
 import { deliveryDocument, deliveryLoaded, loadDelivery } from "../src/delivery.ts";
@@ -337,13 +343,14 @@ test("live: deal room, rule approval, run, delivery, review (changes), rework, d
   const dir = mkdtempSync(join(tmpdir(), "sm-live-"));
   const input = join(dir, "input.json");
   writeFileSync(input, JSON.stringify({ contract_text_file: fileURLToPath(new URL("../fixtures/contract_saas_fictional.txt", import.meta.url)), allowed_governing_law: ["Austria", "Germany"] }));
-  const stub = [process.execPath, "-e", "0"];
+  const stub = [process.execPath, "-e", "const a=process.argv,i=a.indexOf('--price-limit');console.log('price-limit',i<0?'none':require('node:crypto').createHash('sha256').update(a[i+1]).digest('hex').slice(0,12))"];
+  const fp = (v: string) => createHash("sha256").update(v).digest("hex").slice(0, 12);
   try {
     const lines: string[] = [];
     const r = await runLive({
       listing: getListing(loadCatalog(), "contract-risk-scanner"), need: JSON.parse(fx("buyer_need.json")), inputFile: input,
       server: `http://127.0.0.1:${(server.address() as AddressInfo).port}`, buyerBrainFile: fileURLToPath(new URL("../fixtures/buyer_brain.md", import.meta.url)),
-      buyerBrain: join(dir, "buyer"), sellerBrain: join(dir, "seller"), outDir: join(dir, "out"), rule: { perPurchaseCents: 600, perMonthCents: 2000 }, approval: "rule",
+      buyerBrain: join(dir, "buyer"), sellerBrain: join(dir, "seller"), outDir: join(dir, "out"), rule: { perPurchaseCents: 600, perMonthCents: 2000 }, approval: "rule", buyerPriceMax: "5.50 SIM-USD", sellerPriceMin: "3.00 SIM-USD",
       runner: { cbDir: dir, backend: "mock", model: "m", command: stub }, cbCommand: stub, pollMs: 5, print: (s) => lines.push(s),
     });
     assert.deepEqual(r.trace.path_a.map((s) => s.key), ["deal-room", "approval", "execute", "delivery", "review", "rework", "delivery", "settle"]);
@@ -352,6 +359,17 @@ test("live: deal room, rule approval, run, delivery, review (changes), rework, d
     assert.ok(lines.length === 9 && !lines.join("\n").includes("tok-"));
     for (const f of ["deal.txt", "task-1.json", "task-2.json", "review-1.txt", "review-2.txt", "ledger.jsonl", "trace.json"]) assert.ok(readdirSync(join(dir, "out")).includes(f), f);
     assert.match(readFileSync(join(dir, "deliveries-buyer", "delivery-deal-dealaaaa.md"), "utf8"), /iteration 2/);
+    // the deal room's runners got the private prices (buyer: --buyer-price-max before its rule), the review rooms none
+    const logs = join(dir, "out", "logs");
+    assert.match(readFileSync(join(logs, "DEALAAAA-buyer.log"), "utf8"), new RegExp(`price-limit ${fp("5.50 SIM-USD")}`));
+    assert.match(readFileSync(join(logs, "DEALAAAA-seller.log"), "utf8"), new RegExp(`price-limit ${fp("3.00 SIM-USD")}`));
+    for (const f of readdirSync(logs).filter((x) => /-(buyer|seller)\.log$/.test(x) && !x.startsWith("DEALAAAA"))) assert.match(readFileSync(join(logs, f), "utf8"), /price-limit none/, f);
+    // and no private price anywhere the integration writes or prints: output, trace, ledger, run log
+    const outs = [lines.join("\n"), ...["trace.json", "ledger.jsonl", "live.log"].map((f) => readFileSync(join(dir, "out", f), "utf8"))];
+    for (const t of outs) for (const v of ["3.00", "5.50"]) assert.ok(!t.includes(v), v);
+    // the seller's brain file no longer holds its private minimum
+    const priv = JSON.parse(fx("seller_private.json")) as Record<string, { min_price: { amount_cents: number } }>;
+    for (const l of loadCatalog().listings) assert.ok(!listingToBrainFile(l).includes((priv[l.id].min_price.amount_cents / 100).toFixed(2)), l.id);
   } finally {
     server.close();
   }

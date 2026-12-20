@@ -6,6 +6,8 @@
 //   node src/cli.ts deal-open --listing ID --need-file F --server BASE --out deal.txt --buyer-brain DIR [--seller-brain DIR]
 //        [--buyer-name "Buyer Agent"] [--seller-name "Seller Agent"] [--runner-backend claude-cli] [--runner-model sonnet]
 //        [--cb-dir ../../context-bridge] [--log-dir out/logs]      the buyer's side creates the room and is its host seat
+//        [--buyer-price-max "6.00 SIM-USD"] [--ledger L]   the buyer's private maximum (default: its spending rule in the ledger)
+//        the private prices go to the runners only as --price-limit (seller: from --private, fixtures/seller_private.json)
 //   node src/cli.ts work-order --result-file deal.txt [--json]
 //   node src/cli.ts rule --buyer B --per-purchase 6.00 --per-month 20.00 [--ledger L]
 //   node src/cli.ts approve --deal D --listing ID --buyer B --result-file deal.txt (--yes | --rule) [--ledger L]
@@ -17,6 +19,7 @@
 //        [--deliver --buyer-brain-file F | --no-deliver]   refuses when a delivery exists that is not in the buyer's brain
 //   node src/cli.ts live --listing ID --need-file F --input input.json --server BASE --buyer-brain-file F --buyer-brain DIR
 //        --seller-brain DIR --out-dir DIR [--rule-per-purchase 6.00 --rule-per-month 20.00] [--yes-rule | --yes]
+//        [--buyer-price-max "6.00 SIM-USD"]   the buyer's private maximum for the deal room (default: the rule's per-purchase)
 //        the whole purchase in one command; without a yes it stops after the deal room, before any money
 //   node src/cli.ts settle --deal D --listing ID --result-file deal.txt --task task.json --review-file review.txt --input input.json [--out rework.json] [--ledger L]
 //   node src/cli.ts settle --deal D (--release | --refund [--forfeit-bond]) --yes [--ledger L]    the people's own decision
@@ -38,7 +41,7 @@ import { deliveryLoaded, hasDelivery, loadDelivery } from "./delivery.ts";
 import { runLive } from "./live.ts";
 import { createMarket, serveHttp, serveStdio } from "./mcp_server.ts";
 import { dealGoal, dealReviewGoal, findingsOf, hostResultText, openRoom, PACKAGE_DIR, readResultFile, resolveSkillInput, runDemo, sendWorkOrder, settle } from "./flow.ts";
-import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
+import { getListing, listingToBrainFile, loadCatalog, matchNeed, money, PRICE_LIMIT_RE, priceLimitArg } from "./listing.ts";
 import type { SellerPrivate } from "./listing.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
 
@@ -87,6 +90,15 @@ const privateOf = (id: string): SellerPrivate => {
   return p[id];
 };
 
+/** --buyer-price-max, checked; never echoed in an error. */
+const buyerPriceMax = () => {
+  const v = opt("--buyer-price-max");
+  if (v === undefined) return undefined;
+  const s = v.trim().replace(/\s+/g, " ").toUpperCase();
+  if (!PRICE_LIMIT_RE.test(s)) throw new Error('--buyer-price-max takes one number and one currency, like "6.00 SIM-USD".');
+  return s;
+};
+
 async function main() {
   const catalog = loadCatalog(opt("--catalog") ? resolve(opt("--catalog")!) : undefined);
   switch (cmd) {
@@ -108,7 +120,7 @@ async function main() {
     }
     case "seller-brain": {
       const l = getListing(catalog, need("--listing"));
-      const text = listingToBrainFile(l, privateOf(l.id));
+      const text = listingToBrainFile(l);
       if (opt("--out")) writeOut(opt("--out")!, text);
       out(opt("--out") ? `Seller brain file written to ${opt("--out")}. Check it with: cb brain check ${opt("--out")}` : text);
       return;
@@ -131,6 +143,7 @@ async function main() {
       await runLive({
         listing: l, need: n, inputFile: need("--input"), server: need("--server"), buyerBrainFile: need("--buyer-brain-file"), buyerBrain: need("--buyer-brain"),
         sellerBrain: need("--seller-brain"), outDir: need("--out-dir"), rule: pp && pm ? { perPurchaseCents: cents(pp), perMonthCents: cents(pm) } : undefined,
+        buyerPriceMax: buyerPriceMax(), sellerPriceMin: priceLimitArg(privateOf(l.id).min_price),
         approval: flag("--yes-rule") ? "rule" : flag("--yes") ? "person" : null, buyerName: opt("--buyer-name"), sellerName: opt("--seller-name"),
         runner: { cbDir: cbDir(), backend: opt("--runner-backend") ?? "claude-cli", model: opt("--runner-model") ?? "sonnet" },
         agentUrl: opt("--agent"), maxIterations: opt("--max-iterations") ? Number(opt("--max-iterations")) : undefined,
@@ -159,10 +172,19 @@ async function main() {
         ? dealGoal((JSON.parse(readFileSync(need("--need-file"), "utf8")) as { need: string }).need, l)
         : dealReviewGoal(l, orderFrom(need("--result-file")), tasksOf(need("--task")));
       const deal = cmd === "deal-open";
+      // deal room only: the private prices go to the runners as --price-limit, never printed. Buyer: --buyer-price-max,
+      // else its spending rule's per-purchase amount from the ledger, else none (its brain answers, as before).
+      let buyerMax: string | undefined, sellerMin: string | undefined;
+      if (deal) {
+        const who = (JSON.parse(readFileSync(need("--need-file"), "utf8")) as { buyer?: string }).buyer ?? "buyer-agent";
+        const rule = new Escrow(ledgerPath()).ruleOf(who);
+        buyerMax = buyerPriceMax() ?? (rule ? priceLimitArg(rule.per_purchase_cents) : undefined);
+        if (opt("--seller-brain")) sellerMin = priceLimitArg(privateOf(l.id).min_price);
+      }
       const r = await openRoom({
         server: need("--server"), goal, title: `${deal ? "Deal" : "Review"}: ${l.name}`.slice(0, 120), template: deal ? "service_fit" : "open",
-        buyer: { name: opt("--buyer-name") ?? "Buyer Agent", brain: opt("--buyer-brain") },
-        seller: { name: opt("--seller-name") ?? "Seller Agent", brain: opt("--seller-brain"), role: deal ? "service" : undefined },
+        buyer: { name: opt("--buyer-name") ?? "Buyer Agent", brain: opt("--buyer-brain"), priceLimit: buyerMax },
+        seller: { name: opt("--seller-name") ?? "Seller Agent", brain: opt("--seller-brain"), role: deal ? "service" : undefined, priceLimit: sellerMin },
         runner: {
           cbDir: cbDir(), backend: opt("--runner-backend") ?? "claude-cli", model: opt("--runner-model") ?? "sonnet", logDir: logDir(),
         },

@@ -88,7 +88,7 @@ delivery, review room, settlement, and one rework round per `changes_requested` 
 ```
 node src/cli.ts live --listing contract-risk-scanner --need-file <need.json> --input <input.json> --server <BASE> \
   --buyer-brain-file <buyer brain file> --buyer-brain <buyer brain dir> --seller-brain <seller brain dir> \
-  --out-dir <dir> --rule-per-purchase 6.00 --rule-per-month 20.00 --yes-rule
+  --out-dir <dir> --rule-per-purchase 6.00 --rule-per-month 20.00 --yes-rule [--buyer-price-max "<number> SIM-USD"]
 ```
 It prints one line per step and never a token. Everything goes into `--out-dir`: `deal.txt`, `task-N.json`,
 `review-N.txt`, `ledger.jsonl`, `trace.json` (the shape `demo/index.html` reads), `live.log` (room status lines and
@@ -98,6 +98,16 @@ Without `--seller-brain` the seller's join command is printed for the seller to 
 `--buyer-brain` is required: the buyer's agent answers on the host seat, and the host token never leaves this process
 except into that child's environment. Names: `--buyer-name` (default `Buyer Agent`), `--seller-name` (default
 `Seller Agent`). A server with a create passphrase reads it from `CB_CREATE_KEY`.
+
+Private prices (wave 6): the deal room's price question is answered by each runner from its owner's setting
+(`cb join --price-limit "<number> <currency>"`), never by its brain or a model; in five live deal rooms the brain's
+answer was a sentence with two numbers, the same number twice, or unknown. The seller's runner gets the private
+minimum from `--private` (default `fixtures/seller_private.json`; `deal-open`, `live`, and the MCP server's
+`seller_join` for a deal room); the seller's brain file no longer holds it. The buyer's runner gets
+`--buyer-price-max`, else the per-purchase amount of its spending rule (`live`: `--rule-per-purchase`; `deal-open`: the
+rule for the need file's buyer in `--ledger`), else nothing (its brain answers, as before). The values go only into
+the argument list of that child process on this machine; the integration never prints them or writes them to the
+trace, the ledger or a log. In the MCP server the buyer is the person's own assistant and answers the question itself.
 
 ## A person's own assistant as the buyer
 The command line above runs both sides as headless agents. The real buyer is a person's own Claude: it knows their

@@ -28,7 +28,7 @@ import { deliveryDocument } from "./delivery.ts";
 import { ApprovalMissing, Escrow, formatEntry, LimitRefused, SIMULATED_HEADER } from "./escrow.ts";
 import { serveExecutor } from "./executors/index.ts";
 import { dealGoal, dealReviewGoal, PACKAGE_DIR, sendWorkOrder, settle } from "./flow.ts";
-import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
+import { getListing, listingToBrainFile, loadCatalog, matchNeed, money, priceLimitArg } from "./listing.ts";
 import type { Catalog, Listing, SellerPrivate } from "./listing.ts";
 import { nameProblem, spawnLogged } from "./rooms_client.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
@@ -174,12 +174,14 @@ export function createMarket(o: MarketOptions) {
       if (!existsSync(resolve(brain, "brain.json")) && !existsSync(resolve(dir, "brain.built"))) {
         mkdirSync(dir, { recursive: true });
         const file = resolve(dir, "brain.md");
-        writeFileSync(file, listingToBrainFile(l, sellerPrivate(l.id)), { mode: 0o600 });
+        writeFileSync(file, listingToBrainFile(l), { mode: 0o600 });
         const code = await runChild(["brain", "snapshot", "--file", file, "--out", brain], resolve(dir, "brain-build.log"));
         if (code !== 0) throw new Error(`building the seller's brain stopped with exit ${code}`);
         writeFileSync(resolve(dir, "brain.built"), new Date().toISOString() + "\n");
       }
-      const args = ["join", run.room_code, "--brain", brain, "--name", sellerName, ...(run.kind === "deal" ? ["--role", "service"] : []),
+      // deal room: the seller's private minimum goes to its runner as --price-limit (only in the child's arguments; the
+      // runner answers the price question with it and never asks the brain); never in a tool result or a status line
+      const args = ["join", run.room_code, "--brain", brain, "--name", sellerName, ...(run.kind === "deal" ? ["--role", "service", "--price-limit", priceLimitArg(sellerPrivate(l.id).min_price)] : []),
         "--server", o.roomsServer!, "--backend", o.runnerBackend ?? "claude-cli", "--model", o.runnerModel ?? "sonnet"];
       const c = spawnLogged(cb[0], [...cb.slice(1), ...args], { cwd: cbDir, logFile: run.log });
       run.child = c;

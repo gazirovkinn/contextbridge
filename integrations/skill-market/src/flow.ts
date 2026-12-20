@@ -26,8 +26,8 @@ import { GOAL_MAX, resultLine, withResult } from "../../../a2a/src/report.ts";
 import { Escrow, formatBalance, formatEntry, SIMULATED_HEADER } from "./escrow.ts";
 import type { Entry } from "./escrow.ts";
 import { serveExecutor } from "./executors/index.ts";
-import { getListing, listingToBrainFile, loadCatalog, matchNeed, money, typeWord } from "./listing.ts";
-import type { Catalog, Listing, SellerPrivate } from "./listing.ts";
+import { getListing, listingToBrainFile, loadCatalog, matchNeed, money, PRICE_LIMIT_RE, typeWord } from "./listing.ts";
+import type { Catalog, Listing } from "./listing.ts";
 import { nameProblem, RoomsHost, spawnLogged } from "./rooms_client.ts";
 import { formatWorkOrder, parseWorkOrder, purchaseDecision, workOrderToTask } from "./work_order.ts";
 import type { WorkOrder } from "./work_order.ts";
@@ -81,7 +81,9 @@ export function readResultFile(path: string): string {
 
 /** Where the two headless agents run when the integration starts them itself (`cb join`, context-bridge folder). */
 export type RunnerOptions = { cbDir: string; backend: string; model: string; logDir: string; command?: string[] };
-export type Side = { name: string; brain?: string };
+/** priceLimit: the side's private price for a deal room, passed to its runner as --price-limit (only in that child's
+ * argument list, on the owner's own machine); never printed here, never in a trace, the ledger or a log. */
+export type Side = { name: string; brain?: string; priceLimit?: string };
 export const HOST_TOKEN_ENV = "CB_SEAT_TOKEN";
 
 const q = (s: string) => (/^[\w@%+=:,./-]+$/.test(s) ? s : `"${s.replace(/(["\\$`])/g, "\\$1")}"`);
@@ -110,6 +112,7 @@ export async function openRoom(p: {
   buyer: Side; seller: Side & { role?: string }; runner: RunnerOptions;
   log: (s: string) => void; createKey?: string; timeoutMs?: number; pollMs?: number;
 }): Promise<{ code: string; shared: string; forHost: string; logs: string[] }> {
+  for (const s of [p.buyer, p.seller]) if (s.priceLimit !== undefined && !PRICE_LIMIT_RE.test(s.priceLimit)) throw new Error('A price limit is one number and one currency, like "3.00 SIM-USD".');
   for (const n of [p.buyer.name, p.seller.name]) {
     const bad = nameProblem(n);
     if (bad) throw new Error(bad);
@@ -127,7 +130,8 @@ export async function openRoom(p: {
   const common = ["--server", host.base, "--backend", p.runner.backend, "--model", p.runner.model];
   const goalFile = resolve(p.runner.logDir, `${room.code}-goal.txt`);
   writeFileSync(goalFile, p.goal + "\n");
-  const buyerArgs = [...cmd.slice(1), room.code, "--brain", abs(p.buyer.brain), "--name", p.buyer.name, "--seat-token-env", HOST_TOKEN_ENV, "--goal-file", goalFile, ...common];
+  const price = (v?: string) => (v ? ["--price-limit", v] : []);
+  const buyerArgs = [...cmd.slice(1), room.code, "--brain", abs(p.buyer.brain), "--name", p.buyer.name, "--seat-token-env", HOST_TOKEN_ENV, "--goal-file", goalFile, ...price(p.buyer.priceLimit), ...common];
   const sellerArgs = [...cmd.slice(1), room.code, "--brain", abs(p.seller.brain ?? "<seller brain dir>"), "--name", p.seller.name, ...(p.seller.role ? ["--role", p.seller.role] : []), ...common];
   const children: { who: string; child: ChildProcess; log: string; exit: number | null }[] = [];
   const watch = (who: string, child: ChildProcess, log: string) => {
@@ -143,11 +147,12 @@ export async function openRoom(p: {
     p.log(`Buyer's agent started on the host seat (log ${buyerLog}).`);
     if (p.seller.brain) {
       const sellerLog = resolve(p.runner.logDir, `${room.code}-seller.log`);
-      watch("seller", spawnLogged(cmd[0], sellerArgs, { cwd: p.runner.cbDir, logFile: sellerLog }), sellerLog);
+      watch("seller", spawnLogged(cmd[0], [...sellerArgs, ...price(p.seller.priceLimit)], { cwd: p.runner.cbDir, logFile: sellerLog }), sellerLog);
       p.log(`Seller's agent started as a guest${p.seller.role ? ` (role ${p.seller.role})` : ""} (log ${sellerLog}).`);
     } else {
       p.log("The seller's agent joins from its own machine (in the context-bridge folder):");
-      p.log(`  ${[cmd[0], ...sellerArgs].map(q).join(" ")}`);
+      // a placeholder, never the value: the seller types its own lowest price
+      p.log(`  ${[cmd[0], ...sellerArgs].map(q).join(" ")}${p.template === "service_fit" ? ' --price-limit "<your lowest price> <currency>"' : ""}`);
     }
     let last = "";
     const onStatus = (s: { state: string; participants: number; progress: number; mediator_ready: boolean }) => {
@@ -285,7 +290,6 @@ export async function runDemo(o: { yes: boolean; ledgerPath: string | null; log:
   const newId = counterIds("card");
   const escrow = new Escrow(o.ledgerPath, { now });
   const need = JSON.parse(fixture("buyer_need.json")) as { buyer: string; company: string; need: string; spending_rule: { per_purchase_cents: number; per_month_cents: number }; skill_input: Record<string, unknown> };
-  const priv = JSON.parse(fixture("seller_private.json")) as Record<string, SellerPrivate>;
   const steps: TraceStep[] = [];
   let seen = 0;
   const push = (s: Omit<TraceStep, "n" | "escrow" | "ledger">, into = steps) => {
@@ -315,7 +319,7 @@ export async function runDemo(o: { yes: boolean; ledgerPath: string | null; log:
 
   // 2 deal room (offline: the fixture stands in for the mediator's result)
   const goal = dealGoal(need.need, listing);
-  const sellerBrain = listingToBrainFile(listing, priv[listing.id], { writtenOn: "2026-12-20" });
+  const sellerBrain = listingToBrainFile(listing, { writtenOn: "2026-12-20" });
   const buyerBrain = fixture("buyer_brain.md");
   const dealText = fixture("deal_result_fit.txt");
   const parsed = parseWorkOrder(dealText);
@@ -326,9 +330,9 @@ export async function runDemo(o: { yes: boolean; ledgerPath: string | null; log:
   push({
     key: "deal-room", title: "2. Deal room",
     summary: `room "service_fit", goal "Deal: ..." -> work order: fit ${parsed.order?.fit}, price ${parsed.order?.price}, ${parsed.order?.acceptance.length} acceptance lines`,
-    buyer: { saw: ["the deal goal (task + public listing)", "the mediator's questions to it", "the shared work order"], did: ["answered from the buyer brain: contract type, notice policy 30 days, governing law Austria or Germany, data processing needed", "answered the private price question: budget ceiling 6.00 SIM-USD (only the mediator read it)"], did_not_see: ["the seller's private minimum (3.00 SIM-USD)", "the seller agent's answers"] },
+    buyer: { saw: ["the deal goal (task + public listing)", "the mediator's questions to it", "the shared work order"], did: ["answered from the buyer brain: contract type, notice policy 30 days, governing law Austria or Germany, data processing needed", "answered the private price question with its owner's own limit, budget ceiling 6.00 SIM-USD (cb join --price-limit, never from the brain; only the mediator read it)"], did_not_see: ["the seller's private minimum (3.00 SIM-USD)", "the seller agent's answers"] },
     mediator: { saw: ["both agents' answers, encrypted to its key", "both private numbers"], did: ["interviewed both sides in rounds", "compared the two private numbers: overlap", "released one work-order block in the shared result"], did_not_see: [] },
-    seller: { saw: ["the deal goal", "the mediator's questions to it", "the shared work order"], did: ["answered from the brain file made from the listing: inputs, limits, run time", "answered the private price question: minimum 3.00 SIM-USD (only the mediator read it)"], did_not_see: ["the buyer's budget ceiling (6.00 SIM-USD)", "the buyer's business context beyond what the work order says", "the buyer agent's answers"] },
+    seller: { saw: ["the deal goal", "the mediator's questions to it", "the shared work order"], did: ["answered from the brain file made from the listing: inputs, limits, run time", "answered the private price question with its owner's own limit, minimum 3.00 SIM-USD (cb join --price-limit, never from the brain; only the mediator read it)"], did_not_see: ["the buyer's budget ceiling (6.00 SIM-USD)", "the buyer's business context beyond what the work order says", "the buyer agent's answers"] },
     detail: { kind: "deal", goal, seller_brain_file: sellerBrain, buyer_brain_file: buyerBrain, work_order_text: parsed.order ? formatWorkOrder(parsed.order) : "", work_order: parsed.order as unknown as Json, parse_problems: parsed.problems, decision: decision.reason },
   });
   if (!parsed.order || !decision.go) throw new Error(`The demo's deal fixture does not allow a purchase: ${decision.reason}`);

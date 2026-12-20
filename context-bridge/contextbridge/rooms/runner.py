@@ -2,6 +2,7 @@
 
     cb join <code or url> --brain DIR --name "Display Name" [--server BASE] [--role R | --seat-token-env VAR [--goal-file F]]
             [--consent ask|yes|no] [--contact TEXT] [--share-refs yes|no] [--seal auto|no]
+            [--price-limit "<number> <currency>"]
             [--backend mock|claude-cli] [--model M] [--debug-log FILE] [--max-minutes N] [--insecure]
 
 join -> brain.card_for_task(goal, template) -> loop GET seat/next?wait=20 -> brain.ask(question, goal=room goal)
@@ -34,6 +35,14 @@ FIX1 (round-3 security evaluation F3, F5, F7, F8):
   rounds; point 6: at most 50 messages per seat): past them it stops answering, says so in the seat summary, leaves.
 - `--consent yes` sends the contact only in a consent round that follows this runner's own interview answers, its own
   sealed YES and a result it received and validated.
+
+Price limit (wave 6, found in five live deal rooms): `--price-limit "3.00 SIM-USD"` is the owner's own decision, like the
+consent. A deal room asks each side one private price question (rooms/mediator/price.ts, keys deal.price_max and
+deal.price_min). The question events carry no key (client.validate_events keeps id, text, answer_schema, owner_only), so
+the runner knows the two questions by their fixed first sentence. With the option set it answers them with exactly
+that value (one number, one currency, the shape parsePrice reads), as an owner-only answer: never the brain, never a
+model. The value is checked at start, never printed (the screen says "price limit: set by you") and never logged.
+Without the option the brain answers as before.
 """
 from __future__ import annotations
 
@@ -84,6 +93,39 @@ NO_OPTIONS = ("no", "false", "nein", "нет", "n")
 # the contract's reference-sharing question (rooms/mediator/templates.ts SHARE_REFS; CONTRACT_DIFFS.md owner-only)
 _SHARE_REFS_Q = re.compile(r"\breferences?\b.{0,60}\b(named|name|shar\w*|shown|cited|listed|disclos\w*)\b|"
                            r"\b(nam\w*|shar\w*|show\w*|cit\w*|list\w*)\b.{0,60}\breferences?\b", re.I | re.S)
+
+
+# the two fixed price questions of a deal room (rooms/mediator/price.ts PRICE_Q_BUYER, PRICE_Q_SELLER): first sentences
+PRICE_QUESTIONS = {
+    "What is the highest total price your owner would accept for this work?": "deal.price_max",
+    "What is the lowest total price your owner would accept for this work?": "deal.price_min",
+}
+# currency codes the mediator's parser knows (rooms/mediator/price.ts CODES); any other token reads as no currency there
+PRICE_CODES = frozenset((
+    "USD EUR GBP CHF JPY CNY RUB INR CAD AUD NZD SEK NOK DKK PLN CZK HUF UAH BRL MXN SGD HKD ZAR TRY KRW ILS AED RON "
+    "BGN ISK").split())
+# one number (no thousands groups, at most two decimals: "3.000" would read as three thousand) and one currency token
+# (a known code, or a prefix and a known code like SIM-USD, the marketplace's simulated unit)
+_PRICE_LIMIT_RE = re.compile(r"(\d{1,9}(?:\.\d{1,2})?) +((?:([A-Z]{2,10})-)?([A-Z]{3}))")
+
+
+def parse_price_limit(raw: str | None) -> str | None:
+    """The owner's --price-limit as the exact answer text ("3.00 SIM-USD"), or None when it is not one number and one
+    currency token the mediator's parser reads."""
+    m = _PRICE_LIMIT_RE.fullmatch(" ".join(str(raw or "").split()).upper())
+    if not m or m.group(4) not in PRICE_CODES or (m.group(3) and m.group(3) in PRICE_CODES):
+        return None
+    return f"{m.group(1)} {m.group(2)}"
+
+
+def price_question_key(ev: dict) -> str | None:
+    """deal.price_max or deal.price_min when the question is one of the deal room's two fixed price questions (known by
+    its fixed first sentence: the event has no key), else None. A choice list or an owner_only mark is never one."""
+    kept = (ev.get("answer_schema") or {}).get("kept") or {}
+    if ev.get("owner_only") or "enum" in kept:
+        return None
+    text = " ".join(str(ev.get("text") or "").split())
+    return next((k for q, k in PRICE_QUESTIONS.items() if text.startswith(q)), None)
 
 
 def yes_no_options(kept: dict) -> tuple[str | None, str | None]:
@@ -317,6 +359,10 @@ def build_parser() -> argparse.ArgumentParser:
                    help="YOUR answer if the room asks whether the references your agent gives may be named in the "
                         "shared result (default no). Questions of consent, permission or sharing are never answered "
                         "by your brain or a model")
+    p.add_argument("--price-limit", metavar='"<number> <currency>"',
+                   help='YOUR price limit for a deal room, e.g. "3.00 SIM-USD" (your highest price as the buyer, your '
+                        "lowest as the seller): the room's private price question is answered with exactly this, "
+                        "never by your brain or a model. Never printed or logged. Without it the brain answers.")
     p.add_argument("--seal", choices=("auto", "no"), default="auto",
                    help="the agent's sealed recommendation in a teammate_match: auto (code rule) or always no")
     p.add_argument("--backend", default="mock", choices=("mock", "mock-leaky", "claude-cli"),
@@ -405,6 +451,13 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
     if consent_mode == "yes" and not contact and not terminal:
         err.write("cb join: --consent yes needs --contact (no terminal to ask you for it)\n")
         return EXIT_USAGE
+    price_limit = None
+    if args.price_limit is not None:
+        price_limit = parse_price_limit(args.price_limit)
+        if price_limit is None:   # the value itself is not echoed
+            err.write('cb join: --price-limit takes one number and one currency, e.g. "3.00 SIM-USD" or "250 EUR" '
+                      "(at most two decimals, no thousands separators)\n")
+            return EXIT_USAGE
     try:
         base, code = parse_target(args.target, args.server)
         client = RoomClient(base, insecure=args.insecure, retry=retry)
@@ -444,7 +497,8 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
 
     run = Run(client=client, brain=brain, scr=scr, log=log, clock=clock, wait=args.wait,
               deadline=clock() + max(0.1, args.max_minutes) * 60, consent_mode=consent_mode, contact=contact,
-              seal_mode=args.seal, ask_owner=ask_owner or _tty_input, share_refs=args.share_refs)
+              seal_mode=args.seal, ask_owner=ask_owner or _tty_input, share_refs=args.share_refs,
+              price_limit=price_limit)
     joined = False
     try:
         if attached:
@@ -482,6 +536,9 @@ def main(argv: list[str] | None = None, *, brain: Any = None, stdout: TextIO | N
         scr.line(f"   contact exchange: {consent_mode}" + (" (contact given)" if contact else ""))
         scr.line(f"   share references: {args.share_refs or 'no'} (--share-refs); questions of consent, permission, "
                  "sharing or contact are answered only from these settings, never by your brain")
+        if price_limit:
+            scr.line("   price limit: set by you (--price-limit); a deal room's price question is answered from it, "
+                     "never by your brain")
         log.write("attached" if attached else "joined", room=room, base=client.base, name=args.name, role=args.role)
 
         card = brain.card_for_task(room["goal"], room["template"])  # in memory only: the agent's working context
@@ -541,8 +598,10 @@ class Run:
 
     def __init__(self, *, client: RoomClient, brain: Any, scr: Screen, log: DebugLog, clock: Callable[[], float],
                  wait: int, deadline: float, consent_mode: str, contact: str | None, seal_mode: str,
-                 ask_owner: Callable[[str], str | None], share_refs: str | None = None):
+                 ask_owner: Callable[[str], str | None], share_refs: str | None = None,
+                 price_limit: str | None = None):
         self.share_refs, self.share_refs_given = (share_refs or "no"), share_refs is not None
+        self.price_limit = price_limit     # the owner's own value: sent as an answer, never printed or logged
         self.owner_only = 0
         self.confirmation: dict | None = None
         self.client, self.brain, self.scr, self.log, self.clock = client, brain, scr, log, clock
@@ -581,7 +640,9 @@ class Run:
         rej = "; ".join(self.rejected + list(getattr(self.client, "refused", []))) or "none"
         return (f"== seat summary: questions {self.asked}, answers accepted {self.accepted} ({lab}); "
                 f"owner-only {self.owner_only} (not passed to your brain); "
-                f"seal {self.seal or '-'}; consent {self.consent or '-'}; refused by the server: {rej}"
+                f"seal {self.seal or '-'}; consent {self.consent or '-'}; "
+                + ("price limit: set by you; " if self.price_limit else "")
+                + f"refused by the server: {rej}"
                 + (f"; STOPPED: {self.stopped}" if self.stopped else ""))
 
     def share_refs_answer(self, ev: dict, *, negative: bool = False) -> tuple[dict, dict | None, str]:
@@ -838,6 +899,12 @@ class Run:
                 self.owner_only += 1
             # refused once: the negative is always safe
             body, confirmation, why = self.share_refs_answer(ev, negative=tries[qid] > 1)
+        elif self.price_limit and price_question_key(ev):
+            kind = "price"
+            if first:
+                self.owner_only += 1
+            why = "your --price-limit"
+            body = {"answer": self.price_limit, "evidence": [], "unknown": False, "confidence_label": "EXPLICIT"}
         elif ev.get("owner_only") or reason or ("enum" in kept and not yes_no):
             kind = "owner"
             if first:
@@ -891,6 +958,12 @@ class Run:
             self.consent = body["answer"]
             scr.line(f"A{self.asked}: {body['answer']} ({why})")
             log.write("consent", question_id=qid, answer=body["answer"], contact_sent=bool(contact))
+            return None
+        if kind == "price":
+            # the value is neither shown nor logged: only that the owner's setting answered
+            scr.line(f"A{self.asked}: price limit: set by you (owner-only, not passed to your brain: {why})")
+            log.write("owner_only", question_id=qid, reason="price_limit", key=price_question_key(ev), marked=False,
+                      confirmation=False)
             return None
         if kind == "owner":
             scr.line(f"A{self.asked}: {body['answer'] if not body['unknown'] else 'unknown - ' + body['answer']} "
