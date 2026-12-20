@@ -211,12 +211,12 @@ export function dealReviewGoal(l: Listing, order: WorkOrder, tasks: Task[]): str
     "What came back:",
   ];
   const body = tasks.map((t, i) => {
-    const f = findingsOf(t) as { findings?: { rule: string; severity: string; clause: string }[]; checks?: { rule: string; result: string; detail: string }[]; rework?: { understood: string[]; not_understood: string[] } } | null;
+    const f = findingsOf(t) as { findings?: { rule: string; severity: string; clause: string | null; kind?: string; where?: string }[]; checks?: { rule: string; result: string; detail: string }[]; rework?: { understood: string[]; not_understood: string[] } } | null;
     const parts = [`${i + 1}. ${resultLine(t, new Set())}`];
-    if (f?.findings) parts.push(`Findings: ${f.findings.map((x) => `${x.rule} (${x.severity}, clause ${x.clause})`).join("; ") || "none"}.`);
+    if (f?.findings) parts.push(`Findings: ${f.findings.map((x) => `${x.rule} (${x.severity}, ${x.kind === "missing_term" ? `a missing term, no clause by design: ${x.where ?? "the whole contract"}` : `clause ${x.clause}`})`).join("; ") || "none"}.`);
     if (f?.checks) parts.push(`Rules not found: ${f.checks.filter((c) => c.result !== "found").map((c) => `${c.rule} (${c.result}: ${cut(c.detail, 60)})`).join("; ") || "none"}.`);
     if (f?.rework?.understood.length) parts.push(`Rework applied: ${f.rework.understood.join("; ")}.`);
-    if (f?.rework?.not_understood.length) parts.push(`Rework not understood: ${f.rework.not_understood.join("; ")}.`);
+    if (f?.rework?.not_understood.length) parts.push(`Rework not done (the skill's own answer): ${f.rework.not_understood.join("; ")}.`);
     return parts.join(" ");
   });
   const foot = "Judge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.";

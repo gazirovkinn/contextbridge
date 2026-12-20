@@ -234,5 +234,5 @@ The first complete live purchase (20.12.2026, fictional parties, simulated money
   the people choose `--forfeit-bond`).
 - Identity and verification of sellers and their executors (signed Agent Cards), and of buyer agents.
 - A hosted mediator with the `work-order` block (being added to the mediator in wave 6).
-- Executors that read a requested change with a model; here a change is read by two fixed rules and the rest is
+- Executors that read a requested change with a model; here a change is read by fixed word patterns (the scanner understands nine kinds), and every other request is answered `not_supported` with a reason.
   reported back as not understood.

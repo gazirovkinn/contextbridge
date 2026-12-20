@@ -124,8 +124,8 @@
       },
       "detail": {
         "kind": "deal",
-        "goal": "Deal: Check a SaaS vendor hosting contract for risky clauses before we sign it: auto renewal, liability cap, price changes, notice, data processing and governing law, with a suggested edit for each risk.\nCandidate skill: Contract risk scanner by Northfold Clause Tools (fictional). Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each.\nThe listed price is 4.00 SIM-USD (simulated) per run; seller bond 2.00 SIM-USD (simulated).\nOne run returns a list of findings, each with rule, severity, clause number, line, first words of the clause, why it is risky and a suggested edit.\nOne run returns a check list of all seven rules, each marked found, not found or not checked.\nInput contract_text (plain text, required): The full contract as plain text with numbered clauses, up to 100 KB.\nInput allowed_governing_law (a list of short strings, optional): Jurisdictions the buyer accepts as governing law; without it that rule is not checked.\nInput max_notice_days (a number, optional): The longest termination notice in days the buyer accepts; 90 when not given.\nWhat the skill cannot do: Plain text only: no PDF, no scanned images, no tables.\nWhat the skill cannot do: Seven fixed rules only; it is not legal advice and does not replace a lawyer.\nWhat the skill cannot do: The seven rules: automatic renewal, liability cap, one-sided price changes, termination notice, service-level credits, data-processing terms, governing law.\nWhat the skill cannot do: English contract wording only.\nFind out whether this skill fits the buyer's need, what exactly it would do, which inputs it needs, what it delivers, how the buyer checks it, what is not included, and whether the buyer's private maximum and the seller's private minimum price overlap. Never state either number.",
-        "seller_brain_file": "# CONTEXTBRIDGE COMPANY BRAIN v1\ncompany: Northfold Clause Tools (fictional) - listing contract-risk-scanner\nwebsite: none\nwritten_on: 2026-12-20\n## ABOUT\n- Northfold Clause Tools (fictional) sells one skill on the marketplace here: Contract risk scanner. | source: marketplace listing\n- Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each. | source: marketplace listing\n## OFFERS\n- One run of Contract risk scanner returns a list of findings, each with rule, severity, clause number, line, first words of the clause, why it is risky and a suggested edit. | source: marketplace listing, returns\n- One run of Contract risk scanner returns a check list of all seven rules, each marked found, not found or not checked. | source: marketplace listing, returns\n- The skill runs as an agent that takes one A2A task per run and returns its results as task artifacts. | source: marketplace listing, executor\n## PRICES\n- The listed price is 4.00 SIM-USD (simulated) per run, paid into the marketplace escrow and released after the buyer accepts. | source: marketplace listing, price\n- We put a seller bond of 2.00 SIM-USD (simulated) into escrow with every run; it comes back when the run is settled. | source: marketplace listing, bond\n- Our private minimum price for one run of Contract risk scanner is 3.00 SIM-USD (simulated); we do not run it for less. | source: seller's own price floor, private to the mediator\n## HOW_WE_WORK\n- Input contract_text (plain text, required): The full contract as plain text with numbered clauses, up to 100 KB. | source: marketplace listing, inputs\n- Input allowed_governing_law (a list of short strings, optional): Jurisdictions the buyer accepts as governing law; without it that rule is not checked. | source: marketplace listing, inputs\n- Input max_notice_days (a number, optional): The longest termination notice in days the buyer accepts; 90 when not given. | source: marketplace listing, inputs\n- A typical run takes about 3 seconds. | source: marketplace listing, run time\n- One requested change after review is reworked inside the same price, up to three review rounds in total. | source: marketplace listing, rework\n## FACTS\n- What the skill cannot do: Plain text only: no PDF, no scanned images, no tables. | source: marketplace listing, limits\n- What the skill cannot do: Seven fixed rules only; it is not legal advice and does not replace a lawyer. | source: marketplace listing, limits\n- What the skill cannot do: The seven rules: automatic renewal, liability cap, one-sided price changes, termination notice, service-level credits, data-processing terms, governing law. | source: marketplace listing, limits\n- What the skill cannot do: English contract wording only. | source: marketplace listing, limits\n## LEFT_OUT\n- other buyers of this skill\n- how the rules were written\n",
+        "goal": "Deal: Check a SaaS vendor hosting contract for risky clauses before we sign it: auto renewal, liability cap, price changes, notice, data processing and governing law, with a suggested edit for each risk.\nCandidate skill: Contract risk scanner by Northfold Clause Tools (fictional). Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each.\nThe listed price is 4.00 SIM-USD (simulated) per run; seller bond 2.00 SIM-USD (simulated).\nOne run returns findings of two kinds. A clause finding names the rule, severity, clause number, line, the clause's first words, why it is risky and a suggested edit.\nOne run returns a missing-term finding names a term no clause sets (for example a liability cap). It has no clause number and no line, by design, and says so.\nOne run returns if a rule has both kinds, the missing-term finding links to the clause (related_clause): one topic, not a duplicate.\nOne run returns a check list of all seven rules, each marked found, not found or not checked.\nOne run returns on rework, every change request gets an answer: applied, with what was done, or not_supported, with the reason.\nInput contract_text (plain text, required): The full contract as plain text with numbered clauses, up to 100 KB.\nInput allowed_governing_law (a list of short strings, optional): Jurisdictions the buyer accepts as governing law; without it that rule is not checked.\nInput max_notice_days (a number, optional): The longest termination notice in days the buyer accepts; 90 when not given.\nWhat the skill cannot do: Plain text only: no PDF, no scanned images, no tables.\nFind out whether this skill fits the buyer's need, what exactly it would do, which inputs it needs, what it delivers, how the buyer checks it, what is not included, and whether the buyer's private maximum and the seller's private minimum price overlap. Never state either number.",
+        "seller_brain_file": "# CONTEXTBRIDGE COMPANY BRAIN v1\ncompany: Northfold Clause Tools (fictional) - listing contract-risk-scanner\nwebsite: none\nwritten_on: 2026-12-20\n## ABOUT\n- Northfold Clause Tools (fictional) sells one skill on the marketplace here: Contract risk scanner. | source: marketplace listing\n- Reads a plain-text contract and flags risky clauses by seven fixed rules, with clause location, severity and a suggested edit for each. | source: marketplace listing\n## OFFERS\n- One run of Contract risk scanner returns findings of two kinds. A clause finding names the rule, severity, clause number, line, the clause's first words, why it is risky and a suggested edit. | source: marketplace listing, returns\n- One run of Contract risk scanner returns a missing-term finding names a term no clause sets (for example a liability cap). It has no clause number and no line, by design, and says so. | source: marketplace listing, returns\n- One run of Contract risk scanner returns if a rule has both kinds, the missing-term finding links to the clause (related_clause): one topic, not a duplicate. | source: marketplace listing, returns\n- One run of Contract risk scanner returns a check list of all seven rules, each marked found, not found or not checked. | source: marketplace listing, returns\n- One run of Contract risk scanner returns on rework, every change request gets an answer: applied, with what was done, or not_supported, with the reason. | source: marketplace listing, returns\n- The skill runs as an agent that takes one A2A task per run and returns its results as task artifacts. | source: marketplace listing, executor\n## PRICES\n- The listed price is 4.00 SIM-USD (simulated) per run, paid into the marketplace escrow and released after the buyer accepts. | source: marketplace listing, price\n- We put a seller bond of 2.00 SIM-USD (simulated) into escrow with every run; it comes back when the run is settled. | source: marketplace listing, bond\n- Our private minimum price for one run of Contract risk scanner is 3.00 SIM-USD (simulated); we do not run it for less. | source: seller's own price floor, private to the mediator\n## HOW_WE_WORK\n- Input contract_text (plain text, required): The full contract as plain text with numbered clauses, up to 100 KB. | source: marketplace listing, inputs\n- Input allowed_governing_law (a list of short strings, optional): Jurisdictions the buyer accepts as governing law; without it that rule is not checked. | source: marketplace listing, inputs\n- Input max_notice_days (a number, optional): The longest termination notice in days the buyer accepts; 90 when not given. | source: marketplace listing, inputs\n- A typical run takes about 3 seconds. | source: marketplace listing, run time\n- One requested change after review is reworked inside the same price, up to three review rounds in total. | source: marketplace listing, rework\n## FACTS\n- What the skill cannot do: Plain text only: no PDF, no scanned images, no tables. | source: marketplace listing, limits\n- What the skill cannot do: Seven fixed rules only; it is not legal advice and does not replace a lawyer. | source: marketplace listing, limits\n- What the skill cannot do: The seven rules: automatic renewal, liability cap, one-sided price changes, termination notice, service-level credits, data-processing terms, governing law. | source: marketplace listing, limits\n- What the skill cannot do: English contract wording only. | source: marketplace listing, limits\n- What the skill cannot do: Rework understands only: a notice limit in days, a governing-law list, drop or merge findings without a clause, merge duplicates, only severity X or higher, full clause text. | source: marketplace listing, limits\n- What the skill cannot do: Rework can also confirm the check list, severity and edits, or the limits used. Anything else, such as legal judgement or a new rule, is not_supported. | source: marketplace listing, limits\n## LEFT_OUT\n- other buyers of this skill\n- how the rules were written\n",
         "buyer_brain_file": "# CONTEXTBRIDGE COMPANY BRAIN v1\ncompany: Brightwell Analytics (fictional)\nwebsite: none\nwritten_on: 2026-12-20\n## ABOUT\n- Brightwell Analytics is a small company that runs a web analytics product for online shops. | source: fictional demo brief\n- Our operations agent buys small ready-made skills instead of building them when that is cheaper. | source: fictional demo brief\n## LOOKING_FOR\n- We need a vendor hosting contract checked for risky clauses before we sign it this month. | source: fictional demo brief\n- We want a list of risky clauses with a suggested edit for each, so our lawyer can negotiate faster. | source: fictional demo brief\n## HOW_WE_WORK\n- Our policy is that a vendor contract may require at most 30 days of notice to terminate. | source: internal purchasing policy (fictional)\n- We only sign contracts governed by the law of Austria or Germany. | source: internal purchasing policy (fictional)\n- The hosting vendor stores personal data of our shop customers, so a data processing agreement is required. | source: internal purchasing policy (fictional)\n- We never sign a contract with unlimited liability on our side. | source: internal purchasing policy (fictional)\n## PRICES\n- Our budget ceiling for one automated contract check is 6.00 SIM-USD test units. | source: purchasing rule for the operations agent (fictional)\n## FACTS\n- The contract to check is about 40 lines of plain English text with numbered clauses. | source: fictional demo brief\n## LEFT_OUT\n- the vendor's name and our customers\n",
         "work_order_text": "fit: yes\nservice: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\ninputs_needed:\n- contract_text: the full contract as plain text with numbered clauses, because the skill reads only text\n- allowed_governing_law: the jurisdictions the buyer signs under, so that the governing law rule is checked\ndeliverable:\n- a list of findings, each with rule, severity, clause number, line and a suggested edit\n- a check list of all seven rules, each marked found, not found or not checked\nacceptance:\n- every finding names a clause number and quotes the first words of the clause\n- each of the seven rules is reported as found, not found or not checked\n- every finding has a severity and a suggested edit\n- the governing law is checked against Austria and Germany\nnot_included:\n- legal advice or a review by a lawyer\n- PDF or scanned contracts\n- negotiating with the vendor\nprice: overlap\nopen_questions:\n- whether a notice limit other than the skill's default of 90 days should apply",
         "work_order": {
@@ -277,67 +277,95 @@
         "task_text": "Work order for Contract risk scanner: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.",
         "findings": [
           {
+            "kind": "clause",
             "rule": "data_processing_terms_missing",
             "severity": "high",
             "clause": "1.2",
             "line": 6,
+            "where": "clause 1.2, line 6",
             "quote": "The Provider stores customer data, including personal data of the Customer's shop custo...",
             "why": "Personal or customer data is processed, and the contract has no data processing terms.",
-            "suggested_edit": "Attach a data processing agreement (GDPR Article 28): processor duties, sub-processor list and approval, deletion at the end."
+            "suggested_edit": "Attach a data processing agreement (GDPR Article 28): processor duties, sub-processor list and approval, deletion at the end.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "unilateral_price_change",
             "severity": "high",
             "clause": "3.2",
             "line": 14,
+            "where": "clause 3.2, line 14",
             "quote": "The Provider may change the fees at any time by posting new prices on its website.",
             "why": "One party can change the price alone.",
-            "suggested_edit": "Price changes need 90 days' written notice and give the customer the right to terminate before they apply."
+            "suggested_edit": "Price changes need 90 days' written notice and give the customer the right to terminate before they apply.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "liability",
             "severity": "high",
             "clause": "5.1",
             "line": 21,
+            "where": "clause 5.1, line 21",
             "quote": "The Customer's liability for any breach of this Agreement is unlimited.",
             "why": "A party's liability has no upper limit.",
-            "suggested_edit": "Cap each party's liability at the fees paid in the 12 months before the claim; keep uncapped only intent and gross negligence."
+            "suggested_edit": "Cap each party's liability at the fees paid in the 12 months before the claim; keep uncapped only intent and gross negligence.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "missing_term",
             "rule": "liability",
             "severity": "high",
-            "clause": "none",
-            "line": 0,
-            "quote": "(no clause: the term is missing)",
+            "clause": null,
+            "line": null,
+            "where": "the whole contract: no clause sets a liability cap",
+            "quote": null,
             "why": "No clause caps liability; any claim can be of any size.",
-            "suggested_edit": "Add a mutual cap: each party's total liability is limited to the fees paid in the 12 months before the claim."
+            "suggested_edit": "Add a mutual cap: each party's total liability is limited to the fees paid in the 12 months before the claim.",
+            "related_clause": "5.1",
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "auto_renewal",
             "severity": "medium",
             "clause": "2.2",
             "line": 10,
+            "where": "clause 2.2, line 10",
             "quote": "This Agreement renews automatically for successive twelve-month terms unless either par...",
             "why": "The contract renews by itself unless someone acts in time.",
-            "suggested_edit": "Renewal only by written agreement of both parties, or a reminder 60 days before renewal and the right to cancel at any time after it."
+            "suggested_edit": "Renewal only by written agreement of both parties, or a reminder 60 days before renewal and the right to cancel at any time after it.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "sla_credits_missing",
             "severity": "medium",
             "clause": "4.1",
             "line": 17,
+            "where": "clause 4.1, line 17",
             "quote": "The Provider aims for 99.5% monthly availability of the hosted service.",
             "why": "A service level is promised, but nothing happens when it is missed.",
-            "suggested_edit": "Add service credits: for example 10% of the monthly fee for each 0.5% of availability below the target."
+            "suggested_edit": "Add service credits: for example 10% of the monthly fee for each 0.5% of availability below the target.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "governing_law",
             "severity": "medium",
             "clause": "8.1",
             "line": 33,
+            "where": "clause 8.1, line 33",
             "quote": "This Agreement is governed by the laws of the State of Delaware.",
             "why": "The governing law is Delaware, not one of: Austria, Germany.",
-            "suggested_edit": "Change the governing law and the courts to one of the allowed jurisdictions."
+            "suggested_edit": "Change the governing law and the courts to one of the allowed jurisdictions.",
+            "related_clause": null,
+            "notes": []
           }
         ],
         "checks": [
@@ -435,7 +463,7 @@
       "detail": {
         "kind": "review",
         "iteration": 1,
-        "goal": "Review:\nDeal deal-0001, Contract risk scanner by Northfold Clause Tools (fictional), iteration 1.\nWhat was ordered: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\nAcceptance criteria:\nA1. every finding names a clause number and quotes the first words of the clause\nA2. each of the seven rules is reported as found, not found or not checked\nA3. every finding has a severity and a suggested edit\nA4. the governing law is checked against Austria and Germany\nWhat came back:\n1. Done by contract-risk-scanner. 7 findings (4 high) in 17 clauses; 6 of 7 rules found something. Rules: contract-risk-rules/1. Findings: data_processing_terms_missing (high, clause 1.2); unilateral_price_change (high, clause 3.2); liability (high, clause 5.1); liability (high, clause none); auto_renewal (medium, clause 2.2); sla_credits_missing (medium, clause 4.1); governing_law (medium, clause 8.1). Rules not found: long_termination_notice (not found: no notice period above 90 days).\nJudge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.",
+        "goal": "Review:\nDeal deal-0001, Contract risk scanner by Northfold Clause Tools (fictional), iteration 1.\nWhat was ordered: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\nAcceptance criteria:\nA1. every finding names a clause number and quotes the first words of the clause\nA2. each of the seven rules is reported as found, not found or not checked\nA3. every finding has a severity and a suggested edit\nA4. the governing law is checked against Austria and Germany\nWhat came back:\n1. Done by contract-risk-scanner. 6 clause findings and 1 missing-term finding (4 high) in 17 clauses; 6 of 7 rules found something. Rules: contract-risk-rules/2. Findings: data_processing_terms_missing (high, clause 1.2); unilateral_price_change (high, clause 3.2); liability (high, clause 5.1); liability (high, a missing term, no clause by design: the whole contract: no clause sets a liability cap); auto_renewal (medium, clause 2.2); sla_credits_missing (medium, clause 4.1); governing_law (medium, clause 8.1). Rules not found: long_termination_notice (not found: no notice period above 90 days).\nJudge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.",
         "verdict": {
           "verdict": "changes_requested",
           "reasons": [
@@ -503,76 +531,108 @@
         "task_text": "Rework 1 for Contract risk scanner: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.",
         "findings": [
           {
+            "kind": "clause",
             "rule": "data_processing_terms_missing",
             "severity": "high",
             "clause": "1.2",
             "line": 6,
+            "where": "clause 1.2, line 6",
             "quote": "The Provider stores customer data, including personal data of the Customer's shop custo...",
             "why": "Personal or customer data is processed, and the contract has no data processing terms.",
-            "suggested_edit": "Attach a data processing agreement (GDPR Article 28): processor duties, sub-processor list and approval, deletion at the end."
+            "suggested_edit": "Attach a data processing agreement (GDPR Article 28): processor duties, sub-processor list and approval, deletion at the end.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "unilateral_price_change",
             "severity": "high",
             "clause": "3.2",
             "line": 14,
+            "where": "clause 3.2, line 14",
             "quote": "The Provider may change the fees at any time by posting new prices on its website.",
             "why": "One party can change the price alone.",
-            "suggested_edit": "Price changes need 90 days' written notice and give the customer the right to terminate before they apply."
+            "suggested_edit": "Price changes need 90 days' written notice and give the customer the right to terminate before they apply.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "liability",
             "severity": "high",
             "clause": "5.1",
             "line": 21,
+            "where": "clause 5.1, line 21",
             "quote": "The Customer's liability for any breach of this Agreement is unlimited.",
             "why": "A party's liability has no upper limit.",
-            "suggested_edit": "Cap each party's liability at the fees paid in the 12 months before the claim; keep uncapped only intent and gross negligence."
+            "suggested_edit": "Cap each party's liability at the fees paid in the 12 months before the claim; keep uncapped only intent and gross negligence.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "missing_term",
             "rule": "liability",
             "severity": "high",
-            "clause": "none",
-            "line": 0,
-            "quote": "(no clause: the term is missing)",
+            "clause": null,
+            "line": null,
+            "where": "the whole contract: no clause sets a liability cap",
+            "quote": null,
             "why": "No clause caps liability; any claim can be of any size.",
-            "suggested_edit": "Add a mutual cap: each party's total liability is limited to the fees paid in the 12 months before the claim."
+            "suggested_edit": "Add a mutual cap: each party's total liability is limited to the fees paid in the 12 months before the claim.",
+            "related_clause": "5.1",
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "auto_renewal",
             "severity": "medium",
             "clause": "2.2",
             "line": 10,
+            "where": "clause 2.2, line 10",
             "quote": "This Agreement renews automatically for successive twelve-month terms unless either par...",
             "why": "The contract renews by itself unless someone acts in time.",
-            "suggested_edit": "Renewal only by written agreement of both parties, or a reminder 60 days before renewal and the right to cancel at any time after it."
+            "suggested_edit": "Renewal only by written agreement of both parties, or a reminder 60 days before renewal and the right to cancel at any time after it.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "sla_credits_missing",
             "severity": "medium",
             "clause": "4.1",
             "line": 17,
+            "where": "clause 4.1, line 17",
             "quote": "The Provider aims for 99.5% monthly availability of the hosted service.",
             "why": "A service level is promised, but nothing happens when it is missed.",
-            "suggested_edit": "Add service credits: for example 10% of the monthly fee for each 0.5% of availability below the target."
+            "suggested_edit": "Add service credits: for example 10% of the monthly fee for each 0.5% of availability below the target.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "long_termination_notice",
             "severity": "medium",
             "clause": "6.1",
             "line": 25,
+            "where": "clause 6.1, line 25",
             "quote": "Either party may terminate this Agreement with 60 days' written notice to the end of a...",
             "why": "A notice period of 60 days is longer than the limit of 30 days.",
-            "suggested_edit": "Shorten the notice period to the buyer's limit, or allow termination for convenience with 30 days' notice."
+            "suggested_edit": "Shorten the notice period to the buyer's limit, or allow termination for convenience with 30 days' notice.",
+            "related_clause": null,
+            "notes": []
           },
           {
+            "kind": "clause",
             "rule": "governing_law",
             "severity": "medium",
             "clause": "8.1",
             "line": 33,
+            "where": "clause 8.1, line 33",
             "quote": "This Agreement is governed by the laws of the State of Delaware.",
             "why": "The governing law is Delaware, not one of: Austria, Germany.",
-            "suggested_edit": "Change the governing law and the courts to one of the allowed jurisdictions."
+            "suggested_edit": "Change the governing law and the courts to one of the allowed jurisdictions.",
+            "related_clause": null,
+            "notes": []
           }
         ],
         "checks": [
@@ -613,6 +673,16 @@
           }
         ],
         "rework": {
+          "requests": [
+            {
+              "request": "Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit",
+              "status": "applied",
+              "kinds": [
+                "notice_limit"
+              ],
+              "detail": "notice periods longer than 30 days are flagged"
+            }
+          ],
           "understood": [
             "notice periods longer than 30 days are flagged (from: \"Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit\")"
           ],
@@ -676,7 +746,7 @@
       "detail": {
         "kind": "settlement",
         "iteration": 2,
-        "goal": "Review:\nDeal deal-0001, Contract risk scanner by Northfold Clause Tools (fictional), iteration 2.\nWhat was ordered: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\nAcceptance criteria:\nA1. every finding names a clause number and quotes the first words of the clause\nA2. each of the seven rules is reported as found, not found or not checked\nA3. every finding has a severity and a suggested edit\nA4. the governing law is checked against Austria and Germany\nWhat came back:\n1. Done by contract-risk-scanner. 8 findings (4 high) in 17 clauses; 7 of 7 rules found something. Rules: contract-risk-rules/1. Findings: data_processing_terms_missing (high, clause 1.2); unilateral_price_change (high, clause 3.2); liability (high, clause 5.1); liability (high, clause none); auto_renewal (medium, clause 2.2); sla_credits_missing (medium, clause 4.1); long_termination_notice (medium, clause 6.1); governing_law (medium, clause 8.1). Rules not found: none. Rework applied: notice periods longer than 30 days are flagged (from: \"Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit\").\nJudge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.",
+        "goal": "Review:\nDeal deal-0001, Contract risk scanner by Northfold Clause Tools (fictional), iteration 2.\nWhat was ordered: Scan the buyer's vendor hosting contract with the seven fixed risk rules and return each risky clause with severity and a suggested edit.\nAcceptance criteria:\nA1. every finding names a clause number and quotes the first words of the clause\nA2. each of the seven rules is reported as found, not found or not checked\nA3. every finding has a severity and a suggested edit\nA4. the governing law is checked against Austria and Germany\nWhat came back:\n1. Done by contract-risk-scanner. 7 clause findings and 1 missing-term finding (4 high) in 17 clauses; 7 of 7 rules found something. Change requests: 1 applied, 0 not supported. Rules: contract-risk-rules/2. Findings: data_processing_terms_missing (high, clause 1.2); unilateral_price_change (high, clause 3.2); liability (high, clause 5.1); liability (high, a missing term, no clause by design: the whole contract: no clause sets a liability cap); auto_renewal (medium, clause 2.2); sla_credits_missing (medium, clause 4.1); long_termination_notice (medium, clause 6.1); governing_law (medium, clause 8.1). Rules not found: none. Rework applied: notice periods longer than 30 days are flagged (from: \"Result 1: flag termination notice periods longer than 30 days, the buyer's policy limit\").\nJudge the delivery against the acceptance criteria and the buyer's business needs. Accept it, or name up to 5 concrete changes; each change goes back to the seller's skill, and the escrow stays held until the buyer accepts.",
         "verdict": {
           "verdict": "accepted",
           "reasons": [
