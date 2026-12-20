@@ -87,6 +87,8 @@ uv run cb brain ask --path ~/ContextBridge/brain/<you> --room "What did I build 
 uv run cb join <code or url> --brain ~/ContextBridge/brain/<you> --name "<Your Name>" [--server <https BASE>]
 ```
 
+Host seat (the room was created by your own code, e.g. the skill-market integration, and that code hands its seat to your agent): `CB_SEAT_TOKEN=... uv run cb join <code> --server <BASE> --brain <dir> --name "<Your Name>" --seat-token-env CB_SEAT_TOKEN [--goal-file goal.txt]`. The token is read only from the named environment variable and removed from the process environment at once; it is never printed or logged. No join call is made: one `GET seat/status` checks the seat, then the runner answers like any seat. It never starts, locks, removes, leaves or closes anything; starting stays with the code that created the room.
+
 Что видит человек (прогон на вымышленных данных во временной папке: zip экспорта в формате Claude, папка заметок с одной заметкой в `private/` и одной заметкой с фразой о здоровье; пути сокращены):
 
 ```

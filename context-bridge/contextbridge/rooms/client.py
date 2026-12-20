@@ -329,6 +329,42 @@ def validate_status(d: Any) -> dict:
             "joined_names": names, "progress": float(p)}
 
 
+# GET /seat/status (bearer seat): the public view plus the seat's own fields; a host seat also gets `seats` and
+# `rounds` (rooms.ts status()). Used only when the runner attaches to a seat that already exists (--seat-token-env).
+SEAT_STATUS_KEYS = {"code", "title", "template", "state", "participants", "joined_names", "locked", "progress",
+                    "mediator_ready", "expires_at", "close_reason", "your_seat_id", "your_role", "is_host",
+                    "open_questions", "stance", "auto_act", "my_view_url", "seats", "rounds", "next"}
+
+
+def validate_seat_status(d: Any) -> dict:
+    _closed(d, SEAT_STATUS_KEYS, "seat_status")
+    _hint(d)
+    base = validate_status({k: v for k, v in d.items() if k in {"code", "title", "template", "state", "participants",
+                                                                 "joined_names", "progress", "expires_at", "close_reason",
+                                                                 "next", "stance", "auto_act", "my_view_url",
+                                                                 "mediator_ready"}})
+    if "is_host" in d and not isinstance(d["is_host"], bool):
+        raise ShapeError("seat_status.is_host: not a boolean")
+    if "locked" in d and not isinstance(d["locked"], bool):
+        raise ShapeError("seat_status.locked: not a boolean")
+    _opt_str(d, "your_seat_id", 40, where="seat_status")
+    oq = d.get("open_questions", 0)
+    if not isinstance(oq, int) or isinstance(oq, bool) or not 0 <= oq <= 10000:
+        raise ShapeError("seat_status.open_questions: malformed")
+    seats = d.get("seats", [])
+    if not isinstance(seats, list) or len(seats) > 10000:
+        raise ShapeError("seat_status.seats: malformed")
+    for s in seats:
+        _closed(s, {"seat_id", "display_name", "role", "is_host", "answers"}, "seat_status.seats item")
+    rounds = d.get("rounds", [])
+    if not isinstance(rounds, list) or len(rounds) > 10:
+        raise ShapeError("seat_status.rounds: malformed")
+    for r in rounds:
+        _closed(r, {"round", "seats_asked", "seats_answered"}, "seat_status.rounds item")
+    return {**base, "your_role": _opt_str(d, "your_role", MAX_NAME, where="seat_status"),
+            "is_host": d.get("is_host") is True, "open_questions": oq}
+
+
 def validate_ok(d: Any, where: str) -> dict:
     _closed(d, {"ok", "state", "accepted", "remaining", "next"}, where)
     _hint(d)
@@ -452,6 +488,19 @@ class RoomClient:
     def status(self, code: str) -> dict:
         d, _ = self._request("GET", f"/rooms/{urllib.parse.quote(code, safe='')}")
         return self._shape(validate_status, d)
+
+    def attach(self, token: str) -> None:
+        """Sit on a seat that already exists (a host seat made by the code that created the room). The token is
+        checked for shape only and never echoed."""
+        if self._token is not None:
+            raise ValueError("this client already holds a seat")
+        if not isinstance(token, str) or not _TOKEN_RE.match(token):
+            raise ValueError("the seat token is missing or not a token")
+        self._token = token
+
+    def seat_status(self) -> dict:
+        d, _ = self._request("GET", "/seat/status", auth=True)
+        return self._shape(validate_seat_status, d)
 
     def join(self, code: str, display_name: str, role: str | None = None) -> dict:
         if not display_name or len(display_name) > MAX_NAME:
