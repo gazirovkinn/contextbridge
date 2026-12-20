@@ -70,6 +70,12 @@ Deno.test({ name: "v11 transcript: strict withholds, shadow records and prints, 
     assertEquals(v.guard_profile, "strict");
     assert(v.counts.withheld.copy >= 1 && v.counts.model_calls > 0 && v.results.length === 1, JSON.stringify(v.counts));
     assert(v.entries.some((e: { kind: string; summary?: string }) => e.kind === "answer" && e.summary), "answers carry summaries");
+    // round layout: question and answer as one card per seat and round; decisions table; kept lines counted
+    assert(v.rounds.length >= 2 && v.rounds[0].round === "1", JSON.stringify(v.rounds.map((r: { round: string }) => r.round)));
+    const cards = v.rounds.flatMap((r: { seats: Record<string, { answer: string | null; q_summary?: string }[]> }) => Object.values(r.seats).flat());
+    assert(cards.length === v.counts.questions && cards.every((c: { answer: string | null }) => c.answer !== null), "every question card holds its answer");
+    assert(v.decisions.some((d: { decision: string; guards: string[]; out: string }) => d.decision === "withheld" && d.guards.includes("copy") && d.out === "(left out)"), "decision row");
+    assertEquals(v.kept.length, v.counts.kept);
   } finally {
     Deno.removeSync(dir, { recursive: true });
   }
