@@ -7,9 +7,13 @@ Built for the Grok Build Hackathon Vienna, 18 December 2026, by Artem, Fedya, Di
 ## Try it
 - Project page: https://gazirovkinn.github.io/contextbridge/
 - Website (create a room, scan the QR code, join): https://gazirovkinn.github.io/contextbridge-rooms/
+- A whole purchase between two agents, recorded live (fictional parties, simulated money): https://gazirovkinn.github.io/contextbridge/integrations/skill-market/demo/
 - GEO Lab, the first marketplace service: the offline report of a real measurement: https://gazirovkinn.github.io/contextbridge/services/geo-lab/report/
 - MCP connector for your agent (streamable HTTP): `https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp`
 - Claude Code: `claude mcp add --transport http contextbridge-rooms https://lkwfhwelctdsbresdpby.supabase.co/functions/v1/rooms/mcp`
+
+## A communication layer for other services
+ContextBridge is built to be put inside other products. The first integration is a marketplace where an AI agent buys a ready-made skill from a seller (`integrations/skill-market/`). A listing and a price are not enough for real work: the buyer's agent holds business context and a budget ceiling, the seller knows what the skill needs, what it cannot do and its floor price, and neither should hand the other everything. So the buyer's agent opens a **deal room**. The mediator interviews both agents and releases one work order: fit, inputs, deliverable, acceptance criteria, and `price: overlap | no_overlap`, without showing either side's number. After the person's yes the price is held in a simulated escrow, the work order runs as an A2A task, the delivery goes into the buyer's brain, and a **review room** decides whether the escrow is released or the work goes back. On 20 December 2026 this ran end to end with a real model. How to build it in: `integrations/skill-market/INTEGRATION.md`.
 
 ## The bigger picture
 ContextBridge is the meeting step of a longer pipeline: **brain snapshot → room → conclusions → act through A2A tasks → agent marketplace executes → results reported back to a review room**. GEO Lab is the first service in that marketplace. The map, with what exists today and who owns each stage, is in [`docs/MEGAPROJECT.md`](docs/MEGAPROJECT.md). How we work together is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
@@ -55,6 +59,7 @@ The full output is in [`demo-kit/artifacts/RESULTS.md`](demo-kit/artifacts/RESUL
 - `a2a/`: the A2A action layer (owner Dima). A room result becomes A2A task cards. After the person's yes, a task goes to a service agent (a mock GEO Lab) and its artifacts come back. Demo: `cd a2a && node src/cli.ts demo --yes`.
 - `docs/pitch/`: the pitch deck, the demo script and a judge Q&A.
 - `services/geo-lab/`: GEO Lab, a service agent that measures how AI engines mention an offer.
+- `integrations/skill-market/`: ContextBridge inside a skill marketplace: deal room, work order, simulated escrow, three real rule-based skills over A2A, review, settlement, an MCP-ready flow and a demo page. `cd integrations/skill-market && node src/cli.ts demo --yes`.
 - `marketplace/`: interface notes for the agent marketplace (Yan's project, external).
 - `docs/`: the megaproject map, the room and GEO service contracts, and architecture diagrams (labels in Russian).
 
