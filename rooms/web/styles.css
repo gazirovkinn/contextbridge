@@ -193,7 +193,8 @@ textarea { resize: vertical; min-height: 7rem; line-height: 1.5; }
 .pill-ok { background: var(--ok-bg); color: var(--ok); }
 .pill-warn { background: var(--warn-bg); color: var(--warn); }
 @media (prefers-reduced-motion: no-preference) {
-  .status-info::before { animation: breathe 2.4s ease-in-out infinite; }
+  /* only while something is under way: loading the room, or the mediator at work */
+  [data-key="st_loading"]::before, [data-key="st_running"]::before { animation: breathe 2.4s ease-in-out infinite; }
   @keyframes breathe { 50% { opacity: 0.35; } }
 }
 
@@ -243,6 +244,7 @@ details.more > .more-body { padding: var(--s2) 0 var(--s3); }
 .submit-row .hint { margin: 0; }
 
 /* ---------- host page ---------- */
+#join-room-title { font-size: var(--t-xl); color: var(--ink-2); font-weight: 600; margin: 0 0 var(--s3); }
 .room-head { display: grid; gap: var(--s3); margin-bottom: var(--s5); }
 .room-title { font-size: var(--t-2xl); font-weight: 700; margin: 0; overflow-wrap: anywhere; letter-spacing: -0.02em; }
 .room-head .status-line { margin: 0; }
