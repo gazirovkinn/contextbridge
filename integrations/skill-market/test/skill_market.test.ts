@@ -214,3 +214,111 @@ test("match and the offline demo end to end: two iterations, release, receipt; p
   assert.ok(t.ledger.every((e) => e.simulated === true));
   assert.ok(!JSON.stringify(t.path_a[1].detail?.work_order).match(/\d+\.\d\d/), "the work order holds no price number");
 });
+
+// ---------- wave 6: the delivery goes into the buyer's brain before the review ----------
+
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+import { writeFileSync } from "node:fs";
+import { deliveryDocument, deliveryLoaded, loadDelivery } from "../src/delivery.ts";
+import { EXECUTORS } from "../src/executors/index.ts";
+import { resolveSkillInput } from "../src/flow.ts";
+import { runLive } from "../src/live.ts";
+import { workOrderToTask } from "../src/work_order.ts";
+
+const ORDER = parseWorkOrder(VALID).order!;
+/** A delivered task as the executor would return it, made without a server: the skill's own run() on a fixture input. */
+function deliveredTask(listingId: string, input: Record<string, unknown>) {
+  const l = getListing(loadCatalog(), listingId);
+  const card = workOrderToTask(ORDER, l, { dealId: "d-test", roomCode: "DEAL", input, iteration: 1 });
+  const r = EXECUTORS[listingId].skill.run(input as never);
+  return { l, task: { ...card, status: { state: "TASK_STATE_COMPLETED", timestamp: "x" }, artifacts: [{ artifactId: "a1", name: r.name, parts: [{ text: r.summary }, { data: r.data }] }] } as never };
+}
+const CONTRACT_INPUT = () => resolveSkillInput({ contract_text_file: "fixtures/contract_saas_fictional.txt", allowed_governing_law: ["Austria", "Germany"], max_notice_days: 30 }, fileURLToPath(new URL("../", import.meta.url)));
+
+test("delivery document: one fact per line for each of the three executors, counts stated, capped with a note", () => {
+  const cases = [
+    deliveredTask("contract-risk-scanner", CONTRACT_INPUT()),
+    deliveredTask("po-receipt-invoice-match", JSON.parse(fx("po_receipt_invoice_fictional.json"))),
+    deliveredTask("webhook-normalizer", { events: ["alderpay_charge_succeeded", "quillship_parcel_delivered", "formbarn_submission"].map((n) => JSON.parse(fx(`webhooks/${n}.json`))) }),
+  ];
+  const [c, m, w] = cases.map(({ l, task }) => deliveryDocument(l, ORDER, task));
+  for (const doc of [c, m, w]) {
+    assert.match(doc, /^# Delivery received: .+ \(deal d-test, iteration 1\)/);
+    assert.ok(doc.split("\n").length <= 201 && !/undefined|\[object Object\]/.test(doc));
+  }
+  assert.match(c, /The findings list has \d+ entries\./);
+  assert.match(c, /The checks list has 7 entries\./);
+  assert.match(c, /The run used the setting max notice days: 30\./);
+  assert.match(c, /contract text: a text of \d+ characters, not repeated here/);
+  assert.match(m, /The issues list has \d+ entries\./);
+  assert.match(m, /matched: false\./);
+  assert.match(w, /The events list has 3 entries\./);
+  const small = deliveryDocument(cases[0].l, ORDER, cases[0].task, { maxLines: 40 });
+  assert.ok(small.split("\n").length <= 41);
+  assert.match(small, /\d+ more entries of this list were cut/);
+});
+
+test("review-open refuses when a delivery is not in the buyer's brain; deliver loads it and stamps it", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "sm-deliver-"));
+  const { l, task } = deliveredTask("contract-risk-scanner", CONTRACT_INPUT());
+  const taskFile = join(dir, "task.json");
+  writeFileSync(taskFile, JSON.stringify(task));
+  writeFileSync(join(dir, "deal.txt"), VALID);
+  const brain = join(dir, "brain");
+  const cli = fileURLToPath(new URL("../src/cli.ts", import.meta.url));
+  const r = spawnSync(process.execPath, [cli, "review-open", "--listing", l.id, "--result-file", join(dir, "deal.txt"), "--task", taskFile, "--server", "http://127.0.0.1:1", "--out", join(dir, "r.txt"), "--buyer-brain", brain], { encoding: "utf8" });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /The delivery is not in the buyer's brain/);
+  assert.equal(deliveryLoaded(brain, [task]), false);
+  // stands in for `uv run cb brain snapshot`: records its arguments
+  const got = await loadDelivery({ listing: l, order: ORDER, tasks: [task], buyerBrainFile: fileURLToPath(new URL("../fixtures/buyer_brain.md", import.meta.url)), buyerBrain: brain, cbDir: dir, logFile: join(dir, "snap.log"), command: [process.execPath, "-e", "console.log(process.argv.slice(1).join(' '))"] });
+  assert.match(readFileSync(join(dir, "snap.log"), "utf8"), /brain snapshot --file .*buyer_brain\.md --docs .*deliveries-brain --mode all --out .*brain/);
+  assert.match(readFileSync(got.file, "utf8"), /The checks list has 7 entries/);
+  assert.equal(deliveryLoaded(brain, [task]), true);
+});
+
+test("live: deal room, rule approval, run, delivery, review (changes), rework, delivery, review (accepted), release", async () => {
+  const results: Record<string, string> = { DEALAAAA: VALID, REVBBBBB: fx("review_changes_requested.txt"), REVCCCCC: fx("review_accepted.txt") };
+  const order = ["REVBBBBB", "REVCCCCC"];
+  const started = new Set<string>();
+  const server = http.createServer((req, res) => {
+    let body = "";
+    req.on("data", (c) => (body += c));
+    req.on("end", () => {
+      const send = (s: number, d: unknown) => { res.writeHead(s, { "content-type": "application/json" }); res.end(JSON.stringify(d)); };
+      const tok = String(req.headers.authorization ?? "").replace("Bearer tok-", "");
+      if (req.url === "/rooms" && req.method === "POST") {
+        const code = JSON.parse(body).template === "service_fit" ? "DEALAAAA" : order.shift()!;
+        return send(200, { code, join_url: null, host_seat: `tok-${code}`, host_seat_id: "s_x" });
+      }
+      const m = /^\/rooms\/(\w+)(\/start)?$/.exec(req.url ?? "");
+      if (m && m[2]) return started.add(m[1]), send(200, { state: "running" });
+      if (m) return send(200, { code: m[1], state: started.has(m[1]) ? "running" : "open", participants: 2, progress: 0, mediator_ready: true });
+      if (req.url === "/seat/result") return send(200, { state: "closed", result: { for_you: "", shared: results[tok], generated_at: "x" } });
+      send(404, {});
+    });
+  });
+  await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
+  const dir = mkdtempSync(join(tmpdir(), "sm-live-"));
+  const input = join(dir, "input.json");
+  writeFileSync(input, JSON.stringify({ contract_text_file: fileURLToPath(new URL("../fixtures/contract_saas_fictional.txt", import.meta.url)), allowed_governing_law: ["Austria", "Germany"] }));
+  const stub = [process.execPath, "-e", "0"];
+  try {
+    const lines: string[] = [];
+    const r = await runLive({
+      listing: getListing(loadCatalog(), "contract-risk-scanner"), need: JSON.parse(fx("buyer_need.json")), inputFile: input,
+      server: `http://127.0.0.1:${(server.address() as AddressInfo).port}`, buyerBrainFile: fileURLToPath(new URL("../fixtures/buyer_brain.md", import.meta.url)),
+      buyerBrain: join(dir, "buyer"), sellerBrain: join(dir, "seller"), outDir: join(dir, "out"), rule: { perPurchaseCents: 600, perMonthCents: 2000 }, approval: "rule",
+      runner: { cbDir: dir, backend: "mock", model: "m", command: stub }, cbCommand: stub, pollMs: 5, print: (s) => lines.push(s),
+    });
+    assert.deepEqual(r.trace.path_a.map((s) => s.key), ["deal-room", "approval", "execute", "delivery", "review", "rework", "delivery", "settle"]);
+    assert.equal(r.outcome, "accepted, escrow released");
+    assert.equal(r.trace.path_a.at(-1)!.escrow.paid_to_sellers_cents, 400);
+    assert.ok(lines.length === 9 && !lines.join("\n").includes("tok-"));
+    for (const f of ["deal.txt", "task-1.json", "task-2.json", "review-1.txt", "review-2.txt", "ledger.jsonl", "trace.json"]) assert.ok(readdirSync(join(dir, "out")).includes(f), f);
+    assert.match(readFileSync(join(dir, "deliveries-buyer", "delivery-deal-dealaaaa.md"), "utf8"), /iteration 2/);
+  } finally {
+    server.close();
+  }
+});

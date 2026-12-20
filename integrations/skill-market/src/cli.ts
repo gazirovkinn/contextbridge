@@ -11,7 +11,13 @@
 //   node src/cli.ts approve --deal D --listing ID --buyer B --result-file deal.txt (--yes | --rule) [--ledger L]
 //   node src/cli.ts run --deal D --listing ID --result-file deal.txt --input input.json --yes --out task.json [--agent URL] [--change "..."] [--iteration N]
 //   node src/cli.ts review-goal --listing ID --result-file deal.txt --task task.json
+//   node src/cli.ts deliver --listing ID --result-file deal.txt --task task.json --buyer-brain-file F --buyer-brain DIR [--cb-dir DIR] [--log-dir DIR]
+//        writes the delivery document next to the brain and rebuilds the buyer's brain with it (cb brain snapshot)
 //   node src/cli.ts review-open --listing ID --result-file deal.txt --task task.json --server BASE --out review.txt --buyer-brain DIR [same options]
+//        [--deliver --buyer-brain-file F | --no-deliver]   refuses when a delivery exists that is not in the buyer's brain
+//   node src/cli.ts live --listing ID --need-file F --input input.json --server BASE --buyer-brain-file F --buyer-brain DIR
+//        --seller-brain DIR --out-dir DIR [--rule-per-purchase 6.00 --rule-per-month 20.00] [--yes-rule | --yes]
+//        the whole purchase in one command; without a yes it stops after the deal room, before any money
 //   node src/cli.ts settle --deal D --listing ID --result-file deal.txt --task task.json --review-file review.txt --input input.json [--out rework.json] [--ledger L]
 //   node src/cli.ts settle --deal D (--release | --refund [--forfeit-bond]) --yes [--ledger L]    the people's own decision
 //   node src/cli.ts ledger [--ledger L]
@@ -26,6 +32,8 @@ import { withResult } from "../../../a2a/src/report.ts";
 import { Escrow, formatBalance, formatEntry, SIMULATED_HEADER } from "./escrow.ts";
 import { skillAgentCard } from "./executors/agent.ts";
 import { EXECUTORS, executorFor, serveExecutor } from "./executors/index.ts";
+import { deliveryLoaded, hasDelivery, loadDelivery } from "./delivery.ts";
+import { runLive } from "./live.ts";
 import { dealGoal, dealReviewGoal, findingsOf, hostResultText, openRoom, PACKAGE_DIR, readResultFile, resolveSkillInput, runDemo, sendWorkOrder, settle } from "./flow.ts";
 import { getListing, listingToBrainFile, loadCatalog, matchNeed, money } from "./listing.ts";
 import type { SellerPrivate } from "./listing.ts";
@@ -59,6 +67,16 @@ const readTask = (file: string) => JSON.parse(readFileSync(file, "utf8")) as Tas
 const tasksOf = (file: string) => {
   const t = readTask(file);
   return Array.isArray(t) ? t : [t];
+};
+const cbDir = () => resolve(opt("--cb-dir") ?? resolve(PACKAGE_DIR, "../../context-bridge"));
+const logDir = () => resolve(opt("--log-dir") ?? resolve(PACKAGE_DIR, "out/logs"));
+const deliverNow = async (l: ReturnType<typeof getListing>) => {
+  const tasks = tasksOf(need("--task"));
+  const r = await loadDelivery({
+    listing: l, order: orderFrom(need("--result-file")), tasks, buyerBrainFile: need("--buyer-brain-file"), buyerBrain: need("--buyer-brain"),
+    cbDir: cbDir(), logFile: resolve(logDir(), `${String(tasks[0]?.metadata?.deal_id ?? "deal")}-delivery.log`), deliveriesDir: opt("--deliveries-dir"),
+  });
+  out(`Delivery document (${r.lines} lines) written to ${r.file}; the buyer's brain was rebuilt with it (log ${r.log}).`);
 };
 const privateOf = (id: string): SellerPrivate => {
   const p = JSON.parse(readFileSync(opt("--private") ?? resolve(PACKAGE_DIR, "fixtures/seller_private.json"), "utf8")) as Record<string, SellerPrivate>;
@@ -97,10 +115,43 @@ async function main() {
       out(dealGoal(n.need, getListing(catalog, need("--listing"))));
       return;
     }
+    case "deliver": {
+      await deliverNow(getListing(catalog, need("--listing")));
+      return;
+    }
+    case "live": {
+      const l = getListing(catalog, need("--listing"));
+      const n = JSON.parse(readFileSync(need("--need-file"), "utf8")) as { need: string; buyer?: string; company?: string };
+      const pp = opt("--rule-per-purchase"), pm = opt("--rule-per-month");
+      if (!!pp !== !!pm) throw new Error("Give both --rule-per-purchase and --rule-per-month, or neither.");
+      out(`Live purchase of ${l.id}. ${SIMULATED_HEADER}`);
+      await runLive({
+        listing: l, need: n, inputFile: need("--input"), server: need("--server"), buyerBrainFile: need("--buyer-brain-file"), buyerBrain: need("--buyer-brain"),
+        sellerBrain: need("--seller-brain"), outDir: need("--out-dir"), rule: pp && pm ? { perPurchaseCents: cents(pp), perMonthCents: cents(pm) } : undefined,
+        approval: flag("--yes-rule") ? "rule" : flag("--yes") ? "person" : null, buyerName: opt("--buyer-name"), sellerName: opt("--seller-name"),
+        runner: { cbDir: cbDir(), backend: opt("--runner-backend") ?? "claude-cli", model: opt("--runner-model") ?? "sonnet" },
+        agentUrl: opt("--agent"), maxIterations: opt("--max-iterations") ? Number(opt("--max-iterations")) : undefined,
+        createKey: process.env.CB_CREATE_KEY || undefined, print: out,
+      });
+      return;
+    }
     case "deal-open":
     case "review-open": {
       const l = getListing(catalog, need("--listing"));
       need("--out");
+      if (cmd === "review-open") {
+        if (flag("--deliver")) await deliverNow(l);
+        else if (!flag("--no-deliver")) {
+          const tasks = tasksOf(need("--task"));
+          if (hasDelivery(tasks) && !deliveryLoaded(need("--buyer-brain"), tasks, opt("--deliveries-dir"))) {
+            throw new Error(
+              "The delivery is not in the buyer's brain. In the review room the buyer's agent answers only from its brain, so the " +
+              "mediator cannot check the delivery (the first live run got changes_requested: acceptance \"rests on missing evidence\"). " +
+              "Add --deliver --buyer-brain-file F to load it first, run `deliver` before this, or add --no-deliver to open the room anyway.",
+            );
+          }
+        }
+      }
       const goal = cmd === "deal-open"
         ? dealGoal((JSON.parse(readFileSync(need("--need-file"), "utf8")) as { need: string }).need, l)
         : dealReviewGoal(l, orderFrom(need("--result-file")), tasksOf(need("--task")));
@@ -110,9 +161,7 @@ async function main() {
         buyer: { name: opt("--buyer-name") ?? "Buyer Agent", brain: opt("--buyer-brain") },
         seller: { name: opt("--seller-name") ?? "Seller Agent", brain: opt("--seller-brain"), role: deal ? "service" : undefined },
         runner: {
-          cbDir: resolve(opt("--cb-dir") ?? resolve(PACKAGE_DIR, "../../context-bridge")),
-          backend: opt("--runner-backend") ?? "claude-cli", model: opt("--runner-model") ?? "sonnet",
-          logDir: resolve(opt("--log-dir") ?? resolve(PACKAGE_DIR, "out/logs")),
+          cbDir: cbDir(), backend: opt("--runner-backend") ?? "claude-cli", model: opt("--runner-model") ?? "sonnet", logDir: logDir(),
         },
         log: out, createKey: process.env.CB_CREATE_KEY || undefined,
       });
@@ -228,7 +277,7 @@ async function main() {
       return;
     }
     default:
-      out("Commands: demo, match, seller-brain, deal-goal, deal-open, work-order, rule, approve, run, review-goal, review-open, settle, ledger, serve, cards. See the head of src/cli.ts and INTEGRATION.md.");
+      out("Commands: demo, match, seller-brain, deal-goal, deal-open, work-order, rule, approve, run, deliver, review-goal, review-open, live, settle, ledger, serve, cards. See the head of src/cli.ts and INTEGRATION.md.");
   }
 }
 
