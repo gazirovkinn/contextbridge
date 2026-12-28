@@ -40,6 +40,20 @@ Deno.test("price parser: unknown, ranges, several numbers, no currency, several 
   assertEquals(ok("5 thousand euros"), "no:multiplier");
 });
 
+Deno.test("price parser: a negative amount is not a price, a hyphen that is not a minus is ignored", () => {
+  for (const raw of ["-50 USD", "\u221250 USD", "\u201350 EUR", "-$50", "$-50", "USD -50", "-4,800 EUR", "Our limit is -50 USD.", "minus 50 USD", "negative 50 euros"]) {
+    assertEquals(ok(raw), "no:negative", raw);
+  }
+  assertEquals(ok("- 50 USD"), "50 USD"); // a list dash
+  assertEquals(ok("USD-50"), "50 USD"); // a separator after a letter
+  assertEquals(ok("max.-price: 50 USD"), "50 USD");
+  assertEquals(ok("4800 EUR - all in"), "4800 EUR");
+  assertEquals(ok("4000-5000 EUR"), "no:several_numbers"); // still a range
+  assertEquals(ok("4000 -5000 EUR"), "no:several_numbers");
+  assertEquals(comparePrices(parsePrice("-50 USD"), parsePrice("40 USD")), { outcome: "unknown", reason: "buyer_negative" });
+  assertEquals(comparePrices(parsePrice("60 USD"), parsePrice("-50 USD")), { outcome: "unknown", reason: "seller_negative" });
+});
+
 Deno.test("price comparison: overlap, no_overlap, unknown on mismatched currencies or a missing side", () => {
   assertEquals(comparePrices(parsePrice("4,800 EUR"), parsePrice("3 950 €")), { outcome: "overlap" });
   assertEquals(comparePrices(parsePrice("4,800 EUR"), parsePrice("4800 EUR")), { outcome: "overlap" }); // equal is an overlap
