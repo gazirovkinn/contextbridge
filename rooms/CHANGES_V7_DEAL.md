@@ -55,7 +55,7 @@ open_questions:
 - `mediator/price.ts` `parsePrice`: exactly one number (thousands groups by space, thin space, apostrophe, dot or comma;
   one dot or comma followed by exactly three digits is a group, otherwise a decimal mark) and exactly one currency
   (symbol, ISO code from a fixed list, or a word such as euros or dollars). The word unknown, no number, two or more
-  numbers (so every range), multiplier words or suffixes (5k, thousand), no currency or two currencies: not a price.
+  numbers (so every range), a negative amount, multiplier words or suffixes (5k, thousand), no currency or two currencies: not a price.
   `comparePrices`: same currency and buyer max >= seller min -> `overlap`; lower -> `no_overlap`; anything else `unknown`.
 - Buyer and seller: the one respondent of role company and the one of role service. Any other count: `unknown`, logged
   as `roles_unclear`. The log event `deal_price` carries only the outcome and a reason code (`buyer_unknown`,

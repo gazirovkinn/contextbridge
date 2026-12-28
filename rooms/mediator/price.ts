@@ -43,8 +43,15 @@ const NUMBER = /\d{1,3}(?:[ \u00a0\u202f\u2009'.,]\d{3})+(?:[.,]\d{1,2})?(?!\d)|
 const MULTIPLIER = /\b(?:thousand|million|billion|mio|mn|bn)\b|\d ?[kKmM]\b/;
 
 /**
+ * A minus sign (hyphen, U+2212 or en dash) right before the amount or its currency symbol, or the word minus or
+ * negative before it. Not a list dash ("- 50"), not a separator or a range ("USD-50", "40-50").
+ */
+const NEGATIVE = /(?<![\p{L}\p{N}])[-\u2212\u2013](?=(?:US\$|[$€£¥₽₹₴₩₪₺])? ?\d)(?! )|\b(?:minus|negative) (?=(?:US\$|[$€£¥₽₹₴₩₪₺])? ?\d)/iu;
+
+/**
  * Reads one price answer: exactly one number and exactly one currency, or it is not a price (reason code only, never
- * the text). "unknown", a range, two numbers, a multiplier word, no currency or two currencies are all rejected.
+ * the text). "unknown", a range, two numbers, a negative amount, a multiplier word, no currency or two currencies are
+ * all rejected.
  */
 export function parsePrice(raw: string, unknown = false): Price {
   const whole = parseOne(raw, unknown);
@@ -62,6 +69,7 @@ function parseOne(raw: string, unknown = false): Price {
   if (!s) return { ok: false, reason: "unknown" };
   if (/\bunknown\b/i.test(s)) return { ok: false, reason: "unknown" };
   if (MULTIPLIER.test(s)) return { ok: false, reason: "multiplier" };
+  const negative = NEGATIVE.test(s);
   const found = new Set<string>();
   for (const [re, code] of SYMBOLS) {
     re.lastIndex = 0;
@@ -86,6 +94,8 @@ function parseOne(raw: string, unknown = false): Price {
   if (nums.length > 1 && new Set(nums.map((n) => toNumber(n))).size > 1) return { ok: false, reason: "several_numbers" };
   if (found.size === 0) return { ok: false, reason: "no_currency" };
   if (found.size > 1) return { ok: false, reason: "several_currencies" };
+  // The pattern for amounts has no sign, so "-50 USD" would read as 50: a negative limit is not a price.
+  if (negative) return { ok: false, reason: "negative" };
   const amount = toNumber(nums[0]!);
   if (!Number.isFinite(amount) || amount < 0) return { ok: false, reason: "no_number" };
   return { ok: true, amount, currency: [...found][0] };
